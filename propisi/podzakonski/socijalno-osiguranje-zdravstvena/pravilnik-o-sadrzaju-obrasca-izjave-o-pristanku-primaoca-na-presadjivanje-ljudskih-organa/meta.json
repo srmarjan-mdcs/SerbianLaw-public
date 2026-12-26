@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzaju-obrasca-izjave-o-pristanku-primaoca-na-presadjivanje-ljudskih-organa",
+  "naziv": "Pravilnik o sadržaju obrasca izjave o pristanku primaoca na presađivanje ljudskih organa",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-presadjivanju-ljudskih-organa",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3a4ad085-f7c0-4357-befb-af07228b6f78",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3a4ad085-f7c0-4357-befb-af07228b6f78?lawActId=429129",
+    "pis_guid": "3a4ad085-f7c0-4357-befb-af07228b6f78",
+    "pis_id": 429129,
+    "verzija_guid": "7153DB50-1FFC-496C-BC43-B567E160DE63",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/71/7",
+    "glasnici_u_pis": [
+      "71/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aeaa7cacd16fe35b6b1c9ca9e118395913b3a927f006e693719908e55af907fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

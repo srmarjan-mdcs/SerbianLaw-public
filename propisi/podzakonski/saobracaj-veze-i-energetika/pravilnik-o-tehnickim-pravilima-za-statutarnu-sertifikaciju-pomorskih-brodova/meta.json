@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-tehnickim-pravilima-za-statutarnu-sertifikaciju-pomorskih-brodova",
+  "naziv": "Pravilnik o tehničkim pravilima za statutarnu sertifikaciju pomorskih brodova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pomorskoj-plovidbi",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e513330-f3ed-4761-bda9-06df9c7e735f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e513330-f3ed-4761-bda9-06df9c7e735f?lawActId=426729",
+    "pis_guid": "2e513330-f3ed-4761-bda9-06df9c7e735f",
+    "pis_id": 426729,
+    "verzija_guid": "311870F6-F972-4FFA-ADD2-D372A9640C89",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/72/1",
+    "glasnici_u_pis": [
+      "72/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2762675095b283e28fc0a28024a008a07a106e5824d83dcdb31df78094d8e9ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

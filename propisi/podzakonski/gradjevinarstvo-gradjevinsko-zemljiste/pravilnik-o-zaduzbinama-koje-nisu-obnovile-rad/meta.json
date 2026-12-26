@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-zaduzbinama-koje-nisu-obnovile-rad",
+  "naziv": "Pravilnik o zadužbinama koje nisu obnovile rad",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1a8fb3d9-3ad7-4962-8335-35c5ebe4a7c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1a8fb3d9-3ad7-4962-8335-35c5ebe4a7c3?lawActId=419553",
+    "pis_guid": "1a8fb3d9-3ad7-4962-8335-35c5ebe4a7c3",
+    "pis_id": 419553,
+    "verzija_guid": "4B0FAA4E-E697-42C1-9FC9-0E4A98D4CD1E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/48/1",
+    "glasnici_u_pis": [
+      "48/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "296331617291f123f7c7bb6dd1383e5deecb0379410cbe3702919b9a843be407",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[48/1997].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

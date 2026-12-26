@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-u-pogledu-prostora-opreme-i-nastavnih-sredstava-za-ostvarivanj",
+  "naziv": "Pravilnik o bližim uslovima u pogledu prostora, opreme i nastavnih sredstava za ostvarivanje plana i programa nastave i učenja u gimnaziji",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "92"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "III GIMNAZIJE, STRUČNE ŠKOLE I OBRAZOVANjE ODRASLIH",
+    "1. Gimnazije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d648a9f7-995e-47a6-9011-470c5de0fbd6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d648a9f7-995e-47a6-9011-470c5de0fbd6?lawActId=428955",
+    "pis_guid": "d648a9f7-995e-47a6-9011-470c5de0fbd6",
+    "pis_id": 428955,
+    "verzija_guid": "74444411-D492-43D2-ADF1-034FFFA0D8A9",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/2019/13/5",
+    "glasnici_u_pis": [
+      "13/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e677bb19fa825e36611593f3f786575e39a84f5733274c27835e529c943d2e08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[13/2019].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

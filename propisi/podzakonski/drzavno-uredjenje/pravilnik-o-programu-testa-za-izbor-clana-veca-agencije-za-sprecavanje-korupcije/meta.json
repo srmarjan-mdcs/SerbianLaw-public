@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-programu-testa-za-izbor-clana-veca-agencije-za-sprecavanje-korupcije",
+  "naziv": "Pravilnik o Programu testa za izbor člana Veća Agencije za sprečavanje korupcije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-korupcije",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "16. Sprečavanje korupcije, zaštita uzbunjivača i lobiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/80bed421-598b-4a76-8135-592d5a1808ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/80bed421-598b-4a76-8135-592d5a1808ca?lawActId=430923",
+    "pis_guid": "80bed421-598b-4a76-8135-592d5a1808ca",
+    "pis_id": 430923,
+    "verzija_guid": "43FF7F69-63E7-4811-89DC-5CDA7F7E4D95",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/114/4",
+    "glasnici_u_pis": [
+      "114/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c8b44dc3a98f74da7ee9653d34890948f319320212fbf020cdfffb53fb485630",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

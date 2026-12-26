@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-poslovima-zdravstvene-zastite-u-drugim-oblicima-obavljanja-zdravstvene-delatno",
+  "naziv": "Pravilnik o poslovima zdravstvene zaštite u drugim oblicima obavljanja zdravstvene delatnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za zdravlje",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "15a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-10-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bbaf894e-133c-408b-915d-db12f133b808",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bbaf894e-133c-408b-915d-db12f133b808?lawActId=419370",
+    "pis_guid": "bbaf894e-133c-408b-915d-db12f133b808",
+    "pis_id": 419370,
+    "verzija_guid": "C5106060-EA3A-428E-A750-119368D0BFB1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/46/2",
+    "glasnici_u_pis": [
+      "46/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b26852518a8cc850777c650f63710e6308fd2af0174a6ca509aebca279934527",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

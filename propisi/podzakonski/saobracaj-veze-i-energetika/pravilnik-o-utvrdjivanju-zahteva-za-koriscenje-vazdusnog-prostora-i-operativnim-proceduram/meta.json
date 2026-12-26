@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-zahteva-za-koriscenje-vazdusnog-prostora-i-operativnim-proceduram",
+  "naziv": "Pravilnik o utvrđivanju zahteva za korišćenje vazdušnog prostora i operativnim procedurama u vezi sa navigacijom zasnovanom na mogućnostima vazduhoplova",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "239",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/efd06189-4b32-4fce-920b-b2b035a73f9c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/efd06189-4b32-4fce-920b-b2b035a73f9c?lawActId=432480",
+    "pis_guid": "efd06189-4b32-4fce-920b-b2b035a73f9c",
+    "pis_id": 432480,
+    "verzija_guid": "ADF4D8CA-6C4A-4AC5-8F9A-96DD9E2CD09B",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2021/68/3",
+    "glasnici_u_pis": [
+      "68/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9be14aa44672a10d622406b640831cfa6b493e95a113975d78412637944d4d8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

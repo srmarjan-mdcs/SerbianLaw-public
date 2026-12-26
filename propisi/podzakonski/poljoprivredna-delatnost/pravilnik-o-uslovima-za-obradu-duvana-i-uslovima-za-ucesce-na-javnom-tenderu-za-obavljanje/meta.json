@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-za-obradu-duvana-i-uslovima-za-ucesce-na-javnom-tenderu-za-obavljanje",
+  "naziv": "Pravilnik o uslovima za obradu duvana i uslovima za učešće na javnom tenderu za obavljanje proizvodnje duvanskih proizvoda",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-duvanu",
+      "clanovi": [
+        "17",
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-02-07"
+    },
+    {
+      "broj": "14/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1dfdf9c7-abc6-4b9c-8ad3-4e0eb7b07e86",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1dfdf9c7-abc6-4b9c-8ad3-4e0eb7b07e86?lawActId=429928",
+    "pis_guid": "1dfdf9c7-abc6-4b9c-8ad3-4e0eb7b07e86",
+    "pis_id": 429928,
+    "verzija_guid": "C0953965-2CA3-4D91-B55D-0208821EFC09",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/11/7",
+    "glasnici_u_pis": [
+      "11/2006",
+      "14/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0fd08e7baaf7f2e8662ed0d7239aade1f877cd339dd154c3605b39ee4fc3bfd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

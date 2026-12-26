@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-3534-87-od-24-novembra-1987-godine-o-svrstavanju-proizvoda-u-tari",
+  "naziv": "Uredba Komisije (EEZ) broj 3534/87 od 24. novembra 1987. godine o svrstavanju proizvoda u tarifni podbroj 16.04 E Zajedničke carinske tarife",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.12 Propisi objavljeni u 2015. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e92b259-0a2a-486d-b5ff-14cae44fcd22",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e92b259-0a2a-486d-b5ff-14cae44fcd22?lawActId=417153",
+    "pis_guid": "2e92b259-0a2a-486d-b5ff-14cae44fcd22",
+    "pis_id": 417153,
+    "verzija_guid": "D8E21660-5522-4CFF-91E5-46E298042B60",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2015/17/10",
+    "glasnici_u_pis": [
+      "17/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c63dca692bc95bb2241942900603d00371b4fecfd860334f6dbebfddf37c0561",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

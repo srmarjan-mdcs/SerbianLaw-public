@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-visini-troskova-polaganja-ispita-o-profesionalnoj-osposobljenosti-za-prevoz-te",
+  "naziv": "Pravilnik o visini troškova polaganja ispita o profesionalnoj osposobljenosti za prevoz tereta u drumskom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-tereta-u-drumskom-saobracaju",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6099e992-491b-4394-9144-9f0273d66ce7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6099e992-491b-4394-9144-9f0273d66ce7?lawActId=424174",
+    "pis_guid": "6099e992-491b-4394-9144-9f0273d66ce7",
+    "pis_id": 424174,
+    "verzija_guid": "7E87DEF4-059B-4A8B-8E21-6A1FC266C6A3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/96/2",
+    "glasnici_u_pis": [
+      "96/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "285594c3c77762ca208cbef134dac05a902c67b3175c2e651da58750052040d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 836 znakova"
+    }
+  ]
+}

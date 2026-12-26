@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-dozvoli-za-medjunarodni-linijski-prevoz-putnika-u-drumskom-saobracaju",
+  "naziv": "Pravilnik o dozvoli za međunarodni linijski prevoz putnika u drumskom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-putnika-u-drumskom-saobracaju",
+      "clanovi": [
+        "100"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a51ea17-e2ca-4918-9eee-3bb48ac944b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a51ea17-e2ca-4918-9eee-3bb48ac944b1?lawActId=429691",
+    "pis_guid": "4a51ea17-e2ca-4918-9eee-3bb48ac944b1",
+    "pis_id": 429691,
+    "verzija_guid": "0739FF0E-C9C3-4B71-92CC-AF337631EC7B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/1/3",
+    "glasnici_u_pis": [
+      "1/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6842cd2092a0373a595c7dfbd77e9e1deecd7a55283309fe0b3c91eec9c56899",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

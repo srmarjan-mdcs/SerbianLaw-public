@@ -46,7 +46,7 @@ class Model:
 
     def ugradi(self, tekstovi: list[str], serija: int = 32) -> np.ndarray:
         if self.lazni:
-            return np.stack([lazni_vektor(t) for t in tekstovi]) if tekstovi else np.zeros((0, DIM), np.float32)
+            return lazni_vektori(tekstovi)
         v = self.m.encode(tekstovi, batch_size=serija, normalize_embeddings=True,
                           convert_to_numpy=True, show_progress_bar=len(tekstovi) > 200)
         return v.astype(np.float32)
@@ -60,17 +60,21 @@ def fnv1a32(b: bytes) -> int:
     return h
 
 
-def lazni_vektor(tekst: str) -> np.ndarray:
-    """Deterministički pseudo-vektor (za testove bez modela); isti kao u src/vektori.ts."""
-    x = fnv1a32(tekst.encode("utf-8")) or 1
-    out = np.empty(DIM, np.float64)
+def lazni_vektori(tekstovi: list[str]) -> np.ndarray:
+    """Deterministički pseudo-vektori (za testove bez modela); isti kao u src/vektori.ts."""
+    x = np.array([fnv1a32(t.encode("utf-8")) or 1 for t in tekstovi], np.uint32)
+    out = np.empty((len(tekstovi), DIM), np.float64)
     for i in range(DIM):
-        x ^= (x << 13) & 0xFFFFFFFF
-        x ^= x >> 17
-        x ^= (x << 5) & 0xFFFFFFFF
-        out[i] = x / 4294967296.0 * 2.0 - 1.0
-    out /= np.linalg.norm(out)
+        x ^= x << np.uint32(13)
+        x ^= x >> np.uint32(17)
+        x ^= x << np.uint32(5)
+        out[:, i] = x / 4294967296.0 * 2.0 - 1.0
+    out /= np.linalg.norm(out, axis=1, keepdims=True)
     return out.astype(np.float32)
+
+
+def lazni_vektor(tekst: str) -> np.ndarray:
+    return lazni_vektori([tekst])[0]
 
 
 # --------------------------------------------------------------------------- kvantizacija

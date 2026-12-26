@@ -46,7 +46,8 @@ def ceo_broj(v: float, jed: str) -> int | None:
 
 
 def referenca(stav_id: str, verzija: str, tekst: str) -> dict:
-    m = re.match(r"^(?P<akt>[^/]+)(?:/izm-[^/]+)?/cl-(?P<clan>[^/]+)/st-(?P<stav>\d+)(?:/t-(?P<tacka>\d+))?$", stav_id)
+    m = re.match(r"^(?P<akt>[^/]+)(?:/izm-[^/]+)?/(?:cl-)?(?P<clan>[^/]+)/st-(?P<stav>\d+)(?:/t-(?P<tacka>\d+))?$", stav_id)
+    # tačka i odeljak akta bez članova zadržavaju prefiks („tac-3“), da se ne pomešaju sa članom 3
     if not m:
         raise ValueError(f"neočekivan oblik oznake: {stav_id}")
     return {"id": stav_id, "akt": m["akt"], "clan": m["clan"], "stav": int(m["stav"]),

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-podsistemima-zicare-i-bezbednosnim-komponentama-za-transport-lica",
+  "naziv": "Pravilnik o podsistemima žičare i bezbednosnim komponentama za transport lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zicarama-za-transport-lica",
+      "clanovi": [
+        "25",
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "7. Skijališta i žičare"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/744bd761-1084-4030-a711-55ed017efa2e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/744bd761-1084-4030-a711-55ed017efa2e?lawActId=426178",
+    "pis_guid": "744bd761-1084-4030-a711-55ed017efa2e",
+    "pis_id": 426178,
+    "verzija_guid": "57C5F3F6-19D0-4AE9-B197-AF875B1DAC56",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/48/3",
+    "glasnici_u_pis": [
+      "48/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "25f9a61ebde6184671eee074e9ba6c3ca8dd63fa920943a76931f6d8988c9205",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

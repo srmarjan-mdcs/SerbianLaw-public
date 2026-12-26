@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-zastitu-od-pozara-i-eksplozije-pri-ciscenju-sudova-za",
+  "naziv": "Pravilnik o tehničkim normativima za zaštitu od požara i eksplozije pri čišćenju sudova za zapaljive tečnosti",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/1983",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1983-08-19"
+    },
+    {
+      "broj": "60/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/1986",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f6123a0-c066-40ba-ae38-4125b7951d08",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f6123a0-c066-40ba-ae38-4125b7951d08?lawActId=421447",
+    "pis_guid": "7f6123a0-c066-40ba-ae38-4125b7951d08",
+    "pis_id": 421447,
+    "verzija_guid": "F0268602-BE3E-4DB6-BBD4-226B105BB028",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1983/44/4",
+    "glasnici_u_pis": [
+      "44/1983",
+      "60/1986"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c0794ceb015d976362e00ccd73a22b947f16d5ae0006cac068a69e90a967a3be",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

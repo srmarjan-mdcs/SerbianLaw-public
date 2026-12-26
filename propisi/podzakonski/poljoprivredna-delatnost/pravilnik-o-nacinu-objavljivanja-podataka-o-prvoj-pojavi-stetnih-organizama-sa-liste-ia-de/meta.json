@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-objavljivanja-podataka-o-prvoj-pojavi-stetnih-organizama-sa-liste-ia-de",
+  "naziv": "Pravilnik o načinu objavljivanja podataka o prvoj pojavi štetnih organizama sa Liste IA deo I, Liste IA deo II, Liste IIA deo I i Liste IIA deo II",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-08-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/343e57ca-e8bc-40dd-aafa-7bbf5abd5886",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/343e57ca-e8bc-40dd-aafa-7bbf5abd5886?lawActId=422859",
+    "pis_guid": "343e57ca-e8bc-40dd-aafa-7bbf5abd5886",
+    "pis_id": 422859,
+    "verzija_guid": "477FC41B-2880-4736-A804-BD97723939C0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/56/5",
+    "glasnici_u_pis": [
+      "56/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "67f911db9365ebc5f83b3c9f25245286495316164e3d4697fac6a6b5861090fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,533 @@
+{
+ "akt": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda",
+ "verzija": "12/2025",
+ "uvod": [
+  "Na osnovu člana 56. stav 4. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge, nakon ostvarene saradnje sa Republičkim geodetskim zavodom, na 44. sednici četvrtog saziva održanoj 24. januara 2025. godine, donosi",
+  "PRAVILNIK",
+  "o načinu prikupljanja podataka, održavanja, pristupa i načinu korišćenja baze podataka o vrsti, geografskoj (prostornoj) lokaciji i raspoloživosti svih kapaciteta elektronske komunikacione mreže i pripadajućih sredstava i pristupa podacima koji mogu biti predmet zajedničkog korišćenja",
+  "\"Službeni glasnik RS\", broj 12 od 7. februara 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "12/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje način prikupljanja podataka, održavanja, pristupa i način korišćenja baze podataka o vrsti, geografskoj (prostornoj) lokaciji i raspoloživosti svih kapaciteta elektronske komunikacione mreže i pripadajućih sredstava i pristupa podacima koji mogu biti predmet zajedničkog korišćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulatorno telo za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator) uspostavlja i vodi ažurnu bazu podataka o vrsti, geografskoj (prostornoj) lokaciji i raspoloživosti svih kapaciteta elektronske komunikacione mreže i pripadajućih sredstava (u daljem tekstu: Baza podataka), u skladu sa Zakonom o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23, u daljem tekstu: Zakon), zakonom i podzakonskim aktima kojima se uređuje oblast državnog premera i katastra, zakonom i podzakonskim aktima kojima se uređuje oblast nacionalne infrastrukture geoprostornih podataka i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-2/st-1"
+    },
+    {
+     "tekst": "Baza podataka uključuje i podatke neophodne za izradu geografskog pregleda rasprostranjenosti širokopojasnih mreža u skladu sa članom 44. Zakona, kao i podatke o razdelnim tačkama/pristupnim tačkama mreže u skladu sa članom 58. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-2/st-2"
+    },
+    {
+     "tekst": "Regulator Bazu podataka čini dostupnom preko svoje veb prezentacije i veb servisa, u skladu sa zakonom koji uređuje zaštitu tajnih podataka i zakonom koji uređuje zaštitu poslovne tajne.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U postupku iz člana 2. stav 1. ovog pravilnika Regulator sarađuje sa Republičkim geodetskim zavodom, kao organom nadležnim za stručne poslove i poslove državne uprave u oblasti državnog premera i katastra (u daljem tekstu: Zavod), koji je dužan da omogući pristup traženim podacima putem veb servisa u skladu sa zakonom i podzakonskim aktima kojima se uređuje oblast nacionalne infrastrukture geoprostornih podataka (u daljem tekstu: podaci koje Zavod čini dostupnim).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-3/st-1"
+    },
+    {
+     "tekst": "Saradnja Regulatora i Zavoda iz stava 1. ovog člana ostvaruje se u skladu sa Zakonom, zakonom i podzakonskim aktima kojima se uređuje oblast nacionalne infrastrukture geoprostornih podataka, ovim pravilnikom i sporazumom o međusobnoj saradnji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Baza podataka sadrži podatke koje Zavod čini dostupnim i podatke koje dostavljaju operatori.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-4/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, podatke dostavljaju i druga lica u skladu sa članom 44. Zakona (u daljem tekstu: druga lica).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-4/st-2"
+    },
+    {
+     "tekst": "Za podatke iz st. 1. i 2. ovog člana u Bazi podataka se navodi izvor podataka, u zavisnosti od toga da li su u pitanju podaci koje Zavod čini dostupnim ili su dostavljeni od strane operatora odnosno drugih lica.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste elektronske komunikacione mreže i pripadajućih sredstava, koje čine Bazu podataka su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-1/t-1",
+       "tekst": "1) pristupne tačke mreže;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-1/t-2",
+       "tekst": "2) tačke elektronskih komunikacija;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-1/t-3",
+       "tekst": "3) cevi;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-1/t-4",
+       "tekst": "4) kablovi."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-1"
+    },
+    {
+     "tekst": "Za svaku vrstu iz stava 1. ovog člana su definisane podvrste, a za svaku podvrstu su definisani atributi odnosno tehnički parametri koji ih detaljno opisuju, uključujući i podatke o geografskoj (prostornoj) lokaciji i raspoloživosti svih kapaciteta elektronske komunikacione mreže i pripadajućih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-2"
+    },
+    {
+     "tekst": "Prostorna lokacija elektronske komunikacione mreže i pripadajućih sredstava podrazumeva određivanje koordinata koje definišu njihov položaj i visinu u državnim koordinatnim sistemima u skladu sa zakonom kojim se uređuje oblast državnog premera i katastra.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-3"
+    },
+    {
+     "tekst": "Vlasnik cevi je u obavezi da, osim podataka o atributima cevi, dostavlja i podatke o atributima svih kablova koji se nalaze u cevi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-4"
+    },
+    {
+     "tekst": "Podaci koji se odnose na vrste iz stava 1. ovog člana su navedeni u Tabeli 1‒4 i Primeru, i dati su u Prilogu, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-5"
+    },
+    {
+     "tekst": "Ostali podaci koji nisu navedeni u Tabeli 1‒4 Priloga ovog pravilnika, a o kojima Regulator vodi službenu evidenciju u skladu sa Zakonom i podzakonskim aktima donetim na osnovu njega, biće uneti u Bazu podataka u skladu sa tehničkim mogućnostima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podlogu za prostorno prikazivanje podataka u Bazi podataka čine odgovarajuće geodetske podloge u skladu sa zakonom kojim se uređuje oblast državnog premera i katastra.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-6/st-1"
+    },
+    {
+     "tekst": "Zavod omogućava Regulatoru pristup podacima iz stava 1. ovog člana putem veb servisa u skladu sa zakonom i podzakonskim aktima kojima se uređuje oblast nacionalne infrastrukture geoprostornih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-6/st-2"
+    },
+    {
+     "tekst": "Regulator redovno ažurira Bazu podataka sa podacima iz katastra vodova, odnosno katastra infrastrukture, kao i druge podatke koji su navedeni u Prilogu ovog pravilnika, i koje Zavod prikuplja u skladu sa zakonom kojim se uređuje državni premer i katastar.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-6/st-3"
+    },
+    {
+     "tekst": "Pristup geodetskim podlogama iz st. 1. i 2. ovog člana, kao i drugi elementi bitni za uspostavljanje i održavanje Baze podataka, utvrdiće se sporazumom o međusobnoj saradnji između Regulatora i Zavoda, u skladu sa Zakonom, zakonom i podzakonskim aktima kojima se uređuje oblast nacionalne infrastrukture geoprostornih podataka i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-6/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o vrsti, geografskoj (prostornoj) lokaciji i raspoloživosti svih kapaciteta elektronske komunikacione mreže i pripadajućih sredstava dostavljaju se Regulatoru u roku od 12 meseci od dana uspostavljanja Baze podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-7/st-1"
+    },
+    {
+     "tekst": "U slučaju izgradnje nove infrastrukture, odnosno elektronske komunikacione mreže i pripadajućih sredstava, podaci iz stava 1. ovog člana dostavljaju se Regulatoru u roku od 15 dana od dana početka njenog korišćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-7/st-2"
+    },
+    {
+     "tekst": "Promena dostavljenih podataka iz stava 1. ovog člana vrši se odmah po nastanku promene, a najkasnije u roku od tri meseca.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci iz člana 7. ovog pravilnika se dostavljaju Regulatoru elektronskim putem, kroz poseban protokol koji uspostavlja Regulator.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-8/st-1"
+    },
+    {
+     "tekst": "Podaci treba da budu u standardnim GIS (geografsko-informacioni sistem) formatima i strukturirani u skladu sa Prilogom ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-8/st-2"
+    },
+    {
+     "tekst": "Primer zahtevane strukture podataka dat je u Prilogu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pristup Bazi podataka se ostvaruje putem kredencijala (korisničko ime i lozinka) koje dodeljuje Regulator i realizuje se kroz različite nivoe pristupa:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-1/t-1",
+       "tekst": "1) režim „za čitanje i upis”,"
+      },
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-1/t-2",
+       "tekst": "2) režim „za čitanje”,"
+      },
+      {
+       "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-1/t-3",
+       "tekst": "3) režim „javni pristup” za koji nisu potrebni kredencijali."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-1"
+    },
+    {
+     "tekst": "U režimu „za čitanje i upis” Regulator omogućava operatorima odnosno drugim licima pristup Bazi podataka u svrhu dostavljanja i promene zahtevanih podataka, kao i u svrhu pregleda podataka o elektronskim komunikacionim mrežama i pripadajućim sredstvima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-2"
+    },
+    {
+     "tekst": "U režimu „za čitanje” Regulator omogućava privrednim subjektima koji nemaju obavezu da dostavljaju podatke za Bazu podataka, da pristupe Bazi podataka u svrhu pregleda podataka o elektronskim komunikacionim mrežama i pripadajućim sredstvima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-3"
+    },
+    {
+     "tekst": "U režimu „javni pristup” Regulator omogućava svim licima da na veb prezentaciji Regulatora pristupe podacima iz Baze podataka koji su navedeni u Tabeli 1 Priloga ovog pravilnika, bez kredencijala.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator može, na zahtev, u skladu sa zakonom, omogućiti pristup Bazi podataka i organima javne vlasti koji nemaju obavezu da dostavljaju podatke za Bazu podataka, u režimu „za čitanje” iz člana 9. stav 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Regulator će uspostaviti Bazu podataka i izraditi odgovarajuće uputstvo koje se odnosi na pristup Bazi podataka, u roku od 18 meseci od dana stupanja na snagu ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaje da važi Pravilnik o načinu prikupljanja i objavljivanja podataka o vrsti, raspoloživosti i geografskoj lokaciji kapaciteta elektronske komunikacione mreže („Službeni glasnik RS”, broj 66/15).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. maja 2026. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-prikupljanja-podataka-odrzavanja-pristupa-i-nacinu-koriscenja-baze-poda/cl-13"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "13",
+   "tekst": [
+    "Broj 1-01-3400-29/24-9",
+    "U Beogradu, 24. januara 2025. godine",
+    "Zamenik predsednika Saveta,",
+    "Petar Stijović, s.r.",
+    "Prilog",
+    "PODACI O ELEKTRONSKIM KOMUNIKACIONIM MREŽAMA I PRIPADAJUĆIM SREDSTVIMA",
+    "Tabela 1: Pristupne tačke mreže",
+    "Podvrsta",
+    "Atribut",
+    "Objašnjenje i format",
+    "Optički",
+    "priključak",
+    "Koaksijalni",
+    "priključak",
+    "Bakarna parica priključak",
+    "WiFi",
+    "pristupna tačka",
+    "Ostalo",
+    "Položaj",
+    "dvodimenzionalni koordinatni sistem u ravni kartografske projekcije SRB_ETRS89/UTM",
+    "Visina",
+    "jednodimenzionalni koordinatni visinski sistem SRB_VRS12",
+    "ID",
+    "interni alfanumerički kod pristupne tačke mreže koju operator vodi u svojoj evidenciji",
+    "Adresa",
+    "ulica i broj, opština; ako nema adrese: katastarska parcela",
+    "Operator",
+    "vlasnik pristupne tačke mreže",
+    "Pružalac usluge",
+    "vlasnik pristupne tačke koji pruža uslugu i/ili pružaoci usluge, odnosno privredni subjekti koji zakupljuje mrežu operatora",
+    "Maksimalni protok",
+    "maksimalna brzina koju je moguće isporučiti krajnjem korisniku u navedenoj tehnologiji preko određene priključne tačke [Mbit/s]",
+    "Status",
+    "broj aktivnih priključaka krajnjih korisnika, ostalo (opis)",
+    "Ukupan broj priključaka",
+    "maksimalni broj priključaka krajnjih korisnika koje je moguće povezati preko pristupne tačke",
+    "Napomena",
+    "dodatne informacije po potrebi (npr. planirano proširenje i sl.)",
+    "Datum ažuriranja",
+    "datum unosa ili poslednje izmene",
+    "Tabela 2: Tačke elektronskih komunikacija",
+    "Podvrsta",
+    "Atribut",
+    "Objašnjenje i format",
+    "Okno",
+    "Položaj",
+    "dvodimenzionalni koordinatni sistem u ravni kartografske projekcije SRB_ETRS89/UTM",
+    "Visina",
+    "jednodimenzionalni koordinatni visinski sistem SRB_VRS12",
+    "ID",
+    "interni alfanumerički kod okna koji operator vodi u svojoj evidenciji",
+    "Adresa",
+    "ulica i broj, opština",
+    "Operator",
+    "vlasnik okna",
+    "Oznaka",
+    "alfanumerička oznaka okna koju operator vodi u svojoj evidenciji",
+    "Napomena",
+    "dodatne informacije po potrebi",
+    "Datum",
+    "ažuriranja",
+    "datum unosa ili poslednje izmene",
+    "Objekat elektronskih komunikacija",
+    "Položaj",
+    "dvodimenzionalni koordinatni sistem u ravni kartografske projekcije SRB_ETRS89/UTM",
+    "Visina",
+    "jednodimenzionalni koordinatni visinski sistem SRB_VRS12",
+    "ID",
+    "interni alfanumerički kod objekta elektronskih komunikacija koji operator vodi u svojoj evidenciji",
+    "Adresa",
+    "ulica i broj, opština",
+    "Operator",
+    "vlasnik objekta elektronskih komunikacija",
+    "Vrsta TK objekta",
+    "centrala, tk centar, MSAN, data centar, satelitska stanica, ostalo (opis)",
+    "Opis",
+    "dodatno pojašnjenje funkcije objekta elektronskih komunikacija",
+    "Napomena",
+    "dodatne informacije po potrebi",
+    "Datum",
+    "ažuriranja",
+    "datum unosa ili poslednje izmene",
+    "Lokacija",
+    "Položaj",
+    "dvodimenzionalni koordinatni sistem u ravni kartografske projekcije SRB_ETRS89/UTM",
+    "Visina",
+    "jednodimenzionalni koordinatni visinski sistem SRB_VRS12",
+    "ID",
+    "interni alfanumerički kod antenskog stuba, rooftop ili Indoor lokacije koji operator vodi u svojoj evidenciji",
+    "Adresa",
+    "ulica i broj, opština",
+    "Naziv lokacije",
+    "naziv koji operator vodi u svojoj evidenciji",
+    "Operator",
+    "vlasnik",
+    "Tip lokacije",
+    "izbor po tipu lokacije (Antenski stub, Rooftop, Indoor)",
+    "Adresa",
+    "ulica i broj, opština i/ili broj katastarske parcele",
+    "Visina",
+    "antenskog stuba",
+    "visina stuba u [m]",
+    "Slobodno za",
+    "iznajmljivanje",
+    "da/ne",
+    "Fotografija/šema",
+    "osnova lokacije sa ucrtanim položajem opreme na lokaciji (na tlu) i izgled stuba sa potrebnim presecima koji definišu položaj vertikalne opreme na stubu (položaj antenskih sistema). Za rooftop lokacije osnova lokacije sa opremom.",
+    "Napomena",
+    "dodatne informacije po potrebi",
+    "Datum",
+    "ažuriranja",
+    "datum unosa ili poslednje izmene",
+    "Tabela 3: Cevi",
+    "Podvrsta",
+    "Atribut",
+    "Objašnjenje i format",
+    "Cev",
+    "Položaj",
+    "dvodimenzionalni koordinatni sistem u ravni kartografske projekcije SRB_ETRS89/UTM",
+    "Visina",
+    "jednodimenzionalni koordinatni visinski sistem SRB_VRS12",
+    "ID cevi",
+    "interni alfanumerički kod cevi koju operator vodi u svojoj evidenciji",
+    "ID velike cevi",
+    "interni alfanumerički kod velike cevi u kojoj se nalazi cev, koju operator vodi u svojoj evidenciji",
+    "(ukoliko cev nije u velikoj cevi, podatak je 0)",
+    "Operator",
+    "vlasnik cevi",
+    "Korisnik",
+    "privredni subjekt/operator koji koristi cev",
+    "Prečnik",
+    "prečnik cevi u [mm]",
+    "Broj malih cevi",
+    "broj malih cevi unutar cevi",
+    "(ukoliko u cevi nema drugih cevi, podatak je 0)",
+    "Slobodno za iznajmljivanje",
+    "da/ne",
+    "Napomena",
+    "dodatne informacije po potrebi",
+    "Datum ažuriranja",
+    "datum unosa ili poslednje izmene",
+    "Tabela 4: Kablovi",
+    "Podvrsta",
+    "Atribut",
+    "Objašnjenje i format",
+    "Kabl",
+    "Položaj",
+    "dvodimenzionalni koordinatni sistem u ravni kartografske projekcije SRB_ETRS89/UTM",
+    "Visina",
+    "jednodimenzionalni koordinatni visinski sistem SRB_VRS12",
+    "ID kabla",
+    "interni alfanumerički kod kabla koji operator vodi u svojoj evidenciji",
+    "ID cevi",
+    "interni alfanumerički kod cevi u kojoj se nalazi kabl, koju operator vodi u svojoj evidenciji",
+    "(ukoliko kabl nije u cevi, podatak je 0)",
+    "Operator",
+    "vlasnik kabla",
+    "Korisnik",
+    "privredni subjekt/operator koji koristi kabl",
+    "Način polaganja",
+    "u cevi, ukopan direktno u zemlji, vazdušni",
+    "Tip",
+    "optički (mikrocev), koaksijalni, bakarna parica, ostalo (opis)",
+    "Broj vodova",
+    "broj vlakana, parica, ostalo (opis)",
+    "Slobodno za iznajmljivanje",
+    "da/ne",
+    "Napomena",
+    "dodatne informacije po potrebi (npr. slobodan kapacitet za iznajmljivanje)",
+    "Datum ažuriranja",
+    "datum unosa ili poslednje izmene"
+   ]
+  }
+ ]
+}

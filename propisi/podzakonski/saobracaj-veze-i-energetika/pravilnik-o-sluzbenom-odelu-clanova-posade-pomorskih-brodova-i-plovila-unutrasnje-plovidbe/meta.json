@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-sluzbenom-odelu-clanova-posade-pomorskih-brodova-i-plovila-unutrasnje-plovidbe",
+  "naziv": "Pravilnik o službenom odelu članova posade pomorskih brodova i plovila unutrašnje plovidbe",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 54 stav 2 Zakona o posadi brodova Jugoslovenske trgovačke mornarice („Službeni list SFRJ“, br 8/65), u saglasnosti sa državnim sekretarom za narodnu odbranu, Savezni sekretar za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1966",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1966-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1966",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cd12ec96-dea3-4551-a2f6-c6e24192e751",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cd12ec96-dea3-4551-a2f6-c6e24192e751?lawActId=416384",
+    "pis_guid": "cd12ec96-dea3-4551-a2f6-c6e24192e751",
+    "pis_id": 416384,
+    "verzija_guid": "F6831B6C-2A44-4F30-922A-7F96B48C8554",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1966/37/1",
+    "glasnici_u_pis": [
+      "37/1966"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a5b344df2e996af741d360218cbcf0b7fa4a35e8bfff77373de7e95188179e6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

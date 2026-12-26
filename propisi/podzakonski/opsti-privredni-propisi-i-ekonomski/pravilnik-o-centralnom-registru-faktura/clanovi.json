@@ -1,0 +1,383 @@
+{
+ "akt": "pravilnik-o-centralnom-registru-faktura",
+ "verzija": "45/2026",
+ "uvod": [
+  "Na osnovu člana 4a stav 3. Zakona o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama („Službeni glasnik RS”, br. 119/12, 68/15, 113/17, 91/19, 44/21, 44/21 – dr. zakon, 129/21 – dr. zakon, 130/21, 138/22 i 109/25),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o centralnom registru faktura",
+  "\"Službeni glasnik RS\", broj 45 od 15. maja 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "45/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuju način i postupak evidentiranja elektronskih faktura izdatih od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora u kojima su subjekti javnog sektora dužnici, u centralnom registru faktura, način i postupak izmirenja obaveza u centralnom registru faktura, kao i način vođenja i sadržaj centralnog registra faktura.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar faktura uspostavlja i vodi Ministarstvo finansija – Uprava za trezor (u daljem tekstu: Uprava za trezor), preko posebnog informacionog sistema u kojem se evidentiraju podaci o elektronskim fakturama izdatim od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora, u kojima su subjekti javnog sektora dužnici i koji poveriocima i dužnicima omogućava pristup, unos i pregled unetih podataka preko odgovarajuće veb aplikacije (u daljem tekstu: veb aplikacija Uprave za trezor).",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U centralnom registru faktura evidentiraju se podaci o elektronskim fakturama izdatim od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora, u kojima su subjekti javnog sektora dužnici, na osnovu podataka o tim transakcijama koje poverioci unose u sistem elektronskih faktura, u skladu sa propisima kojima se uređuje elektronsko fakturisanje.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-3/st-1"
+    },
+    {
+     "tekst": "Na osnovu podataka iz sistema elektronskih faktura, centralni registar faktura automatski evidentira određene podatke koje sadrži elektronska faktura izdata od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora, u kojima su subjekti javnog sektora dužnici i dodeljuje evidenciji te elektronske fakture jedinstveni identifikacioni broj.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-3/st-2"
+    },
+    {
+     "tekst": "Izmena evidentiranih podataka u centralnom registru faktura vrši se u skladu sa internim tehničkim uputstvom za rad u centralnom registru faktura koje je dostupno u veb aplikaciji Uprave za trezor (u daljem tekstu: tehničko uputstvo Uprave za trezor).",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar faktura sadrži podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1",
+       "tekst": "1) elektronskim fakturama, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-1",
+         "tekst": "(1) jedinstveni identifikacioni broj evidencije o elektronskoj fakturi,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-2",
+         "tekst": "(2) naziv i jedinstveni broj korisnika javnih sredstava (JBKJS) dužnika,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-3",
+         "tekst": "(3) broj elektronske fakture,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-4",
+         "tekst": "(4) datum izdavanja elektronske fakture,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-5",
+         "tekst": "(5) ukupan iznos elektronske fakture,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-6",
+         "tekst": "(6) reklamacije dužnika na registrovane elektronske fakture,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-7",
+         "tekst": "(7) podatke o izmirenju elektronske fakture,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-8",
+         "tekst": "(8) podatke o izmeni iznosa elektronske fakture,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-1/pt-9",
+         "tekst": "(9) podatke o asignaciji elektronske fakture;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2",
+       "tekst": "2) poveriocima i dužnicima, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-1",
+         "tekst": "(1) jedinstveni broj korisnika javnih sredstava dužnika, kao i poverioca, ukoliko je poverilac korisnik javnih sredstava,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-2",
+         "tekst": "(2) naziv,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-3",
+         "tekst": "(3) matični broj,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-4",
+         "tekst": "(4) poreski identifikacioni broj,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-5",
+         "tekst": "(5) adresa sedišta,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-6",
+         "tekst": "(6) adresa elektronske pošte,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-2/pt-7",
+         "tekst": "(7) broj telefona;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-3",
+       "tekst": "3) fizičkim licima – koje poverilac, odnosno dužnik ovlašćuje za rad u centralnom registru faktura, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-3/pt-1",
+         "tekst": "(1) ime i prezime,"
+        },
+        {
+         "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1/t-3/pt-2",
+         "tekst": "(2) adresa elektronske pošte."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pristup centralnom registru faktura korisnici ostvaruju unošenjem identifikacionih podataka u veb aplikaciju Uprave za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pristup centralnom registru faktura ima administrator, kao i druga lica sa otvorenim korisničkim nalogom za rad u tom sistemu (u daljem tekstu: lokalni korisnik).",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-1"
+    },
+    {
+     "tekst": "Administrator ima ovlašćenja za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-1",
+       "tekst": "1) kreiranje korisničkih naloga za lokalne korisnike;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-2",
+       "tekst": "2) otkazivanje korisničkih naloga;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-3",
+       "tekst": "3) pregled detalja korisničkih naloga;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-4",
+       "tekst": "4) otkazivanje evidencije elektronske fakture (samo za poverioce);"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-5",
+       "tekst": "5) pregled evidentiranih elektronskih faktura;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-6",
+       "tekst": "6) eksport evidencije elektronskih faktura;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2/t-7",
+       "tekst": "7) asignaciju elektronskih faktura;"
+      }
+     ],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-2"
+    },
+    {
+     "tekst": "Lokalni korisnik ima ovlašćenja za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3/t-1",
+       "tekst": "1) izmenu iznosa u evidenciji elektronske fakture (samo za poverioce);"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3/t-2",
+       "tekst": "2) otkazivanje evidencije elektronske fakture (samo za poverioce);"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3/t-3",
+       "tekst": "3) pregled evidentiranih elektronskih faktura;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3/t-4",
+       "tekst": "4) eksport elektronskih faktura;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3/t-5",
+       "tekst": "5) reklamaciju elektronskih faktura (samo za dužnike);"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3/t-6",
+       "tekst": "6) asignaciju elektronskih faktura."
+      }
+     ],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poverioci, odnosno dužnici mogu da zahtevaju ukidanje pristupa centralnom registru faktura, u skladu sa tehničkim uputstvom Uprave za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom plaćanja ugovorenih transakcija koje se odnose na isporuku dobara, odnosno pružanje usluga uz naknadu, u koje se ubrajaju i građevinski i investicioni radovi, kao i komunalne usluge, subjekti javnog sektora u okviru platnog naloga, pored ostalog, obavezno unose sledeće elemente:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-8/st-1/t-1",
+       "tekst": "1) odgovarajuću šifru plaćanja (u opsegu 220–226), u skladu sa propisom koji uređuje oblik, sadržinu i način korišćenja obrazaca platnih naloga za izvršenje platnih transakcija u dinarima;"
+      },
+      {
+       "id": "pravilnik-o-centralnom-registru-faktura/cl-8/st-1/t-2",
+       "tekst": "2) poziv na broj odobrenja koji je broj elektronske fakture iz centralnog registra faktura."
+      }
+     ],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Subjekti javnog sektora koji plaćanja vrše preko računa koji se vode kod banaka, podatke o izmirenjima novčanih obaveza unose u centralni registar faktura, u roku od tri radna dana od dana izmirenja novčane obaveze.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko subjekt javnog sektora nakon prihvatanja elektronske fakture u sistemu elektronskih faktura utvrdi da elektronska faktura nije ispravno evidentirana u centralnom registru faktura, unosi podatke za odgovarajuću kategoriju reklamacije, a u skladu sa tehničkim uputstvom Uprave za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-10/st-1"
+    },
+    {
+     "tekst": "Na osnovu reklamacija iz stava 1. ovog člana, u centralnom registru faktura se obezbeđuje posebna evidencija i podaci o reklamiranim elektronskim fakturama, u cilju vršenja nadzora u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu 1. jula 2026. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-centralnom-registru-faktura/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-centralnom-registru-faktura/cl-11"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "11",
+   "tekst": [
+    "Broj 000818263 2026 10523 011 000 000 001",
+    "U Beogradu, 14. maja 2026. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

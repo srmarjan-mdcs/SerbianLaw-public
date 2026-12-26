@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-organizaciji-radu-i-postupanju-sa-pritvorenicima-u-posebnoj-pritvorskoj-jedini",
+  "naziv": "Pravilnik o organizaciji, radu i postupanju sa pritvorenicima u Posebnoj pritvorskoj jedinici",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-organizaciji-i-nadleznosti-drzavnih-organa-u-postupku-za-ratne-zlocine",
+      "clanovi": [
+        "15",
+        "12"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-09-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/260766b9-f7e5-4b04-96c9-0020855310a4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/260766b9-f7e5-4b04-96c9-0020855310a4?lawActId=418720",
+    "pis_guid": "260766b9-f7e5-4b04-96c9-0020855310a4",
+    "pis_id": 418720,
+    "verzija_guid": "5FE71080-DF13-452D-9035-5A1410F4C0F2",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/81/1",
+    "glasnici_u_pis": [
+      "81/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95af916c6b5398ec799b1c7157b18fe2c09e0204fe0ba7061fadf2fd3ff0a0ed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "pravilnik-o-strucnoj-spremi-ispitima-i-dozvolama-za-rad-strucnog-osoblja-koje-vrsi-poslove",
+  "naziv": "Pravilnik o stručnoj spremi, ispitima i dozvolama za rad stručnog osoblja koje vrši poslove od značaja za bezbednost vazdušne plovidbe",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 331. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 23/78 i 20/79), predsednik Saveznog komiteta za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "63/1981",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "77/1982",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2ff838d3-4580-40ad-93b0-5fb9203c0e7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2ff838d3-4580-40ad-93b0-5fb9203c0e7d?lawActId=413731",
+    "pis_guid": "2ff838d3-4580-40ad-93b0-5fb9203c0e7d",
+    "pis_id": 413731,
+    "verzija_guid": "7A15FE82-1891-4AF3-B8B4-A7A689695C14",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1980/64/1",
+    "glasnici_u_pis": [
+      "64/1980",
+      "63/1981",
+      "77/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "10be0abab9d53a08af9f251eaf5279ad54e1e62335535d2f97ea53efaab597ed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[64/1980].datum_objave",
+      "sluzbeni_glasnik[63/1981].datum_objave",
+      "sluzbeni_glasnik[77/1982].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

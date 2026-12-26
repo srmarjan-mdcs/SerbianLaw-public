@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-podrucjima-i-objektima-koje-obuhvataju-granicni-prelazi-za-medjunarodni-saobra",
+  "naziv": "Pravilnik o područjima i objektima koje obuhvataju granični prelazi za međunarodni saobraćaj i granični prelazi za pogranični saobraćaj",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 10. stav 3. Zakona o prelaženju državne granice i kretanju u graničnom pojasu („Službeni list SFRJ“, br. 34/79), u sporazumu sa predsednikom Saveznog komiteta za saobraćaj i veze, savezni sekretar za unutrašnje poslove propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-02-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c560b904-9bf0-4513-a702-0f32b04a3d33",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c560b904-9bf0-4513-a702-0f32b04a3d33?lawActId=425106",
+    "pis_guid": "c560b904-9bf0-4513-a702-0f32b04a3d33",
+    "pis_id": 425106,
+    "verzija_guid": "BC6BD810-4F9B-457F-BB2A-0F4103B7292B",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1980/8/1",
+    "glasnici_u_pis": [
+      "8/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b99a963e81c3f2e914ab25c62a4aea7067eef936113e866e98d7396f0b0647e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

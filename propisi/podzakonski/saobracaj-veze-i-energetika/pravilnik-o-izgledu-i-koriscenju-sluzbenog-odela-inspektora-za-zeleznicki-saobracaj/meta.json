@@ -1,0 +1,70 @@
+{
+  "id": "pravilnik-o-izgledu-i-koriscenju-sluzbenog-odela-inspektora-za-zeleznicki-saobracaj",
+  "naziv": "Pravilnik o izgledu i korišćenju službenog odela inspektora za železnički saobraćaj",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "118"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "134"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/497490b2-c984-43ab-8385-817a7cc1ad05",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/497490b2-c984-43ab-8385-817a7cc1ad05?lawActId=428358",
+    "pis_guid": "497490b2-c984-43ab-8385-817a7cc1ad05",
+    "pis_id": 428358,
+    "verzija_guid": "BB53C849-4D82-4D09-9C81-94B24F4F6B7F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/33/5",
+    "glasnici_u_pis": [
+      "33/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16e0edc22e61895c2b7baaaf8b7f17d99a50e3988dd72b1238892e75246a3206",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

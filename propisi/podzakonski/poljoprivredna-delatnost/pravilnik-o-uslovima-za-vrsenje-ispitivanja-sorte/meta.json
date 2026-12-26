@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-za-vrsenje-ispitivanja-sorte",
+  "naziv": "Pravilnik o uslovima za vršenje ispitivanja sorte",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prava-oplemenjivaca-biljnih-sorti",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/23c7083b-340e-4ea5-b7a0-1f006b194c2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/23c7083b-340e-4ea5-b7a0-1f006b194c2b?lawActId=425688",
+    "pis_guid": "23c7083b-340e-4ea5-b7a0-1f006b194c2b",
+    "pis_id": 425688,
+    "verzija_guid": "B2102454-8273-4C4F-A3E0-07F0D6CFF118",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/101/1",
+    "glasnici_u_pis": [
+      "101/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8246e86cefd70b160ed1bf94c71ee39b956027428007f07371b66e1c50537f5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

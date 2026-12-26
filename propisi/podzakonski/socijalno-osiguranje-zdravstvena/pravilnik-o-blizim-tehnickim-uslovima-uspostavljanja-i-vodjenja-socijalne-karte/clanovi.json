@@ -1,0 +1,731 @@
+{
+ "akt": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte",
+ "verzija": "67/2021",
+ "uvod": [
+  "Na osnovu člana 12. stav 5. Zakona o socijalnoj karti (,,Službeni glasnik RS”, broj 14/21),",
+  "Ministar za rad, zapošljavanje, boračka i socijalna pitanja donosi",
+  "PRAVILNIK",
+  "o bližim tehničkim uslovima uspostavljanja i vođenja Socijalne karte",
+  "„Službeni glasnik RS“, broj 67 od 2. jula 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "67/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuju tehnički uslovi uspostavljanja i vođenja jedinstvenog registra Socijalna karta (u daljem tekstu: Socijalna karta), odnosno preuzimanje podataka iz evidencija u oblasti socijalne, dečije i boračko-invalidske zaštite, verifikacija i ažuriranje podataka, korišćenje podataka, čuvanje, pristup i zaštita podataka sadržanih u Socijalnog karti, kao i druga tehnička pitanja od značaja za uspostavljanje i vođenje Socijalne karte.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Uspostavljanje centralizovane evidencije o socijalno-ekonomskom statusu pojedinca i sa njim povezanih lica",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Uspostavljanje Socijalne karte",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Socijalna karta, kao jedinstvena i centralizovana evidencija u elektronskom obliku koja sadrži podatke o socijalno-ekonomskom statusu pojedinca i sa njim povezanih lica i podatke o vrsti prava i usluga iz socijalne, dečije i boračko-invalidske zaštite koje lice koristi ili je koristilo, uspostavlja se preuzimanjem podataka iz postojećih službenih evidencija u elektronskom obliku, odnosno registara koje vodi ministarstvo nadležno za socijalna pitanja i boračko-invalidsku zaštitu (u daljem tekstu: Ministarstvo).",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-2/st-1"
+    },
+    {
+     "tekst": "Pri uspostavljanju Socijalne karte, radi obezbeđivanja tačnih i ažurnih podataka u registru, preuzimaju se i podaci iz evidencija, odnosno registara u kojima se izvorno vode propisanih članom 15. Zakona o socijalnoj karti (u daljem tekstu: Izvorne evidencije), u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-2/st-2"
+    },
+    {
+     "tekst": "Organi nadležni za vođenje Izvornih evidencija iz stava 2. ovog člana prenose podatke elektronskim putem u Socijalnu kartu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Faze inicijalnog prenosa podataka u Socijalnu kartu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Uspostavljanje Socijalne karte",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U prvoj fazi u Socijalnu kartu prenose se opšti podaci o pojedincu utvrđeni članom 7. Zakona o socijalnoj karti (u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-3/st-1"
+    },
+    {
+     "tekst": "Prenos podataka iz stava 1. ovog člana vrši se po jedinstvenom matičnom broju građana za kategorije državljana Republike Srbije, odnosno evidencijskom broju stranca za kategorije stranaca.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-3/st-2"
+    },
+    {
+     "tekst": "U drugoj fazi prenose se posebni podaci o pojedincu, utvrđeni članom 8. Zakona i zajednički i pojedinačni podaci povezanih lica sa pojedincem, utvrđeni članom 9. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-3/st-3"
+    },
+    {
+     "tekst": "Podaci o licima čiji je identitet nepoznat preneće se nakon usaglašavanja podataka sa Izvornim evidencijama, odnosno pokušaja utvrđivanja jedinstvenog matičnog broja građana lica čiji je identitet trenutno nepoznat, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-3/st-4"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Tim za uspostavljanje Socijalne karte",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Uspostavljanje Socijalne karte",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prenosom podataka iz člana 3. ovog pravilnika upravlja Tim za uspostavljanje Socijalne karte (u daljem tekstu: Tim), koji čine predstavnici Ministarstva, službe Vlade nadležne za projektovanje, usklađivanje, razvoj i funkcionisanje sistema elektronske uprave (u daljem tekstu: Služba Vlade), ovlašćena lica organa nadležnih za vođenje Izvornih evidencija utvrđenih članom 15. Zakona, kao i lica ovlašćena za vođenje evidencija socijalne, dečije i boračko-invalidske zaštite.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-4/st-1"
+    },
+    {
+     "tekst": "Ovlašćena lica iz stava 1. ovog člana su administratori organa, nadležni za pojedinu evidenciju, odnosno registar, imenovani u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-4/st-2"
+    },
+    {
+     "tekst": "Ministar nadležan za socijalna pitanja i boračko-invalidsku zaštitu (u daljem tekstu: Ministar) rešenjem imenuje predsednika i članove Tima.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-4/st-3"
+    },
+    {
+     "tekst": "Predsednik Tima iz stava 1. ovog člana koordinira i usmerava vršenje ovlašćenja u skladu sa ovim pravilnikom i najmanje jednom u 15 dana u fazi inicijalnog prenosa podataka u Socijalnu kartu dostavlja Ministarstvu izveštaj o sprovedenim aktivnostima.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Ovlašćenja Tima",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Uspostavljanje Socijalne karte",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tim iz člana 4. ovog pravilnika ovlašćen je za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5/st-1/t-1",
+       "tekst": "1) organizovanje, planiranje i sprovođenje aktivnosti u postupku inicijalnog prenosa podataka u Socijalnu kartu;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5/st-1/t-2",
+       "tekst": "2) koordinaciju dizajna, implementaciju i testiranje kompletnog postupka inicijalnog prenosa podataka;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5/st-1/t-3",
+       "tekst": "3) identifikovanje grešaka;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5/st-1/t-4",
+       "tekst": "4) verifikaciju podataka, pre okončanja inicijalnog prenosa podataka u Socijalnu kartu."
+      }
+     ],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5/st-1"
+    },
+    {
+     "tekst": "U slučaju problema koji onemogućavaju ili značajno ometaju inicijalni prenos podataka predsednik Tima u najkraćem roku, obaveštava Ministarstvo i Službu Vlade o prirodi problema.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Usaglašavanje podataka i provera tačnosti",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Uspostavljanje Socijalne karte",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po preuzimanju podataka iz postojećih službenih evidencija u oblasti socijalne, dečije i boračko-invalidske zaštite, a pre unosa u Socijalnu kartu, vrši se usaglašavanje srodnih podataka iz ovih evidencija, kao i provera njihove tačnosti i potpunosti upoređivanjem sa podacima iz Izvornih evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-1"
+    },
+    {
+     "tekst": "Podaci se upoređuju po jedinstvenoj identifikacionoj oznaci lica, odnosno jedinstvenom matičnom broju građanina ili evidencijskom broju stranca, kao i: ličnom imenu, datumu rođenja, mestu rođenja i imenu jednog roditelja.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-2"
+    },
+    {
+     "tekst": "Ako podatak nije potpun ili nije tačan, Tim u Socijalnu kartu preuzima podatak iz odgovarajuće Izvorne evidencije i o tome sačinjava izveštaj.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-3"
+    },
+    {
+     "tekst": "Nakon izvršenog upisa podatka iz stava 3. ovog člana, u Socijalnoj karti kreira se obaveštenje koje se šalje svim službenim evidencijama u oblasti socijalne, dečije i boračko-invalidske zaštite koje vode taj podatak, radi ispravke.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-4"
+    },
+    {
+     "tekst": "Ministarstvo, odnosno organi nadležni za sprovođenje socijalne, dečije i boračko-invalidske zaštite, bez odlaganja, vrše ispravke na osnovu poslatog obaveštenja u evidenciji iz svoje nadležnosti i potvrđuju, odnosno verifikuju ispravku podataka, o čemu obaveštavaju Tim.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-5"
+    },
+    {
+     "tekst": "Organ nadležan za sprovođenje socijalne, dečije i boračko-invalidske zaštite, ako sumnja u tačnost podatka koji mu je poslat na ispravku, ne prihvata ispravku i o tome obaveštava Izvornu evidenciju, u skladu sa zakonom kojim se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-6"
+    },
+    {
+     "tekst": "Organ nadležan za vođenje Izvorne evidencije podatak iz stava 6. ovog člana stavlja u status „Podatak je u statusu provere” i u roku od tri dana utvrđuje njegovu tačnost, po potrebi vrši ispravku podatka u Izvornoj evidenciji, poništava prethodni status i o preduzetim radnjama obaveštava Tim.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-7"
+    },
+    {
+     "tekst": "Ako organ nadležan za vođenje Izvorne evidencije po preduzetim radnjama iz stava 7. ovog člana utvrdi da je podatak u izvornoj evidenciji bio tačan, Ministarstvo, odnosno organi nadležni za sprovođenje socijalne, dečije i boračko-invalidske zaštite, bez odlaganja, vrše ispravke na osnovu poslatog obaveštenja u evidenciji iz svoje nadležnosti i potvrđuju ispravku podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6/st-8"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Izveštaj o završenom postupku inicijalnog prenosa podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Uspostavljanje Socijalne karte",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tim pisanim putem potvrđuje da je završen prenos podataka neophodnih za uspostavljanje Socijalne karte i sačinjava konačan izveštaj o završenom postupku prenosa podataka, koji se dostavlja Ministarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-7/st-1"
+    },
+    {
+     "tekst": "Ministar, nakon uspostavljanja, imenuje administratora organa za registar Socijalna karta, u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Način prenosa podataka iz Izvornih evidencija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organi nadležni za vođenje Izvornih evidencija, dužni su da podatke propisane članom 15. Zakona koji se vode u Socijalnoj karti učine dostupnim preko Servisne magistrale organa radi prenosa u Socijalnu kartu u izvornom obliku, kreirajući odgovarajuće veb servise.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-8/st-1"
+    },
+    {
+     "tekst": "Služba Vlade pruža tehničku podršku obezbeđujući okruženje za prenos podataka u Socijalnu kartu, u skladu sa propisima kojim se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-8/st-2"
+    },
+    {
+     "tekst": "Organi iz stava 1. ovog člana dužni su da imenuju lice zaduženo za vršenje kontrole i pružanje podrške u obezbeđivanju nesmetanog rada sistema za razmenu poruka i komunikaciju sa Socijalnom kartom u tehničkom smislu – administratora organa.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-8/st-3"
+    },
+    {
+     "tekst": "Podatke o administratoru organa, i to: jedinstveni matični broj građana, ime i prezime i adresu elektronske pošte, organi iz stava 1. ovog člana dostavljaju Službi Vlade u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Ažuriranje podataka u Socijalnoj karti",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organi iz člana 8. ovog pravilnika, u roku od 24 sata, preko elektronskih servisa prenose u Socijalnu kartu svaku promenu u Izvornoj evidenciji.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-9/st-1"
+    },
+    {
+     "tekst": "Socijalna karta registruje svaku promenu iz stava 1. ovog člana kreirajući obaveštenje koje verifikuje ovlašćeno lice nadležno za vođenje službene evidencije u oblasti socijalne, dečije i boračko-invalidske zaštite, potvrđujući upis ažuriranog podatka u pojedinačnu evidenciju.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-9/st-2"
+    },
+    {
+     "tekst": "Ako usled ažuriranja podataka dolazi do promene statusa pojedinca koje utiče na pravo iz oblasti socijalne zaštite koje ono trenutno ostvaruje, ovlašćeno lice iz stava 2. ovog člana o tome obaveštava nosioca prava donoseći rešenje, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Način prenosa podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prenos podataka o socijalno-ekonomskom statusu pojedinca i sa njim povezanih lica u Socijalnu kartu vrši se elektronskim putem korišćenjem standardnog veb servisa (Web Service), odnosno FTP servisa (File Transfer Protocol), preko Jedinstvene informaciono-komunikacione mreže elektronske uprave.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-10/st-1"
+    },
+    {
+     "tekst": "Socijalna karta, dnevno, odnosno po potrebi, preuzima od organa nadležnih za sprovođenje socijalne, dečije i boračko-invalidske zaštite raspoložive podatke, u skladu sa Zakonom, pozivom elektronskih servisa, odnosno preuzimanjem odgovarajućeg fajla sa servera organa, u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Elektronski servisi za prenos podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za prenos podataka koriste se elektronski servisi definisani u Tehničkoj dokumentaciji, usaglašenoj između Ministarstva, organa nadležnih za vođenje Izvornih evidencija i Službe Vlade.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-11/st-1"
+    },
+    {
+     "tekst": "Pre početka elektronske razmene podataka, organi iz stava 1. ovog člana razmenjuju sredstva za autentifikaciju kojima se omogućava pristup podacima, kao i druge parametre neophodne za uspostavljanje veze u skladu sa propisima kojima se uređuje informaciona bezbednost i elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prekid rada elektronskih servisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju planiranog prekida rada elektronskih servisa zbog održavanja i unapređenja servisa, odnosno neplaniranog prekida rada elektronskih servisa zbog više sile, kvarova koji ometaju nesmetano funkcionisanje elektronskih servisa i slično, organi nadležni za vođenje Izvornih evidencija, u najkraćem roku, obaveštavaju Službu Vlade o prirodi problema i planiranom terminu ponovnog uspostavljanja elektronskih servisa.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-12/st-1"
+    },
+    {
+     "tekst": "U slučaju planiranog prekida rada Socijalne karte iz razloga navedenih u stavu 1. ovog člana, Služba Vlade obaveštava Ministarstvo, nakon čega Ministarstvo obaveštava druge organe.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Promene strukture podataka i elektronskih servisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju promene u strukturi podataka ili načinu rada elektronskih servisa, organi nadležni za vođenje Izvornih evidencija blagovremeno o tome izveštavaju Ministarstvo i Službu Vlade, u skladu sa propisima kojima se uređuje elektronska uprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Upis novog pojedinca u Socijalnu kartu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćeno lice organa nadležnog za sprovođenje socijalne, dečije i boračko-invalidske zaštite, na zahtev pojedinca, pribavlja podatke o pojedincu i sa njim povezanim licima, u zavisnosti od vrste prava, nakon prijave u Socijalnoj karti.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-14/st-1"
+    },
+    {
+     "tekst": "Pribavljanje opštih podataka o korisniku iz stava 1. ovog člana vrši se na osnovu jedinstvenog matičnog broja građana, odnosno evidencijskog broja stranca, pozivanjem elektronskih servisa iz Izvornih evidencija i upisivanjem u Socijalnu kartu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-14/st-2"
+    },
+    {
+     "tekst": "Pribavljanje posebnih podataka o korisniku iz stava 1. ovog člana, odnosno ostvarenim drugim pravima iz oblasti socijalne, dečije i boračko-invalidske zaštite, vrši se na osnovu jedinstvenog matičnog broja građana, odnosno evidencijskog broja stranca, preuzimanjem podataka u elektronskom obliku iz evidencija u oblasti socijalne, dečije i boračko-invalidske zaštite i upisivanjem u Socijalnu kartu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-14/st-3"
+    },
+    {
+     "tekst": "Podatke iz st. 2. i 3. ovog člana o pojedincu upisanog u Socijalnu kartu ovlašćeno lice koristi za rešavanje zahteva iz stava 1. ovog člana u softverskom rešenju namenjenom za vođenje postupka.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Preuzimanje podataka iz Socijalne karte",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ nadležan za vođenje postupka za koji je potrebno utvrđivanje socijalno-ekonomskog statusa pojedinca, odnosno činjenica koje se vode u Socijalnoj karti, preuzima podatke iz Socijalne karte u skladu sa propisom kojim se uređuje način na koji organi vrše uvid, pribavljaju, obrađuju i ustupaju, odnosno dostavljaju podatke o činjenicama o kojima se vodi službena evidencija iz registara u elektronskom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-15/st-1"
+    },
+    {
+     "tekst": "Organ iz stava 1. ovog člana rešenjem imenuje administratora organa koji podnosi elektronski zahtev za uvid, pribavljanje, obrađivanje i ustupanje, odnosno dostavljanje podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-15/st-2"
+    },
+    {
+     "tekst": "Zahtev iz stava 2. ovog člana obavezno sadrži: naziv upravne stvari, pravni osnov za uvid i pribavljanje podataka, naziv organa nadležnog za vođenje registra, naziv organa koji vodi postupak, odnosno vrstu organa kojima je povereno vođenje postupka za koji su potrebni podaci, način korišćenja podataka, kao i zahtevani veb servis iz Kataloga veb servisa.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-15/st-3"
+    },
+    {
+     "tekst": "Preuzimanje podataka iz Socijalne karte u softversko rešenje vrši se korišćenjem elektronskih servisa dostupnih na Servisnoj magistrali organa ili na drugi bezbedan način preko Jedinstvene informaciono-komunikacione mreže elektronske uprave.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-15/st-4"
+    },
+    {
+     "tekst": "Ako organ iz stava 1. ovog člana nema tehničkih uslova za preuzimanje podataka iz Socijalne karte na način iz stava 4. ovog člana, preuzimanje podataka vrši se preko Sistema za razmenu podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-15/st-5"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Način uvida lica u podatke iz Socijalne karte i podnošenja zahteva za ispravku",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lice čiji se podaci vode u Socijalnoj karti vrši uvid u podatke elektronskim putem preko Portala eUprava.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-16/st-1"
+    },
+    {
+     "tekst": "Zahtev za ispravku uočenih netačnih podataka u Socijalnoj karti lice podnosi elektronskim putem nakon izvršenog uvida, obeležavanjem podataka koji nisu tačni ili potpuni, nakon čega se formira elektronski dokument koji sadrži: lično ime, jedinstveni matični broj građana/evidencijski broj stranca, prebivalište, odnosno boravište, svrhu podneska i podatak koji se smatra netačnim.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-16/st-2"
+    },
+    {
+     "tekst": "Uvid u podatke i zahtev za ispravku uočenih netačnih podataka u Socijalnoj karti lice može podneti i u papirnom obliku, u skladu sa propisom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-16/st-3"
+    },
+    {
+     "tekst": "O preduzetim merama za otklanjanje uočenih nepravilnosti lice dobija obaveštenje na Portalu eUprava, odnosno u pisanom obliku ukoliko je zahtev podnet u papirnom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-16/st-4"
+    },
+    {
+     "tekst": "Nakon sprovedenog postupka u kojem je utvrđena nepravilnost organ nadležan za sprovođenje socijalne, dečije i boračko-invalidske zaštite dužan je da u najkraćem roku izvrši ispravku podataka i učini ih dostupnim radi prenosa u Socijalnu kartu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Zaštita podataka koji se vode Socijalnoj karti",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaštita podataka koji se vode u Socijalnoj karti obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-17/st-1/t-1",
+       "tekst": "1) očuvanje poverljivosti podataka, čime se onemogućava neautorizovan uvid i korišćenje podataka iz Socijalne karte;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-17/st-1/t-2",
+       "tekst": "2) zaštitu integriteta podataka, čime se onemogućava izmena podataka i garantuje autentičnost podataka;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-17/st-1/t-3",
+       "tekst": "3) očuvanje raspoloživosti podataka, čime se omogućava rekonstrukcija podataka u slučaju njihovog namernog ili nenamernog oštećenja."
+      }
+     ],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-17/st-1"
+    },
+    {
+     "tekst": "Zaštita iz stava 1. ovog člana obezbeđuje se kroz zaštitu pristupa računarskoj opremi i mreži, koja se realizuje na mrežnom nivou kroz specijalizovane hardverske komponente i uz upotrebu protokola zaštite, kao i kroz zaštitu pristupa podacima u skladu sa propisima kojima se uređuje elektronska uprava i informaciona bezbednost.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Čuvanje, zaštita i sigurnost podataka koji se vode Socijalnoj karti",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Služba Vlade odgovorna je za čuvanje, zaštitu i sigurnost podataka u okviru Socijalne karte, što podrazumeva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-1",
+       "tekst": "1) zaštitu od neovlašćenog pristupa resursima koji su predmet zaštite, njihovo neovlašćeno korišćenje ili manipulacije bazom podataka Socijalne karte od strane internih i eksternih korisnika;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-2",
+       "tekst": "2) zaštitu integriteta podataka, njihovu raspoloživost i neovlašćeni uvid u podatke;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-3",
+       "tekst": "3) zaštitu podataka od virusa i ostalih oblika malicioznih kodova;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-4",
+       "tekst": "4) osiguranje prenosa podataka iz Socijalne karte organima nadležnim za vođenje službenih evidencija koji koriste podatke iz Socijalne karte;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-5",
+       "tekst": "5) čuvanje podataka i upravljanje sigurnosnim kopijama u okviru Socijalne karte;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-6",
+       "tekst": "6) politiku prenosnih računara u pogledu pristupa podacima Socijalne karte;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-7",
+       "tekst": "7) osiguranje kontinuiteta aktivnosti u slučaju požara, poplave, zemljotresa ili druge nepogode koja se smatra rezultatom više sile i koja dovodi do neuobičajenog prekida u radu Socijalne karte;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-8",
+       "tekst": "8) povraćaj sačuvanih podataka u slučaju gubitka, oštećenja ili uništenja računarske opreme;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-9",
+       "tekst": "9) testiranje Socijalne karte radi otkrivanja sigurnosnih problema na redovnoj osnovi i nakon instaliranja novih verzija baze podataka;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-10",
+       "tekst": "10) instaliranje softverske nadogradnje radi uklanjanja sigurnosnih problema koji se ustanove u Socijalnoj karti u okviru registra ili na povezanom softveru;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-11",
+       "tekst": "11) praćenje sigurnosnih incidenata u registru radi preduzimanja korektivnih mera;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-12",
+       "tekst": "12) fizički pristup i zaštitu registra i računarske opreme;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1/t-13",
+       "tekst": "13) održavanje računarske opreme."
+      }
+     ],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Mere zaštite pristupa Socijalnoj karti",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mere zaštite pristupa Socijalnoj karti su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-1/t-1",
+       "tekst": "1) autentikacija, odnosno proces utvrđivanja identiteta lica koje želi da pristupi Socijalnoj karti;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-1/t-2",
+       "tekst": "2) autorizacija, odnosno određivanje prava pristupa i dozvoljenih operacija za autentikovano lice;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-1/t-3",
+       "tekst": "3) zaštita podataka, odnosno šifrovanje podataka u cilju sprečavanja neovlašćenog uvida;"
+      },
+      {
+       "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-1/t-4",
+       "tekst": "4) neporicanje odgovornosti, odnosno obezbeđivanje dokaza da je neko izvršio određenu radnju, odnosno transakciju."
+      }
+     ],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-1"
+    },
+    {
+     "tekst": "Realizacija sistema zaštite Socijalne karte podrazumeva obaveznu primenu kvalifikovanih elektronskih sertifikata za pristup preko Portala eUprava i drugih softverskih rešenja, autentifikaciju transakcija, kao i za autentifikaciju pristupa veb servisima.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-2"
+    },
+    {
+     "tekst": "Autentikacija pristupa servisima od strane organa, sa kojima Socijalna karta vrši razmenu podataka podrazumeva i obaveznu primenu serverskih sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-3"
+    },
+    {
+     "tekst": "Lica čiji se podaci vode u Socijalnoj karti, koji imaju pravo uvida u lične podatke, mogu pristupiti Socijalnoj karti putem Portala eUprava na osnovu autentikacije šeme srednjeg nivoa pouzdanosti.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19/st-4"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Pristup Socijalnoj karti",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo upravlja korisničkim nalozima i pravima pristupa korisnika Socijalne karte.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-20/st-1"
+    },
+    {
+     "tekst": "Korisnici Socijalne karte pristupaju podacima šemom elektronske identifikacije visokog nivoa pouzdanosti.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-20/st-2"
+    },
+    {
+     "tekst": "Svaki pristup Socijalnoj karti mora biti automatski zabeležen jedinstvenim identifikatorom lica, sa tačnim vremenom pristupa, u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-20/st-3"
+    },
+    {
+     "tekst": "Ministarstvo je dužno da obezbedi pristup podacima u okviru Socijalne karte samo ovlašćenim licima organa.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-20/st-4"
+    },
+    {
+     "tekst": "O saznanjima u vezi sa pokušajima neovlašćenog pristupa Socijalnoj karti, administratori Službe Vlade dužni su da obaveste ovlašćeno lice Ministarstva.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-20/st-5"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Fizička zaštita podataka i čuvanje bezbednosnih kopija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Vođenje i način korišćenja podataka iz Socijalne karte nakon njenog uspostavljanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obezbeđenja neprekidnog funkcionisanja Socijalne karte, Služba Vlade obezbeđuje fizičku zaštitu podataka primarne baze podataka, koja se smešta u Državni centar za upravljanje i čuvanje podataka u Beogradu, formiranjem sekundarne baze podataka i sekundarnog računarskog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-21/st-1"
+    },
+    {
+     "tekst": "Sekundarna baza podataka i sekundarni računarski sistem smeštaju se u Državni centar za upravljanje i čuvanje podataka u Kragujevcu.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-21/st-2"
+    },
+    {
+     "tekst": "Lokacije iz st. 1. i 2. ovog člana moraju biti na adekvatan način zaštićene od požara i poplava, kao i imati 24-satni bezbednosni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-21/st-3"
+    },
+    {
+     "tekst": "Pristup lokacijama na kojima se nalaze baze podataka Socijalne karte i čuvaju bezbednosne kopije imaju samo ovlašćena lica.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-21/st-4"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Priprema podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Prelazna i završna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organi iz člana 8. ovog pravilnika dužni su da obezbede podatke iz evidencija i infrastrukturu, odnosno softversko rešenje za nesmetani rad Socijalne karte u skladu sa Zakonom i učine ih dostupnim Ministarstvu radi prenosa podataka u Socijalnu kartu, najkasnije 150 dana pre početka primene Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Stupanje na snagu pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Prelazna i završna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-blizim-tehnickim-uslovima-uspostavljanja-i-vodjenja-socijalne-karte/cl-23"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "23",
+   "tekst": [
+    "Broj 110-00-336/2021-09",
+    "U Beogradu, 25. juna 2021. godine",
+    "Ministar,",
+    "prof. dr Darija Kisić Tepavčević, s.r."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-nacinu-uslovima-i-postupku-za-privremeno-prikljucenje-na-elektroenergetsku-mrezu",
+  "naziv": "Uredba o načinu, uslovima i postupku za privremeno priključenje na elektroenergetsku mrežu, gasnu mrežu i/ili mrežu daljinskog grejanja, vodovod i kanalizaciju nezakonito izgrađenih objekata",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "39",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o ozakonjenju objekata",
+      "pis_id": 435781,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ede2e07e-59aa-433c-96eb-0305caab74c2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ede2e07e-59aa-433c-96eb-0305caab74c2?lawActId=435910",
+    "pis_guid": "ede2e07e-59aa-433c-96eb-0305caab74c2",
+    "pis_id": 435910,
+    "verzija_guid": "5E0303A5-286D-48A2-8A34-9F043386B285",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2023/70/1",
+    "glasnici_u_pis": [
+      "70/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "278fe6279cc12ffc05de0173549bd2ce6eeeacd0a81d7b77f4365c49fde45d7b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

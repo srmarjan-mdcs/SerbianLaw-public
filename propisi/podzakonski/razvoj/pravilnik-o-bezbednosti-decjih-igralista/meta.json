@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-bezbednosti-decjih-igralista",
+  "naziv": "Pravilnik o bezbednosti dečjih igrališta",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o tehničkim zahtevima za proizvode i ocenjivanju usaglašenosti",
+      "pis_id": 420070,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c7f3f06e-255b-4715-99ab-3e98a50e4084",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c7f3f06e-255b-4715-99ab-3e98a50e4084?lawActId=428555",
+    "pis_guid": "c7f3f06e-255b-4715-99ab-3e98a50e4084",
+    "pis_id": 428555,
+    "verzija_guid": "E3871F56-2AD0-44CA-9AC2-A7CAC7439040",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/41/1",
+    "glasnici_u_pis": [
+      "41/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a54205d9bc9155a0bdc2b9d5b75d2c463470d75345f80d66dab5ac8a635cc89a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

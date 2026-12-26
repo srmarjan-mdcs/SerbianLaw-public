@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-kvalitetu-usitnjenog-mesa-poluproizvoda-od-mesa-i-proizvoda-od-mesa",
+  "naziv": "Pravilnik o kvalitetu usitnjenog mesa, poluproizvoda od mesa i proizvoda od mesa",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-12"
+    },
+    {
+      "broj": "34/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61706384-a426-4f1b-bc0d-fbefbe43049c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61706384-a426-4f1b-bc0d-fbefbe43049c?lawActId=435420",
+    "pis_guid": "61706384-a426-4f1b-bc0d-fbefbe43049c",
+    "pis_id": 435420,
+    "verzija_guid": "C0D1ADCA-9808-4C74-AFE7-537B9DFC5860",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/50/11",
+    "glasnici_u_pis": [
+      "50/2019",
+      "34/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "444d1442f8468416866b5fd60d72d4863ba747f41d2f5cce6e7ccd3df149092a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

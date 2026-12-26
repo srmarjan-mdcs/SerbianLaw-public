@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-izgledu-obrasca-prijave-boravista-i-nacinu-prijavljivanja-boravista-stranca-ad",
+  "naziv": "Pravilnik o izgledu obrasca prijave boravišta i načinu prijavljivanja boravišta stranca, adrese stanovanja, promene adrese stanovanja, prijave i odjave prebivališta stranca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "111"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f46f77c5-e89e-40f5-84d8-8ee8f51de5e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f46f77c5-e89e-40f5-84d8-8ee8f51de5e4?lawActId=426941",
+    "pis_guid": "f46f77c5-e89e-40f5-84d8-8ee8f51de5e4",
+    "pis_id": 426941,
+    "verzija_guid": "DEFED293-B452-44E5-9432-240BC7F2C614",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/84/4",
+    "glasnici_u_pis": [
+      "84/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8eb8acc9b3ffa5ad04cdfd94823a8424e70fcb26d702aa686c798f494aee616",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

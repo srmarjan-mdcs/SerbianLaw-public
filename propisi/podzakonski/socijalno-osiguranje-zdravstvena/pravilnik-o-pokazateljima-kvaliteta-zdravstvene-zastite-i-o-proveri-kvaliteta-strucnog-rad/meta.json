@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-pokazateljima-kvaliteta-zdravstvene-zastite-i-o-proveri-kvaliteta-strucnog-rad",
+  "naziv": "Pravilnik o pokazateljima kvaliteta zdravstvene zaštite i o proveri kvaliteta stručnog rada",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "195"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5c596902-bad3-4654-90db-c4b80786880b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5c596902-bad3-4654-90db-c4b80786880b?lawActId=433193",
+    "pis_guid": "5c596902-bad3-4654-90db-c4b80786880b",
+    "pis_id": 433193,
+    "verzija_guid": "EA8E8277-623A-4D4E-AC92-C86B3B3AB7F0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/123/1",
+    "glasnici_u_pis": [
+      "123/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76c0d3208ea689f7ed624932ad04ba227fa68d5acb71ad4cc620c7566b0d261e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

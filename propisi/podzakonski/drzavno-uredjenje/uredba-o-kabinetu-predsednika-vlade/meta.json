@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-kabinetu-predsednika-vlade",
+  "naziv": "Uredba o Kabinetu predsednika Vlade",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "27",
+        "47"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-08-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8fd88925-5839-4329-9e49-ec37df90be13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8fd88925-5839-4329-9e49-ec37df90be13?lawActId=420320",
+    "pis_guid": "8fd88925-5839-4329-9e49-ec37df90be13",
+    "pis_id": 420320,
+    "verzija_guid": "273D43D2-D0D4-49F2-8F1A-FD4064940B4A",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2005/75/3",
+    "glasnici_u_pis": [
+      "75/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32b42cf7de9bac7051b934386909d3936209aad8b0b12b7a98644e771d195ebc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

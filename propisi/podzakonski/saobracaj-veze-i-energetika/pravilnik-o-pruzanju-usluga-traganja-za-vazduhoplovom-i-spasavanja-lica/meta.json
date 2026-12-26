@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-pruzanju-usluga-traganja-za-vazduhoplovom-i-spasavanja-lica",
+  "naziv": "Pravilnik o pružanju usluga traganja za vazduhoplovom i spasavanja lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "61",
+        "239"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-26"
+    },
+    {
+      "broj": "40/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-04-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86bd3ba2-7c52-4595-abc3-4adddd743ba6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86bd3ba2-7c52-4595-abc3-4adddd743ba6?lawActId=413633",
+    "pis_guid": "86bd3ba2-7c52-4595-abc3-4adddd743ba6",
+    "pis_id": 413633,
+    "verzija_guid": "23E3ADF4-20EF-477D-98D4-E83D96F288E2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2015/96/2",
+    "glasnici_u_pis": [
+      "96/2015",
+      "40/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c12b2f784f0320362fd9e5b0120823eb21d365b6880fb79529bf1cffd621e3bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 20, 21"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

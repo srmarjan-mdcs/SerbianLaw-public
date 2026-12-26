@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-planovima-i-kartama",
+  "naziv": "Pravilnik o planovima i kartama",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog geodetskog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnom-premeru-i-katastru",
+      "clanovi": [
+        "32",
+        "34"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-07-26"
+    },
+    {
+      "broj": "90/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-18"
+    },
+    {
+      "broj": "7/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12d8e62b-df9c-4c19-bea7-6c5fcf99ed17",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12d8e62b-df9c-4c19-bea7-6c5fcf99ed17?lawActId=421291",
+    "pis_guid": "12d8e62b-df9c-4c19-bea7-6c5fcf99ed17",
+    "pis_id": 421291,
+    "verzija_guid": "97082EE1-BFF1-4CC5-87C0-B177FFF69CBE",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2000/27/1",
+    "glasnici_u_pis": [
+      "27/2000",
+      "90/2012",
+      "7/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35637594f6b3bbc9aa2c4667ca8396aa011081802a77d5b71038658b9a710ceb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

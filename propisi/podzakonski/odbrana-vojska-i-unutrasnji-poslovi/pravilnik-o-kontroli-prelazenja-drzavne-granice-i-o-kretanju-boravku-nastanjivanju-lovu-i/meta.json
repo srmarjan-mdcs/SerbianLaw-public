@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-kontroli-prelazenja-drzavne-granice-i-o-kretanju-boravku-nastanjivanju-lovu-i",
+  "naziv": "Pravilnik o kontroli prelaženja državne granice i o kretanju, boravku, nastanjivanju, lovu i ribolovu u graničnom pojasu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 67. st. 1. i 3. Zakona o prelaženju državne granice i kretanju u graničnom pojasu („Službeni list SFRJ“, br. 34/79), u sporazumu sa saveznim sekretarom za narodnu odbranu, i savezni sekretar za unutrašnje poslove propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-03-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a4c7fd8-35c5-4b39-aa4e-0135e0c6a78d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a4c7fd8-35c5-4b39-aa4e-0135e0c6a78d?lawActId=425104",
+    "pis_guid": "0a4c7fd8-35c5-4b39-aa4e-0135e0c6a78d",
+    "pis_id": 425104,
+    "verzija_guid": "6A3049B2-36C9-4840-A02D-A3BFAC95011D",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1980/14/1",
+    "glasnici_u_pis": [
+      "14/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b51879f5188be5e241b2c54e312aaaf57edfd31a658be41d910c15c273f6bcff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

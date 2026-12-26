@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-metodologiji-obracunavanja-obaveza-federacije-za-zdravstvenu-zastitu-po-zakonu",
+  "naziv": "Pravilnik o metodologiji obračunavanja obaveza federacije za zdravstvenu zaštitu po Zakonu o osnovnim pravima vojnih invalida i porodica palih boraca",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu tačke 3. Odluke o kriterijumima i načinu nadoknađivanja sredstava za ostvarivanje i korišćenje zdravstvene zaštite vojnih invalida i drugih korisnika zdravstvene zaštite po Zakonu o osnovnim pravima vojnih invalida i porodica palih boraca („Službeni list SFRJ“, br. 77/82), u sporazumu sa saveznim sekretarom za finansije, Savezni komitet za pitanja boraca i vojnih invalida propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1983",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1983-04-08"
+    },
+    {
+      "broj": "15/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/722d0d9b-08c3-41d9-8d4e-1c5bf0e1b405",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/722d0d9b-08c3-41d9-8d4e-1c5bf0e1b405?lawActId=423550",
+    "pis_guid": "722d0d9b-08c3-41d9-8d4e-1c5bf0e1b405",
+    "pis_id": 423550,
+    "verzija_guid": "5E696175-8068-4AB2-A137-64C49BABC2BB",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1983/17/1",
+    "glasnici_u_pis": [
+      "17/1983",
+      "15/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ebbd44fe676dfe14591f6efabe8a6c9e9680374fcbbde98e8189f3be5df2fec8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

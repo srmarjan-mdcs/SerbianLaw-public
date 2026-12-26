@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-nacinu-utvrdjivanja-usaglasenosti-predmeta-od-dragocenih-metala-na-osnovu-prop",
+  "naziv": "Pravilnik o načinu utvrđivanja usaglašenosti predmeta od dragocenih metala na osnovu propisane dokumentacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-predmetima-od-dragocenih-metala",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "4. Kontrola predmeta od dragocenih metala i akreditacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4c279182-87a7-4ec9-9c2f-4927af686bc6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4c279182-87a7-4ec9-9c2f-4927af686bc6?lawActId=434253",
+    "pis_guid": "4c279182-87a7-4ec9-9c2f-4927af686bc6",
+    "pis_id": 434253,
+    "verzija_guid": "B49BAA50-4325-4D8A-9FC2-879AEC17198C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/82/1",
+    "glasnici_u_pis": [
+      "82/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0b72b7e89fbb1eebad0f6af4a9506c443f6b1faa9f9bdcc3929b9e4f3a3bec7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

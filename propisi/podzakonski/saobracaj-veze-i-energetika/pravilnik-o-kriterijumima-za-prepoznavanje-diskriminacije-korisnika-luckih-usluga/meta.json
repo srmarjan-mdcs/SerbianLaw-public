@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-kriterijumima-za-prepoznavanje-diskriminacije-korisnika-luckih-usluga",
+  "naziv": "Pravilnik o kriterijumima za prepoznavanje diskriminacije korisnika lučkih usluga",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za upravljanje lukama",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "208"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "152/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b780e983-ffaf-4a8e-8aca-3d00ee6b9746",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b780e983-ffaf-4a8e-8aca-3d00ee6b9746?lawActId=431312",
+    "pis_guid": "b780e983-ffaf-4a8e-8aca-3d00ee6b9746",
+    "pis_id": 431312,
+    "verzija_guid": "32DEEF5D-EB09-474C-9B9B-81BA0C9CE43D",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/152/1",
+    "glasnici_u_pis": [
+      "152/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "227de8fb484a3b1f7577945d920d326267401bdb6dd2abf950e02414f0058ce3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

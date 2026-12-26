@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-potrebnoj-kolicini-semena-odnosno-sadnog-materijala-koji-se-dostavlja-radi-isp",
+  "naziv": "Pravilnik o potrebnoj količini semena, odnosno sadnog materijala koji se dostavlja radi ispitivanja, kao i vreme dostavljanja tog semena, odnosno sadnog materijala, u zavisnosti od vrste bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-priznavanju-sorti-poljoprivrednog-bilja",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91d8568b-e382-46d7-8e7a-5337e345452d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91d8568b-e382-46d7-8e7a-5337e345452d?lawActId=417924",
+    "pis_guid": "91d8568b-e382-46d7-8e7a-5337e345452d",
+    "pis_id": 417924,
+    "verzija_guid": "6DBE371B-1576-4583-A9FF-BAFDBC441A8F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/11/2",
+    "glasnici_u_pis": [
+      "11/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b83bee0fdf18b72025a530c89a2865f64a4c23e0e0b71521fb62cf191e78b7b4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

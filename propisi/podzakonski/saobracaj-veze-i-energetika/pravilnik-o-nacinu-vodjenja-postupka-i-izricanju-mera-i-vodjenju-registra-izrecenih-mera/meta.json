@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-postupka-i-izricanju-mera-i-vodjenju-registra-izrecenih-mera",
+  "naziv": "Pravilnik o načinu vođenja postupka i izricanju mera i vođenju registra izrečenih mera",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Agencije za energetiku Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "39",
+        "59",
+        "60"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-05"
+    },
+    {
+      "broj": "49/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb43ab09-bd1c-4cfd-b848-2953eff6058d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb43ab09-bd1c-4cfd-b848-2953eff6058d?lawActId=438707",
+    "pis_guid": "fb43ab09-bd1c-4cfd-b848-2953eff6058d",
+    "pis_id": 438707,
+    "verzija_guid": "1bb7bff0-084b-4f15-9462-774216e76c6f",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2016/35/1",
+    "glasnici_u_pis": [
+      "35/2016",
+      "49/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65c9c700a1db1d8835cf57ca1ac84af8a26d541f317d8cc63653f7690fc37ed3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

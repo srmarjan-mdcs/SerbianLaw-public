@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-nacinu-i-sadrzaju-izvestavanja-o-izvrsenim-rashodima-za-plate-kod-direktnih-i",
+  "naziv": "Pravilnik o načinu i sadržaju izveštavanja o izvršenim rashodima za plate kod direktnih i indirektnih korisnika budžeta Republike Srbije u 2022. godini",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2022-godinu",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8c953574-92f6-4179-b6c5-29af387a44a4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8c953574-92f6-4179-b6c5-29af387a44a4?lawActId=433635",
+    "pis_guid": "8c953574-92f6-4179-b6c5-29af387a44a4",
+    "pis_id": 433635,
+    "verzija_guid": "48C1F5D8-8D86-421C-BC8C-A3FA9989DBE4",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/24/1",
+    "glasnici_u_pis": [
+      "24/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6f3d5ce72b764d8af47fc1b654a141a79bc8f63eec5c769fd1d419c4f863a73",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

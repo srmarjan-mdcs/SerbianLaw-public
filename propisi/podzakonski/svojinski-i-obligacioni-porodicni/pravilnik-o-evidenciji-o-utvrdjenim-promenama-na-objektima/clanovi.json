@@ -1,0 +1,468 @@
+{
+ "akt": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima",
+ "verzija": "102/2020",
+ "uvod": [
+  "Na osnovu člana 54. stav 3. alineja druga Zakona o postupku upisa u katastar nepokretnosti i vodova („Službeni glasnik RS”, br. 41/18, 95/18, 31/19 i 15/20),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "o evidenciji o utvrđenim promenama na objektima",
+  "\"Službeni glasnik RS\", broj 102 od 24. jula 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "102/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuje se sadržina, uspostavljanje, održavanje i korišćenje evidencije o utvrđenim promenama na objektima (u daljem tekstu: Evidencija).",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Cilj ovog pravilnika je uspostavljanje i održavanje Evidencije za potrebe uspostavljanja i održavanja prostornih baza podataka i drugih evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija se izrađuje za celokupnu teritoriju Republike Srbije i sastavni je deo geodetsko-katastarskog informacionog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija sadrži podatke o utvrđenim promenama na objektima u odnosu na referentnu epohu snimanja iz vazduha, i to podatke o objektima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-4/st-1/t-1",
+       "tekst": "1) koji nisu upisani u katastar nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-4/st-1/t-2",
+       "tekst": "2) koji su upisani u katastar nepokretnosti, a izmenjeni su u pogledu dimenzija osnove u odnosu na objekte upisane u katastar nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-4/st-1/t-3",
+       "tekst": "3) koji su upisani u katastar nepokretnosti, ali su uklonjeni na terenu."
+      }
+     ],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Objekti za koje se utvrđuju promene su zgrade svih vrsta (stambene, poslovne i privredne zgrade, zgrade kulture, sporta i rekreacije i slične zgrade).",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija se sastoji iz grafičkog i alfanumeričkog dela.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-6/st-1"
+    },
+    {
+     "tekst": "Grafički deo Evidencije sadrži geometriju objekta u državnom referentnom sistemu i projekciji u skladu sa zakonom kojim se uređuje državni premer.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-6/st-2"
+    },
+    {
+     "tekst": "Alfanumerički deo Evidencije sadrži podatke kojima se identifikuje, određuje i opisuje objekat za koji je utvrđena promena.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Alfanumerički deo Evidencije naročito sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-1",
+       "tekst": "1) identifikacioni broj objekta u okviru Evidencije za objekat koji nije upisan u katastar nepokretnosti ili jedinstveni identifikacioni broj objekta u okviru katastra nepokretnosti za objekat koji je upisan u katastar nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-2",
+       "tekst": "2) matični broj opštine u kojoj se nalazi objekat;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-3",
+       "tekst": "3) matični broj katastarske opštine u kojoj se nalazi objekat;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-4",
+       "tekst": "4) podatak da li se objekat za koji je utvrđena promena nalazi na više katastarskih parcela;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-5",
+       "tekst": "5) brojeve katastarskih parcela na kojima se nalazi objekat;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-6",
+       "tekst": "6) podatke o izvoru na osnovu koga je definisana geometrija objekta;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-7",
+       "tekst": "7) površinu objekta utvrđenu na osnovu geometrije;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-8",
+       "tekst": "8) datum ažurnosti digitalnog katastarskog plana (u daljem tekstu: DKP) i datum ažurnosti Evidencije u odnosu na koje je utvrđena promena na objektu;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-9",
+       "tekst": "9) referentnu epohu podataka snimanja iz vazduha, odnosno drugog izvora podataka koji je korišćen za utvrđivanje promene na objektu;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-10",
+       "tekst": "10) vrstu utvrđene promene;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-11",
+       "tekst": "11) status objekta u odnosu na katastar nepokretnosti, odnosno DKP ili Evidenciju;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-12",
+       "tekst": "12) podatke o izvoru na osnovu kojih je utvrđen status objekta u odnosu na katastar nepokretnosti, odnosno DKP ili Evidenciju (katastar nepokretnosti, odnosno DKP; podaci snimanja iz vazduha ili drugi izvor podataka);"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1/t-13",
+       "tekst": "13) komentar kojim se opisuje specifičnost objekta."
+      }
+     ],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-1"
+    },
+    {
+     "tekst": "Pored podataka iz stava 1. ovog člana Evidencija može sadržati i druge alfanumeričke podatke o objektima.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Identifikacioni broj objekta iz člana 7. stav 1. tačka 1) ovog pravilnika mora biti jedinstven za celokupnu teritoriju Republike Srbije i ne može se ponavljati u postupku uspostavljanja i održavanja Evidencije.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-8/st-1"
+    },
+    {
+     "tekst": "Identifikacioni broj objekta iz člana 7. stav 1. tačka 1) ovog pravilnika dodeljuje organ nadležan za poslove državnog premera i katastra.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste utvrđenih promena iz člana 7. stav 1. tačka 10) ovog pravilnika odnose se na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-1",
+       "tekst": "1) nove objekte koji nisu upisani u katastar nepokretnosti, i to objekte:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-1/pt-1",
+         "tekst": "(1) koji se nalaze na lokaciji na kojoj do referentne epohe snimanja nije utvrđeno postojanje objekta;"
+        },
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-1/pt-2",
+         "tekst": "(2) koji se nalaze na lokaciji objekta upisanog u katastar nepokretnosti, a čije se dimenzije osnove razlikuju od dimenzija osnove objekta upisanog u katastar nepokretnosti;"
+        },
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-1/pt-3",
+         "tekst": "(3) koji se nalaze na lokaciji objekta evidentiranog u Evidenciji, a čije se dimenzije osnove razlikuju od dimenzija osnove evidentiranog objekta u prethodnoj referentnoj epohi snimanja iz vazduha;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-2",
+       "tekst": "2) uklonjene objekte:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-2/pt-1",
+         "tekst": "(1) koji su upisani u katastar nepokretnosti, a uklonjeni su na terenu;"
+        },
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-2/pt-2",
+         "tekst": "(2) koji su upisani u katastar nepokretnosti, a na njihovoj lokaciji se nalaze novi objekti drugačijih dimenzija osnove;"
+        },
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-2/pt-3",
+         "tekst": "(3) koji su evidentirani u Evidenciji, a na njihovoj lokaciji se nalaze novi objekti drugačijih dimenzija osnove, koji nisu upisani u katastar nepokretnosti;"
+        },
+        {
+         "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1/t-2/pt-4",
+         "tekst": "(4) koji su evidentirani u Evidenciji, a u odnosu na referentnu epohu snimanja je utvrđeno je da su uklonjeni na terenu."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Sadržina Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Statusi objekta iz člana 7. stav 1. tačka 11) ovog pravilnika koji se odnose na nove objekte su sledeći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-1/t-1",
+       "tekst": "1) nisu upisani u katastar nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-1/t-2",
+       "tekst": "2) upisani su u katastar nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-1/t-3",
+       "tekst": "3) nisu predmet upisa u katastar nepokretnosti."
+      }
+     ],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-1"
+    },
+    {
+     "tekst": "Statusi objekta iz člana 7. stav 1. tačka 11) ovog pravilnika koji se odnose na uklonjene objekte su sledeći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-2/t-1",
+       "tekst": "1) nisu izbrisani iz katastra nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-2/t-2",
+       "tekst": "2) izbrisani iz katastra nepokretnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-2/t-3",
+       "tekst": "3) arhivirani u okviru Evidencije."
+      }
+     ],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Uspostavljanje i održavanje Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija se uspostavlja i održava upoređenjem objekata upisanih u katastar nepokretnosti, odnosno evidentiranih u Evidenciji, sa objektima registrovanim u referentnoj epohi snimanja iz vazduha.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Uspostavljanje i održavanje Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija se uspostavlja i održava kao jedinstvena, integrisana, centralna i elektronska baza podataka dostupna registrovanim korisnicima i javnosti, na digitalnoj platformi nacionalne infrastrukture geoprostornih podataka, u skladu sa zakonom kojim se uređuje nacionalna infrastruktura geoprostornih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Uspostavljanje i održavanje Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uspostavljanje Evidencije je inicijalno prikupljanje podataka o utvrđenim promenama na objektima upoređenjem stanja objekata upisanih u katastar nepokretnosti, odnosno ucrtanih na DKP-u, sa objektima registrovanim u referentnoj epohi snimanja iz vazduha.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-13/st-1"
+    },
+    {
+     "tekst": "Održavanje Evidencije je prikupljanje podataka o utvrđenim promenama na objektima nakon uspostavljanja Evidencije i obuhvata prikupljanje podataka o utvrđenim promenama na objektima upoređenjem stanja objekata upisanih u katastar nepokretnosti, odnosno ucrtanih na DKP-u i stanja objekata evidentiranih u Evidenciji u odnosu na objekte registrovane u narednoj referentnoj epohi snimanja iz vazduha.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Uspostavljanje i održavanje Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje Evidencije vrši se periodično po službenoj dužnosti, kao i pojedinačno po zahtevu ili po službenoj dužnosti, a na osnovu podataka periodičnog snimanja iz vazduha.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Uspostavljanje i održavanje Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalitet podataka Evidencije zavisi od kvaliteta i sadržaja podataka snimanja iz vazduha i od kvaliteta podataka katastra nepokretnosti, odnosno DKP-a.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-15/st-1"
+    },
+    {
+     "tekst": "U postupku utvrđivanja promena na objektima određuju se približne dimenzije osnove objekta digitalizacijom snimljenog sadržaja na osnovu interpretacije objekta registrovanog na snimku.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Korišćenje Evidencije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija se koristi u postupku održavanja katastra nepokretnosti u skladu sa zakonom i podzakonskim aktima kojim se uređuje održavanje katastra nepokretnosti, u postupku ozakonjenja objekata u skladu sa zakonom kojim se uređuje ozakonjenje objekata, kao i za potrebe uspostavljanja i održavanja drugih prostornih baza podataka i evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Završna odredba",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidenciji-o-utvrdjenim-promenama-na-objektima/cl-17"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "17",
+   "tekst": [
+    "06 broj 95-84/2020",
+    "U Beogradu, 16. jula 2020. godine",
+    "Direktor,",
+    "mr Borko Drašković, s.r."
+   ]
+  }
+ ]
+}

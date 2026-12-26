@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-spisku-sumskog-drveca-ciji-se-reproduktivni-materijal-proizvodi-i-koristi-za-p",
+  "naziv": "Pravilnik o spisku šumskog drveća čiji se reproduktivni materijal proizvodi i koristi za potrebe podizanja i veštačkog obnavljanja šuma",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reproduktivnom-materijalu-sumskog-drveca",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-08-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/70af9f51-09b1-4e43-a7fd-e9375d7048f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/70af9f51-09b1-4e43-a7fd-e9375d7048f0?lawActId=438926",
+    "pis_guid": "70af9f51-09b1-4e43-a7fd-e9375d7048f0",
+    "pis_id": 438926,
+    "verzija_guid": "20bf45e7-f61c-43bf-b203-a000e5591189",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/70/2",
+    "glasnici_u_pis": [
+      "70/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12fd01585667d5d22c4ba3fbe7ad359c3488c358d24343582aa0534f175d5a88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

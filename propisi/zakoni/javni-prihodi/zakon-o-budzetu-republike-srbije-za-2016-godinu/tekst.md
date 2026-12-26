@@ -8544,11 +8544,11 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl16-st3"></a>Ukoliko jedinice lokalne samouprave ne obezbede u budžetu i ne isplate jubilarne nagrade zaposlenima u osnovnim i srednjim školama koji to pravo stiču u 2016. godini, ministar nadležan za poslove finansija može, na predlog ministarstva nadležnog za poslove obrazovanja, privremeno obustaviti prenos transfernih sredstava iz budžeta Republike Srbije, odnosno pripadajućeg dela poreza na zarade, u iznosu neisplaćenih jubilarnih nagrada zaposlenima u osnovnim i srednjim školama iz budžeta jedinice lokalne samouprave.
 
-<a id="cl16-st4"></a>Član17.
+###### Član 17
 
-<a id="cl16-st5"></a>Naknade za rad predsednika i članova komisija i drugih stalnih i privremenih radnih tela u javnom sektoru ne mogu se povećavati u 2016. godini.
+<a id="cl17-st1"></a>Naknade za rad predsednika i članova komisija i drugih stalnih i privremenih radnih tela u javnom sektoru ne mogu se povećavati u 2016. godini.
 
-<a id="cl16-st6"></a>Zadužuju se nadležni organi i korisnici javnih sredstava da preispitaju potrebu postojanja i visinu naknada iz stava 1. ovog člana, radi smanjenja izdataka po ovom osnovu, i u tom cilju iniciraju izmene zakona, drugih propisa, opštih i drugih akata kojima je uređeno plaćanje ovih naknada.
+<a id="cl17-st2"></a>Zadužuju se nadležni organi i korisnici javnih sredstava da preispitaju potrebu postojanja i visinu naknada iz stava 1. ovog člana, radi smanjenja izdataka po ovom osnovu, i u tom cilju iniciraju izmene zakona, drugih propisa, opštih i drugih akata kojima je uređeno plaćanje ovih naknada.
 
 ###### Član 18
 

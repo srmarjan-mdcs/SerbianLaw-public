@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-kriterijumima-i-nacinu-izbora-testiranja-i-procene-davaoca-rep",
+  "naziv": "Pravilnik o bližim uslovima, kriterijumima i načinu izbora, testiranja i procene davaoca reproduktivnih ćelija i embriona",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-biomedicinski-potpomognutoj-oplodnji",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "7. Zaštita genetičkog i reproduktivnog zdravlja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-12"
+    },
+    {
+      "broj": "41/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b42cfd3-3f16-4a58-9c0c-e73ddf118872",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b42cfd3-3f16-4a58-9c0c-e73ddf118872?lawActId=432088",
+    "pis_guid": "3b42cfd3-3f16-4a58-9c0c-e73ddf118872",
+    "pis_id": 432088,
+    "verzija_guid": "49922D6A-5364-418B-A7C8-278F1D2FE5B0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/27/8",
+    "glasnici_u_pis": [
+      "27/2019",
+      "41/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e7267c78a4152b6daa6c7c05730db06bfd2bf13a867a4b6c5ada1458222a5303",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

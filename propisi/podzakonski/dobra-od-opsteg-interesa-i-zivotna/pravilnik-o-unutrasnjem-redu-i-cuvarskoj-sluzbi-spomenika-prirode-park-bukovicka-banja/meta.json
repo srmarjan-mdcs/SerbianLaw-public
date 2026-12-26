@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-spomenika-prirode-park-bukovicka-banja",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi spomenika prirode „Park Bukovička banja”",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor JKP „Zelenilo Aranđelovac”, Aranđelovac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-05"
+    },
+    {
+      "broj": "62/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-07-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e9e8bfb-1300-461e-abfe-ff51bc8db418",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e9e8bfb-1300-461e-abfe-ff51bc8db418?lawActId=424070",
+    "pis_guid": "1e9e8bfb-1300-461e-abfe-ff51bc8db418",
+    "pis_id": 424070,
+    "verzija_guid": "BCD0AECF-56AA-4D17-BE65-961514CB6378",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2013/106/1",
+    "glasnici_u_pis": [
+      "106/2013",
+      "62/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2dfc626a72cb3124a416500a5e878005771d9e6104d02c69d195c7b966fddd72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

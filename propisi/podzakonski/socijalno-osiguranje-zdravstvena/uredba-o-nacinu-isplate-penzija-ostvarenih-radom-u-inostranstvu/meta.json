@@ -1,0 +1,66 @@
+{
+  "id": "uredba-o-nacinu-isplate-penzija-ostvarenih-radom-u-inostranstvu",
+  "naziv": "Uredba o načinu isplate penzija ostvarenih radom u inostranstvu",
+  "vrsta": "uredba",
+  "donosilac": "Savezna vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-12-11"
+    },
+    {
+      "broj": "8/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-02-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30c202af-e793-4a64-9c9c-2aa2879f715d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30c202af-e793-4a64-9c9c-2aa2879f715d?lawActId=423692",
+    "pis_guid": "30c202af-e793-4a64-9c9c-2aa2879f715d",
+    "pis_id": 423692,
+    "verzija_guid": "7E1A60CE-5801-430A-ADF3-10BDEAFF348C",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1992/49/1",
+    "glasnici_u_pis": [
+      "49/1992",
+      "8/1996"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "60d1e980d92f7e842c1af32767e04ef8904846843d1b5af0fba4425f749b40eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

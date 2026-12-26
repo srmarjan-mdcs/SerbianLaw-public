@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-izgledu-obrasca-o-odbijanju-ulaska-u-republiku-srbiju-o-izgledu-obrasca-o-odob",
+  "naziv": "Pravilnik o izgledu obrasca o odbijanju ulaska u Republiku Srbiju, o izgledu obrasca o odobrenju ulaska u Republiku Srbiju i načinu unosa podatka o odbijanju ulaska u putnu ispravu stranca",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-strancima",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/df5ad745-ecaf-477b-8067-c0282f920547",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/df5ad745-ecaf-477b-8067-c0282f920547?lawActId=426242",
+    "pis_guid": "df5ad745-ecaf-477b-8067-c0282f920547",
+    "pis_id": 426242,
+    "verzija_guid": "12499F5A-D495-4411-978A-7ABC17D8C162",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/50/2",
+    "glasnici_u_pis": [
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "315c92a39ed0233bc4cc9a25dbb33a53daa50a27736fc84704ce6853b7a327fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

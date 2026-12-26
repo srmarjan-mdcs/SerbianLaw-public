@@ -1,0 +1,84 @@
+{
+  "id": "uredba-o-obelezavanju-markiranju-derivata-nafte",
+  "naziv": "Uredba o obeležavanju (markiranju) derivata nafte",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetici",
+      "clanovi": [
+        "337"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-12"
+    },
+    {
+      "broj": "5/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-01-25"
+    },
+    {
+      "broj": "115/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b1fc7ed0-713a-415f-8b66-0132de504d18",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b1fc7ed0-713a-415f-8b66-0132de504d18?lawActId=434517",
+    "pis_guid": "b1fc7ed0-713a-415f-8b66-0132de504d18",
+    "pis_id": 434517,
+    "verzija_guid": "1FEFAF64-1751-4062-A55B-B4F57A3BDC07",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2015/51/1",
+    "glasnici_u_pis": [
+      "51/2015",
+      "5/2017",
+      "115/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "33dd753b27e8142ae5942754d6027fa264b8fcb5892efce386b6e5679b70d145",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

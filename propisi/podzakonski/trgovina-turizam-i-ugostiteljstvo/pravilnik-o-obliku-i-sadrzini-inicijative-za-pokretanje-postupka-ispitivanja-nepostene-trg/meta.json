@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-obliku-i-sadrzini-inicijative-za-pokretanje-postupka-ispitivanja-nepostene-trg",
+  "naziv": "Pravilnik o obliku i sadržini inicijative za pokretanje postupka ispitivanja nepoštene trgovačke prakse",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Komisije za zaštitu konkurencije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trgovackim-praksama-za-odredjene-vrste-proizvoda",
+      "clanovi": [
+        "9",
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03990982-fd55-43d6-8d3a-ae6fe175d945",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03990982-fd55-43d6-8d3a-ae6fe175d945?lawActId=440741",
+    "pis_guid": "03990982-fd55-43d6-8d3a-ae6fe175d945",
+    "pis_id": 440741,
+    "verzija_guid": "b54df45a-1b12-4dce-9fb5-e556408e5d60",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/101/1",
+    "glasnici_u_pis": [
+      "101/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "28667af4399218d1ba7cdba62df2676fadfe0f55fb540b38208c04188a872535",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-pristupu-postanskoj-mrezi-javnog-postanskog-operatora",
+  "naziv": "Pravilnik o pristupu poštanskoj mreži javnog poštanskog operatora",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postanskim-uslugama",
+      "clanovi": [
+        "52"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da8368c9-0199-45ca-8dcf-66ead540a10e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da8368c9-0199-45ca-8dcf-66ead540a10e?lawActId=439383",
+    "pis_guid": "da8368c9-0199-45ca-8dcf-66ead540a10e",
+    "pis_id": 439383,
+    "verzija_guid": "d42fc9f8-1681-4240-b9c0-50e249b89431",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/110/3",
+    "glasnici_u_pis": [
+      "110/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59136c272d93d0d646c7c2846052f514331520c24854eb8b4e596e63cf2fdc67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

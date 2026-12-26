@@ -1,0 +1,2046 @@
+{
+ "akt": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja",
+ "verzija": "136/2020",
+ "uvod": [
+  "Na osnovu člana 35. stav 2. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RS”, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o održavanju signalno-sigurnosnih uređaja",
+  "\"Službeni glasnik RS\", broj 136 od 13. novembra 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "136/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "I. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se način i rokovi održavanja signalno-sigurnosnih uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Oblast primene",
+   "deo": null,
+   "glava": null,
+   "odeljak": "I. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Signalno-sigurnosni uređaji i njihovi delovi, u smislu ovog pravilnika, su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-1",
+       "tekst": "1) skretnička (iskliznička) postavna sprava;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-2",
+       "tekst": "2) svetlosni signali;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-3",
+       "tekst": "3) šinska strujna kola;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-4",
+       "tekst": "4) detektor točka;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-5",
+       "tekst": "5) pružni deo autostop uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-6",
+       "tekst": "6) brojači osovina;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-7",
+       "tekst": "7) stanični relejni signalno-sigurnosni uređaji;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-8",
+       "tekst": "8) uređaji automatskog pružnog bloka;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-9",
+       "tekst": "9) uređaji za osiguranje putnih prelaza;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-10",
+       "tekst": "10) elektronske postavnice;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-11",
+       "tekst": "11) uređaji telekomande saobraćaja (u daljem tekstu: TK-uređaji);"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-12",
+       "tekst": "12) signalni kablovi i kablovski pribor;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-13",
+       "tekst": "13) mehanički signalno-sigurnosni uređaji;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-14",
+       "tekst": "14) uređaji na spuštalici ranžirne stanice;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1/t-15",
+       "tekst": "15) ostali signalno-sigurnosni uređaji (uređaji za grejanje skretnica, grejači skretnica, uređaji za nadzor itd.)."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": "I. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-1",
+       "tekst": "1) ispravno stanje uređaja je stanje u kome na uređaju nema detektovanih smetnji ni kvarova;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-2",
+       "tekst": "2) kvar je tehnička neispravnost koja dovodi do prestanka rada uređaja ili pojedinog njegovog dela;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-3",
+       "tekst": "3) MMI je interfejs između čoveka i mašine sa odgovarajućim uređajima za unos podataka i prikaz stanja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-4",
+       "tekst": "4) smetnja je tehnička neispravnost uređaja koja ne ugrožava njegov dalji rad;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-5",
+       "tekst": "5) stanje uređaja opasno po bezbednost saobraćaja podrazumeva:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-5/pt-1",
+         "tekst": "(1) nepravilno kontrolisanje položaja stanja skretnica, putnih prelaza, itd.;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-5/pt-2",
+         "tekst": "(2) obrazovanje nepravilnog puta vožnje pri pravilnom rukovanju postavnicom;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-5/pt-3",
+         "tekst": "(3) nepravilno pokazivanje signalnog znaka;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-5/pt-4",
+         "tekst": "(4) nepravilno razrešenje puta vožnje u celosti ili delimično;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-5/pt-5",
+         "tekst": "(5) neuključenje ili nepravovremeno uključenje putnog prelaza;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-6",
+       "tekst": "6) telekomanda saobraćaja (TK) je uređaj kojim se iz jednog centra vrši daljinsko upravljanje i nadzor nad signalno-sigurnosnim uređajima na jednoj ili više deonica pruge;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-7",
+       "tekst": "7) cilj održavanja signalno-sigurnosnih uređaja je obezbeđivanje njihovog sigurnog, pouzdanog i pravilnog funkcionisanja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-8",
+       "tekst": "8) redovno održavanje je skup aktivnosti koje se unapred planiraju i ponavljaju u određenom vremenskom periodu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-9",
+       "tekst": "9) praćenje stanja signalno-sigurnosnih uređaja je neprekidan proces koji vrše zaposleni koji rukuju signalno-sigurnosnim uređajima i zaposleni koji učestvuju u održavanju signalno-sigurnosnih uređaja, u cilju utvrđivanja njihove upotrebljivosti i ispravnosti;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1/t-10",
+       "tekst": "10) vanredno održavanje signalno-sigurnosnih uređaja je održavanje koje se vrši u cilju otklanjanja smetnji i kvarova nastalih na uređaju."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "II. Opšte odredbe o održavanju signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje može biti redovno i vanredno.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Redovno održavanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-5/st-1/t-1",
+       "tekst": "1) praćenje stanja signalno-sigurnosnih uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-5/st-1/t-2",
+       "tekst": "2) redovne preglede;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-5/st-1/t-3",
+       "tekst": "3) periodično ispitivanje i merenje parametara signalno-sigurnosnog uređaja."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Praćenje stanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Redovno održavanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaposleni koji rukuju signalno-sigurnosnim uređajima, kao i zaposleni koji učestvuju u održavanju signalno-sigurnosnih uređaja, neprekidno prate stanje signalno-sigurnosnih uređaja u cilju utvrđivanja njihove upotrebljivosti i ispravnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Redovni pregled",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Redovno održavanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi signalno-sigurnosni uređaji se najmanje jednom u 60 dana vizuelno pregledaju i na njima se otklanjaju svi primećeni nedostaci.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Periodično ispitivanje i merenje",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Redovno održavanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi signalno-sigurnosni uređaji se funkcionalno ispituju najmanje jednom u dve godine, ukoliko ovim pravilnikom ili uputstvom proizvođača nije određen kraći rok. Tom prilikom vrši se merenje parametara uređaja i, po potrebi, njihovo podešavanje u dozvoljenim granicama.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Vanredno održavanje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vanredno održavanje ima prioritet u odnosu na redovno održavanje uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-9/st-1"
+    },
+    {
+     "tekst": "Radnici koji rade na održavanju, pristupaju otklanjanju smetnje ili kvara na signalno-sigurnosnom uređaju u roku od dva sata od prijema obaveštenja o smetnji ili kvaru.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-9/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, u slučaju teško pristupačnih mesta, loših vremenskih uslova i slično, vreme pristupanja otklanjanju smetnje može iznositi do četiri sata od prijema obaveštenja o smetnji ili kvaru.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Mere bezbednosti pri održavanju",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre početka radova na održavanju signalno-sigurnosnih uređaja, radnik održavanja se javlja nadležnom otpravniku vozova, odnosno dispečeru telekomande na pruzi sa telekomandom i obaveštava ga o vrsti radova koje će izvoditi i potrebnim isključenjima uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-1"
+    },
+    {
+     "tekst": "Ukoliko se za izvršenje radova iz stava 1. ovog člana zahteva isključenje signalno-sigurnosnih uređaja, zatvor koloseka ili pruge ili isključenje napona električne vuče, koje će trajati duže od osam sati, traži se u pisanoj formi odobrenje od nadležne službe upravljača železničke infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-2"
+    },
+    {
+     "tekst": "U slučaju kada na signalno-sigurnosnom uređaju nastane stanje opasno po bezbednost saobraćaja, uređaj se hitno isključuje iz pogona i o tome izveštava nadležni otpravnik vozova, odnosno dispečer telekomande na pruzi sa telekomandom.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-3"
+    },
+    {
+     "tekst": "Posle otklanjanja nedostataka i dovođenja signalno-sigurnosnog uređaja u ispravno stanje, kao i posle funkcionalnog ispitivanja signalno-sigurnosnog uređaja, radnik na održavanju o tome obaveštava nadležnog otpravnika vozova, odnosno dispečera telekomande na pruzi sa telekomandom.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-4"
+    },
+    {
+     "tekst": "Radnik na održavanju u toku rada ne radi na signalno-sigurnosnim uređajima koji su obuhvaćeni obezbeđenim putem vožnje, manevarskom ili ranžirnom vožnjom, kao i na drugim delovima signalno-sigurnosnih uređaja koji učestvuju u realizaciji date vožnje dok traje obezbeđenje puta vožnje.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-5"
+    },
+    {
+     "tekst": "U slučaju iz stava 5. ovog člana, radnik na održavanju može neposredno da prati rad spoljnih i unutrašnjih signalno-sigurnosnih uređaja i njihovih delova za vreme dok je obezbeđen put vožnje.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-6"
+    },
+    {
+     "tekst": "Na elektrificiranim prugama radnik na održavanju tokom rada preduzima sve neophodne mere zaštite od negativnog i po život opasnog uticaja struje vuče.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-7"
+    },
+    {
+     "tekst": "Prilikom zamene skretnica i ostalih kolosečnih delova, radnik na održavanju isključuje iz pogona signalno-sigurnosne uređaje ili pojedine njihove delove čiji bi rad mogao ugroziti bezbednost saobraćaja ili ljudi kao i izazivanje materijalne štete.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-8"
+    },
+    {
+     "tekst": "Signalno-sigurnosni uređaji ili pojedini njihovi delovi ponovo se uključuju u rad posle završetka radova iz stava 8. ovog člana, izveštaja podnetog u pisanoj formi da su predviđeni radovi na železničkoj infrastrukturi završeni i posle funkcionalnog i sigurnosnog pregleda i ispitivanja rada signalno-sigurnosnog uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10/st-9"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Redovni pregled",
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Održavanje pojedinih signalno-sigurnosnih uređaja – 1. Redovno održavanje skretničkih postavnih sprava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri redovnom pregledu skretničke postavne sprave proverava se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-11/st-1/t-1",
+       "tekst": "1) da li je skretnička postavna sprava dobro vezana za skretnicu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-11/st-1/t-2",
+       "tekst": "2) da li lako funkcioniše pri prebacivanju i pritvrđivanju skretnice u njenom krajnjem položaju;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-11/st-1/t-3",
+       "tekst": "3) da li je čista, suva i ispravno podmazana;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-11/st-1/t-4",
+       "tekst": "4) da li je kućište skretničke postavne sprave zaključano bravom za zaključavanje iste."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Periodična ispitivanja i merenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Održavanje pojedinih signalno-sigurnosnih uređaja – 1. Redovno održavanje skretničkih postavnih sprava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najmanje jednom godišnje vrši se periodično ispitivanje i merenje svih skretničkih postavnih sprava i tom prilikom se vrši kontrola sila postavljanja i sila frikcije, a po potrebi i merenje veličine struja i napona na elektromotorima.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-1"
+    },
+    {
+     "tekst": "Skretnička postavna sprava pravilno funkcioniše ako se pri periodičnom ispitivanju i merenju utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-1",
+       "tekst": "1) da se pri prekretanju skretnice osigurane skretničkom postavnom spravom hod skretnice ne završava i u postavnici ne dobija kontrola da je skretnica ispravno postavljena ako se između jezička skretnice i naležne šine, na mestu gde se postavna sprava vezuje za jezičak, postavi metalna ploča debljine preko 4 mm. Neophodno je da ovaj uslov bude zadovoljen za oba krajnja položaja ovako osigurane skretnice;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-2",
+       "tekst": "2) da se kod skretničkih postavnih sprava na spuštalici ranžirne stanice hod skretnice ne završava i ne dobija se kontrola da je skretnica ispravno postavljena ukoliko se između jezička skretnice i naležne šine, na mestu gde se vezuje skretnička postavna sprava za jezičak, prilikom prekretanja skretnice stavi metalna pločica veće debljine od one koju određuje proizvođač skretničkih postavnih sprava;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-3",
+       "tekst": "3) da ako se prilikom prekretanja skretnice na spuštalici ranžirne stanice ne dobije kontrola da je skretnica ispravno postavljena, skretnička sprava će kod automatskog režima postavljanja skretnica automatski vratiti skretnicu u prvobitni položaj;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-4",
+       "tekst": "4) da hod skretnice odgovara hodu skretničke postavne sprave;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-5",
+       "tekst": "5) da pokazivači na postavnici odgovaraju položaju skretnice i skretničke postavne sprave na terenu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-6",
+       "tekst": "6) da je kretanje skretničke postavne sprave ravnomerno, bez trzanja i bez međusobnog zadiranja njenih pokretnih delova;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-7",
+       "tekst": "7) da kontakti skretničke postavne sprave za kontrolu krajnjih položaja skretnice sigurno funkcionišu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-8",
+       "tekst": "8) da vreme potrebno za prebacivanje skretnica ugrađenih na spuštalici ranžirne stanice iznosi najviše 0,8 sekundi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-9",
+       "tekst": "9) da vreme potrebno za prebacivanje duplih ukrsnih skretnica (engleske skretnice) iznosi najviše šest sekundi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-10",
+       "tekst": "10) da vreme potrebno za prebacivanje sporohodnih skretnica nije veće od šest sekundi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-11",
+       "tekst": "11) da vreme potrebno za prebacivanje ostalih skretnica nije veće od četiri sekunde;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-12",
+       "tekst": "12) da je otpor izolacije izolovanih sastava postavnih i kontrolnih poluga na skretničkoj postavnoj spravi u uslovima najveće vlažnosti veći od 50 Ω;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-13",
+       "tekst": "13) da se postavna sprava ne stavlja u pokret kada je na postavnici data komanda za normalno prekretanje odnosne skretnice ako je zauzet kontrolisani odsek skretnice koja je opremljena skretničkom postavnom spravom sa električnim pogonom, sem kod njenog prinudnog prekretanja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2/t-14",
+       "tekst": "14) da se prebacivanje skretnice ne prekida ako je skretnička postavna sprava posle date komande počela pokretanje radi prebacivanja skretnice, a posle toga kontrolisani odsek ove skretnice bude zauzet."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Ispitivanja i merenja skretničke postavne sprave posle drugih radova na skretnici",
+   "deo": null,
+   "glava": null,
+   "odeljak": "III. Održavanje pojedinih signalno-sigurnosnih uređaja – 1. Redovno održavanje skretničkih postavnih sprava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skretnička postavna sprava se posebno ispituje i premerava posle svih većih radova na skretnici (zamena metalnih delova skretnice, zamena skretničkog polužja, zamena skretničkih pragova, podbijanje koloseka u zoni skretnice i dr.).",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Periodično ispitivanje i merenje",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Redovno održavanje svetlosnih signala",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Funkcionisanje i vidljivost svetlosnih signala proverava se najmanje jednom godišnje, kako u dnevnim, tako i u noćnim uslovima.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-1"
+    },
+    {
+     "tekst": "Svetlosni signali pravilno funkcionišu ako se pri periodičnom ispitivanju i merenju utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-2/t-1",
+       "tekst": "1) da svetlosni signali stalno pokazuju signalne znake koji odgovaraju datim komandama, a da kontrola pokazivanja signala na staničnoj i centralnoj postavnici odgovara stanju na signalu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-2/t-2",
+       "tekst": "2) da jačina struje u signalnom strujnom kolu nije veća od nazivne ni onda kada je redovni, odnosno pomoćni izvor struje pri najvećem naponu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-2/t-3",
+       "tekst": "3) da je ventilacija i hlađenje kućišta svetiljke ispravno;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-2/t-4",
+       "tekst": "4) da je unutrašnjost signalne svetiljke suva."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-2"
+    },
+    {
+     "tekst": "Neprekidno se održava vidljivost svetlosnih signala sa daljine utvrđene propisom kojim se uređuju vrste signala, signalnih oznaka i oznaka na pruzi.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Pravilno funkcionisanje glavnih svetlosnih signala",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Redovno održavanje svetlosnih signala",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Glavni svetlosni signali su ispravni:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-15/st-1/t-1",
+       "tekst": "1) ako glavni signal dozvoljava dalju vožnju, pa se iz ležišta izvadi sijalica ili prekine strujno kolo „LED” signalnog modula ostvarenog signalnog znaka, automatski se uključuje sijalica ili „LED” signalni modul za stroži signalni pojam u bezbedonosnom smislu (zeleno-žuto, žuto-crveno). Ova promena signalnih znakova na signalu se prikazuje i alarmom objavljuje na staničnoj i centralnoj postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-15/st-1/t-2",
+       "tekst": "2) ako glavni signal pokazuje signalni znak „Stoj”, a strujno kolo glavnog vlakna sijalice ili „LED” signalnog modula za crvenu svetlost se prekine, na signalu se automatski preusmeruje napajanje crvene svetiljke preko pomoćnog vlakna ili pomoćnog strujnog kola „LED” signalnog modula. Ova promena na signalu se prikazuje i alarmom objavljuje na staničnoj i centralnoj postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-15/st-1/t-3",
+       "tekst": "3) ako glavni signal pokazuje signalni znak „Stoj”, pa dođe do prekida strujnog kola pomoćnog vlakna sijalice ili pomoćnog strujnog kola „LED” signalnog modula za crvenu svetlost, takva smetnja se prikazuje i alarmom objavljuje na staničnoj i centralnoj postavnici."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Pravilno funkcionisanje predsignala i ponavljača predsignalisanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Redovno održavanje svetlosnih signala",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svetlosni predsignali su ispravni ako:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16/st-1/t-1",
+       "tekst": "1) predsignal pokazuje signalni znak „Očekuj Slobodno” ili signalni znak „Očekuj ograničenje brzine”, pa se izvadi iz ležišta sijalica svetiljke za zelenu svetlost ili prekinu strujna kola „LED” signalnog modula za zelenu svetlost, automatski se uključuje sijalica svetiljke za žutu svetlost ili strujno kolo „LED” signalnog modula za žutu svetlost, što se pokazuje na staničnoj i centralnoj postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16/st-1/t-2",
+       "tekst": "2) predsignal pokazuje signalni znak „Očekuj Stoj”, tj. ako je uključena sijalica svetiljke za žutu svetlost ili „LED” signalni modul za žutu svetlost, pa se sijalica za žutu svetlost izvadi iz ležišta ili dođe do prekida strujnih kola „LED” signalnog modula za žutu svetlost, predsignal ostaje neosvetljen i to se alarmira i pokazuje na staničnoj i centralnoj postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16/st-1/t-3",
+       "tekst": "3) ponavljač predsignalisanja pokazuje signalni znak „Glavni signal pokazuje Slobodno” ili signalni znak „Glavni signal pokazuje ograničenje brzine”, pa se izvadi sijalica svetiljke za zelenu svetlost ili prekinu strujna kola „LED” signalnog modula za zelenu svetlost, automatski se uključuje sijalica svetiljke za žutu svetlost ili „LED” signalni modul za žutu svetlost, što se pokazuje i na staničnoj i centralnoj postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16/st-1/t-4",
+       "tekst": "4) ponavljač predsignalisanja pokazuje signalni znak „Glavni signal pokazuje Slobodno” ili signalni znak „Glavni signal pokazuje ograničenje brzine” ili signalni znak „Glavni signal pokazuje Stoj”, pa se izvadi sijalica svetiljke za belu svetlost ili prekinu strujna kola „LED” signalnog modula za belu svetlost, automatski se gase sijalice ostalih svetiljki ili ostalih „LED” signalnih modula, tako da ponavljač predsignalisanja ostaje neosvetljen. Pojava ovog stanja na staničnoj i centralnoj postavnici manifestuje se gašenjem odgovarajućeg pokazivača za ponavljač predsignalisanja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16/st-1/t-5",
+       "tekst": "5) ponavljač predsignalisanja koji pokazuje signalni znak „Glavni signal pokazuje Stoj”, pa se izvadi sijalica svetiljke za žutu svetlost ili prekinu strujna kola „LED” signalnog pojma za žutu svetlost, to se pokazuje na staničnoj i centralnoj postavnici."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Pravilno funkcionisanje pokazivača i pretpokazivača",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Redovno održavanje svetlosnih signala",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pokazivači i pretpokazivači su ispravni ako se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-17/st-1/t-1",
+       "tekst": "1) vađenjem jedne sijalice ili „LED” signalnog modula iz jednog strujnog kola pokazivača još uvek raspoznaje prvobitna slika pokazivača;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-17/st-1/t-2",
+       "tekst": "2) vađenjem po jedne sijalice ili „LED” signalnog modula iz svakog strujnog kola pokazivača, za vreme dok je on aktiviran, znak pokazivača ugasi."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Redovno održavanje šinskih strujnih kola",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje šinskih strujnih kola obuhvata održavanje svih njegovih sastavnih delova (priključnih užadi, prespoja, preveza, uzemljenja, napojnog i relejnog dela), kao i održavanje parametara šinskog strujnog kola u dozvoljenim granicama.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-18/st-1"
+    },
+    {
+     "tekst": "Priključni spojevi se čvrsto vezuju za šine tako da prelazni otpor spojeva bude što manji.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Periodična ispitivanja i merenja šinskih strujnih kola",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Redovno održavanje šinskih strujnih kola",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Provera električnih parametara šinskih strujnih kola i njihovo podešavanje, kao i električnih parametara pripadajućih izolovanih sastava, vrši se najmanje jednom u šest meseci.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-19/st-1"
+    },
+    {
+     "tekst": "Prilikom provera iz stava 1. ovog člana, potrebno je ispitati da li dolazi do sigurnog zauzeća šinskog strujnog kola kada se kratko spoji neki od njegovih pripadajućih izolovanih sastava.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-19/st-2"
+    },
+    {
+     "tekst": "Otpor izolacije izolovanog sastava, u uslovima najveće vlažnosti, ne može biti manji od 50 Ω.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Redovno održavanje detektora točka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom redovnog održavanja proverava se da li su svi delovi detektora točka čvrsto vezani za šinu i neoštećeni.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-20/st-1"
+    },
+    {
+     "tekst": "Neophodno je da rastojanje između šine i detektora točka koje je odredio proizvođač uvek bude u dozvoljenim granicama.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Periodična ispitivanja i merenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Redovno održavanje detektora točka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najmanje jednom u 90 dana vrše se sva podešavanja i merenja na detektoru točka prema uputstvu proizvođača i proverava da li detektor sigurno i pouzdano registruje svaku osovinu pri prelazu šinskog vozila preko njega.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Redovno održavanje pružnog dela auto-stop uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje pružnog dela auto-stop uređaja obuhvata sledeće aktivnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-1",
+       "tekst": "1) svaka dva meseca na pružnom delu auto-stop uređaja se proverava:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-1/pt-1",
+         "tekst": "(1) da uređaj nije mehanički oštećen;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-1/pt-2",
+         "tekst": "(2) da se uređaj nalazi na propisanom rastojanju u odnosu na bližu šinu;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-1/pt-3",
+         "tekst": "(3) da se uređaj nalazi na propisanoj visini u odnosu na bližu šinu;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-1/pt-4",
+         "tekst": "(4) da ne postoje oštećenja na pričvrsnom priboru;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-1/pt-5",
+         "tekst": "(5) da ne postoje oštećenja na kablu, zaštitnom crevu, kablovskim uvodnicama;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-2",
+       "tekst": "2) svakih šest meseci se specijalnim instrumentom za merenje kontroliše ispravnost pružnog auto-stop uređaja pri delovanju signala učestanosti:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-2/pt-1",
+         "tekst": "(1) 500 Hz;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-2/pt-2",
+         "tekst": "(2) 1.000 Hz;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-2/pt-3",
+         "tekst": "(3) 2.000 Hz."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1/t-3",
+       "tekst": "3) jednom godišnje vrši se provera funkcionalne ispravnosti pružnog dela auto-stop uređaja vozilom sa ugrađenim lokomotivskim delom auto-stop uređaja."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Redovno održavanje uređaja brojača osovina",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najmanje jednom u 90 dana proverava se da li prilikom prelaska bandaža točka preko brojačkog mesta (detektora točka) uređaj brojača osovina sigurno i pouzdano ubrojava, odnosno odbrojava svaku osovinu.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-23/st-1"
+    },
+    {
+     "tekst": "Najmanje jednom godišnje vrše se sva merenja i izmereni parametri podešavaju u propisanim granicama, prema uputstvu proizvođača.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Redovno održavanje staničnih relejnih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje staničnog relejnog signalno-sigurnosnog uređaja obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-24/st-1/t-1",
+       "tekst": "1) održavanje komandnog stola relejnog staničnog signalno-sigurnosnog uređaja i ekranskog prikaza MMI;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-24/st-1/t-2",
+       "tekst": "2) održavanje relejnog dela staničnog signalno-sigurnosnog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-24/st-1/t-3",
+       "tekst": "3) održavanje napojnog dela staničnog signalno-sigurnosnog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-24/st-1/t-4",
+       "tekst": "4) održavanje prostorija za smeštaj staničnih signalno-sigurnosnih uređaja."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Periodična ispitivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Redovno održavanje staničnih relejnih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanični signalno-sigurnosni uređaj se najmanje jednom godišnje, ako ovim pravilnikom nije drugačije propisano, detaljno funkcionalno ispituje i proverava da li se sve projektovane komande sigurno i pouzdano izvršavaju, uz ispunjenje svih sigurnosnih kriterijuma postavljenih projektom, kao i da li su svi izmereni parametri u zadatim granicama.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Redovno održavanje komandnog stola i ekranskog prikaza MMI",
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Redovno održavanje staničnih relejnih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komandni sto je ispravan ako se pri redovnom održavanju utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-1",
+       "tekst": "1) da svi komandni i pokazni elementi na komandnom stolu pravilno funkcionišu, da stanje uređaja odgovara datim komandama sa komandnog stola i stanju pokaznih elemenata na komandnom stolu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-2",
+       "tekst": "2) da su tasteri i menjači na komandnom stolu lako pokretljivi, da je njihovo vraćanje u prvobitni položaj sigurno, a da kontakti na menjačima i tasterima sigurno i pouzdano uspostavljaju strujne veze;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-3",
+       "tekst": "3) da se sve date komande sa komandnog stola izvršavaju sigurno i pouzdano, a tasteri za pokretanje skretnica čiji izolovani odseci pokazuju zauzeće, tasteri pozivnih signala, kao i ostali tasteri koji se izuzetno koriste, a njihovo nepravilno korišćenje može da dovede do ugrožavanja saobraćaja, ukoliko nemaju brojače kojima se registruje njihova upotreba, plombiraju se;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-4",
+       "tekst": "4) da su električne bravice bilo da se nalaze u komandnom stolu ili u posebnim ključevnim ormarima na terenu, uvek plombirane kod signalno-sigurnosnih uređaja sa ključevnom zavisnošću, kada je predviđeno prinudno vađenje ključeva skretničkih brava. Prinudno vađenje ključa skretničke brave iz električne bravice može se izvesti samo ukoliko se prethodno plombe na električnoj bravici raskinu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-5",
+       "tekst": "5) da su kablovski priključci i unutrašnje ožičenje komandnog stola izvedeni sigurno i pouzdano;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-6",
+       "tekst": "6) da je komandni sto plombiran ili pouzdano zaključan;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1/t-7",
+       "tekst": "7) da su ispunjeni svi zahtevi koje je proizvođač dao u tehničkim uslovima i da su izmereni parametri u zadatim granicama."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-1"
+    },
+    {
+     "tekst": "Ekranski prikaz MMI održava se prema uputstvu proizvođača.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Redovno održavanje relejnog dela staničnog signalno-sigurnosnog uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Redovno održavanje staničnih relejnih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Relejni deo staničnog signalno-sigurnosnog uređaja održava se tako da besprekorno funkcioniše i pouzdano izvršava sve projektovane komande, uz ispunjavanje postavljenih sigurnosnih zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-1"
+    },
+    {
+     "tekst": "Relejni deo staničnog signalno-sigurnosnog uređaja je ispravan ako se pri redovnom pregledu i kontroli rada utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-1",
+       "tekst": "1) da svi releji čvrsto leže na svojim mestima i njihovi kontakti pouzdano prekidaju, odnosno uspostavljaju strujna kola zavisno od datih komandi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-2",
+       "tekst": "2) da su u stanicama gde su uređaji izvedeni u vidu relejnih grupa, grupe plombirane na onim mestima koja su za to predviđena i čvrsto leže na relejnim ramovima;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-3",
+       "tekst": "3) da su u stanicama gde su uređaji izvedeni u slobodnom šemiranju, ispravni ostali elementi: otpornici, kondenzatori, transformatori, diode, žičane forme, priključne kleme, letovi itd.;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-4",
+       "tekst": "4) da su u stanicama u kojima na otvorenom prostoru postoje ranžirni ormari za lokalno postavljanje skretnica i iskliznica ili lokalni postavljači za putne prelaze, isti dobro zaptiveni, suvi, zaključani ili plombirani ukoliko je to predviđeno;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-5",
+       "tekst": "5) da su u stanicama gde postoji ključevna zavisnost signala i puta vožnje, ispunjeni sledeći uslovi:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-5/pt-1",
+         "tekst": "(1) da signal ne može pokazivati da je dozvoljena dalja vožnja ako sve skretnice i iskliznice u putu vožnje i u bočnoj zaštiti ovog puta vožnje nisu u pravilnom položaju;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-5/pt-2",
+         "tekst": "(2) da su svi ključevi skretničkih brava blokirani u ormanima ključevne zavisnosti ili u komandnom stolu sve dok signal koji je sa njima u zavisnosti dozvoljava dalju vožnju;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2/t-6",
+       "tekst": "6) da su ispunjeni svi drugi zahtevi koje je proizvođač naveo u tehničkim uslovima i da su izmereni parametri u zadatim granicama."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Redovno održavanje napojnog dela staničnog signalno-sigurnosnog uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Redovno održavanje staničnih relejnih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Neophodno je da napojni deo staničnog signalno-sigurnosnog uređaja pouzdano napaja odgovarajuće električne potrošače.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-1"
+    },
+    {
+     "tekst": "Ispravnost napojnog dela staničnog signalno-sigurnosnog uređaja potvrđuje se ako se prilikom redovnog pregleda i kontrole njegovog rada utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-1",
+       "tekst": "1) da su svi strujni osigurači originalni, tj. da odgovaraju jačini nazivne struje električnog kola, koje štite od preopterećenja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-2",
+       "tekst": "2) da su svi elementi i komponente čvrsto povezani;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-3",
+       "tekst": "3) da se ne pregrevaju primenjeni elementi i komponente;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-4",
+       "tekst": "4) da kontrolnici napona i struje ispravno funkcionišu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-5",
+       "tekst": "5) da je akumulatorska baterija dobro nalivena, čista i suva, da su napon i gustina elektrolita po ćelijama u dozvoljenim granicama odstupanja od odgovarajućih nazivnih vrednosti, da su priključne kleme dobro pritegnute, odnosno zavarene i da nisu oksidisale;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-6",
+       "tekst": "6) da je dizel-agregat ispravan, tj. da pri nestanku glavnog napajanja preuzima napajanje staničnog signalno-sigurnosnog uređaja automatski ili posebnom komandom, kako je to predviđeno projektom i da pritom daje potrebne napone u dozvoljenim granicama odstupanja u odnosu na odgovarajuće nazivne vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2/t-7",
+       "tekst": "7) da su ispunjeni svi drugi zahtevi koje je proizvođač naveo u tehničkim uslovima i da su izmerene veličine u zadatim granicama."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Redovno održavanje prostorija za smeštaj staničnih signalno-sigurnosnih uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Redovno održavanje staničnih relejnih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorije za smeštaj unutrašnjih delova staničnog signalno-sigurnosnog uređaja održavaju se čistim i suvim i u njima se obezbeđuju projektom zahtevani klimo-tehnički uslovi.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-29/st-1"
+    },
+    {
+     "tekst": "Pod u prostorijama iz stava 1. ovog člana prekriva se elektro izolacionim materijalom podesnim za jednostavno održavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-29/st-2"
+    },
+    {
+     "tekst": "Prostorije iz stava 1. ovog člana zaključavaju se, a ključevi plombiraju u kancelariji otpravnika vozova, ukoliko upravljač železničke infrastrukture nije odredio drugačije.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-29/st-3"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Redovno održavanje elektronske postavnice",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska postavnica i svi njeni sastavni delovi, kao i prateća računarska oprema, održavaju se na način i u rokovima koje je odredio proizvođač.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Redovno održavanje uređaja automatskog pružnog bloka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje uređaja automatskog pružnog bloka obuhvata održavanje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-31/st-1/t-1",
+       "tekst": "1) relejnog i napojnog dela uređaja u blok kućicama;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-31/st-1/t-2",
+       "tekst": "2) prostornih signala;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-31/st-1/t-3",
+       "tekst": "3) izolovanih šinskih strujnih kola bloka (izolovani odsek);"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-31/st-1/t-4",
+       "tekst": "4) uređaja brojača osovina."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Periodični pregledi i provere",
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Redovno održavanje uređaja automatskog pružnog bloka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Jednom godišnje, prilikom pregleda i provere rada uređaja automatskog pružnog bloka, potrebno je kontrolisati i obezbediti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-1",
+       "tekst": "1) da svi prostorni signali pokazuju pravilne signalne znake koji odgovaraju datim komandama;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-2",
+       "tekst": "2) da uređaji za promenu smera vožnje u oba pravca sigurno funkcionišu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-3",
+       "tekst": "3) da promenu smera vožnje može izvršiti stanica koja poseduje smer;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-4",
+       "tekst": "4) da su ormari i blok-kućice kod prostornih signala pouzdano zaključani i dobro zaptiveni protiv prodiranja vlage i prašine;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-5",
+       "tekst": "5) da su svi elementi u ormarima i blok-kućicama kod prostornih signala dobro pritvrđeni i da sigurno funkcionišu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-6",
+       "tekst": "6) da su kleme spojnih vodova dobro pritegnute a lemljeni nastavci na kablovima ispravni;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-7",
+       "tekst": "7) da su strujni osigurači ispravni i da odgovaraju nazivnim vrednostima naznačenim u šemama odnosnih strujnih kola;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-8",
+       "tekst": "8) da su akumulatorske baterije u ispravnom stanju, prema uputstvu proizvođača;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-9",
+       "tekst": "9) da jačina struje u strujnim kolima sijalica ili „LED” signalnih modula prostornih signala nije veća od nazivne jačine;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-10",
+       "tekst": "10) da kada prostorni signal pokazuje signalni znak „Stoj”, pozadnji signal pokazuje signalni znak „Oprezno, očekuj Stoj”;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-11",
+       "tekst": "11) da kada se napravi kratka veza na prostornom izolovanom šinskom strujnom kolu bloka (izolovani odsek) ili zauzeće na brojačkom odseku, pozadnji prostorni signal pokazuje signalni znak „Stoj” a prostorni signal ispred ovog signala pokazuje signalni znak „Oprezno, očekuj Stoj”;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-12",
+       "tekst": "12) da kada se napravi kratka veza na prostornom izolovanom šinskom strujnom kolu bloka (izolovani odsek) ili zauzeće na brojačkom odseku pa se na prostornom signalu, koji stoga pokazuje signalni znak „Stoj”, crvena sijalica izvadi iz ležišta ili prekinu strujna kola „LED” signalnog modula za crvenu svetlost, pozadnji signal pokazuje signalni znak „Stoj”, iako prostorni odsek koji pozadnji signal redovno štiti nije zauzet. Ovaj slučaj pokazuje se alarmom na postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1/t-13",
+       "tekst": "13) da na relejnim ramovima svi releji čvrsto leže na svojim mestima, da njihovi kontakti pouzdano prekidaju i uspostavljaju strujna kola saglasno projektnoj dokumentaciji, kao i da su relejne grupe uredno plombirane."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje uređaja za osiguranje putnih prelaza u nivou obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33/st-1/t-1",
+       "tekst": "1) održavanje postavnih sprava branika i njihovih sastavnih delova;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33/st-1/t-2",
+       "tekst": "2) održavanje drumskih svetlosnih signala na putnom prelazu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33/st-1/t-3",
+       "tekst": "3) održavanje uključno/isključnih elemenata putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33/st-1/t-4",
+       "tekst": "4) održavanje kontrolnih svetlosnih signala na pruzi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33/st-1/t-5",
+       "tekst": "5) održavanje komandno-kontrolnog i napojnog dela uređaja."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Periodična ispitivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispitivanje funkcionalne ispravnosti uređaja za osiguranje putnog prelaza u nivou i njegovih sastavnih delova vrši se najmanje jednom u šest meseci.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Redovno održavanje polubranika/branika i njihovih postavnih sprava",
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri redovnom održavanju polubranika/branika i njihovih postavnih sprava proverava se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1/t-1",
+       "tekst": "1) da postavni mehanizam polubranika/branika pravilno funkcioniše;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1/t-2",
+       "tekst": "2) da su svi njegovi sastavni delovi podmazani i ispravni;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1/t-3",
+       "tekst": "3) da kućište postavne sprave stoji vertikalno i stabilno je pričvršćeno za temelj;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1/t-4",
+       "tekst": "4) da polubranik/branik i postavna sprava ne ulazi u slobodan profil pruge;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1/t-5",
+       "tekst": "5) da su polubranici/branici pravilno obojeni i uočljivi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1/t-6",
+       "tekst": "6) da su svetlosni pokazivači na polubraniku/braniku ispravni."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Redovno održavanje putnih svetlosnih signala na putnom prelazu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri redovnom održavanju putnih svetlosnih signala na uređaju putnog prelaza proverava se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-36/st-1/t-1",
+       "tekst": "1) da li kod vađenja sijalica crvene svetlosti ili prekida strujnih kola „LED” signalnog modula, kada je uređaj putnog prelaza aktiviran, dolazi do pojave kvara na uređaju putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-36/st-1/t-2",
+       "tekst": "2) da li se informacija o pojavi smetnje ili kvara na putnom svetlosnom signalu prenosi u službeno mesto u kome postoji kontrola stanja putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-36/st-1/t-3",
+       "tekst": "3) da li su ploče i stubovi putnih svetlosnih signala putnog prelaza pravilno postavljene u odnosu na put i pravilno obojene;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-36/st-1/t-4",
+       "tekst": "4) da li zvono na putnom prelazu ispravno funkcioniše."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Redovno održavanje uključno/isključnih elemenata putnog prelaza",
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri redovnom održavanju uključnih/isključnih elemenata za aktiviranje/deaktiviranje uređaja putnog prelaza proverava se da li isti pravilno funkcionišu, da li su postavljeni u odnosu na šinu na propisan način, kao i da li su kablovi i priključni pribor u pravilnom i ispravnom stanju.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-37/st-1"
+    },
+    {
+     "tekst": "Ukoliko se radi o magnetnim, elektromagnetnim, elektronskim ili mehaničkim uključnim/isključnim elementima, proverava se da li je rastojanje uključnih/isključnih elemenata od šine u vrednostima koje je proizvođač preporučio, kao i da li je prostor oko uključnih/isključnih elemenata očišćen od zemlje i tucanika.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-37/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Redovno održavanje kontrolnih signala",
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri redovnom održavanju kontrolnih signala proverava se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-1",
+       "tekst": "1) da li su kontrolni signali pravilno označeni;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-2",
+       "tekst": "2) vidljivost signala;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-3",
+       "tekst": "3) uzemljenje signala;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-4",
+       "tekst": "4) ispravnost signalnih svetiljki;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-5",
+       "tekst": "5) da li kontrolni signal pokazuje propisane signalne znake u slučajevima:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-5/pt-1",
+         "tekst": "(1) ispravnog rada uređaja putnog prelaza;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1/t-5/pt-2",
+         "tekst": "(2) prilikom pojave smetnji ili kvara na uređaju putnog prelaza."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Redovno održavanje komandno-kontrolnog i napojnog dela uređaja putnog prelaza",
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Redovno održavanje uređaja za osiguranje putnog prelaza u nivou",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri redovnom održavanju komandno-kontrolnog dela uređaja putnog prelaza, proverava se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1/t-1",
+       "tekst": "1) da li kod uključenog uređaja za osiguranje putnog prelaza, kada se prekine strujno kolo za kontrolu celovitosti branika/polubranika, dolazi do signalisanja pojave kvara;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1/t-2",
+       "tekst": "2) da li kod uključenog uređaja za osiguranje putnog prelaza, kada postoji zavisnost pokazivanja prostornog signala koji štiti prostorni odsek na kome se nalazi putni prelaz od stanja uređaja za osiguranje putnog prelaza, u slučaju prekida strujnog kola za kontrolu celovitosti branika/polubranika dolazi do promene pokazivnja na prostornom signalu sa signalnog znaka koji dozvoljava dalju vožnju na signalni znak koji zabranjuje dalju vožnju;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1/t-3",
+       "tekst": "3) da li kod uključenog uređaja za osiguranje putnog prelaza sa kontrolnim pružnim signalima, kada se prekine strujno kolo za kontrolu celovitosti branika/polubranika, dolazi do promene pokazivanja na kontrolnom pružnom signalu sa signalnog znaka „Uređaj na putnom prelazu ispravan” na signalni znak „Uređaj na putnom prelazu u kvaru”;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1/t-4",
+       "tekst": "4) da li kod uključenog uređaja za osiguranje putnog prelaza, kada se prekine strujno kolo za kontrolu celovitosti branika/polubranika, dolazi do signalisanja kvara u službenom mestu u kome se vrši kontrola stanja putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1/t-5",
+       "tekst": "5) da li su akumulatorske baterije dobro nalivene, čiste i suve, da su napon i gustina elektrolita po ćelijama u dozvoljenim granicama odstupanja od odgovarajućih nazivnih vrednosti, da su priključne kleme dobro pritegnute, odnosno zavarene i da nisu oksidisale;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1/t-6",
+       "tekst": "6) da li je napojni deo uređaja ispravan."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Redovno održavanje TK-uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje TK-uređaja obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1/t-1",
+       "tekst": "1) održavanje centralnog dela uređaja telekomande saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1/t-2",
+       "tekst": "2) održavanje svetlosnog panoa ili monitora TK-uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1/t-3",
+       "tekst": "3) održavanje perifernih delova TK-uređaja (satelita u stanicama);"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1/t-4",
+       "tekst": "4) održavanje napojnog dela TK-uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1/t-5",
+       "tekst": "5) održavanje spojnih puteva centralnog dela TK-uređaja sa perifernim delovima – satelitima;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1/t-6",
+       "tekst": "6) održavanje prostorija u kojima su smešteni TK-uređaji."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Ispravnost TK-uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Redovno održavanje TK-uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "TK-uređaj smatra se ispravnim ako se pri redovnom pregledu i kontroli njegovog rada utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-41/st-1/t-1",
+       "tekst": "1) da se komande poslate perifernim delovima – satelitima u stanicama ispravno formiraju u centralnom delu uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-41/st-1/t-2",
+       "tekst": "2) da se komande poslate stanicama sigurno prenose do perifernih delova – satelita;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-41/st-1/t-3",
+       "tekst": "3) da se kontrole o stanju staničnog signalno-sigurnosnog uređaja verodostojno prenose do svetlosnog panoa ili monitora u TK centru."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-41/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "12. Redovno održavanje signalnih kablova i kablovskog pribora",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje signalnih kablova i kablovskog pribora obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1/t-1",
+       "tekst": "1) održavanje kablovske trase i oznaka na trasi podzemnog kabla;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1/t-2",
+       "tekst": "2) održavanje poklopaca na šahtovima kanalizacije;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1/t-3",
+       "tekst": "3) održavanja uporišta i nosača vazdušnog kabla;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1/t-4",
+       "tekst": "4) održavanja prostorija u kojima se nalaze kablovski razdelnici, ramovi i drugi delovi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1/t-5",
+       "tekst": "5) održavanja kablovskih ormana i kablovskih glava;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1/t-6",
+       "tekst": "6) kontrolisanja otpora izolacije svake žile kabla i omskog otpora bakarnih kabl-žila."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Pregled signalnih kablova",
+   "deo": null,
+   "glava": null,
+   "odeljak": "12. Redovno održavanje signalnih kablova i kablovskog pribora",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bakarni signalni kablovi ispravni su ako se pri pregledu utvrdi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-1",
+       "tekst": "1) da su oznake na trasi podzemnog kabla i poklopci na šahtovima kablovske kanalizacije na mestu, u ispravnom stanju, pravilno obojeni i dobro uočljivi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-2",
+       "tekst": "2) da kablovska trasa nije oštećena klizanjem, potkopavanjem zemljišta, nanosom mulja i sl.;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-3",
+       "tekst": "3) da su kod vazdušnog kabla ispravna sva uporišta, nosači kabla, čelično uže koje nosi kabl i spojna mesta kabla;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-4",
+       "tekst": "4) da su prostorije u kojima se nalaze kablovski razdelnici, ramovi, kabl-glave i regleta za razvod kabl-žila čisti, suvi i provetreni, kontaktni delovi i utikači čisti od prašine i zarđalosti, sve kleme dobro zategnute i da letovani kablovski priključci obezbeđuju sigurnu vezu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-5",
+       "tekst": "5) da su kablovski razdelnici ugrađeni na otvorenom prostoru dobro zaptiveni;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-6",
+       "tekst": "6) da otpor izolacije svake žile bakarnog signalnog kabla u odnosu na ostale žile tog kabla i u odnosu na zemlju nije manji od 5 MΩ na 1 km dužine;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-7",
+       "tekst": "7) da omski otpor bakarnih žila po jednom kilometru nije veći od:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-7/pt-1",
+         "tekst": "(1) 30 Ω, za žile prečnika 0,9 mm;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-7/pt-2",
+         "tekst": "(2) 24 Ω, za žile prečnika 1,0 mm;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-7/pt-3",
+         "tekst": "(3) 13 Ω, za žile prečnika 1,4 mm;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1/t-7/pt-4",
+         "tekst": "(4) 11 Ω, za žile prečnika 1,5 mm."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-1"
+    },
+    {
+     "tekst": "Kablovski šahtovi i kanalizacije, kao i trasa kabla pregledaju se i čiste jednom godišnje.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-2"
+    },
+    {
+     "tekst": "Pregled kablovskih ormana, kablovskih glava, razdelnika i ramova obavlja se pri svakom redovnom pregledu signalno-sigurnosnih postrojenja.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-3"
+    },
+    {
+     "tekst": "Merenje i kontrola električnih karakteristika kabla obavlja se najmanje jednom u tri godine.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-4"
+    },
+    {
+     "tekst": "Posle otklanjanja bilo kakve smetnje ili kvara na kablu, vrši se merenje i kontrola električnih karakteristika kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-5"
+    },
+    {
+     "tekst": "Optički signalni kablovi održavaju se na način i prema uputstvu proizvođača.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43/st-6"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Redovno održavanje mehaničkih signala i predsignala",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje mehaničkog signala i predsignala vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1/t-1",
+       "tekst": "1) zamenom oštećenih obojenih signalnih stakala i njihovim dovođenjem u pravilan položaj u odnosu na svetiljku;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1/t-2",
+       "tekst": "2) čišćenjem i bojenjem svih delova signala i predsignala;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1/t-3",
+       "tekst": "3) podmazivanjem delova koji se pri kretanju međusobno taru;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1/t-4",
+       "tekst": "4) obezbeđenjem lake pokretljivosti delova koji se kreću;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1/t-5",
+       "tekst": "5) proverom da li je obezbeđena propisana vidljivost signala i predsignala u zavisnosti od brzine;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1/t-6",
+       "tekst": "6) funkcionalnom proverom svetlosnih izvora na signalu odnosno predsignalu."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-1"
+    },
+    {
+     "tekst": "Najmanje jednom u dve godine proverava se da li signal odnosno predsignal, kada dođe do prekida žicovoda, automatski pokazuje stroži signalni pojam.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44/st-2"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Redovno održavanje žicovoda",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje stubova i konzola žicovoda vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-1",
+       "tekst": "1) učvršćivanjem svih labavih stubova i konzola;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-2",
+       "tekst": "2) regulisanjem nategnutosti žicovoda pomoću žičanih zatezača, minimum dva puta godišnje, u zavisnosti od dužine trase i temperaturnih promena;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-3",
+       "tekst": "3) učvršćivanjem labavih i zamenom oštećenih točkova;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-4",
+       "tekst": "4) zamenom žice čiji je prečnik smanjen za više od 1 mm;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-5",
+       "tekst": "6) čišćenjem podzemnih kanala i šahtova;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-6",
+       "tekst": "7) podmazivanjem koturova i čišćenjem trase žicovoda od korova, snega i leda;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-7",
+       "tekst": "8) zamenom lanaca u žicovodnoj trasi kod kojih je prečnik karika smanjen za više od 1 mm ili su naprsle;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-8",
+       "tekst": "9) proverom da li kompenzatori žicovoda trajno održavaju propisani napon u žicovodu od 70 do 80 kg;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1/t-9",
+       "tekst": "10) proverom da li u slučaju kidanja žicovoda isti obezbeđuju da signal pokazuje signalni znak „Stoj”, odnosno da predsignal pokazuje signalni znak „Očekuj Stoj”, sve dok se prekinuti žicovod ne opravi."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Redovno održavanje mehaničkih skretničkih postavnica",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje skretničke postavne i zasunske sprave vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1/t-1",
+       "tekst": "1) učvršćivanjem skretničke postavne i zasunske sprave za skretnicu, ako je u toku upotrebe došlo do slabljenja njihove čvrste veze;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1/t-2",
+       "tekst": "2) otklanjanjem nedostataka koji uslovljavaju da hod skretnice ne odgovara hodu skretničke postavne sprave, odnosno da skretnička postavna sprava završava hod pre nego što se skretnica postavi u krajnji položaj i u tom položaju pritvrdi;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1/t-3",
+       "tekst": "3) proverom da se u postavnici ne pokazuje propisana kontrola da je skretnica ispravno postavljena, ukoliko se između jezička i naležne šine postavi etalon-pločica debljine veće od 4 mm;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1/t-4",
+       "tekst": "4) čišćenjem skretničkih postavnih i zasunskih sprava, kao i podmazivanjem njihovih pokretnih delova koji se taru;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1/t-5",
+       "tekst": "5) osiguranjem zavrtnja, navrtki i klinova protiv odvijanja odnosno ispadanja kontranavrtkama i rascepkama;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1/t-6",
+       "tekst": "6) zamenom zavarenih i neispravnih čivija za kontrolu presečenja skretničkih postavnih sprava ispravnim, odnosno nezavarenim i žigosanim čivijama, kao i njihovim plombiranjem na mestu ugradnje."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Redovno održavanje mehaničkih skretničkih brava",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skretnička brava smatra se ispravnom ako:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-47/st-1/t-1",
+       "tekst": "1) je stalno čvrsto i sigurno utvrđena za glavnu šinu skretnice i kada pri zaključanoj bravi priljubljeni jezičak skretnice nije odvojen od naležne glavne šine više od 4 mm;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-47/st-1/t-2",
+       "tekst": "2) je otklon odljubljenog jezička skretnice, kada je skretnica sa zatvaračem jezička zaključana standardnom skretničkom bravom, takav da šip brave ne dodiruje odljubljeni jezičak, nego je vrh šipa udaljen od jezička najmanje 5 mm;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-47/st-1/t-3",
+       "tekst": "3) je otklon odljubljenog jezička skretnice takav da jezičak pri prebacivanju skretnice zaključane skretničkom bravom dodirne šip brave najmanje 5 mm pre nego što se završi prva faza prebacivanja skretnice;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-47/st-1/t-4",
+       "tekst": "4) je redovno čista i podmazana."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": "Redovno održavanje mehaničkih iskliznica",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje iskliznice vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-48/st-1/t-1",
+       "tekst": "1) pričvršćivanjem iskliznice za šinu i pragove ako je veza oslabljena;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-48/st-1/t-2",
+       "tekst": "2) pritezanjem zavrtnja i matica na iskliznici ako su u toku upotrebe popustili;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-48/st-1/t-3",
+       "tekst": "3) čišćenjem iskliznice i podmazivanjem svih njenih pokretnih delova koji se međusobno taru;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-48/st-1/t-4",
+       "tekst": "4) obezbeđivanjem stalne zavisnosti između signalnog znaka na signalu i položaja iskliznice."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Redovno održavanje kancelarijskog komandnog blok aparata",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Smatra se da je kancelarijski komandni blok-aparat pravilno održavan i ispravan ako su trajno obezbeđeni sledeći uslovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-1",
+       "tekst": "1) na kancelarijskom komandnom blok-aparatu postoje i pravilno funkcionišu sve zavisnosti između blok-aparata i izvršnih postavnica priključenih na blok-aparat koje su predviđene šemom zabravljenja, a postoji i kontrola odobrenih vožnji;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-2",
+       "tekst": "2) u sanduku zavisnosti kancelarijskog komandnog blok-aparata osovine, lenjiri i elementi zavisnosti su na mestu, u ispravnom stanju, čisti i podmazani;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-3",
+       "tekst": "3) kada je data komanda za postavljanje jednog puta vožnje, sve ostale komande koje ugrožavaju dati put vožnje su blokirane i ne postoji mogućnost njihovog prinudnog otvaranja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-4",
+       "tekst": "4) lenjiri, osovine i elementi zavisnosti u sanduku nemaju nedozvoljena pomeranja nastala usled pohabanosti delova koji se u radu međusobno taru, zarđalosti i dotrajalosti materijala, što bi poremetilo određene zavisnosti na kancelarijskom komandnom aparatu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-5",
+       "tekst": "5) električne blok-jedinice su trajno ispravne, kontaktne poluge slobodne i bez trenja kada se obrću oko svojih osovina, jezgra elektromagneta bez remanentnog magnetizma, kotva elektromagneta se ne lepi i uvek je dovoljno privučena;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-6",
+       "tekst": "6) magneti blok-induktora su dovoljno jaki da pri okretanju ručice induktora brzinom od oko 150 obrtaja u minuti induktor daje pulsirajuću struju napona najmanje 45 V, a naizmeničnu struju napona najmanje 60 V;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1/t-7",
+       "tekst": "7) odstojanje polova induktora od njegovog ankera nije manje od 0,3 mm na ma kom delu ankera."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "Redovno održavanje mehaničke signalno-sigurnosne postavnice",
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Redovno održavanje mehaničkih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mehaničke signalno-sigurnosne postavnice smatraju se ispravnim i pravilno održavanim ako su ispunjeni sledeći uslovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-1",
+       "tekst": "1) na postavnici postoje i pravilno funkcionišu sve zavisnosti između postavnice i odnosnog kancelarijskog komandnog aparata i sve međusobne zavisnosti postavnih poluga i organa za zabravljenje puteva vožnji na samoj postavnici kako su predviđene šemom zabravljenja, a postoji i kontrola postavljenih vožnji;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-2",
+       "tekst": "2) hod postavnih poluga pri njihovom pokretanju je lak i bez trenja, a sila potrebna za prebacivanje postavnih poluga nije veća od 30 kg;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-3",
+       "tekst": "3) u sanduku zavisnosti postavnice su osovine, lenjiri i elementi zavisnosti na mestu, u ispravnom stanju i nemaju suvišna i nedozvoljena pomeranja nastala usled pohabanosti delova koji se u radu međusobno taru, zarđalosti i dotrajalosti materijala, što bi poremetilo određene zavisnosti na postavnici;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-4",
+       "tekst": "4) sa postavnice se može postaviti samo onaj put vožnje koji je komandovan sa odnosnog kancelarijskog komandnog aparata, a svi ostali putevi vožnje koji se mogu postaviti sa odnosne postavnice i koji ugrožavaju postavljeni put vožnje su blokirani;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-5",
+       "tekst": "5) kod postavnica sa ključevnom zavisnošću puteva vožnji i signala:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-5/pt-1",
+         "tekst": "(1) signali se ne mogu postaviti da pokazuju signalni znak „Slobodno” sve dok svi ključevi skretničkih brava nisu postavljeni u odnosne brave na postavnici i te brave otključane;"
+        },
+        {
+         "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1/t-5/pt-2",
+         "tekst": "(2) kada se signal postavi da pokazuje signalni znak „Slobodno”, neophodno je da ostali signali koji ugrožavaju dozvoljenu vožnju, kao i ključevi brava koji omogućavaju i obezbeđuju tu vožnju budu blokirani."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "14. Redovno održavanje uređaja na spuštalici ranžirne stanice",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno održavanje uređaja na spuštalici ranžirne stanice obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-1",
+       "tekst": "1) održavanje signala;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-2",
+       "tekst": "2) održavanje elektropostavnih skretničkih sprava;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-3",
+       "tekst": "3) održavanje kolosečnih kočnica;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-4",
+       "tekst": "4) održavanje izolovanih odseka;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-5",
+       "tekst": "5) održavanje komandnog stola;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-6",
+       "tekst": "6) održavanje napojnog dela uređaja;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-7",
+       "tekst": "7) održavanje uređaja automatike skretnica;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-8",
+       "tekst": "8) održavanje uređaja automatike kolosečnih kočnica;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1/t-9",
+       "tekst": "9) održavanje radara, fotodetektora, detektora težine magnetnih kontakata i ostalih spoljnih uređaja koji daju informacije uređaju za upravljanje kolosečnim kočnicama prilikom raspuštanja vozova."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": "Periodična ispitivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "14. Redovno održavanje uređaja na spuštalici ranžirne stanice",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najmanje jednom u 12 meseci vrši se funkcionalno ispitivanje celokupnog uređaja u ranžirnoj stanici.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-52/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "15. Redovno održavanje pojedinih delova uređaja spuštalice",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji na spuštalici ranžirne stanice u procesu redovnog održavanja, održavaju se tako:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1/t-1",
+       "tekst": "1) da signali na spuštalici ranžirne stanice ispravno funkcionišu i ispravno pokazuju signalne znake kojima se vrši ranžiranje u zoni spuštalice;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1/t-2",
+       "tekst": "2) da se skretničke elektropostavne sprave održavaju u skladu sa odredbama čl. 11–13. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1/t-3",
+       "tekst": "3) da kolosečne kočnice sa pripadajućim pogonskim delovima ispravno funkcionišu i bezbedno koče kola koja prelaze preko njih sa efektima koji odgovaraju pozicijama kočenja, koje su prema težini, brzini i ostalim elementima odabrane za nailazeća kola;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1/t-4",
+       "tekst": "4) da uređaj automatike skretnica pri raspuštanju vozova ispravno funkcioniše;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1/t-5",
+       "tekst": "5) da uređaj automatike kolosečnih kočnica koji služi za upravljanje kolosečnim kočnicama ispravno funkcioniše i sigurno radi u svim režimima kočenja, nezavisno od toga da li pozicije bira operator sa komandnog stola ili se one automatski formiraju elektronskom obradom podataka dobijenih od spoljnih organa za svaka kola ili grupu kola koja nailaze na kočnicu;"
+      },
+      {
+       "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1/t-6",
+       "tekst": "6) da radari, fotodetektori, detektori težine, magnetni i šinski kontakti i ostali spoljni organi ispravno funkcionišu i daju verodostojne podatke neophodne za biranje pozicija kočenja u odnosu na odabrani režim rada."
+      }
+     ],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "16. Redovno održavanje ostalih signalno-sigurnosnih uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje signalno-sigurnosnih uređaja koji nisu obuhvaćeni čl. 1–53. ovog pravilnika, vrši se u skladu sa uputstvima proizvođača.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-54/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": "16. Redovno održavanje ostalih signalno-sigurnosnih uređaja",
+   "pododeljak": "IV. Završne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o održavanju signalno-sigurnosnih uređaja („Službeni glasnik RSˮ, broj 80/15).",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-55/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "16. Redovno održavanje ostalih signalno-sigurnosnih uređaja",
+   "pododeljak": "IV. Završne odredbe",
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-odrzavanju-signalno-sigurnosnih-uredjaja/cl-56"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "56",
+   "tekst": [
+    "Broj 340-1196/2020",
+    "U Beogradu, 3. novembra 2020. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r."
+   ]
+  }
+ ]
+}

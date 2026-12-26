@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzaju-obrasca-sertifikata-dobre-laboratorijske-prakse-podacima-koji-se-upis",
+  "naziv": "Pravilnik o sadržaju obrasca sertifikata Dobre laboratorijske prakse, podacima koji se upisuju u Registar izdatih sertifikata, kao i načinu vođenja Registra",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "115"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "100/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/25652936-ac43-4051-ab11-43ba30cf9af3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/25652936-ac43-4051-ab11-43ba30cf9af3?lawActId=422813",
+    "pis_guid": "25652936-ac43-4051-ab11-43ba30cf9af3",
+    "pis_id": 422813,
+    "verzija_guid": "EBDC7B29-0753-4189-9891-83E7E59F5760",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/100/3",
+    "glasnici_u_pis": [
+      "100/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aa776cec9153c7d1a13b26d0e64147e9b66815d11178a116074f1e296c99eb17",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

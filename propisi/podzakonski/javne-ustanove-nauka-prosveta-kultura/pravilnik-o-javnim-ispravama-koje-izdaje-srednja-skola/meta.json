@@ -1,0 +1,85 @@
+{
+  "id": "pravilnik-o-javnim-ispravama-koje-izdaje-srednja-skola",
+  "naziv": "Pravilnik o javnim ispravama koje izdaje srednja škola",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-srednjem-obrazovanju-i-vaspitanju",
+      "clanovi": [
+        "79"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "6. Srednje obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-09-07"
+    },
+    {
+      "broj": "34/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-28"
+    },
+    {
+      "broj": "49/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9f93c23-ac36-41d1-bd06-95fe18103f9f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9f93c23-ac36-41d1-bd06-95fe18103f9f?lawActId=440162",
+    "pis_guid": "e9f93c23-ac36-41d1-bd06-95fe18103f9f",
+    "pis_id": 440162,
+    "verzija_guid": "98ed993c-ba95-4ee7-8eab-0949b418b681",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/102/6",
+    "glasnici_u_pis": [
+      "102/2022",
+      "34/2023",
+      "49/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7cb0a14e46862594310571d7bace3dbadd0ad34344ca7cdf378486984e698908",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

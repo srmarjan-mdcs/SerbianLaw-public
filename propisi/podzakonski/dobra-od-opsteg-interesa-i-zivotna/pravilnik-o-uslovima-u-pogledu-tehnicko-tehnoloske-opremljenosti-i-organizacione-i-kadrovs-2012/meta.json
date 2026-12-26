@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-tehnicko-tehnoloske-opremljenosti-i-organizacione-i-kadrovs-2012",
+  "naziv": "Pravilnik o uslovima u pogledu tehničko-tehnološke opremljenosti i organizacione i kadrovske osposobljenosti za obavljanje poslova u oblasti upravljanja vodama, kao i o načinu vođenja evidencije izdatih i oduzetih licenci",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, trgovine, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "112"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-28"
+    },
+    {
+      "broj": "57/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "27/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-07"
+    },
+    {
+      "broj": "24/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-03-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5f9bcf27-ce56-4739-9eb7-226465703eaa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5f9bcf27-ce56-4739-9eb7-226465703eaa?lawActId=437034",
+    "pis_guid": "5f9bcf27-ce56-4739-9eb7-226465703eaa",
+    "pis_id": 437034,
+    "verzija_guid": "fc28fec2-1826-4c7a-a41d-89751d2905e9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/23/5",
+    "glasnici_u_pis": [
+      "23/2012",
+      "57/2013",
+      "27/2023",
+      "24/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "515352cd896054d4ba171bc5e17647cbfa6d883b9573af553af9c8fa1c88ea6e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[57/2013].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 23/2012, 27/2023, 24/2024; registar: 23/2012, 57/2013, 27/2023, 24/2024"
+    }
+  ]
+}

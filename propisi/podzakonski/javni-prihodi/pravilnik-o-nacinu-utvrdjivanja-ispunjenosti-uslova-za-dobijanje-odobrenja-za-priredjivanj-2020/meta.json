@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-utvrdjivanja-ispunjenosti-uslova-za-dobijanje-odobrenja-za-priredjivanj-2020",
+  "naziv": "Pravilnik o načinu utvrđivanja ispunjenosti uslova za dobijanje odobrenja za priređivanje posebnih igara na sreću na automatima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    },
+    {
+      "broj": "31/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb752b7b-18f4-4e6c-9a25-4ce6ea515af0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb752b7b-18f4-4e6c-9a25-4ce6ea515af0?lawActId=438528",
+    "pis_guid": "fb752b7b-18f4-4e6c-9a25-4ce6ea515af0",
+    "pis_id": 438528,
+    "verzija_guid": "e6417a01-c0b3-4966-bd5f-33f1e3ceb3c7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/152/10",
+    "glasnici_u_pis": [
+      "152/2020",
+      "31/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09025660a16accc65a61c5672a1de6c396539c2d93e8f4ac033fd25c29ba4012",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

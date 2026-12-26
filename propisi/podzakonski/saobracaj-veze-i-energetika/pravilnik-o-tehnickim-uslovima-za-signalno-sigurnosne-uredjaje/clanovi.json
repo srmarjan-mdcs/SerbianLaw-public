@@ -1,0 +1,2235 @@
+{
+ "akt": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje",
+ "verzija": "71/2026",
+ "uvod": [
+  "Na osnovu člana 34. stav 3. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RSˮ, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o tehničkim uslovima za signalno-sigurnosne uređaje",
+  "\"Službeni glasnik RS\", br. 118 od 9. decembra 2021, 66 od 17. jula 2026, 71 od 31. jula 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "118/2021",
+  "66/2026",
+  "71/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se tehnički uslovi za signalno-sigurnosne uređaje (u daljem tekstu: SS uređaji).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Definicije",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-1",
+       "tekst": "1) detektor točka je deo SS uređaja koji registruje prelaz venca točka preko dela šine gde je ugrađen;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-2",
+       "tekst": "2) ispravno stanje uređaja je takvo funkcionalno stanje uređaja u kome nema detektovanih smetnji ili kvarova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-3",
+       "tekst": "3) kvar je tehnička neispravnost koja dovodi do ispada iz rada uređaja ili pojedinog njegovog dela;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-4",
+       "tekst": "4) LED (LED-light emitting diode) je dioda koja emituje svetlo;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-5",
+       "tekst": "5) nivo integriteta sigurnosti (safety integrity level – SIL) je verovatnoća da će sigurnosni uređaj na zadovoljavajući način izvršiti sigurnosne funkcije uz zadate uslove i u zadatom vremenskom intervalu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-6",
+       "tekst": "6) postavna sprava putnog prelaza sa polubranikom ili branikom je deo uređaja za osiguranje pružnog prelaza (u daljem tekstu: PP), kojim se zatvara saobraćaj na kolovoznim trakama koje vode ka PP s obe strane železničke pruge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-7",
+       "tekst": "7) prerezivost skretničke postavne sprave je tehnička karakteristika skretničke postavne sprave koja omogućuje da prilikom presecanja skretnice od strane železničkog vozila koje se kreće brzinom do 30 km/h, ne nastanu nikakva oštećenja na samoj spravi ni na poteznoj i zabravnim polugama za vezu sa skretničkim jezičcima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-8",
+       "tekst": "8) put pretrčavanja je deo koloseka koji je slobodan iza signala koji pokazuje signalni znak „Stojˮ kada je put vožnje postavljen za saobraćaj vozova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-9",
+       "tekst": "9) semafori su delovi uređaja za osiguranje PP koji služe za upozorenje učesnika drumskog saobraćaja o približavanju železničkog vozila PP;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-10",
+       "tekst": "10) sigurnosna analiza je postupak kojim se ispituje otpornost SS uređaja na pojavu stanja opasnog za bezbednost železničkog saobraćaja kod nastanka bilo kojeg od mogućih kvarova na nekoj od ugrađenih komponenti ili delova SS uređaja u svim radnim stanjima uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-11",
+       "tekst": "11) signalno rele je rele sa prinudnom zavisnošću kontakata tako da se nijedan radni kontakt ne zatvora dok svi mirni kontakti nisu prekinuli i obrnuto;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-12",
+       "tekst": "12) smetnja je tehnička neispravnost uređaja koja ne ugrožava njegov dalji rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-13",
+       "tekst": "13) telekomanda saobraćaja je uređaj kojim se iz jednog centra vrši daljinsko upravljanje i nadzor nad SS uređajima na jednoj ili više deonica pruge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-14",
+       "tekst": "14) uključna, odnosno isključna tačka je mesto na kome se postavlja uključni-isključni deo uređaja pomoću koga se automatski uključuje, odnosno isključuje uređaj za osiguranje PP;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-15",
+       "tekst": "15) uređaji automatskog pružnog bloka su SS uređaji koji služe za kontrolu zauzetosti međustaničnog rastojanja, podelom istog na veći broj blok odseka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1/t-16",
+       "tekst": "16) uređaji međustanične zavisnosti su pružni SS uređaji koji služe za kontrolu zauzetosti celog međustaničnog rastojanja koje čini jedan prostorni odsek."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Opšti tehnički uslovi za SS uređaje",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehnički uslovi za SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Opšti tehnički uslovi koje ispunjavaju SS uređaji su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-1",
+       "tekst": "1) da omoguće bezbedno odvijanje saobraćaja za brzine do 160 km/h;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-2",
+       "tekst": "2) konstruktivno i šemotehnički SS uređaji izrađuju se u relejnoj tehnici, elektronskoj tehnici ili kombinacijom ovih tehnika. Elektronski uređaji su usglašeni sa SRPS EN 50126-1, SRPS EN 50126-2, SRPS EN 50128, SRPS EN 50129, SRPS EN 50159;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3",
+       "tekst": "3) SS uređaj konstruiše se tako da u slučaju nastanka pojedinačnog kvara ili prekida rada bilo kog sklopa ili dela uređaja onemogući nastanak stanja kod kojih bi moglo doći do ugrožavanja bezbednosti železničkog saobraćaja, kao što su:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-1",
+         "tekst": "(1) nepravilno pokazivanje signalnog znaka,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-2",
+         "tekst": "(2) pojava lažne ili nepravilne kontrole položaja skretnice,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-3",
+         "tekst": "(3) pojava lažne slobodnosti odseka,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-4",
+         "tekst": "(4) promena položaja skretnice ili nekog drugog elementa bez izdate komande sa upravljačkog uređaja,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-5",
+         "tekst": "(5) pojava lažnog dobijanja privole ili odjave privole na prugama opremljenim automatskim pružnim blokom (u daljem tekstu: APB) ili uređajem međustanične zavisnosti (u daljem tekstu: MZ),"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-6",
+         "tekst": "(6) mogućnost istovremenog postavljanja dva ili više puteva vožnje koji se seku, dodiruju ili preklapaju,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-7",
+         "tekst": "(7) pojava nepotpuno obezbeđenog puta vožnje,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-8",
+         "tekst": "(8) pojava prevremenog razrešenja puta vožnje,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-3/pt-9",
+         "tekst": "(9) pojava neuključivanja ili preranog isključivanja uređaja PP;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-4",
+       "tekst": "4) za elektronske i kombinovane stanične SS, pružne SS i SS uređaje za osiguranje PP, nivo integriteta sigurnosti je 4 prema SRPS EN 50129 za kompletan SS uređaj. Ugradnja novih delova na uređaj ne dovodi do smanjenja nivoa integriteta sigurnosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-5",
+       "tekst": "5) da obezbeđuju bezbedno odvijanje saobraćaja na mestima ukrštanja železničkog i drumskog saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-6",
+       "tekst": "6) uređaji i njihovi delovi zaštićeni su od ometajućih uticaja struje vuče;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-7",
+       "tekst": "7) za kontrolu zauzetosti odseka koriste se šinska strujna kola ili brojač osovina (u daljem tekstu: BO);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-8",
+       "tekst": "8) kod relejnih i kombinovanih SS uređaja u sigurnosnim strujnim kolima koriste se isključivo signalna relea;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-9",
+       "tekst": "9) u pogledu elektromagnetne kompatibilnosti SS uređaji i njihovi delovi ispunjavaju uslove propisane u SRPS EN 50121-4;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10",
+       "tekst": "10) uređaji i njihovi delovi u smislu spoljnih uticaja zadovoljavaju, ako nije drugačije propisano ovim pravilnikom, odredbe sledećih standarda:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-1",
+         "tekst": "(1) životna sredina u pogledu klimatskih uticaja: SRPS EN 50125-3 (–40 do +70 ºS za spoljne delove uređaja),"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-2",
+         "tekst": "(2) životna sredina u vezi sa elektro magnetnim uticajima: SRPS EN 61000-4-2 (statički elektricitet), SRPS EN 61000-4-3 (elektro magnetna polja), SRPS EN 61000-4-4 (impulsni uticaji),"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-3",
+         "tekst": "(3) izolacija i test napon: SRPS EN 50178,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-4",
+         "tekst": "(4) prenaponska i atmosferska pražnjenja – zaštita: SRPS EN 50122-1, SRPS EN 62305,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-5",
+         "tekst": "(5) zaštitne odredbe u vezi sa izolacijom i uzemljenjem: SRPS EN 50122-1, SRPS EN 50124-1, SRPS EN 50124-2,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-6",
+         "tekst": "(6) zaštita životne sredine: SRPS EN 60721 i SRPS EN 50125,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-7",
+         "tekst": "(7) sigurnosni komunikacioni zahtevi u pogledu otvorenih prenosnih sistema: SRPS EN 50159, SRPS EN 50121-4 i SRPS EN 50121-5,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1/t-10/pt-8",
+         "tekst": "(8) zahtevi mehaničke zaštite: mehanička konstrukcija opreme usklađuje stepen IP zaštite (zaštita od prodora stranih tela i vode), u skladu sa standardom SRPS EN 60529. Otpornost na mehaničke uticaje minimalno IK 08 u skladu sa SRPS EN 50102."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Napajanje SS uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehnički uslovi za SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "SS uređaji su pouzdano i besprekidno napajani električnom energijom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-4/st-1"
+    },
+    {
+     "tekst": "U cilju ispunjenja uslova iz stava 1. ovog člana, napajanje SS uređaja realizuje se u tri nivoa sa redovnim, pomoćnim i rezervnim napajanjem. Prelaz sa jedne vrste napajanja na drugu vrstu napajanja, vrši se automatski i ne uzrokuje promene postojećeg stanja na SS uređaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-4/st-2"
+    },
+    {
+     "tekst": "Delovi uređaja za napajanje staničnih SS uređaja dimenzionišu se i izrađuju tako da omogućavaju napajanje uređaja APB i uređaja PP.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-4/st-3"
+    },
+    {
+     "tekst": "Prilikom otkaza na mreži sa koje se vrši redovno napajanje, automatski se prelazi na pomoćno napajanje a zatim u vremenskom periodu od najviše 60 sekundi na rezervno napajanje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Redovno napajanje SS uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehnički uslovi za SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Redovno napajanje SS uređaja vrši se iz elektrodistributivne mreže 3 x 400/230 V, 50 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-5/st-1"
+    },
+    {
+     "tekst": "U slučaju da se raspolaže sa dve nezavisne električne mreže ili elektrodistributivnom i kontaktnom mrežom, napojni deo SS uređaja za stanične SS uređaje priključuje se na obe mreže, s tim što je redovno napajanje iz pouzdanije mreže, a rezervno napajanje iz druge mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-5/st-2"
+    },
+    {
+     "tekst": "Ako se za napajanje pojedinih delova SS uređaja koriste pretvarači, svaki pretvarač mora da ima svoj rezervni pretvarač koji će se u slučaju kvara osnovnog pretvarača uključiti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Pomoćno napajanje SS uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehnički uslovi za SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pomoćno napajanje SS uređaja vrši se iz stacionarne akumulatorske baterije sa odgovarajućim statičkim pretvaračima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-1"
+    },
+    {
+     "tekst": "Kapacitet stacionarne akumulatorske baterije omogućava tročasovno neprekidno napajanje staničnog SS uređaja i dodatno još osam sati napajanja svetiljki koje pokazuju crveno svetlo na signalima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-2"
+    },
+    {
+     "tekst": "Uslovi za statičke pretvarače su sledeći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-3/t-1",
+       "tekst": "1) maksimalna varijacija napona 1% statički i 4% dinamički pri 100% promeni opterećenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-3/t-2",
+       "tekst": "2) maksimalna varijacija izlaznog napona 1%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-3/t-3",
+       "tekst": "3) maksimalna varijacija talasnosti (klir faktor) manje od 2%."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-3"
+    },
+    {
+     "tekst": "Ispravljači za punjenje akumulatorskih baterija imaju takve tehničke karakteristike da omogućavaju punjenje baterija prema zahtevanim karakteristikama proizvođača baterija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Rezervno napajanje SS uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Tehnički uslovi za SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za rezervno napajanje staničnih SS uređaja koristi se napajanje iz voznog voda kontaktne mreže, druga elektrodistributivna mreža ili dizel agregat.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-7/st-1"
+    },
+    {
+     "tekst": "Ako se kao rezervno napajanje koristi dizel agregat, on se dimenzioniše tako da omogući napajanje staničnog SS uređaja u trajanju od 24 časa bez dodavanja dizel goriva.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Stalni svetlosni signali",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Glavni svetlosni signali, predsignali i ponavljači predsignalisanja sastoje se od signalne ploče sa dve, tri ili četiri svetiljke, signalnog stuba sa radnom korpom, signalnog ormana, betonskog temelja i izrađuju se prema standardima JŽS S1.002, JŽS S1.003, JŽS S1.004, JŽS S1.005, JŽS S1.008, JŽS S1.011 (Odluka o železničkim standardima iz oblasti signala „Službeni glasnik ZJŽˮ, broj 7/93).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-1"
+    },
+    {
+     "tekst": "Delovi signala izrađuju se i od pocinkovanog materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-2"
+    },
+    {
+     "tekst": "Signalni ormani iz stava 1. ovog člana ispunjavaju sledeće tehničke uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-3/t-1",
+       "tekst": "1) signalni orman je takvih dimenzija i tako se montira da ne ugrožava slobodan profil pruge;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-3/t-2",
+       "tekst": "2) izrađuju se sa završnim premazom koji nudi visok stepen zaštite od korozije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-3/t-3",
+       "tekst": "3) stepen zaštite ormana od prodora vode ili prašine u unutrašnjost ormara je IP 54, a otpornost na mehaničke uticaje IK 08 prema SRPS EN 50102;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-3/t-4",
+       "tekst": "4) uvodnice za kablove u ormane izrađuju sa stepenom zaštite IP65 prema SRPS EN 50102."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-3"
+    },
+    {
+     "tekst": "Granični kolosečni i manevarski signali izrađuju se prema standardima JŽS S1.020, JŽS S1.025, JŽS S1.026 i JŽS S1.029 (Odluka o železničkim standardima iz oblasti signala, „Službeni glasnik ZJŽˮ, broj 7/93 i Rešenje o železničkim standardima za signale, „Službeni glasnik ZJŽˮ, broj 6/77).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-4"
+    },
+    {
+     "tekst": "Kontrolni i pomoćni kontrolni signali ispunjavaju sledeće tehničke uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-5/t-1",
+       "tekst": "1) izrađuju se prema standardu JŽS S1.046 (Odluka o železničkim standardima iz oblasti signala, „Službeni glasnik ZJŽˮ, broj 7/93);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-5/t-2",
+       "tekst": "2) trajanje belog trepćućeg svetla na kontrolnom, odnosno pomoćnom kontrolnom signalu vremenski se ograničava na 30 do 90 sekundi od trenutka prve pojave tog svetla. Vremensko kolo koje se koristi u ovu svrhu nije udvojeno. Ukoliko vremensko ograničenje nije isteklo, trepćuće svetlo se gasi nailaskom šinskog vozila na isključne tačke putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-5/t-3",
+       "tekst": "3) žuto mirno svetlo, koje neprekidno svetli na kontrolnom ili pomoćnom kontrolnom signalu, koristi sijalicu sa dva vlakna;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-5/t-4",
+       "tekst": "4) ukoliko je uređaj PP u kvaru, belo trepćuće svetlo se ne pali ni na kontrolnom signalu, ni na pomoćnom kontrolnom signalu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-5/t-5",
+       "tekst": "5) ukoliko kvar na uređaju PP nastane posle uključenja bele svetlosti na kontrolnom ili pomoćnom kontrolnom signalu, bela svetlost se automatski uključuje."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-5"
+    },
+    {
+     "tekst": "Natpisne pločice na signalima izrađuju se prema standardu JŽS S1.016 (Odluka o železničkim standardima iz oblasti signala, „Službeni glasnik ZJŽˮ, broj 7/93).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Svetlosni pokazivači i predpokazivači",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svetlosni pokazivači i predpokazivači izrađuju se prema standardu JŽS S1.015 (Odluka o železničkim standardima iz oblasti signala, „Službeni glasnik ZJŽˮ, broj 7/93).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Tehnički uslovi za signalne svetiljke",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Signalne svetiljke glavnih signala, predsignala, ponavljača predsignala i kontrolnih signala ispunjavaju zahteve za oblik rasipanja svetlosnog snopa prema standardu JŽS S2.008.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-1"
+    },
+    {
+     "tekst": "Svetiljke glavnih svetlosnih signala, predsignala, ponavljača predsignalisanja, kontrolnih i pomoćnih kontrolnih signala i rejonskih manevarskih signala izrađuju se sa minimalnim prečnikom 136 mm i ispunjavaju druge tehničke uslove standarda JŽS S2.009.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-2"
+    },
+    {
+     "tekst": "Svetiljke graničnih kolosečnih signala i manevarskih signala na spuštalici izrađuju se sa minimalnim prečnikom 70 mm odnosno sa prečnikom koji je jednak polovini prečnika svetiljke iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-3"
+    },
+    {
+     "tekst": "Svetiljke manevarskih signala izrađuju se sa minimalnim prečnikom 70 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-4"
+    },
+    {
+     "tekst": "Svetiljke pokazivača i pretpokazivača za pravac, pokazivača i pretpokazivača za brzinu i pokazivača za kolosek izrađuju se sa maksimalnim prečnikom 50 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-5"
+    },
+    {
+     "tekst": "Primenjeni optički sistem onemogućuje pojavu fantomskih svetlosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-6"
+    },
+    {
+     "tekst": "Svetiljke se izrađuju tako da budu podesive radi usmeravanja snopa svetlosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-7"
+    },
+    {
+     "tekst": "Za izradu signalnih svetiljki koriste se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-8/t-1",
+       "tekst": "1) sijalice sa dva vlakna, izrađene prema standardu JŽS S2.006 (Odluka o železničkim standardima iz oblasti signala, „Službeni glasnik ZJŽˮ, broj 10/86) sa prosečnim radnim vekom od najmanje 600 sati;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-8/t-2",
+       "tekst": "2) LED signalni moduli sa nivoom integriteta sigurnosti 4 prema SRPS EN 50129, izrađeni tako da funkcionalno u potpunosti zamenjuju signalne sijalice sa dva vlakna bez velikih prerada signalne ploče i signalnog uređaja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-8"
+    },
+    {
+     "tekst": "Noćno smanjenje jačine svetlosti kod signalnih svetiljki sa dva vlakna održava se i kod korišćenja LED signalnih modula uz zadržavanje sistema za kontrolu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-9"
+    },
+    {
+     "tekst": "Povezivanje LED signalnih modula u SS uređaj izvodi se tako da se minimalno generišu pojave smetnje i kvara na LED signalnom modulu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-10"
+    },
+    {
+     "tekst": "Ne koriste se LED signalnih modula kod kojih postoji vidljivo treperenje svetlosti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-11"
+    },
+    {
+     "tekst": "Dozvoljeno je korišćenje signalnih LED modula i kod pokazivača, predpokazivača, manevarskih signala, graničnih kolosečnih signala, kontrolnih i pomoćnih kontrolnih signala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-12"
+    },
+    {
+     "tekst": "Na jednom signalu se ne kombinuju svetiljke koje koriste sijalice sa dvostrukim vlaknom i svetiljke izrađene sa LED modulima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-13"
+    },
+    {
+     "tekst": "U jednom službenom mestu ne koriste se istovremeno signali sa svetiljkama koje koriste sijalice sa dva vlakna i signali čije svetiljke koriste LED signalne module.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10/st-14"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Skretničke postavne sprave",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skretničke postavne sprave konstruktivno se izvode tako da pogonski agregati i elementi za prenos sile između skretnice i pogonskog mehanizma budu zaštićeni od preopterećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-1"
+    },
+    {
+     "tekst": "Skretničke postavne sprave su prerezive i reverzibilne.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-2"
+    },
+    {
+     "tekst": "Skretnička postavna sprava ima podesiv hod postavne poluge.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-3"
+    },
+    {
+     "tekst": "Vreme prekretanja skretničke postavne sprave do dobijanja kontrole položaja iznosi do 6 sekundi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-4"
+    },
+    {
+     "tekst": "Maksimalna sila postavljanja skretničke postavne sprave podesiva je u intervalu od 4500–5500N.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-5"
+    },
+    {
+     "tekst": "Sila čvrstog držanja skretničke postavne sprave je podesiva i veća od 6500 N, tako da sila presečenja ne bude veća od 11000 N.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-6"
+    },
+    {
+     "tekst": "Hod skretničke postavne sprave iznosi 220 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-7"
+    },
+    {
+     "tekst": "Skretnička postavna sprava omogućava kontrolu položaja priljubljenog skretničkog jezička uz glavnu šinu ako je rastojanje jezička od glavne šine manje ili jednako 4 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-8"
+    },
+    {
+     "tekst": "Skretnička postavna sprava onemogućava kontrolu položaja priljubljenog skretničkog jezička ako je rastojanje jezička od glavne šine veće od 4 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-9"
+    },
+    {
+     "tekst": "Skretnička postavna sprava izrađuje se tako da ima mogućnost ručnog prekretanja. Pre otpočinjanja ručnog prekretanja isključuje se napajanje elektromotora pomoću sklopa koji je sastavni deo skretničke postavne sprave.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-10"
+    },
+    {
+     "tekst": "Skretnička postavna sprava na kućištu u cilju zaštite od neovlašćenog korišćenja poseduje bravu za zaključavanje poklopca sprave.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-11"
+    },
+    {
+     "tekst": "Skretnička postavna sprava pouzdano radi pri relativnoj vlažnosti od 10% do 100%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-12"
+    },
+    {
+     "tekst": "Skretnička postavna sprava izrađuje se tako da je stepen mehaničke zaštite kućišta električnih uređaja IP 54 prema SRPS EN 60529.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-13"
+    },
+    {
+     "tekst": "U zavisnosti od tipa skretničke postavne sprave, napajanje motora skretničke postavne sprave izvodi se monofaznim ili trofaznim naponom (230 V, 50 Hz ili 3 x 400 V, 50 Hz) ili jednosmernim naponom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-14"
+    },
+    {
+     "tekst": "Dielektička čvrstoća električne instalacije je 2500 V, 50 Hz u trajanju od jednog minuta, a otpor izolacije strujnih kola prema masi i između žila je najmanje 50 MΩ.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-15"
+    },
+    {
+     "tekst": "Na kućištu sprave na vidljivom i pristupačnom mestu postavlja se zavrtanj za uzemljenje (najmanje M16).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11/st-16"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Šinska strujna kola",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za kontrolu zauzetosti odseka koriste se šinska strujna kola tako izvedena da pouzdano rade pri uslovima električne vuče naizmeničnom strujom 25 kV, 50 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-1"
+    },
+    {
+     "tekst": "Specifični otpor izolacije zastora za rad šinskog strujnog kola iznosi 1,6 Ω/km na otvorenoj pruzi a 1 Ω/km u staničnom području.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-2"
+    },
+    {
+     "tekst": "Maksimalni otpor premošćenja (kratka veza između šina kolosečnog odseka) sa kojim se računa za pouzdani rad šinskog strujnog kola iznosi 0,5 Ω.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-3"
+    },
+    {
+     "tekst": "Kolosečno rele šinskog strujnog kola ima faktor dobrote najmanje 0,65.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-4"
+    },
+    {
+     "tekst": "U zavisnosti od potrebe koriste se jednošinska i dvošinska strujna kola.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-5"
+    },
+    {
+     "tekst": "Međusobni uticaj susednih strujnih kola u funkcionalnom i sigurnosnom smislu je isključen pogodnim izbirom napona, faza, frekvencije, pogodnim kodiranjem ili šemotehničkim rešenjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-6"
+    },
+    {
+     "tekst": "Zauzetost svakog šinskog strujnog kola pouzdano se detektuje i prikazuje u slučaju pojave sledećih nepovoljnih stanja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-7/t-1",
+       "tekst": "1) najmanjeg dozvoljenog napona napajanja (pad napona napajanja ispod dozvoljenih granica);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-7/t-2",
+       "tekst": "2) najvećeg specifičnog otpora izolacije zastora (smanjenjem specifičnog otpora izolacije zastora ispod dozvoljenih vrednosti);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-7/t-3",
+       "tekst": "3) najvećeg dozvoljenog osovinskog otpora na šinskom vozilu."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-7"
+    },
+    {
+     "tekst": "Sastavni elementi šinskih strujnih kola su izolovani šinski sastavi, kablovske priključne glave sa transformatorima, šinski prevezi, kolosečne prigušnice, dvopoložajna relea, tropoložajna relea i drugo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-8"
+    },
+    {
+     "tekst": "Kolosečne prigušnice na izolovanim sastavima dimenzionišu se za naizmeničnu struju vuče od minimalno 700 A i da bez oštećenja izdrže i najveće povratne struje kratke veze.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-9"
+    },
+    {
+     "tekst": "Za kontrolu zauzetosti kratkih delova koloseka koriste se audiofrekventna tonska šinska strujna kola bez izolovanih sastava čija radna frekvenca je u opsegu od 10–100 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12/st-10"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Detektor točka",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Detektor točka je deo SS uređaja koji pouzdano signališe prelaz venca točka preko površine koju kontroliše.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-1"
+    },
+    {
+     "tekst": "Struja vuče nema uticaj na rad detektora točka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-2"
+    },
+    {
+     "tekst": "Fizičke karakteristike točka nemaju uticaj na rad detektora točka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-3"
+    },
+    {
+     "tekst": "Vrsta šine na koju je montiran, stanje zastora koloseka i vremenske prilike u kojima se koristi nemaju uticaj na rad detektora točka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-4"
+    },
+    {
+     "tekst": "Detektor točka i priključna kutija za detektor točka izrađuju se tako da su zaštićeni od spoljnih uticaja prema SRPS EN 60529 (IP67 za deo koji se ugrađuje na šine i IP65 za deo koji se ugrađuje u balast pored koloseka).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-5"
+    },
+    {
+     "tekst": "Pribor za montažu detektora točka na šinu je takav da se proces montaže odvija što jednostavnije bez bušenja šine.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-6"
+    },
+    {
+     "tekst": "Detektor točka, u zavisnosti od namene i uređaja koji obrađuje podatke, izrađuje se kao mehanički (pedala), magnetni, elektromagnetni i elektronski.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Brojač osovina",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Brojač osovina je deo SS uređaja koji se koristi za kontrolu zauzetosti odseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-1"
+    },
+    {
+     "tekst": "Brojač osovina izrađuje se tako da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-1",
+       "tekst": "1) reaguje nezavisno od vrste materijala zastora (drveni, betonski i gvozdeni pragovi), od vrste i svojstva točkova (prečnik, blok ili sa špicama, metalni, točkovi iz nepermeabilnog materijala, stepena istrošenosti), kao i od bočnih pomeranja točkova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-2",
+       "tekst": "2) nijedan drugi metalni deo vozila (izuzimajući točkove) kao što su viseće cevi, lanci, magnetne kočnice, ne izaziva dejstvo uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-3",
+       "tekst": "3) neosetljiv je na uticaj stranih polja (proizvedenih usled povratne struje vuče na elektrificiranim prugama, magneta na vozilima, točkova sa remanentnim magnetizmom) kao i na mehaničke potrese šina (vibracija šina);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-4",
+       "tekst": "4) ima mogućnost vraćanja u osnovno stanje u slučaju greške pri brojanju odnosno kod pojave lažnog zauzeća;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-5",
+       "tekst": "5) odvajanje detektora točka od šine (bez prekida kabla) ili poremećaj njegovog položaja takav da izostaje detekcija točka prouzrokuje stanje zauzeća brojačkog odseka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-6",
+       "tekst": "6) je selektivan na smer kretanja osovina preko detektora točka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-7",
+       "tekst": "7) nivo integriteta sigurnosti je 4 prema SRPS EN 50129;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-8",
+       "tekst": "8) u sklopu brojača osovina koriste se elektronski detektori točka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-9",
+       "tekst": "9) svaki impuls ubrojavanja javlja se kao stanje zauzeća;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2/t-10",
+       "tekst": "10) omogući istovremeno ubrojavanje i izbrojavanje osovina."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Postavne sprave polubranika/branika na putnom prelazu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postavne sprave polubranika/branika postavljaju se u kombinaciji sa semaforom i u funkcionalnom pogledu čine jednu celinu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-1"
+    },
+    {
+     "tekst": "Svaki polubranik/branik ima zasebnu postavnu spravu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-2"
+    },
+    {
+     "tekst": "Postavne sprave opremljene su električnim zabravljivanjem koje pridržava polubranike/branike u krajnjim položajima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-3"
+    },
+    {
+     "tekst": "U slučaju nestanka napajanja motora, polubranik/branik se automatski spušta a putni prelaz prelazi na stanje kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-4"
+    },
+    {
+     "tekst": "Postavna sprava polubranika/branika izrađuje se tako da omogućava ručno podizanje polubranika pomoću ručice, uz prethodno isključenje pogonske struje elektromotora.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-5"
+    },
+    {
+     "tekst": "U slučaju zapreka u radu polubranika, pogonski motori u postavnim spravama osiguravaju se od preopterećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-6"
+    },
+    {
+     "tekst": "Postavne sprave polubranika/branika omogućavaju spuštanje polubranika/branika u vremenu od 8–12 sekundi, a njihovo podizanje u vremenu od 5–7 sekundi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-7"
+    },
+    {
+     "tekst": "Polubranik/branik konstruktivno ima prerezivo mesto, čime se pogon postavne sprave polubranika štiti od oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-8"
+    },
+    {
+     "tekst": "Prelom polubranika/branika registruje se na kontrolnom delu uređaja PP kao kvar.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-9"
+    },
+    {
+     "tekst": "U slučaju da uređaj PP nije uključen, prelom polubranika/branika u njihovom gornjem položaju ne dovodi do uključenja semafora, a uređaj PP prelazi na stanje kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-10"
+    },
+    {
+     "tekst": "U slučaju da uređaj PP nije uključen, gubitak kontrole gornjeg položaja polubranika /branika dovodi uređaj PP na stanje kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-11"
+    },
+    {
+     "tekst": "Na vrhu polubranika/branika postavlja se crvena poziciona svetiljka koja trepće kada se polubranik pokrene iz svog redovnog položaja i treperi sve dok se polubranik/branik ne vrati u svoj redovan položaj. Crvena svetiljka je usmerena prema putu, a zaklonjena prema železničkoj pruzi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-12"
+    },
+    {
+     "tekst": "Krajnji položaji i ispravnost rada polubranika kontrolišu se u kontrolnom delu uređaja PP.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-13"
+    },
+    {
+     "tekst": "Kućište postavne sprave polubranika izrađuje se tako da sprečava prodor vlage, vode, prašine i sitnih insekata u svoju unutrašnjost. Minimalni stepen zaštite je IP54.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-14"
+    },
+    {
+     "tekst": "Postavna sprava polubranika nesmetano funkcioniše u temperaturnom intervalu od –40 do +70 ºC.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-15"
+    },
+    {
+     "tekst": "Izgled polubranika i branika definisani su propisom kojim se uređuje drumska saobraćajna signalizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-16"
+    },
+    {
+     "tekst": "Ugao pod kojim se polubranik/branik nalazi u podignutom odnosno spuštenom položaju je podesiv. Ispravno podešen ugao pri podignutom braniku iznosi 85–90º.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15/st-17"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Oblik i mesto ugradnje semafora u skladu su sa propisima kojima se uređuje saobraćajna signalizacija na putevima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-16/st-1"
+    },
+    {
+     "tekst": "Svetiljke semafora izrađuju se sa minimalnim prečnikom 200 mm.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-16/st-2"
+    },
+    {
+     "tekst": "Svetiljke semafora ispunjavaju zahteve date u SRPS EN 12368.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-16/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "AS uređaj",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AS uređaj je uređaj za kontrolu kretanja železničkog vučnog vozila i sastoji se od pružnog i lokomotivskog dela.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-1"
+    },
+    {
+     "tekst": "AS uređaj obezbeđuje sigurno zaustavljanje vozova pri brzinama od 120 km/h i većim, na odstojanju od maksimalno 200 m iza signala koji pokazuje signalni znak „Stojˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-2"
+    },
+    {
+     "tekst": "Na železničkim prugama koriste se induktivni AS uređaji sistema INDUSI I60 sa frekvencijama 2000, 1000, 500 i 2000/1000 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-3"
+    },
+    {
+     "tekst": "Pružni deo AS uređaja deluje na lokomotivski deo AS uređaja u sledećim slučajevima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-4/t-1",
+       "tekst": "1) 2000 Hz uvodi brzo kočenje voza i aktivna je kada glavni signal zabranjuje dalju vožnju ili je neosvetljen;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-4/t-2",
+       "tekst": "2) 1000 Hz zahteva od mašinovođe određeno delovanje: potvrdu budnosti i smanjenje brzine voza u određenom vremenu na unapred zadanu vrednost. Aktivna je kada glavni signali ili predsignali signaliziraju dozvoljenu vožnju ograničenom brzinom ili predsignaliziraju dozvoljenu vožnju ograničenom brzinom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-4/t-3",
+       "tekst": "3) 500 Hz namenjena je proveri brzine voza na minimalnoj udaljenosti od 150 m ispred glavnog signala kod kojeg je aktivna baliza 2000 Hz."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-4"
+    },
+    {
+     "tekst": "Pružni deo AS uređaja sastoji se od šinskog dela (baliza) i upravljačkog dela.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-5"
+    },
+    {
+     "tekst": "Rad pružnog dela AS uređaja ne zavisi od vremenskih uslova, uticaja struje vuče, potresa i drugih spoljnih uticaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-6"
+    },
+    {
+     "tekst": "Pružni deo AS uređaja se tako konstruiše da se može jednostavno ugraditi na kolosek, pri čemu ne prelazi granice slobodnog profila.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-7"
+    },
+    {
+     "tekst": "Pružnim delom AS uređaja opremaju se svi signali automatskog pružnog bloka, ulazni i izlazni signali u službenim mestima, predsignali ulaznih signala i zaštitni signali.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-8"
+    },
+    {
+     "tekst": "Baliza se preko upravljačkog dela povezuje sa staničnim ili pružnim SS uređajem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-9"
+    },
+    {
+     "tekst": "Neispravnost upravljačkog dela AS uređaja ne dovodi do isključenja delovanja balize.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-10"
+    },
+    {
+     "tekst": "Baliza se izrađuje tako da ispunjava zahteve SRPS EN 50125-3 (klimatski uslovi), SRPS EN 60529 (mehanička zaštita), SRPS EN 50102 (mehanička otpornost), SRPS EN 50121-4 (elektromagnetna kompatibilnost).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-11"
+    },
+    {
+     "tekst": "Glavni delovi Lokomotivskog dela AS uređaja su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-1",
+       "tekst": "1) naponski pretvarač;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-2",
+       "tekst": "2) stabilizator napona;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-3",
+       "tekst": "3) kontrolnik napona;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-4",
+       "tekst": "4) lokomotivska prijemna glava;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-5",
+       "tekst": "5) tranzistorski generatori;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-6",
+       "tekst": "6) elektronska vremenska kontrola;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12/t-7",
+       "tekst": "7) elementi za vezu sa kočionim sistemom."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-12"
+    },
+    {
+     "tekst": "Za rad lokomotivskog AS uređaja potreban je stabilni napon od 24 V.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-13"
+    },
+    {
+     "tekst": "U lokomotivskoj prijemnoj glavi nalaze se tri serijska rezonantna kola, koja obrazuju feromagnetno jezgro sa tri međusobno induktivno spregnuta namotaja i odgovarajućim kondenzatorima. Oscilatorna kola su podešena na frekvencije odgovarajućih tranzistorskih generatora (500, 1000 i 2000 Hz). Preko ispravljača i strujnih transformatora napajaju se impulsna relea I500, I1000 i I2000, koja kontrolišu amplitudu struje u rezonantnim kolima. Priliko nadvoženja balize dolazi do trenutnog smanjenja struje u rezonantnom kolu lokomotivske prijemne glave, koje deluje kao negativan impuls i manifestuje se otpuštanjem kotve odgovarajućeg impulsnog relea.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-14"
+    },
+    {
+     "tekst": "Nominalne vrednosti rezonantnih struja u lokomotivskom delu AS uređaja iznose 270 mA AC ± 10%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-15"
+    },
+    {
+     "tekst": "Vrednosti rezonantnih struja otpuštanja u lokomotivskom delu AS uređaja iznose 147 mA AC ± 10%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-16"
+    },
+    {
+     "tekst": "Po pitanju elektromagnetne kompatibilnosti lokomotivski deo AS uređaja ispunjava zahteve prema SRPS EN 50121-3-2.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17/st-17"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Signalna relea",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Tehnički uslovi za delove SS uređaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primenjuju se sledeće vrste signalnih relea u zavisnosti od uloge relea u ostvarenju zahtevanih sigurnosnih i funkcionalnih uslova rada SS uređaja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-1/t-1",
+       "tekst": "1) signalno rele N (prve) klase primenjuje se u svim sigurnosnim strujnim kolima SS uređaja, u kojima se njegova ispravnost ne kontroliše šemotehničkim putem (kao npr. rele za kontrolu stanja signala, položaja skretnice i sl.);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-1/t-2",
+       "tekst": "2) signalno rele druge klase primenjuje se umesto relea prve klase u onim strujnim kolima u kojima se njegova ispravnost kontroliše šemotehničkim putem;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-1/t-3",
+       "tekst": "3) kolosečno rele koje se primenjuje u šinskim strujnim kolima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-1/t-4",
+       "tekst": "4) relea telekomunikacionih i jakostrujnih uređaja, koja se upotrebljavaju samo u nesigurnosnim, odnosno pomoćnim strujnim kolima SS uređaja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-1"
+    },
+    {
+     "tekst": "Signalna relea prve klase primenjuju se obavezno u onim strujnim kolima SS uređaja, gde oni svojim privučenim (radnim) položajem omogućuju ostvarenje nekog određenog stanja uređaja u vezi sa saobraćajem vozova, vršeći u isto vreme i kontrolisanje tog stanja na taj način što se u slučaju da u tom stanju nastupe promene opasne po bezbednost saobraćaja, rele se automatski vraća u redovan (mirni) položaj u kome se preko njegovih kontakta uspostavlja stanje uređaja koje je bezbedno za saobraćaj.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-2"
+    },
+    {
+     "tekst": "Radi ispunjenja uslova iz stava 2. ovog člana signalna relea prve klase tako se konstruišu i izrađuju da je potpuno obezbeđeno automatsko vraćanje relea u mirno stanje čak i u slučaju bilo kakvog šemotehničkog kvara na releu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-3"
+    },
+    {
+     "tekst": "Signalna relea prve klase zadovoljavaju sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-4/t-1",
+       "tekst": "1) da se rele vrati iz radnog u mirno stanje sa potpunim prekidanjem svih radnih i ispravnim zatvaranjem svih mirnih kontakata pri svakom prekidu struje kroz namotaje relea i to dejstvom sopstvene težine kotve;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-4/t-2",
+       "tekst": "2) da je rele potpuno obezbeđen od zavarivanja na kontaktima usled varničenja, kako bi se izbeglo da kotva ne bude zakočena zavarenim kontaktom tako da ne može potpuno preći iz radnog u mirni položaj."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-4"
+    },
+    {
+     "tekst": "Signalna relea druge klase tako su konstruisana da je pri prelasku relea iz jednog položaja u drugi konstruktivno potpuno obezbeđen jednovremeni pravilni rad svih kontakata, zadovoljavajući pri tome, u slučaju nekog zavarenog kontakta, sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-5/t-1",
+       "tekst": "1) ako je zavaren neki mirni kontakt, onda pri privlačenju kotve ne dolazi do zatvaranja nijednog od radnih kontakata, dok su ostali mirni kontakti manje ili više prekinuti ili ostali zatvoreni;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-5/t-2",
+       "tekst": "2) ako je zavaren neki radni kontakt, onda pri otpuštanju kotve ne dolazi do zatvaranja nijednog od mirnih kontakata, dok ostali radni kontakti ostaju zatvoreni ili prekinuti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-5/t-3",
+       "tekst": "3) predviđaju se i odgovarajuća šemotehnička rešenja, kod kojih položaji kontakata navedeni u tač. 1) i 2) ovog stava ne izazivaju nikakvo stanje opasno po saobraćaj ili prekide u radu uređaja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-5"
+    },
+    {
+     "tekst": "Kolosečna relea ispunjavaju sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-6/t-1",
+       "tekst": "1) sve uslove iz stava 2. ovog člana koji važe za signalna relea prve klase;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-6/t-2",
+       "tekst": "2) odnos struje privlačenja prema struji otpuštanja treba da je što veći i nije manji od 0,65;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-6/t-3",
+       "tekst": "3) kolosečno rele učestvuje u radu drugih strujnih kola bilo neposredno, bilo posredstvom pomoćnih relea ponavljača."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18/st-6"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Tehnički uslovi za stanične relejne SS uređaje",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanični relejni SS uređaji izrađuju se tako da zadovoljavaju sledeće tehničke uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-1",
+       "tekst": "1) kod staničnih SS uređaja izvedenih u relejnoj tehnici dokazivanje sigurnosti obavlja se postupkom sigurnosne analize i njenom proverom na izgrađenom uređaju. Popis kvarova odnosno ispada iz rada svake od ugrađenih komponenata SS uređaja, koje sigurnosna analiza obuhvata, naveden je u SRPS EN 50129;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-2",
+       "tekst": "2) tasteri za prinudno razrešenje skretnica ili puteva vožnje, postavljanje skretnica posle presečenja i neispravnog izolovanog odseka, signala i eventualno drugih manipulacija pri kvarovima, su opremljeni sa posebnim brojačima pomoću kojih se registruje svako posluživanje ovih tastera;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-3",
+       "tekst": "3) mora postojati mogućnost individualnog postavljanja skretnica;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-4",
+       "tekst": "4) pri obrazovanju puteva vožnje skretnice se postavljaju automatski;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-5",
+       "tekst": "5) put vožnje obrazuje se pritiskom na dva tastera komandnog stola, od kojih je jedan taster starta a drugi taster cilja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-6",
+       "tekst": "6) za pojedine vrste puteva vožnje (ulaz, izlaz, manevarski put vožnje) predviđeni su posebni tasteri;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-7",
+       "tekst": "7) za puteve vožnje koji se ostvaruju sa više varijanti, osnovni put vožnje se ostvaruje pritiskom na dva tastera. Izbor drugih varijanti vrši se formiranjem više pojedinačnih puteva vožnje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-8",
+       "tekst": "8) put vožnje pre njegovog zabravljenja opoziva se pritiskom na dva tastera. Ova manipulacija se ne registruje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-9",
+       "tekst": "9) po zabravljenju puta vožnje prinudno razrešenje ostvaruje se pritiskom na dva tastera. Ova manipulacija se registruje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-10",
+       "tekst": "10) za vraćanje glavnog signala koji pokazuje signalni znak za dozvoljenu vožnju da pokazuje signalni znak za zabranjenu vožnju na komandnom stolu se predviđa poseban grupni taster koji se jednovremeno pritiska sa tasterom signala koji pokazuje signalni znak za dozvoljenu vožnju;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-11",
+       "tekst": "11) kod puteva vožnje za ulaz voza predviđa se put pretrčavanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-12",
+       "tekst": "12) svaki put vožnje obuhvata zaštitne skretnice, iskliznice i signale u cilju obezbeđenja od bočnih ugrožavanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-13",
+       "tekst": "13) glavni signal pokazuje signalni znak za dozvoljenu vožnju tek kada se put vožnje formirao i zabravio, kao i kada su slobodni svi odseci puta vožnje, puta pretrčavanja i bočne zaštite. Ako se put vožnje formira sa više postavnica, ovo važi za sve delove puta vožnje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-14",
+       "tekst": "14) pozivnim signalom rukuje se samo pod uslovom da ulazni signal pokazuje signalni znak „Stojˮ;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-15",
+       "tekst": "15) pozivni signal automatski se isključuje nakon 30–90 sekundi od njegovog davanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-16",
+       "tekst": "16) glavni signal pokazuje signalni znak „Stojˮ nailaskom vozila na sledeći izolovani odsek;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-17",
+       "tekst": "17) glavni signali imaju pomoćnu crvenu svetlost koja se automatski uključuje u slučaju izostanka glavne crvene svetlosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-18",
+       "tekst": "18) kolo pomoćne crvene svetlosti trajno se kontroliše u pogledu ispravnosti rada, a svaki kvar na njemu je alarmiran;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-19",
+       "tekst": "19) signal koji pokazuje signalni znak za dozvoljenu vožnju automatski prelazi da pokazuje signalni znak za zabranjenu vožnju ako se neka skretnica koja se nalazi u bočnoj zaštiti puta vožnje preseče, ako napusti pravilan položaj, ako neka kontrola u okviru tog puta vožnje otkaže, ako uređaj PP u tom putu vožnje pređe na stanje kvara;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-20",
+       "tekst": "20) ponovno postavljanje signala da pokazuje signalni znak za dozvoljenu vožnju vrši se ponovnim postavljanjem puta vožnje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-21",
+       "tekst": "21) ako pri pokazivanju signalnog znaka za dozvoljenu vožnju nastupi prekid napajanja uređaja kraći od dve sekunde, signal ne pokazuje signalni znak „Stojˮ. Ako prekid napajanja traje preko dve sekunde, signal pokazuje signalni znak „Stojˮ, a njegovo postavljanje za dozvoljenu vožnju vrši se ponovnim postavljanjem puta vožnje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-22",
+       "tekst": "22) uređaj omogućava da signali pređu sa dnevnog na noćni rad i obratno bez uticaja na pravilan rad strujnih kola;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23",
+       "tekst": "23) na komandnom stolu staničnog relejnog SS uređaja svetlosnim pokazivačima prikazuju se sledeća stanja uređaja:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-1",
+         "tekst": "(1) položaj svih skretnica kao i stanje istih u pogledu njihovog blokiranja u sklopu puteva vožnji, zauzetosti od strane vozova, presecanja i datog ovlašćenja za posluživanje skretnica lokalnom postavnicom;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-2",
+         "tekst": "(2) pokazivanje signala dozvoljene ili zabranjene vožnje;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-3",
+         "tekst": "(3) stanje zauzeća izolovanih odseka;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-4",
+         "tekst": "(4) stanje formiranja, blokiranja, zauzeća i razrešavanja puteva vožnji;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-5",
+         "tekst": "(5) položaj branika na PP koji se kontrolišu iz stanice;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-6",
+         "tekst": "(6) traženje i davanje privola u vezi sa APB i MZ uz označavanje utvrđenog smera kretanja;"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1/t-23/pt-7",
+         "tekst": "(7) pokazivanje kvarova i smetnji, uz odgovarajući akustični alarm i njihovo registrovanje. Akustični alarm je isključen posle njegove pojave pritiskom na poseban taster pri čemu nije isključen svetlosni pokazivač smetnje i kvara;"
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-1"
+    },
+    {
+     "tekst": "Za izdavanje komandi i prikazivanje stanja signala, skretnica, puteva vožnji, PP i drugog iz stava 1. ovog člana, umesto komandnog stola koristi se interfejs između čoveka i mašine (u daljem tekstu: MMI) sa odgovarajućim uređajima za unos (tastatura) i prikaz (monitor).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-2"
+    },
+    {
+     "tekst": "MMI iz stava 2. ovog člana izrađuje se sa nivoom integriteta sigurnosti 0 ili većim.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Tehnički uslovi za elektronske stanične SS uređaje (elektronske postavnice)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska postavnica:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-1",
+       "tekst": "1) realizuje najmanje sve funkcije relejnih SS uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-2",
+       "tekst": "2) pokriva jednu ili više stanica i međustaničnih rastojanja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-3",
+       "tekst": "3) obezbeđuje podršku operateru u donošenju odluka;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-4",
+       "tekst": "4) omogućava razmenu komandi i informacija sa nadređenim komandnim mestom;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-5",
+       "tekst": "5) omogućava prenos broja voza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-6",
+       "tekst": "6) omogućava automatsko vođenje voza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-7",
+       "tekst": "7) omogućava daljinsko upravljanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1/t-8",
+       "tekst": "8) omogućava upravljanje udaljenim stanicama centralno, delovanjem direktno na računar."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-1"
+    },
+    {
+     "tekst": "Elektronske postavnice izrađuju se tako da ispunjavaju sledeće tehničke uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-1",
+       "tekst": "1) realizacija je na skalabilnom i modularnom principu iz potrebnog broja samostalnih modula koji su povezani odgovarajućim zavisnostima, u skladu sa topografijom spoljašnjih uređaja. Ovim se omogućava realizacija elektronskih postavnica svih obima bez prepravki na strukturi sistema;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-2",
+       "tekst": "2) centralno upravljanje logikom elektronske postavnice omogućava sistemsko upravljanje i ostvaruje vezu sa nivoom signalne logike (područni računari) sa jedne i nivoom upravljanja saobraćajem sa druge strane;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-3",
+       "tekst": "3) poseduje sistem za detekciju otkaza i daje indikaciju o otkazima na nivou zamenjivog modula. Zamena modula odnosno otklanjanje otkaza obavlja se bez prekida normalnog rada uređaja i bilo kakvog ugrožavanja njegovih sigurnosnih funkcija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-4",
+       "tekst": "4) poseduju visoki nivo pouzdanosti i raspoloživosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-5",
+       "tekst": "5) nivo integriteta sigurnosti na magistralnim prugama nije manji od 4;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-6",
+       "tekst": "6) otkaz jednog sigurnosnog kanala elektronske postavnice ne dovodi do smanjivanja njenog obima funkcionalnosti i sigurnosti ;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-7",
+       "tekst": "7) elektronski komandno nadzorni deo elektronske postavnice MMI izrađuje se sa nivoom integriteta sigurnosti 0 ili višim;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-8",
+       "tekst": "8) funkcije upravljanja i kontrole izvršavaju se saglasno sigurnosnim principima (fail-safe), uz upotrebu redudancije zasnovane na principima dupliranja ili većinskog odlučivanja. Kod pojave otkaza (redudantnog centralnog računarskog modula) u jednoj centralnoj računarskoj jedinici, sigurnosni uređaj nastavlja da radi u sigurnosnoj konfiguraciji „dva od dvaˮ do otklanjanja kvara, odnosno zamene neispravnog redundantnog modula ispravnim, čime se automatski uspostavlja osnovna raspoloživa konfiguracija sigurnosnog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-9",
+       "tekst": "9) maksimalno vreme ispada redundantnog modula je dovoljno kratko, kako bi se obezbedio kontinuirani sigurnosni rad i propisana raspoloživost uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-10",
+       "tekst": "10) mogućnost zajedničke greške koja dovodi do pogrešnog zaključivanja u svim redudantnim modulima i time ugrožavanja sigurnosti uređaja praktično je eliminisana, odnosno sa najmanjom mogućom verovatnoćom. Proizvođač dostavlja analizu slučaja zajedničke greške;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-11",
+       "tekst": "11) otkaz jednog redudantnog centralnog računarskog modula ne dovodi do prekida rada uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-12",
+       "tekst": "12) vreme reakcije sistema na zadavanje komandi je manje od jedne sekunde;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-13",
+       "tekst": "13) vreme odziva za prikaz indikacija na MMI za promene stanja elemenata i prilikom ostvarivanja puta vožnji je manje od dve sekunde;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2/t-14",
+       "tekst": "14) životni vek elektronske postavnice je minimalno 20 godina."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-2"
+    },
+    {
+     "tekst": "Elektronske postavnice ispunjavaju i sve zahteve iz SRPS EN 50126-1, SRPS EN 50126-2, SRPS EN 50128, SRPS EN 50129 i SRPS EN 50159.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Tehnički uslovi za pružne SS uređaje",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružni SS uređaji su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-1/t-1",
+       "tekst": "1) uređaji APB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-1/t-2",
+       "tekst": "2) uređaji MZ."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-1"
+    },
+    {
+     "tekst": "Uređaji APB omogućavaju bezbedno kretanje dva ili više uzastopnih vozova u jednom staničnom razmaku, deobom tog staničnog razmaka na potreban broj blokovnih odseka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-2"
+    },
+    {
+     "tekst": "Kontrola zauzetosti svakog blokovnog odseka vrši se upotrebom šinskog strujnog kola 83 1/3Hz ili BO koji za detekciju zauzetosti koloseka koristi detektore točka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-3"
+    },
+    {
+     "tekst": "Uređaj APB ugrađuje se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-4/t-1",
+       "tekst": "1) na jednokolosečnim prugama za saobraćaj vozova u oba smera;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-4/t-2",
+       "tekst": "2) na dvokolosečnim prugama za saobraćaj vozova u jednom smeru (pravilni kolosek);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-4/t-3",
+       "tekst": "3) na dvokolosečnim prugama sa obostranim saobraćajem za saobraćaj vozova u oba smera po oba koloseka."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-4"
+    },
+    {
+     "tekst": "Za slučajeve iz stava 4. tač. 1) i 3) ovog člana obezbeđuje se promena smera kretanja vozova između susednih stanica pomoću SS uređaja (privola).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-5"
+    },
+    {
+     "tekst": "U staničnim uređajima za dati smer kretanja prikazuje se stanje zauzetosti svakog blokovnog odseka i smetnja na svakom blokovnom signalu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-6"
+    },
+    {
+     "tekst": "Blokovni signali APB za utvrđeni smer vožnje moraju biti međusobno u takvoj zavisnosti da je na svakom od ovih signala predsignalisan položaj narednog glavnog signala, odnosno stanje zauzetosti dva naredna blokovna odseka iza posmatranog signala.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-7"
+    },
+    {
+     "tekst": "U smeru privole prostorni signali redovno pokazuju signalni znak za dozvoljenu vožnju osim prvog prostornog signala ispred ulaznog ili zaštitnog signala, koji pokazuje signalni znak za opreznu vožnju. U smeru suprotnom od privole prostorni sinali pokazuju signalni znak za zabranjenu vožnju ili su neosvetljeni.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-8"
+    },
+    {
+     "tekst": "Na dvokolosečnim prugama bez obostranog saobraćaja signali APB su trajno osvetljeni.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-9"
+    },
+    {
+     "tekst": "Signali APB se automatski postavljaju da pokazuju signalni znak „Stojˮ kada čelo voza pređe put od najmanje 50 m iza signala (put pretrčavanja) i zauzme naredni odsek.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-10"
+    },
+    {
+     "tekst": "Šemotehnički se obezbeđuje da se u slučaju gašenja zelene svetlosti na signalu automatski pali žuta svetlost, a u slučaju gašenja žute svetlosti automatski se pali crvena svetlost.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-11"
+    },
+    {
+     "tekst": "Maksimalna dužina blok odseka koji se kontroliše šinskim strujnim kolima je 2200 m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-12"
+    },
+    {
+     "tekst": "Maksimalna dužina blok odseka koji se kontroliše BO je 3000 m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-13"
+    },
+    {
+     "tekst": "Ukoliko se za kontrolu zauzetosti odseka koriste šinska strujna kola, koriste se dvošinski izolovani odseci.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-14"
+    },
+    {
+     "tekst": "Uređaj APB izrađuje se tako da je potpuno obezbeđen od ugrožavajućih i opasnih uticaja povratne struje vuče i uticaja kontaktne mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-15"
+    },
+    {
+     "tekst": "Napajanje uređaja APB vrši se iz obe susedne stanice preko posebnog napojnog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-16"
+    },
+    {
+     "tekst": "Sistem napajanja je takav da se sa njim može postići što veći domet sigurnog napajanja uz što manji presek napojnog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-17"
+    },
+    {
+     "tekst": "Uređaj APB obezbeđuje prelaz sa dnevnog na noćno napajanje svetlosnih signala i obratno.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-18"
+    },
+    {
+     "tekst": "Za uređaje APB u pružnom signalno-telekomunikacionom kablu mogu se koristiti maksimalno 10 parica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-19"
+    },
+    {
+     "tekst": "Na prugama na kojima nije predviđen APB mogu se koristiti uređaji za ostvarivanje zavisnosti između susednih stanica u pogledu odvijanja saobraćaja u staničnom razmaku — uređaji međustanične zavisnosti (MZ).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-20"
+    },
+    {
+     "tekst": "Za registrovanje zauzetosti međustaničnog razmaka koriste se BO koji su selektivni na smer kretanja voza.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-21"
+    },
+    {
+     "tekst": "Tehničko rešenje uređaja MZ je takvo da se izlaz nekog voza iz stanice na otvorenu prugu može ostvariti samo ukoliko su zadovoljeni sledeći uslovi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-22/t-1",
+       "tekst": "1) da je putem ovog uređaja električno ostvaren sporazum između otpravnika vozova susednih stanica (traženje i davanje privole);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-22/t-2",
+       "tekst": "2) da je davanje privole za neku vožnju uslovljeno time da je prethodni voz potpuno ušao u susednu stanicu, kao i da u momentu davanja privole odgovarajući ulazni i izlazni signali susednih stanica pokazuju signalni znak „Stojˮ."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21/st-22"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Uređaji za osiguranje ranžirnih stanica",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji za osiguranje ranžirnih stanica se, u zavisnosti od procesa rada, kapaciteta ranžirne stanice, kolosečne situacije, kao i drugih faktora, sastoje od sledećih elemenata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1/t-1",
+       "tekst": "1) dela za centralno upravljanje svim skretnicama preko kojih se odvija raspuštanje vozova preko spuštalice, kao i svih onih zaštitnih skretnica preko kojih bi proces raspuštanja mogao biti ugrožen s boka od strane drugih kretanja u ranžirnoj stanici;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1/t-2",
+       "tekst": "2) svetlosnih signala na vrhu grbine za komandovanje radom lokomotiva koje potiskuju sastave na spuštalicu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1/t-3",
+       "tekst": "3) manevarskih signala, koji štite spuštalicu za vreme raspuštanja nekog sastava kao i od rada manevre kod sređivanja raspuštenih sastava;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1/t-4",
+       "tekst": "4) izolacije skretnica i pojedinih skretničkih odseka kao elemenata za kontrolu položaja skretnica, sprečavanje podbacivanja skretnica pod vozilima, kontrolu slobodnih međika i ostvarenje procesa automatizacije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1/t-5",
+       "tekst": "5) uređaja kolosečnih kočnica za regulisanje razmaka između kola ili grupe kola kod raspuštanja niz spuštalicu kao i za regulisanje pravilnog dolaska i zaustavljanja raspuštenih kola na kolosecima grupe za sređivanje po pravcima i eventualno po stanicama. Rad kolosečnih kočnica može biti automatizovan u zavisnosti od težine i brzine kola koja će naići na kolosečnu kočnicu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1/t-6",
+       "tekst": "6) uređaja za kontrolu visećih delova na kolima, kontrolu ispravnosti spuštanih kola, automatsko podmazivanje kola, kontrolu venaca bandaža, postrojenja automatske vage na vrhu grbine po potrebi."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Tehnički uslovi za uređaje PP",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji PP izrađuju se u relejnoj, elektronskoj ili kombinacijom ovih tehnologija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-1"
+    },
+    {
+     "tekst": "Na elektronske i kombinovane uređaje PP primenjuju se odredbe SRPS EN 50126-1, SRPS EN 50126-2, SRPS EN 50128 i SRPS EN 50129.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-2"
+    },
+    {
+     "tekst": "Kod relejnih uređaja PP izrađuje se sigurnosna analiza.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-3"
+    },
+    {
+     "tekst": "Nivo integriteta sigurnosti uređaja PP izrađenih u elektronskoj ili kombinovanoj tehnologiji nije manji od 4 u skladu sa SRPS EN 50129.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-4"
+    },
+    {
+     "tekst": "Realizacija u elektronskoj tehnologiji zasniva se na skalabilnom i modularnom principu. Uređaj se realizuje od potrebnog broja nezavisnih funkcionalnih modula u skladu sa kolosečnom konfiguracijom i brojem spoljašnjih uređaja. Ovim se omogućava realizacija uređaja za sve slučajeve primene bez prepravki na strukturi sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-5"
+    },
+    {
+     "tekst": "Elektronski uređaj PP poseduje sistem za detekciju otkaza i daje indikaciju o otkazima (smetnje i kvarovi). Sve smetnje i kvarovi se memorišu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-6"
+    },
+    {
+     "tekst": "Za uključno-isključni deo uređaja PP koriste se mehanički, magnetni, elektromagnetni ili elektronski detektori točka.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-7"
+    },
+    {
+     "tekst": "Priključenje uključno-isključnih delova uređaja PP na kolosek ne unosi nikakve smetnje u rad drugih SS uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-8"
+    },
+    {
+     "tekst": "Ako ovim pravilnikom nije drugačije propisano, koriste se udvojeni uključno-isključni delovi uređaja PP.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-9"
+    },
+    {
+     "tekst": "Za svaki uključno-isključni deo uređaja PP predviđa se minimalni broj kablovskih žila.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-10"
+    },
+    {
+     "tekst": "Uključno-isključni delovi uređaja PP izrađuju se i povezuju u kompletan uređaj PP tako da se pouzdano kontroliše njihova ispravnost kao i ispravnost priključnog kabla.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-11"
+    },
+    {
+     "tekst": "Uključno-isključni delovi uređaja PP konstruišu se tako da ne utiču na rad šinskih strujnih kola koja se koriste.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-12"
+    },
+    {
+     "tekst": "Uključno-isključni delovi uređaja PP su zaštićeni od uticaja povratne struje vuče kao i negativnih uticaja kontaktne mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-13"
+    },
+    {
+     "tekst": "Uređaj PP konstruiše se tako da omogućava zaštitu putnih prelaza u svim uslovima saobraćaja na pruzi, staničnom području, stajalištima i neposednutim stanicama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-14"
+    },
+    {
+     "tekst": "Uređaj PP je zaštićen od električnog udara i od uticaja struje električne vuče.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-15"
+    },
+    {
+     "tekst": "Uređaj PP omogućava upravljanje putnim prelazom (uključenje, isključenje) sa mesta gde je uređaj ugrađen.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-16"
+    },
+    {
+     "tekst": "U posednutom službenom mestu prikazuje se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-1",
+       "tekst": "1) stanje ispravnosti uređaja optičkim indikacijama, zvučnim signalima i brojčanicima i jedno od tri stanja:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-1/pt-1",
+         "tekst": "(1) ispravno stanje (samo optička indikacija),"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-1/pt-2",
+         "tekst": "(2) pojava smetnje (optička indikacija i zvučni signal),"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-1/pt-3",
+         "tekst": "(3) pojava kvara (optička indikacija, zvučni signal i broj na brojčaniku kvara);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-2",
+       "tekst": "2) funkcionalno stanje uređaja optičkim indikacijama:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-2/pt-1",
+         "tekst": "(1) branik gore,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-2/pt-2",
+         "tekst": "(2) branik dole,"
+        },
+        {
+         "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17/t-2/pt-3",
+         "tekst": "(3) semafori uključeni."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-17"
+    },
+    {
+     "tekst": "Svaki osigurani putni prelaz ima poseban brojčanik kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-18"
+    },
+    {
+     "tekst": "Omogućava se isključivanje zvučnog signala pri pojavi smetnje ili kvara.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-19"
+    },
+    {
+     "tekst": "Primeri različitih saobraćajnih situacija i lokacija PP dati su u Prilogu 1. – Primeri za rešavanje saobraćajnih situacija primenom automatskih uređaja za obezbeđenje saobraćaja na putnim prelazima sa daljinskom kontrolom i uključno-isključnim delovima, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-20"
+    },
+    {
+     "tekst": "S obzirom na različite saobraćajne situacije na prugama i lokacije PP u nivou, za osiguranje PP primenjuju se sledeće vrste uređaja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-21/t-1",
+       "tekst": "1) automatski uređaji za osiguranje PP sa daljinskom kontrolom i uključnim uređajima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-21/t-2",
+       "tekst": "2) poluautomatski uređaji PP;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-21/t-3",
+       "tekst": "3) uređaji PP koji se uključuju tasterima ili menjačima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-21/t-4",
+       "tekst": "4) automatski uređaji PP sa kontrolnim signalima."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-21"
+    },
+    {
+     "tekst": "Način proračuna parametara putnog prelaza dat je u Prilogu 2.– Osnovni elementi za proračun dužine približavanja voza putnom prelazu, odnosno dužine uključnog odseka, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23/st-22"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Način opremanja uređaja PP",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji PP iz člana 23. stav 20. ovog pravilnika opremaju se, s obzirom na različitu gustinu saobraćaja, na jedan od sledećih načina:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-24/st-1"
+    },
+    {
+     "tekst": "(1) putoprelaznim svetlosnim signalima i polubranicima/branicima;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-24/st-2"
+    },
+    {
+     "tekst": "(2) putoprelaznim svetlosnim signalima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-24/st-3"
+    },
+    {
+     "tekst": "Opremanje putoprelaznim svetlosnim signalima i polubranicima/branicima primenjuje se na jednokolosečnim, dvokolosečnim, paralelnim prugama i prugama za obostrani saobraćaj.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-24/st-4"
+    },
+    {
+     "tekst": "Opremanje samo putoprelaznim svetlosnim signalima primenjuje se samo na jednokolosečnim prugama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-24/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Tehnički uslovi za automatske uređaje PP sa daljinskom kontrolom i uključno-isključnim delovima",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Automatski uređaji PP sa daljinskom kontrolom i uključno-isključnim delovima su uređaji kod kojih se uključivanje/isključivanje vrši automatski nailaskom šinskog vozila na uključne/isključne tačke.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-1"
+    },
+    {
+     "tekst": "Ispravno funkcionisanje uređaja stalno se kontroliše iz jednog trajno posednutog službenog mesta ili telekomandnog (u daljem tekstu: TK) centra.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-2"
+    },
+    {
+     "tekst": "Semafori uključuju se odmah, a polubranici/branici (ukoliko postoje) započinju spuštanje sa usporenjem po nailasku šinskog vozila na uključne delove uređaja PP, čija udaljenost od putnog prelaza (uključni odsek) zavisi od najveće dopuštene brzine na pruzi, dužine zone putnog prelaza i ostalih mesnih uslova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-3"
+    },
+    {
+     "tekst": "Podizanje polubranika/branika započinje prelaskom poslednje osovine šinskog vozila preko isključnih delova uređaja PP, a semafori se isključuju dolaskom polubranika/branika u krajnji gornji položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-4"
+    },
+    {
+     "tekst": "Uređaj PP uključuje se nailaskom šinskog vozila i u slučaju kada se pojavi smetnja (neispravnost jednog uključnog dela uređaja), što se postiže udvostručavanjem onih delova uređaja koji obavljaju uključivanje i primenom principa „jedan od dvaˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-5"
+    },
+    {
+     "tekst": "Uređaj PP se automatski isključuje prelaskom i napuštanjem poslednje osovine šinskog vozila preko udvojenih isključnih delova uređaja PP po principu „dva od dvaˮ. Ukoliko su oba isključna dela uređaja PP mehaničkog tipa (pedale i sl.), uvodi se i dodatni uslov za isključenje uređaja PP.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-6"
+    },
+    {
+     "tekst": "U slučaju da posle uključivanja uređaja PP ne dolazi do gaženja isključnih delova uređaja, ili da šinsko vozilo ne isključuje uređaj prelaskom i napuštanjem isključnih delova uređaja, uređaj PP se automatski vraća u osnovni položaj nakon određenog vremena koje se podešava u vremenskom opsegu od 240–480 sekundi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-7"
+    },
+    {
+     "tekst": "U slučaju predviđenog zaustavljanja šinskog vozila na PP pre gaženja isključnih delova PP, mora se sprečiti da uređaj PP pređe na stanje kvara, što se postiže uvođenjem kratkog šinskog strujnog kola i dodatnim zahtevom da šinsko vozilo mora da napusti zonu delovanja kratkog šinskog strujnog kola da bi došlo do isključenja uređaja PP ili šemotehničkim rešenjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-8"
+    },
+    {
+     "tekst": "Uređaj PP omogućava normalan rad i pri vožnji po nepravilnom koloseku na dvokolosečnim prugama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-9"
+    },
+    {
+     "tekst": "Ako se na dvokolosečnoj, paralelnoj ili pruzi za obostrani saobraćaj posle obavljene vožnje šinskog vozila preko isključnih delova uređaja polubranici/branici već podižu, a po drugom koloseku nailazi drugo šinsko vozilo, polubranici/branici se podižu u krajnji položaj a ponovo se spuštaju nakon vremena predzvonjenja. U slučaju da su polubranici/branici spušteni, nailaskom drugog šinskog vozila na uključne uređaje, oni ostaju u spuštenom položaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-10"
+    },
+    {
+     "tekst": "Konstruktivno rešenje uređaja PP i njegovih delova je takvo da njima na licu mesta mogu rukovati samo ovlašćena lica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-11"
+    },
+    {
+     "tekst": "Uređaj PP oprema se posebnim tasterima za ispitivanje ispravnosti rada uređaja (provera smetnja – kvar).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25/st-12"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Tehnički uslovi za poluautomatske uređaje PP",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poluautomatski uređaji PP su uređaji koji se upotrebljavaju isključivo za osiguranje PP koji se nalaze između predsignala i ulazne skretnice.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-26/st-1"
+    },
+    {
+     "tekst": "Sa strane otvorene pruge uređaj se uključuje automatski preko uključnih delova uređaja, a sa strane stanice pomoću tastera za formiranje puta vožnje, ili pomoću posebnih tastera za uključivanje putnih prelaza na postavnom stolu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-26/st-2"
+    },
+    {
+     "tekst": "Za poluautomatske uređaje PP važe svi tehnički uslovi propisani za automatske uređaje PP sa daljinskom kontrolom i uključno-isključnim delovima, izuzev uslova iz člana 27. stav 7. ovog pravilnika, odnosno uređaj se ne vraća u osnovni položaj automatski nakon isteka predviđenog vremena, već se vraćanje u osnovni položaj obavlja ručno, korišćenjem tastera ili menjača.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-26/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Tehnički uslovi za tasterske uređaje PP",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tasterski uređaji PP uključuju se tasterima sa posebnog tabloa ili automatski formiranjem puta vožnje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-27/st-1"
+    },
+    {
+     "tekst": "Uređaj PP isključuje službeno lice posebnim tasterima ili šinsko vozilo prelaskom preko isključnih delova uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-27/st-2"
+    },
+    {
+     "tekst": "Putni prelazi osigurani tasterskim uređajima PP mogu biti u zavisnosti sa odgovarajućim glavnim svetlosnim signalima, zbog čega nije potrebno udvostručavanje elemenata uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-27/st-3"
+    },
+    {
+     "tekst": "Ako je uređaj PP konstruisan tako da je uključivanje uređaja PP u zavisnosti sa putem vožnje, a po prolasku šinskog vozila ne obavlja se isključivanje uređaja PP, onemogućeno je postavljanje novog puta vožnje sve dok se uređaj PP ne isključi tasterima.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-27/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Tehnički uslovi za automatske uređaje PP sa kontrolnim signalima",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uključenje, odnosno isključenje automatskog uređaja PP sa kontrolnim signalima vrši se na način propisan članom 25. st. 1, 3, 5. i 6. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-28/st-1"
+    },
+    {
+     "tekst": "U slučaju da posle uključivanja uređaja ne dolazi do gaženja isključnih delova uređaja, ili da šinsko vozilo ne isključuje uređaj prelaskom i napuštanjem isključnih delova, uređaj se automatski vraća u osnovni položaj nakon određenog vremena koje se reguliše u vremenskom opsegu od 240–480 sekundi od trenutka vraćanja kontrolnih signala da pokazuju signalni znak „Uređaj na putnom prelazu u kvaruˮ. Vremensko kolo koje se koristi u ovu svrhu je udvojeno i primenjuje se princip „dva od dvaˮ. Kod pojedinih tehničkih rešenja uređaj se ne vraća automatski u osnovni položaj, već se to čini posebnom manipulacijom na licu mesta, ili daljinski sa registrovanjem.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-28/st-2"
+    },
+    {
+     "tekst": "Kada se PP nalazi između ulaznog signala i predsignala, uključivanje se obavlja iz službenog mesta uz registrovanje izvršene manipulacije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-28/st-3"
+    },
+    {
+     "tekst": "Uređaj PP je izveden tako da omogućava normalan rad i pri vožnji po nepravilnom koloseku na dvokolosečnim prugama.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-28/st-4"
+    },
+    {
+     "tekst": "Kod ove vrste uređaja za osiguranje PP nije potrebno udvostručavanje uključnih delova uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-28/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Tehnički uslovi za komandno-kontrolni deo uređaja PP",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komandno-kontrolni deo uređaja PP prima informacije od spoljnih delova uređaja PP, obrađuje ih, izdaje komande spoljnim delovima uređaja (postavna sprava branika/polubranika, semafori i dr.) i kontroliše stanje uređaja PP.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-29/st-1"
+    },
+    {
+     "tekst": "Komandno-kontrolni deo uređaja PP ugrađuje se u posebne kućice ili ormane koji ispunjavaju neophodne uslove zaštite od klimatskih uticaja (temperatura, vlažnost i dr.) kao i od prodora prašine, insekata ili životinja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-29/st-2"
+    },
+    {
+     "tekst": "Nakon date komande za uključenje PP a pre početka spuštanja polubranika/branika aktivira se predzvonjenje, koje traje minimalno 15 sekundi, posle čega se polubranici/branici spuštaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-29/st-3"
+    },
+    {
+     "tekst": "Uključivanjem predzvonjenja istovremeno se uključuju i semafori koji trepću crvenom svetlošću sve vreme dok je PP zatvoren.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-29/st-4"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Tehnički uslovi za napojni deo uređaja PP",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovno napajanje uređaja PP je iz distributivne ili kontaktne mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-30/st-1"
+    },
+    {
+     "tekst": "U slučaju nestanka osnovnog napajanja predviđa se osmočasovna rezerva iz akumulatorskih baterija. Rezervno napajanje obezbeđuje normalan rad uređaja za osiguranje PP za maksimalno mogući broj vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-30/st-2"
+    },
+    {
+     "tekst": "Potrebno je obezbediti mere za stabilizaciju baterijskog napona i mere za ograničenje struje punjenja kao i kontrolu stanja baterija.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-30/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Tehnički uslovi za TK uređaje",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Tehnički uslovi za pojedine SS uređaje",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "TK uređaji prate, prikazuju, zapisuju i memorišu stanje SS uređaja kojim upravljaju.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-31/st-1"
+    },
+    {
+     "tekst": "Greška u radu TK uređaja na terenu ne izaziva takvo stanje SS uređaja koje ugrožava bezbednost saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Prestanak važenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi: Pravilnik o tehničkim uslovima za signalno-sigurnosne uređaje („Službeni glasnik RS”, br. 18/16 i 89/16).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-uslovima-za-signalno-sigurnosne-uredjaje/cl-33"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "33",
+   "tekst": [
+    "Broj 340-1296/2021",
+    "U Beogradu, 30. novembra 2021. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilog 1.",
+    "PRIMERI ZA REŠAVANJE SAOBRAĆAJNIH SITUACIJA PRIMENOM AUTOMATSKIH UREĐAJA ZA OBEZBEĐENJE SAOBRAĆAJA NA PUTNIM PRELAZIMA SA DALJINSKOM KONTROLOM I UKLJUČNO-ISKLJUČNIM DELOVIMA",
+    "Kada putni prelaz ostane zauzet zbog saobraćajnih potreba, uređaj za zaštitu putnog prelaza ostaje uključen sve dok voz ne napusti prelaz.",
+    "Kod putnih prelaza koji se isključuju pomoću punktualnih uređaja, ugrađuje se odsek (Is) koji je što je moguće kraći ali ne kraći od najvećeg razmaka između osovina vozila.",
+    "Kod automatskih uređaja za obezbeđenje putnih prelaza sa vremenskim držanjem uključenja, u slučaju da je između uključne tačke i putnog prelaza predviđeno zaustavljanje voza (stajalište i sl.) obezbeđuje se produženo vremensko zadržavanje uključivanja preko odseka APB ili dodatnog odseka.",
+    "U slučaju neostvarivanja puta vožnje preko signala, omogućava se uključivanje uređaja putnog prelaza preko tastera sa kontrolom uključivanja.",
+    "Kada se voz po prolasku uključnih i isključnih uređaja zaustavlja ispred signala A, a uključni uređaji K1/11 se od ulaznog signala A nalaze na manjem rastojanju od maksimalne dužine voza Lv, predviđaju se iza signala A na minimalnom rastojanju od 30 m dodatni uključni uređaji K4/14 za sprečavanje unazadnog uključivanja putnog prelaza. Uključni uređaji K1/11 su u osnovnom položaju neaktivni, a aktiviraju se preko uključnih uređaja K4/14. Za putne prelaze sa vremenskim držanjem uključenja, uređaj u osnovni položaj vraća se na K3/13 iz smera K2/12, a na K2/12 iz smera K4/14 i K1/11.",
+    "Za slučaj primene zavisnosti uključnih uređaja i privole na jednokolosečnoj pruzi ili primene jednosmernih uključnih uređaja, dodatni uključni uređaji K4/14 se ne ugrađuju, a automatski uređaj putnog prelaza se uključuje samo za vožnje prema putnom prelazu.",
+    "Kada se obavi manevrisanje na području jedne uključne tačke, obezbeđuje se mogućnost deaktiviranja uključnih uređaja posebnom ključevnom bravom, koja se ugrađuje u blizini uključnih uređaja.",
+    "Zbog mera bezbednosti upotreba brave je u zavisnosti sa signalom koji štiti vožnje u pravcu putnog prelaza.",
+    "Ako se stajna tačka nalazi iza putnog prelaza a ispred uključnog uređaja za vožnje iz suprotnog smera, uključni uređaj se vremenski deaktivira za 20 sekundi pomoću dodatnih uključnih uređaja (K4/14). Ovo rešenje se upotrebljava i kada se uključni uređaj nalazi u manevarskom području, a nije moguće primeniti slučaj 4. Razmak između uključnih uređaja i dodatnih uključnih uređaja nije veći od 20 m, ali ni manji od 10 m.",
+    "Za putne prelaze sa vremenskim držanjem uključenja, vraćanje uređaja u osnovni položaj obavlja se na K3/13 iz smera K2/12, i na K2/12 iz smera K1/11 i K4/14.",
+    "Za slučaj primene zavisnosti uključnih uređaja i privole na jednokolosečnoj pruzi ili primene jednosmernih uključnih uređaja, dodatni uključni uređaji K4/14 se ne ugrađuju, a automatski uređaj putnog prelaza uključuje se samo za vožnje prema putnom prelazu.",
+    "Kada je potrebno deaktiviranje uključnih uređaja (npr. K1/11 zbog posluživanja priključnog koloseka), primenjuje se deaktiviranje uključnih uređaja pomoću tastera za deaktiviranje (DT). U tom slučaju ugrađuju se kolosečni uključni uređaji (K4/14). Oni su udaljeni od uključne tačke na rastojanju većem od maksimalne dužine vozova (Lv) koji voze po priključnom koloseku. Posle svake obavljene vožnje preko K4/14, uključni uređaji K1/11 automatski postaju aktivni. Kod tastera za deaktiviranje (DT) je i svetlosna indikacija koja pokazuje da je uključno mesto deaktivirano. Deaktivirajući taster je u neposrednoj blizini uključne tačke čije uključne uređaje treba deaktivirati.",
+    "Na prugama sa APB uređajima za deaktiviranje uključne tačke primenjuju se i rešenja pomoću privole na uređajima APB ili primenom jednosmernih uključnih uređaja.",
+    "Kada se preko putnog prelaza obavi manevrisanje više puta uzastopce, predviđa se aktiviranje uređaja posebnim manevarskim prekidačem-ključem (RS), koji omogućava da je uređaj uključen toliko vremena koliko i manevarski prekidač-ključ. Prekidač-ključ ugrađuje se u blizini putnog prelaza i njegovo korišćenje za vreme prolaska voza ne utiče na obezbeđenje uključivanja putnog prelaza.",
+    "Ako se zbog saobraćajnih potreba predviđa zaustavljanje vozova između uključne tačke i putnog prelaza, ali u takvom razmaku od putnog prelaza da je odsek približavanja S' još dovoljno dugačak ( S' > 2S/3 ), onda se ugrađuju i dodatni uključni uređaji K5/15, koji obezbeđuju ponovno uključivanje uređaja prelaza ako se on, zbog dugotrajnog zaustavljanja voza, vratio u osnovni položaj.",
+    "Kada se po automatskom uključivanju uređaja putnog prelaza, vožnja voza ne obavi preko putnog prelaza, već do signalne oznake „Mesto zaustavljanjaˮ ili do signala koji pokazuje signalni znak za zabranjenu vožnju, predviđa se isključenje putnog prelaza ručno ili automatski.",
+    "Ispred signalne oznake „Mesto zaustavljanjaˮ ili signala koji pokazuje signalni znak za zabranjenu vožnju, uređaj putnog prelaza se isključuje upotrebom tastera IT ili automatski, opozivom puta pretrčavanja.",
+    "U slučaju da je glavni signal A ispred putnog prelaza na većem rastojanju od dužine približavanja S', iza glavnog signala na odstojanju od 10 m ugrađuju se dodatni uključni uređaji K5/15.",
+    "Automatsko uključivanje uređaja putnog prelaza obavlja se na uključnim uređajima K1/11 ako glavni signal pokazuje signalni znak za dozvoljenu vožnju.",
+    "Ukoliko glavni signal pokazuje signalni znak za zabranjenu vožnju, komanda uključivanja traje 30 sekundi od aktiviranja uključnih uređaja K1/11, a ako se u tom vremenu ne postavi signal da pokazuje signalni znak za dozvoljenu vožnju, uključivanje se obavlja na dodatnim uključnim uređajima K5/15 po postavljanju signala da pokazuje signalni znak za dozvoljenu vožnju.",
+    "U slučaju da je glavni signal A (ulazni signal) ispred putnog prelaza na manjem rastojanju od dužine približavanja S’, uređaj putnog prelaza uključuje se na uključnim uređajima K1/11 ako signal pokazuje signalni znak za dozvoljenu vožnju.",
+    "Ako glavni signal pokazuje signalni znak za zabranjenu vožnju, prelaskom preko uključnih uređaja K1/11 obavlja se pamćenje komande za uključivanje i vremensko blokiranje glavnog signala da pokazuje signalni znak za zabranjenu vožnju. Po davanju komande za postavljanje signala, prvo se uključuje automatski uređaj putnog prelaza a po isteku vremena za obezbeđenje putnog prelaza od najmanje 22 sekunde postavlja se signal da pokazuje signalni znak za dozvoljenu vožnju.",
+    "Uključni uređaji aktiviraju se samo za smer vožnje prema putnom prelazu, a za smer vožnje od putnog prelaza prema uključnim uređajima K1/11 prelazak preko uključnih uređaja K1/11 nije zapamćen.",
+    "Kod uređaja kod kojih se postavljanje pozivnog signala 12a uslovljava preko definisanog puta vožnje, potrebno je navedenu zavisnost ostvariti.",
+    "U slučaju da se putni prelaz nalazi iza izlaznog signala na rastojanju manjem od dužine približavanja S’, ostvaruje se zavisnost između izlaznog signala i automatskog uređaja putnog prelaza kao u slučaju 11.",
+    "Ukoliko izlazni signal pokazuje signalni znak za dozvoljenu vožnju u prolaznom putu vožnje, automatski uređaj putnog prelaza uključuje se na kolosečnim uključnim uređajima K1/11.",
+    "U slučaju da izlazni signal kao ciljni signal ulaznog puta vožnje pokazuje signalni znak za zabranjenu vožnju, prelazak preko uključnih uređaja K1/11 snima se i pamti se potreba za uključivanjem putnog prelaza kod davanja izlaznog puta vožnje sa koloseka koji je bio ciljni za ulaznu vožnju i obavlja se vremensko blokiranje izlaznog signala da pokazuje signalni znak za zabranjenu vožnju.",
+    "Po davanju komande za postavljanje izlaznog signala sa koloseka na kome voz stoji, prvo se uključuje automatski uređaj putnog prelaza i po isteku vremena za obezbeđenje putnog prelaza od najmanje 22 sekunde, postavlja se izlazni signal da pokazuje signalni znak za dozvoljenu vožnju, kao u slučaju 11.",
+    "Ako se uključni uređaji K1/11 nalaze u rejonu manevrisanja, tada se stavljaju u zavisnost sa ulaznim signalom, kao u slučaju 2. Ukoliko se uključni uređaji nalaze van rejona manevrisanja ispred ili unutar ulaznog signala, njihovo aktiviranje uslovljava se za smer vožnje prema putnom prelazu.",
+    "Kada su putni prelazi preko dve pruge po kojima se odvija nezavisan saobraćaj, a rastojanje između pruga na mestu prelaza je manje od 50 m, ostvaruje se međuzavisnost između dva automatska uređaja za obezbeđenje putnih prelaza.",
+    "a) Ako je rastojanje između ose poslednjeg koloseka na prvom prelazu (u smeru vožnje drumskog vozila) i bližeg semafora na drugom prelazu manje od 25 m, tada se, na primer kod automatskog uključivanja uređaja putnog prelaza po pruzi „Aˮ istovremeno uključuju semafori i polubranici A1 i V2 (posle isteka predzvonjenja), a zatim, posle vremenske zadrške koja je dovoljna da se isprazni prostor između prelaza, i semafor i polubranik A2 (posle isteka sopstvenog predzvonjenja). Ako u tom trenutku dođe do uključivanja uređaja putnog prelaza po pruzi „Vˮ, dodatno se uključuju semafor i polubranik V1. Na sličan način se ostvaruje zavisnost kada prvi voz uključuje uređaj po pruzi „Vˮ, a zatim drugi voz po pruzi „Aˮ.",
+    "b) Ako je rastojanje između ose poslednjeg koloseka na prvom prelazu (u smeru vožnje drumskog vozila) i bližeg semafora na drugom prelazu manje od 50 m a veće od 25 m, tada se kod automatskog uključivanja uređaja putnog prelaza po, na primer, pruzi „Aˮ istovremeno uključuju semafori a zatim i polubranici A1, A2 i V2. Nailaskom drugog voza po pruzi „Vˮ obavlja se dodatno obezbeđenje sa V1. Na sličan način se ostvaruje zavisnost kada prvi voz uključuje uređaj po pruzi „Vˮ, a zatim drugi voz po pruzi „Aˮ.",
+    "Kod proračuna dužine uključnog odseka previđa se dodatno vreme za obezbeđenje uključivanja za dva voza i u slučaju a) i u slučaju b) čak i ako su obe pruge „Aˮ i „Vˮ jednokolosečne, kao i dodatno vreme za zatvaranje drugog polubranika u slučaju a).",
+    "Obezbeđenje putnih prelaza sa kontrolnim signalima obavlja se samo van staničnog područja sa automatskim uređajima i aktivnim uključnim uređajima sa obe strane za vožnje prema putnom prelazu.",
+    "U slučaju da se putni prelaz nalazi između predsignala i ulaznog signala, sa strane stanice obavlja se uključivanje preko tastera sa kontrolom i registrovanjem sa ili bez kontrolnog signala, u zavisnosti od ostvarivanja propisanog zaustavnog puta.",
+    "U slučaju da se između kontrolnog signala i putnog prelaza predviđa mesto zaustavljanja voza, predviđa se pomoćni kontrolni signal koji ponavlja pokazivanje aktiviranja uređaja putnog prelaza i koji, po potrebi, ima dodatno uključno mesto.",
+    "Da bi se ostvarila zavisnost automatskog uređaja za obezbeđenje putnog prelaza (ili uređaja prelaza sa uključivanjem preko tastera-menjača) i gradske semaforske signalizacije na raskrsnici, gradska semaforska signalizacija opremljena je pravčanom signalizacijom.",
+    "Prioritet kod ostvarivanja zavisnosti putnog prelaza i gradske signalizacije ima uređaj za obezbeđenje putnog prelaza preko koga se upravlja uličnom signalizacijom za regulisanje saobraćaja preko putnog prelaza.",
+    "Kod uključivanja uređaja za obezbeđenje putnog prelaza preko pravčane gradske signalizacije ne vrši se nijedna vožnja prema putnom prelazu. Kod proračuna uključnog odseka predviđaju se dodatna vremena potrebna za rasterećenje saobraćaja u raskrsnici.",
+    "U slučaju da se automatski uređaj putnog prelaza i njegovi uključni uređaji nalaze unutar prostornog signala APB A ili na međustaničnom rastojanju, ostvaruje se zavisnost ispravnosti uređaja sa signalom APB ili izlaznim signalima susednih stanica.",
+    "Uređaj putnog prelaza uključuje se na uključnim uređajima K1/11, koji su aktivni za smer vožnji prema putnom prelazu primenom privole ili jednosmernih uključnih uređaja.",
+    "Kod automatskog uređaja na međustaničnom rastojanju sa vremenskim držanjem uključivanja uređaja putnog prelaza u slučaju primene uključnih uređaja koji nisu vezani za smer vožnje, uređaj putnog prelaza isključuje se na isključnim uređajima, a uređaj u osnovni položaj vraća se na uključnim uređajima suprotne strane, kako bi se izbeglo unazadno uključivanje uređaja putnog prelaza.",
+    "U slučaju da se automatski uređaj putnog prelaza nalazi u zavisnosti sa APB signalom A, na rastojanju do putnog prelaza većem od dužine približavanja S', tada se iza signala A na rastojanju od 10 m ugrađuju dodatni uključni uređaji K5/15.",
+    "Ako APB signal A pokazuje signalni znak za dozvoljenu vožnju, automatski uređaj putnog prelaza uključuje se na uključnim uređajima K1/11.",
+    "Ako APB signal A pokazuje signalni znak za zabranjenu vožnju, komanda uključivanja traje 20 sekundi od aktiviranja uključnih uređaja a ukoliko se u tom vremenu signal ne postavi da pokazuje signalni znak dozvoljene vožnje, uključivanje će se obaviti na dodatnim uključnim uređajima K5/15 po postavljanju APB signala A da pokazuje signalni znak za dozvoljenu vožnju.",
+    "U slučaju da se automatski uređaj putnog prelaza nalazi u zavisnosti sa APB signalom A, na rastojanju do putnog prelaza manjem od dužine približavanja S’, tada se APB signal A postavlja u direktnu zavisnost sa automatskim uređajem putnog prelaza.",
+    "Ako APB signal A pokazuje signalni znak za dozvoljenu vožnju, automatsko uključivanje uređaja putnog prelaza obavlja se na uključnim uređajima K1/11.",
+    "Ako APB signal A pokazuje signalni znak za zabranjenu vožnju, na uključnim tačkama K1/11 obavlja se snimanje i pamćenje komande uključivanja i blokiranja signala da pokazuje signalni znak za zabranjenu vožnju. Po ostvarenju uslova za postavljanje APB signala da pokazuje signalni znak za dozvoljenu vožnju, prvo se uključuje automatski uređaj putnog prelaza i tek po isteku vremena od najmanje 22 sekunde postavlja se signal da pokazuje signalni znak za dozvoljenu vožnju.",
+    "U slučaju kada se putni prelaz nalazi iza APB signala A na rastojanju manjem od dužine približavanja S', a prethodni APB signal V na većem rastojanju od dužine približavanja S', tada se ostvaruje zavisnost oba APB signala A i V i automatskog uređaja za obezbeđenje putnog prelaza.",
+    "Ako oba APB signala A i V pokazuju signalni znak za dozvoljenu vožnju, automatski uređaj putnog prelaza uključuje se na uključnim uređajima K1/11.",
+    "Ako APB signal A pokazuje signalni znak za zabranjenu vožnju, snimanje i pamćenje komande uključivanja obavlja se na uključnim uređajima K1/11 i dodatnim uključnim uređajima K5/15, kada se istovremeno i blokira APB signal A da pokazuje signalni znak za zabranjenu vožnju. Po ostvarivanju uslova za postavljanje APB signala A da pokazuje signalni znak za dozvoljenu vožnju, prvo se uključuje automatski uređaj putnog prelaza i po isteku vremena od najmanje 22 sekunde postavlja se APB signal A da pokazuje signalni znak za dozvoljenu vožnju.",
+    "Ako oba APB signala A i V pokazuju signalni znak za zabranjenu vožnju, ili samo APB signal V, na uključnim uređajima K1/11 ne vrši se snimanje i pamćenje komande za uključivanje automatskog uređaja putnog prelaza. Po postavljanju signala V da pokazuje signalni znak za dozvoljenu vožnju, na dodatnim uključnim uređajima K5/15 obavlja se snimanje i pamćenje komande uključivanja automatskog uređaja putnog prelaza i, u slučaju da APB signal A pokazuje signalni znak za dozvoljenu vožnje, obavlja se direktno uključivanje uređaja putnog prelaza, a u slučaju da APB signal A pokazuje signalni znak za zabranjenu vožnju, on se blokira da pokazuje signalni znak za zabranjenu vožnju. Dalji postupak je prethodno opisan u slučaju kada APB signal A pokazuje signalni znak za zabranjenu vožnju.",
+    "Slučaj 20",
+    "U slučaju da se dva putna prelaza nalaze na međusobnom rastojanju S manjem od dužine zaustavnog puta – Szp, oni će se osigurati kuplovanim automatskim uređajima sa kontrolnim signalima u skladu sa članom 30.",
+    "Uređaji za osiguranje putnih prelaza će koristiti zajedničke uključne uređaje i kontrolne signale, a svaki će koristiti svoje, posebne isključne uređaje. Kuplovanje, odnosno dovođenje uređaja za osiguranje putnih prelaza u međusobnu zavisnost, ostvaruje se tako da se obezbedi jednovremeno automatsko uključenje oba putna prelaza nailaskom železničkog vozila na uključne uređaje i nezavisno automatsko isključenje putnih prelaza po prolasku železničkog vozila preko isključnih tačaka.",
+    "Kontrola ispravnosti oba putna prelaza vrši se pomoću kontrolnih signala koji pokazuju signalni znak „Uređaj na putnom prelazu u kvaruˮ, u slučaju detekcije kvara na bilo kom od dva uređaja za osiguranje putnih prelaza.",
+    "Proračun zajedničkog vremena za automatsko vraćanje oba uređaja za osiguranje putnih prelaza u osnovni položaj, vrši se za najduži uključni odsek.",
+    "Slučaj 21",
+    "Redovno spušteni branici putnog prelaza",
+    "U posebnim slučajevima, koje odobrava upravljač infrastrukture, u kojima je potrebno obezbediti prelazak drumskih vozila preko pruge, pružni prelaz se obezbeđuje sa branicima koji su redovno spušteni.",
+    "U tabeli zavisnosti ovaj slučaj se tretira kao skretnica u putu vožnje.",
+    "1. Branici u redovno spuštenom stanju se uzimaju u obzir kao „SRˮ i u odgovarajućem krajnjem položaju.",
+    "2. Branici u gornjem položaju se tretiraju kao da nije dostignut odgovarajući redovni položaj.",
+    "3. Slučaj kvara opreme, loma branika ili nedostizanje odgovorajućeg položaja branika ima efekat na zaštitni signal putnog prelaza koji mora biti automatski postavljen na pojam zabranjene vožnje i dalje postupanje prema uputstvu.",
+    "4. Ukoliko su postignuti uslovi iz st. 2. ili 3. na semaforu je žuto trepćuće svetlo.",
+    "5. Ukoliko su ispunjeni uslovi iz stava 1. na semaforima pružnog prelaza je crveno svetlo.",
+    "6. Uključenje isključenje putnog prelaza je ručnom komandom.",
+    "Prilog 2.",
+    "OSNOVNI ELEMENTI ZA PRORAČUN DUŽINE PRIBLIŽAVANJA VOZA PUTNOM PRELAZU, ODNOSNO DUŽINE UKLJUČNOG ODSEKA",
+    "1. Vreme približavanja voza (Tpr) je veće od vremena napuštanja zone putnog prelaza najsporijeg drumskog vozila (Tz).",
+    "Tpr > Tz",
+    "Ako je uključni odsek dužine Su a maksimalna dozvoljena brzina voza Vž max, onda je vreme približavanja voza",
+    "Tpr = Su/Vž max (s)",
+    "Vreme napuštanja zone putnog prelaza od strane najsporijeg drumskog vozila je:",
+    "Tz = Lz/Vpv min (s)",
+    "gde je: Lz – dužina zone putnog prelaza",
+    "Vpv min – brzina najsporijeg drumskog vozila (7 km/h).",
+    "Dužina zone putnog prelaza je:",
+    "Lz = Lzp + Lpv + d (m)",
+    "gde je: Lzp – dužina zaustavnog puta drumskog vozila koje se kreće brzinom od 7 km/h (3 m),",
+    "Lpv – maksimalna dužina drumskog vozila (25 m),",
+    "d – dužina ukrštanja prema Slici 1.",
+    "Tz = (Lzp + Lpv + d)/Vpv min (s)",
+    "Vreme približavanja voza putnom prelazu je:",
+    "Tpr = tb + ts + tr + td + tdv + tps",
+    "gde je: tb – vreme predzvonjenja,",
+    "ts – vreme spuštanja polubranika (12 ± 2 sekunde),",
+    "tr – rezervno vreme (5 sekundi minimum),",
+    "td – vreme spuštanja duplih polubranika (12 ± 2 sekunde),",
+    "dv – vreme dva voza (7 sekundi),",
+    "tps – vreme rasterećenja saobraćaja u raskrsnici (prema mesnim prilikama).",
+    "Dužina uključnog odseka izračunava se kao:",
+    "Su = Tpr x Vž max (m)",
+    "2. Kod uređaja sa vremenskim držanjem uključenja putnog prelaza izračunava se vreme isključenja uređaja za najsporiji voz, za već izračunati uključni odsek:",
+    "Tpr max = Su/Vž min",
+    "gde je Vž min najmanja dozvoljena brzina voza ili pružnih vozila na pruzi.",
+    "Optimalno vreme približavanja najsporijeg železničkog vozila putnom prelazu je:",
+    "Top = 1,2 x Tpr max (s)",
+    "Slika 1: OSNOVNI NAČINI UKRŠTANJA PRUGE I PUTA I ODREĐIVANJE LOKACIJE ELEMENATA OSIGURANJA",
+    "Ukrštanje pod pravim uglom (α = 90°)",
+    "Ukrštanje pod oštrim uglom (α < 90°)"
+   ]
+  }
+ ]
+}

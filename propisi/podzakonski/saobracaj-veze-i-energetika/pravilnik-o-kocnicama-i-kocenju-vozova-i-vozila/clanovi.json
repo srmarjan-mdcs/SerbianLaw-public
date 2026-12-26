@@ -1,0 +1,3662 @@
+{
+ "akt": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila",
+ "verzija": "68/2021",
+ "uvod": [
+  "Na osnovu člana 49. stav 8. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RSˮ, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o kočnicama i kočenju vozova i vozila",
+  "„Službeni glasnik RS“, broj 68 od 7. jula 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "68/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se vrste kočnica na vozilima i njihovi delovi, natpisi i oznake uređaja kočnica, način kočenja vozova i vozila, sastav vozova s obzirom na vrstu kočnica, provera ispravnosti kočnica, proračun snage kočnica kod voza i obezbeđenje od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-1",
+       "tekst": "1) vučno vozilo je železničko vozilo sa sopstvenim pogonom;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-2",
+       "tekst": "2) vučeno vozilo je železničko vozilo bez sopstvenog pogona namenjeno za prevoz lica (putnička kola) ili za prevoz robe (teretna kola) ili za posebne namene (prevoz opreme za otklanjanje posledica nesreća i nezgoda, održavanje infrastrukture i sl.);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-3",
+       "tekst": "3) kočna sila F [kN] (kod kočnica koje ostvaruju kočnu silu na bazi trenja) jeste sila trenja koja se ostvaruje između tarnih elemenata (kočnog umetka i površine kotrljanja točka, odnosno tarne površine diska i umetka ili kočnog magneta i šine) i jednaka je proizvodu sile pritiska i koeficijenta trenja. Veličina kočne sile kod svakog vozila ograničava se do vrednosti sile prijanjanja između točka i šine;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-4",
+       "tekst": "4) kočna masa m [t] predstavlja pojam kojim se izražava efikasnost kočnice jednog vozila. Kočna masa utvrđuje se proračunom i/ili ispitivanjem u vožnji, i ispisuje na vozilu za sve položaje vrste kočnice i sile kočenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-5",
+       "tekst": "5) stvarna kočna masa voza SKM [t] predstavlja zbir kočnih masa svih vučnih i vučenih vozila u vozu sa ispravnim uključenim kočnicama i ispravno postavljenim menjačima za vrstu kočnice i silu kočenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-6",
+       "tekst": "6) potrebna kočna masa voza RKM [t] je kočna masa voza koja se obezbeđuje s obzirom na elemetne tablice kočenja: zaustavni put, brzinu, merodavni nagib i vrstu kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-7",
+       "tekst": "7) ukupna masa voza (Q + L) [t] predstavlja zbir masa svih vozila u vozu i mase radnih lokomotiva, koje se obeležavaju sa L;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-8",
+       "tekst": "8) zaustavni put predstavlja dužinu puta koju vozilo, voz ili manevarski sastav pređe od trenutka stavljanja ručice kočnika iz položaja vožnje u položaj kočenja pa do zaustavljanja. Najkraći zaustavni put kod vazdušnih kočnica postiže se pri brzom kočenju. Najkraći zaustavni put je unutar maksimalno dozvoljenog zaustavnog puta, koji za mrežu pruga iznosi 700 m, 1.000 m i 1.500 m i za svaku prugu se unosi u knjižicu reda vožnje. Za vozila za posebne namene za održavanje infrastrukture i manevarske sastave maksimalno dozvoljeni zaustavni put iznosi 400 m;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-9",
+       "tekst": "9) procenat kočne mase jeste procentualni odnos kočne mase vozila i mase vozila, a zavisno od vrste i namene vozila, definisan je u uslovima gradnje svakog vozila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-10",
+       "tekst": "10) procenat kočenja p [%] je procentualni odnos stvarne kočne mase (SKM) voza i ukupne mase voza (Q+L) i predstavlja onaj faktor efikasnosti kočenja kojim se obezbeđuje kod jednog voza s obzirom na dužinu zaustavnog puta, maksimalna brzina voza, vrsta kočnice i merodavni nagib pruge;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-11",
+       "tekst": "11) dugački i strmi padovi su padovi dužine 10 km i više, s nagibom u padu 12‰ i više;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-12",
+       "tekst": "12) merodavni nagib pruge im [‰] je najveći ekvivalentni nagib na celoj dužini pruge. Ekvivalentni nagib čini zbir stvarnog konstantnog nagiba na posmatranom odsečku i specifičnog otpora krivine;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-13",
+       "tekst": "13) direktne kočnice su vazdušne kočnice sa zbijenim vazduhom direktnog dejstva kod kojih se svako povećanje ili smanjenje pritiska u glavnom vazdušnom vodu direktno proporcionalno odražava na promenu sile kočenja (neautomatske kočnice);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-14",
+       "tekst": "14) automatske kočnice su vazdušne kočnice sa zbijenim vazduhom indirektnog dejstava kod kojih se svako povećanje ili smanjenje pritiska u glavnom vazdušnom vodu obrnuto proporcionalno odražava na promenu sile kočenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-15",
+       "tekst": "15) automatska kočnica brzog dejstva (oznaka P) karakteriše brzi proces kočenja i otkočivanja. Vreme punjenja kočnog cilindra u procesu kočenja do postizanja 95% od maksimalnog pritiska ostvaruje se od tri do pet sekundi, odnosno od tri do šest sekundi kod teretnih kola sa kontinualnom automatskom promenom sile kočenja zavisno od mase. Vreme pražnjenja kočnog cilindra u procesu otkočivanja do 0,4 bar ostvaruje se za 15 do 20 sekundi;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-16",
+       "tekst": "16) automatska kočnica sporog dejstva (oznaka G) karakteriše spori proces kočenja i otkočivanja. Oko 10% maksimalnog pritiska kočnog cilindra postiže se brzim porastom pritiska(naskok), čime se obezbeđuje naleganje kočnih papuča na točkove. Vreme punjenja kočnog cilindra u procesu kočenja do postizanja 95% od maksimalnog pritiska ostvaruje se za 18 do 30 sekundi, dok njegovo pražnjenje do 0,4 bar traje od 45 do 60 sekundi. Kod lokomotiva vreme otkočivanja može biti kraće od napred navedenih granica;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-17",
+       "tekst": "17) probojna brzina vazduha – vp [m/s] jednaka je odnosu dužine glavnog voda voza – LV [m] i probojnog vremena – tp [s];"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-18",
+       "tekst": "18) probojno vreme – tp je ono vreme koje protekne od trenutka kada mašinovođa ručicu kočnika prebaci u položaj brzog kočenja pa do trenutka kada vazduh počne da ulazi u kočni cilindar poslednjih kočenih kola;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-19",
+       "tekst": "19) automatska kočnica sa dva stepena pritiska je kočnica velike snage (oznaka R) sa kočnim papučama od sivog liva i predviđena je sa dva stepena pritiska u kočnom cilindru, u zavisnosti od brzine, kako bi se kompenzovao veliki porast koeficijenta trenja u oblasti malih brzina (ispod 50 km/h). U oblasti velikih brzina, zbog relativno niskog koeficijenta trenja između kočne papuče i točka, kočnica radi sa visokim pritiskom u kočnom cilindru. U oblasti malih brzina pritisak u kočnom cilindru se smanjuje i na taj način se kompenzuje porast koeficijenta trenja između kočne papuče i točka. Time se sprečava prevelika kočenost u oblasti malih brzina. Promena pritiska u kočnom cilindru obezbeđuje se dvostepenim prenosačem pritiska kojim se upravlja signalom od mehaničkog ili elektrodavača brzine ugrađenog na rukavac osovine;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-20",
+       "tekst": "20) iscrpne kočnice su kočnice koje, pri nizu ponovljenih kočenja i otkočivanja na kraju kojih se zavede brzo kočenje, ostvare silu kočenja ne manju od 85% nominalne sile kočenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-21",
+       "tekst": "21) dinamiče kočnice su kočnice, kod kojih se efekat kočenja ostvaruje dizel-motorom, hidrodinamičkim prenosnikom ili vučnim elektromotorom (u daljem tekstu E-kočnice);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-22",
+       "tekst": "22) elektro-pneumatska kočnica (u daljem tekstu: ep-kočnica), (direktnog ili indirektnog dejstva) je vazdušna kočnica kojom se upravlja električno i koja služi za regulisanje brzine kretanja voza tokom vožnje i pri zaustavljanju. Rukovanje ovom kočnicom vrši se upravljačkim kontrolerom;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-23",
+       "tekst": "23) parkirna kočnica je mehanička kočnica koja omogućava zadržavanje voza u mirovanju kad je sve isključeno za neodređeni period vremena bez snabdevanja energijom dok se parkirna kočnica namerno ne otpusti;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-24",
+       "tekst": "24) podmetači su sredstva kojima se osiguravaju železnička vozila ili delovi vozila ili voza od samopokretanja, pri čemu se deo mase vozila prenosi na šinu i tako stvara silu trenja između šine i podmetača;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-25",
+       "tekst": "25) ručne zaustavne papuče su sredstva kojima se osiguravaju voz, železnička vozila ili manevarski sastav ili se usporavaju ako se kreću, pri čemu se njihova kinetička energija pretvara u silu trenja između šine i ručne papuče;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-26",
+       "tekst": "26) UIC je Međunarodna železnička unija;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1/t-27",
+       "tekst": "27) UIC objave su objave Međunarodne železničke unije."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Zadatak kočnica",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Glavni kočni sistem vozova je sistem koji omogućava:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-1/t-1",
+       "tekst": "1) kočenje u slučaju opasnosti;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-1/t-2",
+       "tekst": "2) radno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-1/t-3",
+       "tekst": "3) prinudno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-1/t-4",
+       "tekst": "4) osiguranje vozila od samopokretanja."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-1"
+    },
+    {
+     "tekst": "Kočnice imaju zadatak da održavaju, ili smanje brzinu, odnosno da zaustave vozila u pokretu na propisanom zaustavnom putu, kao i da osiguraju vozila od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-2"
+    },
+    {
+     "tekst": "Kočno dejstvo ostvaruje se na sledeće načine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-1",
+       "tekst": "1) trenjem:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-1/pt-1",
+         "tekst": "(1) pritiskom kočnih umetaka na točkove ili diskove kod radnih kočnica, pri čemu se kinetička energija vozila ili voza pretvara u rad trenja;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-1/pt-2",
+         "tekst": "(2) pritiskom članaka elektromagneta na šinu kod elektromagnetne kočnice, pri čemu se kinetička energija pretvara u rad trenja;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-1/pt-3",
+         "tekst": "(3) propisanim podmetačima i ručnim papučama kod osiguranja od samopokretanja vozila ili dela voza, pri čemu se deo mase vozila preko ovih sredstava prenosi na šinu, i tako obrazuje sila trenja. Ovi podmetači ne služe za kočenje, već za obezbeđenje od samopokretanja;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-1/pt-4",
+         "tekst": "(4) ručnim papučama i kolosečnim kočnicama pri zaustavljanju, odnosno usporavanju vozila ili manevarskog sastava koji se kreću niz spuštalicu, pri čemu se kinetička energija pretvara u silu trenja između točka, ručne papuče i šine, odnosno na mestu ostvarivanja sile pritiska kolosečne kočnice na bočne strane obruča, ili naplatka monoblok točka."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-2",
+       "tekst": "2) dinamički:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-2/pt-1",
+         "tekst": "(1) pretvaranjem kinetičke energije u električnu energiju, a ove u toplotnu u otpornicima, ili dalje napajanje prvenstveno pomoću pogona na samom vozilu, a ostatak vraća u kontaktnu mrežu kod elektrodinamičke kočnice;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-2/pt-2",
+         "tekst": "(2) pretvaranjem kinetičke energije u hidrauličnu energiju kod lokomotiva s hidrauličkim prenosnikom snage, pri kočenju hidrodinamičkom kočnicom;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-2/pt-3",
+         "tekst": "(3) pretvaranjem kinetičke energije u kompresioni rad kod parnih mašina ili motora s unutrašnjim sagorevanjem;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3/t-2/pt-4",
+         "tekst": "(4) stvaranjem suprotno usmerenih magnetnih polja kod šinske kočnice ili kod rotorske kočnice sa vrtložnim strujama, bez dodira tarnog para."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Podela kočnica",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za kočenje železničkih vozila koriste se sledeće kočnice:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-1",
+       "tekst": "1) direktne kočnice ili vazdušne kočnice direktnog dejstva koje se koriste samo kao pojedinačne kočice (kočno dejstvo na vozilo koje ima ovu kočnicu);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-2",
+       "tekst": "2) vazdušne kočnice indirektnog dejstva ili automatske kočnice koje deluju automatski pri pražnjenju glavnog vazdušnog voda. Indirektne ili automatske kočnice su povezane glavnim vazdušnim vodom u vozu."
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-3",
+       "tekst": "3) elektropneumatske kočnice kod kojih se vazdušnim kočnicama upravlja električnim putem;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-4",
+       "tekst": "4) dinamičke kočnice kao pojedinačne kočnice vučnih vozila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-5",
+       "tekst": "5) elektromagnetne šinske kočnice za putnička kola i motorne vozove brzine v > 160 km/h;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-6",
+       "tekst": "6) šinske i rotorske kočnice sa vrtložnim strujama, za putnička kola brzine v > 200 km/h;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-7",
+       "tekst": "7) parkirne kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1/t-8",
+       "tekst": "8) kolosečne kočnice koje se ugrađuju u kolosek na spuštalici, tj. ne pripadaju kočnici vozila, a deluju na obod točka vozila koje je potrebno usporiti."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Vazdušne kočnice",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vazdušne kočnice ugrađuju se u sva železnička vozila, a njihovo zajedničko dejstvo u vozu obezbeđuje se glavnim vazdušnim vodom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-1"
+    },
+    {
+     "tekst": "Direktne (neautomatske) vazdušne kočnice ugrađuju se po pravilu na vučna vozila, a izuzetno i na vučena vozila u sastavu motornih vozova. Direktna vazdušna kočnica vučnog vozila može da radi sa većim pritiskom u kočnom cilindru od onoga koji se ostvaruje dejstvom automatske kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-2"
+    },
+    {
+     "tekst": "Kada su kočnice otkočene, u njihovom glavnom vazdušnom vodu vlada pritisak od 5 bar.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-3"
+    },
+    {
+     "tekst": "Smanjenje ili povećanje nominalnog pritiska u glavnom vazdušnom vodu za manje od 1 bar ne utiče na funkciju kočnice. Kada su direktne kočnice otkočene, u njihovom vazdušnom vodu vlada atmosferski pritisak.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-4"
+    },
+    {
+     "tekst": "Vozila kod kojih je ugrađena automatska i direktna kočnica imaju za svaku ovu kočnicu poseban vazdušni vod, ali zajednički kočni cilindar. Jedna ili druga kočnica stavlja se u dejstvo putem nezavisnog komandnog uređaja – kočnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-5"
+    },
+    {
+     "tekst": "Automatske vazdušne kočnice brzog dejstva označavaju se sa P/R, a sporog dejstva sa G.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-6"
+    },
+    {
+     "tekst": "Neophodno je da univerzalna vučna vozila, vučna vozila koja mogu vući brze putničke i dugačke i teške teretne vozove, imaju menjač vrste kočnice: G-P-R sa mogućnošću ostvarivanja procenta kočne mase preko 120%. Za vučna vozila za manje brzine, lakše vozove i manevru, zadovoljava kočnica vrste: G-P.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-7"
+    },
+    {
+     "tekst": "Naziv sistema automatske vazdušne kočnice vozila određuje se prema sistemu kome pripada rasporednik.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5/st-8"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Elektropneumatska kočnica",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Er-kočnica predstavlja vazdušnu automatsku kočnicu kod koje se električnim upravljanjem zavode procesi kočenja i otkočivanja. Kočne i otkočne impulse kočnik prenosi na magnetne ventile, koji proizvode u svakom vozilu voza istovremeno pražnjenje ili punjenje glavnog voda kod er-kočnice indirektnog dejstva, odnosno omogućavaju punjenje ili pražnjenje kočnih cilindara (kočenje i otkočivanje) svih vozila u vozu bez promene pritiska glavnog voda, kod er-kočnice direktnog dejstva.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-1"
+    },
+    {
+     "tekst": "Er-kočnica omogućava skraćenje vremena aktiviranja kočenja i otkočivanja na najmanju meru i ostvaruje istovremeno dejstvo svih kočnica duž voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-2"
+    },
+    {
+     "tekst": "Er-kočnica indirektnog dejstva primenjuje se kod vozova za prevoz putnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-3"
+    },
+    {
+     "tekst": "Er-kočnica direktnog dejstva primenjuje se kod motornih vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-4"
+    },
+    {
+     "tekst": "Kod vozova za prevoz putnika er-kočnica i kočnica za slučaj opasnosti sa odloženim dejstvom (KSOd) predstavljaju dva sistema čije funkcije su međusobno povezane preko upravljačkih i kontrolnih uređaja. Oba ova sistema opslužuju se zajedničkim električnim vodom koji je postavljen duž voza. Kočne i otkočne impulse proizvodi kočnik u upravljačnici vučnog vozila i oni se prenose električnim vodom duž voza. Svako vozilo opremljeno je sa dva magnetna ventila, jedan za kočenje, a drugi za otkočivanje. Trajanje električnih impulsa zavisi od veličine stepena kočenja i otkočivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-5"
+    },
+    {
+     "tekst": "Kod ep-kočnice pritisak glavnog voda opada od 5 na 3,5 bar za 3,5 do pet sekundi.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-6"
+    },
+    {
+     "tekst": "Kod otkočivanja ep-kočnicom pritisak glavnog voda se povećava od 3,5 na 4,9 bar za sedam do 10 sekundi, pri pritisku u pomoćnom rezervoaru od 5,4 bar. Pomoćni rezervoar se puni iz napojnog voda.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-7"
+    },
+    {
+     "tekst": "Kod isključenja električnog upraljanja ep-kočnicom, neophodno je da postoji mogućnost normalnog dejstva automatske kočnice, bez bilo kakvih izmena.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6/st-8"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Dinamičke kočnice",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kao dopunska kočnica vazdušnoj kočnici kod vučnih vozila može se predvideti dinamička kočnica, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-1/t-1",
+       "tekst": "1) protivpritisna ili represivna kočnica kod parnih lokomotiva i kočenje motorom kod lokomotiva s mehaničkim prenosnikom snage;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-1/t-2",
+       "tekst": "2) hidrodinamička kočnica kod dizel-lokomotiva s hidrauličkim i hidromehaničkim prenosnicima snage, kao i kod dizel motornih voziva (oznaka – H);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-1/t-3",
+       "tekst": "3) elektrodinamička kočnica kod elektro i dizel-električnih lokomotiva kao i kod dizel motornih vozova i elektro motornih vozova (oznaka – E)."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-1"
+    },
+    {
+     "tekst": "Protivpritisne kočnice upotrebljavaju se kod parnih lokomotiva, kod kojih se parna mašina pretvara u kompresor prebacivanjem razvodnika u položaj suprotan od smera kretanja lokomotive. Kod protivpritisne kočnice i kočenja motorom kinetička energija se pretvara u kompresioni rad koji se koristi za usporenje ili zaustavljanje vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-2"
+    },
+    {
+     "tekst": "Hidrodinamička kočnica primenjuje se kod lokomotiva s hidrauličkim prenosnikom snage koji ima poseban deo u kome se kinetička energija pretvara u hidrauličnu preko lopatica turbine, a hidraulična energija se pretvara dalje u toplotu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-3"
+    },
+    {
+     "tekst": "Kod elektrodinamičke kočnice prilikom kočenja vučni motori menjaju režim rada, tj. rade kao generatori i kinetičku energiju pretvaraju u električnu. Ovako proizvedena električna energija može biti u otpornicima pretvorena u toplotu (elektrodinamička kočnica bez rekuperacije) ili vraćena u kontaktnu mrežu (elektrodinamička kočnica sa rekuperacijom).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-4"
+    },
+    {
+     "tekst": "Dinamičkim kočnicama se ne može zaustaviti voz, ali se mogu koristiti za regulisanje brzine voza za vreme kretanja i održavanja brzine pri vožnji na dugim padovima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Elektromagnetne šinske kočnice",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektromagnetna kočnica primenjuje se kod kola za prevoz putnika kao dopunska kočnica automatskoj kočnici i uključuje se pri brzom kočenju, kočenju u slučaju opasnosti i prinudnom kočenju.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-8/st-1"
+    },
+    {
+     "tekst": "Elektromagnetna šinska kočnica (u daljem tekstu: Mg-kočnica ) ugrađuje se na vozila za brzine preko 140 km/h od kojih se zahteva velika efikasnost kočnice, a koja se ne može ostvariti vazdušnom kočnicom zbog ograničenja sile prijanjanja između točka i šine, već je potrebna dopunska sila trenja između Mg-kočnice i šine. Ova se kočnica upotrebljava kao dopunska kočnica vazdušnoj kočnici, radi postizanja procenta kočne mase λ ≥ 208%.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-8/st-2"
+    },
+    {
+     "tekst": "Mg-kočnica pri kretanju vozila ostvaruje kočnu silu između članaka elektromagneta i glave šine, a usled dejstva privlačne sile elektromagneta i trenja po šini. Kočna sila Mg-kočnice je prema tome nezavisna od adhezione sile između točka i šine.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-8/st-3"
+    },
+    {
+     "tekst": "Elektromagnetna sila se ostvaruje propuštanjem struje kroz navoje elektro-magneta, ili primenom permanentnog magneta kod kojeg nije potrebno dovođenje struje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-8/st-4"
+    },
+    {
+     "tekst": "Mg-kočnica kao dopunska kočnica koristi se samo u slučaju brzog kočenja (pritisak glavnog voda manji od 3 bar) i pri brzini v > 50 km/h. Dejstvo Mg-kočnice prestaje kad brzina opadne ispod 20 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Kočnice sa vrtložnim strujama",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kočnice sa vrtložnim strujama se dele na šinske kočnice za linearnim vrtložnim strujama i rotorske kočnice s vrtložnim strujama.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-9/st-1"
+    },
+    {
+     "tekst": "Šinske kočnice s linearnim vrtložnim strujama za stvaranje kočne sile koriste šinu slično kao i magnetne kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-9/st-2"
+    },
+    {
+     "tekst": "Kočni magneti se sastoje od naizmenično postavljenih elektromagneta koji obrazuju naizmenično severne i južne polove. Kočenje se ostvaruje spuštanjem magneta na neznatno odstojanje od šine i strujnom pobudom. Indukovana vrtložna struja u šinama stvara magnetna polja suprotno usmerena u odnosu na magnetna polja elektromagneta. Tako nastaje kočna sila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-9/st-3"
+    },
+    {
+     "tekst": "Rotorske kočnice s vrtložnim strujama rade na istom principu kao i kočnice s linearnim vrtložnim strujama, a od njih se razlikuju po tome što se umesto šine između polova elektromagneta kreće jedan rotirajući provodnik u obliku diska, navučen na osovinu kolskog sklopa. Elektromagneti se postavljaju u kućište koje je ugrađeno u ram obrtnog postolja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-9/st-4"
+    },
+    {
+     "tekst": "Kočnice s vrtložnim strujama primenjuju se kod železničkih vozila za brzine veće od 200 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-9/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Parkirne kočnice",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Parkirna kočnica je mehanička kočnica, koja se aktivira ručno ili automatski i koja dejstvuje na pojedinačnom vozilu na jednom ili više osovinskih sklopova tog vozila. Parkirna kočnica radi nezavisno od stanja vazdušne radne kočnice i koristi se za parkiranje/zadržavanje železničkog vozila. Neophodno je da voz ima odgovarajući broj vozila koja su opremljena parkirnom kočnicom da bi ispunio zahteve korišćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-1"
+    },
+    {
+     "tekst": "Železničko vozilo može biti opremljeno parkirnom kočnicom pored vazdušne kočnice. Dejstvo parkirne kočnice ograničeno je samo na železničko vozilo na kome se ona nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-2"
+    },
+    {
+     "tekst": "Ručna sila se prenosi preko ručice ili točka okretanjem u smeru kazaljke na satu, i preko prenosnog mehanizma i polužja na kočne umetke. Takođe, su moguća tehnička rešenja kod kojih se umesto ručne sile koristi energija opruge.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-3"
+    },
+    {
+     "tekst": "Na železničkim vozilima sa vazdušnom i parkirnom kočnicom, svaka kočnica deluje nezavisno jedna od druge. Svaka parkirna kočnica sa vretenom koči najmanje polovinu svih osovinskih sklopova, odnosno najmanje dva osovinska sklopa izuzev za električne lokomotive serije 441 na kojoj je kočen jedan osovinski sklop.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-4"
+    },
+    {
+     "tekst": "Na ručicu parkirne kočnice ili točak parkirne kočnice se može delovati sa platforme vozila ili sa zemlje – tla.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-5"
+    },
+    {
+     "tekst": "Kočne mase parkirnih kočnica kod vučenih vozila ispisuju se na vozilu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-6"
+    },
+    {
+     "tekst": "Parkirna kočnica vučnog vozila smatra se isključivo kočnicom koja služi za obezbeđenje vozila od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-7"
+    },
+    {
+     "tekst": "Postoje sledeće vrste parkirne kočnice:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-8/t-1",
+       "tekst": "1) parkirna kočnica koja se aktivira ili sa platforme vozila ili sa zemlje – tla;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-8/t-2",
+       "tekst": "2) parkirna kočnica sa oprugom;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-8/t-3",
+       "tekst": "3) automatska parkirna kočnica (u daljem tekstu: APK)."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-8"
+    },
+    {
+     "tekst": "Parkirna kočnica sa oprugom je kočnica koja služi za obezbeđenje vozila od samopokretanja, silom iz sabijene opruge u kočnom cilindru.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-9"
+    },
+    {
+     "tekst": "Kod vozila sa APK vozilo se obezbeđuje od samopokretanja, aktiviranjem akumulirane energije opruga. Do aktiviranja APK-a dolazi i u slučaju gubitka vazduha u instalaciji. Ova kočnica se aktivira kada je brzina vozila v < 0,5 km/h, nezavisno od komande mašinovođe i služi za zadržavanje vozila prilikom stajanja na nagibu od 35‰.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-10"
+    },
+    {
+     "tekst": "Deaktiviranje APK može se izvršiti automatski, upuštanjem vazduha u instalaciju ili ručno, povlačenjem poteznica na kočnim cilindrima ovih kočnih uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10/st-11"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Kočnica za slučaj opasnosti",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Putnička kola i vučna vozila opremljena su i kočnicom za slučaj opasnosti. Ova kočnica omogućava povezivanja glavnog voda s atmosferom, a njeno aktiviranje moguće je iz svakog vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-11/st-1"
+    },
+    {
+     "tekst": "Kola za prevoz putnika koja su opremljena ep-kočnicom kao i motorni vozovi imaju kočnicu za slučaj opasnosti sa mogućnošću odloženog dejstva.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-11/st-2"
+    },
+    {
+     "tekst": "Preko stalne kontrole u vučnom vozilu prati se da li je aktivirana neka kočnica za slučaj opasnosti. Kod vozila, novoizgrađenih vozila i motornih vozova novije generacije, aktiviranjem svake kočnice za slučaj opasnosti aktivira se u upravljačnici vučnog vozila svetlosni signal. Svetlosni signal traje dok se ručica kočnice za slučaj opasnosti ne vrati u početni položaj. Svetlosni trepćući signal javlja se i na razvodnoj tabli kola (crvene boje) i na obe spoljne strane kola kod kojih je aktivirana ručica kočnice za slučaj opasnosti. Ovi signali gase se kada se ručica kočnice za slučaj opasnosti vrati u početni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-11/st-3"
+    },
+    {
+     "tekst": "Kočenje u slučaju opasnosti može biti odloženo tj. premošćeno upravljačkim elektroimpulsom koji daje mašinovođa koji zatvara ispusni ventil kočnice za slučaj opasnosti. Ovo se može ostvariti ili stavljanjem ručice kočnika u položaj „punjenjeˮ, ili dejstvom na taster. Aktiviranje odloženog kočenje za slučaj opasnosti je opravdano ako se putnički voz ili vučno vozilo u trenutku kočenja nalazi u tunelu, na mostu ili na vijaduktu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-11/st-4"
+    },
+    {
+     "tekst": "Zvučni signal u upravljačnici biće isključen kada mašinovođa premosti kočenje u slučaju opasnosti, ili zavede brzo kočenje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-11/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Uređaj za proizvodnju zbijenog vazduha",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaj za proizvodnju zbijenog vazduha – kompresor, maksimalnog pritiska 8–10 bar ugrađuje se na vučna vozila. Kompresor je opremljen uređajima za automatsko regulisanje njegovog rada – presostatima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-12/st-1"
+    },
+    {
+     "tekst": "Za akumulaciju zbijenog vazduha na vučnom vozilu odnosno motornom vozu ugrađuju se glavni rezervoari (jedan ili više) opremljeni ventilom sigurnosti koji stupa u dejstvo kada pritisak zbijenog vazduha bude veći od nominalnog.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-12/st-2"
+    },
+    {
+     "tekst": "Pored uređaja za akumulaciju zbijenog vazduha, ugrađuju se i uređaji za njegovo prečišćavanje, hlađenje i sušenje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Komandni uređaj kočnice",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Komandni uređaj kočnice se nalazi na vučnim vozilima. U komandni uređaj kočnice spada kočnik (automatske kočnice i direktne kočnice) s pripadajućim pokazivačem pritiska (manometri ili drugi pokazni uređaji) za kontrolu pritiska vazduha.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-1"
+    },
+    {
+     "tekst": "Kočnik automatske kočnice ugrađuje se na svakom upravljačkom mestu i obavlja sledeće funkcije:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-2/t-1",
+       "tekst": "1) puni glavni vod zbijenim vazduhom;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-2/t-2",
+       "tekst": "2) održava konstantan pritisak u glavnom vodu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-2/t-3",
+       "tekst": "3) sprovodi postepeno kočenje i postepeno otkočivanje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-2/t-4",
+       "tekst": "4) u slučaju potrebe obezbeđuje brzo kočenje."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-2"
+    },
+    {
+     "tekst": "Svaki kočnik ima mogućnost isključenja njegovog komandnog dejstva.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-3"
+    },
+    {
+     "tekst": "Na vučnim vozilima kod kojih je pored automatske kočnice ugrađena i direktna kočnica, ugrađuje se i kočnik direktne kočnice. Ovaj kočnik se ugrađuje pored kočnika automatske kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-4"
+    },
+    {
+     "tekst": "Pokazivači pritiska (manometri ili drugi pokazni uređaji) za kontrolu pritiska u glavnom rezervoaru, glavnom vodu i kočnim cilindrima ugrađuju se na svakom upravljačkom mestu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Kočni uređaji",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kočni uređaji su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-1",
+       "tekst": "1) rasporednik automatske kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-2",
+       "tekst": "2) brzač pražnjenja glavnog voda;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-3",
+       "tekst": "3) otkočnik;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-4",
+       "tekst": "4) uređaji er-kočnice: magnetni ventili, električni spojni elementi na krajevima vozila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-5",
+       "tekst": "5) releji i elementi za ispitivanje stanja kočnice (pokazivači);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-6",
+       "tekst": "6) kočni umeci za disk-kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-7",
+       "tekst": "7) kočni umeci od sivog liva i kompozitnog materijala za kočnicu sa papučama;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-8",
+       "tekst": "8) protivklizni uređaji;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-9",
+       "tekst": "9) uređaj za kontinualnu promenu sile kočenja zavisno od težine tereta;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-10",
+       "tekst": "10) uređaji za automatske menjače „prazno-tovarenoˮ;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-11",
+       "tekst": "11) krajnji članci elektromagneta Mg-kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-12",
+       "tekst": "12) detektori iskliznuća;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-13",
+       "tekst": "13) kočni cilindar;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-14",
+       "tekst": "14) regulator kočnog polužja, čiji je zadatak da održava konstantno odstojanje kočnih umetaka od površine naleganja. Svaki kočni cilindar ima svoj regulator kočnog polužja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1/t-15",
+       "tekst": "15) kočnička spojnica."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-1"
+    },
+    {
+     "tekst": "Produžno dejstvo automatske kočnice voza ostvaruje se povezivanjem kočnica pojedinih vozila u vozu glavnim vazdušnim vodom (u daljem tekstu: glavni vod).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-2"
+    },
+    {
+     "tekst": "Svako železničko vozilo ima mogućnost zatvaranja glavnog voda na oba kraja pomoću čeonih slavina.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-3"
+    },
+    {
+     "tekst": "Spajanje glavnih vodova svih železničkih vozila u vozu ostavaruje se preko kočničkih spojnica.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-4"
+    },
+    {
+     "tekst": "Kod železničkih vozila kod kojih se pored glavnog voda ugrađuje i vazdušni vod za pomoćne uređaje (tzv. napojni vod za pneumatsko upravljanje vratima, klima uređaja i vakuum toaleta) onemogućava se na pouzdan način pogrešno povezivanje, tj. spajanje glavnog s napojnim vodom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-5"
+    },
+    {
+     "tekst": "Svako novoizgrađeno železničko vozilo ima automatsku kočnicu (EN-UIC kočnicu) s mogućnošću isključenja kočnice, pri čemu glavni vod ostaje u funkciji. Osim toga, postoji uređaj za izbor vrste kočnice, a kod teretnih kola još i uređaj za promenu sile kočenja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-6"
+    },
+    {
+     "tekst": "Uređaj za otkočivanje, tzv. otkočnik, je uređaj, koji se može ručno staviti u dejstvo u slučaju prepunjenja kočnice ili potrebe potpunog otkočivanja. Kod teretnih kola ovaj otkočnik je automatskog dejstva sa oznakom „automˮ. Svako železničko vozilo opremljeno automatskom kočnicom ima uređaj za otkočivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-7"
+    },
+    {
+     "tekst": "U procesu kočenja vazduh pod pritiskom ulazi u kočni cilindar i na klipu se stvara sila pritiska koja se preko klipnjače i kočnog polužja prenosi na kočne papuče i na mesto dodira kočnog umetka i točka, odnosno kočnog umetka i diska u toku kretanja vozila i transformiše se u kočnu silu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-8"
+    },
+    {
+     "tekst": "U procesu otkočivanja kočni cilindar ima opružni sistem za vraćanje klipa i polužja u njihov početni, tj. otkočni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-9"
+    },
+    {
+     "tekst": "Kod automatskih kočnica sa papučama dozvoljena je primena kočnih umetaka od sivog liva i kočnih umetaka od kompozitnog materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-10"
+    },
+    {
+     "tekst": "Zavisno od vrste vozila i tipa kočnice kočne papuče mogu biti jednodelne ili dvodelne, a kočni umeci kočnica sa papučama mogu biti jednodelni, dvodelni ili trodelni.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-11"
+    },
+    {
+     "tekst": "Kod kočnice sa diskovima, kočni umeci su od kompozitnog materijala (veštački materijal) ili sinterovanog materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14/st-12"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Uređaji za proveru rada i isključivanje automatske kočnice",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uređaji za proveru rada i isključivanje automatske kočnice bliže su opisani u Prilogu 1 – Uređaji za proveru rada i isključivanje kočnice, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Menjački uređaji automatskih kočnica",
+   "deo": null,
+   "glava": "II. VRSTE KOČNICA I NJIHOVI DELOVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Menjački uređaji automatskih kočnica bliže su opisani u Prilogu 2 – Menjački uređaji kočnica, (u daljem tekstu: Prilog 2.), koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. NATPISI I OZNAKE UREĐAJA KOČNICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Natpisi i oznake uređaja kočnice i mesta gde se postavljaju definisani su za novoizgrađena vozila standardima SRPS EN 15877-1 i SRPS EN 15877-2.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-17/st-1"
+    },
+    {
+     "tekst": "Natpisi i oznake uređaja kočnice i mesta gde se postavljaju definisani su za stara vozila objavom UIC 545.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Način kočenja automatskom kočnicom",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod automatske kočnice razlikuju se sledeće vrste kočenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1/t-1",
+       "tekst": "1) postepeno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1/t-2",
+       "tekst": "2) potpuno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1/t-3",
+       "tekst": "3) brzo kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1/t-4",
+       "tekst": "4) kočenje u slučaju opasnosti;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1/t-5",
+       "tekst": "5) prinudno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1/t-6",
+       "tekst": "6) kočenje na padu."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-1"
+    },
+    {
+     "tekst": "Postepeno kočenje se postiže smanjenjem pritiska vazduha u glavnom vodu stavljanjem kočnika u položaj postepenog kočenja. Početno smanjenje pritiska u glavnom vodu nije manje od 0,5 bar.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-2"
+    },
+    {
+     "tekst": "Potpuno kočenje se ostvaruje smanjenjem pritiska vazduha u glavnom vodu za 1,4 do 1,6 bar, čime se postiže maksimalni pritisak u kočnom cilindru.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-3"
+    },
+    {
+     "tekst": "Brzo kočenje se ostvaruje potpunim ispuštanjem vazduha iz glavnog voda stavljanjem kočnika u položaj brzog kočenja. Ovim se postiže maksimalno kočno dejstvo u najkraćem vremenu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-4"
+    },
+    {
+     "tekst": "Kočenje u slučaju opasnosti se postiže povezivanjem glavnog voda sa atmosferom putem kočnice za slučaj opasnosti, slavine za slučaj opasnosti ili čeone slavine.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-5"
+    },
+    {
+     "tekst": "Prinudno kočenje se sprovodi bez upotrebe kočnika, i to ispuštanjem vazduha iz glavnog voda, u slučaju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-6/t-1",
+       "tekst": "1) stupanja u dejstvo uređaja za kontrolu budnosti mašinovođe – budnika;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-6/t-2",
+       "tekst": "2) stupanja u dejstvo autostop-uređaja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-6/t-3",
+       "tekst": "3) raskinuća voza;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-6/t-4",
+       "tekst": "4) oštećenja sa prekidom glavnog voda."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-6"
+    },
+    {
+     "tekst": "Kočenje na padu kod vozova izvodi se naizmeničnim zavođenjem odgovarajućeg stepena kočenja i potpunog otkočivanja radi održavanja tj. regulisanja brzine kretanja na pruzi s dugim padom, a radi termičkog rasterećenja točkova.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18/st-7"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Način kočenja i vrste kočnica kod direktne kočnice",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sa direktnom kočnicom, koja deluje samo na vučnim vozilima, po svom dejstvu odgovara vrsti kočnice R i može se postići:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-19/st-1/t-1",
+       "tekst": "1) postepeno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-19/st-1/t-2",
+       "tekst": "2) potpuno kočenje."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Priprema pri izlasku vučnog vozila iz jedinice vuče",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehničku pripremu kočnica vučnog vozila vrše radnici u radionicama ili servisima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-1"
+    },
+    {
+     "tekst": "Pri preuzimanju vučnog vozila mašinovođa proverava ispravnost svih kočnica i sve utvrđene nedostatke prijavljuje nadležnom nadređenom radi otklanjanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-2"
+    },
+    {
+     "tekst": "Pre izlaska vučnog vozila iz jedinice vuče mašinovođa se uverava u ispravno dejstvo svih kočnica iz svakog upravljačkog mesta sa položajem vrste kočnice za odgovarajući voz. Zbog toga je potrebno:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-1",
+       "tekst": "1) proveriti stanje kočnih umetaka i po potrebi zahtevati zamenu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-2",
+       "tekst": "2) uključiti kompresor, a ručicu kočnika postaviti u položaj „vožnjaˮ;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-3",
+       "tekst": "3) menjač režima autostop-uređaja postaviti u odgovarajući položaj i proveriti njegovo dejstvo;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-4",
+       "tekst": "4) proveriti da li je iz svih rezervoara i skupljača kondenzata i ulja izvršeno izduvavanje i ispuštanje, odnosno da po potrebi lično izduva i ispusti kondenzat i ulje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-5",
+       "tekst": "5) posmatrati punjenje glavnog rezervoara i regulaciju rada kompresora (isključivanje i uključivanje kod predviđenih pritisaka glavnog rezervoara);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-6",
+       "tekst": "6) pratiti održavanje pritiska u glavnom vodu i po potrebi podesiti na 5 bar;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3/t-7",
+       "tekst": "7) ispitati zaptivenost glavnog rezervoara i glavnog voda sa isključnim (zaprežnim) položajem kočnika."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-3"
+    },
+    {
+     "tekst": "Dozvoljeni pad pritiska u toku pet minuta iznosi od 0,3 bar kod lokomotive i pojedinačnih motornih kola, odnosno do 0,5 bar kod motornih vozova;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-1",
+       "tekst": "1) izvršiti početni stepen kočenja i proveriti da li kočni umetci čvrsto naležu na točkove, kod disk-kočnica proveriti da li pokazivači uređaja pokazuju „zakočenoˮ;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-2",
+       "tekst": "2) zavesti brzo kočenje, proveriti hodove klipa kočnih cilindara, a potom kočnik staviti u položaj „vožnjaˮ i proveriti da li je kočnica otkočila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-3",
+       "tekst": "3) kod kočenja i otkočivanja posmatrati manometre glavnog voda i kočnih cilindara;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-4",
+       "tekst": "4) ispitati dejstvo ep-kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-5",
+       "tekst": "5) ispitati dejstvo direktne kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-6",
+       "tekst": "6) ispitati dejstvo uređaja budnosti;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-7",
+       "tekst": "7) ispitati elektrodinamičku kočnicu prema uputstvu za dotičnu seriju vozila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-8",
+       "tekst": "8) ispitati Mg-kočnicu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4/t-9",
+       "tekst": "9) proveriti dejstvo peskara i količinu peska."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20/st-4"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Priprema pred polazak voza",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Glavni vod vučnog vozila ne priključuje se na glavni vod vozne garniture pre nego što se otvori čeona slavina vučnog vozila, izduva kondenzat i zakvače vučni uređaji. Za ovo je odgovorno osoblje koje vrši zakvačivanje vučnog vozila. Posle zatvaranja čeone slavine vučnog vozila potrebno je spojiti glavne vodove vučnog vozila i vozne garniture. Zatim je potrebno obe čeone slavine otvoriti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-1"
+    },
+    {
+     "tekst": "Na isti način se postupa kod zakvačivanja voda glavnih rezervoara sa napojnim vodom voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-2"
+    },
+    {
+     "tekst": "Mašinovođa se lično uverava da li je vučno vozilo koje poseda u tehničkom pogledu ispravno zakvačeno i priključeno sa voznom garniturom, a kod zaprežne lokomotive sa voznom lokomotivom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-3"
+    },
+    {
+     "tekst": "Menjač vrste automatske kočnice vučnog vozila je potrebno proveriti, odnosno postaviti u odgovarajući položaj. Vrste i položaj menjača dati su u Prilogu 3 – Sastavljanje vozova i izbor vrste kočnice kod teretnih i putničkih vozova (u daljem tekstu: Prilog 3.), koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-4"
+    },
+    {
+     "tekst": "Punjenje sistema automatske kočnice je potrebno započeti po mogućstvu talasom visokog pritiska. Ručicu kočnika staviti u položaj punjenja i ostaviti je u tom položaju u zavisnosti od dužine voza (1 s/10 osovina), osim kod kočnika tipa FV4. Pri tome potrebno je obratiti pažnju na to da vazduh čujno odlazi u glavni vod, a zatim ručicu kočnika uz posmatranje pokazvača pritiska (manometra) postepeno vratiti u položaj vožnje i održavati pritisak od 5 bar u glavnom vodu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-5"
+    },
+    {
+     "tekst": "Pri promeni vučnog vozila, ako se ukaže potreba, pritisak u glavnom vodu u cilju otkočivanja kočnica voza može se povisiti do 5,5 bar. Ovaj pritisak je potrebno što pre vratiti na 5 bar.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-6"
+    },
+    {
+     "tekst": "Ako se primeti suviše sporo punjenje, ili suviše brz porast pritiska, smatra se da se radi o nekoj neispravnosti i o tome je potrebno odmah obavestiti preglednog radnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-7"
+    },
+    {
+     "tekst": "Provera zaptivnosti i proba kočnica vrši se u skladu sa tač. 1–5. Priloga 4 – Provera ispravnosti kočnica u eksploataciji ili „proba kočnicaˮ (u daljem tekstu: Prilog 4.), koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-8"
+    },
+    {
+     "tekst": "Mašinovođa pokreće voz tek kada se lično uverio:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-9/t-1",
+       "tekst": "1) da je izvršena potpuna proba kočnica;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-9/t-2",
+       "tekst": "2) da je ranije izvršena potpuna proba kočnica posebnom lokomotivom ili stabilnim postrojenjem, o čemu je dobio Izveštaj iz Priloga 5 – Izveštaj o izvršenoj potpunoj probi kočnica – koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo. Izveštaj prima uz potpis, nakon čega se vrši skraćena proba kočnica D;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-9/t-3",
+       "tekst": "3) u broj osovina, dužinu i masu voza;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-9/t-4",
+       "tekst": "4) u potrebnu i stvarnu kočnu masu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-9/t-5",
+       "tekst": "5) u vrstu kočnice voza."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-9"
+    },
+    {
+     "tekst": "Ako kod lokomotive i motornog voza dođe do promene komandnog mesta mašinovođe, voz se osigurava aktiviranjem automatske kočnice. Pre izvođenja probe automatske kočnice, potrebno je kočnicu otkočiti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21/st-10"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Rukovanje kočnicama za vreme vožnje",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod vožnje voza mašinovođa pri zaustavljanju ili regulisanju brzine blagovremeno i pravilno upotrebljava automatsku kočnicu kako bi obezbedio sigurno zaustavljanje odnosno smanjenje brzine bez trzaja i naletanja vozila. Zbog toga se kod vožnje za zaustavljanje voza ne primenjuje brzo kočenje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-1"
+    },
+    {
+     "tekst": "Za vreme vožnje mašinovođa posmatra manometre i ostale pokazne uređaje automatske kočnice. U glavnom vodu i glavnom rezervoaru održava se propisani pritisak.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-2"
+    },
+    {
+     "tekst": "U cilju zaustavljanja voza primenjuje se postepeno kočenje, pri čemu se voz zaustavlja na željenom mestu postepenim ispuštanjem vazduha iz glavnog voda.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-3"
+    },
+    {
+     "tekst": "Prvi stepen kočenja nije manji od početnog stepena kočenja, tj. smanjenje pritiska glavnog voda za 0,5 bar.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-4"
+    },
+    {
+     "tekst": "Mesto od kojeg mašinovođa otpočinje kočenje u vožnji nije obeleženo nikakvim signalom. To zavisi od mašinovođe, koji ga određuje na osnovu poznavanja pruge, brzine, procenta kočenja voza, dužine voza, vrste automatske kočnica, kao i uslova na pruzi i raspoloživog vremena vožnje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-5"
+    },
+    {
+     "tekst": "Prilikom zaustavljanja u normalnim uslovima mašinovođa primenjuje što manji broj stepeni kočenja. Pri tome vodi računa da se stepeni kočenja, a i otkočivanja ne izvode jedan za drugim već se novi stepen kočenja ili otkočivanja može sprovesti tek kada je prethodni ostvaren u celom vozu. Potrebno vreme između dva stepena kočenja i otkočivanja zavisi od dužine voza i vrste kočnica. Duže vreme je potrebno kod dužih vozova i automatskih kočnica sporog dejstva G.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-6"
+    },
+    {
+     "tekst": "Kočno dejstvo automatskih kočnica sa kočnim umecima od sivog liva se povećava sa smanjenjem brzine, dok se kod kočnica sa kočnim umecima od kompozitnih materijala kao i kod disk-kočnica zadržava približno konstantno. Zbog toga je kod kočnica sa kočnim umecima od sivog liva radi izbegavanja trzaja, kada brzina voza opadne, potrebno postepeno otkočivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-7"
+    },
+    {
+     "tekst": "Voz kod kojeg je mašinovođa zaveo kočenje se koči sve do zaustavljanja. Neposredno pre zaustavljanja može se ručica kočnika vratiti u položaj vožnje kod:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-1",
+       "tekst": "1) voza za prevoz putnika ako je mesto zaustavljanja u nagibu do 2,5‰;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-2",
+       "tekst": "2) voza koji ne ulazi u glavni slepi kolosek, na kolosek podeljen na ograničene odseke puta vožnje u slučaju primanja voza na prvi odsek podeljenog koloseka u smeru kretanja voza;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-3",
+       "tekst": "3) teretnog voza koji ne ulazi na kolosek na kojem nije osiguran put pretrčavanja na izlaznoj strani;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-4",
+       "tekst": "4) voza koji ne ulazi na kolosek posednut istim takvim vozom u cilju njihovog spajanja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-5",
+       "tekst": "5) voza koji ne ulazi na stanicu sa naročitom opreznošću;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-6",
+       "tekst": "6) voza koji se ne zaustavlja zbog opasnosti;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-7",
+       "tekst": "7) voza kod kojeg nije zavedeno brzo kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8/t-8",
+       "tekst": "8) voza koji u svom sastavu nema i kočnice sporog dejstva."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-8"
+    },
+    {
+     "tekst": "Mašinovođa za vreme vožnje proverava efikasnost automatske kočnice primenom početnog stepena kočenja u sledećim slučajevima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-9/t-1",
+       "tekst": "1) pri polasku voza nakon izvršene potpune probe kočnice ili skraćene probe kočnice, pri brzini od 20 km/h;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-9/t-2",
+       "tekst": "2) za vreme nepovoljnih vremenskih uslova kod kojih može doći do stvaranja leda na delovima kočnice kod duže vožnje bez zaustavljanja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-9/t-3",
+       "tekst": "3) neposredno pre ulaska na glavni slepi kolosek, na kolosek koji je posednut istim takvim vozom, na kolosek na kojem nije osiguran put pretrčavanja na izlaznoj strani, kao i pri ulasku voza u stanicu s naročitom opreznošću."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-9"
+    },
+    {
+     "tekst": "Otkočivanje voza posle brzog kočenja vrši se talasom visokog pritiska. Dužina trajanja talasa visokog pritiska, zavisi od stepena kočenja i dužine voza. Posle jednog brzog kočenja glavni vod se može puniti talasom visokog pritiska od 6 bar u trajanju od jedne sekunde na svakih deset osovina.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-10"
+    },
+    {
+     "tekst": "Prekid dejstva talasa visokog pritiska završava se vraćanjem ručice kočnika u položaj „vožnjaˮ. Kod savremenih kočnika postoji automatska regulacija trajanja talasa visokog pritiska, ili kontrola vremena držanja ručice u položaju talasa visokog pritiska.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-11"
+    },
+    {
+     "tekst": "Vreme otkočivanja celog voza (bez talasa visokog pritiska) posle potpunog kočenja do 0,4 bar u kočnom cilindru poslednjih kola iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-12/t-1",
+       "tekst": "1) do 70 sekundi za voz od 160 osovina u položaju G sa 3/4 kočenih kola;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-12/t-2",
+       "tekst": "2) do 25 sekundi za voz od 60 osovina dvoosovinskih ili četvoroosovinskih kola u položaju P."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-12"
+    },
+    {
+     "tekst": "Za regulisanje brzine voza prvenstveno se koristiti dinamička kočnica.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-13"
+    },
+    {
+     "tekst": "Upotreba direktne kočnice vučnog vozila dozvoljena je pri manevrisanju.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-14"
+    },
+    {
+     "tekst": "Kada se voz koji je kočen automatskom kočnicom zaustavi u službenom mestu ili na otvorenoj pruzi, ostaje zakočen automatskom kočnicom. Neposredno pred polazak voz je potrebno otkočiti uz predhodno stavljanje u dejstvo direktne kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22/st-15"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Kočenje na padovima i pri niskim temperaturama",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri vožnji na padu kočnicama se tako rukuje da se dozvoljena brzina što ravnomernije održava. Stepen kočenja se usklađuje tako da promene padova budu pređene jednakom brzinom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-1"
+    },
+    {
+     "tekst": "Na dugačkim padovima brzinu kretanja voza je potrebno održavati prvenstveno dinamičkom kočnicom lokomotive.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-2"
+    },
+    {
+     "tekst": "Ako je potrebno paralelno dejstvo i automatske kočnice, mašinovođa u cilju održavanja konstantne brzine voza, smanjuje pritisak glavnog voda u granicama 4,6 i 4,2 bar. Kritičnu oblast pritiska između 5,0 i 4,7 bar izbegava da bi sprečio smanjenje pritiska u radnim komorama.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-3"
+    },
+    {
+     "tekst": "Automatske kočnice se otkočuju sa kočnikom u položaju „vožnjaˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-4"
+    },
+    {
+     "tekst": "Na deonicama pruga sa dugim padovima (L ≥ 10 km, i ≥ 12‰) mašinovođa primenjuje kočenje na padu. Pri ovom kočenju pritisak glavnog voda se smanjuje na oko 4,2 bar, i zadržava na tom nivou dok ne dođe do jasno određenog pada brzine. Proces potpunog otkočivanja sa položajem „vožnjaˮ zavodi se tek kada prethodna brzina toliko opadne da do ponovnog postizanja dozvoljene brzine ima na raspolaganju oko 90 sekundi, potrebnih za proces otkočivanja. Ovo vreme je neophodno da bi se ponovo dovoljno napunile radne komore rasporednika u zadnjem delu voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-5"
+    },
+    {
+     "tekst": "Efikasnost elektrodinamičke kočnice (oznake E) i način primene zavise od serije vučnog vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-6"
+    },
+    {
+     "tekst": "Mašinovođa odlučuje o primeni samo E-kočnice ili o kombinovanom kočenju (E-kočnica + automatska kočnica voza).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-7"
+    },
+    {
+     "tekst": "Pri upotrebi samo E-kočnice brzina voza je manja za 5 km/h od dozvoljene radi mogućnosti blagovremenog aktiviranja automatske kočnice voza u slučaju nestanka struje ili drugih razloga.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-8"
+    },
+    {
+     "tekst": "E-kočnica se ne koristi za brzo kočenje ili zaustavljanje voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-9"
+    },
+    {
+     "tekst": "Kod motornih vozova koji su opremljeni sa dinamičkom kočnicom, koja je u ispravnom stanju, za regulisanje brzine na padovima i pri niskim temperaturama, prvenstveno koristiti dinamičku kočnicu i po potrebi automatsku vazdušnu kočnicu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-10"
+    },
+    {
+     "tekst": "Pri kombinovanom kočenju vozova (kočenje automatskom kočnicom voza i E-kočnicom lokomotive) automatska kočnica lokomotive je otkočena. Neradne lokomotive u vozu su kočene automatskom kočnicom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-11"
+    },
+    {
+     "tekst": "Pri vožnji i kočenju na padu, pre nego što voz naiđe na deo pruge sa padom potrebno je smanjiti brzinu voza automatskom kočnicom, i to u najkraćem vremenu, a kada brzina opadne ispod brzine dozvoljene redom vožnje za 5 km/h, uključiti E-kočnicu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-12"
+    },
+    {
+     "tekst": "Zbog čestih promena vrednosti padova brzinu nije moguće održavati tačno na jednoj vrednosti. Najravnomernije podešavanje brzine postiže se pri čistom električnom kočenju, gde je posle svake promene pada uočene na padokazu potrebno promeniti stepen birača napona.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-13"
+    },
+    {
+     "tekst": "Kod kombinovanog kočenja održavanje brzina voza na padu postiže se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-14/t-1",
+       "tekst": "1) na padovima do i 15‰ primenjuje se jedan stepen kočenja automatskom kočnicom, a po potrebi menjati struju kočenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-14/t-2",
+       "tekst": "2) na padovima preko 15‰ struju kočenja je potrebno dovesti na najveću dozvoljenu vrednost, a po potrebi menjati stepen kočenja automatskom kočnicom."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-14"
+    },
+    {
+     "tekst": "Ako na dugim i strmim padovima zapreti opasnost da mašinovođa izgubi kontrolu nad vozom, zavodi brzo kočenje. Ako je potpuno zatajila automatska kočnica, upotrebiće sve mere iz člana 26. ovog pravilnika da voz zaustavi, a istovremeno će dati signalni znak „opasnost kočiˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-15"
+    },
+    {
+     "tekst": "Ukoliko se pri upotrebi E-kočnice na lokomotivi pojave takve smetnje koje se pri vuči nisu dešavale, a manifestuju se prekidanjem električnog kočenja, električno kočenje se više ne upotrebljava. U listi opravke daje se detaljan opis smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-16"
+    },
+    {
+     "tekst": "Pri niskim temperaturama od -15°S i nižim, mašinovođa svakog voza ispituje dejstvo automatske kočnice zavođenjem kočenja smanjenjem pritiska u glavnom vodu za najmanje 0,8 bar, bar jednom u 30 minuta vožnje nakon poslednjeg kočenja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-17"
+    },
+    {
+     "tekst": "Kod vozova koji saobraćaju brzinom od 100 km/h i više, ispitivanje iz stava 17. ovog člana potrebno je i pre nailaska u stanicu u kojoj je po redu vožnje predviđeno zaustavljanje. Ako se pri tome utvrdi nedovoljno dejstvo kočnica, potrebno je voz zaustaviti u prvoj stanici i izvršiti potpunu probu kočnica A.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-18"
+    },
+    {
+     "tekst": "Efikasnost disk kočnice, kao i kočnice s papučama i kompozitnim kočnim umecima, u nepovoljnim zimskim uslovima može odstupati od nominalne efikasnosti kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-19"
+    },
+    {
+     "tekst": "Pod nepovoljnim zimskim uslovima podrazumevaju se: kolosek prekriven snegom, sneg koji veje, zaleđene šine i temepratura ispod 0° S.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-20"
+    },
+    {
+     "tekst": "Kod homogenih voznih garnitura i motornih vozova ne zamenjuje se istovremeno više od 50% kočnih umetaka.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-21"
+    },
+    {
+     "tekst": "Za obezbeđenje dejstva kočnica neophodno je pridržavati se sledećih mera:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-22/t-1",
+       "tekst": "1) pre pokretanja voza ili grupe kola od voza koji je stajao (bio postavljen) potrebno je izvršiti potpuno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-22/t-2",
+       "tekst": "2) kod vozova kočenih kočnim papučama, pre pokretanja iz polazne stanice, prilikom probe kočnica obići voz sa obe strane i utvrditi da ne postoje čvrsto zaleđeni frikcioni elementi;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-22/t-3",
+       "tekst": "3) kod Mg-kočnice, proveriti slobodno kretanje mehanizma;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-22/t-4",
+       "tekst": "4) kod vozova kočenih disk-kočnicama po izlasku iz početne stanice, pri brzini od oko 50% redom vožnje planirane brzine, preko kočnika zavesti potpuno kočenje (bez aktiviranja dinamičkih kočnica) i konstatovati da li je postignuto kočno dejstvo."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-22"
+    },
+    {
+     "tekst": "Ako je usporenje voza normalno, kočnice voza je potrebno otkočiti. Ako je usporenje manje od očekivanog, kočnice se otkočuju i ponavlja provera potpunim kočenjem da bi se zagrejali frikcioni elementi.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-23"
+    },
+    {
+     "tekst": "Kod jako smanjenog kočnog dejstva voz se zaustavlja brzim kočenjem, a u toku dalje vožnje potrebno je periodično ponavljati kočenja na sledeće načine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-24/t-1",
+       "tekst": "1) na svakih 10–15 minuta;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-24/t-2",
+       "tekst": "2) na svakih 20–30 km puta vožnje zavesti potpuno kočenje."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-24"
+    },
+    {
+     "tekst": "U slučaju nedovoljnog kočnog dejstva, voz nastavlja vožnju samo sa smanjenom brzinom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-25"
+    },
+    {
+     "tekst": "Periodična ponavljanja kočenja iz stava 24. ovog člana zavode se takođe:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-26/t-1",
+       "tekst": "1) pre ulaska voza u čeonu stanicu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-26/t-2",
+       "tekst": "2) pre nailaska voza na deonicu pruge sa dugim i strmim padom."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23/st-26"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Vožnja sa zapregom",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kod vozova sa zapregom mašinovođa zaprežnog vučnog vozila, tj. mašinovođa prve lokomotive na čelu voza rukuje automatskom kočnicom voza i vozne lokomotive, koja je uključena u automatsku kočnicu voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-24/st-1"
+    },
+    {
+     "tekst": "Mašinovođa vozne lokomotive stavlja ručicu kočnika u zaprežni položaj i održava radni pritisak u glavnim rezervoarima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-24/st-2"
+    },
+    {
+     "tekst": "Ako se kod vazdušno kočenog voza pokvari kočnik na zaprežnoj lokomotivi, mašinovođa odmah preduzima mere da se voz zaustavi davanjem signalnog znaka „pritegni kočniceˮ a o kvaru će izvestiti vozovođu voza i mašinovođu vozne lokomotive. Dalje rukovanje kočnicama voza preuzima vozna lokomotiva, a vožnja voza se podešava prema signalnim znacima koje daje mašinovođa zaprege. Voz u ovom slučaju ne ide većom brzinom od 60 km/h. O tome da je kočenje voza preuzela vozna lokomotiva vozovođa, odnosno mašinovođa kod voza bez vozovođe upisuje primedbu u putni list, koji potpisuju obojica mašinovođa. Vozovođa, odnosno mašinovođa će o kočenju voza obavestiti otpravnika vozova pre naredne stanice u kojoj voz staje, bez obzira na to da li je to po redu vožnje predviđeno ili ne. Ako prethodno navedena neispravnost nastane kod vozne lokomotive, a sa zaprege se stalno rukuje kočnikom, mašinovođa vozne lokomotive o tome obaveštava mašinovođu zaprege i vozovođu u prvoj narednoj stanici gde se voz bude zaustavio.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-24/st-3"
+    },
+    {
+     "tekst": "Ako na jednom vučnom vozilu dođe do kvara na glavnim rezervoarima i pripadajućim instalacijama tako da se radni pritisak ne može održati, potrebno je zatvoriti isključnu slavinu glavnog rezervoara, a ručicu kočnika direktne kočnice staviti u otkočni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-24/st-4"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Vožnja sa potiskivalicom",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potiskivanje se upotrebljavaju samo lokomotive koje imaju ispravne automatske i parkirne kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-1"
+    },
+    {
+     "tekst": "Ukoliko je potiskivalica zakvačena, uključuje se u glavni vod voza. Potiskivalica se uključuje u glavni vod voza i u slučaju kada su dve potiskivalice zakvačene za voz, koje su i međusobno zakvačene i uključene u glavni vod voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-2"
+    },
+    {
+     "tekst": "Automatska kočnica voza se poslužuje sa čela voza. Ručice kočnika potiskivalica postavljaju se u zaprežni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-3"
+    },
+    {
+     "tekst": "U slučaju uočene opasnosti mašinovođa potiskivalice upotrebljava kočnicu za slučaj opasnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-4"
+    },
+    {
+     "tekst": "Ako potiskivalica nije zakvačena za voz, mašinovođa ovog vozila održava radni pritisak glavnih vazdušnih rezervoara i glavnog voda kako bi se kočnice potiskivalice mogle koristiti u svakom trenutku.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-5"
+    },
+    {
+     "tekst": "U slučaju da mašinovođa potiskivalice koja nije zakvačena za voz primeti nepravilnosti koje ugrožavaju bezbednost saobraćaja, signalnim znakom „Opasnost, kočiˮ, upozorava mašinovođu vozne lokomotive na opasnost i signalni znak ponavlja dok se voz ne zaustavi.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-6"
+    },
+    {
+     "tekst": "Ako se nezakvačena potiskivalica za vreme vožnje nepredviđeno odvoji od voza, potrebno ju je odmah brzim kočenjem zaustaviti da bi se izbeglo naletanje pri iznenadnom kočenju voza. Mašinovođa potiskivalice će po zaustavljanju dati signalni znak „opasnost kočiˮ. Kada se voz zaustavi, potiskivalica će mu oprezno prići.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-7"
+    },
+    {
+     "tekst": "Kočnica lokomotive potiskivalice koja je zakvačena i uključena u glavni vod voza uvek se postavlja u položaj P.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25/st-8"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Kočenje radi zaustavljanja u slučaju opasnosti",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučajevima opasnosti mašinovođa vučnog vozila, ako voz saobraća sa zaprežnom lokomotivom mašinovođa vozne lokomotive stavlja ručicu kočnika u položaj brzog kočenja i u njemu je zadržava sve do zaustavljanja voza. Uređaje za peskarenje se aktivira. Direktna kočnica se ne upotrebljava. Ako automatske kočnice priključenih vozila nisu uključene u vazdušno kočenje, ili vučno vozilo saobraća kao lokomotivski voz, u slučaju opasnosti aktivira se direktna kočnica.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-1"
+    },
+    {
+     "tekst": "Brzo kočenje je potrebno zavesti i ako je prethodno bilo zavedeno postepeno kočenje ili otkočivanje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-2"
+    },
+    {
+     "tekst": "Ako se ručica kočnika ne može aktivirati, aktivira se kočnica za slučaj opasnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-3"
+    },
+    {
+     "tekst": "Ako je za vreme brzog kočenja opasnost otklonjena tako da nije potrebno zaustavljati voz, brzo kočenje se prekida.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-4"
+    },
+    {
+     "tekst": "Talas punjenja glavnog voda daje se tek nakon što je brzo kočenje delovalo duž celog voza (kod dugačkih vozova ovo vreme iznosi oko osam sekundi).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-5"
+    },
+    {
+     "tekst": "Kada mašinovođa vučnog vozila primeti neočekivano opadanje brzine voza ili opadanje pritiska vazduha u glavnom vodu koje on nije izazvao, ručicu kočnika odmah stavlja u položaj brzog kočenja. U slučaju da ne postoje uslovi za zaustavljanje voza na tom delu pruge (tunel, most i druge situacije koje mogu ugroziti putnike), mašinovođa će po mogućstvu odložiti zaustavljanje voza do odseka na kojem je bezbednost putnika osigurana.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-6"
+    },
+    {
+     "tekst": "Za vreme dok se utvrđuje uzrok i mesto otvaranja glavnog voda mašinovođa s vremena na vreme daje talas punjenja kako bi se mesto propuštanja moglo lakše pronaći.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-7"
+    },
+    {
+     "tekst": "Ako se efekat kočenja ne ispolji u dovoljnoj meri i pored jakog smanjenja pritiska u glavnom vodu, mašinovođa kod vozova sa vozopratnim osobljem daje signalni znak „opasnost kočiˮ, aktivira ostale dopunske kočnice i priteže parkirnu kočnicu vučnog vozila, ako mu je dostupna u toku vožnje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-8"
+    },
+    {
+     "tekst": "Mašinovođa redovno posmatra pokazivač pritiska (manometar ili drugi pokazni uređaj) glavnog voda, imajući u vidu da može doći do smanjenja pritiska glavnog voda, ako se radi o potrebi zaustavljanja za slučaj opasnosti ili je došlo do raskida voza ili pucanja creva kočničke spojnice. Dopunjavanje ovih gubitaka od vučnog vozila ne dovodi mašinovođu u zabludu već on zavodi brzo kočenje prema odredbama ovog člana i utvrđuje uzrok pražnjenja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26/st-9"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Kočenje u slučaju smetnji i neispravnosti za vreme vožnje",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako za vreme vožnje usled neispravnosti kompresora prestane dovođenje vazduha i pritisak u glavnom rezervoaru opadne ispod 6 bar, voz je potrebno zaustaviti i obezbediti od samopokretanja i odbegnuća (parkirnom kočnicom ili parkirnom kočnicom sa oprugom ili parkirnom zadržnom kočnicom i ručnim zaustavnim papučama), pa potom pokušati otkriti i otkloniti neispravnost.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-1"
+    },
+    {
+     "tekst": "Ako ne uspe pokušaj otklanjanja neispravnosti za najkraće vreme prema uputstvu za rukovanje tim vozilom, ili pokušajem rukovanja iz drugog komandnog mesta, postupa se prema odredbama za slučaj neispravnosti kočnice vučnog vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-2"
+    },
+    {
+     "tekst": "Ako dođe do neispravnosti kočnice lokomotive, a komandni uređaj kočnice – kočnik je ispravan, traži se pomoćna lokomotiva.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-3"
+    },
+    {
+     "tekst": "Ako na licu mesta nema pomoćne lokomotive, lokomotiva sa neispravnom kočnicom može vući dalje voz do prve stanice, gde će vuču preuzeti pomoćna lokomotiva, i to samo na delu pruge sa nagibom do 10‰ uključivši i brzinom koja odgovara stvarnom procentu kočenja, ali najviše do 50 km/h. Ako se neispravnost desi na delu pruge sa većim nagibom, lokomotiva sa neispravnom kočnicom ne vuče dalje voz, osim ako je neispravnost nastala na otvorenoj pruzi. U tom slučaju može vući voz samo do prve stanice, i to najvećom brzinom do 20 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-4"
+    },
+    {
+     "tekst": "Ako u toku vožnje dođe do prepunjenja glavnog voda, tj. pritisak poraste iznad 5 bar, uzrok je pogrešno rukovanje ili neispravnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-5"
+    },
+    {
+     "tekst": "Pri pogrešnom rukovanju potrebno je, prilikom prvog zaustavljanja voza, uspostaviti propisani pritisak postupkom predviđenim za dotičnu vrstu kočnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-6"
+    },
+    {
+     "tekst": "Kod kočnika koji nemaju osobinu da mogu sami odstraniti prepunjenje postupak je dvojak:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-7/t-1",
+       "tekst": "1) pri dozvoljenoj nezaptivnosti glavnog voda ručicu kočnika potrebno je staviti u isključni položaj, usled čega će se sniziti pritisak u glavnom vodu na propisanu vrednost od 5 bar, a zatim ručicu vratiti u položaj vožnje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-7/t-2",
+       "tekst": "2) pri prekomernoj nezaptivnosti voda u položaju vožnje potrebno je zaviti kapu kočnika, odnosno regulator pritiska, čime se opruga priteže i povećava pritisak u glavnom vodu; kapu odnosno regulator pritiska pritegnuti do pritiska prepunjenja; nakon toga polagano odvijati kapu i time smanjiti pritisak u glavnom vodu brzinom od 0,1 bar za jednu minutu na propisanu vrednost od 5 bar."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-7"
+    },
+    {
+     "tekst": "Kod kočnika koji mogu automatski odstraniti prepunjenje kočnik se stavlja u takav položaj da se prepunjenje smanji ispuštanjem vazduha iz glavnog voda takvom brzinom da se rasporednici ne aktiviraju. Ovi kočnici ispuštaju vazduh iz glavnog voda tako što za 10 minuta smanje pritisak od 6 na 5 bar.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-8"
+    },
+    {
+     "tekst": "Ako se pri prepunjenju glavnog voda ukaže potreba za kočenjem, kočenje se izvršava smanjenjem pritiska u glavnom vodu od najviše 1 bar. Kočenje na ovaj način se ne primenjuje na kočenje u slučaju opasnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-9"
+    },
+    {
+     "tekst": "Ako se prepunjenje radne kočnice nije moglo otkloniti, tj. nije se mogao postići radni pritisak od 5 bar sve do stanice u kojoj dolazi do promene vučnog vozila ili lokomotivskog osoblja, mašinovođa koji predaje voz saopštava ovo prepunjenje kočnica mašinovođi koji prima voz.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-10"
+    },
+    {
+     "tekst": "Ako se za vreme vožnje sumnja da su u vozu pojedine kočnice zakočene, tj. postoji ukočenje točkova pojedinih kola u vozu, potrebno je jednim talasom punjenja pritisak glavnog voda preko regulatora pritiska ili izravnjača povisiti za 0,2 bar od radnog pritiska u cilju otkočivanja. Ovo prepunjenje nije iznad 5,5 bar. Ako se ovim postupkom ukočeni točkovi ne otkoče, voz je potrebno zaustaviti i prepunjenje kočnica otkloniti povlačenjem otkočnika. Mašinovođa može nastaviti vožnju posle izvršene potpune probe kočnica A.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-11"
+    },
+    {
+     "tekst": "Ako mašinovođa za vreme vožnje primeti neispravnost na kočnicama voza, obaveštava vozovođu ili pregledača kola prilikom prvog zaustavljanja. Ako se radi o nedostatku koji ugrožava bezbednost saobraćaja, potrebno je odmah izvršiti pregled vozila, neispravnost otkloniti ili kočnicu isključiti, a po potrebi vozilo isključiti iz voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-12"
+    },
+    {
+     "tekst": "Ako se utvrdi nedovoljno dejstvo kočnica ili se posumnja u nedostatke koji bi mogli ugroziti bezbednost saobraćaja, potrebno je voz odmah zaustaviti, nedostatke otkloniti i izvršiti potpunu probu kočnica A.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-13"
+    },
+    {
+     "tekst": "Ako se kod voza bez vozovođe kočnica nekih kola isključi na otvornoj pruzi ili u saobraćajnom otpremništvu, mašinovođa proverava da li voz ima dovoljnu stvarnu kočnu masu voza (u daljem tekstu: SKM). Ukoliko voz nema dovoljnu SKM vozi brzinom koja odgovara raspoloživoj SKM, a u prvoj stanici će zaustaviti voz i obavestiti otpravnika vozova o nastalom slučaju.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-14"
+    },
+    {
+     "tekst": "Otpravnik vozova će opštim nalogom propisati mašinovođi brzinu kojom može nastaviti vožnju i nove kočne odnose.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-15"
+    },
+    {
+     "tekst": "Ukoliko na pruzi dođe do prinudnog kočenja voza usled dejstva auto-stop uređaja, mašinovođa će postupiti prema pravilima za opsluživanje tog uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27/st-16"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Štetne pojave pri kočenju",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osoblje koje rukuje kočnicama vodi računa o uzrocima koji prilikom kočenja dovode do oštećenja točkova i drugih delova.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-1"
+    },
+    {
+     "tekst": "Prepunjenje vazduhom kočnih uređaja, pritegnuta parkirna kočnica za vreme vožnje ili pogrešan položaj ručice menjača sile kočenja dovode do prevelike sile pritiska papuča na točkove i njihovog potpunog ili delimičnog blokiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-2"
+    },
+    {
+     "tekst": "Kod vozova ili pojedinih vozila u vozu gde su u upotrebi kočni umeci od kompozitnih materijala sa niskim koeficijentima trenja, ako je greškom ostao uključen visoki stepen kočnice kod kola sa dvostepenom kočnicom velike snage R, ili je mašinovođa prilikom kočenja voza otkočio kočnicu lokomotive i preopteretio kočnice ostalih vozila, dolazi do termičkog preopterećenja delova kočnih uređaja, njihovog pregrejavanja, paljenja i loma kod dotičnih vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-3"
+    },
+    {
+     "tekst": "Eventualna zakočenost, odnosno blokiranje točkova dok je vozilo u pokretu dovodi do stvaranja ravnih mesta na obimu točkova.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-4"
+    },
+    {
+     "tekst": "Vozilo čiji točkovi imaju ravna mesta preko propisane granice smatra se neispravnim za saobraćaj. Ako već postoji početak ravnih površina pri sledećem kočenju, papuče lako zaustave točkove i usled klizanja nastaju veće ravne površine.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-5"
+    },
+    {
+     "tekst": "Postupak sa kočnicama se podešava prema rasporedu kočnica u vozu i klimatskim uslovima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-6"
+    },
+    {
+     "tekst": "Neravnomerno raspoređene kočnice, vlažne i masne šine pogoduju klizanju točkova i stvaranju ravnih mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-7"
+    },
+    {
+     "tekst": "Prilikom podučavanja osoblja poseban značaj se daje pravilnom rukovanju kočnicama i upozorenju na ogromne štete koje nastaju usled nepravilnog kočenja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28/st-8"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Povratak vučnog vozila u jedinicu vuče",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po povratku vučnog vozila u jedinicu vuče mašinovođa priteže ili aktivira parkirnu kočnicu. Kod motorne garniture priteže je u prvom i poslednjem prostoru mašinovođe. Ako se kolosek nalazi na padu, vozilo se osigurava od samopokretanja i jednom ručnom papučom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-29/st-1"
+    },
+    {
+     "tekst": "Potrebno je proveriti stanje kočnih umetaka, kao i stanje ručnih papuča.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-29/st-2"
+    },
+    {
+     "tekst": "Glavne vazdušne rezervoare, skupljače kondenzata i ostale vazdušne uređaje potrebno je osloboditi vode i izduvati. Kočničke spojnice potrebno je okačiti na držače.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-29/st-3"
+    },
+    {
+     "tekst": "Ručicu kočnika automatske kočnice postaviti u zaprežni položaj, a ručicu kočnika direktne kočnice u položaj kočenja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-29/st-4"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Posebne odredbe o kočenju kočnim umecima od kompozitnog materijala",
+   "deo": null,
+   "glava": "IV. NAČINI KOČENJA VOZOVA I VOZILA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primena kočnih umetaka od kompozitnih materijal kod teretnih kola s papučama dozvoljena je za brzine do 120 km/h, osovinsko opterećenje od maksimum 22,5 t, na prugama nagiba do 40‰.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-1"
+    },
+    {
+     "tekst": "Postoje sledeći tipovi umetaka od kompozitnog materijala u zavisnosti od koeficijenta trenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-2/t-1",
+       "tekst": "1) tip K – kočni umeci visokog koeficijenta trenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-2/t-2",
+       "tekst": "2) tip L – kočni umeci niskog koeficijenta trenja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-2/t-3",
+       "tekst": "3) tip LL – kočni umeci veoma niskog koeficijenta trenja."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-2"
+    },
+    {
+     "tekst": "Kod vozova sa kompozitnim kočnim umecima dozvoljena je primena postojećih tipova monoblok točkova osim: R2, BV2, R8 i R9.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-3"
+    },
+    {
+     "tekst": "Točkovi s obručem nisu dozvoljeni.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-4"
+    },
+    {
+     "tekst": "Za vozila režima SS primenjuju se monoblok točkovi. Mašinovođa se obaveštava o broju kola u vozu koja su opremljena s kompozitnim kočnim umecima tipa: K, L i LL putem Izveštaja o sastavu i kočenju voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-5"
+    },
+    {
+     "tekst": "Kod vozova kod kojih je veliki deo kola kočen kompozitnim kočnim umecima, dejstvo kočnice pri malim stepenima kočenja pri brzinama do 50 km/h razlikuje se u odnosu na kočenje voza kočnim umecima od sivog liva. U ovom slučaju se računa ili sa ranijim zavođenjem kočenja ili sa većim stepenom kočenja (veće smanjenje pritiska glavnog voda).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-6"
+    },
+    {
+     "tekst": "Rukovanje kočnicima sa K, L i LL umecima u zimskim uslovima slično je kao kod disk kočnica. Pod zimskim uslovima u kočno-tehničkom smislu podrazumeva se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-7/t-1",
+       "tekst": "1) temperatura ispod 0°S;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-7/t-2",
+       "tekst": "2) na prugama veje sneg;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-7/t-3",
+       "tekst": "3) šine su pokrivene snegom ili zamrznute;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-7/t-4",
+       "tekst": "4) kola u vozu su sa snegom, odnosno naslagama leda u kočnom polužju i trčećem stroju."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-7"
+    },
+    {
+     "tekst": "U navedenim uslovima za obezbeđenje kočnog dejstva potrebno je primenjivati posebne mere:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8/t-1",
+       "tekst": "1) kod probe automatske kočnice, proba zaptivenosti je od posebnog značaja;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8/t-2",
+       "tekst": "2) kod kontrolnih pregleda i drugih vidova održavanja neophodno je ispuštanje kondenzata iz svih vazdušnih prostora;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8/t-3",
+       "tekst": "3) pre pokretanja voza ili dela voza koji je prethodno stajao u mestu, mašinovođa zavodi potpuno kočenje;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8/t-4",
+       "tekst": "4) prilikom potpune probe kočnice, pre polaska voza iz polazne stanice, otkočeno stanje (odvojenost papuča od točkova) se proverava sa obe strane voza;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8/t-5",
+       "tekst": "5) nakon pokretanja voza pregledni radnik iz tačke 1. Priloga 4. ovog pravilnika posmatra slobodno okretanje točkova;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8/t-6",
+       "tekst": "6) posle izlaska voza iz polazne stanice, pre postizanja brzine predviđene redom vožnje, mašinovođa zavodi manji stepen kočenja bez primene dinamičke kočnice lokomotive da bi ispitao dejstvo kočnica."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-8"
+    },
+    {
+     "tekst": "Ako je usporenje voza normalno, kočnice je potrebno odmah otkočiti. Ako je kočno dejstvo manje od očekivanog kao posledica zimskih uslova, po otkočivanju se ponavlja kočenje radi odmrzavanja tarnih elemenata.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-9"
+    },
+    {
+     "tekst": "Kod jako umanjenog kočnog dejstva voz je potrebno zaustaviti brzim kočenjem, a u toku dalje vožnje periodičnim zavođenjem kočenja održavati tarne elemente u odmrznutom stanju. Periodično zavođenje kočenja podrazumeva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-10/t-1",
+       "tekst": "1) kočenje na svakih deset do 15 minuta;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-10/t-2",
+       "tekst": "2) kočenje na svakih 20 do 30 km vožnje."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-10"
+    },
+    {
+     "tekst": "Ako mašinovođa uprkos preduzetim merama oceni da je kočno usporenje nedovoljno, vožnju nastavlja samo smanjenom brzinom, o čemu na odgovarajući način obaveštava prvo naredno službeno mesto.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-11"
+    },
+    {
+     "tekst": "Periodično zavođenje kočenja takođe se primenjuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-12/t-1",
+       "tekst": "1) pre ulaska voza u čeonu stanicu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-12/t-2",
+       "tekst": "2) pre nailaska voza na deonicu pruge sa dugim i strmim padom."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30/st-12"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Sastavljanje vozova",
+   "deo": null,
+   "glava": "V. SASTAV VOZOVA S OBZIROM NA VRSTU KOČENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom sastavljanja vozova vodi se računa o tome da li vozila koja se uvrštavaju u voz ispunjavaju uslove u pogledu vrste, tipa i efikasnosti kočnice za dotični voz.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-1"
+    },
+    {
+     "tekst": "Pri sastavljanju vozova mogu se uvršćivati samo kola s ispravnom kočnicom, odnosno sa ispravnim glavnim vodom. Kod kola sa neispravnom kočnicom postupa se po odredbama objave UIC 421 za teretne vozove odnosno objave UIC 410 za putničke vozove.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-2"
+    },
+    {
+     "tekst": "Prva i poslednja kola u kompoziciji imaju ispravnu i uključenu kočnicu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-3"
+    },
+    {
+     "tekst": "Brzači pražnjenja glavnog voda se uključuju ako kola opremljena ovim uređajima čine najmanje 60% od ukupnog broja kola. Kod voza brzine preko 120 km/h svi menjači vrste kočnica, kod lokomotive postavljaju se u položaj najjačeg dejstva, a brzači pražnjenja glavnog voda se uključuju.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-4"
+    },
+    {
+     "tekst": "Kada je brzač uključen, ručica slavine stoji u vertikalnom položaju i u tom položaju se plombira.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-5"
+    },
+    {
+     "tekst": "Vazdušne kočnice vozila mogu biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-6/t-1",
+       "tekst": "1) brzog dejstva: P, RIC, R, <R>, Mg a kod lokomotive i motornih vozova mogu još biti: P+E, R+E, P+H i R+H,"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-6/t-2",
+       "tekst": "2) sporog dejstva: G."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-6"
+    },
+    {
+     "tekst": "Vozovi s prevozom putnika koče se kočnicama brzog dejstva. Položaj menjača vrste kočnice lokomotive zavisi od dužine i brzine voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-7"
+    },
+    {
+     "tekst": "Kod svih vozova kočenih kočnicama P kvačila se pritežu tako da odbojnici budu lako pritisnuti. Kod vozova kočenih kočnicama G kvačila se tako pritežu da se odbojnici samo dodiruju.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-8"
+    },
+    {
+     "tekst": "Pri sastavljanju voza u polaznoj stanici obezbeđuje se potreban broj parkirnih kočnica, ili ručnih papuča za obezbeđenje voza od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31/st-9"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Dopušteni broj osovina i maksimalne dužine voza",
+   "deo": null,
+   "glava": "V. SASTAV VOZOVA S OBZIROM NA VRSTU KOČENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Najveći dopušteni broj osovina i maksimalna dužina voza zavise od vrste voza, brzine i vrste kočnice voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-1"
+    },
+    {
+     "tekst": "U dopušteni broj osovina, odnosno maksimalnu dužinu voza prema navedenim tačkama, ne ulazi broj osovina odnosno dužina radnih lokomotiva.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-2"
+    },
+    {
+     "tekst": "Dopušteni broj osovina, odnosno maksimalna dužina voza, pri kočenju kočnicama P, iznose:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3/t-1",
+       "tekst": "1) kod vozova za prevoz putnika:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3/t-1/pt-1",
+         "tekst": "(1) brzine do 140 km/h, do 80 osovina;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3/t-1/pt-2",
+         "tekst": "(2) brzine do 160 km/h, do 60 osovina;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3/t-2",
+       "tekst": "2) kod teretnih vozova:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3/t-2/pt-1",
+         "tekst": "(1) brzine do 100 km/h, najviše do 700 m dužine;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3/t-2/pt-2",
+         "tekst": "(2) brzine do 120 km/h, najviše do 600 m dužine."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-3"
+    },
+    {
+     "tekst": "Prazna putnička kola mogu se smatrati kao teretna, zavisno od njihove maksimalno dopuštene brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-4"
+    },
+    {
+     "tekst": "Maksimalna dužina voza pri kočenju kočnicama G i brzini do Vmax = 90 km/h, iznosi 700 m.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Sastavljanje vozova i izbor vrste kočnice kod teretnih i putničkih vozova",
+   "deo": null,
+   "glava": "V. SASTAV VOZOVA S OBZIROM NA VRSTU KOČENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslovi za sastavljanje vozova i izbor vrste kočnice kod teretnih i putničkih vozova bliže su dati u Prilogu 3.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Proba kočnica",
+   "deo": null,
+   "glava": "VI. PROBA KOČNICA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak probe kočnica dat je u Prilogu 4.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Opšte odredbe",
+   "deo": null,
+   "glava": "VII. PRORAČUN EFIKASNOSTI KOČNICA KOD VOZA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uključene kočnice vozila mogu biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35/st-1/t-1",
+       "tekst": "1) brzog dejstva: P, RIC, R, <R>, R+Mg;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35/st-1/t-2",
+       "tekst": "2) sporog dejstva: G;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35/st-1/t-3",
+       "tekst": "3) kombinovanog dejstva kod vučnih vozila (R+E, P+E)."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35/st-1"
+    },
+    {
+     "tekst": "Kod svakog voza obezbeđuje se najmanje toliko ispravnih kočnica koliko je potrebno da od ukupne mase voza, uračunavajući i masu radnih lokomotiva u službi i van službe, bude kočen najmanje onaj deo koji odgovara procentu kočenja za propisani zaustavni put, merodavni nagib, vrstu kočnice i maksimalnu brzinu voza propisanu redom vožnje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35/st-2"
+    },
+    {
+     "tekst": "Kod putničkih, prtljažnih, poštanskih i teretnih kola sa kočnicom R i automatskom promenom sile kočenja, kao i ostalih putničkih kola za međunarodni saobraćaj, za izračunavanje ukupne mase voza i procenta kočenja uvek je merodavna ukupna masa, koja predstavlja zbir sopstvene i neto mase. Neto mase su date u tački 3, podtačka 5) Priloga 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35/st-3"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Utvrđivanje procenta kočenja i potrebne kočne mase voza",
+   "deo": null,
+   "glava": "VII. PRORAČUN EFIKASNOSTI KOČNICA KOD VOZA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Procenti kočenja propisani su posebnim tablicama sa podacima za vazdušno kočenje brzog i sporog dejstva. Za svaki voz u knjižici reda vožnje naznačen je potreban procenat kočenja. Tablice sa procentima kočenja date su u Prilogu 6 – Procenti kočenja za zaustavne puteve (u daljem tekstu: Prilog 6.), koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-1"
+    },
+    {
+     "tekst": "Potreban procenat kočenja, tj. najmanji potrebni procenat kočne mase voza u odnosu na njegovu ukupnu masu određuje se prema merodavnom nagibu pruge, maksimalnoj brzini, zaustavnom putu, i vrsti kočnice (R/P ili G), i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2/t-1",
+       "tekst": "1) kada je pruga, odnosno deo pruge u horizontali, procenat kočenja za 0‰ i za maksimalnu brzinu voza;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2/t-2",
+       "tekst": "2) kada je pruga, odnosno deo pruge u padu, procenat kočenja za merodavni pad i maksimalnu brzinu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2/t-3",
+       "tekst": "3) kada je pruga, odnosno deo pruge na usponu, potrebno je utvrditi veći procenat kočenja dobijen upoređivanjem:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2/t-3/pt-1",
+         "tekst": "(1) procenta kočenja za merodavni uspon jednak merodavnom padu (koliki uspon, toliki pad) i brzini od 20 km/h;"
+        },
+        {
+         "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2/t-3/pt-2",
+         "tekst": "(2) procenta kočenja za 0‰ i maksimalnu brzinu voza na tom delu pruge."
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2/t-4",
+       "tekst": "4) kada je pruga s promenljivim nagibom (horizontala, pad, uspon), merodavan je najveći procenat kočenja utvrđen na način u tačkama 1), 2) i 3)"
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-2"
+    },
+    {
+     "tekst": "Ako se brzina voza ili nagib nalaze između brzine i nagiba koji su navedeni u tablicama, uzima se procenat za najbližu veću brzinu, odnosno za najbliži veći pad pruge koji se nalazi u tablici kočenja. Za brzine ispod 20 km/h merodavan je procenat kočenja koji je propisan za brzinu 20 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-3"
+    },
+    {
+     "tekst": "Potrebna kočna masa (u daljem tekstu: RKM) izračunava se po obrascu:",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-4"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-5"
+    },
+    {
+     "tekst": "Q + L [t] – ukupna masa voza (masa vučenih vozila + masa svih radnih lokomotiva),",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-6"
+    },
+    {
+     "tekst": "p [%] – potreban procenat kočne mase.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-7"
+    },
+    {
+     "tekst": "Pri izračunavanju potrebne kočne mase voza, masa u decimalnim brojevima se zaokružuje na prvi veći ceo broj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-8"
+    },
+    {
+     "tekst": "Kod vozova sastavljenih u skladu sa tačkom 4, podtačka 2), Priloga 3. uzima se procenat kočenja za sporo dejstvo (G) za ceo voz, bez obzira na to što je jedan deo voza kočen kočnicom brzog dejstva (P).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-9"
+    },
+    {
+     "tekst": "U slučajevima iz tač. 3. i 4. Priloga 3, PKM se izračunava za ceo voz prema potrebnom procentu kočenja propisanom u redu vožnje voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36/st-10"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Utvrđivanje stvarne kočne mase voza",
+   "deo": null,
+   "glava": "VII. PRORAČUN EFIKASNOSTI KOČNICA KOD VOZA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "SKM iz člana 2. tačka 5. ovog pravilnika, kod voza sa ep-kočnicama s menjačem vrste kočnice u položaju R, odgovara kočnoj masi voza uvećanoj faktorom 1,12, pod uslovom da su kola opremljena brzačem pražnjenja glavnog voda.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-1"
+    },
+    {
+     "tekst": "Povećanje kočne mase faktorom 1,12 ne primenjuje se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-2/t-1",
+       "tekst": "1) ako ep-kočnica nije stavljena u dejstvo tj. ako ne postoji ep-upravljanje s vučnog vozila,"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-2/t-2",
+       "tekst": "2) ako ep-kočnica ne odgovara objavi UIC 541-5,"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-2/t-3",
+       "tekst": "3) ako je ep-kočnica funkcionalno ispravna i stavljena u dejstvo, ali njena kontrola prema objavi UIC 541-5 nije pouzdana."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-2"
+    },
+    {
+     "tekst": "Izuzetno kod teretnog voza kočenog kočnicama P ovako utvrđena kočna masa primenjuje se za dužinu voza do 500 m. Kod voza čija dužina prelazi ovu vrednost potrebno je izvršiti korekciju (smanjenje) vrednosti, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-3/t-1",
+       "tekst": "1) za voz dužine do 600 m faktor korekcije je 0,95;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-3/t-2",
+       "tekst": "2) za voz dužine do 700 m faktor korekcije je 0,9."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-3"
+    },
+    {
+     "tekst": "Kao kočna masa putničkih kola kod izračunavanja SKM voza uzima se ispisana kočna masa na menjaču vrste kočnice ili na podužnim nosačima kola pored natpisa za kočnicu za odgovarajući položaj ručice menjača vrste kočnice. U slučaju da kočnica ne radi u visokom stepenu R, za kočnu masu kola kod izračunavanja SKM voza potrebno je uzeti vrednost kočne mase za niži stepen RIC, odnosno sopstvenu masu kola ako na vozilu nema kočne mase za položaj RIC.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-4"
+    },
+    {
+     "tekst": "Kod voza sastavljenog od kola s brzačima pražnjenja glavnog voda, SKM voza jednaka je zbiru kočnih masa ispisanih crvenom bojom za položaj R ukoliko:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-5/t-1",
+       "tekst": "1) samo na jednim kolima nema brzača ili je isključen,"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-5/t-2",
+       "tekst": "2) na dvoja kola nema brzača ili su isključeni, ali se vozila ne nalaze jedno do drugog,"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-5/t-3",
+       "tekst": "3) voz nije kočen ep-kočnicom shodno uslovima iz prvog stava ovog člana."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-5"
+    },
+    {
+     "tekst": "Ako se u voz sa kočnicama P (RIC) dodaju teretna kola sa kočnicom G, vrednost kočne mase sa kočnicama G umanjuje se faktorom 0,8 za brzine voza preko 65 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-6"
+    },
+    {
+     "tekst": "Korekcija kočne mase u skladu sa stavom 2. i stavom 5. ovog člana ne odnosi se na kočne mase radnih lokomotiva.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-7"
+    },
+    {
+     "tekst": "Kod teretnih kola u SKM voza se uzima kočna masa zavisno od položaja menjača sile kočenja (ukoliko ga kola imaju). Za prebacivanje ručice menjača sile kočenja u položaj „prazno” ili „tovareno” merodavna je prekretna masa. Umesto mehaničkog menjača sile kočenja kola mogu biti opremljena automatskim menjačem „prazno-tovareno” pa se položaj menjača proverava putem pokazivačkog uređaja (Prilog 2, slika 7). Kod kola koja ne koče u položaju „tovareno”, za vrednost kočne mase kod izračunavanja SKM voza potrebno je uzeti kočnu masu za položaj „prazno”. Kod kola kod kojih se sila kočenje reguliše automatski u zavisnosti od opterećenja, kao kočna masa uzima se stvarana ukupna masa kola, ali najviše vrednost označena na podužnim nosačima kola, odnosno kočna masa sa skale za iznalaženje kočne mase na podužnim nosačima kola, koja odgovara ukupnoj masi kola.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-8"
+    },
+    {
+     "tekst": "Kod teretnih kola bez menjača sile kočenja kao kočna masa u SKM voza uzima se ispisana vrednost na podužnim nosačima. Ukoliko kočna masa nije ispisana na vozilu ili je nečitka, kao kočna masa uzima se sopstvena masa vozila, zaokružena na prvu nižu celu tonu. To je razlog da se kola olistaju i po istovaru upute u radionicu. Olistavanje kola vrši pregledač kola.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-9"
+    },
+    {
+     "tekst": "Kao kočna masa vučnih vozila uzima se ispisana kočna masa koja odgovara položaju menjača vrste kočnice: G, P, R, P+E ili R+E. Uvećane kočne mase dobijene istovremenim dejstvom dopunskih kočnica Mg, E ili H posebno se ispisuju, a uračunavaju se u SKM samo ako mašinovođa upiše u Putni list da su ispravne i uključene.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-10"
+    },
+    {
+     "tekst": "SKM je veća ili jednaka PKM. Ukoliko je SKM manja od PKM voza, potrebno je smanjiti brzinu ili masu voza i to prema obrascu za stvarni procenat kočenja prema kojem se iz tablice kočenja određuje smanjena brzina:",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-11"
+    },
+    {
+     "tekst": "gde su:",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-12"
+    },
+    {
+     "tekst": "ps – stvarni procenat kočenja,",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-13"
+    },
+    {
+     "tekst": "(Q + L)s – stvarna masa voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-14"
+    },
+    {
+     "tekst": "Dobijena vrednost se zaokružuje na prvi niži ceo broj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-15"
+    },
+    {
+     "tekst": "Masa i kočna masa parne lokomotive i tendera sa ispravnim kočnicama ne uzimaju se u proračun PKM, odnosno SKM voza. Masa ovih vozila se uzima u obzir za utvrđivanje ukupne mase voza ukoliko su njihove automatske kočnice neispravne, u kom slučaju se PKM lokomotive i tendera pokriva sa SKM voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-16"
+    },
+    {
+     "tekst": "Kada su na parnoj lokomotivi odnosno tenderu ispravne automatske kočnice, one koče onu masu koja odgovara PKM svakog vozila za horizontalu i za svaki nagib, kao i za najveću dopuštenu brzinu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-17"
+    },
+    {
+     "tekst": "Pri izračunavanju PKM parne lokomotive odnosno njenog tendera za radnu lokomotivu se uzima masa lokomotive odnosno tendera u opremljenom stanju, a za neradnu lokomotivu i njen tender samo sopstvena masa.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-18"
+    },
+    {
+     "tekst": "SKM parne lokomotive ne pokriva PKM tendera ili obrnuto, izuzev ako se lokomotiva vraća u svoju domovnu ložionicu kao lokomotivski voz. Ovakvom lokomotivskom vozu se ne dodaje potrkač.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-19"
+    },
+    {
+     "tekst": "Na svakoj parnoj lokomotivi ili tenderu ispisuje se kočna masa za radnu i parkirnu kočnicu. Ukoliko ovih podataka nema ili su nečitki, kao kočna masa računa se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-20/t-1",
+       "tekst": "1) za parne lokomotive, za svaku vezanu odnosno pogonsku osovinu po 15 t za radnu, odnosno po 10 t za parkirnu kočnicu:"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-20/t-2",
+       "tekst": "2) za tendere, za svaku kočenu osovinu po 7,5 t za radnu, odnosno po 6 t za parkirnu kočnicu."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-20"
+    },
+    {
+     "tekst": "Parna lokomotiva sa tenderom koristi se kao potiskivalica samo sa ispravnim automatskim kočnicama na ovim vozilima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-21"
+    },
+    {
+     "tekst": "Kod motornog voza sa ispravnim kočnicama koji iz nekog drugog tehničkog razloga vuče pomoćno vozilo sa uključenim glavnim vodom SKM se izračunava kao kod svakog voza.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37/st-22"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. OBEZBEĐENJE VOZA OD SAMOPOKRETANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posle zaustavljanja voza na pruzi sa nagibom do 2,5‰ i stajanja do 30 minuta za osiguranje voza od samopokretanja dovoljno je zakočiti direktnom kočnicom vučnog vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-1"
+    },
+    {
+     "tekst": "Kod voza koji je zaustavljen na pruzi sa nagibom do 2,5‰ i zadržavanja preko 30 minuta, kao i kod voza koji je zaustavljen na pruzi sa nagibom preko 2,5‰, radi osiguranja od samopokretanja aktivira se automatska kočnica zavođenjem potpunog ili brzog kočenja, o čemu odlučuje mašinovođa vučnog vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-2"
+    },
+    {
+     "tekst": "Kada na koloseku ostaju isključeni iz saobraćaja vučno vozilo, voz ili deo voza bez vučnog vozila, ili ako kod manevrisanja jedan deo vazdušno kočenog voza ostaje u mestu, on je osiguran od samopokretanja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-3/t-1",
+       "tekst": "1) kada na koloseku ostaju vučna vozila bez mašinovođe, parkirne kočnice ovih vozila se pritežu, bez obzira na to da li su vozila zakočena automatskom kočnicom;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-3/t-2",
+       "tekst": "2) na padu do 2,5‰ i pri stajanju do 30 minuta dovoljno je zakočiti voz automatskom kočnicom, pražnjenjem glavnog voda na 0 bar;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-3/t-3",
+       "tekst": "3) na padu do 2,5‰ i sa preko 30 minuta stajanja pored zakočene automatske kočnice voza potrebno je pritegnuti prvu i poslednju parkirnu kočnicu na kolima od voza ili u vozu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-3/t-4",
+       "tekst": "4) na nagibima preko 2,5‰ pored zakočenih automatskih kočnica pritežu se parkirne kočnice prema tabeli:"
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-3"
+    },
+    {
+     "tekst": "Merodavni pad do [‰]",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-4"
+    },
+    {
+     "tekst": "Broj osovina po jednoj parkirnoj kočnici",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-5"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-6"
+    },
+    {
+     "tekst": "42",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-7"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-8"
+    },
+    {
+     "tekst": "28",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-9"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-10"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-11"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-12"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-13"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-14"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-15"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-16"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-17"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-18"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-19"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-20"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-21"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-22"
+    },
+    {
+     "tekst": "6",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-23/t-1",
+       "tekst": "5) kada se na koloseku sa nagibom preko 2,5‰ ostavljaju putnička kola, potrebno je predvideti duplo veći broj parkirnih kočnica od broja datog u prethodnoj tački;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-23/t-2",
+       "tekst": "6) ukoliko se ne raspolaže potrebnim brojem parkirnih kočnica, potrebno je umesto svake nedostajuće parkirne kočnice po dve osovine osigurati ručnim papučama ili upotrebiti jedan podmetač."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-23"
+    },
+    {
+     "tekst": "Sredstva za osiguranje vozila od samopokretanja (papuče kod voza, odnosno papuče i podmetači) pravilno se postavljaju da bi čvrsto stajala uz točkove.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-24"
+    },
+    {
+     "tekst": "Kao kočna masa ručne papuče ili podmetača računa se masa koja pada na osovinu osiguranu ručnom papučom ili podmetačem, ali ne više od 10t.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38/st-25"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Zakvačivanje i otkvačivanje",
+   "deo": null,
+   "glava": "IX. KOČENJE PRI MANEVRISANJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom otkvačivanja od voza vučnog vozila, jednih kola ili grupe kola redosled radnji je sledeći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-1/t-1",
+       "tekst": "1) zatvoriti čeonu slavinu vučnog vozila ili prednjih kola da bi došlo do kočenja poslednje grupe kola;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-1/t-2",
+       "tekst": "2) raskvačiti kočničke spojnice i napojni vod;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-1/t-3",
+       "tekst": "3) okačiti kočničke spojnice za njihove držače;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-1/t-4",
+       "tekst": "4) otvoriti čeonu slavinu grupe kola koja ostaje u mestu;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-1/t-5",
+       "tekst": "5) otkvačiti vučne uređaje."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-1"
+    },
+    {
+     "tekst": "Pre pokretanja potrebno je izvršiti otkočivanje kod svih kola preko otkočnih uređaja (kod otkočnog uređaja koji nije „automˮ držati povlačnu otkočnu žicu do deset sekundi).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-2"
+    },
+    {
+     "tekst": "Prilikom zakvačivanja najpre se zakvačuju vučni uređaji a potom kočničke spojnice i otvoraraju se čeone slavine.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39/st-3"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Odbacivanje kola",
+   "deo": null,
+   "glava": "IX. KOČENJE PRI MANEVRISANJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Grupa kola koja se odbacuje zaustavlja se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-1/t-1",
+       "tekst": "1) do 12 osovina parkirnom kočnicom sa platforme ili papučom;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-1/t-2",
+       "tekst": "2) preko 12 osovina samo parkirnom kočnicom, jednom kočnicom mogu se zaustavljati najviše 12 osovina."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-1"
+    },
+    {
+     "tekst": "Za obezbeđenje grupe kola od samopokretanja pri manevrisanju primenjuju se odredbe člana 38. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-2"
+    },
+    {
+     "tekst": "Odredbe o upotrebi ručnih papuča pri odbacivanju kola primenjuju se i na manevrisanje spuštanjem kola. Prilikom stavljanja papuče na kolosek radi zaustavljanja kola koja se spuštaju, potrebno je voditi računa o njihovom položaju u odnosu na kola koja se štite na tom koloseku. Ručne papuče se postavljaju na takvoj udaljenosti da se nailazeća kola, posle kočenja, zaustave bezbedno ispred kola na koja nailaze. Ukoliko se štite kola koja se ne odbacuju, potrebno je ispred njih postaviti uvek papuče ili kola sa pritegnutom parkirnom kočnicom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-3"
+    },
+    {
+     "tekst": "Kola čije parkirne kočnice, pri spuštanju nisu posednute, zaustavljaju se ručnim papučama, odnosno njihovo kretanje se usporava kolosečnim kočnicama, ručnim papučama sa šinskim izbacivačem, kao i parkirnim kočnicama.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-4"
+    },
+    {
+     "tekst": "Spuštanje otpočinje pošto se rukovalac manevre uverio da su vazdušni kočni uređaji ispražnjeni, ako su vozila pre toga bila vazdušno ukočena, da su oprema i postrojenja pripremljeni za rad, da za obezbeđenje spuštanja postoje potrebni radnici i da su na svojim radnim mestima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-5"
+    },
+    {
+     "tekst": "Ako je potrebno da se kola neposredno jedna za drugim spuste na isti kolosek i da se zaustave ručnim papučama, na neautomatizovanim spuštalicama je potrebno drugo i svako dalje spuštanje sačekati dok ručna papuča sigurno ne nalegne pod točak prethodno spuštenih kola.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-6"
+    },
+    {
+     "tekst": "Pratioci posednutih kočnica na kolima koja se spuštaju, tamo gde je to dozvoljeno, blagovremeno se najavljuju radniku koji postavlja ručne papuče ugovorenim znacima. Na kolima koja se spuštaju kočnice posedaju samo železnički radnici koji dobro poznaju rad na spuštalici.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-7"
+    },
+    {
+     "tekst": "Ako kola nisu dovoljno usporena na grbini, skretničar ili rukovalac kolosečne kočnice upozorava radnika koji postavlja papuču ugovorenim znakom, kako bi radnik stavio papuču na dovoljnom odstojanju za veći zaustavni put.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-8"
+    },
+    {
+     "tekst": "Ako se za vreme rada na spuštalici neki kolosek napuni kolima, rukovalac manevre i skretničar se o tome obaveštavaju posredstvom radnika koji postavlja papuče ili na drugi podesan način. Noću i pri nepovoljnom vremenu dotični kolosek se u slučaju potrebe zaštićuje signalnim znakom „Stojˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40/st-9"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Rukovanje kočnicama pri manevrisanju",
+   "deo": null,
+   "glava": "IX. KOČENJE PRI MANEVRISANJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sredstva za usporavanje brzine, odnosno zaustavljanje vozila pri manevrisanju su: kočnice na vozilima, kolosečne kočnice i ručne papuče.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-1"
+    },
+    {
+     "tekst": "Pri manevrisanju kolima s automatskim kočnicama potrebno je, po mogućstvu, upotrebljavati automatsko kočenje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-2"
+    },
+    {
+     "tekst": "Pri manevrisanju kolima sa parkirnim kočnicama u cilju regulisanja brzine ili zaustavljanja vozila ima dovoljno ispravnih i posednutih kočnica u skladu sa odredbama člana 44. stav 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-3"
+    },
+    {
+     "tekst": "Kola koja se odbacuju ili spuštaju bez upotrebe parkirne kočnice, bez obzira da li je brzina takvih kola usporena kolosečnim kočnicama ili upotrebom parkirnih kočnica, zaustavljaju se ručnim papučama.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-4"
+    },
+    {
+     "tekst": "Ručna papuča se koristi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-5/t-1",
+       "tekst": "1) za usporavanje kola ili grupe kola na silaznom delu grbine pri manevrisanju na spuštalici, ako je taj deo koloseka grbine opremljen uređajem za postavljanje i izbacivanje papuče;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-5/t-2",
+       "tekst": "2) za zaustavljanje spuštenih ili odbačenih kola ili grupe kola pri manevrisanju i"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-5/t-3",
+       "tekst": "3) za obezbeđenje vozila i vozova od samopokretanja kada se ova vozila i vozovi nalaze u stanju mirovanja."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-5"
+    },
+    {
+     "tekst": "Kočno dejstvo papuče zasniva se na trenju između točka, papuče i šine. Ono se smanjuje kada se oba točka jedne osovine zakoče sa paralelno postavljenim papučama. Jednom papučom moguće je zaustaviti najviše 12 osovina odbačenih kola. Pored kola koja stoje ispred mesta gde je potrebno zaustaviti odbačena kola, uzimajući u obzir zaustavni put, papuču je potrebno tako postaviti da se vozila koja nailaze bez udara zaustave. Najpovoljniji zaustavni put iznosi 35 m za brzinu od 20 km/h pri srednje tovarenim dvoosovinskim kolima (15 t po osovini). Pri većim brzinama i težinama zaustavni put se naglo povećava: pri dvostrukoj brzini zaustavni put se povećava četiri puta. Radnik koji postavlja papuče procenjuje što tačnije brzinu i određuje mesto postavljanja papuče. Isto tako je potrebno imati u vidu i ukupnu težinu odbačene grupe kola, na osnovu čega se takođe određuje dužina zaustavnog puta, odnosno mesto postavljanja papuča. Broj osovina koji se može zaustaviti ručnom papučom na automatizovanim spuštalicama određuje se na osnovu tehničkih karakteristika spuštalice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-6"
+    },
+    {
+     "tekst": "Pri određivanju dužine zaustavnog puta uzima se u obzir:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-1",
+       "tekst": "1) brzina kretanja vozila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-2",
+       "tekst": "2) težina odbačene grupe vozila;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-3",
+       "tekst": "3) vrsta ležajeva trčećeg stroja kola;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-4",
+       "tekst": "4) vremenski uslovi i spoljna temperatura;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-5",
+       "tekst": "5) jačina, pravac i smer vetra;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-6",
+       "tekst": "6) nagib koloseka;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-7",
+       "tekst": "7) stanje šina i"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7/t-8",
+       "tekst": "8) broj postavljenih papuča (na jednu ili na obe šine)."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-7"
+    },
+    {
+     "tekst": "Prazna i tovarena četvoroosovinska teretna kola sa obrtnim postoljem bez natpisa ili bez listice „Pažljivo manevrisatiˮ, mogu se dočekivati radi zaustavljanja na jednu ručnu papuču ako im brzina ne prelazi 20 km/h. Ukoliko radnik koji postavlja papuče proceni da kola ili grupa kola nailaze većom brzinom, postavlja paralelno dve papuče.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-8"
+    },
+    {
+     "tekst": "Prazna i tovarena dvo i troosovinska kola mogu se zaustavljati sa jednom ručnom papučom, a druga papuča je u pripravnosti. Za vreme mraza, poledice ili vlažnih šina druga papuča se postavlja na istu šinu na polovini udaljenosti zaustavnog puta. Radnik koji postavlja papuče stoji pored druge papuče i uklanja je ako odbačena kola pravilno nalegnu na prvu postavljenu papuču. U ostalim slučajevima druga papuča se drži u pripravnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-9"
+    },
+    {
+     "tekst": "U sledećim slučajevima se ne koriste ručne papuče:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10/t-1",
+       "tekst": "1) pri zaustavljanju kola čija je parkirna kočnica već stavljena u dejstvo;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10/t-2",
+       "tekst": "2) za bacanje papuče u susret vozilima koja nailaze;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10/t-3",
+       "tekst": "3) na sastavu šine, ispred samog sastava, na skretnici ili neposredno ispred skretnice, na ukrštaju, na kolosečnoj vagi sa prekinutim kolosekom, na koloseku koji je popločan ili nasut, na putnom prelazu ili neposredno ispred putnog prelaza;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10/t-4",
+       "tekst": "4) za guranje papuče po šini prema kolima ili za stavljanje neposredno pod točak nailazećih kola (ovo ne važi za šinski izbacivač ručne papuče);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10/t-5",
+       "tekst": "5) za postavljanje papuče popreko na šinu ili za zaustavljanje kola njenim vrhom ili za pokretanje kola;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10/t-6",
+       "tekst": "6) ako se u grupi odbačenih kola napred nalaze laka kola (u tom slučaju se laka kola posebno odbacuju, odnosno spuštaju)."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-10"
+    },
+    {
+     "tekst": "Ne koriste se neispravne, oštećene i dotrajale ručne papuče.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-11"
+    },
+    {
+     "tekst": "Nova ručna papuča pri prvoj upotrebi koristi se uvek uz upotrebu još jedne već upotrebljavane papuče.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-12"
+    },
+    {
+     "tekst": "Kada se prilazi brutu sa vučnim vozilom ili manevarskim sastavom, mašinovođa, a i osoblje koje učestvuje u manevrisanju, pazi i blagovremeno daje potrebne signalne znake da ne bi došlo do udara na stojeće bruto. Kada se nailazi na bruto koji se ne odbacuje ili spušta, pred njim se staje pa potom se pažljivo prilazi, a ako se radi o kolima koja se spuštaju, blagovremeno se zaustavljaju papučom, da ne udare u kola, pa tek posle zaustavljanja vadi se papuča i puštaju se kola da nalegnu na bruto.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-13"
+    },
+    {
+     "tekst": "Kod vozila koja su uključena u automatsko kočenje menjači sile kočenja se postavljaju u odgovarajući položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-14"
+    },
+    {
+     "tekst": "Vozila koja nisu uključena u automatsko kočenje stavljaju se u otkočen položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-15"
+    },
+    {
+     "tekst": "Pri manevrisanju vučnim vozilom koje je opremljeno kočnim umecima od kompozitnog materijala potrebno je češće rukovati kočnicom pri niskim temperaturama i vlažnim uslovima da bi se izbeglo stvaranje leda.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-16"
+    },
+    {
+     "tekst": "Posle utovara ili istovara teških tereta kod vozila koja su bila zakočena parkirnom kočnicom sa papučama, potrebno je proveriti da nije došlo do popuštanja ili blokiranja kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41/st-17"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Upotreba parkirnih kočnica",
+   "deo": null,
+   "glava": "IX. KOČENJE PRI MANEVRISANJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Parkirnom kočnicom se kod teretnih vozila može rukovati i sa zemlje, a kod vučnih i putničkih vozila i sa drugog mesta, zavisno od mesta ugradnje ove kočnice.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-1"
+    },
+    {
+     "tekst": "Namena parkirne kočnice kod manevrisanja jeste obezbeđenje teretnih vozila od pokretanja pri utovaru i istovaru, kao i za obezbeđenje svih vozila od samopokretanja kada vozila miruju, a uzrok tome mogu biti pad, vetar, potres, udar drugih vozila i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-2"
+    },
+    {
+     "tekst": "U pogledu manevarskog kretanja koje se uređuje ovim pravilnikom, parkirna kočnica može da se upotrebi za regulisanje brzine vozila neposredno pre zaustavljanja ili pri započetom kretanju. Pri upotrebi ove kočnice ispunjeni su određeni uslovi koji su specifični za svako službeno mesto.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-3"
+    },
+    {
+     "tekst": "Osnovni uslovi za upotrebu parkirne kočnice pri manevarskim kretanjima su sledeći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-4/t-1",
+       "tekst": "1) prostor pored koloseka je podešen, odnosno na delu puta gde se može koristiti parkirna kočnica izgrađuje se staza pored koloseka, koja obezbeđuje praktičnu primenu kočnice i garantuje posebnu bezbednost radnika;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-4/t-2",
+       "tekst": "2) ne upotrebljava se parkirna kočnica pri brzini vozila većoj od 5 km/h;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-4/t-3",
+       "tekst": "3) prostor na kojem se vrši manevrisanje upotrebom parkirne kočnice je noću osvetljen i obezbeđen od klizanja i bez ikakvih prepreka na stazi;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-4/t-4",
+       "tekst": "4) pri rukovanju parkirnom kočnicom, ne hoda se i ne preskakače se preko pragova, koloseka, skretnica, drugih uređaja koji se nalaze na putu kretanja rukovaoca kočnice;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-4/t-5",
+       "tekst": "5) stoji se na kolskim delovima i ne veša se o njih pri upotrebi parkirne kočnice."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42/st-4"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Manevrisanje lokomotivom",
+   "deo": null,
+   "glava": "IX. KOČENJE PRI MANEVRISANJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri preuzimanju lokomotive za manevru, mašinovođa za manevru uverava se u ispravnost kočnica lokomotive u skladu sa odredbama člana 20. ovog pravilnika u obimu koji se odnosi na lokomotivu koju poseda.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-1"
+    },
+    {
+     "tekst": "Kod grupe kola sa uključenim automatskim kočnicama koje se koriste pri manevri radi obezbeđenja PKM potrebno je izvršiti pojedinačnu probu kočnica B, tj. ispitivanje kočenja i otkočivanja kočnica ovih kola.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-2"
+    },
+    {
+     "tekst": "Ako grupa kola nije uključena u glavni vod lokomotive, umesto automatske koristi se direktna kočnica.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-3"
+    },
+    {
+     "tekst": "Broj osovina manevarskog sastava koji se koči direktnom kočnicom lokomotive izračunava se u skladu sa članom 44. stav 1. ovog pravilnika, ali nije veći od 40 osovina.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-4"
+    },
+    {
+     "tekst": "Ako je broj osovina manevarskog sastava veći od izračunatog, potrebno je, zavisno od lokalne situacije, predvideti jednu od mogućnosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-5/t-1",
+       "tekst": "1) glavni vod kola sa uključenim automatskim kočnicama uključiti u glavni vod lokomotive, uz izvršenje skraćene probe B;"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-5/t-2",
+       "tekst": "2) za prekobrojne osovine potrebno je obezbediti posedanje parkirnih kočnica u skladu sa članom 44. stav 3. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-5"
+    },
+    {
+     "tekst": "Kod manevarskog sastava kojim se manevriše na spuštalici ili na izvlačnjaku, bez obzira na broj osovina, glavni vod kola koja će biti spuštena niz grbinu ili na izvlačnjaku ne uključuje se sa glavnim vodom lokomotive pred nailazak manevarskog sastava na ovakvo postrojenje.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43/st-6"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Posedanje parkirnih kočnica na kolima pri manevrisanju",
+   "deo": null,
+   "glava": "IX. KOČENJE PRI MANEVRISANJU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dozvoljen broj osovina kola pri manevrisanju kočenih direktnom kočnicom lokomotive računa se po sledećem obrascu:",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-1"
+    },
+    {
+     "tekst": "Nos – dozvoljeni broj osovina,",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-2"
+    },
+    {
+     "tekst": "B – kočna masa [t] lokomotive u režimu P",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-3"
+    },
+    {
+     "tekst": "L – masa lokomotiva u službi [t]",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-4"
+    },
+    {
+     "tekst": "p – potreban procenat kočne mase iz tablica kočenja",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-5"
+    },
+    {
+     "tekst": "za zaustavni put 400 m (Prilog 6).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-6"
+    },
+    {
+     "tekst": "Obrazac iz stava 1. ovog člana za izračunavanje broja osovina kola pri manevrisanju kočenih direktnom kočnicom lokomotive uzima za osnov prosek od 15 t po osovini kola. Ukoliko se manevriše pretežno sa težim kolima, izračunati broj osovina je potrebno smanjiti za 30%.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-7"
+    },
+    {
+     "tekst": "Kod manevarskog sastava kočenog direktnom kočnicom lokomotive čiji je broj osovina veći od izračunatog u skladu sa stavom 1. ovog člana, za prekoračeni broj osovina je potrebno predvideti posedanje parkirnih kočnica prema sledećoj tabeli:",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-8"
+    },
+    {
+     "tekst": "Za merodavni",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-9"
+    },
+    {
+     "tekst": "nagib do",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-10"
+    },
+    {
+     "tekst": "0 [‰]",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-11"
+    },
+    {
+     "tekst": "Pri dozvoljenoj brzini [km/h]",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-12"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-13"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-14"
+    },
+    {
+     "tekst": "25",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-15"
+    },
+    {
+     "tekst": "30",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-16"
+    },
+    {
+     "tekst": "35",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-17"
+    },
+    {
+     "tekst": "40",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-18"
+    },
+    {
+     "tekst": "po 1 kočnica za broj osovina",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-19"
+    },
+    {
+     "tekst": "2,5",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-20"
+    },
+    {
+     "tekst": "28",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-21"
+    },
+    {
+     "tekst": "28",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-22"
+    },
+    {
+     "tekst": "26",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-23"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-24"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-25"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-26"
+    },
+    {
+     "tekst": "3,3",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-27"
+    },
+    {
+     "tekst": "28",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-28"
+    },
+    {
+     "tekst": "26",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-29"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-30"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-31"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-32"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-33"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-34"
+    },
+    {
+     "tekst": "28",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-35"
+    },
+    {
+     "tekst": "26",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-36"
+    },
+    {
+     "tekst": "18",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-37"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-38"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-39"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-40"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-41"
+    },
+    {
+     "tekst": "26",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-42"
+    },
+    {
+     "tekst": "22",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-43"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-44"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-45"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-46"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-47"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-48"
+    },
+    {
+     "tekst": "24",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-49"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-50"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-51"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-52"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-53"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-54"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-55"
+    },
+    {
+     "tekst": "22",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-56"
+    },
+    {
+     "tekst": "18",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-57"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-58"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-59"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-60"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-61"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-62"
+    },
+    {
+     "tekst": "18",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-63"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-64"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-65"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-66"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-67"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-68"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-69"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-70"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-71"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-72"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-73"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-74"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-75"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-76"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-77"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-78"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-79"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-80"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-81"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-82"
+    },
+    {
+     "tekst": "17",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-83"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-84"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-85"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-86"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-87"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-88"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-89"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-90"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-91"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-92"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-93"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-94"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-95"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-96"
+    },
+    {
+     "tekst": "Za nagibe preko 20‰ sva kola se uključuju u vazdušno kočenje, osim u slučajevima iz člana 43. stav 6. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-97"
+    },
+    {
+     "tekst": "Kola čija se parkirna kočnica stavlja u dejstvo potrebno je po mogućstvu da budu sa najvećom kočnom masom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44/st-98"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Tehnička sposobnost vozila za posebne namene u pogledu kočenja",
+   "deo": null,
+   "glava": "X. KOČENJE VOZILA ZA POSEBNE NAMENE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svako vozilo za posebne namene (vučno ili vučeno) ima ispravne uređaje za kočenje koji omogućavaju sigurno zaustavljanje na svakom delu pruge od najviše 400 m i osiguranje od samopokretanja u najnepovoljnijim uslovima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-1"
+    },
+    {
+     "tekst": "Vazdušni uređaji za kočenje su standardnog tipa, kao za ostala železnička vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-2"
+    },
+    {
+     "tekst": "Izuzetak od odredbe iz prethodnog stava predstavljaju pružne lestve za održavanje kontaktne mreže, koje su opremljene samo uređajem za osiguranje od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-3"
+    },
+    {
+     "tekst": "Vučno vozilo za posebne namene je opremljeno i parkirnom kočnicom.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-4"
+    },
+    {
+     "tekst": "Svako vučno vozilo za posebne namene koje je predviđeno i sposobno za vuču vučenog vozila za posebne namene ili grupe vučenih vozila za posebne namene je snabdeveno jednom ručnom papučom za potrebe osiguranja od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-5"
+    },
+    {
+     "tekst": "Pre polaska na put, kočnice se probaju po odredbama koje važe za voz.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-6"
+    },
+    {
+     "tekst": "Ako se vozilu za posebne namene dodaju kola koja se uključuju u glavni vazdušni vod, brzina se određuje prema maksimalno dozvoljenoj brzini vozila za posebne namene i odredbama o kočenju vozova. U ovom slučaju svaka kola imaju ispravnu kočnicu.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-7"
+    },
+    {
+     "tekst": "Vučno vozilo za posebne namene koje je namenjeno za prevoz materijala ili vuču vučenih vozila za posebne namene raspolaže takvom kočnicom da od maksimalne brzine na horizontali, kao i kod najnepovoljnijeg pada, stane na zaustavnom putu od najviše 400 m.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-8"
+    },
+    {
+     "tekst": "Ukoliko kočnica vučnog vozila za posebne namene koje vuče i vučeno vozilo za posebne namene ne obezbeđuje ovaj zaustavni put, upotrebljavaju se parkirne kočnice vučenih vozila za posebne namene.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-9"
+    },
+    {
+     "tekst": "Odredba stava 9. ovog člana odnosi se i na vučno vozilo za posebne namene za održavanje kontaktne mreže kada vuče pružne lestve za održavanje kontaktne mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-10"
+    },
+    {
+     "tekst": "Svako novoizgrađeno vučno vozilo za posebne namene ima na bočnim stranama osim natpisa prema SRPS EN 15877-2, oznaku tipa kočnice i Qmax (ukupna masa motornog vozila + ukupna masa dodatnih vozila).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-11"
+    },
+    {
+     "tekst": "Ručna radnička kolica međusobno zakvačena koče se sopstvenim kočnicama.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-12"
+    },
+    {
+     "tekst": "Pružne lestve za održavanje kontaktne mreže i kad nisu zakvačene sa vučnim vozilom za posebne namene i ne kreću se korišćenjem ljudske snage osiguravaju se od samopokretanja.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-13"
+    },
+    {
+     "tekst": "Na održavanje kočnica vozila za posebne namene primenjuju se odredbe propisa kojim se uređuje održavanje železničkih vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-14"
+    },
+    {
+     "tekst": "Ukoliko se za kočenje vozila za posebne namene i dodatnih kola koriste parkirne kočnice, brzina ovakvog voza nije veća od 25 km/h.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45/st-15"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Brzina vožnje vozila za posebne namene",
+   "deo": null,
+   "glava": "X. KOČENJE VOZILA ZA POSEBNE NAMENE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri dodavanju kola ili vučenih vozila za posebne namene vučnom vozilu za posebne namene otpravnik vozova utvrđuje raspoloživi procenat kočenja, određuje brzinu i eventualno upotrebu parkirnih kočnica s obzirom na elemente tablice kočenja za zaustavni put od 400 m, koji su dati u Prilogu 6.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-46/st-1"
+    },
+    {
+     "tekst": "Pri preuzimanju vozila za posebne namene, odnosno pre početka vožnje vozač vučnog vozila za posebne namene uverava se u ispravnost uređaja kočnice, u skladu sa odredbama čl. 20. i 21. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-46/st-2"
+    },
+    {
+     "tekst": "U pogledu izvršenja probe kočnice i postupka kod probe kočnice primenjuju se tač. 3. i 5. Priloga 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-46/st-3"
+    },
+    {
+     "tekst": "SKM je jednaka ili veća od PKM s obzirom na propisane brzine, zaustavni put i nagib pruge, prema tablici procenata kočenja (Prilog 6).",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-46/st-4"
+    },
+    {
+     "tekst": "Vozila za posebne namene se po potrebi mogu zadržavati na otvorenoj pruzi ili u stanici pod uslovom da su pod nadzorom svog preglednog radnika i osigurana od samopokretanja parkirnom kočnicom, ručnom papučom ili podmetačima.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-46/st-5"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": "XI. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-47/st-1/t-1",
+       "tekst": "1) Pravilnik o kočnicama železničkih vozila („Službeni glasnik Zajednice Jugoslovenskih železnica”, br. 2/88 i 1/95);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-47/st-1/t-2",
+       "tekst": "2) Uputstvo o kočenju vozova („Službeni glasnik Zajednice Jugoslovenskih železnica”, broj 4/98);"
+      },
+      {
+       "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-47/st-1/t-3",
+       "tekst": "3) Uputstvo o kočenju vozova JŽ koji u svom sastavu imaju teretna kola SŽD („Službeni glasnik Zajednice Jugoslovenskih železnica”, br. 5/89 i 7/90)."
+      }
+     ],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "XI. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-kocnicama-i-kocenju-vozova-i-vozila/cl-48"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "48",
+   "tekst": [
+    "Broj 340-712/2021",
+    "U Beogradu, 1. jula 2021. godine",
+    "Vršilac dužnosti direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilozi",
+    "Prilog 1- Uređaji za proveru rada i isključivanje kočnice",
+    "Prilog 2 - Menjački uređaji kočnica",
+    "Prilog 3 - Sastavljanje vozova i izboe vrste kočnice kod teretnih i putničkih vozova",
+    "Prilog 4 - Provera ispravnosti kočnica u eksploataciji ili „proba kočnicaˮ",
+    "Prilog 5 - Izveštaj o izvršenoj potpunoj probi kočnica",
+    "Prilog 6 - Procenti kočenja za zaustavne puteve"
+   ]
+  }
+ ]
+}

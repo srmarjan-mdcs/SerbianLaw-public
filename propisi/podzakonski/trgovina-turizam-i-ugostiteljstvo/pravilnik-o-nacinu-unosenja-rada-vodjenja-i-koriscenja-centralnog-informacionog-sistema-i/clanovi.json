@@ -1,0 +1,960 @@
+{
+ "akt": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i",
+ "verzija": "26/2025",
+ "uvod": [
+  "Na osnovu člana 16. stav 1. Zakona o ugostiteljstvu („Službeni glasnik RS”, broj 17/19),",
+  "Ministar trgovine, turizma i telekomunikacija, uz saglasnost ministra unutrašnjih poslova, donosi",
+  "PRAVILNIK",
+  "o načinu unošenja, rada, vođenja i korišćenja centralnog informacionog sistema i njegovoj sadržini i vrsti podataka",
+  "\"Službeni glasnik RS\", br. 87 od 19. juna 2020, 67 od 2. jula 2021, 58 od 14. jula 2023, 26 od 21. marta 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "87/2020",
+  "67/2021",
+  "58/2023",
+  "26/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način unošenja, rada, vođenja i korišćenja centralnog informacionog sistema kao i njegova sadržina i vrsta podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-1",
+       "tekst": "1) JLS je jedinica lokalne samouprave;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-2",
+       "tekst": "2) korisnički nalog je korisničko ime i lozinka na osnovu kojih se, od strane ugostitelja, vrši autentifikacija, odnosno provera identiteta i autorizacija za pristup centralnom informacionom sistemu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-3",
+       "tekst": "3) LTO je turistička organizacija jedinice lokalne samouprave, kao i postojeća javna služba ili privredno društvo, odnosno pravno lice koje je osnovano za obavljanje delatnosti u oblasti turizma;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-4",
+       "tekst": "4) Ministarstvo je ministarstvo nadležno za poslove turizma i ugostiteljstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-5",
+       "tekst": "5) MUP je ministarstvo nadležno za unutrašnje poslove – organizaciona jedinica koja obavlja poslove kontrole kretanja i boravka stranaca;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-6",
+       "tekst": "6) ovlašćeni inspektor je inspektor preko koga JLS vrši inspekcijski nadzor nad primenom zakona kojim se uređuje ugostiteljstvo, u skladu sa zakonom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-7",
+       "tekst": "7) organ za poresku administraciju je organ JLS, koji obavlja poslove utvrđivanja, kontrole i naplate javnih prihoda i vrši obračun, kontrolu i naplatu godišnjeg iznosa boravišne takse ugostitelju, koji kao fizičko lice obavlja ugostiteljsku delatnost;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-8",
+       "tekst": "8) organ za finansije je organ JLS, koji obavlja poslove kontrole i naplate javnih prihoda od boravišne takse, koja je uplaćena od strane privrednog društva, drugog pravnog lica ili preduzetnika, koji obavlja ugostiteljsku delatnost;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-9",
+       "tekst": "9) poreska uprava je organ koji obavlja poslove obračuna, kontrole i naplate godišnjeg iznosa poreza ugostitelju koji kao fizičko lice obavlja ugostiteljsku delatnost, u skladu sa zakonom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-10",
+       "tekst": "10) RZS je Republički zavod za statistiku;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-11",
+       "tekst": "11) TOS je Turistička organizacija Srbije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-12",
+       "tekst": "12) turistički inspektor je inspektor preko koga Ministarstvo vrši inspekcijski nadzor nad primenom zakona kojim se uređuje ugostiteljstvo, u skladu sa zakonom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-13",
+       "tekst": "13) ugostitelj je privredno društvo, drugo pravno lice, preduzetnik i fizičko lice koje obavlja ugostiteljsku delatnost pod uslovima propisanim zakonom kojim se uređuje ugostiteljstvo;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-14",
+       "tekst": "14) centralni informacioni sistem u oblasti ugostiteljstva i turizma (E-turista) je jedinstven i centralizovan elektronski informacioni sistem, koji sadrži sve relevantne podatke o pružaocima usluge smeštaja i objektima za smeštaj, preko koga se vrši njihova evidencija i unose drugi podaci proistekli iz obavljanja ugostiteljske, nautičke i lovnoturističke, odnosno turističke delatnosti ili usluga u turizmu (u daljem tekstu: CIS);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1/t-15",
+       "tekst": "15) turistička agencija je privredno društvo, preduzetnik, drugo pravno lice koje obavlja delatnost turističkih agencija pod uslovima propisanim zakonom kojim se uređuje turizam."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "CIS se funkcionalno organizuje po sledećim tematskim celinama u oblasti ugostiteljstva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1/t-1",
+       "tekst": "1) evidencija ugostitelja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1/t-2",
+       "tekst": "2) evidencija ugostiteljskih objekata za smeštaj;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1/t-3",
+       "tekst": "3) podaci o korisnicima usluge smeštaja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1/t-4",
+       "tekst": "4) kategorizacija ugostiteljskih objekata za smeštaj;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1/t-5",
+       "tekst": "5) boravišna taksa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1/t-6",
+       "tekst": "6) izveštaji i analitika."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-1"
+    },
+    {
+     "tekst": "Evidenciju ugostitelja iz stava 1. tačka 1) ovog člana čine osnovni, adresni i kontakt podaci sedišta, ogranka, odnosno izdvojenog mesta ugostitelja, kao i osnovni podaci i kontakt podaci odgovornog lica, a mogu se unositi i podaci o zastupniku, kao i drugi relevantni podaci.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-2"
+    },
+    {
+     "tekst": "Evidenciju ugostiteljskih objekata za smeštaj iz stava 1. tačka 2) ovog člana čine podaci o ugostiteljskom objektu, i to o: vrsti ugostiteljskog objekta; adresi i kontaktu; prostornoj celini na kojoj se ugostiteljski objekat nalazi; dodatnim sadržajima; strukturi smeštajnih jedinica, kao i drugi relevantni podaci.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-3"
+    },
+    {
+     "tekst": "Podaci o korisnicima usluge smeštaja iz stava 1. tačka 3) ovog člana sadrže:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-4/t-1",
+       "tekst": "1) za domaće državljane: ime i prezime; dan, mesec i godinu rođenja, jedinstveni matični broj građana, adresu stanovanja, vrstu pružene usluge, podatke o smeštajnoj jedinici, datum i čas dolaska i odlaska, način i razlog dolaska, kao i druge relevantne podatke;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-4/t-2",
+       "tekst": "2) za strane državljane: ime i prezime; dan, mesec i godinu rođenja, državljanstvo, vrstu, broj i datum izdavanja strane putne isprave, datum i mesto ulaska u Republiku Srbiju, datum do kog je odobren boravak u Republici Srbiji, vrstu pružene usluge, podatke o smeštajnoj jedinici, datum i čas dolaska i odlaska, način i razlog dolaska, kao i druge relevantne podatke."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-4"
+    },
+    {
+     "tekst": "Za korisnika usluge smeštaja iz stava 4. tačka 2) ovog člana CIS generiše potvrdu o boravku, koja se overava od strane ugostitelja i korisnika usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-5"
+    },
+    {
+     "tekst": "Za korisnika usluge smeštaja iz stava 4. tačka 1) ovog člana, na njegov zahtev, CIS generiše potvrdu o boravku, koja se overava od strane ugostitelja i korisnika usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-6"
+    },
+    {
+     "tekst": "Izveštavanje i analitika iz stava 1. tačka 6) ovog člana obuhvata aktivnosti koje se odnose na generisanje izveštaja o ugostiteljima, ugostiteljskim objektima, kategorizaciji ugostiteljskih objekata za smeštaj, turističkom prometu i njegovoj strukturi, smeštajnim kapacitetima ugostiteljskih objekata, korisnicima usluge smeštaja, boravišnoj taksi i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3/st-7"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Preko CIS-a se unose podaci iz člana 3. st. 2. i 3. ovog pravilnika za kategorisane ugostiteljske objekte, vrste hotel i podvrste hotela, motel, turističko naselje i podvrsta turističkog naselja, pansion, kamp, lovačka vila i marina.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-4/st-1"
+    },
+    {
+     "tekst": "Preko CIS-a se unose podaci iz člana 3. st. 2. i 3. ovog pravilnika za zdravstvene ustanove koje pružaju usluge svojim korisnicima u objektima u kojima se organizuje boravak i pružaju usluge prevencije, lečenja i rehabilitacije i koje pružaju usluge smeštaja, pripremanja i usluživanja hrane, pića i napitaka trećim licima, na način propisan zakonom kojim se uređuje ugostiteljstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Preko CIS-a se unose podaci iz člana 3. st. 2. i 3. ovog pravilnika za kategorisane ugostiteljske objekte za smeštaj vrste kuća, apartman, soba i seosko turističko domaćinstvo, za JLS na čijoj teritoriji se objekat nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-5/st-1"
+    },
+    {
+     "tekst": "Za objekte iz stava 1. ovog člana, u kojima ugostiteljsku delatnost obavlja fizičko lice, unose se podaci o broju individualnih ležaja, odnosno kamp parcela, do maksimalnih kapaciteta, propisanih zakonom kojim se uređuje ugostiteljstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-5/st-2"
+    },
+    {
+     "tekst": "Preko CIS-a se unose podaci iz člana 3. st. 2. i 3. ovog pravilnika za nekategorisani ugostiteljski objekat za smeštaj, nekategorisani objekat za smeštaj nautičkog turizma i nekategorisani objekat za smeštaj lovnog turizma, za JLS na čijoj teritoriji se objekat nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-5/st-3"
+    },
+    {
+     "tekst": "Objekti iz stava 3. ovog člana su ugostiteljski objekti vrste hostel, prenoćište, konačište, botel, han, konak, etno kuća, salaš, vila, kampiralište, kamping odmorište, kamping stop; nekategorisani ugostiteljski objekti za smeštaj nautičkog turizma; nekategorisani objekti za smeštaj lovnog turizma vrste lovački dom, lovačka kuća i lovačka koliba, kao i drugi objekti za pružanje usluga smeštaja u skladu sa zakonom kojim se uređuje ugostiteljstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podatke iz člana 3. stav 4. ovog pravilnika ugostitelj unosi preko CIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-6/st-1"
+    },
+    {
+     "tekst": "Podaci iz člana 3. stav 4. ovog pravilnika unose se ažurno, uredno i tačno, neposredno po prijemu, odnosno odjavi korisnika usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-6/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, ako ugostitelj poseduje sopstveni softver za unos podataka o korisnicima usluge smeštaja, koji je povezan sa CIS-om, unos podataka iz člana 3. stav 4. ovog pravilnika može da vrši dva puta dnevno u intervalima od 10 do 14 časova i od 22 do 02 časa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za kategorizaciju ugostiteljskih objekata iz člana 4. stav 1. i člana 5. stav 1. ovog pravilnika podnosi se preko CIS-a kao skeniran dokument, potpisan od strane ugostitelja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-7/st-1"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 1. ovog člana preko CIS-a se kao skeniran dokument prilaže dokaz o uplatama republičkih administrativnih taksi, kao i druga propisana dokumentacija, koja čini sastavni deo zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-7/st-2"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 1. ovog člana podnosi se izjava o ispunjenosti minimalno-tehničkih uslova za uređenje i opremanje ugostiteljskih objekata za smeštaj, izjava o ispunjenosti standarda za kategoriju, izjava o ispunjenosti sanitarno-higijenskih uslova, kao i dokument sa brojem i strukturom smeštajnih jedinica.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-7/st-3"
+    },
+    {
+     "tekst": "Izjave i dokument iz stava 3. ovog člana popunjavaju se direktnim unosom podataka u CIS i čine sastavni deo zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu podataka o broju pruženih usluga smeštaja, kao i podataka o korisniku usluge smeštaja, preko CIS-a se vrši ukupan obračun zaduženja boravišne takse svakog prvog u mesecu za prethodni mesec.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8/st-1"
+    },
+    {
+     "tekst": "Potvrđivanje izvršene uplate obračunatog zaduženja boravišne takse iz stava 1. ovog člana vrši se preko CIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8/st-2"
+    },
+    {
+     "tekst": "Izuzetno od st. 1. i 2. ovog člana, obračun i potvrđivanje izvršene uplate boravišne takse ne vrši se za ugostitelja koji kao fizičko lice pruža usluge smeštaja u objektima vrste kuća, apartman, soba i seosko turističko domaćinstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8/st-3"
+    },
+    {
+     "tekst": "Visina boravišne takse utvrđena odlukom JLS, za granice teritorije JLS, unosi se u CIS.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8/st-4"
+    },
+    {
+     "tekst": "Visina boravišne takse iz stava 4. ovog člana unosi se u zavisnosti od kategorije turističkog mesta ili u različitoj visini po delovima JLS, u zavisnosti od izgrađenosti komunalne, saobraćajne i turističke infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8"
+  },
+  {
+   "broj": "8a",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "CIS se funkcionalno organizuje po sledećim tematskim celinama u oblasti turizma:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-1",
+       "tekst": "1) evidencija turističkih agencija:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-1/pt-1",
+         "tekst": "(1) turističke agencije organizatori turističkih putovanja (u daljem tekstu: organizator putovanja),"
+        },
+        {
+         "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-1/pt-2",
+         "tekst": "(2) turističke agencije posrednici u prodaji turističkog putovanja (u daljem tekstu: posrednik);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-2",
+       "tekst": "2) evidencija ugovora:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-2/pt-1",
+         "tekst": "(1) ugovori sa trećim licima;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-2/pt-2",
+         "tekst": "(2) ugovori o posredovanju;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-3",
+       "tekst": "3) evidencija programa putovanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-4",
+       "tekst": "4) evidencija prodatih turističkih putovanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-5",
+       "tekst": "5) evidencija potvrda o garanciji putovanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-6",
+       "tekst": "6) predevidencija prodatih turističkih putovanja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-7",
+       "tekst": "7) pregled zauzeća visine prometa;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-8",
+       "tekst": "8) obaveštavanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-9",
+       "tekst": "9) izveštaji i analitika;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1/t-10",
+       "tekst": "10) administracija ovlašćenih lica."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-1"
+    },
+    {
+     "tekst": "Evidenciju iz stava 1. tačka 1) ovog člana čine osnovni, adresni i kontakt podaci sedišta, ogranka, odnosno izdvojenog mesta turističke agencije, o vrsti turističke agencije, kategoriji licence, vrsti i visini garancije putovanja, kao i osnovni podaci i kontakt podaci odgovornog lica, a mogu se unositi i podaci o zastupniku, kao i drugi relevantni podaci.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-2"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. tačka 2) podtačka (1) ovog člana sadrži podatke organizatora putovanja o ugovorima sa trećim licima, kojima je povereno izvršenje usluga iz programa putovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-3"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. tačka 2) podtačka (2) ovog člana sadrži podatke organizatora putovanja i posrednika o ugovorima o posredovanju u prodaji turističkog putovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-4"
+    },
+    {
+     "tekst": "Postupak unosa ugovora o posredovanju može pokrenuti organizator putovanja i posrednik.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-5"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. tačka 3) ovog člana sadrži podatke organizatora putovanja o programima putovanja, izrađenim na osnovu ugovora iz stava 3. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-6"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. tačka 3) ovog člana sadrži i podatke organizatora putovanja o programima putovanja, izrađenim individualno po zahtevu putnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-7"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. tačka 4) ovog člana sadrži podatke o prodatim turističkim putovanjima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-8"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. tačka 5) ovog člana sadrži podatke o izdatim potvrdama o garanciji putovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-9"
+    },
+    {
+     "tekst": "Predevidencija iz stava 1. tačka 6) ovog člana sadrži podatke o ugovorenom turističkom putovanju bez prethodno poznatog broja putnika, kao ni podataka o njima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-10"
+    },
+    {
+     "tekst": "Pregled zauzeća visine prometa iz stava 1. tačka 7) ovog člana sadrži podatke o garanciji putovanja, maksimalno dozvoljenoj visini prometa, pregledu aktivnih putovanja i ostatku limita pokrića.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-11"
+    },
+    {
+     "tekst": "Obaveštavanje iz stava 1. tačka 8) ovog člana obuhvata aktivnosti, na način da sistem organizatoru putovanja šalje informacije o prestanku važenja licence i garancije putovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-12"
+    },
+    {
+     "tekst": "Sistem će informaciju o podacima iz stava 12. ovog člana slati i turističkim agencijama posrednicima ukoliko nekoj od turističkih agencija organizatora putovanja, sa kojom ima zaključen ugovor o posredovanju, ističe licenca ili garancija putovanja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-13"
+    },
+    {
+     "tekst": "Izveštavanje i analitika iz stava 1. tačka 9) ovog člana obuhvata aktivnosti koje se odnose na generisanje izveštaja o turističkim agencijama i relevantnim podacima u delu sadržaja koji se evidentiraju u CIS.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-14"
+    },
+    {
+     "tekst": "Administracija ovlašćenih lica sadrži podatke o ovlašćenim licima koja su od strane odgovornog lica, odnosno zakonskog zastupnika turističke agencije ovlašćena za pristup sistemu CIS-a u celosti ili određenih tematskih celina.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a/st-15"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8a"
+  },
+  {
+   "broj": "8b",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci iz člana 8a stav 2. ovog pravilnika automatski se, putem integracionog interfejsa za razmenu podataka, u CIS preuzimaju iz Agencije za privredne registre i Registra turizma sa ažuriranjem na dnevnom nivou.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8b/st-1"
+    },
+    {
+     "tekst": "Podatke iz člana 8a st. 4, 8. i 9. ovog pravilnika organizator putovanja, odnosno posrednik u CIS unose direktnim unosom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8b/st-2"
+    },
+    {
+     "tekst": "Podatke iz člana 8a st. 3, 6. i 7. ovog pravilnika organizator putovanja, odnosno posrednik u CIS unose kao skenirani dokument.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8b/st-3"
+    },
+    {
+     "tekst": "Podaci iz st. 2. i 3. ovog člana unose se ažurno, uredno i tačno na dnevnom nivou.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8b/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-8b"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo ima pristup svim funkcionalnostima CIS-a i unetim podacima iz čl. 3. i 8a ovog pravilnika, preko administratora sistema, koga ovlasti ministar nadležan za poslove turizma.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-9/st-1"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a i unetim podacima iz člana 3. stav 1. tač. 1), 2) i 4)–6) i člana 8a st. 1. tač. 1)–3) i 7)–9) ovog pravilnika ima zaposleno, odnosno radno angažovano lice u Ministarstvu, na osnovu dodeljenog korisničkog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-9/st-2"
+    },
+    {
+     "tekst": "Lice iz stava 2. ovog člana nema pristup podacima o ličnosti korisnika usluge smeštaja, putnika ili lica koje je zaključilo ugovor o turističkom putovanju, osim u slučaju izvođenja dokaza za potrebe vođenja upravnih postupaka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-9/st-3"
+    },
+    {
+     "tekst": "Administrator sistema dodeljuje korisnički nalog ugostitelju, turističkoj agenciji, kao i JLS-u, MUP-u, RZS-u, organu za poresku administraciju, TOS-u, turističkoj organizaciji autonomne pokrajine, Pokrajinskom sekretarijatu za privredu i turizam, turističkoj organizaciji regije, LTO, poreskoj upravi, turističkom inspektoru, ovlašćenom inspektoru i organu za finansije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-9/st-4"
+    },
+    {
+     "tekst": "Administrator sistema vodi evidenciju o dodeljenim ili izmenjenim korisničkim nalozima iz st. 2. i 4. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-9/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "JLS ima pristup funkcionalnostima CIS-a i unetim podacima u delu evidencije ugostitelja i ugostiteljskih objekata, kategorizacije ugostiteljskih objekata, boravišne takse, kao i u delu izveštavanja i analitike.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-1"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a i podacima iz stava 1. ovog člana JLS ostvaruje samo za ugostitelje i ugostiteljske objekte koji se nalaze na njenoj teritoriji.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-2"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a i podacima iz stava 1. ovog člana u delu kategorizacije ugostiteljskih objekata JLS ostvaruje samo za ugostiteljske objekte iz člana 5. stav 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana JLS ima uvid u podatke CIS-a u delu provere kapaciteta individualnih ležajeva i kamp parcela, ugostitelja, koji kao fizičko lice obavlja ugostiteljsku delatnost na teritoriji cele Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-4"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a i podacima iz stava 1. ovog člana ima jedno ili više lica u JLS na osnovu dodeljenog korisničkog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-5"
+    },
+    {
+     "tekst": "Lice iz stava 5. ovog člana nema pristup podacima korisnika usluga smeštaja, koji se odnose na podatke o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-6"
+    },
+    {
+     "tekst": "Lice iz stava 5. ovog člana dodeljuje korisnički nalog ugostitelju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-7"
+    },
+    {
+     "tekst": "JLS vodi evidenciju o dodeljenim ili izmenjenim korisničkim nalozima iz stava 7. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10/st-8"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ugostitelj ima pristup funkcionalnostima CIS-a u delu kategorizacije ugostiteljskih objekata, unosa podataka o korisnicima usluge smeštaja i obračunatog zaduženja boravišne takse, kao i pristup podacima o ugostiteljskom objektu u kome pruža usluge smeštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11/st-1"
+    },
+    {
+     "tekst": "Ugostitelj ostvaruje pristup preko dodeljenog korisničkog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11/st-2"
+    },
+    {
+     "tekst": "Nakon dobijanja korisničkog naloga ugostitelj može ovlastiti jedno ili više lica za pristup sistemu za unos podataka o korisnicima usluge smeštaja, kao i podnošenja zahteva za kategorizaciju, dodeljivanjem podataka neophodnih za pristup.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11/st-3"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a za podnošenje zahteva za kategorizaciju ugostiteljskih objekata ima i privredno društvo, drugo pravno lice, preduzetnik ili fizičko lice, koje nije ugostitelj.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11/st-4"
+    },
+    {
+     "tekst": "Lice iz stava 4. ovog člana pristup ostvaruje privremenim korisničkim nalogom, dodeljenim od strane administratora sistema, odnosno lica iz člana 10. stav 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11/st-5"
+    },
+    {
+     "tekst": "Ugostitelj će svakom korisniku usluge smeštaja učiniti dostupnim informacije o obradi podataka o ličnosti koja se vrši na osnovu ovog pravilnika, uključujući i informacije o pravu lica na koje se podaci odnose, koje pruža rukovalac podataka o ličnosti sadržanim u CIS-u, u skladu sa propisima koji uređuju zaštitu podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11"
+  },
+  {
+   "broj": "11a",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organizator putovanja ima pristup funkcionalnostima CIS-a u delu podataka o svojoj turističkoj agenciji, evidenciji ugovora sa trećim licima i ugovora o posredovanju, evidenciji programa putovanja, prodatih turističkih putovanja, izdatih potvrda o garanciji putovanja, predevidenciji, pregledu zauzeća visine prometa i obaveštavanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a/st-1"
+    },
+    {
+     "tekst": "Posrednik ima pristup funkcionalnostima CIS-a u delu podataka o svojoj turističkoj agenciji, evidenciji ugovora o posredovanju, evidenciji programa putovanja koja može da prodaje na osnovu ugovora o posredovanju, prodatih turističkih putovanja i izdatih potvrda o garanciji putovanja, koja je prodao i izdao po osnovu ugovora o posredovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a/st-2"
+    },
+    {
+     "tekst": "Posrednik ima pristup funkcionalnostima CIS-a u delu obaveštavanja u vezi sa informacijama o prestanku važenja licence i garancije putovanja organizatora putovanja sa kojim ima zaključen ugovor o posredovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a/st-3"
+    },
+    {
+     "tekst": "Turistička agencija ostvaruje pristup preko dodeljenog korisničkog naloga.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a/st-4"
+    },
+    {
+     "tekst": "Nakon dobijanja korisničkog naloga turistička agencija može ovlastiti jedno ili više lica za pristup sistemu za unos podataka iz člana 8a stav 1. tač. 2)–6) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a/st-5"
+    },
+    {
+     "tekst": "Turistička agencija će svakom putniku ili licu koje je zaključilo ugovor o turističkom putovanju učiniti dostupnim informacije o obradi podataka o ličnosti koja se vrši na osnovu ovog pravilnika, uključujući i informacije o pravu lica na koje se podaci odnose, koje pruža rukovalac podataka o ličnosti sadržanim u CIS-u, u skladu sa propisima koji uređuju zaštitu podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-11a"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "MUP ima pristup podacima iz CIS-a o korisniku usluge smeštaja koji je strani državljanin.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-12/st-1"
+    },
+    {
+     "tekst": "Nakon unošenja podataka iz člana 3. stav 4. tačka 2), MUP-u se automatski putem interfejsa dostavljaju podaci o stranim državljanima, korisnicima usluge smeštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "RZS ima pristup funkcionalnostima CIS-a u delu izveštavanja i analitike, koji se odnose na ugostitelje, ugostiteljske objekte, smeštajne kapacitete, turistički promet i njegovu strukturu, kao i na korisnike usluge smeštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-13/st-1"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a iz stava 1. ovog člana RZS ostvaruje putem interfejsa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-13/st-2"
+    },
+    {
+     "tekst": "RZS nema pristup podacima korisnika usluga smeštaja, koji se odnose na podatke o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ za poresku administraciju ima pristup CIS-u u delu podataka o ugostitelju i ugostiteljskom objektu, sa kapacitetima individualnih ležajeva i kamp parcela, u kom ugostitelj kao fizičko lice obavlja ugostiteljsku delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-14/st-1"
+    },
+    {
+     "tekst": "Organ za poresku administraciju ima pristup podacima iz stava 1. ovog člana, koji se odnose na obračun, kontrole i naplate godišnjeg iznosa boravišne takse za fizičko lice, koje obavlja ugostiteljsku delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-14/st-2"
+    },
+    {
+     "tekst": "Pristup podacima iz stava 1. ovog člana organ za poresku administraciju ostvaruje putem interfejsa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-14/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poreska uprava ima pristup CIS-u u delu podataka o ugostitelju i ugostiteljskom objektu, sa kapacitetima individualnih ležajeva i kamp parcela, u kojima ugostitelj kao fizičko lice obavlja ugostiteljsku delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-15/st-1"
+    },
+    {
+     "tekst": "Poreska uprava ima pristup podacima iz stava 1. ovog člana, koji se odnose na obračun, kontrolu i naplatu godišnjeg iznosa poreza za fizičko lice, koje obavlja ugostiteljsku delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-15/st-2"
+    },
+    {
+     "tekst": "Pristup podacima iz stava 1. ovog člana poreska uprava ostvaruje putem interfejsa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "TOS ima pristup funkcionalnostima CIS-a u delu izveštavanja i analitike, koji se odnosi na izveštaje o ukupnom broju objekata prema vrsti i podvrsti, strukturi smeštajnih jedinica, ukupnim smeštajnim kapacitetima i turističkom prometu i njegovoj strukturi, za teritoriju Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-16/st-1"
+    },
+    {
+     "tekst": "Turistička organizacija autonomne pokrajine ima pristup funkcionalnostima CIS-a u delu izveštavanja i analitike, koji se odnosi na izveštaje o ukupnom broju objekata prema vrsti i podvrsti, strukturi smeštajnih jedinica, ukupnim smeštajnim kapacitetima i turističkom prometu i njegovoj strukturi, za teritoriju autonomne pokrajine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-16/st-2"
+    },
+    {
+     "tekst": "Turistička organizacija regije ima pristup funkcionalnostima CIS-a i unetim podacima u delu izveštavanja i analitike, koji se odnosi na izveštaje o ukupnom broju objekata prema vrsti i podvrsti, strukturi smeštajnih jedinica, ukupnim smeštajnim kapacitetima i turističkom prometu i njegovoj strukturi, za teritoriju regije za koju je osnovana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-16/st-3"
+    },
+    {
+     "tekst": "LTO ima pristup funkcionalnostima CIS-a i unetim podacima u delu izveštavanja i analitike, koji se odnosi na izveštaje o ukupnom broju objekata prema vrsti i podvrsti, strukturi smeštajnih jedinica, ukupnim smeštajnim kapacitetima i turističkom prometu i njegovoj strukturi, za teritoriju JLS.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-16/st-4"
+    },
+    {
+     "tekst": "Pokrajinski sekretarijat za privredu i turizam ima pristup funkcionalnostima CIS-a u delu izveštavanja i analitike, koji se odnosi na izveštaje o ukupnom broju objekata prema vrsti i podvrsti, strukturi smeštajnih jedinica, ukupnim smeštajnim kapacitetima i turističkom prometu i njegovoj strukturi, za teritoriju autonomne pokrajine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Turistički inspektor ima pristup funkcionalnostima CIS-a i unetim podacima iz člana 3. stav 1. tač. 1), 2), 4) i 5) i člana 8a stav 1. tačka 1) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-1"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a i podacima iz stava 1. ovog člana, turistički inspektor ostvaruje za sve ugostitelje, ugostiteljske objekte i turističke agencije koji se nalaze na teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-2"
+    },
+    {
+     "tekst": "Ovlašćeni inspektor ima pristup funkcionalnostima CIS-a i unetim podacima iz člana 3. stav 1. tač. 1), 2) i 4)–6) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-3"
+    },
+    {
+     "tekst": "Pristup funkcionalnostima CIS-a i podacima iz stava 3. ovog člana, ovlašćeni inspektor ostvaruje samo za ugostitelje i ugostiteljske objekte koji se nalaze na teritoriji jedne ili više JLS na kojima je ovlašćen da vrši nadzor, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-4"
+    },
+    {
+     "tekst": "Lica iz st. 1. i 3. ovog člana nemaju pristup podacima, koji se odnose na podatke o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-5"
+    },
+    {
+     "tekst": "Izuzetno od stava 5. ovog člana, za potrebe vršenja postupka inspekcijskog nadzora, turistički inspektor ima pravo pristupa podacima u delu podataka o korisnicima usluga smeštaja, kao i putnika ili lica koje je zaključilo ugovor o turističkom putovanju, a ovlašćeni inspektor u delu podataka o korisnicima usluga smeštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-6"
+    },
+    {
+     "tekst": "Za potrebe vršenja postupka inspekcijskog nadzora, turistički inspektor ima pravo pristupa unetim podacima iz člana 3. stav 1. tačka 3) i člana 8a stav 1. tač. 2)–8) ovog pravilnika samo na osnovu dodeljenog naloga za inspekcijski nadzor.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17/st-7"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ za finansije ima pristup CIS-u delu podataka o boravišnoj taksi, koja je uplaćena od strane privrednog društva, drugog pravnog lica ili preduzetnika, koji obavlja ugostiteljsku delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-18/st-1"
+    },
+    {
+     "tekst": "Pristup podacima iz stava 1. ovog člana organ za finansije ostvaruje u delu obračuna, kontrole i naplate boravišne takse, koja je uplaćena od strane privrednog društva, drugog pravnog lica ili preduzetnika, koji obavlja ugostiteljsku delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe Pravilnik o obliku, sadržini i načinu vođenja evidencije gostiju u ugostiteljskom objektu za smeštaj („Službeni glasnik RS”, broj 96/09), Pravilnik o obliku, sadržini i načinu vođenja evidencije gostiju u domaćoj radinosti („Službeni glasnik RS”, broj 96/09), Pravilnik o obliku, sadržini i načinu vođenja evidencije gostiju u seoskom turističkom domaćinstvu („Službeni glasnik RS”, broj 96/09) i Pravilnik o sadržini i načinu podnošenja prijave za nekategorisani ugostiteljski objekat za smeštaj, nekategorisani objekat za smeštaj nautičkog turizma, nekategorisani objekat za smeštaj lovnog turizma i o sadržini i načinu vođenja evidencije objekata za smeštaj („Službeni glasnik RSˮ, broj 90/19), osim odredaba čl. 2. i 3, člana 5. st. 2. i 4, člana 6. stav 3. i člana 7. i Priloga 5, koji je odštampan uz taj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. oktobra 2020. godine, osim odredaba člana 9. st. 6. i 7. i člana 10. st. 7. i 8, koje se primenjuju od 1. septembra 2020. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/cl-20"
+  },
+  {
+   "broj": "9",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o načinu unošenja, rada, vođenja i korišćenja centralnog informacionog sistema i njegovoj sadržini i vrsti podataka",
+    "sluzbeni_glasnik": [
+     "58/2023"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba čl. 3. i 5. ovog pravilnika, koje se primenjuju od 1. oktobra 2023. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/izm-58-2023/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-unosenja-rada-vodjenja-i-koriscenja-centralnog-informacionog-sistema-i/izm-58-2023/cl-9"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "2",
+   "tekst": "**Službeni glasnik RS, broj 26/2025"
+  },
+  {
+   "posle_clana": "3",
+   "tekst": "**Službeni glasnik RS, broj 58/2023"
+  },
+  {
+   "posle_clana": "9",
+   "tekst": "**Službeni glasnik RS, broj 26/2025"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "20",
+   "tekst": [
+    "Broj 110-00-44/2020-08",
+    "U Beogradu, 15. juna 2020. godine",
+    "Ministar,",
+    "Rasim Ljajić, s.r."
+   ]
+  }
+ ]
+}

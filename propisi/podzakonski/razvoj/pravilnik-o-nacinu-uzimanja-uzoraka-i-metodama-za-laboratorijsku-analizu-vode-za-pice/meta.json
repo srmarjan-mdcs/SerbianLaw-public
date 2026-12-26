@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-nacinu-uzimanja-uzoraka-i-metodama-za-laboratorijsku-analizu-vode-za-pice",
+  "naziv": "Pravilnik o načinu uzimanja uzoraka i metodama za laboratorijsku analizu vode za piće",
+  "vrsta": "pravilnik",
+  "donosilac": "Savezni komitet za rad, zdravstvo i socijalnu zaštitu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 36. stava 1. tačka 3. Zakona o zdravstvenoj ispravnosti životnih namirnica i predmeta opšte upotrebe (\"Službeni list SFRJ\", br. 55/78 i 58/85)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b709700-4100-421e-a089-40d02eb9dabd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b709700-4100-421e-a089-40d02eb9dabd?lawActId=351397",
+    "pis_guid": "7b709700-4100-421e-a089-40d02eb9dabd",
+    "pis_id": 351397,
+    "verzija_guid": "9299C3BD-F784-45D4-A2B2-2E19DEF10E9D",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1987/33/7",
+    "glasnici_u_pis": [
+      "33/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d45113764f69ac77426a4858b72426396dc2954768fe2454762572240193132b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

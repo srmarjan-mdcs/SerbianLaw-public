@@ -1,0 +1,953 @@
+{
+ "akt": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka",
+ "verzija": "97/2011",
+ "uvod": [
+  "Na osnovu člana 33. stav 1. Zakona o tajnosti podataka („Službeni glasnik RS”, broj 104/09) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/05, 65/08 i 16/11),",
+  "Vlada donosi",
+  "UREDBU",
+  "o posebnim merama fizičko-tehničke zaštite tajnih podataka",
+  "\"Službeni glasnik RS\", broj 97 od 21. decembra 2011."
+ ],
+ "sluzbeni_glasnik": [
+  "97/2011"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom utvrđuju se posebne mere fizičko-tehničke zaštite tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podatak se čuva, koristi i obrađuje u prostoriji, odnosno prostoru koji je određen kao administrativna ili bezbednosna zona i ima odgovarajuću bezbednosno tehničku opremu, odnosno odgovarajuća sredstva tehničke zaštite.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-2/st-1"
+    },
+    {
+     "tekst": "Pored posebnih mera predviđenih ovom uredbom, na čuvanje, korišćenje i obradu stranog tajnog podatka se primenjuju i posebne mere predviđene međunarodnim sporazumom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-2/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorije u kojima se čuvaju, koriste, obrađuju i uništavaju tajni podaci obezbeđuju se protivprovalnim i protivpožarnim sistemom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-1"
+    },
+    {
+     "tekst": "Prostorija iz stava 1. ovog člana, po pravilu, je opremljena:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-2/t-1",
+       "tekst": "1) jednim od bezbednosnih mehanizama na ulaznim vratima, sa mogućnošću evidencije podataka o ulasku u prostor (pristupnim čitačem kodova, kartica, tastature i slično ili biometrijskim sistemom), kako bi se pristup takvim prostorijama mogao ograničiti, nadzirati i evidentirati;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-2/t-2",
+       "tekst": "2) opremom za bezbedno čuvanje predmeta i dokumenata;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-2/t-3",
+       "tekst": "3) energetskim priključkom na neprekidno i alternativno (agregatsko) napajanje;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-2/t-4",
+       "tekst": "4) sigurnosnim mehaničkim sistemom za zaključavanje sa ograničenim brojem ključeva, bez mogućnosti umnožavanja ili tome odgovarajućim odvojenim automatizovanim i manuelnim rešenjima."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-2"
+    },
+    {
+     "tekst": "Prostor oko prostorija u kojima se čuvaju, koriste, obrađuju ili uništavaju tajni podaci, kao i put do njih, po pravilu, se obezbeđuju video-nadzorom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prostorije u kojima se postavljaju telefonske centrale i druga telekomunikaciona oprema za objedinjavanje celokupnog informaciono-telekomunikacionog saobraćaja, kao i prostorije u kojima se postavljaju centralni serveri informacionih sistema, po pravilu, su bez prozora.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-4/st-1"
+    },
+    {
+     "tekst": "Ako prostorije iz stava 1. ovog člana imaju prozore, radi preduzimanja mera odgovarajuće tehničke zaštite, ugrađuju se sredstva za protivprovalnu zaštitu (detektori pokreta i loma stakla), sigurnosne metalne rešetke čiji položaj onemogućava otvaranje prozora, kao i specijalna stakla koja onemogućavaju pogled u unutrašnjost prostorije.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-4/st-2"
+    },
+    {
+     "tekst": "Prostorije u kojima se postavljaju serveri i telekomunikaciona oprema moraju zadovoljavati SRPS, odnosno odgovarajuće ISO standarde.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-4/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fotokopir aparat, telefaks i drugu opremu neophodnu za obradu tajnih podataka, može upotrebljavati samo lice koje ima odgovarajući sertifikat za pristup tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-5/st-1"
+    },
+    {
+     "tekst": "Oprema iz stava 1. ovog člana, ima isti stepen tajnosti kao i podaci koji se obrađuju i čuvaju na njoj.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-5/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosno tehnička oprema, odnosno odgovarajuća sredstva tehničke zaštite iz člana 2. ove uredbe, u kojoj se čuvaju tajni podaci, je:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-6/st-1/t-1",
+       "tekst": "1) protivpožarna metalna kasa sa ugrađenom bravom za stepen tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO”;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-6/st-1/t-2",
+       "tekst": "2) kancelarijski ili metalni ormar za stepen tajnosti „INTERNO”."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-6/st-1"
+    },
+    {
+     "tekst": "Kasa iz stava 1. tačka 1) ovog člana, ili prostorija u kojoj se ta kasa nalazi, opremljene su sistemom javljanja i mora ispunjavati odgovarajuće SRPS/EN tehničke standarde.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-6/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Označavanje kase, odnosno ormara iz člana 6. ove uredbe, vrši se tako što se na njihovoj spoljnoj strani u gornjem levom uglu stavlja etiketa ili nalepnica prikladne veličine sa oznakom velikog štampanog slova, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7/st-1/t-1",
+       "tekst": "1) „DT” za stepen tajnosti „DRŽAVNA TAJNA”;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7/st-1/t-2",
+       "tekst": "2) „SP” za stepen tajnosti „STROGO POVERLJIVO”;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7/st-1/t-3",
+       "tekst": "3) „P” za stepen tajnosti „POVERLJIVO”;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7/st-1/t-4",
+       "tekst": "4) „I” za stepen tajnosti „INTERNO”."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7/st-1"
+    },
+    {
+     "tekst": "Ako se u kasi čuvaju tajni podaci različitog stepena tajnosti, oznaka tajnosti mora odgovarati najvišem stepenu tajnosti podataka koji se u njima čuvaju.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sa kombinacijom za otvaranje brava na kasama mogu biti upoznati samo zaposleni koje odredi rukovodilac organa javne vlasti.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-1"
+    },
+    {
+     "tekst": "Kombinacije za otvaranje brava se menjaju:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-2/t-1",
+       "tekst": "1) odmah nakon postavljanja;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-2/t-2",
+       "tekst": "2) u slučaju otkrivanja ili sumnje u otkrivanje kombinacije;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-2/t-3",
+       "tekst": "3) periodično, posle šest meseci od postavljenja;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-2/t-4",
+       "tekst": "4) nakon preraspoređivanja ili prestanka radnog odnosa zaposlenog koji je bio upoznat sa postavljenom kombinacijom;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-2/t-5",
+       "tekst": "5) u drugim opravdanim slučajevima, kada to odluči rukovodilac organa javne vlasti ili lice koje on ovlasti."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-2"
+    },
+    {
+     "tekst": "Pisani zapis pojedinačne kombinacije za otvaranje brava i ključevi za bravu čuvaju se u neprovidnoj koverti, u kasi, kod rukovodioca organa javne vlasti ili lica koje on ovlasti.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-3"
+    },
+    {
+     "tekst": "O pisanom zapisu pojedinačnih kombinacija za otvaranje brava, ključevima i serijskim brojevima ormara i kasa vodi se posebna evidencija.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovodilac organa javne vlasti, na osnovu procene mogućeg narušavanja bezbednosti tajnih podataka (u daljem tekstu: procena), određuje administrativnu zonu, bezbednosne zone, odgovarajuću bezbednosno tehničku opremu, kao i mere obezbeđenja bezbednosnih zona.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-9/st-1"
+    },
+    {
+     "tekst": "Bezbednosne zone iz stava 1. ovog člana, mogu biti I ili II stepena.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-9/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U administrativnoj zoni obrađuju se i čuvaju tajni podaci stepena tajnosti „INTERNO”.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-10/st-1"
+    },
+    {
+     "tekst": "Za administrativnu zonu određuje se prostor ili prostorija koja se može nadzirati (ulaz i izlaz i kretanje lica i vozila).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-10/st-2"
+    },
+    {
+     "tekst": "Na ulazu u administrativnu zonu mora biti istaknuto obaveštenje o nadzoru pristupa i kretanju u njoj.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-10/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U bezbednosnoj zoni I ili II stepena obrađuju se i čuvaju tajni podaci stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO”.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-11/st-1"
+    },
+    {
+     "tekst": "Bezbednosne zone, po pravilu, moraju biti vidno označene natpisom „BEZBEDNOSNA ZONA I STEPENA”, odnosno „BEZBEDNOSNA ZONA II STEPENA”, uz dodatna obaveštenja povezana sa bezbednosnim merama koje se sprovode u toj zoni.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-11/st-2"
+    },
+    {
+     "tekst": "Izuzetno, kada to zahtevaju posebne opravdane okolnosti, rukovodilac organa javne vlasti može odrediti da se bezbednosne zone ne označavaju na način predviđen u stavu 2. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-11/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosna zona I stepena je prostor ili prostorija u kojoj se obrađuju i čuvaju tajni podaci stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO”. Samim ulaskom u ovu zonu smatra se da je ostvaren pristup tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-1"
+    },
+    {
+     "tekst": "Posebne fizičko-tehničke mere zaštite tajnih podataka u bezbednosnoj zoni I stepena, obuhvataju:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2/t-1",
+       "tekst": "1) nadzor kojim se obezbeđuje potpuna kontrola i evidencija ulaza i izlaza;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2/t-2",
+       "tekst": "2) vođenje evidencije o pristupu tajnim podacima;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2/t-3",
+       "tekst": "3) zabranu unošenja mehaničkih, elektronskih i magnetno-optičkih sredstava i delova sredstava, kojima bi se mogao neovlašćeno snimiti, odneti ili preneti tajni podatak;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2/t-4",
+       "tekst": "4) neposredno i neprekidno fizičko obezbeđenje, koje se, u skladu sa procenom, može dopuniti ili zameniti elektronskim sistemom za protivprovalno obezbeđenje, čiji je alarmni sistem povezan sa odgovarajućom jedinicom za intervenciju;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2/t-5",
+       "tekst": "5) neprekidno tehničko obezbeđenje sa rezervnim napajanjem, kojim se ostvaruje potpuni nadzor bezbednosne zone, kao zamena neprekidnom fizičkom obezbeđenju;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2/t-6",
+       "tekst": "6) pregledanje prostora ili prostorije po završenom radnom vremenu."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-2"
+    },
+    {
+     "tekst": "Prostor ili prostorije bezbednosne zone I stepena moraju ispunjavati odgovarajuće SRPS/EN tehničke standarde.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosna zona II stepena je prostor ili prostorija u kojoj se obrađuju i čuvaju tajni podaci stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO”. Ulazak i kretanje u toj zoni ne smatra se pristupom tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-1"
+    },
+    {
+     "tekst": "Posebne fizičko-tehničke mere zaštite tajnih podataka u bezbednosnoj zoni II stepena, obuhvataju:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-2/t-1",
+       "tekst": "1) nadzor kojim se obezbeđuje potpuna kontrola i evidencija ulaza i izlaza;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-2/t-2",
+       "tekst": "2) organizaciju rada koja obezbeđuje zaposlenima pristup samo onim tajnim podacima koji su im potrebni za izvršavanje radnih zadataka i do onog stepena tajnosti za koji imaju sertifikat;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-2/t-3",
+       "tekst": "3) nadzor koji obezbeđuje da druga lica koja imaju dozvolu za pristup tajnim podacima ulaze u ovu zonu samo u pratnji zaposlenog;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-2/t-4",
+       "tekst": "4) zabranu unošenja mehaničkih, elektronskih i magnetno-optičkih sredstava i delova sredstava, kojima bi se mogao neovlašćeno snimiti, odneti ili preneti tajni podatak, bez odobrenja ovlašćenog lica;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-2/t-5",
+       "tekst": "5) fizičko ili protivprovalno obezbeđenje prostora ili prostorije, kao i njihovo povremeno pregledanje po završenom radnom vremenu."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za ulazak u bezbednosnu zonu I ili II stepena zaposleni u organu javne vlasti koristi bezbednosnu propusnicu koja može biti u pisanoj formi ili u obliku magnetne kartice sa identifikacionim podacima. Pristup zonama mora biti u skladu sa sertifikatom za pristup odgovarajućem stepenu tajnih podataka koji zaposleni poseduje.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-14/st-1"
+    },
+    {
+     "tekst": "Za ulazak drugog lica u bezbednosnu zonu iz stava 1. ovog člana, izdaje se posebna bezbednosna propusnica u pisanoj formi. Drugo lice se obaveštava da se njegovo kretanje nadzire i evidentira.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-14/st-2"
+    },
+    {
+     "tekst": "Lice iz stava 2. ovog člana, pri ulasku i kretanju u bezbednosnoj zoni, mora imati na vidljivom mestu zakačenu bezbednosnu propusnicu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-14/st-3"
+    },
+    {
+     "tekst": "Bezbednosnu propusnicu iz st. 1. i 2. ovog člana izdaje rukovodilac organa javne vlasti ili lice koje on ovlasti.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-14/st-4"
+    },
+    {
+     "tekst": "O izdatim bezbednosnim propusnicama vodi se evidencija.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-14/st-5"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U svim prostorima, odnosno prostorijama bezbednosne zone I ili II stepena mora biti obavljen protivprislušni pregled, i to:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-1/t-1",
+       "tekst": "1) prilikom određivanja bezbednosne zone;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-1/t-2",
+       "tekst": "2) kod svakog nasilnog upada ili neovlašćenog pristupa u zonu;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-1/t-3",
+       "tekst": "3) posle raspoređivanja na drugo radno mesto koje ne podrazumava pristup tajnim podacima ili prestanka radnog odnosa zaposlenog koji je rukovao tajnim podacima;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-1/t-4",
+       "tekst": "4) posle izvođenja bilo koje vrste građevinskih ili radova na telekomunikacionoj opremi;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-1/t-5",
+       "tekst": "5) svakih šest meseci."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-1"
+    },
+    {
+     "tekst": "Zaštita od prisluškivanja drugih prostora, odnosno prostorija ili informacionih i telekomunikacionih kapaciteta putem kojih se prenose tajni podaci vrši se u skladu sa procenom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-2"
+    },
+    {
+     "tekst": "Pregled iz stava 1. ovog člana vrši organ koji je, u skladu sa propisom koji uređuje određivanje poslova bezbednosne zaštite određenih lica i objekata, nadležan za obavljanje poslova kontraobaveštajne zaštite.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U zavisnosti od procene, mogu se sprovesti i druge mere zaštite tajnih podataka, koje podrazumevaju određivanje bezbednosnog pojasa, postavljanje ograde sa osvetljenjem oko objekta i slično.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-16/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podaci mogu se obrađivati izvan bezbednosnih zona, ako je prostor ili područje u kojem se obrađuju fizički ili tehnički obezbeđen, a pristup do njega pod nadzorom. Lice koje obrađuje tajni podatak izvan bezbednosnih zona mora imati tajni podatak celo vreme pod nadzorom. Po okončanoj obradi, tajni podatak se vraća u bezbednosnu zonu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-17/st-1"
+    },
+    {
+     "tekst": "Kada se tajni podatak stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO” mora obrađivati izvan prostora organa javne vlasti, rukovodilac organa javne vlasti ili lice koje on ovlasti utvrđuje mere za zaštitu tajnog podatka koje moraju biti u skladu sa merama zaštite propisanim za odgovarajuću bezbednosnu zonu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-17/st-2"
+    },
+    {
+     "tekst": "Svako iznošenje ili unošenje tajnog podatka stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO” izvan bezbednosne zone, odnosno u bezbednosnu zonu se evidentira.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-17/st-3"
+    },
+    {
+     "tekst": "Lice koje preuzima tajni podatak za obradu izvan bezbednosnih zona, potvrđuje to svojeručnim potpisom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-17/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćeno lice koje je odredilo stepen tajnosti podatka dostavlja tajni podatak korisniku koji ima sertifikat za pristup tajnim podacima najmanje onog stepena tajnosti podatka koji se dostavlja.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-18/st-1"
+    },
+    {
+     "tekst": "Tajni podatak se dostavlja na korišćenje korisniku iz stava 1. ovog člana, preko lica koje prenosi tajne podatke (u daljem teksu: kurir).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-18/st-2"
+    },
+    {
+     "tekst": "Kurir mora posedovati sertifikat za pristup tajnim podacima odgovarajućeg stepena tajnosti.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-18/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podatak označen stepenom tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO” unutar bezbednosne zone, dostavlja se na korišćenje u zatvorenoj, neprovidnoj koverti, na kojoj su naznačeni podaci o primaocu tog dokumenta.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-19/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podatak sa oznakom stepena tajnosti „DRŽAVNA TAJNA”, van bezbednosne zone, dostavlja se na korišćenje preko najmanje dva kurira, a dokument označen stepenom tajnosti „STROGO POVERLJIVO” ili „POVERLJIVO”, dostavlja jedan kurir.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-20/st-1"
+    },
+    {
+     "tekst": "Tajni podatak sa oznakom stepena tajnosti „INTERNO” može se dostavljati preko kurira ili putem pošte, preporučenom pošiljkom sa povratnicom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-20/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, dostavljanje tajnih podataka stranoj državi ili međunarodnoj organizaciji može se vršiti i putem diplomatske pošte.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-20/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primopredaja tajnog podatka vrši se u posebnoj prostoriji koju odredi rukovodilac organa javne vlasti kome se tajni podatak dostavlja na korišćenje.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-21/st-1"
+    },
+    {
+     "tekst": "Korisnik tajnog podatka potvrđuje prijem tog podatka potpisom na potvrdi, odnosno u dostavnoj knjizi, upisivanjem datuma i vremena prijema.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-21/st-2"
+    },
+    {
+     "tekst": "Obrazac potvrde iz stava 2. ovog člana, odštampan je uz ovu uredbu i čini njen sastavni deo (Prilog 1).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-21/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podatak označen stepenom tajnosti „DRŽAVNA TAJNA”, dostavlja se na korišćenje izvan bezbednosne zone u dve zatvorene koverte koje moraju biti u zatvorenom koferu, kutiji ili torbi, sa zatvaranjem na ključ ili sa šifrovanom kombinacijom.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-22/st-1"
+    },
+    {
+     "tekst": "Tajni podatak označen stepenom tajnosti „STROGO POVERLJIVO” i „POVERLJIVO” izvan bezbednosne zone, dostavlja se, po pravilu, u dve zatvorene koverte.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-22/st-2"
+    },
+    {
+     "tekst": "Spoljna zatvorena koverta iz st. 1. i 2. ovog člana je od tvrdog, neprovidnog, nepropusnog materijala, na kojoj je označen organ kome se dostavlja tajni podatak.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-22/st-3"
+    },
+    {
+     "tekst": "Unutrašnja zatvorena koverta iz st. 1. i 2. ovog člana, mora imati oznaku stepena tajnosti podatka, broj i datum akta i podatke o primaocu i pošiljaocu.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-22/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na zahtev lica kojem predaje ili od koga preuzima tajni podatak, kurir je dužan da pokaže kurirsko uverenje.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-23/st-1"
+    },
+    {
+     "tekst": "Obrazac uverenja iz stava 1. ovog člana, odštampan je uz ovu uredbu i čini njen sastavni deo (Prilog 2).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-23/st-2"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko se proceni da može doći do narušavanja bezbednosti dostave tajnog podatka, dostavljanje se može obezbediti angažovanjem policijskog službenika ili pripadnika vojne policije, kako bi se sprečio neovlašćeni pristup, oštećenje ili uništenje tajnog podatka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-24/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na dokumentu kojim se tajni podatak dostavlja drugoj državi ili međunarodnoj organizaciji mora se nalaziti sledeća bezbednosna napomena:",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-25/st-1"
+    },
+    {
+     "tekst": "„Ovaj dokument i svi sadržani prilozi smatraju se tajnim podacima označenim stepenom tajnosti ________________________________ (navesti stepen tajnosti), vlasništvo su ___________________________________________ (navesti naziv organa javne vlasti), i mogu se koristiti samo u svrhu za koju su dostavljeni. Primalac dokumenta vodiće brigu o zaštiti tajnosti podataka sadržanih u dokumentu u skladu sa propisima Republike Srbije o zaštiti tajnih podataka. Ne sme se menjati stepen tajnosti označen na ovom dokumentu i nikome nije dozvoljen pristup podacima sadržanim u ovom dokumentu ako nema sertifikat, odnosno dozvolu za pristup tajnim podacima stepena tajnosti kojim je označen ovaj dokument. Dokument i njegov sadržaj ne sme se bez odobrenja Republike Srbije objavljivati, umnožavati, davati na korišćenje drugom organu ili trećoj strani, odnosno koristiti u druge svrhe osim onih zbog kojih je dostavljen.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-25/st-2"
+    },
+    {
+     "tekst": "Republika Srbija zadržava pravo na informisanje o korišćenju dostavljenog dokumenta i podatka koje dokument sadrži, a primalac dokumenta se obavezuje da će o uništenju dokumenta obavestiti Republiku Srbiju.”",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-25/st-3"
+    },
+    {
+     "tekst": "Ako se stranoj državi ili međunarodnoj organizaciji dostavljaju sistemi, uređaji i predmeti koji imaju određeni stepen tajnosti, uz njih se dostavlja i poseban akt koji sadrži bezbednosnu napomenu iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-25/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podatak može se čuvati u pisanoj ili elektronskoj formi (magnetni ili optički medij, disketa, USB memorija, smart kartica, kompakt disk, mikrofilm, video i audio zapis). Čuvanje i rukovanje tajnim podacima vrši se u skladu sa aktom, odnosno odlukom, kojom se uređuje čuvanje i rukovanje tajnim podacima.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-26/st-1"
+    },
+    {
+     "tekst": "Aktom, odnosno odlukom iz stava 1. ovog člana, zavisno od procene, broja dokumenata koja sadrže tajne podatke, stepena tajnosti podataka, neposrednog okruženja objekta i karakteristika objekta u kojem ti podaci nastaju, čuvaju ili se koriste, šireg okruženja objekta, kao i broja zaposlenih koji imaju dozvolu za pristup tajnim podacima, bliže se određuju mere zaštite prostora, odnosno prostorije, u kojem se čuvaju tajni podaci, radi sprečavanja od nasilnog upada ili neovlašćenog pristupa, upotrebe ili uništavanja tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-26/st-2"
+    },
+    {
+     "tekst": "Akt, odnosno odluku iz stava 2. ovog člana, donosi rukovodilac organa javne vlasti u čijem radu nastaju tajni podaci, odnosno koji čuva ili koristi tajne podatke.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-26/st-3"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akt, odnosno odluka iz člana 26. ove uredbe, ažurira se najmanje jednom u šest meseci, a efikasnost utvrđenih mera proverava se najmanje jednom godišnje.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-27/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik tajnog podatka stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO” može umnožiti ili prevesti dokument, odnosno sačiniti izvod iz dokumenta, ako postoji:",
+     "tacke": [
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28/st-1/t-1",
+       "tekst": "1) zahtev za umnožavanje, prevođenje ili sačinjavanje izvoda tajnog podatka sa predlogom broja primeraka;"
+      },
+      {
+       "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28/st-1/t-2",
+       "tekst": "2) saglasnost, po pravilu u pisanoj formi, od strane ovlašćenog lica koje je odredilo stepen tajnosti podatka, uz određivanje broja primeraka koji će se umnožiti, prevesti ili broja izvoda koji će se sačiniti."
+      }
+     ],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28/st-1"
+    },
+    {
+     "tekst": "Broj umnoženih primeraka, prevoda ili izvoda iz dokumenta koji sadrži tajni podatak iz stava 1. ovog člana, određuje se po potrebi.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28/st-2"
+    },
+    {
+     "tekst": "Umnožavanje, prevođenje ili sačinjavanje izvoda tajnog podatka vrši lice koje ima sertifikat za pristup tajnim podacima, koja nije manjeg stepena tajnosti od stepena tajnosti tog podatka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28/st-3"
+    },
+    {
+     "tekst": "Mere zaštite određene za originalni dokument primenjuju se i na umnožene primerke, prevode ili izvode iz tog dokumenta.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28/st-4"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tajni podaci, kopije, radni nacrti, beleške, kao i podaci koji su fizički oštećeni i ne mogu se dalje koristiti, osim tajnih podataka strane države i međunarodne organizacije, uništavaju se na način da se ne mogu prepoznati i obnoviti (hemijskim razlaganjem, spaljivanjem, drobljenjem i dr.).",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-29/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju iz člana 29. ove uredbe, rukovodilac organa javne vlasti obrazuje komisiju za uništavanje tajnih podataka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30/st-1"
+    },
+    {
+     "tekst": "Komisiju iz stava 1. ovog člana, čine najmanje tri lica kojima je izdat sertifikat za pristup tajnim podacima najmanje onog stepena tajnosti podataka koji se uništavaju.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30/st-2"
+    },
+    {
+     "tekst": "O uništavanju podataka iz stava 1. ovog člana, vodi se zapisnik, koji potpisuju svi članovi komisije.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30/st-3"
+    },
+    {
+     "tekst": "Zapisnik iz stava 3. ovog člana, sadrži podatke o broju i datumu akta kojim je određeno uništavanje tajnog podatka broju, datumu i stepenu tajnog podatka koji se uništava i načinu njihovog uništavanja.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30/st-4"
+    },
+    {
+     "tekst": "Zapisnik iz stava 4. ovog člana čuva se trajno.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30/st-5"
+    },
+    {
+     "tekst": "O uništavanju tajnih podataka stepena tajnosti „DRŽAVNA TAJNA”, „STROGO POVERLJIVO” i „POVERLJIVO”, pisanim putem se obaveštava ovlašćeno lice koje je odredilo stepen tajnosti podatka.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30/st-6"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na uništavanje dokumenata koji sadrže tajne podatke strane države ili međunarodne organizacije primenjuju se propisi države ili međunarodne organizacije u kojoj je tajni podatak nastao, odnosno međunarodnog sporazuma.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-31/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rukovodioci organa javne vlasti iz člana 26. stav 3. ove uredbe, doneće akt, odnosno odluku, kojim se uređuje čuvanje i rukovanje tajnim podacima, u roku od godinu dana od dana stupanja na snagu ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-32/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-33/st-1"
+    }
+   ],
+   "id": "uredba-o-posebnim-merama-fizicko-tehnicke-zastite-tajnih-podataka/cl-33"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "33",
+   "tekst": [
+    "05 broj 110-8670/2011-1",
+    "U Beogradu, 15. decembra 2011. godine",
+    "Vlada",
+    "Prvi potpredsednik Vlade –",
+    "zamenik predsednika Vlade,",
+    "Ivica Dačić, s.r."
+   ]
+  }
+ ]
+}

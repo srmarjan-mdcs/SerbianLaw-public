@@ -606,9 +606,9 @@ o budžetu Republike Srbije za 2021. godinu
 
 <a id="cl2-st6"></a>Ukoliko se u toku godine obezbede primanja od privatizacije ili povoljnijih dugoročnih koncesionalnih zajmova, proporcionalno će se smanjivati drugi kreditni izvori i emisije državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu iz stava 1. ovog člana.
 
-<a id="cl2-st7"></a>Član 3.1
+###### Član 3
 
-#### A. U 2021. godini mogu se izdati garancije Republike Srbije do iznosa od 133.584.150.000 dinara (EUR 1.123.500.000), i to:1
+<a id="cl3-st1"></a>A. U 2021. godini mogu se izdati garancije Republike Srbije do iznosa od 133.584.150.000 dinara (EUR 1.123.500.000), i to:1
 
 ###### Član 4 – 1Službeni glasnik RS, broj 100/2021
 

@@ -1,0 +1,87 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-stanova-koji-se-izuzimaju-od-otkupa-u-zgradama-zaduzbina-koje-bi",
+  "naziv": "Pravilnik o utvrđivanju stanova koji se izuzimaju od otkupa u zgradama zadužbina koje bi mogle obnoviti rad",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju",
+      "clanovi": [
+        "17",
+        "13"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-04-27"
+    },
+    {
+      "broj": "41/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-06-22"
+    },
+    {
+      "broj": "63/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a22fbb0-7b01-4024-8727-bd03d07784d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a22fbb0-7b01-4024-8727-bd03d07784d7?lawActId=419554",
+    "pis_guid": "2a22fbb0-7b01-4024-8727-bd03d07784d7",
+    "pis_id": 419554,
+    "verzija_guid": "CB08BA75-055E-47E0-B9AE-EF6166788DFD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1994/29/1",
+    "glasnici_u_pis": [
+      "29/1994",
+      "41/1994",
+      "63/1994"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c8959ee4360074c8b235e7479a3957f18976332bf220123dbcc02b75225f6c95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[63/1994].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 29/1994, 41/1994; registar: 29/1994, 41/1994, 63/1994"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

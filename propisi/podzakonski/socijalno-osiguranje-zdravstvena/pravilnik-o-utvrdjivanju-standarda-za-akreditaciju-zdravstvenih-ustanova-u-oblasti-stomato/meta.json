@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-standarda-za-akreditaciju-zdravstvenih-ustanova-u-oblasti-stomato",
+  "naziv": "Pravilnik o utvrđivanju Standarda za akreditaciju zdravstvenih ustanova u oblasti stomatološke zdravstvene zaštite",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za akreditaciju zdravstvenih ustanova Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "215"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4f1a5822-5962-4c95-93c5-658017321a5d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4f1a5822-5962-4c95-93c5-658017321a5d?lawActId=419335",
+    "pis_guid": "4f1a5822-5962-4c95-93c5-658017321a5d",
+    "pis_id": 419335,
+    "verzija_guid": "0DB8BCB7-C545-4F02-88A7-197831A2849E",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2016/101/3",
+    "glasnici_u_pis": [
+      "101/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "97f541b04e9bc74225c0c02eb23969bb1877d8b71087042e7dd0a9637290c36c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+ "akt": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio",
+ "verzija": "45/2025",
+ "uvod": [
+  "Na osnovu člana 93. stav 9. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge, na 40. sednici četvrtog saziva održanoj 29. avgusta 2024. godine, donosi",
+  "PRAVILNIK",
+  "o prenosivosti broja za usluge koje se pružaju preko javnih mobilnih komunikacionih mreža",
+  "\"Službeni glasnik RS\", br. 82 od 11. oktobra 2024, 45 od 28. maja 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "82/2024",
+  "45/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju uslovi koje treba da ispune pružaoci komunikacionih usluga između lica koje su zasnovane na korišćenju numeracije, krajnji korisnici i Regulatorno telo za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator) u pogledu prenosivosti nacionalnog broja za javne mobilne komunikacione usluge iz Plana numeracije, način prenosa broja, rokovi i visina naknada u postupku prenosa broja, kao i visina naknada u slučaju prekoračenja rokova za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-1/st-1"
+    },
+    {
+     "tekst": "Pružaoci komunikacionih usluga između lica, koje su zasnovane na korišćenju numeracije su dužni da ostvare međusobnu saradnju i saradnju sa Regulatorom u postupku prenosa broja, kao i da se uzdrže od svakog postupanja koje bi za cilj imalo otežavanje ili sprečavanje prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-1",
+       "tekst": "1) prenos broja, u smislu ovog pravilnika, je skup tehničkih i administrativnih postupaka, koji se sprovode u toku realizacije usluge prenosivosti broja, na način propisan ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-2",
+       "tekst": "2) primalac broja je pružalac komunikacionih usluga, između lica koje su zasnovane na korišćenju numeracije, čije će usluge, u vezi sa brojem koji je predmet prenosa, krajnji korisnik koristiti nakon što se izvrši prenos broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-3",
+       "tekst": "3) davalac broja je pružalac komunikacionih usluga, između lica koje su zasnovane na korišćenju numeracije, koji daje broj u postupku prenosa broja, a čije je usluge, u vezi sa brojem koji je predmet prenosa, krajnji korisnik koristio do trenutka prenosa broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-4",
+       "tekst": "4) matični imalac broja je pružalac komunikacionih usluga, između lica koje su zasnovane na korišćenju numeracije, koji ima pravo korišćenja broja iz Plana numeracije za javne mobilne komunikacione usluge, a koje mu pripada na osnovu dozvole za korišćenje numeracije;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-5",
+       "tekst": "5) krajnji korisnik je korisnik koji ne pruža usluge korišćenja javne elektronske komunikacione mreže ili javno dostupne elektronske komunikacione usluge, odnosno fizičko ili pravno lice koje za sopstvene potrebe koristi javne elektronske komunikacione usluge po osnovu zaključenog ugovora sa pružaocem komunikacionih usluga, između lica koje su zasnovane na korišćenju numeracije, ili na drugi predviđeni način, a kome je za ostvarivanje ovih usluga dodeljen broj;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-6",
+       "tekst": "6) centralna baza podataka prenetih brojeva (u daljem tekstu: centralna baza) predstavlja referentnu bazu podataka koja sadrži podatke potrebne za usmeravanje poziva prema prenetim brojevima, omogućava pravovremeno ažuriranje lokalne baze podataka prenetih brojeva i sadrži zapise o svim obavljenim radnjama u postupku prenosa broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-7",
+       "tekst": "7) lokalna baza podataka prenetih brojeva (u daljem tekstu: lokalna baza) se nalazi kod pružaoca komunikacionih usluga između lica, koje su zasnovane na korišćenju numeracije, i predstavlja operativnu bazu podataka, koja sadrži podatke potrebne za usmeravanje poziva prema prenetim brojevima i redovno se ažurira podacima iz centralne baze;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-8",
+       "tekst": "8) predbroj za usmeravanje (routing number) je broj koji služi za usmeravanje poziva prema prenetim brojevima, a nalazi se u centralnoj i lokalnim bazama;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-9",
+       "tekst": "9) vremenski okvir je interval u trajanju između 02,00 i 06,00 sati radnim danom, u toku koga se broj koji se prenosi isključuje kod davaoca broja i uključuje kod primaoca broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-10",
+       "tekst": "10) „All Call Query” je metod usmeravanja poziva prema prenetom broju gde pružalac komunikacione usluge, između lica koje su zasnovane na korišćenju numeracije, kod koga je započet poziv, pre uspostavljanja svakog poziva, proverava u svojoj lokalnoj bazi da li je pozvani broj prenet. U slučaju da je pozvani broj prenet, na osnovu predbroja za usmeravanje, uspostavlja se poziv direktno prema primaocu broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-11",
+       "tekst": "11) „Query on Release” je metod usmeravanja poziva prema prenetom broju gde se pružalac komunikacionih usluga između lica koja je zasnovana na korišćenju numeracije kod koga je započet poziv, signalizacionom porukom, od strane matičnog imaoca broja, obaveštava da je broj prenet. Po prijemu ove poruke, pružalac komunikacione usluge, između lica koja je zasnovana na korišćenju numeracije, kod koga je započet poziv, usmerava poziv direktno prema primaocu broja, na osnovu predbroja za usmeravanje, koji dobija upitom u svoju lokalnu bazu;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1/t-12",
+       "tekst": "12) radni dan je svaki dan u toku godine, osim nedelje i državnog ili verskog praznika, koji su neradni dani u skladu sa zakonom kojim se određuju državni i drugi praznici u Republici Srbiji."
+      }
+     ],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci komunikacionih usluga između lica koje su zasnovane na korišćenju numeracije (u daljem tekstu: pružaoci komunikacionih usluga) su dužni da svim krajnjim korisnicima prilikom promene pružaoca komunikacionih usluga, omoguće zadržavanje njihovog postojećeg broja, osim u slučajevima propisanim u članu 11. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-1"
+    },
+    {
+     "tekst": "U cilju realizacije prenosivosti broja pružaoci komunikacionih usluga su u obavezi da usklade svoje opšte uslove kojima regulišu pružanje usluga, sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-2"
+    },
+    {
+     "tekst": "Krajnji korisnici usluge sa plaćanjem unapred, koji nemaju zaključen korisnički ugovor (u daljem tekstu: prepaid korisnik) moraju biti registrovani, kako bi mogli da prenesu svoj broj.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-3"
+    },
+    {
+     "tekst": "Ukoliko nisu registrovani prepaid korisnici, da bi preneli broj, neophodno je da potvrde pravo korišćenja broja tako što će se obaviti identifikacija krajnjeg korisnika u skladu sa procedurom primaoca broja uz davanje na uvid SIM kartice i PUK broja, kao i važećeg identifikacionog dokumenta (lične karte ili putne isprave).",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-4"
+    },
+    {
+     "tekst": "Primalac broja je dužan da obavi registraciju prepaid korisnika, iz stava 4. ovog člana, u skladu sa odredbama člana 158. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23, u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-5"
+    },
+    {
+     "tekst": "Krajnji korisnik koji je izvršio prenos broja, ne može da ponovo traži prenos istog broja u periodu kraćem od dva meseca od dana kada je izvršen prenos tog broja, osim u slučajevima kada krajnji korisnik nije dobio ugovorenu uslugu sa odgovarajućim kvalitetom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-6"
+    },
+    {
+     "tekst": "Krajnji korisnik ne može od primaoca broja da zahteva prenošenje dodatnih usluga koje je imao kod davaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-7"
+    },
+    {
+     "tekst": "Davalac broja je dužan da, na zahtev krajnjeg korisnika, dostavi podatke o svim brojevima krajnjeg korisnika uz podatke o ugovoru i datumu isticanja ugovora za svaki od brojeva, u roku od dva radna dana od dana podnošenja zahteva. Davalac broja i krajnji korisnik imaju dopunski rok za usaglašavanje i sređivanje podataka u trajanju od tri radna dana.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-8"
+    },
+    {
+     "tekst": "Davalac broja na zahtev krajnjeg korisnika vrši povraćaj celokupnog preostalog iznosa unapred plaćenih usluga na koji se može obračunati naknada koja obuhvata stvarne troškove koji nastaju za davaoca broja samo ukoliko je to predviđeno korisničkim ugovorom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-9"
+    },
+    {
+     "tekst": "Matični imalac broja ima pravo da menja pretplatničku numeraciju u skladu sa Planom numeracije, uz saglasnost Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3/st-10"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Podnošenje zahteva za prenos broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak prenosa broja počinje podnošenjem zahteva za prenos broja primaocu broja u pisanoj formi ili elektronskim putem, upotrebom kvalifikovanog elektronskog potpisa ili registrovanih šema elektronske identifikacije srednjeg i visokog nivoa u skladu sa zakonom kojim se uređuju elektronske komunikacije i zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-4/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana se ujedno smatra i zahtevom krajnjeg korisnika za raskid korisničkog ugovora sa davaocem broja o korišćenju usluga u vezi sa brojem koji je predmet zahteva za prenos, što podrazumeva prestanak obaveza između njih prema opštim uslovima i korisničkom ugovoru, kojima je bio regulisan njihov međusobni odnos.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-4/st-2"
+    },
+    {
+     "tekst": "U slučaju kada krajnji korisnik raskine ugovor na osnovu koga je koristio broj iz Plana numeracije, može da prenese taj broj kod novog primaoca broja u roku od 30 dana od datuma raskida ugovora sa davaocem broja, na isti način i pod istim uslovima koji važe za aktivan broj, osim ako se krajnji korisnik ne odrekne tog prava.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-4/st-3"
+    },
+    {
+     "tekst": "Zahtev za prenos broja, koji je podnet elektronskim putem u skladu sa zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju, čuva se u skladu sa odredbama tog zakona, a primalac broja može ga dostaviti elektronskim putem davaocu broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-4/st-4"
+    },
+    {
+     "tekst": "Zahtev za prenos broja može se podneti, sa tačno određenim datumom, najviše 30 dana unapred. Ukoliko zahtevani datum prenosa broja nastupa nakon dva radna dana od dana podnošenja zahteva za prenos broja to predstavlja zahtev za prenos broja podnet sa tačno određenim datumom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-4/st-5"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Podnošenje zahteva za prenos broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za prenos broja podnosi fizičko lice (za maloletna lica zahtev podnosi roditelj ili staratelj), a za pravno lice odgovorno lice u pravnom licu na osnovu pisanog ovlašćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-1"
+    },
+    {
+     "tekst": "Obrazac zahteva za prenos broja se nalazi kod primaoca broja i sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-1",
+       "tekst": "1) o krajnjem korisniku:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-1/pt-1",
+         "tekst": "(1) za fizička lica: ime, prezime, JMBG (za strane državljane broj putne isprave i državu izdavanja ili evidencioni broj dodeljen od strane nadležnih organa Republike Srbije) i adresu;"
+        },
+        {
+         "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-1/pt-2",
+         "tekst": "(2) za pravna lica: poslovno ime, sedište – adresu, matični broj, PIB i JMBG odgovornog lica u pravnom licu, odnosno ovlašćenog lica za zastupanje pravnog lica;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-2",
+       "tekst": "2) broj ili grupu brojeva koji se prenose;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-3",
+       "tekst": "3) vrstu ugovora/korisničkog odnosa sa davaocem broja (prepaid, postpaid);"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-4",
+       "tekst": "4) naziv davaoca broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-5",
+       "tekst": "5) naziv primaoca broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-6",
+       "tekst": "6) datum i vreme podnošenja zahteva;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-7",
+       "tekst": "7) datum zahtevanog prenosa unutar propisanog vremenskog okvira realizacije usluge;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-8",
+       "tekst": "8) izjavu krajnjeg korisnika da se ovaj zahtev ujedno smatra i zahtevom za raskid korisničkog ugovora sa davaocem broja, odnosno zahtevom za prestanak obaveza između davaoca broja i krajnjeg korisnika prema opštim uslovima kojima je bio regulisan njihov međusobni odnos;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-9",
+       "tekst": "9) izjavu krajnjeg korisnika da se obavezuje da će izmiriti sve obaveze prema davaocu broja, nastale do trenutka prenosa broja, kao i obaveze nastale u toku postupka prenosa broja i sva naknadno dospela potraživanja koja su nastala do trenutka raskida korisničkog ugovora;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-10",
+       "tekst": "10) izjavu krajnjeg korisnika da prihvata da mu primalac broja suspenduje odlazne pozive, izuzev poziva hitnim službama, na rok od 30 dana, a potom da ga na zahtev davaoca broja isključi, ukoliko nije izmirio zaostala dugovanja prema davaocu broja, nastala do trenutka raskida korisničkog ugovora;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2/t-11",
+       "tekst": "11) saglasnost krajnjeg korisnika da se njegovi lični podaci prikupljaju, obrađuju i razmenjuju između primaoca i davaoca broja i centralne baze samo u svrhu realizacije prenosa broja."
+      }
+     ],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Podnošenje zahteva za prenos broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lice koje podnosi zahtev za prenos broja u pisanoj formi, u obavezi je da se identifikuje davanjem na uvid važeće lične karte ili putne isprave.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-1"
+    },
+    {
+     "tekst": "Lice koje podnosi zahtev za prenos broja elektronskim putem identifikuje se upotrebom kvalifikovanog elektronskog potpisa ili registrovanih šema elektronske identifikacije srednjeg i visokog nivoa, u skladu sa zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-2"
+    },
+    {
+     "tekst": "U ime pravnog lica zahtev za prenos broja podnosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-3/t-1",
+       "tekst": "1) ovlašćeno lice za zastupanje pravnog lica;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-3/t-2",
+       "tekst": "2) treće lice na osnovu pisanog ovlašćenja (specijalnog punomoćja), koje je dato od strane lica ovlašćenog za zastupanje pravnog lica."
+      }
+     ],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-3"
+    },
+    {
+     "tekst": "Lice koje podnosi zahtev za prenos broja koji je vezan korisničkim ugovorom, u obavezi je da primaocu broja dostavi dokaz poslednjeg izmirenog dospelog računa, ukoliko primalac broja to zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-4"
+    },
+    {
+     "tekst": "U toku postupka prenosa broja primalac broja i davalac broja po pravilu razmenjuju informacije elektronskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Podnošenje zahteva za prenos broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Davalac broja je dužan da krajnjem korisniku dostavi obračun dospelih i ostalih dugovanja, u roku od dva radna dana od dana podnošenja zahteva za prenos broja. Davalac broja je dužan da posebno navede koliko iznosi dugovanje usled prevremenog raskida korisničkog ugovora.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-1"
+    },
+    {
+     "tekst": "Davalac broja po utvrđivanju neizmirenih obaveza, uključujući sve obaveze koje proističu iz korisničkog ugovora usled prevremenog raskida ugovora prema davaocu broja, dostavlja zahtev za plaćanje dospelih dugovanja krajnjem korisniku i o tome istovremeno obaveštava primaoca broja, koji je u obavezi da o prijemu navedenog obaveštenja, informiše svog krajnjeg korisnika. Davalac broja ostavlja krajnjem korisniku razuman rok za plaćanje, koji ne može biti kraći od 15 dana i duži od mesec dana. Ukoliko krajnji korisnik u ostavljenom roku ne izmiri svoje obaveze, odnosno ne dostavi dokaz primaocu broja o izmirenju obaveza prema davaocu broja, biće mu suspendovani odlazni pozivi, izuzev poziva hitnim službama, i to na period od 30 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-2"
+    },
+    {
+     "tekst": "Suspenzija korišćenja brojeva ne može se vršiti neradnim danima, odnosno vikendom i državnim ili verskim praznicima koji se praznuju neradno, što znači da su pružaoci komunikacionih usluga u obavezi da u takvim situacijama trenutak navedene suspenzije pomere na prvi naredni radni dan.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-3"
+    },
+    {
+     "tekst": "U slučaju da krajnji korisnik izmiri svoje obaveze pre isteka roka suspenzije, aktiviraće se korišćenje broja. Ukoliko krajnji korisnik ne izmiri svoje obaveze u toku trajanja suspenzije od 30 dana, broj će biti isključen kod primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-4"
+    },
+    {
+     "tekst": "Nakon raskida korisničkog ugovora ili prekida ugovornog odnosa između krajnjeg korisnika i primaoca broja, preneti broj će biti vraćen matičnom imaocu broja najranije u roku od 35 a najkasnije u roku od 45 dana od dana kada je raskinut korisnički ugovor ili prekinut ugovorni odnos između krajnjeg korisnika i primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-5"
+    },
+    {
+     "tekst": "Primalac broja ne može na zahtev krajnjeg korisnika aktivirati preneti broj kada je taj broj vraćen matičnom imaocu broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-6"
+    },
+    {
+     "tekst": "Postupak vraćanja broja matičnom operatoru se obavlja preko centralne baze.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Postupak prenosa broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za prenos broja koji je podnet do 18,00 sati radnim danom, smatra se zahtevom podnetim za taj dan. Ukoliko je zahtev podnet posle 18,00 sati, smatra se zahtevom koji je podnet za sledeći radni dan. Primalac broja, zahtev za prenos broja, bez odlaganja, elektronskim putem prosleđuje centralnoj bazi i obavezno šalje sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-1/t-1",
+       "tekst": "1) podatke o krajnjem korisniku iz člana 5. stav 2. tačka 1) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-1/t-2",
+       "tekst": "2) broj ili brojeve koji se prenose;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-1/t-3",
+       "tekst": "3) vrstu ugovornog (korisničkog) odnosa;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-1/t-4",
+       "tekst": "4) nazive davaoca i primaoca broja."
+      }
+     ],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-1"
+    },
+    {
+     "tekst": "Po prijemu navedenih podataka, centralna baza odgovara primaocu broja, potvrdom o započetom postupku prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-2"
+    },
+    {
+     "tekst": "Po prijemu i proveri predmetnog zahteva, centralna baza prosleđuje davaocu broja zahtev krajnjeg korisnika za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-3"
+    },
+    {
+     "tekst": "U slučaju elektronskog podnošenja zahteva za prenos broja, primalac broja je dužan da omogući krajnjem korisniku da u svakom trenutku može podneti zahtev za prenos broja, upotrebom kvalifikovanog elektronskog potpisa ili registrovanih šema elektronske identifikacije srednjeg i visokog nivoa u skladu sa zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-4"
+    },
+    {
+     "tekst": "U slučaju eventualnih izmena podataka ili ponovljenih zahteva za prenos broja, krajnji korisnik će potpisati obrazac zahteva u pisanoj formi ili upotrebom kvalifikovanog elektronskog potpisa ili registrovanih šema elektronske identifikacije srednjeg i visokog nivoa u skladu sa zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Postupak prenosa broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po prijemu zahteva davalac broja proverava ispunjenost uslova za prenos broja i o tome obaveštava primaoca broja i centralnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-9/st-1"
+    },
+    {
+     "tekst": "Postupak provere ispunjenosti uslova i slanja obaveštenja iz prethodnog stava ne može trajati duže od jednog radnog dana, od dana kada je davalac broja primio zahtev za prenos broja, odnosno od kada je zahtev za prenos broja podnet sa tačno određenim datumom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-9/st-2"
+    },
+    {
+     "tekst": "Krajnji korisnik koji je podneo zahtev za prenos broja ima pravo da podnese zahtev za odustajanje od prenosa broja primaocu broja u pisanoj ili elektronskoj formi u skladu sa zakonom kojim se uređuju elektronske komunikacije ili zakonom kojim se uređuje elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju, i to do trenutka dok davalac broja ne pošalje obaveštenje primaocu broja da je prenos odobren.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-9/st-3"
+    },
+    {
+     "tekst": "Primalac broja je dužan da evidentira datum i vreme podnošenja zahteva za odustajanje od prenosa broja i o tome odmah obavesti davaoca broja i centralnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Postupak prenosa broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko su uslovi za prenos broja ispunjeni, davalac broja obaveštava primaoca broja i centralnu bazu o prihvatanju zahteva za prenos broja na dan i u vremenskom okviru koji su određeni u zahtevu, o čemu primalac broja obaveštava krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-1"
+    },
+    {
+     "tekst": "Od trenutka kada je davalac broja prihvatio prenos broja, do izvršenja ovog prenosa ne može proći više od jednog radnog dana, osim u slučaju kada je zahtev za prenos broja podnet sa tačno određenim datumom.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-2"
+    },
+    {
+     "tekst": "Davalac broja, na dan i u vremenu koje je potvrdio šalje poruku centralnoj bazi da će isključiti broj, a centralna baza prosleđuje ovu poruku primaocu broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-3"
+    },
+    {
+     "tekst": "Primalac broja, u najkraćem mogućem roku, uključuje broj iz zahteva i odmah šalje potvrdu centralnoj bazi da je broj iz zahteva uključen. Po prijemu potvrde da je broj naveden u zahtevu uključen u mrežu operatora primaoca broja, centralna baza se automatski ažurira i podaci o izvršenom prenosu su dostupni svim lokalnim bazama.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-4"
+    },
+    {
+     "tekst": "Davalac broja isključuje broj iz svoje mreže, po prijemu potvrde od centralne baze da je broj ažuriran sa podacima o izvršenom prenosu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-5"
+    },
+    {
+     "tekst": "Ukoliko primalac broja pruži krajnjem korisniku uslugu u roku od četiri sata od slanja potvrde centralnoj bazi da je broj uključen, prenos broja smatraće se uspešnim. Ukoliko se ovaj rok prekorači krajnji korisnik može od davaoca broja da zahteva da ponovo aktivira broj i sa tim povezane usluge do uspešnog završetka postupka prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-6"
+    },
+    {
+     "tekst": "Ugovorni odnos između davaoca broja i krajnjeg korisnika se smatra raskinutim danom uspešnog završetka postupka prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Postupak prenosa broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Davalac broja može da odbije zahtev za prenos broja ako je:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-1",
+       "tekst": "1) zahtev podnelo neovlašćeno lice;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-2",
+       "tekst": "2) zahtev za prenos broja netačan ili nepotpun;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-3",
+       "tekst": "3) neregistrovan prepaid korisnik;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-4",
+       "tekst": "4) utvrđeno da postoje neizmirena dospela dugovanja krajnjeg korisnika, uključujući sve obaveze koje proističu iz korisničkog ugovora usled prevremenog raskida ugovora prema davaocu broja, osim u slučaju raskida ugovora pre isteka perioda na koji je zaključen, u skladu sa članom 131. Zakona;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-5",
+       "tekst": "5) broj već u postupku prenosa ili je od poslednjeg prenosa broja protekao period kraći od dva meseca, od dana kada je izvršen prenos tog broja, osim u slučajevima kada krajnji korisnik nije dobio ugovorenu uslugu sa odgovarajućim kvalitetom;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-6",
+       "tekst": "6) broj u upotrebi kod davaoca broja kraće od dva meseca;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-7",
+       "tekst": "7) broj ukraden, nepostojeći, privremeno ili trajno isključen kod davaoca broja;"
+      },
+      {
+       "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1/t-8",
+       "tekst": "8) tražen prenos broja koji je jedan iz vezane serije brojeva ili pripada korisničkoj grupi brojeva kod davaoca broja."
+      }
+     ],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-1"
+    },
+    {
+     "tekst": "Davalac broja neće odbiti zahtev za prenos broja ukoliko se u slučaju fizičkih lica utvrdi da se adresa krajnjeg korisnika navedena u zahtevu, ne slaže sa adresom iz njegove evidencije, odnosno ako se u slučaju pravnih lica utvrdi da se poslovno ime, naziv ili sedište, odnosno adresa krajnjeg korisnika navedena u zahtevu, ne slaže sa adresom iz njegove evidencije. Sitne slovne razlike u nazivu i adresi krajnjeg korisnika neće predstavljati dovoljan razlog za odbijanje zahteva za prenos broja. Ukoliko je jedinstveni matični broj fizičkog lica ili matični broj i PIB pravnog lica ispravan, zahtev može da se odbije, samo ukoliko neslaganje ostalih podataka daje povod za opravdanu sumnju.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-2"
+    },
+    {
+     "tekst": "Postojanje ugovorne obaveze između krajnjeg korisnika i davaoca broja, ne može biti razlog za odbijanje zahteva za prenos, osim u slučaju kada prekid ugovorne obaveze dovodi do dospelih dugovanja za krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-3"
+    },
+    {
+     "tekst": "Kada davalac broja i krajnji korisnik koji kod davaoca broja koristi javne elektronske komunikacione usluge po osnovu zaključenog korisničkog ugovora ili na drugi predviđeni način, uz saglasnu izjavu volja izvrše promenu ugovornog odnosa ili dela ugovornog odnosa, davalac broja to ne može koristiti kao razlog za odbijanje prenosa broja iz stava 1. tačka 6) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-4"
+    },
+    {
+     "tekst": "U slučaju vezane serije brojeva dozvoljeno je prenošenje pojedinačnih celina, kao i pojedinačnih brojeva ukoliko prethodno krajnji korisnik istupi iz definisane serije vezanih brojeva kod davaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-5"
+    },
+    {
+     "tekst": "Pružalac komunikacionih usluga je u obavezi da u svom informacionom sistemu uredno vodi evidenciju podataka krajnjih korisnika, naročito u delu koji se odnosi na podatke koji su neophodni za prenos broja i koji se smatraju obaveznim podacima krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Postupak prenosa broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da se zatraženi broj ne može preneti, davalac broja će o razlozima odbijanja prenosa broja obavestiti centralnu bazu i pisanim ili elektronskim putem primaoca broja, u roku od jednog radnog dana od dana prijema zahteva. Ukoliko postoji više razloga za odbijanje prenosa broja, davalac broja će navesti sve razloge za odbijanje.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-12/st-1"
+    },
+    {
+     "tekst": "Nakon prijema obaveštenja iz stava 1. ovog člana, primalac broja će u najkraćem mogućem roku obavestiti krajnjeg korisnika o odbijanju zahteva za prenos broja pisanim ili elektronskim putem, odnosno tekstualnom porukom (SMS), u skladu sa izabranim načinom obaveštavanja za koji se krajnji korisnik u pisanoj formi opredelio prilikom podnošenja zahteva za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-12/st-2"
+    },
+    {
+     "tekst": "Ukoliko se krajnji korisnik opredeli za obaveštenje putem tekstualne poruke (SMS) o detaljnim razlozima odbijanja krajnji korisnik će moći da se informiše pozivanjem korisničkog servisa primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Postupak prenosa broja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da dođe do nepredviđenog kašnjenja u postupku prenosa broja, pružalac komunikacione usluge kod koga je došlo do kašnjenja odmah će pristupiti otklanjanju uzroka kašnjenja i o tome obavestiti drugog pružaoca komunikacione usluge i centralnu bazu.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-13/st-1"
+    },
+    {
+     "tekst": "U slučaju kada je prenos broja zakazan tri ili više dana unapred, primalac broja dužan je da dostavi korisniku SIM karticu, minimalno 24 sata pre prenosa, u najbližoj poslovnici ili poslovnici koju krajnji korisnik označi ili na drugi dogovoreni način. Primalac broja je dužan da omogući testiranje usluge i da eventualne nedostatke otkloni pre prenosa broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-13/st-2"
+    },
+    {
+     "tekst": "Ukoliko je to tehnički izvodljivo, krajnji korisnik može da zahteva realizaciju prenosa broja putem sistema za prenos na daljinu (Over-the-Air provisioning), kako bi se promena pružaoca komunikacionih usluga olakšala.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-13/st-3"
+    },
+    {
+     "tekst": "Svi pružaoci komunikacionih usluga su dužni da odmah po uočavanju bilo koje greške u sistemu za prenos broja, uključujući i greške u sinhronizaciji, o tome odmah obaveste sve pružaoce komunikacionih usluga i centralnu bazu i da odmah pristupe otklanjanju uzroka greške.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Baze podataka prenetih brojeva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bazu podataka prenetih brojeva čini referentna centralna baza Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-14/st-1"
+    },
+    {
+     "tekst": "Regulator je odgovoran za postavljanje, razvoj, održavanje i finansiranje centralne baze.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-14/st-2"
+    },
+    {
+     "tekst": "Regulator određuje sadržaj i formu podataka, kao i postupak čuvanja i ažuriranja podataka koji se nalaze u centralnoj bazi, vodeći računa o zaštiti podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-14/st-3"
+    },
+    {
+     "tekst": "Regulator utvrđuje način razmene podataka (pristup, interfejse i protokole) između centralne i lokalnih baza, a pružaoci komunikacionih usluga su dužni da obezbede ispravno i blagovremeno ažuriranje svojih lokalnih baza sa sadržajem centralne baze.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Baze podataka prenetih brojeva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralna baza sadrži spisak svih prenetih brojeva. Uz svaki preneti broj pridružuje se predbroj za usmeravanje.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-15/st-1"
+    },
+    {
+     "tekst": "Predbroj za usmeravanje služi za usmeravanje poziva prema prenetim brojevima. Sastoji se od prefiksa koji označava da se radi o prenetom broju i ima heksadecimalnu vrednost D, oznake pružaoca komunikacionih usluga i oznake čvora. Oznaka pružaoca komunikacionih usluga, sastoji se od dve decimalne cifre i predstavlja broj koji Regulator dodeljuje pružaocima komunikacionih usluga. Oznaka čvora sastoji se od dve decimalne cifre i predstavlja broj koji pružalac komunikacionih usluga može da odredi sam.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-15/st-2"
+    },
+    {
+     "tekst": "Centralna baza sadrži zapise o svim obavljenim radnjama u postupku prenosa broja iz ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Usmeravanje poziva prema prenetim brojevima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri uspostavljanju govorne veze koju inicira krajnji korisnik javne komunikacione usluge, prema prenetom broju iz Plana numeracije za javne mobilne komunikacione usluge, koristi se metod „All Call Query”, u skladu sa preporukom ETSI 123 066 (3GPP TS 23.066).",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-16/st-1"
+    },
+    {
+     "tekst": "Prilikom prosleđivanja dolaznog međunarodnog poziva, prema prenetom broju iz Plana numeracije za javne mobilne komunikacione usluge, koristi se metod „Query On Release”, u skladu sa odgovarajućim međunarodnim preporukama, ili metod „All Call Query”, u skladu sa preporukom ETSI 123 066 (3GPP TS 23.066).",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Usmeravanje poziva prema prenetim brojevima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac komunikacionih usluga kod koga je započet poziv, odnosno pružalac komunikacionih usluga koji je prihvatio dolazni međunarodni ili nacionalni poziv prema prenetom broju, odgovoran je za ispravno usmeravanje tog poziva direktno prema pružaocu komunikacionih usluga kod koga se preneti broj nalazi u skladu sa metodama usmeravanja iz člana 16. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-17/st-1"
+    },
+    {
+     "tekst": "Pružaoci komunikacionih usluga su u obavezi da pozive prema prenetim brojevima usmeravaju na isti način kao i pozive prema brojevima primaoca broja koji nisu preneti.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-17/st-2"
+    },
+    {
+     "tekst": "Principi usmeravanja poziva iz st. 1. i 2. ovog člana, odnose se i na zahtev za isporukom tekstualne (SMS), odnosno multimedijalne (MMS) poruke.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-17/st-3"
+    },
+    {
+     "tekst": "Regulator ne snosi odgovornost za pogrešno usmerene pozive prema prenetim brojevima.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-17/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Naknade",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primalac broja i davalac broja ne mogu zahtevati od krajnjeg korisnika naknadu troškova za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-18/st-1"
+    },
+    {
+     "tekst": "Primalac broja dužan je da plati naknadu u iznosu od 200,00 dinara, bez poreza na dodatu vrednost, davaocu broja, po izvršenom prenosu broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-18/st-2"
+    },
+    {
+     "tekst": "Ukoliko se u zahtevu prenosi više od 100 brojeva, naknada od stotog broja nadalje iznosi polovinu iznosa iz prethodnog stava.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-18/st-3"
+    },
+    {
+     "tekst": "Davalac broja primaocu broja izdaće račun za uslugu prenosa broja za ukupan broj prenetih brojeva iz mreže davaoca u mrežu primaoca broja u obračunskom periodu. Ukupan broj prenetih brojeva iz mreže davaoca broja u mrežu primaoca broja se uzima iz centralne baze za dati obračunski period. Period obračuna je jedan kalendarski mesec.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-18/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Naknade",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci komunikacionih usluga ne mogu pozive prema prenetim brojevima naplaćivati više od poziva prema neprenetim brojevima za pružanje istih javno dostupnih elektronskih komunikacionih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-19/st-1"
+    },
+    {
+     "tekst": "Ugovorom o međupovezivanju pružaoci komunikacionih usluga ne mogu određivati veće cene za pozive prema prenetim brojevima, u odnosu na pozive prema brojevima koji nisu preneti, kada se upotrebljavaju za pružanje istih javno dostupnih elektronskih komunikacionih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-19/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Naknade",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični imalac broja ostaje zadužen za dodeljeni broj i kada se taj broj prenese kod primaoca broja i plaća za to odgovarajuću naknadu propisanu zakonom kojim se uređuju naknade za korišćenje javnih dobara.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-20/st-1"
+    },
+    {
+     "tekst": "Primalac broja dužan je da matičnom imaocu broja plaća godišnju naknadu u iznosu određenom zakonom kojim se uređuju naknade za korišćenje javnih dobara, za svaki broj koji je kod njega prenet, srazmerno broju dana u godini koliko se dugo taj preneti broj koristi kod primaoca broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-20/st-2"
+    },
+    {
+     "tekst": "U slučaju prekida korišćenja prenetog broja, primalac broja je dužan da u roku ne kraćem od 35 dana i ne dužem od 45 dana od dana deaktiviranja broja obavesti centralnu bazu i matičnog imaoca broja, čime je taj broj vraćen matičnom imaocu broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Naknade",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci komunikacionih usluga koji poslovno sarađuju sa pružaocima usluga sa dodatom vrednošću u obavezi su da im na njihov zahtev dostavljaju podatke o prenetim brojevima.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-21/st-1"
+    },
+    {
+     "tekst": "U slučaju da matični imalac broja ne prosleđuje poruke koje su upućene prema prenetom broju dužan je da na odgovarajući način obavesti pružaoca usluga sa dodatom vrednošću kod kog pružaoca komunikacionih usluga se nalazi preneti broj kome je upućena poruka.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Naknade",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da davalac broja centralnoj bazi ne pošalje poruku, da će krajnjem korisniku isključiti uslugu, u roku od četiri sata od termina koji je naveden u poruci kojom se potvrdilo prihvatanje zahteva za prenos broja, dužan je da krajnjem korisniku plati naknadu u iznosu od 1.000,00 dinara, bez poreza na dodatu vrednost, za svaki dan kašnjenja po broju. Ukoliko se u zahtevu prenosi više od 100 brojeva, naknada od stotog broja nadalje iznosi 500,00 dinara, bez poreza na dodatu vrednost, za svaki dan kašnjenja po broju. Davalac broja nema obavezu plaćanja naknade ako je do kašnjenja došlo usled okolnosti na koje on nije mogao da utiče.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22/st-1"
+    },
+    {
+     "tekst": "U slučaju da primalac broja ne pošalje poruku da je uključio broj i ne aktivira uslugu krajnjem korisniku u roku od četiri sata, od trenutka kada je davalac broja poslao poruku da će krajnjem korisniku da isključi broj, dužan je da krajnjem korisniku plati naknadu u iznosu od 1.000,00 dinara, bez poreza na dodatu vrednost, za svaki dan kašnjenja po broju. Ukoliko se u zahtevu prenosi više od 100 brojeva, naknada od stotog broja nadalje iznosi 500,00 dinara, bez poreza na dodatu vrednost, za svaki dan kašnjenja po broju. Primalac broja nema obavezu plaćanja naknade ako je do kašnjenja došlo usled okolnosti na koje on nije mogao da utiče.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22/st-2"
+    },
+    {
+     "tekst": "Obaveza plaćanja naknade za kašnjenje iz st. 1. i 2. ovog člana ne može trajati duže od 15 dana od trenutka isteka roka iz st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22/st-3"
+    },
+    {
+     "tekst": "Pružaoci komunikacionih usluga su dužni da na zahtev krajnjeg korisnika dostavi sve raspoložive podatke sa vremenima iz st. 1. i 2. ovog člana, u skladu sa izabranim načinom obaveštavanja za koji se krajnji korisnik opredelio prilikom podnošenja zahteva za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22/st-4"
+    },
+    {
+     "tekst": "Da bi krajnji korisnik ostvario pravo na naknade iz st. 1. i 2. ovog člana u obavezi je da podnese zahtev primaocu i/ili davaocu broja najkasnije u roku od 30 dana od termina navedenog u poruci kojom je davalac broja potvrdio prihvatanje zahteva za prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22/st-5"
+    },
+    {
+     "tekst": "Pružalac komunikacione usluge je u obavezi da u roku od 15 dana od dana prijema zahteva iz stava 5. ovog člana, dostavi krajnjem korisniku odgovor i ukoliko utvrdi da je isti osnovan, u roku od 15 dana od dana dostavljanja odgovora plati naknadu krajnjem korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Obaveštavanje krajnjih korisnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci komunikacionih usluga su dužni da učine javno dostupnim, objavljivanjem u medijima, na svojim veb prezentacijama i na drugi pogodan način, adrese i radno vreme korisničkih centara (poslovnica) u kojima se primaju zahtevi za prenos brojeva, kao i obaveštenje o načinu podnošenja zahteva elektronskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-23/st-1"
+    },
+    {
+     "tekst": "Pružaoci komunikacionih usluga su dužni da informacije o prenetim brojevima i cenama poziva prema tim brojevima učine dostupnim na upit svojim krajnjim korisnicima preko veb prezentacija i davanjem informacija preko pozivnih centara, a mogu se koristiti i drugi vidovi javnog obaveštavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-23/st-2"
+    },
+    {
+     "tekst": "Matični imalac broja je dužan da, svojim krajnjim korisnicima obezbedi automatsku govornu poruku sledećeg sadržaja: „Pozivate broj koji je prenet kod pružaoca komunikacione usluge X. Molimo sačekajte da se uspostavi veza”. Ova poruka se ne tarifira. Govorna poruka će inicijalno biti deaktivirana, a na osnovu zahteva svog krajnjeg korisnika, pružalac komunikacionih usluga ovu poruku može aktivirati ili ponovo deaktivirati, s tim što ovaj zahtev za svoj broj ne može podneti krajnji korisnik kome je izvršen prenos broja.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-23/st-3"
+    },
+    {
+     "tekst": "Krajnji korisnik može dobiti informaciju o tome da li je broj prenet na veb prezentaciji Regulatora „https://prenesibroj.rs/”.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-23/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaje da važi Pravilnik o prenosivosti broja za usluge koje se pružaju preko javnih mobilnih komunikacionih mreža („Službeni glasnik RS”, br. 13/22 i 89/22).",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. jula 2025. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prenosivosti-broja-za-usluge-koje-se-pruzaju-preko-javnih-mobilnih-komunikacio/cl-25"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "25",
+   "tekst": [
+    "Broj 1-01-3400-24/24-4",
+    "U Beogradu, 29. avgusta 2024. godine",
+    "Predsednik Saveta,",
+    "Dragan Kovačević, s.r."
+   ]
+  }
+ ]
+}

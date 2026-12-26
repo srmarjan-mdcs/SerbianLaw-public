@@ -1,0 +1,111 @@
+{
+  "id": "pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencije-i-izdavanju-javnih-isprava-u-osnovnoj-sk-2018",
+  "naziv": "Pravilnik o sadržaju i načinu vođenja evidencije i izdavanju javnih isprava u osnovnoj školi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovnom-obrazovanju-i-vaspitanju",
+      "clanovi": [
+        "87",
+        "90"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "82/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-28"
+    },
+    {
+      "broj": "37/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-29"
+    },
+    {
+      "broj": "56/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-07"
+    },
+    {
+      "broj": "112/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-09-02"
+    },
+    {
+      "broj": "6/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-01-29"
+    },
+    {
+      "broj": "85/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d222c359-3536-4e39-b602-3ec6e940bd93",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d222c359-3536-4e39-b602-3ec6e940bd93?lawActId=432677",
+    "pis_guid": "d222c359-3536-4e39-b602-3ec6e940bd93",
+    "pis_id": 432677,
+    "verzija_guid": "5A33A5A1-2C62-4C09-AEE5-78A80B555102",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/66/5",
+    "glasnici_u_pis": [
+      "66/2018",
+      "82/2018",
+      "37/2019",
+      "56/2019",
+      "112/2020",
+      "6/2021",
+      "85/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "baa60f75ce39120f7087afb676b03099e0b8944c623ad146eecc43b0e650c2f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[66/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 82/2018, 37/2019, 56/2019, 112/2020, 6/2021, 85/2021; registar: 66/2018, 82/2018, 37/2019, 56/2019, 112/2020, 6/2021, 85/2021"
+    }
+  ]
+}

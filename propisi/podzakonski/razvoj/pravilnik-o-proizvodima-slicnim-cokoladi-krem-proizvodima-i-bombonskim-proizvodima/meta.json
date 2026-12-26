@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-proizvodima-slicnim-cokoladi-krem-proizvodima-i-bombonskim-proizvodima",
+  "naziv": "Pravilnik o proizvodima sličnim čokoladi, krem proizvodima i bombonskim proizvodima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-hrane",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be43d6f4-244c-43f1-b82a-e65e3f38dbda",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be43d6f4-244c-43f1-b82a-e65e3f38dbda?lawActId=428134",
+    "pis_guid": "be43d6f4-244c-43f1-b82a-e65e3f38dbda",
+    "pis_id": 428134,
+    "verzija_guid": "FA5133EC-7332-4A75-9D2F-8F0F4AB3C1E5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/24/2",
+    "glasnici_u_pis": [
+      "24/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "42a22b31e611f605570e257e1b6510faa002aa2eeb26b56f05de73211a87add4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

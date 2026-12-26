@@ -1,0 +1,123 @@
+{
+ "akt": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r",
+ "verzija": "83/2025",
+ "uvod": [
+  "Na osnovu člana 8. stav 9. Zakona o Centralnoj evidenciji stvarnih vlasnika („Službeni glasnik RS”, br. 19/25, 51/25 i 60/25 – ispravka),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o načinu i uslovima elektronske razmene podataka između Agencije za privredne registre i nadležnog državnog organa radi sprovođenja evidentiranja stvarnih vlasnika",
+  "\"Službeni glasnik RS\", broj 83 od 26. septembra 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "83/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju način i uslovi elektronske razmene podataka između Agencije za privredne registre (u daljem tekstu: Agencija) i nadležnog državnog organa, radi sprovođenja evidentiranja stvarnih vlasnika pravnih lica i drugih subjekata registrovanih u Republici Srbiji iz člana 2. stav 1. Zakona o Centralnoj evidenciji stvarnih vlasnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska razmena podataka između Agencije i nadležnog državnog organa vrši se putem standardnih mehanizama veb servisa zasnovanih na protokolu Simple Object Access Protocol (SOAP).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-2/st-1"
+    },
+    {
+     "tekst": "Elektronska razmena podataka između Agencije i nadležnog državnog organa može da se vrši i putem zaštićene verzije standardnog mrežnog protokola File Transfer Protocol (FTP).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovni format elektronske razmene podataka je Extensible Markup Language 1.1 (XML).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-3/st-1"
+    },
+    {
+     "tekst": "Opis metoda za upis i elektronsku razmenu podataka preko veb servisa, uključujući prateće metode pristupa šifarničkim podacima, u formi je WSDL 2.0 standarda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-3/st-2"
+    },
+    {
+     "tekst": "Opis podataka koji se elektronski razmenjuju putem zaštićenog FTP mrežnog protokola je u formi XML Schema Definition (XSD).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska razmena podataka između Agencije i nadležnog državnog organa vrši se 24 časa u toku dana.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. oktobra 2025. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-i-uslovima-elektronske-razmene-podataka-izmedju-agencije-za-privredne-r/cl-5"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "5",
+   "tekst": [
+    "Broj 003637480 2025 10810 010 001 012 001",
+    "U Beogradu, 25. septembra 2025. godine",
+    "Ministar,",
+    "Adrijana Mesarović, s.r."
+   ]
+  }
+ ]
+}

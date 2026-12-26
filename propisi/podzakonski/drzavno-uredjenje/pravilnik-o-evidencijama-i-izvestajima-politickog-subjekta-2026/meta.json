@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-evidencijama-i-izvestajima-politickog-subjekta-2026",
+  "naziv": "Pravilnik o evidencijama i izveštajima političkog subjekta",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Agencije za sprečavanje korupcije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-finansiranju-politickih-aktivnosti",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sprecavanju-korupcije",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "121/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "121/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/904cbc5b-b165-4fbd-b2f5-ab3106d5a666",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/904cbc5b-b165-4fbd-b2f5-ab3106d5a666?lawActId=440914",
+    "pis_guid": "904cbc5b-b165-4fbd-b2f5-ab3106d5a666",
+    "pis_id": 440914,
+    "verzija_guid": "69219f73-9172-4c12-820f-210fa4d67a7c",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/121/1",
+    "glasnici_u_pis": [
+      "121/2026"
+    ],
+    "preuzeto": "2026-12-24",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "683cb6ea65f5e8aff227c2b213a243b29bdae3e7bcc7ab5f28a178682abec1c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

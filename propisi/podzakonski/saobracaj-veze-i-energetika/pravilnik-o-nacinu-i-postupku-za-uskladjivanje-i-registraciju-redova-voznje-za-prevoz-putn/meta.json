@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-za-uskladjivanje-i-registraciju-redova-voznje-za-prevoz-putn",
+  "naziv": "Pravilnik o načinu i postupku za usklađivanje i registraciju redova vožnje za prevoz putnika u međurepubličkom i međunarodnom drumskom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11. stav 5. i člana 13. Osnovnog zakona o organizaciji prevoza motornim vozilima u drumskom saobraćaju (\"Službeni list SFRJ\", br. 27/65 i 39/68), Upravni odbor Privredne komore Jugoslavije propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1973",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1973-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/1973",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/569c8285-9c43-4310-a620-99e08330b2e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/569c8285-9c43-4310-a620-99e08330b2e6?lawActId=421971",
+    "pis_guid": "569c8285-9c43-4310-a620-99e08330b2e6",
+    "pis_id": 421971,
+    "verzija_guid": "B6B53990-22B3-4780-8E71-1A193879EB3F",
+    "eli": "/eli/rep/slsfrj/drugeorganizacije/pravilnik/1973/21/1",
+    "glasnici_u_pis": [
+      "21/1973"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "88b6924435651fb4275a273c380ff34ba5d564e117b16080dcce930f1e06a951",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

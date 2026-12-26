@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-transporta-opasnog-tereta-kroz-zasticene-zone",
+  "naziv": "Pravilnik o načinu transporta opasnog tereta kroz zaštićene zone",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-transportu-opasnog-tereta",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "75/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5edc2c82-9f4f-4c4c-aa78-01d67476bc29",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5edc2c82-9f4f-4c4c-aa78-01d67476bc29?lawActId=419591",
+    "pis_guid": "5edc2c82-9f4f-4c4c-aa78-01d67476bc29",
+    "pis_id": 419591,
+    "verzija_guid": "9D055F15-B6C9-4324-A0C2-6EF23B27532C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/75/2",
+    "glasnici_u_pis": [
+      "75/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5259a4fd49c7a771ddacc5e189069d80708af5585a8e47a1cdc3b20e22a6d312",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

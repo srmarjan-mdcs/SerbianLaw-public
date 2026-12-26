@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-odrzavanju-zeleznickih-vozila",
+  "naziv": "Pravilnik o održavanju železničkih vozila",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "144/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "144/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/487adc93-2d6c-4a2a-b152-1fa98df5fa56",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/487adc93-2d6c-4a2a-b152-1fa98df5fa56?lawActId=431173",
+    "pis_guid": "487adc93-2d6c-4a2a-b152-1fa98df5fa56",
+    "pis_id": 431173,
+    "verzija_guid": "9D5B6907-3D2C-4880-A4D4-F0ABBDFD733C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/144/1",
+    "glasnici_u_pis": [
+      "144/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b67ca1c3d337cb96bb4680459015057330c839aa0b49e777fa294bc75f0d9678",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

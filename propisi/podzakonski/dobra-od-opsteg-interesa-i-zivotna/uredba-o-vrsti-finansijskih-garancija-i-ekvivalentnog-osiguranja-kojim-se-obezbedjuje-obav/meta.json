@@ -1,0 +1,79 @@
+{
+  "id": "uredba-o-vrsti-finansijskih-garancija-i-ekvivalentnog-osiguranja-kojim-se-obezbedjuje-obav",
+  "naziv": "Uredba o vrsti finansijskih garancija i ekvivalentnog osiguranja kojim se obezbeđuje obavljanje delatnosti upravljanja otpadom",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-upravljanju-otpadom",
+      "clanovi": [
+        "59a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o upravljanju otpadom",
+      "pis_id": 435439,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d065bcb-c82c-47b7-aeb1-ad5a88c006ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d065bcb-c82c-47b7-aeb1-ad5a88c006ed?lawActId=436486",
+    "pis_guid": "4d065bcb-c82c-47b7-aeb1-ad5a88c006ed",
+    "pis_id": 436486,
+    "verzija_guid": "FCDCA668-0757-4BB0-9447-7942D26E9C17",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2023/103/2",
+    "glasnici_u_pis": [
+      "103/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f317dfc82fd4b94a685732421f2228a25a545c06728549b478044f7bf0363a2d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

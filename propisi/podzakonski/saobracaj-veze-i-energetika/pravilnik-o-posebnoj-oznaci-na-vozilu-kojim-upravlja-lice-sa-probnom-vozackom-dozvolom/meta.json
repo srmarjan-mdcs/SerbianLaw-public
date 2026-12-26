@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-posebnoj-oznaci-na-vozilu-kojim-upravlja-lice-sa-probnom-vozackom-dozvolom",
+  "naziv": "Pravilnik o posebnoj oznaci na vozilu kojim upravlja lice sa probnom vozačkom dozvolom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za infrastrukturu i energetiku",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "182"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49985a14-fb17-48e5-af8a-02ab90c514c2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49985a14-fb17-48e5-af8a-02ab90c514c2?lawActId=423482",
+    "pis_guid": "49985a14-fb17-48e5-af8a-02ab90c514c2",
+    "pis_id": 423482,
+    "verzija_guid": "B8ECE926-B1F7-45F4-BE5D-19AB2A07A024",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/22/2",
+    "glasnici_u_pis": [
+      "22/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9eef64fa816cdd4320c6709cc347df65e2bc6e1806ba6a0785fa6317ee757468",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

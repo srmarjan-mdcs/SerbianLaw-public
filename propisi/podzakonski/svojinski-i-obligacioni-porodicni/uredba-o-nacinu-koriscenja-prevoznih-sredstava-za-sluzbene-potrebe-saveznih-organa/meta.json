@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-nacinu-koriscenja-prevoznih-sredstava-za-sluzbene-potrebe-saveznih-organa",
+  "naziv": "Uredba o načinu korišćenja prevoznih sredstava za službene potrebe saveznih organa",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 35. stav 3. Zakona o imovini Savezne Republike Jugoslavije (“Službeni list SRJ”, br. 41/93), Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-04-21"
+    },
+    {
+      "broj": "53/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/346394b6-1d68-4c35-aace-0b2b36ba2158",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/346394b6-1d68-4c35-aace-0b2b36ba2158?lawActId=421765",
+    "pis_guid": "346394b6-1d68-4c35-aace-0b2b36ba2158",
+    "pis_id": 421765,
+    "verzija_guid": "4434F7E3-3D28-408B-9AD9-5E2C44B4DC4A",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1995/20/1",
+    "glasnici_u_pis": [
+      "20/1995",
+      "53/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "998853679d0b708200300e2a291de2b851dffe1f3eef92aeaed7539da22b399f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

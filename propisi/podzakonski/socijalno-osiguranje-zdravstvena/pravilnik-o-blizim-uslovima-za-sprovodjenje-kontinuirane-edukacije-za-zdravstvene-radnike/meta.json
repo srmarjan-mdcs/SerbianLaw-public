@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-sprovodjenje-kontinuirane-edukacije-za-zdravstvene-radnike",
+  "naziv": "Pravilnik o bližim uslovima za sprovođenje kontinuirane edukacije za zdravstvene radnike i zdravstvene saradnike",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "178"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2aa1bfe3-25bd-4081-9f12-c1ecc371a09c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2aa1bfe3-25bd-4081-9f12-c1ecc371a09c?lawActId=433571",
+    "pis_guid": "2aa1bfe3-25bd-4081-9f12-c1ecc371a09c",
+    "pis_id": 433571,
+    "verzija_guid": "4A8886F5-90CD-4EB4-8028-7BCE103521B9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/17/1",
+    "glasnici_u_pis": [
+      "17/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "303fb883a8c7b5fa66844927150f959efe334fd4cd2b87090726022cfb5cd68c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

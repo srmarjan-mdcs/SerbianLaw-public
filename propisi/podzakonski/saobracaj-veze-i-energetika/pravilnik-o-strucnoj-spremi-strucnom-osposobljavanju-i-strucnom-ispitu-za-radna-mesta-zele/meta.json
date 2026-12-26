@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-strucnoj-spremi-strucnom-osposobljavanju-i-strucnom-ispitu-za-radna-mesta-zele",
+  "naziv": "Pravilnik o stručnoj spremi, stručnom osposobljavanju i stručnom ispitu za radna mesta železničkih radnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "62",
+        "64"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-10"
+    },
+    {
+      "broj": "103/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-11-21"
+    },
+    {
+      "broj": "108/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0b7f682-45bd-4331-8303-dfeb4d65ee9a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0b7f682-45bd-4331-8303-dfeb4d65ee9a?lawActId=439313",
+    "pis_guid": "c0b7f682-45bd-4331-8303-dfeb4d65ee9a",
+    "pis_id": 439313,
+    "verzija_guid": "1e46c993-cc45-4c80-868c-1a21e32e89bc",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/66/1",
+    "glasnici_u_pis": [
+      "66/2022",
+      "103/2025",
+      "108/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fcd42c45daabd4b95a54f4683a3fc9bd8b2cd8311fb37acc3588fda3ebcd5979",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

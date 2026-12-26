@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-kalendaru-obrazovno-vaspitnog-rada-srednjih-skola-za-skolsku-2026-2027-godinu",
+  "naziv": "Pravilnik o kalendaru obrazovno-vaspitnog rada srednjih škola za školsku 2026/2027. godinu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "I OSNOVI OBRAZOVANjA I VASPITANjA, UDžBENICI",
+    "1. Obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/843e9e61-a139-419e-aaa1-119b330a758e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/843e9e61-a139-419e-aaa1-119b330a758e?lawActId=440193",
+    "pis_guid": "843e9e61-a139-419e-aaa1-119b330a758e",
+    "pis_id": 440193,
+    "verzija_guid": "a79592da-3377-4448-ac23-535b007595d3",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/2026/3/2",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "197542aa3785959185acd398f3cbb68c8ba03c2e4ee81686212e0511ea7189d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

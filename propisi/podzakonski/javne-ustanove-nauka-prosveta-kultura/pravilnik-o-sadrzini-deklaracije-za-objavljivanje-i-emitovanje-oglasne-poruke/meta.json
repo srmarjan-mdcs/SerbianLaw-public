@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-deklaracije-za-objavljivanje-i-emitovanje-oglasne-poruke",
+  "naziv": "Pravilnik o sadržini deklaracije za objavljivanje i emitovanje oglasne poruke",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i usluga",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-oglasavanju",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/751a97d9-683c-471f-857d-f83ec44558df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/751a97d9-683c-471f-857d-f83ec44558df?lawActId=419312",
+    "pis_guid": "751a97d9-683c-471f-857d-f83ec44558df",
+    "pis_id": 419312,
+    "verzija_guid": "D5BDB7F0-E395-4BC0-8229-9509F60D189F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/114/6",
+    "glasnici_u_pis": [
+      "114/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5851952bfe6652d2eb41fb7fc940f61f4a961cb5d84d9736ce3e2bdb893dc0f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

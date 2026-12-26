@@ -1,0 +1,490 @@
+{
+ "akt": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta",
+ "verzija": "107/2023",
+ "uvod": [
+  "Na osnovu člana 23. stav 6. Zakona o železnici („Službeni glasnik RS”, broj 41/18) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RSˮ, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o načinu i modalitetima izračunavanja troškova koji su nastali kao direktan rezultat saobraćanja voza",
+  "\"Službeni glasnik RS\", br. 48 od 5. jula 2019, 149 od 11. decembra 2020, 102 od 29. oktobra 2021, 134 od 2. decembra 2022, 107 od 1. decembra 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "48/2019",
+  "149/2020",
+  "102/2021",
+  "134/2022",
+  "107/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se uređuju način i modaliteti izračunavanja troškova koji su nastali kao direktan rezultat saobraćanja voza, kao i slučajevi u kojima Direkcija za železnice može sprovesti pojednostavljenu kontrolu obračuna cene pristupa i cene pristupa kolosecima koji povezuju sa uslužnim objektima.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Definicije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovoj uredbi imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-1",
+       "tekst": "1) vrednost zamene imovine je iznos iskazan po tekućim cenama koji je neophodan za nabavku imovine sa istom korisnošću i funkcionalnošću kao imovina koja se menja;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-2",
+       "tekst": "2) direktni troškovi označavaju troškove koji su nastali kao direktan rezultat saobraćanja voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-3",
+       "tekst": "3) direktni jedinični troškovi označavaju direktne troškove po voznom kilometru, kolskom kilometru, brutotonskom kilometru ili kombinaciju ovih troškova;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-4",
+       "tekst": "4) troškovni centar označava poslovnu jedinicu upravljača infrastrukture u okviru računovodstvenog sistema kojoj se troškovi utvrđuju da bi se direktno ili indirektno raspodelili na tržišne usluge;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-5",
+       "tekst": "5) ekonometrijsko modelovanje je vrsta modelovanja koje se bazira na razvoju statističkih metoda za utvrđivanje ekonomskih relacija, testiranje ekonomskih teorija i ocenjivanje i implementaciju poslovnih politika. Za potrebe modelovanja upravljač infrastrukture na dovoljno detaljnom nivou prikuplja podatke o operativnim troškovima održavanja i obnove, o saobraćaju i drugim karakteristikama (npr. geografskim ili topološkim karakteristikama pruge);"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-6",
+       "tekst": "6) inženjersko modelovanje je vrsta modelovanja koja se zasniva na inženjerskim znanjima i tehnikama, koje su, u slučaju potrebe, dopunjene podacima sadržanim u modelima troškovnog računovodstva i obuhvata metode „odozdo prema goreˮ (da bi se procenio odnos između usluga koje se pružaju i habanja infrastrukture) i metode „odozgo prema doleˮ (da bi se procenili budući troškovi održavanja i obnove i njihovo raspoređivanje na kategorije troškova i referentne objekte);"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-7",
+       "tekst": "7) istorijska vrednost imovine je iznos koji je upravljač infrastrukture platio u vreme nabavke te imovine;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-8",
+       "tekst": "8) procenjena vrednost imovine je iznos koji se utvrđuje na osnovu standarda Republike Srbije i međunarodnih standarda u oblasti računovodstva;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1/t-9",
+       "tekst": "9) sadašnja vrednost imovine je iznos koji se dobija kada se istorijska vrednost umanji za iznos obračunate amortizacije."
+      }
+     ],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Direktni troškovi na nivou cele mreže",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktni troškovi na nivou cele mreže izračunavaju se kao razlika između, sa jedne strane, troškova pružanja minimalnog pristupnog paketa usluga i pristupa kolosecima koji povezuju sa uslužnim objektima i, sa druge strane, troškova koji se ne uključuju u obračun iz člana 4. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-1"
+    },
+    {
+     "tekst": "Vrednosti imovine koje se koriste u svrhu obračuna direktnih troškova na nivou cele mreže zasnivaju se na istorijskim vrednostima ili, ako takve vrednosti nisu poznate upravljaču infrastrukture, ili ako su sadašnje vrednosti niže, na sadašnjim vrednostima.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-2"
+    },
+    {
+     "tekst": "U slučaju otpisa duga kojim je drugi subjekt preuzeo na sebe celokupan dug ili deo duga upravljača infrastrukture, upravljač infrastrukture koristi relevantni deo otpisa duga da bi umanjio vrednost svoje imovine i odgovarajućih direktnih troškova na nivou cele mreže.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 3. ovog člana, upravljač infrastrukture može upotrebiti vrednosti koje uključuju procenjene vrednosti imovine, sadašnje vrednosti ili vrednosti zamene imovine ako one mogu biti transparentno, dosledno i objektivno izmerene.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-4"
+    },
+    {
+     "tekst": "Ako upravljač infrastrukture može transparentno, dosledno i objektivno izmeriti i dokazati na osnovu, između ostalog, najbolje međunarodne prakse, da su troškovi nastali kao direktan rezultat saobraćanja voza, upravljač infrastrukture može uključiti u obračun svojih direktnih troškova na nivou cele mreže naročito sledeće troškove:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-5/t-1",
+       "tekst": "1) troškove osoblja potrebnog da se određeni deo pruge drži otvorenim ako podnosilac zahteva za dodelu kapaciteta železničke infrastrukture traži saobraćanje vozova van vremena kada je ova pruga otvorena;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-5/t-2",
+       "tekst": "2) troškove skretničke infrastrukture, uključujući i skretnice i ukrštaj u nivou, koji su izloženi habanju tokom saobraćanja vozova;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-5/t-3",
+       "tekst": "3) troškove obnove i održavanja kontaktne mreže ili elektrifikovane treće šine ili oba ta troška, kao i troškove potporne opreme kontaktne mreže nastale kao direktan rezultat saobraćanja voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-5/t-4",
+       "tekst": "4) troškove osoblja potrebnog za pripremu dodele trasa vozova i reda vožnje u meri u kojoj su ti troškovi nastali kao direktan rezultat saobraćanja voza."
+      }
+     ],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-5"
+    },
+    {
+     "tekst": "Troškovi koji se koriste za obračun prema ovom članu utvrđuju se na plaćanjima koja je izvršio ili procenio upravljač infrastrukture.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-6"
+    },
+    {
+     "tekst": "Troškovi obračunati prema ovom članu mere se ili procenjuju na osnovu podataka koji se odnose na isti period.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3/st-7"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Troškovi koji se ne uključuju u obračun",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač infrastrukture ne uključuje u obračun direktnih troškova na nivou cele mreže naročito sledeće troškove:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-1",
+       "tekst": "1) fiksne troškove koji se odnose na određeni deo pruge koje upravljač infrastrukture mora snositi, čak i ako vozovi njom ne saobraćaju;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-2",
+       "tekst": "2) troškove koji se ne odnose na plaćanja koja je izvršio upravljač infrastrukture;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-3",
+       "tekst": "3) troškove ili troškovne centre koji nisu direktno povezani sa obezbeđivanjem minimalnog pristupnog paketa ili pristupa kolosecima koji povezuju sa uslužnim objektima;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-4",
+       "tekst": "4) troškove nabavke, prodaje, demontaže, dekontaminacije, rekultivacije ili davanja u zakup zemljišta ili drugih osnovnih sredstava;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-5",
+       "tekst": "5) režijske troškove na nivou cele mreže, uključujući plate i penzije;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-6",
+       "tekst": "6) finansijske troškove;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-7",
+       "tekst": "7) troškove koji se odnose na tehnološki napredak ili zastarelost;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-8",
+       "tekst": "8) troškove nematerijalne imovine;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-9",
+       "tekst": "9) troškove pružnih senzora, pružne komunikacione opreme i opreme za signalizaciju, ako nisu nastali kao direktan rezultat saobraćanja voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-10",
+       "tekst": "10) troškove informacione opreme, komunikacione opreme koja nije smeštena uz prugu ili telekomunikacione opreme;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-11",
+       "tekst": "11) troškove koji se odnose na pojedinačne slučajeve više sile, nesreće i prekide pružanja usluga;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-12",
+       "tekst": "12) troškove opreme za snabdevanje električnom energijom za struju vuče, ako nisu direktno nastali kao direktan rezultat saobraćanja voza. Direktni troškovi saobraćanja voza za koji se ne koristi oprema za snabdevanje električnom energijom ne uključuju troškove korišćenja opreme za snabdevanje električnom energijom;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-13",
+       "tekst": "13) troškove koji se odnose na pružanje informacija neophodnih za realizaciju ili izvršenje prevoza za koji je kapacitet dodeljen, osim ako nisu nastali tokom saobraćanja voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-14",
+       "tekst": "14) administrativne troškove nastale zbog vremenski ograničenih sistema kompenzacije za korišćenje železničke infrastrukture;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-15",
+       "tekst": "15) amortizaciju koja nije utvrđena na osnovu stvarnog habanja infrastrukture zbog saobraćanja voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1/t-16",
+       "tekst": "16) deo troškova održavanja i obnove građevinske infrastrukture koji nije direktno nastao tokom saobraćanja voza."
+      }
+     ],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-1"
+    },
+    {
+     "tekst": "Ako je upravljač infrastrukture dobio novčana sredstva za finansiranje posebnih ulaganja u infrastrukturu, koja nije u obavezi da otplati i ako su takve investicije uzete u obzir u obračunu direktnih troškova, troškovi takvih investicija ne povećavaju nivo cena pristupa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-2"
+    },
+    {
+     "tekst": "Troškovi koji su isključeni iz obračuna na osnovu ovog člana mere se ili procenjuju na osnovu perioda iz člana 3. stav 7. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4/st-3"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Obračun i prilagođavanje direktnih jediničnih troškova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač infrastrukture obračunava prosečne direktne jedinične troškove za celu mrežu tako što deli direktne troškove na nivou cele mreže ukupnim brojem predviđenih ili ostvarenih kolskih kilometara, voznih kilometara ili brutotonskih kilometara.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-1"
+    },
+    {
+     "tekst": "Ako se vrednosti ili parametri navedeni u stavu 4. ovog člana značajno razlikuju za različite delove mreže upravljača infrastrukture i nakon deljenja mreže na delove, upravljač infrastrukture obračunava prosečne direktne jedinične troškove za delove svoje mreže tako što deli direktne troškove za delove mreže ukupnim brojem predviđenih ili ostvarenih kolskih kilometara, voznih kilometara ili brutotonskih kilometara. Period za koji se obračunavaju procenjene vrednosti je najmanje dve godine.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-2"
+    },
+    {
+     "tekst": "Da bi obračunao prosečne direktne jedinične troškove, upravljač infrastrukture može koristiti kombinaciju kolskih kilometara, voznih kilometara ili brutotonskih kilometara, pod uslovom da ovaj metod obračuna ne utiče na direktnu uzročnu vezu sa pružanjem usluge železničkog prevoza. Upravljač infrastrukture može koristiti realizovane ili procenjene troškove.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-3"
+    },
+    {
+     "tekst": "Upravljač infrastrukture može da prilagodi prosečne direktne jedinične troškove, tako da uzme u obzir različite nivoe habanja železničke infrastrukture u odnosu na jedan ili više sledećih parametara:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-1",
+       "tekst": "1) dužina voza ili broj kola u vozu;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-2",
+       "tekst": "2) masa voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-3",
+       "tekst": "3) vrsta kola;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-4",
+       "tekst": "4) masa kola u netovarenom stanju;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-5",
+       "tekst": "5) brzina voza;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-6",
+       "tekst": "6) snaga vučnog vozila;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-7",
+       "tekst": "7) osovinsko opterećenje ili broj osovina;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-8",
+       "tekst": "8) registrovani broj bandaža točkova ili efektivna upotreba opreme za zaštitu od proklizavanja točkova;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-9",
+       "tekst": "9) uzdužna krutost vozila i horizontalne sile koje deluju na prugu;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-10",
+       "tekst": "10) utrošena i izmerena električna energija ili dinamika pantografa ili trolnih uložaka kao parametar za naplatu za habanje kontaktne mreže ili elektrifikovane pruge;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-11",
+       "tekst": "11) pružni parametri, naročito poluprečnici krivina;"
+      },
+      {
+       "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4/t-12",
+       "tekst": "12) svi drugi parametri povezani sa troškovima, pod uslovom da su vrednosti za svaki takav parametar, uključujući varijacije svakog takvog parametra kad je potrebno, objektivno izmerene i registrovane."
+      }
+     ],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-4"
+    },
+    {
+     "tekst": "Prilagođavanje direktnih jediničnih troškova ne dovodi do povećanja direktnih troškova na nivou cele mreže iz člana 3. stav 1. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-5"
+    },
+    {
+     "tekst": "Dodatni troškovi koji su nastali zbog predviđenih ili nepredviđenih preusmeravanja vozova na alternativne pravce po odluci upravljača infrastrukture nisu uključeni u direktne troškove nastale pružanjem ovih usluga železničkog prevoza.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-6"
+    },
+    {
+     "tekst": "Izuzetno od stava 6. ovog člana, dodatni troškovi koji su nastali zbog predviđenih ili nepredviđenih preusmeravanja vozova na alternativne pravce po odluci upravljača infrastrukture se uključuju u direktne troškove nastale pružanjem ovih usluga železničkog prevoza ako je železničkom preduzeću te troškove nadoknadio upravljač infrastrukture ili ako je preusmeravanje nastalo u postupku koordinacije zahteva za dodelu kapaciteta železničke infrastrukture.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-7"
+    },
+    {
+     "tekst": "Ukupan broj kolskih kilometara, voznih kilometara, brutotonskih kilometara ili kombinacija ovih elemenata koji se koriste u svrhe proračuna u skladu sa ovim članom, mere se ili procenjuju na osnovu perioda iz člana 3. stav 7. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5/st-8"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Modelovanje troškova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izuzetno od člana 3. stav 1. i člana 5. stav 1. ove uredbe, upravljač infrastrukture može obračunati direktne jedinične troškove pomoću ekonometrijskog ili inženjerskog modelovanja troškova, pod uslovom da direktni jedinični troškovi uključuju samo direktne troškove nastale tokom pružanja usluga železničkog prevoza i naročito, da ne uključuju troškove iz člana 4. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6/st-1"
+    },
+    {
+     "tekst": "Upravljač infrastrukture obračunava, radi poređenja, direktne jedinične troškove u skladu sa članom 3. stav 1. i članom 5. stav 1. ove uredbe ili putem modelovanja troškova u skladu sa stavom 1. ovog člana.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6/st-2"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6"
+  },
+  {
+   "broj": "6a",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako su direktni troškovi na nivou cele mreže iz člana 3. stav 1. ove uredbe ili direktni troškovi obračunati na osnovu modelovanja iz člana 6. ove uredbe pomnoženi brojem voznih kilometara, kolskih kilometara ili brutotonskih kilometara, realizovanih u referentnom periodu, iste vrednosti ili manji od 15% ukupnih troškova održavanja i obnove ili manji od zbira 10% troškova održavanja i 20% troškova obnove, Direkcija za železnice može izvršiti kontrolu obračuna direktnih troškova iz člana 121. stav 7. Zakona o železnici, na nivou cele mreže na pojednostavljen način. Vlada može odlučiti da poveća procente navedene u ovom stavu na najviše dva puta veće vrednosti.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6a/st-1"
+    },
+    {
+     "tekst": "Direkcija za železnice može prihvatiti obračun prosečnih direktnih jediničnih troškova iz člana 5. stav 1. ove uredbe, prilagođenih prosečnih direktnih jediničnih troškova iz člana 5. stav 2. ove uredbe ili načina obračunavanja troškova iz člana 6. ove uredbe na koje se primenjuje pojednostavljena kontrola iz stava 1. ovog člana, ako prosečni direktni troškovi po voznom kilometru voza od 1.000 t ne iznose više od 2 evra (po cenama i deviznim kursevima iz 2005. godine, upotrebom odgovarajućeg indeksa cene).",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6a/st-2"
+    },
+    {
+     "tekst": "Pojednostavljene kontrole iz st. 1. i 2. ovog člana primenjuju se nezavisno jedna od druge. Pojednostavljene kontrole ne dovode u pitanje član 23. i član 120. Zakona o železnici.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6a/st-3"
+    },
+    {
+     "tekst": "Direkcija za železnice će odrediti detalje pojednostavljene kontrole i objaviti ih na svojoj internet stranici.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6a/st-4"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-6a"
+  },
+  {
+   "broj": "7",
+   "naslov": "Izmene i dopune obračuna",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač infrastrukture redovno menja i dopunjuje metod obračuna svojih direktnih troškova uzimajući u obzir, između ostalog, najbolju međunarodnu praksu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-7/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Usklađenost sa propisima Evropske unije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba je usklađena sa svim načelima i bitnim zahtevima iz Implementacione uredbe Komisije (EU) 2015/909 od 12. juna 2015. godine o modalitetima obračuna troškova nastalih direktno kao rezultat saobraćanja voza.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-8/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjuje se od 14. decembra 2024. godine.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-9/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/cl-9"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Uredba o izmeni Uredbe o načinu i modalitetima izračunavanja troškova koji su nastali kao direktan rezultat saobraćanja voza",
+    "sluzbeni_glasnik": [
+     "134/2022"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/izm-134-2022/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/izm-134-2022/cl-2"
+  },
+  {
+   "broj": "4",
+   "samostalni_clan": {
+    "naslov": "Uredba o izmenama i dopuni Uredbe o načinu i modalitetima izračunavanja troškova koji su nastali kao direktan rezultat saobraćanja voza",
+    "sluzbeni_glasnik": [
+     "107/2023"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/izm-107-2023/cl-4/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-i-modalitetima-izracunavanja-troskova-koji-su-nastali-kao-direktan-rezulta/izm-107-2023/cl-4"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "9",
+   "tekst": [
+    "05 broj 110-6661/2019",
+    "U Beogradu, 4. jula 2019. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r."
+   ]
+  }
+ ]
+}

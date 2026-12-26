@@ -1,0 +1,80 @@
+{
+  "id": "pravilnik-o-programu-i-nacinu-polaganja-strucnog-ispita-za-sticanje-zvanja-clanova-posade",
+  "naziv": "Pravilnik o programu i načinu polaganja stručnog ispita za sticanje zvanja članova posade brodova trgovačke mornarice",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar saobraćaja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "132"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-05"
+    },
+    {
+      "broj": "28/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-03-20"
+    },
+    {
+      "broj": "104/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-05"
+    },
+    {
+      "broj": "2/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa0edc70-1b24-43fc-8922-7547b6c0edc6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa0edc70-1b24-43fc-8922-7547b6c0edc6?lawActId=439617",
+    "pis_guid": "fa0edc70-1b24-43fc-8922-7547b6c0edc6",
+    "pis_id": 439617,
+    "verzija_guid": "39e2c748-21d4-459b-b963-65a0e0685861",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/59/3",
+    "glasnici_u_pis": [
+      "59/2013",
+      "28/2015",
+      "104/2021",
+      "2/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e04c48349fcc6d3cd2cf6df129daa4889567ba8545685f681477bcdb34eb9cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

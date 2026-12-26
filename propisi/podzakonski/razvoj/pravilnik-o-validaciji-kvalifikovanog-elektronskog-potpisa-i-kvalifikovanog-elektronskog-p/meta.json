@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-validaciji-kvalifikovanog-elektronskog-potpisa-i-kvalifikovanog-elektronskog-p",
+  "naziv": "Pravilnik o validaciji kvalifikovanog elektronskog potpisa i kvalifikovanog elektronskog pečata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt",
+      "clanovi": [
+        "48",
+        "49"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4ef4fdc-7f40-4440-b280-0aea60dab2ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4ef4fdc-7f40-4440-b280-0aea60dab2ac?lawActId=428595",
+    "pis_guid": "f4ef4fdc-7f40-4440-b280-0aea60dab2ac",
+    "pis_id": 428595,
+    "verzija_guid": "9F5D7F87-AF4D-435F-A9A0-54733B819275",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/43/2",
+    "glasnici_u_pis": [
+      "43/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6eb64170da2581f10b7d844ce6305215a581c1234ae09553f45212badbf81d90",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

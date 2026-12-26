@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacionalnim-standardima-za-obavljanje-bibliotecko-informacione-delatnosti",
+  "naziv": "Pravilnik o nacionalnim standardima za obavljanje bibliotečko-informacione delatnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture i informisanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bibliotecko-informacionoj-delatnosti",
+      "clanovi": [
+        "36"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbe5436b-76f7-45b1-b6d2-4509406f1fe1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbe5436b-76f7-45b1-b6d2-4509406f1fe1?lawActId=424315",
+    "pis_guid": "cbe5436b-76f7-45b1-b6d2-4509406f1fe1",
+    "pis_id": 424315,
+    "verzija_guid": "F6F85EE1-BC98-4395-8847-BA580D979DCD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/39/1",
+    "glasnici_u_pis": [
+      "39/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1894861827f5e2fe0a5788cf5beffd8ae2d7f3208c170127ba13948c29ad3d13",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

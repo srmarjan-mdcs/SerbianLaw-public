@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-najmanjem-broju-clanova-posade-za-bezbednu-plovidbu-koji-moraju-da-imaju-pomor",
+  "naziv": "Pravilnik o najmanjem broju članova posade za bezbednu plovidbu koji moraju da imaju pomorski brodovi i druga pomorska plovila trgovačke mornarice",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar saobraćaja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pomorskoj-plovidbi",
+      "clanovi": [
+        "72"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-01-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/24e479f0-2227-4c16-8dc5-ad463045a202",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/24e479f0-2227-4c16-8dc5-ad463045a202?lawActId=416323",
+    "pis_guid": "24e479f0-2227-4c16-8dc5-ad463045a202",
+    "pis_id": 416323,
+    "verzija_guid": "0CC5EF1C-2522-4013-8E70-71063A0B8FB2",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/1/7",
+    "glasnici_u_pis": [
+      "1/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe454bcffda8bd98d7b01f4208a2f0ead21dfad4c80b7d8d1cf7a08b7ec60af5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

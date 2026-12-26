@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-sluzbenom-odelu-saveznog-vazduhoplovnog-inspektora",
+  "naziv": "Pravilnik o službenom odelu saveznog vazduhoplovnog inspektora",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 267. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 45/86), funkcioner koji rukovodi saveznim organom uprave nadležnim za poslove saobraćaja i veza propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/1986",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/1986",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e026193f-f47a-472f-9a43-2f4e7fa13a6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e026193f-f47a-472f-9a43-2f4e7fa13a6d?lawActId=413727",
+    "pis_guid": "e026193f-f47a-472f-9a43-2f4e7fa13a6d",
+    "pis_id": 413727,
+    "verzija_guid": "D74FC014-3F3E-4205-A4AB-2D3AA480A05A",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1986/70/6",
+    "glasnici_u_pis": [
+      "70/1986"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5106aed74a23b4a21b06fd69db9cc9701c99f7c33474dfb2a466fb5ed63976e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[70/1986].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

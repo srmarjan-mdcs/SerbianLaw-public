@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-naknadi-troskova-za-medicinska-sredstva-koja-se-koriste-za-pruzanje-zdravstven",
+  "naziv": "Pravilnik o naknadi troškova za medicinska sredstva koja se koriste za pružanje zdravstvenih usluga laparaskopskom metodom",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "55",
+        "221"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-01-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8186ef09-59d5-4153-9658-cc82ce41378e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8186ef09-59d5-4153-9658-cc82ce41378e?lawActId=407816",
+    "pis_guid": "8186ef09-59d5-4153-9658-cc82ce41378e",
+    "pis_id": 407816,
+    "verzija_guid": "7A4CF27E-164C-4F92-B54D-DCC5FE6645A9",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2015/3/1",
+    "glasnici_u_pis": [
+      "3/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39a52566b596ab5350403191c402722f112db46ae56223dc51a69b2264964030",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

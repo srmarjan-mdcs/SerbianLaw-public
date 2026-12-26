@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-metodologiji-za-odredjivanje-akustickih-zona",
+  "naziv": "Pravilnik o metodologiji za određivanje akustičkih zona",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-od-buke-u-zivotnoj-sredini",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1524721-fe12-477b-ad38-0ebe3668d791",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1524721-fe12-477b-ad38-0ebe3668d791?lawActId=306079",
+    "pis_guid": "e1524721-fe12-477b-ad38-0ebe3668d791",
+    "pis_id": 306079,
+    "verzija_guid": "742DA31C-6FA2-402B-8317-AD9A13167F65",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/72/8",
+    "glasnici_u_pis": [
+      "72/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "20fdea800a37bf312f893dce6f1a4764ab50ae9558ecb7cf5385f4155e64b4ff",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

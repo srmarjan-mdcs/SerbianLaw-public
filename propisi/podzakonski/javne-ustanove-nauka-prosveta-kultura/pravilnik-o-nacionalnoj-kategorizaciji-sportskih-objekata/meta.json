@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacionalnoj-kategorizaciji-sportskih-objekata",
+  "naziv": "Pravilnik o nacionalnoj kategorizaciji sportskih objekata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar omladine i sporta",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sportu",
+      "clanovi": [
+        "139"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1bc25b0f-2e36-4c59-918f-bb1e49d115cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1bc25b0f-2e36-4c59-918f-bb1e49d115cd?lawActId=418822",
+    "pis_guid": "1bc25b0f-2e36-4c59-918f-bb1e49d115cd",
+    "pis_id": 418822,
+    "verzija_guid": "B5F46A59-4D2E-4136-AE4A-D46E0D069C15",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/103/1",
+    "glasnici_u_pis": [
+      "103/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15da10ba3c5b210edadb7f6a549a518f2a19a0d0ffcf03e37af858b717f4c0ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[103/2013].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 25/2013; registar: 103/2013"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-kriterijumima-za-identifikaciju-kriticne-infrastrukture-i-nacinu-izvestavanja-o-k",
+  "naziv": "Uredba o kriterijumima za identifikaciju kritične infrastrukture i načinu izveštavanja o kritičnoj infrastrukturi Republike Srbije",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-kriticnoj-infrastrukturi",
+      "clanovi": [
+        "5"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/662962ab-ec76-4430-850a-4c33ed4dc055",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/662962ab-ec76-4430-850a-4c33ed4dc055?lawActId=434125",
+    "pis_guid": "662962ab-ec76-4430-850a-4c33ed4dc055",
+    "pis_id": 434125,
+    "verzija_guid": "B136C4EA-244B-468B-AA04-68A12144C92D",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2022/69/4",
+    "glasnici_u_pis": [
+      "69/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d4b0b052b3a8585185ab584e8391a6757abade64b2536228af3fc174f938e74c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

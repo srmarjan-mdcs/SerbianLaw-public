@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registra-izdatih-integrisanih-dozvola",
+  "naziv": "Pravilnik o sadržini i načinu vođenja registra izdatih integrisanih dozvola",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar nauke i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-integrisanom-sprecavanju-i-kontroli-zagadjivanja-zivotne-sredine",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8274d3d1-f24c-453b-a6dd-8858ad698d83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8274d3d1-f24c-453b-a6dd-8858ad698d83?lawActId=344823",
+    "pis_guid": "8274d3d1-f24c-453b-a6dd-8858ad698d83",
+    "pis_id": 344823,
+    "verzija_guid": "E6AE63A2-6B37-4A0B-BB59-2135FD51CD60",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/69/4",
+    "glasnici_u_pis": [
+      "69/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8b817f3322e649ff5dea21800bed800167ad7bc2de3692240cecd97effe47c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

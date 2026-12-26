@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-uslovima-osiguranja-od-profesionalne-odgovornosti",
+  "naziv": "Pravilnik o uslovima osiguranja od profesionalne odgovornosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "129a",
+        "201"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a38da735-5af2-4e16-9348-3eb344b74e87",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a38da735-5af2-4e16-9348-3eb344b74e87?lawActId=436059",
+    "pis_guid": "a38da735-5af2-4e16-9348-3eb344b74e87",
+    "pis_id": 436059,
+    "verzija_guid": "DAE0D72F-BFA9-4BA4-83CB-80D22E7A030D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/81/2",
+    "glasnici_u_pis": [
+      "81/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7e14068c6b47be5032f0db7fd18161efa221a37beab19cd694a1adf64c5dba1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

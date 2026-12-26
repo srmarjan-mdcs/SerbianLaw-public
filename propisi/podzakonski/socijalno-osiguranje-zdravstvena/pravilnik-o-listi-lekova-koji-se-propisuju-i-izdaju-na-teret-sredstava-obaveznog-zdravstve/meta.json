@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-listi-lekova-koji-se-propisuju-i-izdaju-na-teret-sredstava-obaveznog-zdravstve",
+  "naziv": "Pravilnik o Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "66",
+        "132",
+        "241"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Republičkog fonda za zdravstveno osiguranje",
+      "pis_id": 440120,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4199384c-854a-4669-bd85-0b8ee6f7355f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4199384c-854a-4669-bd85-0b8ee6f7355f?lawActId=440420",
+    "pis_guid": "4199384c-854a-4669-bd85-0b8ee6f7355f",
+    "pis_id": 440420,
+    "verzija_guid": "47172c08-097e-4b5e-b225-59aa27a542a5",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/70/1",
+    "glasnici_u_pis": [
+      "70/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f04a110f3e7ae3058dbd885f6464855df1c7af0c2021f0b88fcac7cf05c00d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

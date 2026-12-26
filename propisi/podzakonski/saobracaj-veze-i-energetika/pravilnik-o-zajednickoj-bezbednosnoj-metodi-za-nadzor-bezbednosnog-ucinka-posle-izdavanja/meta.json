@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zajednickoj-bezbednosnoj-metodi-za-nadzor-bezbednosnog-ucinka-posle-izdavanja",
+  "naziv": "Pravilnik o zajedničkoj bezbednosnoj metodi za nadzor bezbednosnog učinka posle izdavanja sertifikata o bezbednosti za prevoz ili sertifikata o bezbednosti za upravljanje železničkom infrastrukturom",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a11b7c4-f193-4dfb-a64a-5b8d4e80e263",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a11b7c4-f193-4dfb-a64a-5b8d4e80e263?lawActId=431045",
+    "pis_guid": "6a11b7c4-f193-4dfb-a64a-5b8d4e80e263",
+    "pis_id": 431045,
+    "verzija_guid": "C55BF3FC-2AFC-46C3-84D1-8DD5B7E3F9B6",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/124/2",
+    "glasnici_u_pis": [
+      "124/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b2d082876e7087f53e77651ef2d98a850a92269e39c2aed40544fe151db03a79",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

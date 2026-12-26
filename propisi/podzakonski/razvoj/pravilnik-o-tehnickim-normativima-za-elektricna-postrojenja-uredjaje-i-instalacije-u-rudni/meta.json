@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-elektricna-postrojenja-uredjaje-i-instalacije-u-rudni",
+  "naziv": "Pravilnik o tehničkim normativima za električna postrojenja, uređaje i instalacije u rudnicima sa podzemnom eksploatacijom",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-04-01"
+    },
+    {
+      "broj": "90/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/83445a5d-c868-4a84-91e5-1bb504c3b170",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/83445a5d-c868-4a84-91e5-1bb504c3b170?lawActId=421411",
+    "pis_guid": "83445a5d-c868-4a84-91e5-1bb504c3b170",
+    "pis_id": 421411,
+    "verzija_guid": "E0E78308-832D-4626-9E67-F43005630532",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/21/2",
+    "glasnici_u_pis": [
+      "21/1988",
+      "90/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c2f87355fbdcdbb14d75485d1fe8bffd7ff8c8d2e988db6c08bd0faa472310d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

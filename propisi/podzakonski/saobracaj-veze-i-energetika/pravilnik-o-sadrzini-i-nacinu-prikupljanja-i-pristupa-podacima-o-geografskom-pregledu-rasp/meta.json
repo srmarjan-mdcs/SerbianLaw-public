@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-prikupljanja-i-pristupa-podacima-o-geografskom-pregledu-rasp",
+  "naziv": "Pravilnik o sadržini i načinu prikupljanja i pristupa podacima o geografskom pregledu rasprostranjenosti širokopojasnih mreža i nameri izgradnje",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5776ff8-e707-47ef-8379-a52c30e7b515",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5776ff8-e707-47ef-8379-a52c30e7b515?lawActId=439930",
+    "pis_guid": "f5776ff8-e707-47ef-8379-a52c30e7b515",
+    "pis_id": 439930,
+    "verzija_guid": "61a1eb6e-ec84-4495-89bf-1d37fdc5934c",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/31/1",
+    "glasnici_u_pis": [
+      "31/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2766a3321cca52fc304b578c699659cb142b6ce78ce694bd921b7227c306d2a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

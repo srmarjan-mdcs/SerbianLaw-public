@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-izdavanje-dozvole-obrascu-dozvole-i-drugim-obras",
+  "naziv": "Pravilnik o obrascu i sadržini zahteva za izdavanje dozvole, obrascu dozvole i drugim obrascima koji prate izvoz i uvoz naoružanja i vojne opreme",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvozu-i-uvozu-naoruzanja-i-vojne-opreme",
+      "clanovi": [
+        "13",
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e10b337e-200d-4dd6-a73b-aa266ea3738e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e10b337e-200d-4dd6-a73b-aa266ea3738e?lawActId=427356",
+    "pis_guid": "e10b337e-200d-4dd6-a73b-aa266ea3738e",
+    "pis_id": 427356,
+    "verzija_guid": "F834ACA0-A867-4051-AD85-04B95D27AFF5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/96/6",
+    "glasnici_u_pis": [
+      "96/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e5cd3fbd2ecff4da780669aed6693bd0fb0405250f5add9fa85e0e9712f9c3fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

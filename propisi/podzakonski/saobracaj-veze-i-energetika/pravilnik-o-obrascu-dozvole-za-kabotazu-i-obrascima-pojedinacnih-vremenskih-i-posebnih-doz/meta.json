@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-obrascu-dozvole-za-kabotazu-i-obrascima-pojedinacnih-vremenskih-i-posebnih-doz",
+  "naziv": "Pravilnik o obrascu dozvole za kabotažu i obrascima pojedinačnih, vremenskih i posebnih dozvola",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-tereta-u-drumskom-saobracaju",
+      "clanovi": [
+        "4",
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99cda845-c81e-46c4-bb69-6b7d2bd562a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99cda845-c81e-46c4-bb69-6b7d2bd562a7?lawActId=422536",
+    "pis_guid": "99cda845-c81e-46c4-bb69-6b7d2bd562a7",
+    "pis_id": 422536,
+    "verzija_guid": "F232C156-E0EE-45D9-8EA8-243FEE5B7022",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/37/1",
+    "glasnici_u_pis": [
+      "37/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6222f3a4e23c90d6d218f86d3fafbb7982bc4a8da6cb7c6d7317b365bffa1c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

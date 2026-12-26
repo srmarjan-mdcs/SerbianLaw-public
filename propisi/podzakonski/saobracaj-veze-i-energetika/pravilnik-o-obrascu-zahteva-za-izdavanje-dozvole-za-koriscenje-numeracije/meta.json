@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-obrascu-zahteva-za-izdavanje-dozvole-za-koriscenje-numeracije",
+  "naziv": "Pravilnik o obrascu zahteva za izdavanje dozvole za korišćenje numeracije",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "9",
+        "26",
+        "86"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Regulatornog tela za elektronske komunikacije i poštanske usluge",
+      "pis_id": 435879,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb35ce6e-e644-4a30-a421-b81ee31c62ff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb35ce6e-e644-4a30-a421-b81ee31c62ff?lawActId=436132",
+    "pis_guid": "fb35ce6e-e644-4a30-a421-b81ee31c62ff",
+    "pis_id": 436132,
+    "verzija_guid": "B7975DDE-36D1-458F-A247-D0E4718C16A0",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/85/2",
+    "glasnici_u_pis": [
+      "85/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "36016e43d1cd4e55bb599d099b43d0977f6676ecaf795d450d70c4f55157086a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

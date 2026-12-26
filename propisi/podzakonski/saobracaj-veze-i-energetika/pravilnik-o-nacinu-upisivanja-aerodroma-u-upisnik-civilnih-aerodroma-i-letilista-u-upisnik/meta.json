@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-nacinu-upisivanja-aerodroma-u-upisnik-civilnih-aerodroma-i-letilista-u-upisnik",
+  "naziv": "Pravilnik o načinu upisivanja aerodroma u upisnik civilnih aerodroma i letilišta u upisnik letilišta",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 331. Zakona o vazdušnoj plovidbi (“Službeni list SFRJ”, br. 23/78), predsednik Saveznog komiteta za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/1979",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/1979",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8fe2dc75-386e-408c-9df4-04caa0e9f684",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8fe2dc75-386e-408c-9df4-04caa0e9f684?lawActId=413734",
+    "pis_guid": "8fe2dc75-386e-408c-9df4-04caa0e9f684",
+    "pis_id": 413734,
+    "verzija_guid": "DA5757B8-1F2F-454A-8658-F90945FA6DBF",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1979/11/2",
+    "glasnici_u_pis": [
+      "11/1979"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ab43af87704e9b6a773d5dcb7854f3186223f3c0f7235e6cfbc4d58a20ecd44a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[11/1979].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

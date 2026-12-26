@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-prestanka-svojstva-javnog-drustva-i-postupku-isplate-nesaglasnih-akcion",
+  "naziv": "Pravilnik o načinu prestanka svojstva javnog društva i postupku isplate nesaglasnih akcionara u slučaju isključenja akcija sa regulisanog tržišta, odnosno MTP",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "70",
+        "123"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-02-10"
+    },
+    {
+      "broj": "50/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-05-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aed7a864-bacc-4c70-80b3-8b7cb805a974",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aed7a864-bacc-4c70-80b3-8b7cb805a974?lawActId=421850",
+    "pis_guid": "aed7a864-bacc-4c70-80b3-8b7cb805a974",
+    "pis_id": 421850,
+    "verzija_guid": "CA84C6B0-E694-4E7C-8F3E-63CB10979627",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/10/4",
+    "glasnici_u_pis": [
+      "10/2012",
+      "50/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe2a53f67872d539d0e7b1bfb08d357ccd30c89c59106aa032ed1d7afe2df359",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

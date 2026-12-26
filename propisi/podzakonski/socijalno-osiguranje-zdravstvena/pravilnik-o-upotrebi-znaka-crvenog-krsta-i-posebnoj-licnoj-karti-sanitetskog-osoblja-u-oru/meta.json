@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-upotrebi-znaka-crvenog-krsta-i-posebnoj-licnoj-karti-sanitetskog-osoblja-u-oru",
+  "naziv": "Pravilnik o upotrebi znaka Crvenog krsta i posebnoj ličnoj karti sanitetskog osoblja u oružanim snagama Socijalističke Federativne Republike Jugoslavije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-upotrebi-i-zastiti-znaka-i-naziva-crvenog-krsta",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-06-08"
+    },
+    {
+      "broj": "31/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-06-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/108bd90f-b403-4101-9696-6863df548e69",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/108bd90f-b403-4101-9696-6863df548e69?lawActId=304267",
+    "pis_guid": "108bd90f-b403-4101-9696-6863df548e69",
+    "pis_id": 304267,
+    "verzija_guid": "8779EBBA-0F48-4797-9AD3-70791C7287BF",
+    "eli": null,
+    "glasnici_u_pis": [
+      "30/1984",
+      "31/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dab41b9d23f17329bffa1a8d20aa7b673db2f948560e6726f51a491c4c56d0b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-zahtevima-eko-dizajna-za-energetske-transformatore",
+  "naziv": "Pravilnik o zahtevima eko-dizajna za energetske transformatore",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-01-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b906fd55-f656-4461-b141-d03231bc1ee4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b906fd55-f656-4461-b141-d03231bc1ee4?lawActId=436819",
+    "pis_guid": "b906fd55-f656-4461-b141-d03231bc1ee4",
+    "pis_id": 436819,
+    "verzija_guid": "DB56C9AF-7765-43E0-A487-5E6E205167B9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/6/5",
+    "glasnici_u_pis": [
+      "6/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ca0c52f8d13030c0cede88985967fc7836818588d498ebe52ca34a0bcd35cf0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,381 @@
+{
+ "akt": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu",
+ "verzija": "52/2024",
+ "uvod": [
+  "Na osnovu člana 17. stav 4, člana 239. i člana 265. Zakona o vazdušnom saobraćaju („Službeni glasnik RS”, br. 73/10, 57/11, 93/12, 45/15, 66/15 – dr. zakon, 83/18 i 9/20),",
+  "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije donosi",
+  "PRAVILNIK",
+  "o prijavljivanju događaja u civilnom vazduhoplovstvu",
+  "\"Službeni glasnik RS\", br. 142 od 25. novembra 2020, 130 od 25. novembra 2022, 52 od 14. juna 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "142/2020",
+  "130/2022",
+  "52/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet Pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se uređuju događaji koji se prijavljuju, lica koja su obavezna da prijave događaj, način na koji se prijavljuju, obrađuju, štite, čuvaju, koriste i razmenjuju podaci o događajima i način na koji se obrazuje i vodi baza podataka o događajima.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-1/st-1"
+    },
+    {
+     "tekst": "Ovim pravilnikom određuju se i zahtevi koji se odnose na procenu i umanjenje rizika, klasifikacija ozbiljnosti opasnosti i klasifikacija rizika.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Preuzimanje propisa Evropske unije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom se u domaće zakonodavstvo preuzimaju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-2/st-1/t-1",
+       "tekst": "1) Uredba (EU) br. 376/2014 Evropskog parlamenta i Saveta od 3. aprila 2014. godine o prijavljivanju, analizi i praćenju događaja u civilnom vazduhoplovstvu, o izmeni Uredbe (EU) br. 996/2010 Evropskog parlamenta i Saveta i o stavljanju van snage Direktive 2003/42/EZ Evropskog parlamenta i Saveta i Uredbe Komisije (EZ) br. 1321/2007 i (EZ) br. 1330/2007, izmenjena Uredbom (EU) 2018/1139 Evropskog parlamenta i Saveta od 4. jula 2018. godine o zajedničkim pravilima u oblasti civilnog vazduhoplovstva i osnivanju Agencije Evropske unije za bezbednost vazdušnog saobraćaja. Ova uredba data je u Prilogu 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-2/st-1/t-2",
+       "tekst": "2) Sprovedbena uredba Komisije (EU) 2015/1018 od 29. juna 2015. godine o utvrđivanju liste kojom se klasifikuju događaji u civilnom vazduhoplovstvu koji se obavezno prijavljuju u skladu sa Uredbom 376/2014 Evropskog parlamenta i Saveta. Ova uredba data je u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-2/st-1/t-3",
+       "tekst": "3) Delegirana uredba Komisije (EU) 2020/2034 od 6. oktobra 2020. godine o dopuni Uredbe (EU) broj 376/2014 Evropskog parlamenta i Saveta u pogledu zajedničke Evropske šeme klasifikacije rizika. Ova uredba data je u Prilogu 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-2/st-1/t-4",
+       "tekst": "4) Sprovedbena uredba Komisije (EU) 2021/2082 od 26. novembra 2021. godine o utvrđivanju mera i uslova za sprovođenje Uredbe (EU) broj 376/2014 Evropskog parlamenta i Saveta u pogledu zajedničke Evropske šeme klasifikacije rizika. Ova uredba data je u Prilogu 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se koriste u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-1",
+       "tekst": "1) Agencija je Agencija Evropske unije za bezbednost vazdušnog saobraćaja (EASA);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-2",
+       "tekst": "2) organ nadležan za bezbednosne istrage u Republici Srbiji je Centar za istraživanje nesreća u saobraćaju, u skladu sa zakonom kojim se reguliše istraživanje nesreća u vazdušnom, železničkom i vodnom saobraćaju;"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-3",
+       "tekst": "3) Uredba (EZ) broj 216/2008 je Uredba Evropskog parlamenta i Saveta (EZ) br. 216/2008 od 20. februara 2008. godine o osnovnim pravilima u oblasti civilnog vazduhoplovstva i osnivanju Evropske agencije za bezbednost vazdušnog saobraćaja, koja je stavljena van snage donošenjem Uredbe (EU) broj 2018/1139 Evropskog parlamenta i Saveta od 4. jula 2018. godine o zajedničkim pravilima u oblasti civilnog vazduhoplovstva i osnivanju Agencije Evropske unije za bezbednost vazdušnog saobraćaja. Upućivanje na Uredbu (EZ) broj 216/2008 u prilozima ovog pravilnika smatra se upućivanjem na Uredbu (EU) broj 2018/1139, koja je u Republici Srbiji primenjena Pravilnikom o zajedničkim pravilima Evropske unije u oblasti civilnog vazduhoplovstva i nadležnostima Agencije Evropske unije za bezbednost vazdušnog saobraćaja („Službeni glasnik RSˮ, broj 154/20);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-4",
+       "tekst": "4) Uredba (EZ) br. 1008/2008 je Uredba (EZ) br. 1008/2008 Evropskog parlamenta i Saveta od 24. septembra 2008. godine o zajedničkim pravilima za obavljanje avio-prevoza u Zajednici. Ova uredba je u Republici Srbiji primenjena Pravilnikom o operativnoj dozvoli i zajedničkim pravilima za obavljanje javnog avio-prevoza („Službeni glasnik RS”, br. 54/12 i 76/13);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-5",
+       "tekst": "5) Uredba (EU) br. 996/2010 je Uredba (EU) br. 996/2010 Evropskog parlamenta i Saveta od 20. oktobra 2010. godine o istraživanju i sprečavanju udesa i nezgoda u civilnom vazduhoplovstvu kojom se ukida Direktiva 94/56/EC. Ova uredba je u Republici Srbiji primenjena Zakonom o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju („Službeni glasnik RS”, br. 66/15 i 83/18);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-6",
+       "tekst": "6) Uredba (EU) br. 2018/1139 je Uredba Evropskog parlamenta i Saveta (EU) br. 2018/1139 od 4. jula 2018. godine o osnovnim pravilima u oblasti civilnog vazduhoplovstva i osnivanju Evropske agencije za bezbednost vazdušnog saobraćaja, o izmeni Uredbe (EZ) br. 2011/2005, Uredbe (EZ) br. 1008/2008, Uredbe (EU) br. 996/2010, Uredbe (EU) br. 376/2014 i Direktive 2014/30/EU i 2014/53/EU Evropskog parlamenta i Saveta i o stavljanju van snage Uredbe (EZ) br. 552/2004 i Uredbe (EZ) br. 216/2008 Evropskog parlamenta i Saveta i Uredba Saveta (EEZ) br. 3922/91. Ova uredba je u Republici Srbiji primenjena Pravilnikom o zajedničkim pravilima Evropske unije u oblasti civilnog vazduhoplovstva i nadležnostima Agencije Evropske unije za bezbednost vazdušnog saobraćaja („Službeni glasnik RSˮ, broj 154/20);"
+      },
+      {
+       "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1/t-7",
+       "tekst": "7) Uredba (EZ) br. 549/2004 je Uredba Evropskog parlamenta i Saveta (EZ) br. 549/2004 od 10. marta 2004. godine kojom se predviđa okvir za formiranje Jedinstvenog evropskog neba (Okvirna uredba), izmenjena i dopunjena Uredbom Evropskog parlamenta i Saveta (EZ) br. 1070/2009 od 21. oktobra 2009. godine kako bi se poboljšao učinak i održivost evropskog vazduhoplovnog sistema. Ova uredba je u Republici Srbiji primenjena Pravilnikom o uslovima koje moraju da ispunjavaju pružaoci usluga u vazdušnoj plovidbi („Službeni glasnik RSˮ, br. 26/20, 154/20, 24/21 i 105/23)."
+      }
+     ],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-1"
+    },
+    {
+     "tekst": "Ostali izrazi koji se koriste u ovom pravilniku imaju značenja koja su navedena u Prilogu 1, Prilogu 3. i Prilogu 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-2"
+    },
+    {
+     "tekst": "Pojam „država članica” koji se koristi u prilogu ovog pravilnika tumači se saglasno tačkama 2. i 3. Aneksa II ECAA sporazuma.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-3"
+    },
+    {
+     "tekst": "Pojmovi „nadležni organ”, „nadležni organ države članice”, „kontaktna tačka” i „nacionalna civilna vazduhoplovna vlast” koji se koriste u prilogu ovog pravilnika tumače se kao Direktorat civilnog vazduhoplovstva Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3/st-4"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Svrha prijavljivanja događaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prijavljivanje događaja ima za svrhu unapređenje bezbednosti i obezbeđivanja u vazduhoplovstvu posredstvom dostavljanja, prikupljanja, pohranjivanja, zaštite, razmene, širenja i analize odgovarajućih informacija u vezi sa bezbednošću civilnog vazduhoplovstva.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-4/st-1"
+    },
+    {
+     "tekst": "Cilj prijavljivanja događaja je sprečavanje udesa i ozbiljnih nezgoda, a ne pripisivanje krivice ili odgovornosti.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Obavezno prijavljivanje događaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Događaji koji se obavezno prijavljuju navedeni su u članu 4. stav 1. Uredbe (EU) br. 376/2014 iz Priloga 1. ovog pravilnika, dok je njihova detaljna klasifikacija sadržana u aneksima I-V Sprovedbene uredbe Komisije (EU) 2015/1018 iz Priloga 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-1"
+    },
+    {
+     "tekst": "Lica koja su obavezna da prijave događaj navedena su u članu 4. stav 6. Uredbe (EU) br. 376/2014.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-2"
+    },
+    {
+     "tekst": "Lica iz stava 2. ovog člana prijavljuju događaj vazduhoplovnom subjektu – organizaciji sa sedištem u Republici Srbiji koja ih zapošljava, ugovara ili koristi njihove usluge, posredstvom sistema koji je taj vazduhoplovni subjekt uspostavio ili, ako taj sistem nije uspostavljen, Direktoratu.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-3"
+    },
+    {
+     "tekst": "Vazduhoplovni subjekt iz stava 3. ovog člana kome je prijavljen događaj dužan je da događaj prijavi Direktoratu, kao i da postupi u skladu sa članom 13. Uredbe (EU) br. 376/2014.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-4"
+    },
+    {
+     "tekst": "U slučaju da vazduhoplovni subjekt iz stava 3. ovog člana poseduje sertifikat koji je izdala EASA, događaj se prijavljuje i EASA.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-5"
+    },
+    {
+     "tekst": "U slučaju iz stava 3. ovog člana prijavljivanje događaja se vrši u što kraćem roku, a najkasnije 72 sata od saznanja lica za događaj, osim ako to nije moguće usled postojanja izuzetnih okolnosti, u kom slučaju se prijavljivanje vrši čim to bude moguće.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-6"
+    },
+    {
+     "tekst": "U slučaju iz st. 4. i 5. ovog člana prijavljivanje događaja se vrši u što kraćem roku, a najkasnije 72 sata od saznanja vazduhoplovnog subjekta za događaj.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5/st-7"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Dobrovoljno prijavljivanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pored obaveznog prijavljivanja događaja iz člana 5. ovog pravilnika, svako lice može dobrovoljno da prijavi vazduhoplovnom subjektu ili Direktoratu i bilo koji drugi događaj i informaciju u vezi sa bezbednošću, ako smatra da takav događaj, odnosno informacija, može da predstavlja stvarni ili potencijalni rizik po bezbednost u vazduhoplovstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-6/st-1"
+    },
+    {
+     "tekst": "Vazduhoplovni subjekt obaveštava Direktorat o događajima i informacijama iz stava 1. ovog člana koje je prikupio posredstvom dobrovoljnog prijavljivanja događaja, a u pogledu kojih je zaključio da mogu da predstavljaju stvarni ili potencijalni rizik po bezbednost u vazduhoplovstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Način prijavljivanja događaja Direktoratu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Događaje čije je prijavljivanje obavezno vazduhoplovni subjekti prijavljuju Direktoratu korišćenjem internet aplikacije Direktorata za prijavu i obradu događaja.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-7/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, ako vazduhoplovni subjekt nema tehničke mogućnosti da prijavi događaj na način propisan u stavu 1. ovog člana, prijavljivanje događaja se vrši na obrascu za prijavu događaja koji je dostupan na internet stranici Direktorata.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Čuvanje podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vazduhoplovni subjekt koji je bio učesnik u određenom događaju iz člana 5. ovog pravilnika dužan je da podatke koji mogu da ukažu na uzroke tog događaja čuva u skladu sa propisima koji regulišu oblast u kojoj vazduhoplovni subjekt obavlja svoju delatnost.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Prelazna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog pravilnika koje se odnose na pristup podacima sadržanim u Evropskoj centralnoj bazi podataka, kao i odredbe koje se odnose na programski paket (software) baze podataka o događajima, primenjivaće se od dana kada Republici Srbiji bude omogućen potpuni pristup centralnoj bazi podataka u cilju unošenja i preuzimanja podataka i informacija, odnosno pristup programskoj opremi koju razvija Evropska komisija.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Prestanak važenja drugih propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stupanjem na snagu ovog pravilnika prestaje da važi Pravilnik o prijavljivanju događaja u civilnom vazduhoplovstvu („Službeni glasnik RSˮ, br. 54/12 i 86/16).",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Stupanje na snagu pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/cl-11"
+  },
+  {
+   "broj": "4",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o prijavljivanju događaja u civilnom vazduhoplovstvu",
+    "sluzbeni_glasnik": [
+     "52/2024"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Posle Aneksa V Priloga 2. dodaju se Prilog 3. i Prilog 4, koji su odštampani uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-4"
+  },
+  {
+   "broj": "5",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o prijavljivanju događaja u civilnom vazduhoplovstvu",
+    "sluzbeni_glasnik": [
+     "52/2024"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2025. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5/st-1"
+    },
+    {
+     "tekst": "Prilozi",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5/st-2"
+    },
+    {
+     "tekst": "Prilog 1 – Uredba (EU) br. 376/2014 Evropskog parlamenta i Saveta od 3. aprila 2014. godine o prijavljivanju, analizi i praćenju događaja u civilnom vazduhoplovstvu, o izmeni Uredbe (EU) br. 996/2010 Evropskog parlamenta i Saveta i o stavljanju van snage Direktive 2003/42/EZ Evropskog parlamenta i Saveta i Uredbe Komisije (EZ) br. 1321/2007 i (EZ) br. 1330/2007",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5/st-3"
+    },
+    {
+     "tekst": "Prilog 2 – Sprovedbena uredba Komisije (EU) br. 2015/1018 od 29. juna 2015. godine o utvrđivanju liste kojom se klasifikuju događaji u civilnom vazduhoplovstvu koji se obavezno prijavljuju u skladu sa Uredbom 376/2014 Evropskog parlamenta i Saveta",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5/st-4"
+    },
+    {
+     "tekst": "Prilog 3 – Delegirana uredba Komisije (EU) 2020/2034 od 6. oktobra 2020. godine o dopuni Uredbe (EU) broj 376/2014 Evropskog parlamenta i Saveta u pogledu zajedničke Evropske šeme klasifikacije rizika",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5/st-5"
+    },
+    {
+     "tekst": "Prilog 4 – Sprovedbena uredba komisije (EU) 2021/2082 od 26. novembra 2021. godine o utvrđivanju mera i uslova za sprovođenje Uredbe (EU) broj 376/2014 Evropskog parlamenta i Saveta u pogledu zajedničke Evropske šeme klasifikacije rizika",
+     "tacke": [],
+     "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5/st-6"
+    }
+   ],
+   "id": "pravilnik-o-prijavljivanju-dogadjaja-u-civilnom-vazduhoplovstvu/izm-52-2024/cl-5"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "5",
+   "tekst": "NAPOMENA IZDAVAČA: Pravilnikom o izmenama i dopunama Pravilnika o prijavljivanju događaja u civilnom vazduhoplovstvu („Službeni glasnik RS”, broj 52/2024) dodaju se Prilog 3. i Prilog 4. (vidi član 4. Pravilnika – 52/2024-23)."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "11",
+   "tekst": [
+    "Broj 5/1-01-0011/2020-0001",
+    "U Beogradu, 30. oktobra 2020. godine",
+    "Direktor,",
+    "Mirjana Čizmarov, s.r."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "pravilnik-o-drzavnom-registru-postupaka-biomedicinski-potpomognute-oplodnje",
+  "naziv": "Pravilnik o Državnom registru postupaka biomedicinski potpomognute oplodnje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-biomedicinski-potpomognutoj-oplodnji",
+      "clanovi": [
+        "42",
+        "44",
+        "55",
+        "56"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "7. Zaštita genetičkog i reproduktivnog zdravlja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/43a11702-d8dc-4c12-b0a1-811123e5ad36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/43a11702-d8dc-4c12-b0a1-811123e5ad36?lawActId=428223",
+    "pis_guid": "43a11702-d8dc-4c12-b0a1-811123e5ad36",
+    "pis_id": 428223,
+    "verzija_guid": "458A0B68-6C89-49DA-8057-E50BBD6386CF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/27/13",
+    "glasnici_u_pis": [
+      "27/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "003453e9c642906ce49b9efdc7e1b1fe772eecd2db6dbbfe65d2141387c9bc01",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

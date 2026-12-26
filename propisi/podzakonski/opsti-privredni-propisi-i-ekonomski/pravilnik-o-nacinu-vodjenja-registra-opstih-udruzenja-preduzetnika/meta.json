@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-registra-opstih-udruzenja-preduzetnika",
+  "naziv": "Pravilnik o načinu vođenja Registra opštih udruženja preduzetnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Skupština Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-privrednim-komorama",
+      "clanovi": [
+        "39"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21cd8feb-ac4b-4790-ac0d-22970b06929d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21cd8feb-ac4b-4790-ac0d-22970b06929d?lawActId=419413",
+    "pis_guid": "21cd8feb-ac4b-4790-ac0d-22970b06929d",
+    "pis_id": 419413,
+    "verzija_guid": "C189CDD4-F59F-4795-A262-6C8365D0CC70",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2016/39/1",
+    "glasnici_u_pis": [
+      "39/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9687e3681065265b04482d056a52cf7618466c73497fc00856774d4cd73013f8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

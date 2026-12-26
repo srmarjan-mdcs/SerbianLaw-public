@@ -1,0 +1,84 @@
+{
+  "id": "pravilnik-o-naplati-potrazivanja-i-upravljanju-imovinom-u-ime-i-za-racun-republike-srbije",
+  "naziv": "Pravilnik o naplati potraživanja i upravljanju imovinom u ime i za račun Republike Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za osiguranje depozita",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-agenciji-za-osiguranje-depozita",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o postupku i rokovima unovčenja imovine i namirenja poverilaca u postupcima stečaja i likvidacije finansijskih institucija, kao i postupanju Agencije za osiguranje depozita u vezi sa obavljanjem poslova u ime i za račun Republike Srbije",
+      "pis_id": 438350,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Agencije za osiguranje depozita",
+      "pis_id": 440785,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-07-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/05f665d6-50e3-4d4a-870d-5b7382614372",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/05f665d6-50e3-4d4a-870d-5b7382614372?lawActId=438845",
+    "pis_guid": "05f665d6-50e3-4d4a-870d-5b7382614372",
+    "pis_id": 438845,
+    "verzija_guid": "e66d4595-03d1-47b3-9d73-c6e18879f82a",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/62/3",
+    "glasnici_u_pis": [
+      "62/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d06a0fd97f783838d53652e35f0a2e509e3e95448f5eda2ca9a2cb4648c30c83",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

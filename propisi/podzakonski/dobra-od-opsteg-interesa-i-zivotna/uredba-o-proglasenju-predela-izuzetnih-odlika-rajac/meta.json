@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-proglasenju-predela-izuzetnih-odlika-rajac",
+  "naziv": "Uredba o proglašenju Predela izuzetnih odlika „Rajacˮ",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "41a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/361a49a8-30a4-4586-89f1-e564de415009",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/361a49a8-30a4-4586-89f1-e564de415009?lawActId=437473",
+    "pis_guid": "361a49a8-30a4-4586-89f1-e564de415009",
+    "pis_id": 437473,
+    "verzija_guid": "9b686fdd-0923-42d8-b489-13598560e2d9",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2024/68/2",
+    "glasnici_u_pis": [
+      "68/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f388a90e61c0bfd86b7f61588486568f36232b885ca28561fd6b1adecddf4b56",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-odredjivanju-granicnih-prelaza-i-kontroli-prelazenja-drzavne-granice",
+  "naziv": "Uredba o određivanju graničnih prelaza i kontroli prelaženja državne granice",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije, a u vezi sa Zakonom o prelaženju državne granice i kretanju u graničnom pojasu („Službeni list SFRJ“, br. 34/79, 56/80 i 53/85), Savezno izvršno veće donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-05-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a8ca6fa-8d51-4c58-b5b9-cb01b56e3691",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a8ca6fa-8d51-4c58-b5b9-cb01b56e3691?lawActId=425095",
+    "pis_guid": "4a8ca6fa-8d51-4c58-b5b9-cb01b56e3691",
+    "pis_id": 425095,
+    "verzija_guid": "0088D1EC-6116-4AD8-9C52-95AFD5D3F7EA",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1992/2/1",
+    "glasnici_u_pis": [
+      "2/1992"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73412203415e4b68a3e0b19fa1f574055c034586d35aa2b1808094c3c61e4dbe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

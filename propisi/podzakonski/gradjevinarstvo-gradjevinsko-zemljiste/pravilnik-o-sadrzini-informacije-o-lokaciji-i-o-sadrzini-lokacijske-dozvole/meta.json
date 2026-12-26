@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-informacije-o-lokaciji-i-o-sadrzini-lokacijske-dozvole",
+  "naziv": "Pravilnik o sadržini informacije o lokaciji i o sadržini lokacijske dozvole",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "201"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4c9ca4be-462e-4b4d-b951-eda5efcce392",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4c9ca4be-462e-4b4d-b951-eda5efcce392?lawActId=418653",
+    "pis_guid": "4c9ca4be-462e-4b4d-b951-eda5efcce392",
+    "pis_id": 418653,
+    "verzija_guid": "73D9B319-222C-48F6-9AC4-340A84681478",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/3/4",
+    "glasnici_u_pis": [
+      "3/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d351708fc7279f5ea4d9cdfab6990523f845bc5cd1dcda955a2a69ac594aaa19",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

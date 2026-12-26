@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-dozvolama-kontrolora-letenja-centrima-za-obuku-i-vazduhoplovno-medicinskim-cen",
+  "naziv": "Pravilnik o dozvolama kontrolora letenja, centrima za obuku i vazduhoplovno-medicinskim centrima",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "172",
+        "173",
+        "176",
+        "177",
+        "179",
+        "180",
+        "182",
+        "188",
+        "189",
+        "191",
+        "239",
+        "249",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b173ada-e0f0-4932-889d-1b2a88204a63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b173ada-e0f0-4932-889d-1b2a88204a63?lawActId=438240",
+    "pis_guid": "6b173ada-e0f0-4932-889d-1b2a88204a63",
+    "pis_id": 438240,
+    "verzija_guid": "42d70b7c-d26f-4008-9f70-f1b2032b1305",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2025/15/1",
+    "glasnici_u_pis": [
+      "15/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81e29d3c2c6c87601137bb05845821c6ccc9013c095cc9407376977e1027059e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

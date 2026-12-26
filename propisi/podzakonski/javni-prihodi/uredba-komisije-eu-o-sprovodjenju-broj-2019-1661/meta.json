@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-2019-1661",
+  "naziv": "Uredba Komisije (EU) o sprovođenju broj 2019/1661",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.7 Propisi objavljeni u 2020. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/65f91dc5-8d93-4830-95a9-21b2f3f5f681",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/65f91dc5-8d93-4830-95a9-21b2f3f5f681?lawActId=430809",
+    "pis_guid": "65f91dc5-8d93-4830-95a9-21b2f3f5f681",
+    "pis_id": 430809,
+    "verzija_guid": "58A3B07F-0778-41FD-A924-86BAD7DE3751",
+    "eli": "/eli/rep/sgrs/ministarstva/eu_sco/2020/104/12",
+    "glasnici_u_pis": [
+      "104/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0a94d7d7db10baae302b95515a6c9ea6478f5a0d1fceadfebcf5d198645d7c7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

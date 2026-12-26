@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-registraciju-sredstva-za-zastitu-bilja",
+  "naziv": "Pravilnik o obrascu i sadržini zahteva za registraciju sredstva za zaštitu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sredstvima-za-zastitu-bilja",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ae0c9c4-cf33-4b43-be5a-b58c64f6d5db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ae0c9c4-cf33-4b43-be5a-b58c64f6d5db?lawActId=429406",
+    "pis_guid": "9ae0c9c4-cf33-4b43-be5a-b58c64f6d5db",
+    "pis_id": 429406,
+    "verzija_guid": "8CBEB111-BBCF-45C7-8E12-2EAF8D40C75D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/86/7",
+    "glasnici_u_pis": [
+      "86/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fccbf5cbd71144c116e56edff71319bc7dbb2922cec62b795653da6a441b13b0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

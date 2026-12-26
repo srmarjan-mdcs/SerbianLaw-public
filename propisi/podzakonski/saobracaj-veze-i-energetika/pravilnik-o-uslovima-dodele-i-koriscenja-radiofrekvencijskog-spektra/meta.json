@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-uslovima-dodele-i-koriscenja-radiofrekvencijskog-spektra",
+  "naziv": "Pravilnik o uslovima dodele i korišćenja radiofrekvencijskog spektra",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "102"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-21"
+    },
+    {
+      "broj": "80/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-09-16"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    },
+    {
+      "broj": "47/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49b61444-5647-40ec-b091-fa63f2e15d31",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49b61444-5647-40ec-b091-fa63f2e15d31?lawActId=440131",
+    "pis_guid": "49b61444-5647-40ec-b091-fa63f2e15d31",
+    "pis_id": 440131,
+    "verzija_guid": "d3c71cdf-826e-4a55-88ab-6ad3eacdc22a",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2024/91/1",
+    "glasnici_u_pis": [
+      "91/2024",
+      "80/2025",
+      "118/2025",
+      "47/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b76d3496e3f2fa30eb6cf0b06c2bad6487bb588afc18bcb4f97f5de7d5dd69f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

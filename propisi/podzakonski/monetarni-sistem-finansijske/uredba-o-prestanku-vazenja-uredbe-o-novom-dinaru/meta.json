@@ -1,0 +1,67 @@
+{
+  "id": "uredba-o-prestanku-vazenja-uredbe-o-novom-dinaru",
+  "naziv": "Uredba o prestanku važenja Uredbe o novom dinaru",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 99. tačka 4. Ustava Savezne Republike Jugoslavije, Savezna vlada donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "70/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a409df1-0251-49c9-8ded-add9e7dc5440",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a409df1-0251-49c9-8ded-add9e7dc5440?lawActId=420274",
+    "pis_guid": "2a409df1-0251-49c9-8ded-add9e7dc5440",
+    "pis_id": 420274,
+    "verzija_guid": "8C13E404-B538-4CCF-BFBD-C3C6F5D94CE7",
+    "eli": "/eli/rep/slsrj/vlada/uredba/2000/70/1",
+    "glasnici_u_pis": [
+      "70/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "82afc37ea4c996a12f1ba1b105b629e17839865aa8bccaadc655982d28f0c1da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 997 znakova"
+    }
+  ]
+}

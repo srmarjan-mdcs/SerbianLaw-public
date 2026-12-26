@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-sadrzaju-i-obrascu-evidencije-o-prekursorima-i-drugim-supstanc",
+  "naziv": "Pravilnik o načinu vođenja, sadržaju i obrascu evidencije o prekursorima i drugim supstancama koje mogu biti upotrebljene za nedozvoljenu proizvodnju opojnih droga i psihotropnih supstanci",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-supstancama-koje-se-koriste-u-nedozvoljenoj-proizvodnji-opojnih-droga-i-psihotropn",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/97876eed-89ac-43af-8433-4e7977df0d66",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/97876eed-89ac-43af-8433-4e7977df0d66?lawActId=422025",
+    "pis_guid": "97876eed-89ac-43af-8433-4e7977df0d66",
+    "pis_id": 422025,
+    "verzija_guid": "E856B255-1842-4136-9663-4632A3EE06D8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/21/10",
+    "glasnici_u_pis": [
+      "21/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b740949e58195d833964782b39bb025e5e5fcc02f34ef7557b524c6a42154c08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[21/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

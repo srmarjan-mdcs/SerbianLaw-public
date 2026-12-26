@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-bitnim-osobinama-i-ispitivanju-novostvorene-domace-sorte-jagode-kao-i-o-obradi",
+  "naziv": "Pravilnik o bitnim osobinama i ispitivanju novostvorene domaće sorte jagode, kao i o obradi podataka godišnjih i završnih rezultata dobijenih na oglednom polju, odnosno u laboratoriji",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 25. stav 2, člana 30. stav 2. i člana 35. stav 2. Zakona o sadnom materijalu voćaka, vinove loze i hmelja („Službeni glasnik RS”, broj 18/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c964e7b7-a0b6-46e9-8308-071a5120765a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c964e7b7-a0b6-46e9-8308-071a5120765a?lawActId=229415",
+    "pis_guid": "c964e7b7-a0b6-46e9-8308-071a5120765a",
+    "pis_id": 229415,
+    "verzija_guid": "14A9B8B7-C39B-48EB-9B09-16DC77A3EDA1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/111/3",
+    "glasnici_u_pis": [
+      "111/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2bd7abed84ce8a1aec32be8cae5d6fef3e96c25a72a2a1fea01a872b007ece8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[111/2006].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 111/2006"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "uredba-o-planiranju-i-vrsti-roba-i-usluga-za-koje-se-sprovode-centralizovane-javne-nabavke",
+  "naziv": "Uredba o planiranju i vrsti roba i usluga za koje se sprovode centralizovane javne nabavke",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "233"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-17"
+    },
+    {
+      "broj": "64/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-06"
+    },
+    {
+      "broj": "17/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-28"
+    },
+    {
+      "broj": "21/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-06"
+    },
+    {
+      "broj": "51/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-29"
+    },
+    {
+      "broj": "65/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "66/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-07"
+    },
+    {
+      "broj": "55/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-06-21"
+    },
+    {
+      "broj": "66/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e254f46-184e-4f34-b7be-2df17cde3254",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e254f46-184e-4f34-b7be-2df17cde3254?lawActId=438874",
+    "pis_guid": "7e254f46-184e-4f34-b7be-2df17cde3254",
+    "pis_id": 438874,
+    "verzija_guid": "dd4a7513-3d6c-4aa6-a724-bda263f479e3",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2019/34/3",
+    "glasnici_u_pis": [
+      "34/2019",
+      "64/2019",
+      "17/2020",
+      "21/2020",
+      "51/2022",
+      "65/2023",
+      "66/2023",
+      "55/2024",
+      "66/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59d0df78ab6fb654be1b5a217b49326ad8d555a89cc45004213f75a9f397a983",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[65/2023].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 34/2019, 64/2019, 17/2020, 21/2020, 51/2022, 66/2023, 55/2024, 66/2025; registar: 34/2019, 64/2019, 17/2020, 21/2020, 51/2022, 65/2023, 66/2023, 55/2024, 66/2025"
+    }
+  ]
+}

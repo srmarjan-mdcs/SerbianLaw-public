@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-koje-treba-da-ispuni-kontrolna-organizacija-kao-i-nacinu-i-postupku-r",
+  "naziv": "Pravilnik o uslovima koje treba da ispuni kontrolna organizacija, kao i načinu i postupku rada kontrolne organizacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vinu",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6209076c-853c-431d-ac7a-455c257b5707",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6209076c-853c-431d-ac7a-455c257b5707?lawActId=422236",
+    "pis_guid": "6209076c-853c-431d-ac7a-455c257b5707",
+    "pis_id": 422236,
+    "verzija_guid": "980550E3-2045-4190-9755-EB4EBD408716",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/30/2",
+    "glasnici_u_pis": [
+      "30/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29b7c61ce0a23279b3d2ac41f36e560c1fd54f974feab185fdaf9cc2b51b670a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

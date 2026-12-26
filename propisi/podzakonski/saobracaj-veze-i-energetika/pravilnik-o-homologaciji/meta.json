@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-homologaciji",
+  "naziv": "Pravilnik o homologaciji",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima-1982",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "249",
+        "250"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "110/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-30"
+    },
+    {
+      "broj": "23/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-03-24"
+    },
+    {
+      "broj": "59/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bda08163-612b-4794-beb3-927fc16cbe04",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bda08163-612b-4794-beb3-927fc16cbe04?lawActId=437356",
+    "pis_guid": "bda08163-612b-4794-beb3-927fc16cbe04",
+    "pis_id": 437356,
+    "verzija_guid": "5f5b7ce8-9cd7-4c4d-91d0-ec1f9926697e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/129/2",
+    "glasnici_u_pis": [
+      "129/2021",
+      "110/2022",
+      "23/2023",
+      "59/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "996b739d8d1f7b3bcac325ac0b5f993dc21b3ff5b5fe74aae590bde6ad2c3dd8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

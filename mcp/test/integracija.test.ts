@@ -248,12 +248,17 @@ d("MCP", () => {
 d("semantička pretraga iz D1 (test vektori)", () => {
   // test vektori: upit identičan tekstu stava daje isti vektor, pa mora biti prvi
   // čita se tek u testu: describe.skip i dalje izvršava telo pri prikupljanju
-  // stavovi.jsonl celog korpusa ima ~390 MB: čita se jednom, a JSON se parsira samo za red sa traženim ID-jem
-  let linije: string[] | undefined;
+  // stavovi.jsonl celog korpusa je veći od najdužeg stringa u Node-u (~512 MB): čita se jednom kao
+  // Buffer, a u tekst i JSON se pretvara samo red sa traženim ID-jem
+  let fajl: Buffer | undefined;
   const stav = (id: string) => {
-    linije ??= readFileSync(new URL("../build/stavovi.jsonl", import.meta.url), "utf8").trim().split("\n");
+    fajl ??= readFileSync(new URL("../build/stavovi.jsonl", import.meta.url));
     const kljuc = JSON.stringify(id);
-    return linije.filter((l) => l.includes(kljuc)).map((l) => JSON.parse(l)).find((x: any) => x.odredba_id === id);
+    for (let m = fajl.indexOf(kljuc); m >= 0; m = fajl.indexOf(kljuc, m + 1)) {
+      const kraj = fajl.indexOf("\n", m);
+      const red = JSON.parse(fajl.toString("utf8", fajl.lastIndexOf("\n", m) + 1, kraj < 0 ? fajl.length : kraj));
+      if (red.odredba_id === id) return red;
+    }
   };
   // prvi semantički upit u izolatu učitava ceo indeks (660 hiljada vektora iz R2 ili D1); to se ne
   // meri u 5 s pojedinačnog testa, nego jednom ovde, sa dužim rokom

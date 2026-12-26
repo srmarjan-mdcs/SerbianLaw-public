@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zahtevima-eko-dizajna-za-masine-za-pranje-vesa-u-domacinstvu-i-masine-za-pranj",
+  "naziv": "Pravilnik o zahtevima eko-dizajna za mašine za pranje veša u domaćinstvu i mašine za pranje i sušenje veša u domaćinstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb468130-2c26-4e3f-a348-a012372c9b2c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb468130-2c26-4e3f-a348-a012372c9b2c?lawActId=435592",
+    "pis_guid": "fb468130-2c26-4e3f-a348-a012372c9b2c",
+    "pis_id": 435592,
+    "verzija_guid": "36D9B1F1-99C4-469D-811D-ACC8990BB32D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/45/4",
+    "glasnici_u_pis": [
+      "45/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff7bf86625dfc55ff51eff1e90193ee2bc6363d8791881dba5965cebf409175a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 10"
+    }
+  ]
+}

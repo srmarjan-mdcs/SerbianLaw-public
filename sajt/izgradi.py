@@ -39,6 +39,7 @@ ROOT = SAJT.parent
 MCP = ROOT / "mcp"
 DIST = SAJT / "dist"
 sys.path.insert(0, str(ROOT / "alati"))
+import bez_clanova  # noqa: E402
 import istorija  # noqa: E402
 GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public"
 MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.lawgika.workers.dev/mcp"
@@ -119,7 +120,9 @@ def oznaka(akt: dict, o: dict) -> str:
     if o.get("samostalni_glasnik"):
         s = f"{akt['naziv']}, samostalni član {o['clan']}. zakona o izmenama („Sl. glasnik RS“, br. {o['samostalni_glasnik']})"
     else:
-        s = f"{akt['naziv']}, član {o['clan']}."
+        jedinica = bez_clanova.jedinica_iz_id(o["id"])
+        naziv = bez_clanova.naziv_jedinice({"jedinica": jedinica, "broj": o["clan"]})
+        s = f"{akt['naziv']}, {naziv[0].lower()}{naziv[1:]}" + ("" if jedinica == "tekst" else ".")
     if o.get("stav"):
         s += f" stav {o['stav']}."
     if o.get("tacka"):
@@ -596,7 +599,7 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
                 po_statusu.setdefault(k.nalazi[n]["status"], n)
         zn = "".join(f' <a class="znacka-link" href="/nalazi/#{e(n)}">{znacka(s)}</a>' for s, n in po_statusu.items())
         sadrzaj.append(f"""<article class="clan" id="{e(sidro(cid))}" data-id="{e(cid)}">
-<h3><a href="#{e(sidro(cid))}">Član {e(c['broj'])}</a>{f' <span class="naslov">{e(naslov)}</span>' if naslov else ''}{zn}</h3>
+<h3><a href="#{e(sidro(cid))}">{e(bez_clanova.naziv_jedinice(c))}</a>{f' <span class="naslov">{e(naslov)}</span>' if naslov else ''}{zn}</h3>
 {''.join(stavovi)}
 {veze_clana(k, cid, ids)}
 </article>""")

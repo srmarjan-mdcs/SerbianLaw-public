@@ -1,0 +1,141 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja",
+  "naziv": "Pravilnik o načinu i postupku ostvarivanja prava iz obaveznog zdravstvenog osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog zavoda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "141",
+        "146",
+        "149"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-02"
+    },
+    {
+      "broj": "18/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "46/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-07-09"
+    },
+    {
+      "broj": "52/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-07-28"
+    },
+    {
+      "broj": "80/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-02"
+    },
+    {
+      "broj": "60/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-08-16"
+    },
+    {
+      "broj": "1/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-01-04"
+    },
+    {
+      "broj": "108/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-01"
+    },
+    {
+      "broj": "82/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-22"
+    },
+    {
+      "broj": "31/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-31"
+    },
+    {
+      "broj": "4/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-01-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6152e092-e919-4c05-b4fb-07790fb830de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6152e092-e919-4c05-b4fb-07790fb830de?lawActId=436788",
+    "pis_guid": "6152e092-e919-4c05-b4fb-07790fb830de",
+    "pis_id": 436788,
+    "verzija_guid": "2E7FFC5A-4258-4F88-85AB-54D215D7A0E8",
+    "eli": null,
+    "glasnici_u_pis": [
+      "10/2010",
+      "18/2010",
+      "46/2010",
+      "52/2010",
+      "80/2010",
+      "60/2011",
+      "1/2013",
+      "108/2017",
+      "82/2019",
+      "31/2021",
+      "4/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "07b29ffd7c9ec33b7bba45bda4e5d1030fe3fa3a10e1599f2cab474afcda6dea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 23 brojeva članova: 57, 58, 59, 60, 111, 112, 130, 131, 132, 133 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "uredba-komisije-ez-broj-292-2001-od-12-februara-2001-godine-u-vezi-sa-svrstavanjem-odredje",
+  "naziv": "Uredba Komisije (EZ) broj 292/2001 od 12. februara 2001. godine u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.16 Propisi objavljeni u 2011. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f22232a-30c3-4546-9bfe-864109f5af79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f22232a-30c3-4546-9bfe-864109f5af79?lawActId=417551",
+    "pis_guid": "0f22232a-30c3-4546-9bfe-864109f5af79",
+    "pis_id": 417551,
+    "verzija_guid": "77884A98-E88F-4458-BEAB-8B88481A45E1",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2011/21/13",
+    "glasnici_u_pis": [
+      "21/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7ff989eb4f170592419a3bf6ce198674ce55d4cd423710baf8634590e3bcab4d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[21/2011].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 21/2001; registar: 21/2011"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

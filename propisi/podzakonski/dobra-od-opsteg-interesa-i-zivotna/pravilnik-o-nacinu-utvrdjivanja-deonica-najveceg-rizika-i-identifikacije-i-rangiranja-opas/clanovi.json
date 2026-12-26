@@ -1,0 +1,648 @@
+{
+ "akt": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas",
+ "verzija": "68/2019",
+ "uvod": [
+  "Na osnovu člana 90. stav 4. i člana 92. stav 7. Zakona o putevima („Službeni glasnik RS”, br. 41/18 i 95/18 – dr. zakon),",
+  "Ministar građevinarstva, saobraćaja i infrastrukture donosi",
+  "PRAVILNIK",
+  "o načinu utvrđivanja deonica najvećeg rizika i identifikacije i rangiranja opasnih mesta, sastavu stručnog tima za mapiranje rizika i uslovima za članove tog tima",
+  "\"Službeni glasnik RS\", broj 68 od 25. septembra 2019."
+ ],
+ "sluzbeni_glasnik": [
+  "68/2019"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način utvrđivanja deonica najvećeg rizika, identifikacije i rangiranja opasnih mesta (crnih tačaka), sastav stručnog tima za mapiranje rizika i identifikaciju i rangiranje opasnih mesta i uslovi koje moraju da ispune članovi tog tima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Način utvrđivanja deonica najvećeg rizika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Utvrđivanje deonica najvećeg rizika (u daljem tekstu: Mapiranje rizika) sprovodi se na osnovu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-2/st-1/t-1",
+       "tekst": "1) podataka o saobraćajnim nezgodama i posledicama saobraćajnih nezgoda po deonicama puteva ili"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-2/st-1/t-2",
+       "tekst": "2) analize ocene bezbednosnih karakteristika puta po deonicama puteva."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-2/st-1"
+    },
+    {
+     "tekst": "Predmet mapiranja rizika su saobraćajne nezgode koje su se dogodile na putevima ili ulicama, osim saobraćajnih nezgoda koje su se dogodile na raskrsnicama koje su obuhvaćene identifikacijom opasnih mesta (crne tačke).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Mapiranje rizika na osnovu podataka o saobraćajnim nezgodama i posledicama saobraćajnih nezgoda po deonicama puteva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe Mapiranja rizika na osnovu podataka o saobraćajnim nezgodama i posledicama saobraćajnih nezgoda po deonicama puteva, koristi se evidencija upravljača puta o saobraćajnim deonicama puteva i saobraćajnim čvorovima na putnoj ili uličnoj mreži, sa podacima o prosečnom godišnjem dnevnom saobraćaju u toku kalendarske godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-1"
+    },
+    {
+     "tekst": "Mapiranje iz stava 1. ovog člana vrši se na osnovu najmanje dva rizika, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-2/t-1",
+       "tekst": "1) kolektivnog rizika koji obuhvata rizik stradanja u odnosu na dužinu posmatrane deonice;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-2/t-2",
+       "tekst": "2) individualnog rizika koji obuhvata rizik stradanja u odnosu na broj pređenih vozilo kilometara na posmatranoj deonici puta."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-2"
+    },
+    {
+     "tekst": "Kolektivni rizik po deonicama puteva (KRd) izračunava se po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-3"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-4"
+    },
+    {
+     "tekst": "KRd – kolektivni rizik;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-5"
+    },
+    {
+     "tekst": "SNPOG – ukupan broj saobraćajnih nezgoda sa poginulim licima na posmatranoj deonici, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-6"
+    },
+    {
+     "tekst": "SNTTP – ukupan broj saobraćajnih nezgoda sa teško povređenim licima na posmatranoj deonici, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-7"
+    },
+    {
+     "tekst": "Ld – dužina posmatrane deonice puta u kilometrima (km).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-8"
+    },
+    {
+     "tekst": "Individualni rizik po deonicama puteva (IRd) izračunava se po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-9"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-10"
+    },
+    {
+     "tekst": "IRd – individualni rizik;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-11"
+    },
+    {
+     "tekst": "SNPOG – ukupan broj saobraćajnih nezgoda sa poginulim licima na posmatranoj deonici, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-12"
+    },
+    {
+     "tekst": "SNTTP – ukupan broj saobraćajnih nezgoda sa teško povređenim licima na posmatranoj deonici, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-13"
+    },
+    {
+     "tekst": "Ld – dužina posmatrane deonice puta u kilometrima (km);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-14"
+    },
+    {
+     "tekst": "PGDS – prosečan godišnji dnevni saobraćaj na posmatranoj deonici (vozila/dan).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-15"
+    },
+    {
+     "tekst": "Vrednost PGDS-a se izračunava kao prosek vrednosti PGDS-a u prethodne tri kalendarske godine, koji se koristi i za podatke o saobraćajnim nezgodama i posledicama saobraćajnih nezgoda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-16"
+    },
+    {
+     "tekst": "Za potrebe Mapiranja rizika iz stava 1. ovog člana koriste se, pre svega, podaci o saobraćajnim nezgodama i posledicama saobraćajnih nezgoda na putnoj ili uličnoj mreži iz jedinstvene baze podataka od značaja za bezbednost saobraćaja (u daljem tekstu: Baza podataka o saobraćajnim nezgodama).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3/st-17"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju malog broja saobraćajnih nezgoda sa poginulim i teško povređenim licima na posmatranoj putnoj ili uličnoj mreži za koju se vrši mapiranje rizika, za izračunavanje kolektivnog i individualnog rizika koriste se podaci o posledicama saobraćajnih nezgoda, odnosno o nastradalim licima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-1"
+    },
+    {
+     "tekst": "Za izračunavanje rizika u slučaju iz stava 1. ovog člana koristi se ponderisani broj nastradalih lica, koji se izračunava po formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-2"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-3"
+    },
+    {
+     "tekst": "PBNL – ponderisani broj nastradalih lica;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-4"
+    },
+    {
+     "tekst": "LTP – broj lica sa lakim telesnim povredama, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-5"
+    },
+    {
+     "tekst": "TTP – broj lica sa teškim telesnim povredama, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-6"
+    },
+    {
+     "tekst": "POG – poginula lica, u prethodne tri kalendarske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-7"
+    },
+    {
+     "tekst": "P1 – vrednost pondera = 1;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-8"
+    },
+    {
+     "tekst": "P2 – vrednost pondera = 13;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-9"
+    },
+    {
+     "tekst": "P3 – vrednost pondera = 99.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-10"
+    },
+    {
+     "tekst": "Ponderisani broj nastradalih lica se koristi za izračunavanje kolektivnog rizika po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-11"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-12"
+    },
+    {
+     "tekst": "KRd – kolektivni rizik;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-13"
+    },
+    {
+     "tekst": "PBNL – ponderisani broj nastradalih lica na posmatranoj deonici;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-14"
+    },
+    {
+     "tekst": "Ld – dužina posmatrane deonice puta u kilometrima (km).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-15"
+    },
+    {
+     "tekst": "Ponderisani broj nastradalih lica se koristi za izračunavanje individualnog rizika po sledećoj formuli:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-16"
+    },
+    {
+     "tekst": "gde je:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-17"
+    },
+    {
+     "tekst": "IRd – individualni rizik;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-18"
+    },
+    {
+     "tekst": "PBNL – ponderisani broj nastradalih lica na posmatranoj deonici;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-19"
+    },
+    {
+     "tekst": "Ld – dužina posmatrane deonice puta u kilometrima (km);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-20"
+    },
+    {
+     "tekst": "PGDS – prosečan godišnji dnevni saobraćaj na posmatranoj deonici (vozila/dan).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4/st-21"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rangiranje dobijenih vrednosti kolektivnog i individualnog rizika po deonicama puteva i njihova klasifikacija u grupe, odnosno klase, sprovodi se u skladu sa međunarodno priznatim metodologijama klasiranja odnosno naučnim pristupom podele dobijenih rezultata na klase rizika (npr. utvrđivanje početnog praga i eliminacija ekstremnih vrednosti).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-1"
+    },
+    {
+     "tekst": "Izabranim modelom klasiranja vrši se smeštanje izračunatih vrednosti kolektivnog i individualnog rizika u pet klasa, prema stepenu rizika, koje su međusobno diferencirane različitim bojama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-2"
+    },
+    {
+     "tekst": "Klase rizika u odnosu na nivo rizika i boje kojima se označavaju su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-3/t-1",
+       "tekst": "1) vrlo nizak (zelena boja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-3/t-2",
+       "tekst": "2) nizak (žuta boja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-3/t-3",
+       "tekst": "3) srednji (narandžasta boja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-3/t-4",
+       "tekst": "4) visok (crvena boja);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-3/t-5",
+       "tekst": "5) vrlo visok (crna boja)."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-3"
+    },
+    {
+     "tekst": "Na osnovu rezultata klasiranja izrađuju se mape rizika, odnosno pregledne karte za mrežu puteva i ulica za koju se vrši mapiranje rizika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Mapiranje rizika na osnovu analize ocene bezbednosnih karakteristika puta po deonicama puteva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe Mapiranja rizika na osnovu analize ocene bezbednosnih karakteristika puta, koristi se evidencija upravljača javnog puta o putnim pravcima, odnosno ulicama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-6/st-1"
+    },
+    {
+     "tekst": "Mapiranje rizika na osnovu analize ocene bezbednosnih karakteristika puta vrši se i na osnovu snimaka puta specijalizovanim vozilom sa odgovarajućim GPS uređajima i kamerama, naknadnom analizom i ocenom snimljenih karakteristika puta u digitalnom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-6/st-2"
+    },
+    {
+     "tekst": "Proces ocenjivanja sastoji se od snimanja puta, kodiranja i analiziranja podataka od strane stručnog tima za sprovođenje mapiranja rizika, pripreme podataka, računanja rizika, ocene rizika, predlaganja i prilagođavanja mera.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-6/st-3"
+    },
+    {
+     "tekst": "Bezbednost puta se ocenjuje sa aspekta bezbednosti svih korisnika puteva (vozača i putnika u putničkim vozilima, pešaka, motociklista i biciklista).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-6/st-4"
+    },
+    {
+     "tekst": "Najbezbednije deonice puteva označavaju se sa pet zvezdica, a najmanje bezbedne sa jednom zvezdicom. Ocenjivanje se vrši na svakih 100 m deonice.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Način identifikacije i rangiranja opasnih mesta (crnih tačaka)",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe identifikacije i rangiranja opasnih mesta (crnih tačaka) koriste se podaci o saobraćajnim nezgodama i posledicama saobraćajnih nezgoda na putnoj ili uličnoj mreži iz Baze podataka o saobraćajnim nezgodama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-1"
+    },
+    {
+     "tekst": "Neophodni podaci iz stava 1. ovog člana su podaci o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2/t-1",
+       "tekst": "1) vrsti saobraćajne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2/t-2",
+       "tekst": "2) koordinatama, odnosno tačnoj lokaciji saobraćajne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2/t-3",
+       "tekst": "3) uticajnim faktorima koji su doprineli nastanku saobraćajne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2/t-4",
+       "tekst": "4) tipu saobraćajne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2/t-5",
+       "tekst": "5) specifičnom mestu saobraćajne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2/t-6",
+       "tekst": "6) mestu događanja saobraćajne nezgode (naselje ili van naselja)."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za identifikaciju opasnih mesta (crnih tačaka) određuju se potencijalno opasna mesta (potencijalne crne tačke).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-8/st-1"
+    },
+    {
+     "tekst": "Potencijalno opasno mesto (potencijalna crna tačka) je svako mesto na putu dužine od najviše 300 m u naselju, odnosno od najviše 1.000 m na putu van naselja na kojem se u prethodne tri kalendarske godine dogodila najmanje jedna saobraćajna nezgoda sa poginulim licem i na kojem je ponderisan broj saobraćajnih nezgoda (u daljem tekstu: PBSN) u prethodne tri kalendarske godine veći od granične vrednosti ponderisanog broja saobraćajnih nezgoda – k.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-8/st-2"
+    },
+    {
+     "tekst": "PBSN za potencijalno opasno mesto (potencijalnu crnu tačku) izračunava se množenjem broja saobraćajnih nezgoda sa ponderima težine posledica saobraćajnih nezgoda koji se određuju vrednostima pondera 1, 10 i 85.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-8/st-3"
+    },
+    {
+     "tekst": "Vrednost pondera 1 imaju saobraćajne nezgode kod kojih je najteži stepen posledica laka telesna povreda, vrednost pondera 10 imaju saobraćajne nezgode kod kojih je najteži stepen posledica teška telesna povreda i vrednost pondera 85 imaju saobraćajne nezgode sa smrtnim posledicama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-8/st-4"
+    },
+    {
+     "tekst": "Graničnu vrednost ponderisanog broja saobraćajnih nezgoda k definiše upravljač puta na kome se vrši identifikacija i rangiranje opasnih mesta (crnih tačaka).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Identifikacija opasnih mesta (crnih tačaka) sprovodi se na osnovu utvrđenih potencijalno opasnih mesta (potencijalne crne tačke).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-1"
+    },
+    {
+     "tekst": "Maksimalna dužina poteza (deonice puta ili ulice) koji se može smatrati opasnim mestom (crnom tačkom) iznosi 500 m.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-2"
+    },
+    {
+     "tekst": "Oko saobraćajne nezgode sa poginulim licima na posmatranom putu odnosno ulici formira se krug prečnika 500 m. U slučaju da na posmatranoj putnoj ili uličnoj mreži ne postoje saobraćajne nezgode sa poginulim licima kod kojih je utvrđen doprinos puta nastanku ili posledicama saobraćajne nezgode, krug se može formirati oko saobraćajne nezgode sa teškim telesnim povredama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-3"
+    },
+    {
+     "tekst": "Da bi se na putu odnosno ulici identifikovalo opasno mesto (crna tačka), potrebno je da se u krugu na posmatranom putu odnosno ulici identifikuju najmanje dve saobraćajne nezgode sa povređenim odnosno poginulim licima u kojima je prepoznat doprinos puta nastanku ili posledicama saobraćajne nezgode.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-4"
+    },
+    {
+     "tekst": "Doprinos puta nastanku ili posledicama saobraćajne nezgode identifikuje se na osnovu podataka iz odgovarajućih karakteristika saobraćajnih nezgoda iz Baze podataka o saobraćajnim nezgodama, koji se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-5/t-1",
+       "tekst": "1) grupu uticajnih faktora „uticaj puta i putne okolineˮ, odnosno uticajnih faktora iz drugih grupa koji se mogu dovesti u vezu sa uticajem puta i putne okoline;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-5/t-2",
+       "tekst": "2) specifično mesto saobraćajne nezgode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-5/t-3",
+       "tekst": "3) grupu tipova „saobraćajne nezgode sa jednim vozilomˮ;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-5/t-4",
+       "tekst": "4) saobraćajne nezgode sa poginulim licima koje su se dogodile na raskrsnicama, i sl."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-5"
+    },
+    {
+     "tekst": "Identifikacija opasnih mesta (crnih tačaka) vrši se na osnovu izračunavanja PBSN u krugu na posmatranom putu odnosno ulici u kojoj su identifikovane najmanje dve saobraćajne nezgode sa doprinosom puta. PBSN se izračunava na način da se broj najtežih saobraćajnih nezgoda množi ponderom 85, broj saobraćajnih nezgoda sa teškim telesnim povredama množi se ponderom 10, dok se broj saobraćajnih nezgoda sa lakim telesnim povredama množi ponderom 1.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-6"
+    },
+    {
+     "tekst": "Izračunate vrednosti ponderisanog broja saobraćajnih nezgoda u krugu na posmatranom putu odnosno ulici porede se sa postavljenom kritičnom vrednošću ponderisanog broja saobraćajnih nezgoda – k. Vrednost granične vrednosti k nije fiksna, odnosno, podleže promeni koju može načiniti upravljač puta koji obezbeđuje projekat Identifikacije i rangiranja opasnih mesta (crnih tačaka).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-7"
+    },
+    {
+     "tekst": "U slučaju da je vrednost PBSN veća ili jednaka graničnoj vrednosti k, krug prečnika 500 m se identifikuje kao opasno mesto (crna tačka). U suprotnom, krug se ne formira, odnosno ta lokacija na posmatranom putu ne identifikuje se kao opasno mesto (crna tačka).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-8"
+    },
+    {
+     "tekst": "Stručni tim koji sprovodi identifikaciju i rangiranje opasnih mesta (crnih tačaka) nakon analize i terenskog obilaska svake potencijalne lokacije koja je zadovoljila kriterijume doprinosa puta, daje konačnu ocenu o tome da li je lokacija konačno opasno mesto (crna tačka).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9/st-9"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rangiranje opasnih mesta (crnih tačaka) vrši se na osnovu vrednosti ponderisanog broja saobraćajnih nezgoda, odnosno rangiranjem vrednosti PBSN u opadajućem nizu, od najveće vrednosti PBSN do najniže vrednosti.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o identifikovanim i rangiranim opasnim mestima (crnim tačkama), čuvaju se u bazi podataka upravljača puta. Podaci o opasnim mestima (crnim tačkama) mogu se predstaviti na mapi, kao i u vidu tabela i grafikona.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Izveštaj o rizicima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljač javnog puta, u Zakonom definisanim periodima, obezbeđuje projekte Mapiranja rizika odnosno Identifikacije i rangiranja opasnih mesta (crnih tačaka).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-12/st-1"
+    },
+    {
+     "tekst": "Na osnovu rezultata Mapiranja rizika odnosno Identifikacije i rangiranja opasnih mesta (crnih tačaka) upravljač javnog puta sačinjava Izveštaj o rizicima na putevima kojima upravlja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-12/st-2"
+    },
+    {
+     "tekst": "Izveštaj iz stava 2. ovog člana sadrži plan realizacije aktivnosti, odnosno pregled realizovanih aktivnosti u cilju smanjenja rizika, odnosno otklanjanja opasnih mesta (crnih tačaka).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Sastav stručnog tima za mapiranje rizika i identifikaciju i rangiranje opasnih mesta i uslovi koje moraju da ispune članovi tog tima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stručni tim za sprovođenje Mapiranja rizika odnosno Identifikacije i rangiranje opasnih mesta (crnih tačaka) se sastoji od najmanje dva člana, od kojih je jedan rukovodilac.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-13/st-1"
+    },
+    {
+     "tekst": "Najmanje jedan član stručnog tima je revizor, odnosno proveravač.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-13/st-2"
+    },
+    {
+     "tekst": "Rukovodilac i drugi član stručnog tima je lice sa najmanje stečenim visokim obrazovanjem na master akademskim studijama, odnosno osnovnim studijama na fakultetu u trajanju od najmanje četiri godine iz oblasti saobraćajnog inženjerstva drumskog saobraćaja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-13/st-3"
+    },
+    {
+     "tekst": "Rukovodilac stručnog tima mora da ima iskustvo u izradi najmanje tri projekta Mapiranja rizika ili Identifikacije crnih tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-13/st-4"
+    },
+    {
+     "tekst": "Rukovodilac i članovi stručnog tima, pre odluke o imenovanju, dostavljaju upravljaču puta izjavu o nezavisnosti u kojoj se izjašnjavaju da nisu bili uključeni u postupke projektovanja ili izgradnje puteva, niti u proces održavanja mreže puteva koji je predmet Mapiranja rizika i identifikacije i rangiranja opasnih mesta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-13/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-utvrdjivanja-deonica-najveceg-rizika-i-identifikacije-i-rangiranja-opas/cl-14"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "14",
+   "tekst": [
+    "Broj 110-00-131/2019-03",
+    "U Beogradu, 17. septembra 2019. godine",
+    "Ministar,",
+    "prof. dr Zorana Z. Mihajlović, s.r."
+   ]
+  }
+ ]
+}

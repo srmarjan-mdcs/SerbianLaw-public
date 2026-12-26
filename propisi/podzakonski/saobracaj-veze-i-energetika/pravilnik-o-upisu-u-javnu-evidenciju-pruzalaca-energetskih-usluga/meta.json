@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-upisu-u-javnu-evidenciju-pruzalaca-energetskih-usluga",
+  "naziv": "Pravilnik o upisu u javnu evidenciju pružalaca energetskih usluga",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Privredne komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Privredne komore Srbije",
+      "pis_id": 419411,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/747df563-782e-4a96-8d74-07c1a52236a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/747df563-782e-4a96-8d74-07c1a52236a0?lawActId=433007",
+    "pis_guid": "747df563-782e-4a96-8d74-07c1a52236a0",
+    "pis_id": 433007,
+    "verzija_guid": "9416370C-DC0C-4443-A80D-1619BF619542",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2021/107/2",
+    "glasnici_u_pis": [
+      "107/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b9aa929e5179def95cecbeb29dec5d4fd401557cc680e0e8c521dbe1f6a76058",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

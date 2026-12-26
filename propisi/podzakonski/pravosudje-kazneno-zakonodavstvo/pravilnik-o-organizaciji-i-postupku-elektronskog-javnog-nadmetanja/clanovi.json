@@ -1,0 +1,592 @@
+{
+ "akt": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja",
+ "verzija": "14/2020",
+ "uvod": [
+  "Na osnovu člana 171a stav 2. Zakona o izvršenju i obezbeđenju („Službeni glasnik RS”, br. 106/15, 106/16 – autentično tumačenje, 113/17 – autentično tumačenje, 54/19 i 9/20 – autentično tumačenje),",
+  "Ministar pravde donosi",
+  "PRAVILNIK",
+  "o organizaciji i postupku elektronskog javnog nadmetanja",
+  "\"Službeni glasnik RS\", broj 14 od 21. februara 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "14/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuju se organizacija i postupak elektronskog javnog nadmetanja radi prodaje nepokretnosti i pokretnih stvari u izvršnom postupku.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-1",
+       "tekst": "1) „korisnik” označava lice koje je pristupilo portalu elektronskog javnog nadmetanja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-2",
+       "tekst": "2) „registrovani korisnik” označava lice koje se registrovalo na portalu elektronskog javnog nadmetanja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-3",
+       "tekst": "3) „ponudilac” označava registrovanog korisnika koji učestvuje na određenom elektronskom javnom nadmetanju;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-4",
+       "tekst": "4) „javni pristup” označava pristup portalu elektronskog javnog nadmetanja koji ne zahteva registraciju korisnika;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-5",
+       "tekst": "5) „jedinstveni identifikacioni broj” označava broj koji ponudilac dobija prilikom učestvovanja na određenom elektronskom javnom nadmetanju i koji se sastoji od osam brojeva;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-6",
+       "tekst": "6) „trošak registracije” označava trošak koji je korisnik u obavezi da plati prilikom registracije;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-7",
+       "tekst": "7) „portal elektronskog javnog nadmetanja” označava veb-portal kojem se pristupa i koji omogućava elektronsko javno nadmetanje radi prodaje nepokretnosti i pokretnih stvari kao i zajedničke prodaje nepokretnosti i pokretnih stvari;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-8",
+       "tekst": "8) „administrator portala elektronskog javnog nadmetanja” označava ovlašćeno lice u ministarstvu nadležnom za poslove pravosuđa koje upravlja portalom elektronskog javnog nadmetanja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-9",
+       "tekst": "9) „predmet prodaje” označava nepokretnosti i pokretne stvari koje su, od strane javnog izvršitelja, u zaključku o prodaji, označene kao predmet izvršenja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-10",
+       "tekst": "10) „identifikator elektronskog javnog nadmetanja” označava jedinstveni broj pod kojim je određeno elektronsko javno nadmetanje zavedeno na portalu elektronskog javnog nadmetanja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-11",
+       "tekst": "11) „kvalifikovani elektronski potpis” označava elektronski potpis na način kako je on određen u zakonu kojim se reguliše elektronski dokument;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-12",
+       "tekst": "12) „zaključak o prodaji” označava zaključak o prodaji nepokretnosti ili zaključak o prodaji pokretnih stvari ili zaključak o zajedničkoj prodaji nepokretnosti i pokretnih stvari;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-13",
+       "tekst": "13) „licitacioni korak” označava zaključkom o prodaji unapred utvrđeni iznos za koji se može povećati cena predmeta prodaje;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-14",
+       "tekst": "14) „trenutno najveća ponuda” označava najveći ponuđeni iznos u nekom momentu u toku trajanja određenog elektronskog javnog nadmetanja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-15",
+       "tekst": "15) „najveća data ponuda” označava najveći ponuđeni iznos za predmet prodaje nakon isteka vremena određenog elektronskog javnog nadmetanja;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-16",
+       "tekst": "16) „internet stranica portala” označava sajt www.eauksija.gov.rs;"
+      },
+      {
+       "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1/t-17",
+       "tekst": "17) „aplikacija koju održava ministarstvo” označava aplikaciju koju održava ministarstvo nadležno za poslove pravosuđa, a nalazi se u okviru zaštićene pravosudne mreže koju javni izvršitelji koriste u svom poslovanju."
+      }
+     ],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Portal elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje elektronskog javnog nadmetanja vrši se preko portala elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-3/st-1"
+    },
+    {
+     "tekst": "Portal elektronskog javnog nadmetanja je dostupan na internet stranici portala.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-3/st-2"
+    },
+    {
+     "tekst": "Ministarstvo nadležno za poslove pravosuđa (u daljem tekstu: ministarstvo) obezbeđuje odgovarajuću internet zaštitu i nesmetano funkcionisanje elektronskih javnih nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Pristup portalu elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za pristup portalu elektronskog javnog nadmetanja registrovani korisnik treba da poseduje softver za čitanje kvalifikovanog elektronskog potpisa i kvalifikovani elektronski potpis koji je izdat od strane ovlašćenog sertifikovanog tela.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-1"
+    },
+    {
+     "tekst": "Portalu elektronskog javnog nadmetanja može se pristupiti putem javnog i registrovanog pristupa.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-2"
+    },
+    {
+     "tekst": "Korisniku koji pristupa portalu elektronskog javnog nadmetanja putem javnog pristupa vidljivi su sledeći podaci:",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-3"
+    },
+    {
+     "tekst": "– za okončana elektronska javna nadmetanja, podaci o predmetu prodaje i najvećoj datoj ponudi;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-4"
+    },
+    {
+     "tekst": "– za elektronska javna nadmetanja koje su u toku, podaci o predmetu prodaje, početnoj ceni i trenutno najvećoj ponudi.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-5"
+    },
+    {
+     "tekst": "Registrovanom korisniku vidljivi su svi podaci iz stava 3. ovog člana, kao i pregled datih ponuda.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-6"
+    },
+    {
+     "tekst": "Tehničko uputstvo za korišćenje portala elektronskog javnog nadmetanja ministarstvo objavljuje se na internet stranici portala.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4/st-7"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Registracija korisnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registracija korisnika na portalu elektronskog javnog nadmetanja vrši se podnošenjem zahteva uz upotrebu kvalifikovanog elektronskog potpisa, kojim se utvrđuje identitet korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-5/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana popunjava se elektronskim putem na internet stranici portala.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-5/st-2"
+    },
+    {
+     "tekst": "Trošak registracije plaća se prilikom registracije u skladu sa tehničkim uputstvom.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-5/st-3"
+    },
+    {
+     "tekst": "Registracija traje godinu dana.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-5/st-4"
+    },
+    {
+     "tekst": "Ministarstvo obezbeđuje odgovarajući sistem korisničke podrške na portalu elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Postupak elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za održavanje elektronskog javnog nadmetanja, javni izvršitelj podnosi putem aplikacije koju održava ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-6/st-1"
+    },
+    {
+     "tekst": "Uz zahtev za održavanje elektronskog javnog nadmetanja javni izvršitelj dostavlja zaključak o prodaji koji je snabdeven kvalifikovanim elektronskim potpisom.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-6/st-2"
+    },
+    {
+     "tekst": "Svako elektronsko javno nadmetanje se zavodi pod određenim identifikacionim brojem elektronskog javnog nadmetanja, koji se automatski dodeljuje.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-6/st-3"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Objavljivanje elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronsko javno nadmetanje objavljuje se na portalu elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-7/st-1"
+    },
+    {
+     "tekst": "Objava na portalu elektronskog javnog nadmetanja naročito sadrži: zaključak o prodaji iz člana 6. stav 2. ovog pravilnika, datum objave, datum i vreme početka i okončanja elektronskog javnog nadmetanja, vremensko trajanje elektronskog javnog nadmetanja, podatak da li se radi o prvoj ili drugoj prodaji, početnu cenu predmeta prodaje, licitacioni korak određen u skladu sa Zakonom o izvršenju i obezbeđenju (u daljem tekstu: Zakon), naznačenje postupajućeg javnog izvršitelja, a može sadržati i fotografije ili video zapis predmeta koji se prodaje.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Prijava za učestvovanje na elektronskom javnom nadmetanju",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nakon registracije na portalu elektronskog javnog nadmetanja korisnik elektronskim putem podnosi prijavu za učestvovanje na određenom elektronskom javnom nadmetanju.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-1"
+    },
+    {
+     "tekst": "Registrovani korisnik uz prijavu za učestvovanje na određenom elektronskom javnom nadmetanju dostavlja dokaz o uplati jemstva.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-2"
+    },
+    {
+     "tekst": "Jemstvo za učešće na elektronskom javnom nadmetanju uplaćuje se na račun ministarstva, koji je objavljen na internet stranici portala.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-3"
+    },
+    {
+     "tekst": "Posle zaključenja elektronskog javnog nadmetanja, sredstva uplaćena u svrhu jemstva prenose se na depozitni račun javnog izvršitelja koji sprovodi postupak elektronskog javnog nadmetanja. Javni izvršitelj raspolaže sredstvima koja su uplaćena u svrhu jemstva, u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-4"
+    },
+    {
+     "tekst": "Javni izvršitelj pre objavljivanja elektronskog javnog nadmetanja putem portala dostavlja identifikacione podatke učesnika koji su po Zakonu oslobođeni od plaćanja jemstva.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-5"
+    },
+    {
+     "tekst": "Nakon popunjavanja prijave iz stava 1. ovog člana, preko portala elektronskog javnog nadmetanja registrovanom korisniku kao ponudiocu, nasumično se dodeljuje jedinstveni identifikacioni broj radi učestvovanja na određenom elektronskom javnom nadmetanju.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-6"
+    },
+    {
+     "tekst": "Jedinstveni identifikacioni broj ponudioca važi samo za jedno elektronsko javno nadmetanje.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8/st-7"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Vreme trajanja elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronsko javno nadmetanje se održava radnim danom i traje najduže šest časova u periodu od 9 do 15 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-9/st-1"
+    },
+    {
+     "tekst": "Vreme za davanje ponuda traje najduže četiri časa, u periodu od 9 do 13 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-9/st-2"
+    },
+    {
+     "tekst": "U slučaju da je najmanje jedna ponuda data u poslednjih pet minuta pre isteka perioda iz stava 2. ovog člana, vreme trajanja elektronskog javnog nadmetanja se produžava za još pet minuta od vremena određenog za okončanje elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-9/st-3"
+    },
+    {
+     "tekst": "Postupak iz stava 3. ovog člana ponavlja se sve dok u poslednjih pet minuta elektronskog javnog nadmetanja ne bude data nijedna ponuda, a najduže do 15 časova, kada se postupak elektronskog javnog nadmetanja mora okončati.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-9/st-4"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Tok postupka elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre početka elektronskog javnog nadmetanja javni izvršitelj po službenoj dužnosti elektronskim putem potvrđuje ispunjenost uslova za održavanje elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10/st-1"
+    },
+    {
+     "tekst": "Ukoliko javni izvršitelj ne potvrdi da su ispunjeni uslovi za održavanje elektronskog javnog nadmetanja najkasnije sat vremena pre početka održavanja, elektronsko javno nadmetanje se neće održati.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10/st-2"
+    },
+    {
+     "tekst": "Elektronsko javno nadmetanje sprovodi se metodom nadmetanja uz unapred utvrđeni licitacioni korak.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10/st-3"
+    },
+    {
+     "tekst": "Početna cena određena zaključkom o prodaji vidljiva je na portalu elektronskog javnog nadmetanja i predstavlja cenu od koje počinje postupak nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10/st-4"
+    },
+    {
+     "tekst": "Licitacioni korak vidljiv je u svakom trenutku u toku elektronskog javnog nadmetanja. U toku elektronskog javnog nadmetanja ponudioci mogu dati samo ponudu koja je uvećana za unapred određeni licitacioni korak.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10/st-5"
+    },
+    {
+     "tekst": "Portal elektronskog javnog nadmetanja će automatski svim ponudiocima, osim ponudioca čija je ponuda u tom trenutku najveća, ponuditi opciju davanja ponude uvećane za licitacioni korak.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10/st-6"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Davanje ponude",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ponuda se smatra prihvaćenom kada portal elektronskog javnog nadmetanja obavesti ponudioca da je njegova ponuda evidentirana kao uspešno data. Uspešno data ponuda evidentira se na portalu elektronskog javnog nadmetanja kao trenutno najveća ponuda.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-11/st-1"
+    },
+    {
+     "tekst": "Ponudilac ne može dati ponudu ako je njegova ponuda na portalu elektronskog javnog nadmetanja evidentirana kao trenutno najveća ponuda.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-11/st-2"
+    },
+    {
+     "tekst": "Portal elektronskog javnog nadmetanja beleži tačno vreme davanja ponude, visinu ponude i jedinstveni identifikacioni broj ponudioca.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Obustava elektronskog javnog nadmetanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak elektronskog javnog nadmetanja obustavlja se u slučaju kada, u skladu sa Zakonom, nastupe okolnosti zbog kojih se elektronsko javno nadmetanje više ne može sprovoditi.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-12/st-1"
+    },
+    {
+     "tekst": "U slučaju iz stava 1. ovog člana javni izvršitelj bez odlaganja nalaže da se obustavi elektronsko javno nadmetanje i dostavlja odluku koja sadrži razloge za obustavu elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-12/st-2"
+    },
+    {
+     "tekst": "Odluka koja sadrži razloge za obustavu elektronskog javnog nadmetanja objavljuje se na portalu elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-12/st-3"
+    },
+    {
+     "tekst": "Na dalji tok izvršnog postupka primenjuju se odredbe Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-12/st-4"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Prekid elektronskog javnog nadmetanja zbog tehničkih smetnji",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako za vreme trajanja elektronskog javnog nadmetanja nastupe tehničke smetnje na portalu elektronskog javnog nadmetanja zbog kojih su ponudioci onemogućeni da daju ponude, postupak elektronskog javnog nadmetanja se prekida.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-13/st-1"
+    },
+    {
+     "tekst": "Ponudioci se obaveštavaju o prekidu postupka elektronskog javnog nadmetanja zbog tehničkih smetnji elektronskim putem ili na drugi odgovarajući način.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-13/st-2"
+    },
+    {
+     "tekst": "Obaveštenje o nastavku elektronskog javnog nadmetanja objavljuje se na portalu elektronskog javnog nadmetanja najmanje 48 sati pre nastavka postupka elektronskog javnog nadmetanja.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-13/st-3"
+    },
+    {
+     "tekst": "Elektronsko javno nadmetanje nastavlja se u stanju u kojem je prekinuto, prvog radnog dana po isteku roka iz stava 3. ovog člana, sa početkom u 9 časova, u skladu sa odredbama čl. 9. i 10. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Izveštaj o elektronskoj prodaji",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izveštaj o elektronskoj prodaji dostavlja se elektronskim putem javnom izvršitelju kroz aplikaciju koju održava ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-1"
+    },
+    {
+     "tekst": "U izveštaj o elektronskoj prodaji upisuju se:",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-2"
+    },
+    {
+     "tekst": "– poslovni broj predmeta;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-3"
+    },
+    {
+     "tekst": "– podaci iz zaključka o prodaji o izvršnom poveriocu i izvršnom dužniku;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-4"
+    },
+    {
+     "tekst": "– opis predmeta prodaje;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-5"
+    },
+    {
+     "tekst": "– naznaku da li je reč o prvom ili drugom javnom nadmetanju;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-6"
+    },
+    {
+     "tekst": "– identifikator elektronskog javnog nadmetanja;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-7"
+    },
+    {
+     "tekst": "– datum i vreme početka elektronskog javnog nadmetanja;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-8"
+    },
+    {
+     "tekst": "– datum i vreme okončanja elektronskog javnog nadmetanja;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-9"
+    },
+    {
+     "tekst": "– iznosi i identifikacioni podaci o uplatiocima jemstva;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-10"
+    },
+    {
+     "tekst": "– iznosi svih ponuda koje su stavljene u elektronskom javnom nadmetanju sa jedinstvenim identifikacionim brojevima ponudilaca;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-11"
+    },
+    {
+     "tekst": "– vreme kada su ponude date;",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-12"
+    },
+    {
+     "tekst": "– posebno naznačen podatak o tri najveće ponude sa identifikacionim podacima ponudilaca.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-13"
+    },
+    {
+     "tekst": "Izveštaj o elektronskoj prodaji javni izvršitelj dostavlja svim licima kojima se dostavlja i zaključak o prodaji.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-14"
+    },
+    {
+     "tekst": "Nakon dostavljanja izveštaja o elektronskoj javnoj prodaji, javni izvršitelj nastavlja postupak u skladu sa odredbama Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14/st-15"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu 1. marta 2020. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-organizaciji-i-postupku-elektronskog-javnog-nadmetanja/cl-15"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "15",
+   "tekst": [
+    "Broj 110-00-320/2019-05",
+    "U Beogradu, 12. februara 2020. godine",
+    "Ministar,",
+    "Nela Kuburović Kisić, s.r."
+   ]
+  }
+ ]
+}

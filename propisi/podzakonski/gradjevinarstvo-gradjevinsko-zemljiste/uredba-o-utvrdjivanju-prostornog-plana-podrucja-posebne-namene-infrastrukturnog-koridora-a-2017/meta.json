@@ -1,0 +1,99 @@
+{
+  "id": "uredba-o-utvrdjivanju-prostornog-plana-podrucja-posebne-namene-infrastrukturnog-koridora-a-2017",
+  "naziv": "Uredba o utvrđivanju Prostornog plana područja posebne namene infrastrukturnog koridora auto-puta E-80, deonica Niš–Merdare",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "2. Prostorni planovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "55/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-02"
+    },
+    {
+      "broj": "62/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-08-30"
+    },
+    {
+      "broj": "68/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96b05b39-dbab-401b-bee6-87dc8c92232a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96b05b39-dbab-401b-bee6-87dc8c92232a?lawActId=438909",
+    "pis_guid": "96b05b39-dbab-401b-bee6-87dc8c92232a",
+    "pis_id": 438909,
+    "verzija_guid": "80854b13-b60b-4cfc-aeb5-476702a417a9",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2017/102/1",
+    "glasnici_u_pis": [
+      "102/2017",
+      "55/2019",
+      "62/2019",
+      "68/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "07a2ecb7a7e9992f66a04df46b8637c3a8a8a2556ec4de73f552c6ebdedffb9b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[102/2017].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 55/2019, 62/2019, 68/2025; registar: 102/2017, 55/2019, 62/2019, 68/2025"
+    }
+  ]
+}

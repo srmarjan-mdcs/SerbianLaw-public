@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslugama-veze-za-prenos-podataka-za-jedinstveno-evropsko-nebo",
+  "naziv": "Pravilnik o uslugama veze za prenos podataka za Jedinstveno evropsko nebo",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "54",
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e845c8b2-b605-4c08-a29f-c1b80cf0576f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e845c8b2-b605-4c08-a29f-c1b80cf0576f?lawActId=436401",
+    "pis_guid": "e845c8b2-b605-4c08-a29f-c1b80cf0576f",
+    "pis_id": 436401,
+    "verzija_guid": "6B3F89EB-4FB8-4C1C-8E50-3398DA9EDF1F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/96/1",
+    "glasnici_u_pis": [
+      "96/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c2c30c6b784f131ba4576b90fc43164a60b44203c6973b5bba41930316d544d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

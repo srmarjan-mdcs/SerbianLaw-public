@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-normativima-i-standardima-rada-i-cenama-zdravstvenih-usluga-za-prevenciju-preg",
+  "naziv": "Pravilnik o normativima i standardima rada i cenama zdravstvenih usluga za prevenciju, preglede i lečenja bolesti usta i zuba koje se obezbeđuju iz sredstava obaveznog zdravstvenog osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o zdravstvenom osiguranju",
+      "pis_id": 407810,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-02-21"
+    },
+    {
+      "broj": "1/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-01-11"
+    },
+    {
+      "broj": "15/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b9936ef4-6643-448e-ae8e-e641495e267c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b9936ef4-6643-448e-ae8e-e641495e267c?lawActId=427960",
+    "pis_guid": "b9936ef4-6643-448e-ae8e-e641495e267c",
+    "pis_id": 427960,
+    "verzija_guid": "57233333-1ACB-4D4E-A878-EF96714F684F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/12/3",
+    "glasnici_u_pis": [
+      "12/2012",
+      "1/2019",
+      "15/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "74fb32cd7f87c787f7e457d823b6c6efee7d61e25b4979139a1412a9900b8d28",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+ "akt": "pravilnik-o-nepokretnim-rezervoarima",
+ "verzija": "85/2023",
+ "uvod": [
+  "Na osnovu člana 23. stav 7. i člana 25. stav 3. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o nepokretnim rezervoarima",
+  "\"Službeni glasnik RS\", br. 50 od 12. jula 2019, 85 od 6. oktobra 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "50/2019",
+  "85/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Opšte odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju zahtevi i označavanje za nepokretne rezervoare (u daljem tekstu: rezervoari), način utvrđivanja ispunjenosti tih zahteva, karakteristike opreme za utvrđivanje ispunjenosti zahteva, metode merenja, sadržina obrazaca za rezultate ispitivanja, odnosno merenja, kao i način i uslovi overavanja rezervoara.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na rezervoare koji se upotrebljavaju za merenja u prometu roba i usluga ukoliko se koriste kao:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-2/st-1/t-1",
+       "tekst": "1) merila namenjena skladištenju tečnosti nafte i naftnih fluida (u daljem tekstu: skladištene tečnosti) na atmosferskom ili povišenom pritisku, ili"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-2/st-1/t-2",
+       "tekst": "2) merila koja se upotrebljavaju za merenja zapremine skladištene tečnosti."
+      }
+     ],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-1",
+       "tekst": "1) rezervoar je merilo u obliku nepokretne posude;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-2",
+       "tekst": "2) merenje zapremine skladištene tečnosti je niz postupaka u kojima se koriste merila, koja ne moraju da budu sastavni deo rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-3",
+       "tekst": "3) etaloniranje rezervoara je niz postupaka pomoću kojih se pri odgovarajućim uslovima utvrđuje odnos između nivoa tečnosti i zapremine tečnosti u rezervoaru;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-4",
+       "tekst": "4) nazivna zapremina je zaokružena vrednost najveće zapremine tečnosti koju rezervoar može da sadrži pod normalnim uslovima upotrebe;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-5",
+       "tekst": "5) otvor za merenje nivoa je otvor u gornjem delu rezervoara koji omogućava merenje nivoa tečnosti;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-6",
+       "tekst": "6) merna vertikala je vertikalna linija koja prolazi kroz sredinu otvora za merenje nivoa tečnosti namenjena za automatsko ili ručno merenje nivoa tečnosti. Ukoliko postoji odstupanje od vertikale, uzima se u obzir nagnutost rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-7",
+       "tekst": "7) merna ploča je horizontalna ploča, na mernoj vertikali, na kojoj se nalazi merna tačka;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-8",
+       "tekst": "8) merna tačka predstavlja početak merenja nivoa tečnosti ili nultu tačku. Nalazi se u preseku merne vertikale i gornje površine merne ploče ili dna rezervoara ako ne postoji merna ploča;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-9",
+       "tekst": "9) gornja referentna tačka je jasno definisana tačka na otvoru za merenje koja se nalazi direktno iznad merne tačke i koja označava položaj na kojem može da se vrši merenje visine tečnosti ili merenje visine praznog prostora u rezervoaru;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-10",
+       "tekst": "10) referentna visina je vertikalno rastojanje između merne tačke i gornje referentne tačke;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-11",
+       "tekst": "11) prazan prostor je deo rezervoara koji nije ispunjen tečnošću, a visina praznog prostora je rastojanje između površi tečnosti i gornje referentne tačke izmereno na mernoj vertikali;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-12",
+       "tekst": "12) najviša visina punjenja je najviša visina izmerena na mernoj vertikali do koje se rezervoar bezbedno napuni;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-13",
+       "tekst": "13) referentna gustina je gustina tečnosti u rezervoaru za koju je izračunata tabela zapremine;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-14",
+       "tekst": "14) referentna temperatura je temperatura za koju je izračunata tabela zapremine;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-15",
+       "tekst": "15) opseg merenja rezervoara obuhvata vrednosti merenja zapremine rezervoara od nule (visina 0) do nazivne zapremine rezervoara (najviša visina punjenja);"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-16",
+       "tekst": "16) mrtvi prostori rezervoara predstavljaju zapreminu objekata i priključaka u i na rezervoaru koji po svom obliku i položaju utiču na zapreminu rezervoara. Pozitivni mrtvi prostori (npr. ulazna cev) povećavaju zapreminu rezervoara, a negativni mrtvi prostori (npr. grejni elementi) smanjuju zapreminu rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-17",
+       "tekst": "17) tabela zapremine je iskazana u formi tabele ili matematičke funkcije (Vh) koja predstavlja odnos između visine nivoa tečnosti u rezervoaru (h), kao nezavisne promenljive i zapremine tečnosti u rezervoaru (V) kao zavisne promenljive;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-18",
+       "tekst": "18) donja granica tačne zapremine je vrednost ispod koje je prekoračena dozvoljena nesigurnost zapremine, uzimajući u obzir oblik rezervoara i metodu etaloniranja rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-19",
+       "tekst": "19) zapremina rezervoara pri visini 0 (nula) je zapremina skladištene tečnosti između dna rezervoara i merne tačke (mrtva zapremina rezervoara);"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1/t-20",
+       "tekst": "20) očitana zapremina iz tabele zapremine rezervoara predstavlja vrednost zapremine pri određenoj visini nivoa tečnosti u rezervoaru."
+      }
+     ],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi upotrebljeni u ovom pravilniku, koji nisu definisani u stavu 1. ovog člana imaju značenje definisano zakonima kojima se uređuje metrologija i standardizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi za rezervoare dati su u Prilogu 1 – Zahtevi za rezervoare, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Natpisi i oznake",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rezervoar ima natpisnu pločicu koja je izrađena od materijala otpornog na uslove upotrebe i koja je čvrsto spojena sa rezervoarom na pogodnom mestu, tako da je nije moguće ukloniti bez trajnog oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-1"
+    },
+    {
+     "tekst": "Natpisna pločica iz stava 1. ovog člana sadrži naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2/t-1",
+       "tekst": "1) serijski broj rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2/t-2",
+       "tekst": "2) naziv proizvođača rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2/t-3",
+       "tekst": "3) godinu proizvodnje ili godinu rekonstrukcije rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2/t-4",
+       "tekst": "4) nazivnu zapreminu rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2/t-5",
+       "tekst": "5) najveću visinu punjenja;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2/t-6",
+       "tekst": "6) referentnu visinu."
+      }
+     ],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-2"
+    },
+    {
+     "tekst": "Natpisi i oznake na natpisnoj pločici iz stava 1. ovog člana su jasno vidljivi, čitljivi i neizbrisivi.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zapremina rezervoara i visina punjenja izražavaju se u zakonskim mernim jedinicama u skladu sa zakonom kojim se uređuje metrologija i propisom donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispunjenost metroloških i tehničkih zahteva utvrđuje se overavanjem rezervoara. Rezervoari podležu prvom, periodičnom i vanrednom overavanju u skladu sa zakonom kojim se uređuje metrologija i propisima donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Overavanje rezervoara obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-1",
+       "tekst": "1) pregled kompletnosti tehničke dokumentacije o rezervoaru;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-2",
+       "tekst": "2) pregled ispunjavanja propisanih tehničkih zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-3",
+       "tekst": "3) pregled zahteva koji se odnose na natpise i oznake;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-4",
+       "tekst": "4) etaloniranje rezervoara;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-5",
+       "tekst": "5) pregled ispunjavanja propisanih metroloških zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-6",
+       "tekst": "6) brisana je (vidi član 1. Pravilnika – 85/2023-84);"
+      },
+      {
+       "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1/t-7",
+       "tekst": "8) izdavanje uverenja o overavanju sa tabelom zapremina rezervoara."
+      }
+     ],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-1"
+    },
+    {
+     "tekst": "Način i uslovi overavanja iz stava 1. ovog člana dati su u Prilogu 2 – Overavanje rezervoara, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-2"
+    },
+    {
+     "tekst": "Standardne metode etaloniranja rezervoara navedene su u Prilogu 3 – Standardne metode etaloniranja rezervoara, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-3"
+    },
+    {
+     "tekst": "Ispunjenost propisanih metroloških zahteva dokazuje se uverenjem o etaloniranju sa tabelom zapremine rezervoara, koje izdaje laboratorija akreditovana za poslove etaloniranja, koje je izdato najviše 30 dana pre podnošenja zahteva za overavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Klauzula o uzajamnom priznavanju",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtevi ovog pravilnika se ne primenjuju na rezervoare koji su zakonito stavljeni na tržište ostalih zemalja Evropske unije ili Turske, odnosno zakonito proizvedeno u državi potpisnici EFTA Sporazuma.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-9/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, može se ograničiti stavljanje na tržište ili povući sa tržišta rezervoara iz stava 1. ovog člana, ukoliko se posle sprovedenog postupka iz Uredbe EZ br. 764/2008, utvrdi da takav rezervoar ne može da ispuni zahteve ekvivalentne zahtevima koji su propisani ovim propisom.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uverenja o overavanju izdata na osnovu Pravilnika o metrološkim uslovima za položene cilindrične rezervoare („Službeni list SFRJˮ, broj 26/81), Pravilnika o metrološkim uslovima za vertikalne cilindrične rezervoare („Službeni list SFRJˮ, broj 3/85) i Metrološkog uputstva za pregled položenih cilindričnih rezervoara volumetrijskom metodom („Glasnik DMDMˮ, broj 3/05) važe do isteka roka na koji su izdata.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-10/st-1"
+    },
+    {
+     "tekst": "Rezervoari koji su na dan stupanja na snagu ovog pravilnika u upotrebi mogu se overavati ukoliko ispunjavaju metrološke zahteve propisane u Prilogu 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-10/st-2"
+    },
+    {
+     "tekst": "Položeni cilindrični rezervoari, nazivne zapremine do 100 m3, overavaće se volumetrijskom metodom u skladu sa Pravilnikom o metrološkim uslovima za položene cilindrične rezervoare („Službeni list SFRJˮ, broj 26/81) najkasnije do 31. decembra 2020. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o metrološkim uslovima za vertikalne cilindrične rezervoare („Službeni list SFRJˮ, broj 3/85).",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-11/st-1"
+    },
+    {
+     "tekst": "Pravilnik o metrološkim uslovima za položene cilindrične rezervoare („Službeni list SFRJˮ, broj 26/81) i Metrološko uputstvo za pregled položenih cilindričnih rezervoara volumetrijskom metodom („Glasnik DMDMˮ, broj 3/05) prestaju da važe 31. decembra 2020. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, osim člana 9, koji se primenjuje danom pristupanja Republike Srbije Evropskoj uniji.",
+     "tacke": [],
+     "id": "pravilnik-o-nepokretnim-rezervoarima/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nepokretnim-rezervoarima/cl-12"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "12",
+   "tekst": "NAPOMENA IZDAVAČA: Pravilnikom o izmenama i dopuni Pravilnika o nepokretnim rezervoarima (\"Službeni glasnik RS\", broj 85/2023) izmenjen je Prilog 2. (vidi član 2. Pravilnika - 85/2023-84)."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "12",
+   "tekst": [
+    "Broj 110-00-115/2018-07",
+    "U Beogradu, 3. jula 2019. godine",
+    "Ministar,",
+    "Goran Knežević, s.r.",
+    "Prilozi",
+    "Prilog 1 - Zahtevi za rezervoare",
+    "Prilog 2 - Overavanje rezervoara",
+    "Prilog 3 - Standardne metode etaloniranja rezervoara"
+   ]
+  }
+ ]
+}

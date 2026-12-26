@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registra-sorti-poljoprivrednog-bilja",
+  "naziv": "Pravilnik o sadržini i načinu vođenja Registra sorti poljoprivrednog bilja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-priznavanju-sorti-poljoprivrednog-bilja",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/83463ddc-898a-47ce-bd4b-d1b351c7c401",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/83463ddc-898a-47ce-bd4b-d1b351c7c401?lawActId=417928",
+    "pis_guid": "83463ddc-898a-47ce-bd4b-d1b351c7c401",
+    "pis_id": 417928,
+    "verzija_guid": "F6AD1EDE-6C72-470F-AA78-1410F89844EF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/73/11",
+    "glasnici_u_pis": [
+      "73/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3e1b5e0d225153a3ce3196aed3312fb59812e1ae1360a4f329d4a26e57845945",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-strucnoj-spremi-plovidbenom-stazu-ispitnom-programu-i-o-nacinu-polaganja-struc",
+  "naziv": "Pravilnik o stručnoj spremi, plovidbenom stažu, ispitnom programu i o načinu polaganja stručnog ispita pilota obalne pilotaže",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17 stav 1 Zakona o pomorskoj pilotaži („Službeni list SFRJ“, br 14/65), savezni sekretar za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1967",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1967-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/1967",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca9592cf-747d-4603-897c-7a972414238b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca9592cf-747d-4603-897c-7a972414238b?lawActId=416382",
+    "pis_guid": "ca9592cf-747d-4603-897c-7a972414238b",
+    "pis_id": 416382,
+    "verzija_guid": "58827679-AA19-4C7B-B43A-B3F9CBCA9206",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1967/20/5",
+    "glasnici_u_pis": [
+      "20/1967"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ab8be8734797ccc3ad8ac3958c53f1146058c85208faaa25c8053952407aa636",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

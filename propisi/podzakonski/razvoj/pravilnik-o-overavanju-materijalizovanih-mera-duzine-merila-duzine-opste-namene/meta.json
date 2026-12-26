@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-overavanju-materijalizovanih-mera-duzine-merila-duzine-opste-namene",
+  "naziv": "Pravilnik o overavanju materijalizovanih mera dužine – merila dužine opšte namene",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "23",
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f0e419f-baf2-4839-829b-5b4e807fc3d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f0e419f-baf2-4839-829b-5b4e807fc3d2?lawActId=436137",
+    "pis_guid": "0f0e419f-baf2-4839-829b-5b4e807fc3d2",
+    "pis_id": 436137,
+    "verzija_guid": "3F9AE0D5-F54D-4791-97B0-ECCFA1E54F73",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/86/2",
+    "glasnici_u_pis": [
+      "86/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d31d8c608b507d7a01176dba7748092d9d34f0e746c9a847ba70b89dd0bde957",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

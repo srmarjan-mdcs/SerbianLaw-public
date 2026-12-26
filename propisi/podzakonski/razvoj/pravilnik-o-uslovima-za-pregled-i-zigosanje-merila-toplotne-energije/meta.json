@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-uslovima-za-pregled-i-zigosanje-merila-toplotne-energije",
+  "naziv": "Pravilnik o uslovima za pregled i žigosanje merila toplotne energije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 25. stav 4. Zakona o mernim jedinicama i merilima (“Službeni list SFRJ”, br. 13/76 i 74/80), direktor Saveznog zavoda za mere i dragocene metale propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/1982",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99c47ffb-400c-4e4f-ab06-431003961d5b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99c47ffb-400c-4e4f-ab06-431003961d5b?lawActId=419714",
+    "pis_guid": "99c47ffb-400c-4e4f-ab06-431003961d5b",
+    "pis_id": 419714,
+    "verzija_guid": "EDBECD4E-9615-4AFC-A0A0-537A74E72DF0",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1982/30/7",
+    "glasnici_u_pis": [
+      "30/1982"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "50f15992dce13d164c0c54443340636d77b1072103c3ca28bc9814fadbad18a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

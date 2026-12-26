@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-2016-613-od-19-aprila-2016-godine-u-vezi-sa-svrstav",
+  "naziv": "Uredba Komisije (EU) o sprovođenju broj 2016/613 od 19. aprila 2016. godine u vezi sa svrstavanjem određene robe u Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.11 Propisi objavljeni u 2016. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-06-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/462d9842-307e-48f6-a113-ae2dcf7ac244",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/462d9842-307e-48f6-a113-ae2dcf7ac244?lawActId=417108",
+    "pis_guid": "462d9842-307e-48f6-a113-ae2dcf7ac244",
+    "pis_id": 417108,
+    "verzija_guid": "53C3662C-1550-42CC-B6F8-2285EC43D288",
+    "eli": "/eli/rep/sgrs/ministarstva/eu_sco/2016/53/1",
+    "glasnici_u_pis": [
+      "53/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d45a46f40768bdd53ca4e1b5f2cddfc9de5cd22af84a95e6be2278e9e198645",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

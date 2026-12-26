@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-programu-monitoringa-radi-pracenja-stanja-ribljeg-fonda-u-ribolovnim-vodama",
+  "naziv": "Pravilnik o programu monitoringa radi praćenja stanja ribljeg fonda u ribolovnim vodama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ha osnovu člana 21. stav 3. Zakona o zaštiti i održivom korišćenju ribljeg fonda („Službeni glasnik PC”, broj 36/09), Ministar životne sredine i prostornog planiranja",
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "10. Ribarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6867198b-349e-4030-9db5-cc355900de36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6867198b-349e-4030-9db5-cc355900de36?lawActId=418913",
+    "pis_guid": "6867198b-349e-4030-9db5-cc355900de36",
+    "pis_id": 418913,
+    "verzija_guid": "4BC33FE7-85D9-4131-9E98-4A14BF5CEE88",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/71/2",
+    "glasnici_u_pis": [
+      "71/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a7321dd9143819b0870b77a489946d16f6c203b4f7ec05f438fbf24ec8a0ef7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

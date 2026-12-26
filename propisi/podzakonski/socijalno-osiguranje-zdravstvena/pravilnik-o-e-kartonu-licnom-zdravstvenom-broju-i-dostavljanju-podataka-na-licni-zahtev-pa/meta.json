@@ -1,0 +1,63 @@
+{
+  "id": "pravilnik-o-e-kartonu-licnom-zdravstvenom-broju-i-dostavljanju-podataka-na-licni-zahtev-pa",
+  "naziv": "Pravilnik o e-kartonu, ličnom zdravstvenom broju i dostavljanju podataka na lični zahtev pacijenta",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva",
+      "clanovi": [
+        "35",
+        "42",
+        "46",
+        "47"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "5. Zdravstvena dokumentacija i evidencije u oblasti zdravstva"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/921eb728-7ad2-4ad6-9cda-8508771477d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/921eb728-7ad2-4ad6-9cda-8508771477d5?lawActId=438654",
+    "pis_guid": "921eb728-7ad2-4ad6-9cda-8508771477d5",
+    "pis_id": 438654,
+    "verzija_guid": "16274cee-3b39-4ae8-bfbb-9279115c94a0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/45/7",
+    "glasnici_u_pis": [
+      "45/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "33085044e5bc50c3a8a7244f6ad02d61aa0a161c8b33386a7cc5f185ba61bf77",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

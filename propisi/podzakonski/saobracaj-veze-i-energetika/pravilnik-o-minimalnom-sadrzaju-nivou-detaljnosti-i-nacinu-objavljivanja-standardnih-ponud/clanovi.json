@@ -1,0 +1,988 @@
+{
+ "akt": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud",
+ "verzija": "17/2024",
+ "uvod": [
+  "Na osnovu člana 9. stav 1. tačka 1), člana 26. stav 1. i člana 71. stav 6. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23) i člana 12. stav 1. tačka 1), člana 16. tačka 3) i člana 18. stav 1. Statuta Regulatornog tela za elektronske komunikacije i poštanske usluge („Službeni glasnik RS”, broj 65/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge na 29. sednici četvrtog saziva održanoj 26. septembra 2023. godine, donosi",
+  "PRAVILNIK",
+  "o minimalnom sadržaju, nivou detaljnosti i načinu objavljivanja standardnih ponuda",
+  "\"Službeni glasnik RS\", br. 88 od 19. oktobra 2023, 17 od 6. marta 2024 - ispravka"
+ ],
+ "sluzbeni_glasnik": [
+  "88/2023",
+  "17/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuje minimalni sadržaj, nivo detaljnosti i način objavljivanja standardnih ponuda za međupovezivanje i pristup.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obavezu objavljivanja standardne ponude iz člana 1. ovog pravilnika ima privredni subjekt sa značajnom tržišnom snagom (u daljem tekstu: privredni subjekt sa ZTS) kome je rešenjem Regulatornog tela za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator) određena obaveza objavljivanja određenih podataka, kao i obaveza nediskriminatornog postupanja prilikom pružanja usluga na relevantnom tržištu i/ili obaveza omogućavanja pristupa i korišćenja elemenata mreže i pripadajućih sredstava, u skladu sa odredbama Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23, u daljem tekstu: Zakon) i ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-1",
+       "tekst": "1) širokopojasni pristup je veleprodajna usluga koja podrazumeva da privredni subjekt vlasnik elektronske komunikacione infrastrukture instalira pristupni link do pretplatnika, i takav pristupni link stavlja na raspolaganje privrednom subjektu korisniku, sa ciljem da se privrednom subjektu korisniku omogući da svojim pretplatnicima ponudi sopstvene širokopojasne servise;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-2",
+       "tekst": "2) virtuelna kolokacija podrazumeva smeštaj opreme u prostorijama privrednog subjekta sa ZTS koji nudi veleprodajnu uslugu raščlanjenog pristupa lokalnoj petlji, gde on instalira i održava tu opremu i upravlja njome, pri čemu privrednom subjektu korisniku raščlanjenog pristupa nije dozvoljen pristup opremi;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-3",
+       "tekst": "3) privredni subjekt korisnik je privredni subjekt koji pruža elektronske komunikacione usluge i koji koristi veleprodajne usluge privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-4",
+       "tekst": "4) optičko vlakno bez prenosne opreme (dark fiber) je optičko vlakno koje je trenutno instalirano u mreži privrednog subjekta, ali koje nije u upotrebi i podrazumeva optičko vlakno koje je položeno u okviru mreže privrednog subjekta koje nije povezano na sisteme prenosa ili pristupnu opremu, odnosno po kome ne postoji saobraćaj;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-5",
+       "tekst": "5) pristupna tačka je fizički interfejs unutar elektronske komunikacione mreže privrednog subjekta sa ZTS na koju se mogu priključiti vodovi za međupovezivanje;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-6",
+       "tekst": "6) tačka razgraničenja je fizička tačka u kojoj su elektronska komunikaciona mreža privrednog subjekta sa ZTS i elektronska komunikaciona mreža privrednog subjekta korisnika međusobno povezane i koja predstavlja tačku razgraničenja međusobne odgovornosti privrednog subjekta sa ZTS i privrednog subjekta korisnika;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-7",
+       "tekst": "7) terminacija poziva je veleprodajna usluga koja se odnosi na prosleđivanje poziva na određeni broj u određenoj mreži (fiksnoj ili mobilnoj), koju privredni subjekt sa ZTS pruža privrednom subjektu korisniku;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-8",
+       "tekst": "8) udaljena kolokacija podrazumeva smeštaj opreme u prostorijama ili kabinetima koje privredni subjekt korisnik usluge raščlanjenog pristupa, odnosno usluge kolokacije, zakupljuje od trećih lica;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1/t-9",
+       "tekst": "9) fizička kolokacija podrazumeva smeštaj opreme privrednog subjekta korisnika u prostoru gde se nalazi glavni razdelnik, kao i u spoljašnjim kabinetima ili izdvojenim i za kolokaciju pripremljenim prostorijama privrednog subjekta koji nudi veleprodajnu uslugu raščlanjenog pristupa lokalnoj petlji."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Opšta načela standardne ponude",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Privredni subjekt sa ZTS je u obavezi da usluge iz standardne ponude pruža na nediskriminatoran i transparentan način i da cene određuje na propisan način, ukoliko je rešenjem Regulatora određena obaveza kontrole cena i primene troškovnog računovodstva.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-4/st-1"
+    },
+    {
+     "tekst": "Usluge iz standardne ponude privredni subjekt sa ZTS je u obavezi da pruža svim privrednim subjektima korisnicima koji koriste ili nameravaju da koriste ove usluge pod jednakim uslovima kao i za sopstvene potrebe, potrebe povezanih lica ili partnera.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-4/st-2"
+    },
+    {
+     "tekst": "Standardna ponuda mora biti raščlanjena na pojedinačne komponente u meri koja omogućava zainteresovanom privrednom subjektu korisniku izbor određene komponente ponude bez obaveze da prihvati druge komponente ponude, koje mu nisu potrebne radi pružanja usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-4/st-3"
+    },
+    {
+     "tekst": "Privredni subjekt sa ZTS je u obavezi da na zahtev Regulatora u roku propisanim Zakonom svoju standardnu ponudu sačini i objavi na svojoj veb prezentaciji i istovremeno je dostavi Regulatoru.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-4/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda iz prethodnog stava, koja je sačinjena u skladu sa Zakonom, ovim pravilnikom i drugim aktima Regulatora, počinje da se primenjuje prvog dana kalendarskog meseca koji sledi nakon isteka 30 dana od dana njenog objavljivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-4/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Sadržaj i nivo detaljnosti standardne ponude",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda sadrži opšte odredbe, tehničke uslove, komercijalne uslove i odgovarajuće priloge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-1"
+    },
+    {
+     "tekst": "Opšte odredbe standardne ponude sadrže sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-1",
+       "tekst": "1) naziv i adresa privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-2",
+       "tekst": "2) predmet standardne ponude;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-3",
+       "tekst": "3) opis i vrste usluga;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-4",
+       "tekst": "4) datum objavljivanja i početak primene standardne ponude;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-5",
+       "tekst": "5) uslovi pod kojima važi ponuda;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-6",
+       "tekst": "6) način izmene standardne ponude;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-7",
+       "tekst": "7) procedure za podnošenje zahteva, rokovi za dostavljanje odgovora i postupak pregovaranja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-8",
+       "tekst": "8) uslove pod kojima se može odbiti zahtev privrednog subjekta korisnika da koristi relevantne usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-9",
+       "tekst": "9) rok za zaključenje ugovora;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-10",
+       "tekst": "10) postupak izmene ugovora i razlozi za izmenu cena;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-11",
+       "tekst": "11) način i rokovi za podnošenje i rešavanje prigovora;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-12",
+       "tekst": "12) odgovornost obe strane, razgraničenje međusobnih odgovornosti i način naknade štete;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-13",
+       "tekst": "13) poverljivost informacija i odredbe o poslovnoj tajni;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-14",
+       "tekst": "14) način rešavanja sporova;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-15",
+       "tekst": "15) prestanak pružanja usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-16",
+       "tekst": "16) prava intelektualne svojine;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2/t-17",
+       "tekst": "17) značenje korišćenih pojmova i skraćenica."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-2"
+    },
+    {
+     "tekst": "Tehnički uslovi standardne ponude obuhvataju sve tehničke podatke neophodne za realizaciju usluge (standardi, interfejsi, protokoli, i sl.), parametre kvaliteta usluge kao i način izmene tehničkih parametara.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-3"
+    },
+    {
+     "tekst": "Komercijalni uslovi standardne ponude obuhvataju sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4/t-1",
+       "tekst": "1) cene usluge iz standardne ponude;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4/t-2",
+       "tekst": "2) instrumenti obezbeđenja plaćanja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4/t-3",
+       "tekst": "3) naknade u slučaju kašnjenja isporuka usluga;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4/t-4",
+       "tekst": "4) popuste, ukoliko postoje, na pojedine usluge sa naznačenim iznosima i principima njihovog određivanja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4/t-5",
+       "tekst": "5) način obračuna, naplate i obezbeđenja plaćanja (instrumenti osiguranja), koji uključuje vremenske rokove, način dostavljanja računa i postupak prigovora na isporučeni račun (reklamacija);"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4/t-6",
+       "tekst": "6) naknade zbog neizvršenja ugovornih obaveza."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda sadrži sledeće priloge:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-5/t-1",
+       "tekst": "1) obrazac izjave o poverljivosti;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-5/t-2",
+       "tekst": "2) tekst bankarske garancije ili drugog sredstva obezbeđenja plaćanja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-5/t-3",
+       "tekst": "3) kontakt podatke."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Standardna ponuda za uslugu terminacije poziva u javnoj fiksnoj telefonskoj mreži (međupovezivanje)",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda za pružanje usluga na veleprodajnom tržištu terminacije poziva u javnoj fiksnoj telefonskoj mreži (međupovezivanje) sadrži opšte odredbe, tehničke uslove, komercijalne uslove i odgovarajuće priloge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-1"
+    },
+    {
+     "tekst": "Sadržaj opštih odredaba standardne ponude iz stava 1. ovog člana uređen je članom 5. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-2"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži sledeće tehničke uslove za usluge terminacije poziva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-1",
+       "tekst": "1) podatke o mreži i ostaloj infrastrukturi koji su neophodni za međupovezivanje:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-1/pt-1",
+         "tekst": "(1) arhitektura međupovezivanja;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-1/pt-2",
+         "tekst": "(2) interfejsi, signalizacija i protokoli za sve tipove povezivanja;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-1/pt-3",
+         "tekst": "(3) sinhronizacija;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-1/pt-4",
+         "tekst": "(4) sistemi prenosa;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-1/pt-5",
+         "tekst": "(5) ostali tehnički uslovi koji su neophodni za međupovezivanje (smeštaj opreme, prenosni put i dr.);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-2",
+       "tekst": "2) uspostava međupovezivanja (pristupne tačke, vodovi i način međupovezivanja);"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-3",
+       "tekst": "3) način i uslovi održavanja kvaliteta usluge, kao i nivo usluge koja se pruža;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3/t-4",
+       "tekst": "4) procedure prilikom izmena u komunikacionoj mreži privrednog subjekta sa ZTS."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-3"
+    },
+    {
+     "tekst": "Komercijalni uslovi standardne ponude iz stava 1. ovog člana uređeni su članom 5. stav 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži priloge navedene u članu 5. stav 5. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-5/t-1",
+       "tekst": "1) spisak i adrese pristupnih tačaka za međupovezivanje;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-5/t-2",
+       "tekst": "2) obrasce zahteva za pregovore i otkazivanje usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-5/t-3",
+       "tekst": "3) obrazac zahteva za otklanjanje kvara/smetnje;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-5/t-4",
+       "tekst": "4) obrazac za planiranje kapaciteta međupovezivanja."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Standardna ponuda za uslugu terminacije poziva u mobilnoj mreži (međupovezivanje)",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda za pružanje usluga na veleprodajnom tržištu terminacije poziva u mobilnoj mreži (međupovezivanje) sadrži opšte odredbe, tehničke uslove, komercijalne uslove i odgovarajuće priloge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-1"
+    },
+    {
+     "tekst": "Sadržaj opštih odredaba standardne ponude iz stava 1. ovog člana uređen je članom 5. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-2"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži sledeće tehničke uslove za uslugu terminacije poziva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-1",
+       "tekst": "1) podatke o mreži i ostaloj infrastrukturi koji su neophodni za međupovezivanje:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-1/pt-1",
+         "tekst": "(1) arhitektura međupovezivanja;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-1/pt-2",
+         "tekst": "(2) interfejsi, signalizacija i protokoli za sve tipove povezivanja;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-1/pt-3",
+         "tekst": "(3) sinhronizacija;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-1/pt-4",
+         "tekst": "(4) sistemi prenosa;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-1/pt-5",
+         "tekst": "(5) ostali tehnički uslovi koji su neophodni za međupovezivanje (smeštaj opreme, prenosni put i dr.);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-2",
+       "tekst": "2) uspostava međupovezivanja (pristupne tačke, vodovi i način međupovezivanja);"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-3",
+       "tekst": "3) način i uslovi održavanja kvaliteta usluge, kao i nivo usluge koja se pruža"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3/t-4",
+       "tekst": "4) procedure prilikom izmena u komunikacionoj mreži privrednog subjekta sa ZTS."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-3"
+    },
+    {
+     "tekst": "Komercijalni uslovi standardne ponude iz stava 1. ovog člana uređeni su u skladu sa članom 5. stav 4. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži priloge navedene u članu 5. stav 5. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-5/t-1",
+       "tekst": "1) spisak i adrese pristupnih tačaka za međupovezivanje;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-5/t-2",
+       "tekst": "2) obrasce zahteva za pregovore i otkazivanje usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-5/t-3",
+       "tekst": "3) obrazac zahteva za otklanjanje kvara/smetnje;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-5/t-4",
+       "tekst": "4) obrazac za planiranje kapaciteta međupovezivanja."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Standardna ponuda za uslugu raščlanjenog pristupa lokalnoj petlji",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda za uslugu raščlanjenog pristupa lokalnoj petlji sadrži opšte odredbe, tehničke uslove, komercijalne uslove i odgovarajuće priloge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-1"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži opšte odredbe uređene članom 5. stav 2. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2/t-1",
+       "tekst": "1) uslove prelaska privrednog subjekta korisnika usluge sa potpunog na deljeni raščlanjeni pristup lokalnoj petlji i obrnuto;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2/t-2",
+       "tekst": "2) uslove korišćenja infrastrukture;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2/t-3",
+       "tekst": "3) uslove pristupa za osoblje privrednog subjekta korisnika;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2/t-4",
+       "tekst": "4) procedure za obaveštavanje i usklađivanje rada usled planiranih promena u mreži i infrastrukturi;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2/t-5",
+       "tekst": "5) prava i obaveze privrednih subjekata u odnosu na krajnjeg korisnika;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2/t-6",
+       "tekst": "6) opis usluge potpunog i deljenog raščlanjenog pristupa lokalnoj petlji, odnosno potpetlji sa spiskom svih elemenata, opreme i dokumentacije koji su vezani za datu uslugu."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-2"
+    },
+    {
+     "tekst": "Tehnički uslovi standardne ponude iz stava 1. ovog člana sadrže sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3/t-1",
+       "tekst": "1) uslove pristupa i korišćenja lokalne petlje sa tehničkim opisima za potpuni raščlanjeni pristup koji obuhvataju: raspoloživost, prenosne tehnologije, interfejse, fizičke preduslove, upotrebu svakog priključka, operativnu rezervu i definisanje tačke razgraničenja međusobne odgovornosti;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3/t-2",
+       "tekst": "2) uslove pristupa i korišćenja lokalne petlje sa tehničkim opisima za deljeni raščlanjeni pristup koji obuhvataju: odgovornost za tehničku opremu, interfejse i upotrebu gornjeg frekvencijskog opsega za prenos podataka;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3/t-3",
+       "tekst": "3) uslove koji se odnose na zaštitu od uticaja štetnih smetnji i elektromagnetsku kompatibilnost;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3/t-4",
+       "tekst": "4) opis i uslove pristupa informacionom sistemu u cilju efikasnog sprovođenja usluge raščlanjenog pristupa lokalnoj petlji, pri čemu ovaj sistem treba da omogući privrednom subjektu korisniku: slanje i praćenje zahteva, prijavljivanje smetnji i uvid u izdate račune;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3/t-5",
+       "tekst": "5) načine i uslove prilikom ispitivanja interoperabilnosti;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3/t-6",
+       "tekst": "6) načine i uslove održavanja kvaliteta usluge, kao i nivo usluge koja se pruža."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-3"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži komercijalne uslove uređene članom 5. stav 4. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-1",
+       "tekst": "1) cene usluga koje sadrže definisani obim radova, spisak svih elemenata, opreme i dokumentacije koji su uključeni u pružanje određene usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2",
+       "tekst": "2) cene za:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2/pt-1",
+         "tekst": "(1) jednokratnu naknadu za uspostavu pojedinačnog raščlanjenog pristupa lokalnoj petlji;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2/pt-2",
+         "tekst": "(2) mesečnu naknadu za raščlanjeni pristup lokalnoj petlji;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2/pt-3",
+         "tekst": "(3) otkazivanje i isključenje;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2/pt-4",
+         "tekst": "(4) povlačenje zahteva;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2/pt-5",
+         "tekst": "(5) prelazak sa deljenog na potpuni raščlanjeni pristup;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4/t-2/pt-6",
+         "tekst": "(6) neosnovani zahtev za otklanjanje smetnje."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži priloge u skladu sa članom 5. stav 5. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-5/t-1",
+       "tekst": "1) zahtev privrednog subjekta za sklapanje ugovora o raščlanjenom pristupu lokalnoj petlji;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-5/t-2",
+       "tekst": "2) obrazac zahteva za pojedinačni raščlanjeni pristup lokalnoj petlji;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-5/t-3",
+       "tekst": "3) izjavu pretplatnika o nameri sklapanja ugovora sa privrednim subjektom korisnikom;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-5/t-4",
+       "tekst": "4) obrazac zahteva za otklanjanje kvara/smetnje."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Standardna ponuda za usluge pristupa elementima mreže i pripadajućim sredstvima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda za usluge pristupa elementima mreže i pripadajućim sredstvima (kolokacija, pristup kablovskoj kanalizaciji i iznajmljivanje optičkog vlakna bez prenosne opreme (dark fiber)) sadrži opšte odredbe, tehničke i komercijalne uslove i odgovarajuće priloge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-1"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži opšte odredbe uređene članom 5. stav 2. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-1",
+       "tekst": "1) uslove za kolokaciju koja može biti fizička, virtuelna ili udaljena kolokacija;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-2",
+       "tekst": "2) uslove korišćenja prateće infrastrukture;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-3",
+       "tekst": "3) pravila korišćenja kolokacijskog prostora;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-4",
+       "tekst": "4) uslove pristupa za osoblje privrednog subjekta korisnika;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-5",
+       "tekst": "5) uslove postavljanja i korišćenja kablovske kanalizacije;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-6",
+       "tekst": "6) uslove iznajmljivanja optičkog vlakna bez prenosne opreme (dark fiber);"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2/t-7",
+       "tekst": "7) procedure za obaveštavanje i usklađivanje rada usled planiranih promena u mreži i infrastrukturi."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-2"
+    },
+    {
+     "tekst": "Tehnički uslovi standardne ponude iz stava 1. ovog člana sadrže sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-1",
+       "tekst": "1) uslove za uspostavljanje i otkazivanje usluge kolokacije;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-2",
+       "tekst": "2) uslove za priključenje na elektronsku komunikacionu mrežu i energetsko napajanje;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-3",
+       "tekst": "3) uslove za raspodelu prostora na lokacijama gde je prostor za kolokaciju ograničen i definisanje alternativnih tehničkih uslova pristupa i upotrebe lokalnih petlji;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-4",
+       "tekst": "4) uslove za postavljanje i korišćenje kablovske kanalizacije i moguća ograničenja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-5",
+       "tekst": "5) uslove za uspostavljanje i korišćenje usluge iznajmljivanja optičkog vlakna bez prenosne opreme (dark fiber);"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-6",
+       "tekst": "6) uslove koji se odnose na zaštitu od uticaja štetnih smetnji i elektromagnetsku kompatibilnost;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-7",
+       "tekst": "7) način i uslove održavanja kvaliteta usluge, kao i nivo usluge koja se pruža;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-8",
+       "tekst": "8) moguća ograničenja upotrebe u kolokacijskim prostorima;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-9",
+       "tekst": "9) mere za zaštitu života i zdravlja ljudi;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3/t-10",
+       "tekst": "10) usklađenost sa zahtevima za zaštitu od požara."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-3"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži komercijalne uslove uređene članom 5. stav 4. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-4/t-1",
+       "tekst": "1) cene usluga zajedno sa definisanim obimom radova, spiskom svih elemenata, opreme i dokumentacije koji se pružaju ili iznajmljuju za tu uslugu;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-4/t-2",
+       "tekst": "2) cene za:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-4/t-2/pt-1",
+         "tekst": "(1) jednokratnu naknadu za uspostavu kolokacije;"
+        },
+        {
+         "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-4/t-2/pt-2",
+         "tekst": "(2) mesečnu naknadu za kolokaciju, pristup kablovskoj kanalizaciji i iznajmljivanje optičkog vlakna bez prenosne opreme (dark fiber)."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži priloge u skladu sa članom 5. stav 5. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-5/t-1",
+       "tekst": "1) zahtev za pružanje usluga kolokacije;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-5/t-2",
+       "tekst": "2) zahtev za iznajmljivanje kablovske kanalizacije;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-5/t-3",
+       "tekst": "3) obrazac zahteva za otklanjanje kvara/smetnje."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Standardna ponuda za usluge širokopojasnog pristupa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda za usluge širokopojasnog pristupa sadrži opšte odredbe, tehničke uslove, komercijalne uslove i odgovarajuće priloge.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-1"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži opšte odredbe uređene članom 5. stav 2. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-2/t-1",
+       "tekst": "1) uslove za aktivaciju i pružanje usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-2/t-2",
+       "tekst": "2) moguće razloge za odbijanje zahteva i/ili obustavljanje pružanja usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-2/t-3",
+       "tekst": "3) postupak migracije privrednog subjekta korisnika između usluga;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-2/t-4",
+       "tekst": "4) procedure za obaveštavanje i usklađivanje rada usled planiranih promena u mreži."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-2"
+    },
+    {
+     "tekst": "Tehnički uslovi standardne ponude iz stava 1. ovog člana sadrže sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-1",
+       "tekst": "1) načini realizacije usluge širokopojasnog pristupa;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-2",
+       "tekst": "2) tačke pristupa za sve vrste usluga širokopojasnog pristupa;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-3",
+       "tekst": "3) vrste i opis raspoloživih interfejsa i pripadajućih protokola;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-4",
+       "tekst": "4) vrste pristupnih vodova;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-5",
+       "tekst": "5) standardni nivo usluge u pogledu uspostavljanja pristupa i prenosa podataka, autentifikacije i prenosa podataka;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-6",
+       "tekst": "6) uslove i način povezivanja privrednog subjekta korisnika na elektronsku komunikacionu mrežu privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-7",
+       "tekst": "7) tehnički zahtevi za terminalnu opremu koja je kompatibilna sa opremom privrednog subjekta sa ZTS;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-8",
+       "tekst": "8) uslove pristupa sistemima operativne podrške, informacionim sistemima i bazama podataka;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-9",
+       "tekst": "9) način i uslove održavanja kvaliteta usluge, kao i nivo usluge koja se pruža;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-10",
+       "tekst": "10) postupak migracije privrednog subjekta korisnika između usluga;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3/t-11",
+       "tekst": "11) referentne uslove ugovora o korišćenju usluge širokopojasnog pristupa koji uključuju održavanje, utvrđivanje i otklanjanje smetnji, privremenu i/ili trajnu obustavu pružanja usluge."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-3"
+    },
+    {
+     "tekst": "Komercijalni uslovi standardne ponude iz stava 1. ovog člana uređeni su u skladu sa članom 5. stav 4. ovog pravilnika, a obuhvataju i cene za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-4/t-1",
+       "tekst": "1) jednokratnu naknadu za obezbeđenje pojedinačnog širokopojasnog pristupa;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-4/t-2",
+       "tekst": "2) mesečnu naknadu za uslugu širokopojasnog pristupa po priključku koja isključuje link za isporuku saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-4/t-3",
+       "tekst": "3) mesečnu naknadu za zakup linka za isporuku saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-4/t-4",
+       "tekst": "4) mesečnu naknadu za posebne logičke kanale za uslugu distribucije medijskih sadržaja (uključujući uslugu videa na zahtev), kao i za pružanje govorne usluge;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-4/t-5",
+       "tekst": "5) ostale naknade za pružanje usluge širokopojasnog pristupa."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-4"
+    },
+    {
+     "tekst": "Standardna ponuda iz stava 1. ovog člana sadrži priloge u skladu sa članom 5. stav 5. ovog pravilnika, kao i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-5/t-1",
+       "tekst": "1) popis regionalnih pristupnih tačaka;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-5/t-2",
+       "tekst": "2) zahtev za uslugu širokopojasnog pristupa;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-5/t-3",
+       "tekst": "3) obrazac za postupak migracije privrednog subjekta korisnika na druge tehnologije preko kojih se može pružati usluga;"
+      },
+      {
+       "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-5/t-4",
+       "tekst": "4) obrazac zahteva za otklanjanje kvara/smetnje."
+      }
+     ],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10/st-5"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Način objavljivanja i izmene standardne ponude",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardna ponuda je podložna izmenama, u skladu sa tehnološkim izmenama i promenama na tržištu.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-1"
+    },
+    {
+     "tekst": "Privredni subjekt sa ZTS je u obavezi da svaku izmenu standardne ponude objavi na svojoj veb prezentaciji i istovremeno je dostavi Regulatoru elektronskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-2"
+    },
+    {
+     "tekst": "Standardna ponuda i izmenjena standardna ponuda koja je sačinjena u skladu sa Zakonom, ovim pravilnikom i drugim aktima Regulatora, počinje da se primenjuje prvog dana kalendarskog meseca koji sledi nakon isteka 30 dana od dana njenog objavljivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-3"
+    },
+    {
+     "tekst": "Ukoliko Regulator utvrdi da standardna ponuda nije sačinjena u skladu sa Zakonom, ovim pravilnikom i drugim aktima Regulatora, Regulator može zahtevati izmenu standardne ponude.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-4"
+    },
+    {
+     "tekst": "Privredni subjekt sa ZTS je dužan da izmeni standardnu ponudu u skladu sa zahtevom Regulatora, odnosno da otkloni nedostatke na koje Regulator ukaže i da tako izmenjenu standardnu ponudu objavi u najkraćem roku i dostavi je Regulatoru elektronskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-5"
+    },
+    {
+     "tekst": "Izmenjena standardna ponuda iz prethodnog stava počinje da se primenjuje prvog dana kalendarskog meseca koji sledi nakon isteka 30 dana od dana njenog objavljivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-6"
+    },
+    {
+     "tekst": "Regulator objavljuje standardne ponude na svojoj veb prezentaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-7"
+    },
+    {
+     "tekst": "Ugovori zaključeni na osnovu uslova iz standardne ponude usklađuju se sa novom ili izmenjenom standardnom ponudom u roku od 30 dana od dana početka primene odgovarajuće standardne ponude.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11/st-8"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prelazne i završna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o minimalnom sadržaju, nivou detaljnosti i načinu objavljivanja standardnih ponuda („Službeni glasnik RS”, broj 36/19).",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Standardne ponude koje su na snazi u trenutku stupanja na snagu ovog pravilnika ostaju da važe do stupanja na snagu novih ili izmenjenih standardnih ponuda ili do stavljanja ovih standardnih ponuda van snage aktom Regulatora.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-minimalnom-sadrzaju-nivou-detaljnosti-i-nacinu-objavljivanja-standardnih-ponud/cl-14"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "14",
+   "tekst": [
+    "Broj 1-03-3400-8/23-1",
+    "U Beogradu, 26. septembra 2023. godine",
+    "Predsednik Saveta,",
+    "Dragan Kovačević, s.r."
+   ]
+  }
+ ]
+}

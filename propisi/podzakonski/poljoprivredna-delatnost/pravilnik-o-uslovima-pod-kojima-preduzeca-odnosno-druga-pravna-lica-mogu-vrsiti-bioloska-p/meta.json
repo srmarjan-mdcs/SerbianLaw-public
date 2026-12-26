@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-uslovima-pod-kojima-preduzeca-odnosno-druga-pravna-lica-mogu-vrsiti-bioloska-p",
+  "naziv": "Pravilnik o uslovima pod kojima preduzeća, odnosno druga pravna lica mogu vršiti biološka predispitivanja i ispitivanja fizičkih, hemijskih i bioloških svojstava sredstava za zaštitu bilja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 32. stav 4. i člana 38. Zakona o zaštiti bilja od bolesti i štetočina koje ugrožavaju celu zemlju (“Službeni list SFRJ”, br. 74/89), savezni sekretar za poljoprivredu donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/718cde22-08fe-4005-a31e-511421f22d93",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/718cde22-08fe-4005-a31e-511421f22d93?lawActId=425718",
+    "pis_guid": "718cde22-08fe-4005-a31e-511421f22d93",
+    "pis_id": 425718,
+    "verzija_guid": "EBB01447-B6EE-4FBF-BBEC-3D79896D4462",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1991/36/3",
+    "glasnici_u_pis": [
+      "36/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "338c776a797ad6be79546677bc45ad9397df14094db531406e7f7b7a67b4fe02",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[36/1991].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

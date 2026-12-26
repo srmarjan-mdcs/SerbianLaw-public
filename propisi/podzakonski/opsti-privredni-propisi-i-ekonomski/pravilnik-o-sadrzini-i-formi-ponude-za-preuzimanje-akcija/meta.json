@@ -1,0 +1,64 @@
+{
+  "id": "pravilnik-o-sadrzini-i-formi-ponude-za-preuzimanje-akcija",
+  "naziv": "Pravilnik o sadržini i formi ponude za preuzimanje akcija",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-preuzimanju-akcionarskih-drustava",
+      "clanovi": [
+        "18",
+        "22",
+        "36",
+        "37",
+        "40",
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/32e359c0-975e-4b71-8f9c-10278d6298df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/32e359c0-975e-4b71-8f9c-10278d6298df?lawActId=420545",
+    "pis_guid": "32e359c0-975e-4b71-8f9c-10278d6298df",
+    "pis_id": 420545,
+    "verzija_guid": "95E1FD0E-91B5-4AFB-B7F5-781874A147ED",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2017/7/1",
+    "glasnici_u_pis": [
+      "7/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b6cc4a267630a0745704c9de84814e6a861f444ae6ee76b8ce2cf895bb6ab637",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

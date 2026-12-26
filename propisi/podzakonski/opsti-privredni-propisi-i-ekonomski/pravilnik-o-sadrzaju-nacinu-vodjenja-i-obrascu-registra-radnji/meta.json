@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-sadrzaju-nacinu-vodjenja-i-obrascu-registra-radnji",
+  "naziv": "Pravilnik o sadržaju, načinu vođenja i obrascu registra radnji",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički sekretarijat za industriju, energetiku i građevinarstvo",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 21. Zakona o ličnom radu („Službeni glasnik SRS“, broj 54/89)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7492a7a-2644-4da8-ba7f-d4e7e875cb3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7492a7a-2644-4da8-ba7f-d4e7e875cb3c?lawActId=425339",
+    "pis_guid": "e7492a7a-2644-4da8-ba7f-d4e7e875cb3c",
+    "pis_id": 425339,
+    "verzija_guid": "E6869488-3EA9-4CC1-90C3-30EA520C016D",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1990/10/1",
+    "glasnici_u_pis": [
+      "10/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "63b4a42dbcfc83c60157dff92fb615012a586b0bedbabdd4768f8d4e8654fc2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[10/1990].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 10/1990"
+    }
+  ]
+}

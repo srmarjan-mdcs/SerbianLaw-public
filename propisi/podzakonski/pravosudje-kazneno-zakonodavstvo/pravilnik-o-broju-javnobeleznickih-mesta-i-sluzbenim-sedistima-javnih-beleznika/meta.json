@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-broju-javnobeleznickih-mesta-i-sluzbenim-sedistima-javnih-beleznika",
+  "naziv": "Pravilnik o broju javnobeležničkih mesta i službenim sedištima javnih beležnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnom-beleznistvu",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-21"
+    },
+    {
+      "broj": "34/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/caf3850e-32c8-4536-ad59-5fb92d86b258",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/caf3850e-32c8-4536-ad59-5fb92d86b258?lawActId=439965",
+    "pis_guid": "caf3850e-32c8-4536-ad59-5fb92d86b258",
+    "pis_id": 439965,
+    "verzija_guid": "aa417c87-a797-4f01-a9e7-b537d4ad3cc5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/91/4",
+    "glasnici_u_pis": [
+      "91/2024",
+      "34/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e70b85f73616d3183a2d68f137df78211510420964aa2426bd06b5ca1bfeb0f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

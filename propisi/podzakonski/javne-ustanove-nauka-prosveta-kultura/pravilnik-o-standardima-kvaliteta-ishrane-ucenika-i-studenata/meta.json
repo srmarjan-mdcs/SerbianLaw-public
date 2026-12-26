@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-standardima-kvaliteta-ishrane-ucenika-i-studenata",
+  "naziv": "Pravilnik o standardima kvaliteta ishrane učenika i studenata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete i nauke",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ucenickom-i-studentskom-standardu",
+      "clanovi": [
+        "26"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/970b5de5-bd71-41dd-84f5-f5380b42c882",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/970b5de5-bd71-41dd-84f5-f5380b42c882?lawActId=420016",
+    "pis_guid": "970b5de5-bd71-41dd-84f5-f5380b42c882",
+    "pis_id": 420016,
+    "verzija_guid": "52B5C5BE-0708-42AE-A2CD-7C75B64371BE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/67/7",
+    "glasnici_u_pis": [
+      "67/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66499885de783043824991a66b8c23314e2918e7a6663350933291ce044190e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 812 znakova"
+    }
+  ]
+}

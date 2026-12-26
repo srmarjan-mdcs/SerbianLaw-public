@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-odrzavanju-gornjeg-i-donjeg-stroja-zeleznickih-pruga",
+  "naziv": "Pravilnik o održavanju gornjeg i donjeg stroja železničkih pruga",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "28"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "39/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/926f28d1-49b7-42d3-9d06-cab61589fe13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/926f28d1-49b7-42d3-9d06-cab61589fe13?lawActId=435517",
+    "pis_guid": "926f28d1-49b7-42d3-9d06-cab61589fe13",
+    "pis_id": 435517,
+    "verzija_guid": "645804F5-D981-45CD-893D-5E5678EF45AD",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/39/2",
+    "glasnici_u_pis": [
+      "39/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a998f088332bd9fdfb2614c88a954f06416a29e505d00577c468338d128cbbc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

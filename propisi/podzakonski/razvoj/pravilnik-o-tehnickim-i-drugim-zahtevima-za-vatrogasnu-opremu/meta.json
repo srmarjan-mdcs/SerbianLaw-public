@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-tehnickim-i-drugim-zahtevima-za-vatrogasnu-opremu",
+  "naziv": "Pravilnik o tehničkim i drugim zahtevima za vatrogasnu opremu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/857ef674-78af-4dd8-a34c-f2b0f836e718",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/857ef674-78af-4dd8-a34c-f2b0f836e718?lawActId=419073",
+    "pis_guid": "857ef674-78af-4dd8-a34c-f2b0f836e718",
+    "pis_id": 419073,
+    "verzija_guid": "EABF4B4C-7A18-4DDA-AB7F-F479B7DD903B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/74/7",
+    "glasnici_u_pis": [
+      "74/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4bbdd88f01df572815fa9203da7df989d1584b5a283d77324209e408a76189ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

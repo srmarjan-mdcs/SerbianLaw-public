@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-za-izvrsenje-zakona-o-partizanskoj-spomenici-1941-preciscen-tekst",
+  "naziv": "Pravilnik za izvršenje Zakona o „Partizanskoj spomenici 1941.\" (prečišćen tekst)",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/1946",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "50/1957",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1957-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/1957",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b5868125-2af5-4a42-b404-adcd7fb0c281",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b5868125-2af5-4a42-b404-adcd7fb0c281?lawActId=423558",
+    "pis_guid": "b5868125-2af5-4a42-b404-adcd7fb0c281",
+    "pis_id": 423558,
+    "verzija_guid": "A534D2C3-2220-4DB8-973F-9D9E5A257C3F",
+    "eli": "/eli/rep/slfnrj/vlada/pravilnik/1946/62/1",
+    "glasnici_u_pis": [
+      "62/1946",
+      "50/1957"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "54be232d1f741cdee8308180a20db48e1652b1ae8d3763942f8a997f503e9a7c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[62/1946].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 50/1957; registar: 62/1946, 50/1957"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    },
+    {
+      "kod": "osnov_nepoznat",
+      "opis": "ni PIS ni uvod akta ne navode osnov donošenja"
+    }
+  ]
+}

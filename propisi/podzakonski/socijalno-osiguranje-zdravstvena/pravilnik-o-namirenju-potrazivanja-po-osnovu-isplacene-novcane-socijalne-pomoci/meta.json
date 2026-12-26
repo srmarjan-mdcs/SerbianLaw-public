@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-namirenju-potrazivanja-po-osnovu-isplacene-novcane-socijalne-pomoci",
+  "naziv": "Pravilnik o namirenju potraživanja po osnovu isplaćene novčane socijalne pomoći",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-socijalnoj-zastiti",
+      "clanovi": [
+        "82",
+        "106"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f2982204-8186-49db-b321-1dc2ea6e1b4c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f2982204-8186-49db-b321-1dc2ea6e1b4c?lawActId=416768",
+    "pis_guid": "f2982204-8186-49db-b321-1dc2ea6e1b4c",
+    "pis_id": 416768,
+    "verzija_guid": "E0AF0BF4-7165-42BE-AE35-56CBF7FBBD0A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/58/1",
+    "glasnici_u_pis": [
+      "58/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78eead8d2606518d2c445a9eb81fbe518b8c15c792c412c67f5e6f9237e9fe5a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registra-proizvodjaca-sadnog-materijala-vocaka-vino",
+  "naziv": "Pravilnik o sadržini i načinu vođenja Registra proizvođača sadnog materijala voćaka, vinove loze i hmelja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 7. stav 2. Zakona o sadnom materijalu voćaka, vinove loze i hmelja („ Službeni glasnik RS”, broj 18/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ed04590-e935-443c-a5d8-4d0df5af14d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ed04590-e935-443c-a5d8-4d0df5af14d9?lawActId=229417",
+    "pis_guid": "8ed04590-e935-443c-a5d8-4d0df5af14d9",
+    "pis_id": 229417,
+    "verzija_guid": "79D73047-4F69-4CA8-9E00-E6ED32E2EE7F",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/29/3",
+    "glasnici_u_pis": [
+      "29/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1135507768075be1442e9dd3c749efae241a72ea3340f9024cb7e03ca25f935d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[29/2006].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 29/2006"
+    }
+  ]
+}

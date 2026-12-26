@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-uslovima-i-postupku-za-izdavanje-dozvole-za-koriscenje-helidroma",
+  "naziv": "Pravilnik o uslovima i postupku za izdavanje dozvole za korišćenje helidroma",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "16",
+        "107",
+        "108",
+        "118",
+        "120",
+        "122",
+        "124",
+        "125",
+        "134",
+        "239",
+        "249"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1f11eff8-affd-49bd-8b42-461771a4640b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1f11eff8-affd-49bd-8b42-461771a4640b?lawActId=427494",
+    "pis_guid": "1f11eff8-affd-49bd-8b42-461771a4640b",
+    "pis_id": 427494,
+    "verzija_guid": "AD8C9FFB-C5A3-4476-B1F6-2DAD2F2D6052",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/103/1",
+    "glasnici_u_pis": [
+      "103/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6456c92cc47c40e10e10c0cba424f8bf537422108740e85ee097c197fcb8f51d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

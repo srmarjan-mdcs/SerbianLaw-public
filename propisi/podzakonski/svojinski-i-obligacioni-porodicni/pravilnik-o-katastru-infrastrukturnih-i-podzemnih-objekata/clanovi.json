@@ -1,0 +1,1773 @@
+{
+ "akt": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata",
+ "verzija": "100/2026",
+ "uvod": [
+  "Na osnovu člana 181. stav 2. tačka 10) Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon, 41/18 – dr. zakon, 9/20 – dr. zakon, 92/23 i 91/25),",
+  "Direktor Republičkog geodetskog zavoda donosi",
+  "PRAVILNIK",
+  "o katastru infrastrukturnih i podzemnih objekata",
+  "\"Službeni glasnik RS\", broj 100 od 21. oktobra 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "100/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se tehnički normativi, metode i način rada u postupku premera i održavanja katastra infrastrukturnih i podzemnih objekata (u daljem tekstu: katastar infrastrukture).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Infrastrukturni i podzemni objekti",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Infrastrukturni objekti koji su predmet premera, odnosno geodetskog merenja jesu podzemni i nadzemni objekti saobraćajne infrastrukture (kopneni, vodni i vazdušni saobraćaj), elektronskih komunikacionih mreža, podzemne i nadzemne instalacije (vodovi), sa pripadajućim uređajima i postrojenjima.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-1"
+    },
+    {
+     "tekst": "Vodovi iz stava 1. ovog pravilnika su podzemne i nadzemne instalacije vodovodne, kanalizacione i drenažne, toplovodne, elektroenergetske, elektronske komunikacione (telekomunikacione), naftovodne i gasovodne mreže, koje služe za protok, odnosno proizvodnju materije, energije i signala, a koje se prikazuju tačkom, linijom ili poligonom.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-2"
+    },
+    {
+     "tekst": "U pripadajuće uređaje i postrojenja iz stava 1. ovog člana spadaju uređaji koji su izgrađeni na infrastrukturnom objektu, i koji omogućavaju njegovo funkcionisanje i celishodno korišćenje, a ne mogu se odvojiti od infrastrukturnog objekta bez uništenja ili značajnog oštećenja (potpuno inkorporisani delovi infrastrukturnog objekta).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-3"
+    },
+    {
+     "tekst": "Uređaji koji su izgrađeni na infrastrukturnom objektu i koji omogućavaju njegovo funkcionisanje i celishodno korišćenje, a mogu se odvojiti od infrastrukturnog objekta bez uništenja ili značajnog oštećenja, smatraju se pokretnim stvarima i nisu predmet geodetskog merenja, odnosno upisa u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-4"
+    },
+    {
+     "tekst": "Zajednički objekti, u smislu ovog pravilnika, su objekti u kojima se nalazi više vrsta infrastrukturnih objekata.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-5"
+    },
+    {
+     "tekst": "Podzemni objekat, u smislu ovog pravilnika, jeste samostalan objekat koji je u potpunosti izgrađen pod zemljom ili delimično i iznad zemlje ako se njegova funkcionalna namena ostvaruje pod zemljom.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-6"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Jedinstveni matični broj infrastrukturnog i podzemnog objekta",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za svaki infrastrukturni i podzemni objekat pojedinačno određuje se i upisuje u katastar infrastrukture jedinstveni matični broj infrastrukturnog/podzemnog objekta (u daljem tekstu: JMBI).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-3/st-1"
+    },
+    {
+     "tekst": "JMBI jeste jedinstvena oznaka identifikacionih podataka o infrastrukturnom i podzemnom objektu na teritoriji Republike Srbije. U postupku upisa u katastar infrastrukture JMBI se dodeljuje automatski.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-3/st-2"
+    },
+    {
+     "tekst": "JMBI prati životni ciklus infrastrukturnog i podzemnog objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-3/st-3"
+    },
+    {
+     "tekst": "Ako dođe do rekonstrukcije infrastrukturnog objekta, odnosno do promena na infrastrukturnom i podzemnom objektu kome je utvrđen JMBI (deoba i spajanje, pripajanje dela objekta drugom objektu, izmeštanje dela objekta ili delimično uklanjanje objekta), u postupku upisa promene za taj objekat se određuje novi JMBI, a prethodno dodeljeni JMBI se arhivira u katastru infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-3/st-4"
+    },
+    {
+     "tekst": "Ako dođe do uklanjanja infrastukturnog objekta u celosti, u postupku upisa promene prethodno dodeljeni JMBI arhivira se u katastru infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-3/st-5"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Struktura JMBI",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "JMBI se sastoji od trinaest karaktera koji potiču iz dve grupe podataka, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-4/st-1/t-1",
+       "tekst": "1) I grupa – identifikator vrste infrastrukturnog objekta, odnosno teme kojoj pripada u katastru infrastrukture;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-4/st-1/t-2",
+       "tekst": "2) II grupa – jedinstveni identifikator u okviru teme kojoj infrastrukturni objekat pripada."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Podsistem GKIS",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Geoprostorni i drugi podaci o infrastrukturnim objektima, podaci o stvarnim i drugim pravima na njima, imaocima stvarnih prava i zabeležbama na infrastrukturnim objektima vode se u bazi podataka katastra infrastrukture kao podsistem geodetsko-katastarskog informacionog sistema (u daljem tekstu: GKIS) Republičkog geodetskog zavoda (u daljem tekstu: Zavod).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Izrada tehničke dokumentacije",
+   "deo": null,
+   "glava": "II. TEHNIČKA DOKUMENTACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička dokumetacija izrađuje se u skladu sa Zakonom o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon, 41/18 – dr. zakon, 9/20 – dr. zakon i 92/23 – u daljem tekstu: Zakon) i podzakonskim aktom kojim se uređuje tehnička dokumentacija za izvođenje geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-6/st-1"
+    },
+    {
+     "tekst": "Glavni projekat izrađuje se za potrebe izvođenja geodetskih radova premera infrastrukturnih i podzemnih objekata za jednu ili više vrsta infrastrukturnih i podzemnih objekata za područje definisano projektnim zadatkom.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Prethodni radovi i tehnički izveštaj",
+   "deo": null,
+   "glava": "II. TEHNIČKA DOKUMENTACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre izrade glavnog projekta iz člana 6. stav 2. ovog pravilnika vrše se prethodni radovi koji obuhvataju prikupljanje i analizu upotrebljivosti postojeće dokumentacije o infrastrukturnim i podzemnim objektima za potrebe geodetskog merenja, odnosno upisa u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-7/st-1"
+    },
+    {
+     "tekst": "Postojeća dokumentacija o infrastrukturnim i podzemnim objektima obuhvata: planove i karte, elaborate premera, tehničke projekte i izveštaje, dokumentaciju sa karakterističnim podacima o infrastrukturnom i podzemnom objektu, skice merenja pripadajućih uređaja i postrojenja, isprave koje predstavljaju osnov za upis prava i drugo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-7/st-2"
+    },
+    {
+     "tekst": "Na osnovu analize prikupljene dokumentacije iz stava 2. ovog člana izrađuje se tehnički izveštaj o prethodnim radovima u kome se naročito vrši ocena njihove upotrebljivosti (kompletnost, ažurnost, položajna tačnost i dr.).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Projektno rešenje",
+   "deo": null,
+   "glava": "II. TEHNIČKA DOKUMENTACIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Projektno rešenje geodetskih radova, kao sastavni deo glavnog projekta, sadrži: koncepciju radova, primenu propisane tačnosti za određena područja, postupak kontrole kvaliteta radova i ostvarenja propisane tačnosti, metodu merenja, geodetske referentne tačke i način prikupljanja podataka o infrastrukturnim i podzemnim objektima.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Prijava radova",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre početka izvođenja geodetskih radova na terenu u postupku održavanja katastra infrastrukture, geodetska organizacija dostavlja nadležnoj organizacionoj jedinici Zavoda izjavu o prihvatanju izvršenja geodetskih radova, koja istovremeno predstavlja prijavu radova geodetske organizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-9/st-1"
+    },
+    {
+     "tekst": "Izjava iz stava 1. ovog člana prilaže se uz elektronski zahtev za izdavanje podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-9/st-2"
+    },
+    {
+     "tekst": "Obrazac izjave iz stava 1. ovog člana odštampan je uz ovaj pravilnik i čini njegov sastavni deo (Prilog 2).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Preuzimanje podataka",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe izrade elaborata geodetskih radova, geodetska organizacija preuzima podatke o evidentiranim infrastrukturnim i podzemnim objektima za područje za koje se izrađuje elaborat iz baze podataka GKIS-a. Na skicama merenja prikazuju se ukinuti i napušteni infrastrukturni i podzemni objekti, ako postoje.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Geodetsko merenje",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predmet premera, odnosno geodetskog merenja su infrastrukturni i podzemni objekti koji su izgrađeni a nije izvršeno njihovo merenje ili merenje nije izvršeno u skladu sa propisanom tačnošću.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-11/st-1"
+    },
+    {
+     "tekst": "Podaci prikupljeni u postupku geodetskog merenja čine elaborat geodetskih radova i služe za upis u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-11/st-2"
+    },
+    {
+     "tekst": "Geodetsko merenje infrastrukturnih i podzemnih objekata vrši se u državnom referentnom sistemu koji je definisan zakonom kojim se uređuje državni premer i katastar i podzakonskim aktom kojim se uređuje oblast osnovnih geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Postojeći podaci o infrastrukturnim objektima",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postojeći podaci o infrastrukturnim objektima koji su po tačnosti u skladu sa odredbama ovog pravilnika, smatraju se upotrebljivim, čine elaborat geodetskih radova i koriste se za upis u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-12/st-1"
+    },
+    {
+     "tekst": "Podaci o infrastrukturnim objektima koji po tačnosti nisu u skladu sa odredbama ovog pravilnika, ne unose se u bazu podataka katastra infrastrukture i koriste se samo za potrebe pronalaženja i naknadnog merenja infrastrukturnog objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Otkrivanje podzemnih instalacija",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otkrivanje podzemnih vodova vrši se tragačem, otkopavanjem ili kombinovano tragačem i otkopavanjem.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-13/st-1"
+    },
+    {
+     "tekst": "Za pronalaženje postojećih podzemnih vodova mogu se koristiti pripadajući vidljivi nadzemni uređaji i postrojenja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-13/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Uređaji za pronalaženje vodova",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pripadajući vidljivi nadzemni uređaji i postrojenja pomoću kojih se pronalaze postojeći podzemni vodovi su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-14/st-1/t-1",
+       "tekst": "1) za cevaste vodove: zatvarači, poklopci, okna, komore i armature na cevima i druge belege;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-14/st-1/t-2",
+       "tekst": "2) za kablovske vodove: kablovska okna i komore, oznake na površini terena (stubovi, stubići i mesingane oznake) i druge belege."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-14/st-1"
+    },
+    {
+     "tekst": "Otvaranje poklopaca i drugih sličnih zatvarača, kao i proveru ulaza kablova u trafo-stanice, okna i komore vrši stručno lice određeno od strane imaoca prava na vodu, uz prisustvo lica koje vrši merenje voda.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Otkrivanje voda tragačem",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otkrivanje podzemnih vodova tragačem vrši se uz prisustvo lica koje vrši merenje voda.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-15/st-1"
+    },
+    {
+     "tekst": "Kada se otkrivanje voda vrši samo tragačem, bez otkopavanja voda, glavnim projektom premera vodova definiše se potrebna minimalna tačnost tragača i merenja, kako bi se obezbedila propisana tačnost.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-15/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Ispitivanje tragača",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispitivanje tragača se vrši na test poligonu, odnosno na trasi voda koji je izmeren pre zatrpavanja, u skladu sa procedurom ispitivanja tragača definisanom u glavnom projektu premera vodova, o čemu se sačinjava zapisnik.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-16/st-1"
+    },
+    {
+     "tekst": "Zapisnik iz stava 1. ovog člana sastavni je deo elaborata geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Otkopavanje trase podzemnog voda",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otkopavanje trase podzemnog voda vrši se na karakterističnim mestima, na osnovu podataka iz člana 10. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-1"
+    },
+    {
+     "tekst": "Karakteristična mesta na kojima se obavezno vrši otkopavanje trase voda, su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-1",
+       "tekst": "1) početna tačka, sve prelomne tačke voda i krajnja tačka voda u horizontalnom i vertikalnom smislu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-2",
+       "tekst": "2) mesta na krivoj liniji;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-3",
+       "tekst": "3) mesta na kojim je promenjena dimenzija ili materijal voda;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-4",
+       "tekst": "4) mesta račvanja primarnih – glavnih i sekundarnih – distribucionih vodova i nastavljanja voda;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-5",
+       "tekst": "5) tačke spajanja ili razdvajanja dva ili više vodova;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-6",
+       "tekst": "6) mesta ulaza, odnosno izlaza voda u okna, komore, zaštitne cevi i dr.;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2/t-7",
+       "tekst": "7) ukrštanje jedne ili više vrsta vodova."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-2"
+    },
+    {
+     "tekst": "Pronađena karakteristična mesta podzemnog voda iz stava 2. ovog člana obeležavaju se na površini zemlje na način definisan u glavnom projektu premera vodova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-3"
+    },
+    {
+     "tekst": "Otkopavanje trasa podzemnih vodova obezbeđuje imalac prava na vodu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17/st-4"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Infrastrukturni i podzemni objekti koji su predmet merenja",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U postupku merenja vodova mere se trase linijskih vodova na karakterističnim mestima iz člana 17. stav 2. ovog pravilnika i pripadajući uređaji i postrojenja, i to za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-1",
+       "tekst": "1) vodovodnu mrežu: reni bunari i cevasti bunari, rezervoari i vodotornjevi, pogoni za preradu vode, kontrolno-merna mesta, rasteretne komore, crpne stanice, cisterne kao stalni objekti, filterske instalacije, zatvarači, blindirane cevi, hidranti, vodovodna okna (sa vazdušnim ventilima, ispustima i regulatorima pritiska), katodna zaštita, vodovodni priključci do vodomera odnosno do ivice zgrade ako je vodomer u zgradi, fontane, javne česme, kaptaže, kontrolne komore, taložnici, prolaz cevovoda ispod ili iznad objekata, vodovodni tuneli, priključci do zida zgrade, kao i vodovodne konstrukcije na objektu (bez obzira da li je taj objekat predmet upisa u katastar infrastrukture ili katastar nepokretnosti);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-2",
+       "tekst": "2) kanalizacionu i drenažnu mrežu: crpne stanice, postrojenja za prečišćavanje otpadnih voda, istovarišta otpadnih voda (fekalija), kanalizacioni kanali opšteg (mešovitog) ili posebnog (separatnog) sistema, kanalizacioni kolektori, natkriveni prirodni vodotoci, ulični i drugi odvodnici sa priključcima do zida zgrade, septičke jame, galerije, reviziona okna, komore, ventilacioni otvori, slivnici za odvod atmosferske vode, taložnici, kolektorski izlivi u recipijent, prelivne brane, otvoreni odvodni kanali, podzemni pokriveni betonski bazeni za kišnicu (retenzija), ulični otvoreni kanali za odvođenje atmosferskih voda, interceptor (kanali ispod reka) sa sifonom, drenažne cevi, zatvoreni kanali, kontrolna okna, crpne stanice, slivnici i izlivi;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-3",
+       "tekst": "3) toplovodnu mrežu: toplane, kotlarnice, toplovodne stanice i podstanice, toplovodni kanali, cevovodi sa priključcima do zida zgrade, lira – kompenzator na trasi toplovoda, kontrolna okna ili komore sa zatvaračima i kontrolnim aparatima, cisterne tečnog goriva, kanali sa cevima za gorivo od cisterne do toplane – kotlarnice, drenaža – veza toplovodnog kanala sa kanalizacijom, toplodalekovodi – vazdušni cevovodi na stubovima odnosno uporištima, oznake upozorenja (stubići, kape) na površini zemljišta i priključci do zida zgrade;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-4",
+       "tekst": "4) elektroenergetsku mrežu: hidroelektrane i termoelektrane, solarne elektrane (solarni paneli), vetropark (vetroelektrane), elektrana na biomasu (bioelektrana) i druga postrojenja za proizvodnju električne energije, trafostanice, transformatorske stanice (otvorene transformatorske stanice mere se tako što se meri zaštitna ograda postrojenja kao i ulazni i izlazni portal koji se prikazuju kao detaljne tačke), električno postrojenje na otvorenom prostoru, ispravljačke i pretvaračke stanice, agregatne stanice, drugi građevinski objekti u funkciji elektroenergetskog sistema, nadzemni vodovi i stubovi za prenos električne energije visokog i niskog napona, javne (ulične) rasvete, kontaktni vodovi za javni gradski, železnički, rudnički i industrijski saobraćaj, stubovi za nošenje kontaktnih vodova, stubovi sa linijskim rastavljačima, reflektori i stubovi saobraćajne signalizacije (semafori i svetlosni saobraćajni znaci), podzemni vodovi (kablovi) visokog i niskog napona za prenos električne energije, javne rasvete, kablovi za potrebe vuče i regulisanja saobraćaja, elementi katodne zaštite, kablovska okna, kablovi u zaštitnoj cevi, kablovski razvodni ormari, priključni ormarići, kablovske spojnice, belege za kabl, rezerva kabla, kablovske glave za prelaz sa podzemne na nadzemnu mrežu, kontroleri, semaforska okna, uzemljenja transformatorskih stanica, solarni kandelabri, i drugi objekti i uređaji iste ili slične namene i priključci do zida zgrade, kao i elektroenergetski objekti i konstrukcije na objektu (bez obzira da li je taj objekat upisan u katastar infrastrukture ili katastar nepokretnosti);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-5",
+       "tekst": "5) elektronsku komunikacionu (telekomunikacionu) mrežu i sredstva: telefonske centrale i podcentrale, kablovska kanalizacija sa oknima i galerijama, bakarni kablovi i telekomunikacioni kablovi sa optičkim vlaknima (optički kablovi) u rovu, koaksijalni kablovi, informatički kablovi, telekomunikacioni ormari, pojačivačke kućice i kućišta (pojačivači signala), gasna kućišta i kućni priključci do zida zgrade, signalno-sigurnosni i tehnički uređaji (železničkog, drumskog i drugog saobraćaja), javne telefonske govornice, alarmni telefoni, telefoni na taksi stanicama, nadzemne linije sa telefonskim i telegrafskim stubovima, kamere za video nadzor, uređaji za daljinsko upravljanje sistemima, bežične veze (radio-relejni, antenski i televizijski stubovi i repetitori, elektronsko komunikaciona mreža sa radioantenama i predajnicima), elektronsko komunikacioni objekti i konstrukcije na objektu (bez obzira da li je taj objekat upisan u katastar infrastrukture ili katastar nepokretnosti) i dr.;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-6",
+       "tekst": "6) naftovodnu mrežu: bušotine, sabirni bušotinski vodovi, sabirne stanice, podzemni i nadzemni rezervoari, baklje, protivpožarne, otpremne i pumpne stanice, cevovodi, okna, čistačke stanice, blok-stanice, bočni ventili i zatvarači, elementi katodne zaštite, prolazi ispod i iznad objekata, odušne cevi, stubovi za obeležavanje trase sa stacionažom i oznake upozorenja, stanice i pumpe za snabdevanje gorivom i mazivom;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1/t-7",
+       "tekst": "7) gasovodnu mrežu: bušotine, sabirni, transportni i razvodni vodovi (gasovodi), protivpožarne i kompresorske stanice, okna, blok stanice, čistačke stanice, kondenzacioni lonci, bočni ventili, prolazi ispod i iznad objekata, odušne cevi i odušne kape, zatvarači, račva – van okna, stubovi za obeležavanje stacionaže trase, merno-regulacione stanice, redukcione stanice, mesta promene prečnika cevi, podzemni i nadzemni rezervoari, skladište prirodnog gasa i priključci do zida zgrade."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-1"
+    },
+    {
+     "tekst": "Industrijski vodovi (pepelovodi, produktovodi, vrelovodi, vodovi sa komprimovanim vazduhom i dr.) mere se na način koji je propisan za odgovarajuću vrstu voda iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-2"
+    },
+    {
+     "tekst": "Predmet geodetskog merenja su i zajednički objekti vodova: komunalni kolektori, tuneli, komore, okna, galerije i drugi objekti za smeštaj više vrsta vodova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-3"
+    },
+    {
+     "tekst": "U oblasti saobraćajne infrastrukture mere se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4/t-1",
+       "tekst": "1) kopneni saobraćaj, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4/t-1/pt-1",
+         "tekst": "(1) drumski saobraćaj: državni put I reda, državni put II reda, autoput, motoput, opštinski put, ulica, trg, nekategorisani put, kružni tok, most, podvožnjak, nadvožnjak, vijadukt, tunel, prateći i funkcionalni sadržaji puta (stanice za snabdevanje motornih vozila gorivom, mesta za punjenje vozila na električni pogon, naplatna stanica, autobuska stanica i podzemni prolaz (tunel za pešake);"
+        },
+        {
+         "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4/t-1/pt-2",
+         "tekst": "(2) železnički saobraćaj: železnička infrastruktura (mreža pruga, koloseci i železničke stanice), metro, tramvajska pruga – gradska železnica, kao i prateći objekti u njihovoj funkciji, mostovi, tuneli, nadvožnjaci, podvožnjaci i dr.;"
+        },
+        {
+         "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4/t-1/pt-3",
+         "tekst": "(3) vučnice: žičara, gondola, ski lift, drugi linijski infrastrukturni objekat koji vuče lica ili materijal sa odgovarajućom opremom, koristeći vučne uređaje po vučnoj trasi;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4/t-2",
+       "tekst": "2) vazdušni saobraćaj: aerodrom, aerodromska infrastruktura (poletno sletna staza, rulna staza), hangari, zgrade s pripadajućim instalacijama i uređajima u njima, zgrade za kontrolu letenja (kontrolni tornjevi), heliodrom, apron i dr.;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4/t-3",
+       "tekst": "3) vodni saobraćaj: vodni putevi (međunardni i državni), luke, pristaništa, marine, kanali, zgrade s pripadajućim instalacijama i uređajima u njima na lučkim terminalima, svetionici, nasipi, akvadukti i dr."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-4"
+    },
+    {
+     "tekst": "Predmet geodetskog merenja su i ostale vrste infrastrukturnih objekata: granični prelazi, terminali, staze kao deo saobraćajne infrastrukture, galerije kao deo saobraćajne infrastrukture, kanali za navodnjavanje, odvodni kanali, sifoni za vodni kanal, akvadukti, kolektori, brane i drugi u skladu sa Katalogom šifara i naziva za katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-5"
+    },
+    {
+     "tekst": "Predmet geodetskog merenja su i podzemni objekti koji ne predstavljaju infrastrukturne objekte, i to: poslovni objekti, garaže, skloništa, lagumi za koje se izdaje građevinska dozvola i podzemni prolazi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-6"
+    },
+    {
+     "tekst": "Predmet geodetskog merenja su i posebni delovi infrastrukturnih i podzemnih objekata.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-7"
+    },
+    {
+     "tekst": "Poseban deo objekta iz stava 7. ovog člana je deo objekta koji predstavlja fizičku i funkcionalnu celinu, a koji može da predstavlja poslovni prostor, stan, garažu, garažno mesto ili garažni boks.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18/st-8"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Postupak merenja",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podzemni vodovi geodetski se mere u otvorenom rovu, a ostali infrastrukturni i podzemni objekti po završenoj izgradnji.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-19/st-1"
+    },
+    {
+     "tekst": "U tehničkom izveštaju, koji je sastavni deo elaborata geodetskih radova, navodi se da je geodetsko merenje izvedeno u otvorenom rovu, odnosno koji je način otkrivanja korišćen.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-19/st-2"
+    },
+    {
+     "tekst": "Geodetsko merenje obavlja se geodetskom opremom, za koju je izdato uverenje o ispravnosti od nadležne laboratorije ili koji su ispitani na test poligonu (tragači).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-19/st-3"
+    },
+    {
+     "tekst": "U postupku merenja infrastrukturnog i podzemnog objekta radi upisa u katastar infrastrukture, ovlašćeni geodetski stručnjak, u skladu sa Zakonom, može da uđe u prostor katastarske parcele i u nužnom opsegu odstrani drveće, grmlje i ostalo rastinje koje ometa poslove na obavljanju merenja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-19/st-4"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Metode merenja",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U postupku geodetskog merenja infrastrukturnih i podzemnih objekata primenjuju se metode merenja, kao i njihove kombinacije koje obezbeđuju propisanu tačnost određivanja položaja detaljanih tačaka iz člana 21. ovog pravilnika, a u skladu sa podzakonskim aktom kojim se uređuju geodetske metode merenja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-20/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, kada nije moguća primena nijedne od geodetskih metoda merenja iz stava 1. ovog člana, merenje se može vršiti i ortogonalnim odmeranjem sa linija čije su krajnje tačke izmerenog objekta trajnog karaktera ili lučnim presekom sa najmanje tri odmeranja od ranije izmerenih i pravilno raspoređenih detaljnih tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Tačnost određivanja položaja detaljnih tačaka",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tačnost određivanja položaja detaljnih tačaka mora biti jednaka ili bolja od graničnih vrednosti (u daljem tekstu: propisana tačnost), i to ≤ 10 cm za horizontalni i vertikalni položaj.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Merenje linijskih vodova",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje linijskih vodova vrši se do priključno-mernog mesta, okna ili skloništa, odnosno do merne podstanice, obuhvatajući i merni instrument potrošača, sa obavezom merenja mesta ulaza, odnosno izlaza voda iz pripadajućeg objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-22/st-1"
+    },
+    {
+     "tekst": "Kada se merno mesto okna, odnosno merno mesto podstanice nalazi na zgradi ili unutar nje, merenje voda se vrši do gabarita zgrade.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-22/st-2"
+    },
+    {
+     "tekst": "Nivo detaljnosti merenja uslovljen je vertikalnim i horizontalnim prelomima trase, brojem armatura na vodovima (zatvarači, hidranti, poklopci, nadzemne oznake voda i sl.), kao i propisanom tačnošću.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-22/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Merenje infrastrukturnih i podzemnih objekata",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prave linije trase infrastrukturnih i podzemnih objekata na približno ravnom terenu, bez pripadajućih postrojenja, uređaja i armatura, mere se po odsečcima, koji ne mogu da budu duži od 50 m, osim za kanalizacionu mrežu gde ne mogu biti duži od 100 m.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23/st-1"
+    },
+    {
+     "tekst": "Otvoreni kanali za otpadne vode, vodovodni tuneli i kanalizacioni kolektori uži od 0,5 m mere se po sredini objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23/st-2"
+    },
+    {
+     "tekst": "Između susednih detaljnih tačaka na istom infrastrukturnom i podzemnom objektu mere se frontovi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23/st-3"
+    },
+    {
+     "tekst": "Merenje svih drugih infrstrukturnih objekata vrši se po svim karakterističnim tačkama koje definišu objekat, osim objekata čija je površina manja od 5 m2, koji se mere sa jednom tačkom u sredini objekta i grafički prikazuju u skladu sa podzakonskim aktom kojim se uređuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23/st-4"
+    },
+    {
+     "tekst": "Merenje podzemnih objekata, sa pripadajućim posebnim delovima, vrši se na karakterističnim tačkama ulaza/izlaza podzemnog objekta, po unutrašnjim konturama.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23/st-5"
+    },
+    {
+     "tekst": "U posebnom delu podzemnog objekta mere se dimenzije svih prostorija prema važećem standardu u oblasti izgradnje objekata. Izmerena površina posebnog dela predstavlja površinu koja se upisuje dok se, u skladu sa zakonom, ne izda upotrebna dozvola i preuzme podatak o površini iz upotrebne dozvole, odnosno uverenja nadležnog organa ili nalaza i mišljenja stalnog sudskog veštaka građevinske struke. Podaci merenja posebnog dela podzemnog objekta prikazuju se na Skici posebnog dela podzemnog objekta, koja je odštampana uz ovaj pravilnik i čini njegov sastavni deo (Prilog 10).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23/st-6"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Merenje saobraćajne infrastrukture",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje linijskih objekata saobraćajne infrastrukture vrši se na karakterističnim tačkama koje definišu osovinu objekta, na način da rastojanje između dve tačke na pravcu ne bude veće od 50 m, a kriva linija objekta se meri kao poligon tako da najveće rastojanje krive granične linije od duži koja spaja dve susedne granične tačke (strela luka) ne bude veće od vrednosti dvostruke tačnosti horizontalnog i vertikalnog položaja. Osovina je središna linija puta, odnosno pruge, koloseka koja se grafički prikazuje u skladu sa podzakonskim aktom kojim se uređuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-24/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana merenje objekata vodnog saobraćaja propisano je zakonom i podzakonskim aktima koji uređuju hidrografsku delatnost, a podaci merenja za upis u katatsar infrastrukture se dostavljaju u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-24/st-2"
+    },
+    {
+     "tekst": "Merenje mostova, tunela, nadvožnjaka, podvožnjaka i vijadukta vrši sa na početnim, prelomnim i krajnjim tačkama, uključujući i stubove, koji se grafički prikazuju na katastarskom planu infrastrukturnih i podzemnih objekata, u skladu sa podzakonskim aktom kojim se uređuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-24/st-3"
+    },
+    {
+     "tekst": "Merenje vučnica vrši se na centralnoj tački stubova. Linija vučnice se grafički prikazuje u skladu sa podzakonskim aktom kojim se uređuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-24/st-4"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Merenje objekata jednom tačkom",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Žičani nadzemni vodovi i saobraćajni vodovi za vuču (kontaktni vodovi) na stubovima ili cevovodi na uporištima i podzemni kablovski vodovi mere se sa jednom tačkom po sredini stuba ili uporišta i spajaju se neprekidnom polilinijom sa odgovarajućim TK kodom.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-25/st-1"
+    },
+    {
+     "tekst": "Ostali vodovi mere se po osovini ako im je širina manja od 0,5 m, a vodovi veće širine mere se sa dve linije.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Merenje vodovodnog tunela i kolektora za kanalizaciju",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom merenja vodovodnog tunela i kolektora za kanalizaciju meri se vertikalna projekcija ose tunela na dno kanalske cevi, po fazama izgradnje, odnosno po izvršenoj izgradnji.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Merenje pripadajućih uređaja i postrojenja na vodovima",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pripadajući uređaji i postrojenja na vodovima, mere se brojem tačaka potrebnim za njihovo prostorno definisanje i grafički se predstavljaju u skladu sa podzakonskim aktom kojim se propisuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Merenje zajedničkog tunela",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zajednički tunel za smeštaj više vrsta vodova meri se po izvršenim građevinskim radovima, sa dve linije.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-28/st-1"
+    },
+    {
+     "tekst": "Raspored vodova na skicama merenja prikazuje se poprečnim profilima tunela sa njegovim dimenzijama i upisom osnovnih karakterističnih podataka za svaki vod.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-28/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Određivanje nadmorskih visina",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadmorske visine (u daljem tekstu: visine) određuju se za poklopce i dna okana, za tačke dolazećih i odlazećih vodova u oknu, za tačke horizontalnih i vertikalnih preloma vodova, za teren iznad njih i za pripadajuće uređaje i postrojenja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-29/st-1"
+    },
+    {
+     "tekst": "Za kanalizacionu i drenažnu mrežu određuje se visina donje cevi i dna kanala, za toplovodnu mrežu visina dna kanala i betonskog poklopca, a ako je položen u rovu visina gornje površine voda i za ostale vodove visina gornje površine voda.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-29/st-2"
+    },
+    {
+     "tekst": "Za nadzemnu elektroenergetsku mrežu određuje se položaj i visina terena podnožja stubova, odnosno uporišta, a visina voda od nivoa zemlje meri se po potrebi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-29/st-3"
+    },
+    {
+     "tekst": "Za linijske objekte saobraćajne infrastrukture određuje se položaj i visina terena. Za mostove, nadvožnjake i vijadukte određuje se položaj, visina terena, kao i visina podnožja stubova, odnosno uporišta. Za tunele i podvožnjake određuje se položaj i visina terena, kao i visina tunela u odnosu na kotu terena, odnosno kota dubine podvožnjaka. Za merenje vučnica određuje se položaj i visina centralne tačke stubova, odnosno uporišta i visina vučnice od nivoa zemlje.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-29/st-4"
+    },
+    {
+     "tekst": "Za merenje podzemnih objekata određuje se položaj i visina terena, kao i kota unutar objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-29/st-5"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Osnovni karakteristični podaci",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U toku merenja prikupljaju se i osnovni karakteristični podaci o infrastrukturnim i podzemnim objektima, i to za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-1",
+       "tekst": "1) vodovodnu mrežu: prečnik cevi i vrsta materijala;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-2",
+       "tekst": "2) kanalizacionu i drenažnu mrežu: oznaka sistema, presek (dimenzije galerije i kanala, odnosno prečnik cevi) i vrsta materijala;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-3",
+       "tekst": "3) toplovodnu mrežu: prečnik i broj cevi i vrsta materijala;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-4",
+       "tekst": "4) elektroenergetsku mrežu: napon i broj kablova istog napona, odnosno broj cevi za elektroenergetsku kanalizaciju;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-5",
+       "tekst": "5) elektronsku komunikacionu (telekomunikacionu) mrežu: broj kablova iste vrste, odnosno broj cevi za kablovsku kanalizaciju i vrsta kabla;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-6",
+       "tekst": "6) naftovodnu mrežu: prečnik i broj cevi i vrsta materijala;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1/t-7",
+       "tekst": "7) gasovodnu mrežu: prečnik i broj cevi."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-1"
+    },
+    {
+     "tekst": "Osim podataka iz stava 1. ovog člana, za elektroenergetsku mrežu i elektronsku komunikacionu (telekomunikacionu) mrežu prikupljaju se i dopunski karakteristični podaci o dimenziji i broju zaštitnih cevi i priključcima do objekata, kao i postrojenjima u objektu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-2"
+    },
+    {
+     "tekst": "Za kablovsku kanalizaciju prikuplja se broj otvora koji čine kablovsku kanalizaciju. Kablovska kanalizacija se meri i kada u nju nije postavljen nijedan kabl.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-3"
+    },
+    {
+     "tekst": "U toku merenja objekata saobraćajne infrastrukture prikupljaju se i osnovni karakteristični podaci, i to za:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4/t-1",
+       "tekst": "1) objekte drumskog saobraćaja: za autoput/motoput – oznaka, naziv, smer, broj kolovoznih traka i naplatnih rampi za svaki smer, a za sve ostale puteve – oznaka, naziv i broj kolovoznih traka;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4/t-2",
+       "tekst": "2) objekte železničkog saobraćaja: za pruge – vrsta pruge (elektrifikovana ili ne), vrsta i broj koloseka;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4/t-3",
+       "tekst": "3) za mostove, tunele, nadvožnjake, podvožnjake, nadzemne i podzemne prolaze – dužina i visina, a za podzemne i nadzemne prolaze i naziv ulice ispod/iznad koje prolazi;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4/t-4",
+       "tekst": "4) vučnice: vrsta i kapacitet;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4/t-5",
+       "tekst": "5) objekte vazdušnog saobraćaja: vrsta i naziv;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4/t-6",
+       "tekst": "6) objekte vodnog saobraćaja: vrsta i naziv."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-4"
+    },
+    {
+     "tekst": "Detaljniji osnovni karakteristični podaci o infrastrukturnim i podzemnim objektima dati su u Prilogu 1 – OSNOVNI KARAKTERISTIČNI PODACI O INFRASTRUKTURNIM I PODZEMNIM OBJEKTIMA, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30/st-5"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Elaborat geodetskih radova",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elaborat geodetskih radova izrađuje se kao tehnička osnova za upis u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-1"
+    },
+    {
+     "tekst": "Elaborat iz stava 1. ovog člana izrađuje se u slučaju:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-2/t-1",
+       "tekst": "1) upisa novoizgrađenih i/ili neupisanih infrastrukturnih i podzemnih objekata;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-2/t-2",
+       "tekst": "2) promene podataka o položaju postojećih infrastrukturnih i podzemnih objekata i karakterističnih podataka o njima;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-2/t-3",
+       "tekst": "3) napuštanja postojećih evidentiranih infrastrukturnih i podzemnih objekata;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-2/t-4",
+       "tekst": "4) rekonstrukcije postojećih infrastrukturnih i podzemnih objekata;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-2/t-5",
+       "tekst": "5) uklanjanja postojećih infrastrukturnih i podzemnih objekata."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Područje za koje se izrađuje elaborat",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko se izgrađeni infrastrukturni i podzemni objekat proteže kroz područja više opština, odnosno gradova, elaborat geodetskih radova izrađuje se zasebno za svaku opštinu, odnosno grad.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Sadržaj elaborata geodetskih radova",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elaborat geodetskih radova, pored sadržaja propisanog podzakonskim aktom kojim se uređuje izrada tehničke dokumentacije za izvođenje geodetskih radova i pravilnikom kojim se uređuju geodetske metode merenja, obavezno sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-33/st-1/t-1",
+       "tekst": "1) položajne i visinske podatke o postojećim infrastrukturnim i podzemnim objektima u granicama područja obuhvaćenog elaboratom, a preuzete iz baze podataka GKIS-a;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-33/st-1/t-2",
+       "tekst": "2) nove položajne i visinske podatke o infrastrukturnim i podzemnim objektima, sa pripadajućim uređajima i postrojenjima;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-33/st-1/t-3",
+       "tekst": "3) nove podatke o vrsti i karakterističnim podacima o infrastrukturnim i podzemnim objektima, sa pripadajućim uređajima i postrojenjima."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-33/st-1"
+    },
+    {
+     "tekst": "Uz elaborat geodetskih radova dostavljaju se i raspoložive isprave koje su osnov za upis u katastar infrastrikture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Sastavni delovi elaborata geodetskih radova",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obavezni sastavni delovi elaborata geodetskih radova, pored sadržaja propisanog podzakonskim aktom kojim se uređuju geodetske metode merenja, jesu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-1",
+       "tekst": "1) naslovna strana sa popisom sastavnih delova elaborata (Prilog 8);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-2",
+       "tekst": "2) izjava odgovornog lica iz člana 19. stav 1. Zakona da su geodetski radovi izvedeni u skladu sa zakonom, ovim pravilnikom, standardima i tehničkim normativima (Prilog 9);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-3",
+       "tekst": "3) skica održavanja katastra infrastrukture (Prilog 7), uključujući po potrebi i skice merenja uređaja i postrojenja (galerije, komore, okna i dr.);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-4",
+       "tekst": "4) zapisnici geodetskog merenja u propisanom formatu, odnosno originalni izveštaji merenja ako su oni automatski registrovani;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-5",
+       "tekst": "5) spisak koordinata detaljnih tačaka infrastrukturnih i podzemnih objekata i pripadajućih uređaja i postrojenja i koordinata tačaka geodetske osnove;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-6",
+       "tekst": "6) zapisnik o izvršenom uviđaju;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-7",
+       "tekst": "7) tehnički izveštaj;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1/t-8",
+       "tekst": "8) popis digitalnih zapisa sa digitalnim zapisima koji se prilažu elaboratu."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-1"
+    },
+    {
+     "tekst": "Prilozi 7, 8 i 9 odštampani su uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Sastavni delovi elaborata u postupku promene osnovnih karakterističnih podataka",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju kada se radi o promenama osnovnih karakterističnih podataka o infrastrukturnim i podzemnim objetima čiji položaj nije promenjen ili ako se radi o novom infrastrukturnom objektu koji je postavljen u/na već evidentiran objekat, sastavni delovi elaborata geodetskih radova jesu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1/t-1",
+       "tekst": "1) naslovna stranica sa popisom sastavnih delova elaborata;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1/t-2",
+       "tekst": "2) izjava odgovornog lica u geodetskoj organizaciji;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1/t-3",
+       "tekst": "3) podaci o evidentiranom objektu za koje se izrađuje elaborat, a kojima su promenjeni podaci o osnovnim karakterističnim podacima objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1/t-4",
+       "tekst": "4) digitalni zapis o promenjenim osnovnim karakterističnim podacima objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1/t-5",
+       "tekst": "5) skica merenja objekata sa pripadajućim uređajima i postrojenjima ukoliko ih ima;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1/t-6",
+       "tekst": "6) zapisnik o izvršenom uviđaju."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Naslovna strana elaborata u postupku održavanja katastra infrastrukture",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na naslovnoj strani elaborata geodetskih radova u postupku održavanja katastra infrastrukture obavezno se prikazuju podaci: o imaocu prava svojine, odnosno korisniku infrastrukturnog/podzemnog objekta; podaci o geodetskoj organizaciji koja je izradila elaborat; broj rešenja Zavoda kojim je izdata licenca geodetskoj organizaciji za obavljanje odgovarajućih stručnih geodetskih poslova (broj licence, vrste geodetskih radova, datum izdavanja) i geodetskim stručnjacima koji su izradili elaborat.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-1"
+    },
+    {
+     "tekst": "Na naslovnoj strani elaborata iz stava 1. ovog člana navode se sledeći podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2/t-1",
+       "tekst": "1) naziv elaborata zavisno od vrste infrastrukturnog/podzemnog objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2/t-2",
+       "tekst": "2) naziv opštine za čije područje je izrađen elaborat;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2/t-3",
+       "tekst": "3) broj vanupravnog predmeta u kojem su traženi podaci, odnosno prijavljeni radovi;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2/t-4",
+       "tekst": "4) nazivi naseljenog mesta i ulica u kojima je infrastrukturni/podzemni objekat izgrađen;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2/t-5",
+       "tekst": "5) kućni broj ako je reč o infrastrukturi izgrađenoj u svrhu kućnog priključka;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2/t-6",
+       "tekst": "6) popis sastavnih delova elaborata."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-2"
+    },
+    {
+     "tekst": "Na dnu naslovne strane navode se datum izrade elaborata, ime i prezime, potpis odgovornog lica i pečat geodetske organizacije, kao i ime i prezime i potpis ovlašćenog geodetskog stručnjaka koji je izradio elaborat.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Skica održavanja katastra infrastrukture",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skice održavanja katastra infrastrukture iz člana 34. stav 1. tačka 3) ovog pravilnika izrađuju se u elektronskom obliku (dxf ili dwg format) i obavezno sadrže: naziv katastarske opštine/a; naziv opštine; razmeru u kojoj je skica izrađena; datum merenja; pečat, ime i prezime i potpis ovlašćenog geodetskog stručnjaka koji je izradio elaborat geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-37/st-1"
+    },
+    {
+     "tekst": "Skice održavanja katastra infrastrukture izrađuju se tako da se na njima prikazuju podaci prikupljeni geodetskim merenjem, i to: merene detaljne tačke spojene 2D polilinijom, bez razmaka od pikira, koja definiše infrastrukturni/podzemni objekat sa pripadajućim objektima i postrojenjima, merene frontove i podatke o osnovnim karakterističnim podacima infrastrukturnog/podzemnog objekta, uključujući posebne delove objekta, sa prikazom faktičkog stanja sa nazivom ulica i kućnih brojeva zgrada, u skladu s podzakonskim aktom kojim se propisuju oznake i simboli za kartografski prikaz. Ako postoji više vodova iste ili različite vrste u jednom rovu (kanalu, cevi i dr.), svaki vod mora biti prikazan kao zasebna polilinija.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-37/st-2"
+    },
+    {
+     "tekst": "Skica održavanja katastra infrastrukture izrađuje se u razmeri pogodnoj za prikazivanje podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-37/st-3"
+    },
+    {
+     "tekst": "Za skicu održavanja katastra infrastrukture u digitalnom obliku, osim navedenog sadržaja, kao grafička osnova koristi se digitalni katastarski plan, a izrađuje se u pdf i dxf/dwg formatu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-37/st-4"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Zapisnik geodetskog merenja i spisak koordinata",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zapisnik geodetskog merenja iz člana 34. stav 1. tačka 4) ovog pravilnika predaje se u originalnoj formi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-38/st-1"
+    },
+    {
+     "tekst": "Spisak koordinata merenih tačaka izrađuju se u digitalnom txt ili xls formatu sa obaveznim TKKOD-om za svaku tačku (šifra simbola u podzakonskom aktu kojim se propisuju oznake i simboli za kartografski prikaz).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-38/st-2"
+    },
+    {
+     "tekst": "Merene tačke numerišu se rednim brojevima od 1 do n, unutar elaborata geodetskih radova, a ti brojevi se prikazuju i na skici održavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-38/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Zapisnik o izvršenom uviđaju",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zapisnik o izvršenom uviđaju iz člana 34. stav 1. tačka 6) obavezno sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-1",
+       "tekst": "1) naziv, sedište i kontakt podatke izvođača radova koji je izvršio uviđaj;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-2",
+       "tekst": "2) naziv: „ZAPISNIK O IZVRŠENOM UVIĐAJU”;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-3",
+       "tekst": "3) datum i vreme izvršenja uviđaja;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-4",
+       "tekst": "4) broj predmeta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-5",
+       "tekst": "5) navode o preuzetim podacima od Zavoda;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-6",
+       "tekst": "6) podatke o infrastrukturnom/podzemnom objektu koji je predmet merenja;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-7",
+       "tekst": "7) ime i prezime, odnosno naziv podnosioca zahteva, JMBG/MB i adresa,"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-8",
+       "tekst": "8) ime i prezime prisutnih stranaka;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-9",
+       "tekst": "9) utvrđeno činjenično stanje (datum izgradnje objekta, ukoliko je taj podatak poznat, posedovanju isprave za izgradnju objekta, trasa objekta sa izgrađenim uređajima i postrojenjima koji čine celinu koja se meri, ukupna dužina izgrađenih linijskih objekata, sve parcele iznad, odnosno ispod kojih infrastrukturni/podzemni objekat prelazi);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-10",
+       "tekst": "10) tekst: „Zapisnik je pročitan svim strankama koje su prisustvovale uviđaju.”;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-11",
+       "tekst": "11) izjave stranaka i primedbe na zapisnik;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-12",
+       "tekst": "12) potpise prisutnih stranaka;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-13",
+       "tekst": "13) ime i prezime lica koje je izvršilo uviđaj;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1/t-14",
+       "tekst": "14) ime i prezime, potpis i pečat odgovornog lica koje overava zapisnik."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-1"
+    },
+    {
+     "tekst": "Zapisnik o izvršenom uviđaju izvorno se sačinjava u papirnoj formi, a nakon potpisivanja i overe digitalizacijom se pretvara u digitalnu formu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Tehnički izveštaj",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnički izveštaj obavezno sadrži podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40/st-1/t-1",
+       "tekst": "1) korišćenim načinima otkrivanja vodova, odnosno o tome da je infrastruktura merena u otvorenom rovu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40/st-1/t-2",
+       "tekst": "2) metodama merenja koje su korišćene za izradu elaborata geodetskih radova i o ostvarenoj tačnosti merenja;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40/st-1/t-3",
+       "tekst": "3) geodetskoj i drugoj opremi korišćenoj za merenje;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40/st-1/t-4",
+       "tekst": "4) programima korišćenim za merenje, obradu podataka i izradu elaborata geodetskih radova;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40/st-1/t-5",
+       "tekst": "5) datumu (mesec i godina) geodetskog merenja."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Podaci o imaocima prava",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podatke o imaocima prava na infrastrukturnim i podzemnim objektima geodetska organizacija koja izvodi radove prikuplja na osnovu isprava koje poseduju investitori, odnosno lica na čiji zahtev ili u čiju korist se vrši merenje, a kojima dokazuju svoje pravo.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-41/st-1"
+    },
+    {
+     "tekst": "Isprave iz stava 1. ovog člana dostavljaju se odeljenju za katastar infrastrukture uz elaborat geodetskih radova.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-41/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Atribut o tačnosti detaljnih tačaka",
+   "deo": null,
+   "glava": "III. GEODETSKO MERENJE INFRASTRUKTURNIH I PODZEMNIH OBJEKATA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U bazi podataka katastra infrastrukture vodi se atribut o tačnosti horizontanog i vertikalnog položaja detaljnih tačaka.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-42/st-1"
+    },
+    {
+     "tekst": "Atribut o tačnosti detaljnih tačaka iz stava 1. ovog člana unosi se u bazu podataka katastra infrastrukture prema podacima iz tehničkog izveštaja iz člana 7. stav 3. ovog pravilnika, ili prema podacima geodetskog merenja infrastrukturnog i podzemnog objekta prikupljenim u skladu sa odredbama Zakona i ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-42/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Prenos infrastrukturnih i podzemnih objekata iz katastra nepokretnosti u katastar infrastrukture",
+   "deo": null,
+   "glava": "IV. PRENOS INFRASTRUKTURNIH I PODZEMNIH OBJEKATA IZ KATASTRA NEPOKRETNOSTI U KATASTAR INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Infrastrukturne i podzemne objekte upisane u katastar nepokretnosti, Zavod će po službenoj dužnosti preneti u katastar infrastrukture, odnosno brisaće ih iz katastra nepokretnosti, i upisati objekat u katastar infrastrukture, bez donošenja rešenja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-43/st-1"
+    },
+    {
+     "tekst": "U postupku prenosa iz stava 1. ovog člana nadležna organizaciona jedinica će, ukoliko je potrebno, zapisnikom naložiti imaocu prava da dostavi podatke neophodne za prenos iz katastra nepokretnosti u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-43/st-2"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Provođenje promena u katastru infrastrukture",
+   "deo": null,
+   "glava": "V. ODRŽAVANJE KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Provođenje promena u katastru infrastrukture vrši se u skladu sa Zakonom, Zakonom o postupku upisa u katastar nepokretnosti i katastar infrastrukture („Službeni glasnik RS”, br. 41/18, 95/18, 31/19, 15/20 i 92/23) i podzakonskim aktom koji uređuje postupak upisa u katastar.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-44/st-1"
+    },
+    {
+     "tekst": "Provođenje promena u katastru infrastrukture vrši se po zahtevu investitora i drugog zakonom ovlašćenog lica, a po službenoj dužnosti kada je to zakonom propisano.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-44/st-2"
+    },
+    {
+     "tekst": "Obrazac zahteva za upis promene u katastru infrastrukture odštampan je uz ovaj pravilnik i čini njegov sastavni deo (Prilog 3).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-44/st-3"
+    },
+    {
+     "tekst": "U postupku održavanja katastra infrastrukture, po službenoj dužnosti ili na zahtev imaoca prava, može se unaprediti kvalitet podataka u pogledu položaja, dužine i visine za određeni infrastrukturni, odnosno podzemni objekat koji je upisan u katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-44/st-4"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Klasifikacija i označavanje objekata",
+   "deo": null,
+   "glava": "V. ODRŽAVANJE KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U katastar infrastrukture upisuju se infrastrukturni i podzemni objekti, sa svim pripadajućim uređajima i postrojenjima, koji čine jedinstvenu tehničko-tehnološku ili funkcionalnu celinu, za koje se izdaje građevinska dozvola, odnosno rešenje o odobrenju za izvođenje radova u skladu sa članom 145. Zakona o planiranju i izgradnji („Službeni glasnik RS”, br. 72/09, 81/09 – ispravka, 64/10 – US, 24/11, 121/12, 42/13 – US, 50/13 – US, 98/13 – US, 132/14, 145/14, 83/18, 31/19, 37/19 – dr. zakon, 9/20, 52/21, 62/23, 91/05 i 80/26 ).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-1"
+    },
+    {
+     "tekst": "Klasifikacija objekata iz stava 1. ovog člana utvrđuje se Katalogom šifara i naziva za katastar infrastrukture koji donosi direktor Zavoda.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-2"
+    },
+    {
+     "tekst": "U katastar infrastrukture upisuju se i zajednički objekti infrastrukturnih i podzemnih objekata. Zajednički objekti su objekti u kojima se nalazi više vrsta infrastrukturnih objekta.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-3"
+    },
+    {
+     "tekst": "Infrastrukturni i podzemni objekat iz stava 1. ovog člana koji je predmet upisa, može biti predstavljen tačkom i/ili linijom i/ili poligonom.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-4"
+    },
+    {
+     "tekst": "Ako je uređaj, odnosno postrojenje u funkciji dva ili više linijskih infrastrukturnih objekata različitih osnovnih karakterističnih podataka, njegova pripadnost se određuje samo prema jednom infrastrukturnom objektu.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-5"
+    },
+    {
+     "tekst": "Infrastrukturnom i podzemnom objektu dodeljuje se jedinstvena oznaka, odnosno katastarski broj od 1 do n, u okviru vrste tog objekta i područja opštine, odnosno grada na kojem se objekat nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-6"
+    },
+    {
+     "tekst": "Novi infrastrukturni i podzemni objekat koji se upisuje u katastar infrastrukture označava se brojem koji sledi u nastavku poslednjeg iskorišćenog broja.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-7"
+    },
+    {
+     "tekst": "Zajednički objekat se posebno označava brojem, u skladu sa stavom 7. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45/st-8"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Dostavljanje, pregled i prijem elaborata",
+   "deo": null,
+   "glava": "V. ODRŽAVANJE KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elaborat geodetskih radova geodetska organizacija dostavlja odeljenju za katastar infrastrukture, putem e-šaltera, u prilogu zahteva za upis u katastar infrastrukture, koji podnosi u ime stranke, na osnovu datog punomoćja koje se ne overava.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-46/st-1"
+    },
+    {
+     "tekst": "Naslovna strana elaborata, izjava odgovornog lica u geodetskoj organizaciji, zapisnik o izvršenom uviđaju i podaci merenja predaju se kao jedan pdf dokument. Skica održavanja katastra infrastrukture (Prilog 7) se predaje kao dxf ili dwg dokument. Spisak koodrinata i kota se predaje u txt ili xls dokumentu sa obaveznim TKKOD-om za svaku tačku (šifra simbola u podzakonskom aktu kojim se propisuju oznake i simboli za kartografski prikaz).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-46/st-2"
+    },
+    {
+     "tekst": "Pregledom elaborata geodetskih radova kontroliše se i proverava kvalitet izvođenja geodetskih radova, primena propisa, standarda i tehničkih normativa, kao i mogućnost unošenja novih podataka o objektu u odnosu na postojeće podatke sadržane u bazi podataka katastra infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-46/st-3"
+    },
+    {
+     "tekst": "Ako se u postupku pregleda elaborata geodetskih radova utvrde nedostaci, zapisnikom se nalaže geodetskoj organizaciji da u roku od osam dana nedostatke otkloni.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-46/st-4"
+    },
+    {
+     "tekst": "Ako geodetska organizacija u ostavljenom roku ne otkloni nedostatke, odeljenje za katastar infrastrukture rešenjem odbija zahtev za provođenje promene, a ako se utvrdi greška, nedostatak ili propust u bazi podataka katastra infrastrukture, vrši se po službenoj dužnosti ispravka greške, nedostatka ili propusta, u skladu sa zakonom koji uređuje postupak upisa u katastar nepokretnosti i katastar infrastrukture.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-46/st-5"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Uklonjeni i napušteni infrastrukturni i podzemni objekat",
+   "deo": null,
+   "glava": "V. ODRŽAVANJE KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako su infrastrukturni i podzemni objekti i pripadajući uređaji i postrojenja uklonjeni sa terena, svi podaci o njima trajno se arhiviraju u bazi podataka katastra infrastrukture kao nevažeći.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-47/st-1"
+    },
+    {
+     "tekst": "Napušteni infrastrukturni/podzemni objekat i pripadajući uređaji i postrojenja koji nisu uklonjeni, u bazi podataka katastra infrastrukture definišu se kao napušteni objekti, a na katastarskom planu grafički se prikazuju u skladu sa podzakonskim aktom kojim se propisuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-47/st-2"
+    },
+    {
+     "tekst": "Za uklonjene objekte iz stava 1. ovog člana izdaju se, po zahtevu, izveštaji iz baze podataka katastra infrastrukture sa napomenom da su uklonjeni, a za napuštene objekte iz stava 2. ovog člana izdaju se katastarski plan infrastrukturnih i podzemnih objekata i izvod iz baze katastra infrastrukture, sa napomenom da je objekat napušten.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-47/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. IZDAVANJE PODATAKA IZ KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Iz baze podataka katastra infrastrukture izdaju se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-48/st-1/t-1",
+       "tekst": "1) podaci katastra infrastrukture (katastarski plan infrastrukturnih i podzemnih objekata, kopije skica snimanja, tahimetrijski zapisnici, koordinate detaljnih tačaka);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-48/st-1/t-2",
+       "tekst": "2) isprave (izvod iz digitalnog plana infrastrukturnog i podzemnog objekta, izvod iz baze podataka katastra infrastrukture i uverenje o podacima poslednjeg stanja u katastru)."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Izvod iz digitalnog plana infrastrukturnog i podzemnog objekta",
+   "deo": null,
+   "glava": "VI. IZDAVANJE PODATAKA IZ KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvod iz digitalnog plana infrastrukturnog i podzemnog objekta iz člana 48. tačka 2) ovog pravilnika naročito sadrži podatke o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-1",
+       "tekst": "1) infrastrukturnim i podzemnim objektima i pripadajućim postrojenjima i uređajima;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-2",
+       "tekst": "2) katastarskom broju objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-3",
+       "tekst": "3) osnovnim karakterističnim podacima o objektu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-4",
+       "tekst": "4) granicama katastarskih opština;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-5",
+       "tekst": "5) granicama katastarskih parcela;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-6",
+       "tekst": "6) obliku i položaju zgrada i drugih građevinskih objekata;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-7",
+       "tekst": "7) nazivima ulica, odnosno potesa;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1/t-8",
+       "tekst": "8) kućnim brojevima."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-1"
+    },
+    {
+     "tekst": "Izvod iz digitalnog plana infrastrukturnog i podzemnog objekta izdaje se za zahtevano područje, pojedinačnih ili svih vrsta infrastrukturnih/podzemnih objekata, u digitalnom ili analognom obliku, u skladu sa podzakonskim aktom kojim se propisuju oznake i simboli za kartografski prikaz.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-2"
+    },
+    {
+     "tekst": "Obrazac izvoda iz digitalnog plana infrastrukturnog i podzemnog objekta, koji se izdaje za delove plana, odštampan je uz ovaj pravilnik i čini njegov sastavni deo (Prilog 4).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49/st-3"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "Izvod iz baze podataka katastra infrastrukture",
+   "deo": null,
+   "glava": "VI. IZDAVANJE PODATAKA IZ KATASTRA INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvod iz baze podataka katastra infrastrukture iz člana 48. tačka 2) ovog pravilnika izdaje se za infrastrukturni i podzemni objekat i imaoca prava svojine na infrastrukturnom i podzemnom objektu u analognom i digitalnom obliku (potpisan kvalifikovanim elektronskim potpisom).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-1"
+    },
+    {
+     "tekst": "Izvod iz stava 1. ovog člana naročito sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-1",
+       "tekst": "1) jedinstveni matični broj infrastrukturnog/podzemnog objekta (JMBI)"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-2",
+       "tekst": "2) katastarski broj infrastrukturnog/podzemnog objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-3",
+       "tekst": "3) naziv grada, odnosno opštine;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-4",
+       "tekst": "4) vrstu infrastrukturnog/podzemnog objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-5",
+       "tekst": "5) naziv infrastrukturnog/podzemnog objekta (iz projektne dokumentacije, odnosno upotrebne dozvole);"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-6",
+       "tekst": "6) osnovne karakteristične podatke o infrastrukturnom/podzemnom objektu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-7",
+       "tekst": "7) dužinu/površinu infrastrukturnog/podzemnog objekta;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-8",
+       "tekst": "8) naziv, odnosno ime i prezime, matični broj i adresu imaoca prava svojine, korisnika, odnosno držaoca na infrastrukturnom/podzemnom objektu;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-9",
+       "tekst": "8) obim prava;"
+      },
+      {
+       "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2/t-10",
+       "tekst": "9) drugim stvarnim pravima i zabeležbama na infrastrukturnom/podzemnom objektu."
+      }
+     ],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-2"
+    },
+    {
+     "tekst": "Sastavni deo izvoda iz baze podataka katastra infrastrukture je prilog koji sadrže podatke o katastarskim parcelama iznad, odnosno ispod kojih se infrastrukturni/podzemni objekat nalazi.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-3"
+    },
+    {
+     "tekst": "Obrazac izvoda iz baze podataka katastra infrastrukture odštampan je uz ovaj pravilnik i čini njegov sastavni deo (Prilog 5 i Prilog 6).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50/st-4"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": "Katalog šifara i naziva za katastar infrastrukture",
+   "deo": null,
+   "glava": "VII. PRELAZNA I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Katalog šifara i naziva za katastar infrastrukture iz člana 45. stav 2. ovog pravilnika objavljuje se na veb prezentaciji Zavoda.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-51/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": "VII. PRELAZNA I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaje da važi Pravilnik o premeru i katastru vodova („Službeni glasnik RS”, broj 7/20), kao i odredbe člana 23, osim u delu koji se odnosi na građevinske objekte iz Kataloga šifara i naziva za katastar nepokretnosti, člana 24. i člana 27. stav 5. Pravilnika o katastarskom premeru, obnovi katastra i geodetskim radovima u održavanju katastra nepokretnosti („Službeni glasnik RS”, br. 7/19, 26/20, 122/20 – dr. pravilnik i 93/23).",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-52/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "VII. PRELAZNA I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2027. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-53/st-1"
+    }
+   ],
+   "id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-53"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "53",
+   "tekst": [
+    "06 broj 95-16/2024",
+    "U Beogradu, 13. oktobra 2026. godine",
+    "V.d. direktora,",
+    "Dalibor Babić, s.r.",
+    "Prilozi",
+    "Prilog 1 - Osnovni karakteristični podaci o infrastrukturnim i podzemnim objektima",
+    "Prilog 2- Izjava o prihvatanju izvršenja geodetskih radova na terenu",
+    "Prilog 3 - Zahtev za upis promene u katastru infrastrukture",
+    "Prilog 4 - Izvod iz digitalnog plana infrastrukturnog i podzemnog objekta",
+    "Prilog 5 - Izvod za infrastrukturni/podzemni objekat",
+    "Prilog 6 - Izvod za imaoca prava nma infrastrukturnom/podzemnom objektu",
+    "Prilog 7 - Skica održavanja katastra infrastrukture",
+    "Prilog 8 - Elaborat geodetskih radova",
+    "Prilog 9 - Izjava odgovornog lica u geodetskoj organizaciji",
+    "Prilog 10 - Skica posebnog dela podzemnog objekta",
+    "."
+   ]
+  }
+ ]
+}

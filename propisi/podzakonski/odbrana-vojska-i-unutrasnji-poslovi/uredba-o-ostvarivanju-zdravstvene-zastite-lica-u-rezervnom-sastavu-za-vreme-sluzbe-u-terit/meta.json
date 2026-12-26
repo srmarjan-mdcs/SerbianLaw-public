@@ -1,0 +1,59 @@
+{
+  "id": "uredba-o-ostvarivanju-zdravstvene-zastite-lica-u-rezervnom-sastavu-za-vreme-sluzbe-u-terit",
+  "naziv": "Uredba o ostvarivanju zdravstvene zaštite lica u rezervnom sastavu za vreme službe u teritorijalnoj odbrani",
+  "vrsta": "uredba",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-odbrani",
+      "clanovi": [
+        "46"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac085f7f-c1af-49d1-ae10-dd5df80c658a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac085f7f-c1af-49d1-ae10-dd5df80c658a?lawActId=401839",
+    "pis_guid": "ac085f7f-c1af-49d1-ae10-dd5df80c658a",
+    "pis_id": 401839,
+    "verzija_guid": "99D0DA31-937C-4508-A2CB-44A06FE4DAC0",
+    "eli": "/eli/rep/sgrs/vlada/uredba/1991/79/1",
+    "glasnici_u_pis": [
+      "79/1991"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a62314e693528e20831961d84f784179b1260bf8d88a5b3a4f4b78354bbf4c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

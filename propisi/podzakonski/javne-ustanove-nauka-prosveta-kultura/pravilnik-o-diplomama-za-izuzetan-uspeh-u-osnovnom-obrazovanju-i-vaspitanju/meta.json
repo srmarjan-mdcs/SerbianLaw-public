@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-diplomama-za-izuzetan-uspeh-u-osnovnom-obrazovanju-i-vaspitanju",
+  "naziv": "Pravilnik o diplomama za izuzetan uspeh u osnovnom obrazovanju i vaspitanju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osnovnom-obrazovanju-i-vaspitanju",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-16"
+    },
+    {
+      "broj": "43/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-05-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2e9ead9-43c1-4e0f-b25a-b4986166af89",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2e9ead9-43c1-4e0f-b25a-b4986166af89?lawActId=435557",
+    "pis_guid": "d2e9ead9-43c1-4e0f-b25a-b4986166af89",
+    "pis_id": 435557,
+    "verzija_guid": "6B5A7421-2B82-4FD6-9E39-0830463C4211",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/139/21",
+    "glasnici_u_pis": [
+      "139/2022",
+      "43/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba2f5f9b9405e45081dd96340cc6e72d59c440f96a2eb27a743d44957bd6915b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

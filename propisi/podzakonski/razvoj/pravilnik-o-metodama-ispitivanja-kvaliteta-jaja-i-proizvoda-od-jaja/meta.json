@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-metodama-ispitivanja-kvaliteta-jaja-i-proizvoda-od-jaja",
+  "naziv": "Pravilnik o metodama ispitivanja kvaliteta jaja i proizvoda od jaja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/acf30ac6-be57-4869-b369-978a593d404e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/acf30ac6-be57-4869-b369-978a593d404e?lawActId=421413",
+    "pis_guid": "acf30ac6-be57-4869-b369-978a593d404e",
+    "pis_id": 421413,
+    "verzija_guid": "DF1D5622-E461-4A91-A18A-82AE99266BED",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1987/72/5",
+    "glasnici_u_pis": [
+      "72/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "715111712265a8ed38073a213a4d959065f327f992095ae9b492113aeab78391",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -41,6 +41,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "alati"))
 sys.path.insert(0, str(ROOT / "alati" / "izvori"))
+import bez_clanova  # noqa: E402
 import ingest  # noqa: E402
 import potpunost  # noqa: E402
 from pis import latinica, slug  # noqa: E402
@@ -105,7 +106,38 @@ def broj_kljuc(b: str) -> tuple[int, str]:
     return int(m.group(1)), m.group(2)
 
 
+def problemi_jedinica(doc: dict) -> list[dict]:
+    """Numeracija akta bez članova (tačke ili odeljci, vidi `alati/bez_clanova.py`)."""
+    out = []
+    brojevi = [c["broj"] for c in doc["clanovi"] if c["jedinica"] != "tekst"]
+    if len(brojevi) != len(set(brojevi)):
+        dup = sorted({b for b in brojevi if brojevi.count(b) > 1})
+        out.append({"kod": "ponovljeni_brojevi_clanova",
+                    "opis": f"ponovljeni brojevi tačaka: {', '.join(dup[:10])}{' …' if len(dup) > 10 else ''}"})
+    nedostaju, nizovi = [], defaultdict(list)
+    for c in doc["clanovi"]:
+        if c["jedinica"] != "tekst":
+            odeljak, _, broj = c["broj"].rpartition("-")
+            nizovi[odeljak].append(bez_clanova.rimski(broj) if c["jedinica"] == "odeljak" else broj_kljuc(broj)[0])
+    for odeljak, niz in nizovi.items():
+        nedostaju += [f"{odeljak}-{n}" if odeljak else str(n) for n in sorted(set(range(1, max(niz) + 1)) - set(niz))]
+    if nedostaju:
+        out.append({"kod": "rupe_u_numeraciji",
+                    "opis": f"nedostaje {len(nedostaju)} brojeva tačaka: {', '.join(nedostaju[:10])}"
+                            f"{' …' if len(nedostaju) > 10 else ''}"})
+    if doc.get("nejasna_numeracija"):
+        out.append({"kod": "nejasna_numeracija",
+                    "opis": f"na {doc['nejasna_numeracija']} mesta broj može pripadati i unutrašnjem spisku i tačkama akta"})
+    akata = sum(b.startswith("Na osnovu ") for p in doc.get("prilozi", []) for b in p["tekst"])
+    if akata:
+        out.append({"kod": "vise_akata_u_tekstu",
+                    "opis": f"iza potpisa ima još akata ({akata}); njihov tekst je u prilogu, bez podele na odredbe"})
+    return out
+
+
 def problemi(doc: dict, tekst: str, reg_gl: list[str]) -> list[dict]:
+    if any("jedinica" in c for c in doc["clanovi"]):
+        return problemi_jedinica(doc) + problemi_glasnika(doc, tekst, reg_gl)
     out = []
     osn = [c["broj"] for c in doc["clanovi"] if "samostalni_clan" not in c]
     brojevi = [broj_kljuc(b)[0] for b in osn]
@@ -126,6 +158,11 @@ def problemi(doc: dict, tekst: str, reg_gl: list[str]) -> list[dict]:
             prikaz = ", ".join(map(str, nedostaju[:10])) + (" …" if len(nedostaju) > 10 else "")
             out.append({"kod": "rupe_u_numeraciji",
                         "opis": f"nedostaje {len(nedostaju)} brojeva članova: {prikaz}"})
+    return out + problemi_glasnika(doc, tekst, reg_gl)
+
+
+def problemi_glasnika(doc: dict, tekst: str, reg_gl: list[str]) -> list[dict]:
+    out = []
     if doc["sluzbeni_glasnik"] is None:
         out.append({"kod": "glasnik_nije_u_zaglavlju",
                     "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"})
@@ -205,6 +242,15 @@ def razdvoji_spojene_clanove(tekst: str) -> str:
     return razdvoji_zaglavlje(tekst[:kraj]) + tekst[kraj:]
 
 
+def spojeni_clanovi(tekst: str) -> str | None:
+    """Tekst sa izdvojenim zaglavljima članova, ako akt ima članove u istim redovima sa tekstom (PIS HTML bez
+    pasusa); None kad ih nema. Upućivanja („… Član 5. Zakona“) ne prolaze: članovi moraju ići redom od 1."""
+    razdvojen = razdvoji_spojene_clanove(tekst)
+    doc = ingest.parse(razdvojen, podzakonski=True)
+    brojevi = [c["broj"] for c in doc["clanovi"] if "jedinica" not in c]
+    return razdvojen if len(brojevi) > 1 and brojevi == [str(n) for n in range(1, len(brojevi) + 1)] else None
+
+
 def uzorak(redovi: list[dict], n: int) -> list[dict]:
     po_oblasti: dict[str, list[dict]] = defaultdict(list)
     for r in sorted(redovi, key=lambda r: r["id"]):
@@ -230,6 +276,8 @@ def uvezi(r: dict, kes: Path, koren: Path = ZAKONI, dopuna=None) -> tuple[str, l
     spojeni = []
     try:
         doc = ingest.parse(tekst, podzakonski=koren != ZAKONI)
+        if "jedinica" in doc["clanovi"][0] and spojeni_clanovi(tekst):
+            raise StopIteration
     except StopIteration:
         # HTML bez pasusa: više članova u jednom redu. Zaglavlja članova se izdvajaju u
         # sopstvene redove, a akt ide uz oznaku problema (naslovi mogu ostati spojeni).
@@ -243,6 +291,8 @@ def uvezi(r: dict, kes: Path, koren: Path = ZAKONI, dopuna=None) -> tuple[str, l
         spojeni = [{"kod": "spojeni_pasusi",
                     "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"}]
     reg_gl = [g["broj"] for g in r["glasnik"]]
+    if not reg_gl:
+        return izostavi(dst, [{"kod": "nema_glasnika", "opis": "registar nema broj glasila, pa verzija nije poznata"}])
     probl = spojeni + problemi(doc, tekst, reg_gl)
     if manjak := potpunost.uporedi(html.read_text(encoding="utf-8"), tekst):
         return izostavi(dst, [{"kod": "nepotpun_tekst", "opis": "; ".join(manjak[:3])}])

@@ -1,0 +1,67 @@
+{
+  "id": "uredba-o-uskladjivanju-nomenklature-carinske-tarife-za-2026-godinu",
+  "naziv": "Uredba o usklađivanju nomenklature Carinske tarife za 2026. godinu",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-02"
+    },
+    {
+      "broj": "45/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56fb61ab-7d39-43f2-97b6-b71a135d3315",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56fb61ab-7d39-43f2-97b6-b71a135d3315?lawActId=440106",
+    "pis_guid": "56fb61ab-7d39-43f2-97b6-b71a135d3315",
+    "pis_id": 440106,
+    "verzija_guid": "31a78eae-4a63-4f4d-a953-f3f877ad0c99",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2025/107/1",
+    "glasnici_u_pis": [
+      "107/2025",
+      "45/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "025e4225c179c324a267ae574e1ff6171604dfea13a91d66c1c8bfd4222a1bbe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

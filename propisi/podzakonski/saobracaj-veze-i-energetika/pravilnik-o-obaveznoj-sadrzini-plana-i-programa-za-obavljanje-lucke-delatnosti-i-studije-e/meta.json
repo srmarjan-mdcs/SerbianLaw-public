@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-obaveznoj-sadrzini-plana-i-programa-za-obavljanje-lucke-delatnosti-i-studije-e",
+  "naziv": "Pravilnik o obaveznoj sadržini plana i programa za obavljanje lučke delatnosti i studije ekonomske opravdanosti za investiciju",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za upravljanje lukama",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+      "clanovi": [
+        "221"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o osnivanju Agencije za upravljanje lukama",
+      "pis_id": 416332,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/990967f1-1b3a-4922-b99a-809b6c029688",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/990967f1-1b3a-4922-b99a-809b6c029688?lawActId=435376",
+    "pis_guid": "990967f1-1b3a-4922-b99a-809b6c029688",
+    "pis_id": 435376,
+    "verzija_guid": "F4C02989-435F-4D58-B104-59DDBB542E61",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/29/1",
+    "glasnici_u_pis": [
+      "29/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1132102e195ad82e66fedeca9f614869c9b4db202433e6c2629ed97ed8e59fa7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

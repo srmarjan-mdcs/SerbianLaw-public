@@ -1,0 +1,953 @@
+{
+ "akt": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga",
+ "verzija": "30/2025",
+ "uvod": [
+  "Na osnovu člana 133. stav 2. Zakona o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23),",
+  "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge, na 47. sednici četvrtog saziva održanoj 28. marta 2025. godine, donosi",
+  "PRAVILNIK",
+  "o obavezama operatora koji prenosi usluge sa dodatom vrednošću i pružaoca usluga sa dodatom vrednošću",
+  "\"Službeni glasnik RS\", broj 30 od 6. aprila 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "30/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom se bliže uređuju obaveze operatora koji prenosi usluge sa dodatom vrednošću i pružaoca usluga sa dodatom vrednošću u pogledu oglašavanja usluga, uslova početka i prestanka pružanja usluge sa dodatom vrednošću krajnjem korisniku, načina obračuna i naplate usluga, načina obrade podataka o ličnosti, saobraćaju i o lokaciji, kontrole nedozvoljenog sadržaja i rešavanja prigovora, vodeći naročito računa o zaštiti interesa krajnjih korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeća značenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-2/st-1/t-1",
+       "tekst": "1) usluga sa dodatom vrednošću (u daljem tekstu: usluga) je usluga koja se pruža putem javnih komunikacionih mreža i usluga korišćenjem posebnih brojeva ili kodova iz Pravilnika o utvrđivanju Plana numeracije (u daljem tekstu: Plan numeracije) koji se koriste direktno ili indirektno preko aplikacije, i koja se tarifira na poseban način, a u svrhu pribavljanja unapred određenih dodatnih sadržaja i/ili usluga i naplaćuje preko računa za elektronske komunikacione usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-2/st-1/t-2",
+       "tekst": "2) pružalac usluge sa dodatom vrednošću (u daljem tekstu: pružalac usluge) je lice upisano u evidenciju privrednih subjekata koju vodi Regulatorno telo za elektronske komunikacije i poštanske usluge (u daljem tekstu: Regulator), kome su iz Plana numeracije dodeljeni brojevi i/ili kodovi za pristup uslugama sa dodatom vrednošću, koje poseduje softverske alate za pružanje usluga sa dodatom vrednošću i elektronsku opremu koja je povezana sa javnom elektronskom komunikacionom mrežom operatora koji prenosi usluge sa dodatom vrednošću;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-2/st-1/t-3",
+       "tekst": "3) operator koji prenosi usluge sa dodatom vrednošću (u daljem tekstu: operator) je lice upisano u evidenciju privrednih subjekata koju vodi Regulator, koje raspolaže javnom elektronskom komunikacionom mrežom i korisnicima omogućava pristup uslugama sa dodatom vrednošću, a po ugovorenim obavezama obezbeđuje uslugu tarifiranja, obračuna i naplate za račun pružaoca usluge. Operator može biti i pružalac usluge, ukoliko usluge sa dodatom vrednošću pruža korišćenjem sopstvene elektronske opreme i softverskih alata."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluge sa dodatom vrednošću, između ostalog, su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-1",
+       "tekst": "1) usluge podrške korisnicima;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-2",
+       "tekst": "2) isporuka sadržaja za decu;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-3",
+       "tekst": "3) isporuka sadržaja za odrasle;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-4",
+       "tekst": "4) medijske usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-5",
+       "tekst": "5) usluge marketinga;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-6",
+       "tekst": "6) usluge prikupljanja sredstava za humanitarne svrhe;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-7",
+       "tekst": "7) igre na sreću;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-8",
+       "tekst": "8) glasanje;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-9",
+       "tekst": "9) zabavni sadržaji;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-10",
+       "tekst": "10) naplata komunalnih usluga koje se ostvaruju slanjem i primanjem jedne poruke (npr. usluge parkiranja, gradskog prevoza....);"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-11",
+       "tekst": "11) autorizacija pristupa;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-12",
+       "tekst": "12) informisanje korisnika usluge o statusu njegovih usluga;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-13",
+       "tekst": "13) naručivanje roba i zakazivanje usluga, ukoliko se plaća uz račun za elektronsku komunikacionu uslugu i"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1/t-14",
+       "tekst": "14) druge usluge koje svojim karakteristikama, načinom realizacije i naplate, odgovaraju definiciji iz člana 2. stav 1. tačka 1) ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operator je u obavezi da, u skladu sa tehničkim mogućnostima, omogući dostupnost usluge krajnjim korisnicima iz svih javnih elektronskih komunikacionih mreža, u skladu sa Zakonom o elektronskim komunikacijama („Službeni glasnik RS”, broj 35/23, u daljem tekstu: Zakon), propisima donetim na osnovu njega, međuoperatorskim ugovorima o međupovezivanju sa drugim mrežama i ugovorom koji zaključuje sa pružaocem usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-4/st-1"
+    },
+    {
+     "tekst": "U ugovoru zaključenom između operatora i pružaoca usluge, obe ugovorne strane su u obavezi da poštuju načela nediskriminacije i transparentnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge pruža uslugu samostalno ili u saradnji sa trećim licem na osnovu međusobno zaključenog ugovora.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-5/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da obezbedi da se usluga pruža u skladu sa Zakonom i ovim pravilnikom, bez obzira na to da li uslugu pruža samostalno ili u saradnji sa trećim licem, i nezavisno od razgraničenja odgovornosti definisane ugovorom sa trećim licem.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Da bi ispunio tehničke uslove za pružanje usluge, pružalac usluge je dužan da, u zavisnosti od vrste usluge, obezbedi elektronsku opremu i softverske alate za pružanje usluge, koji su namenjeni za prihvatanje telefonskih poziva, odnosno poruka (tekstualnih ili multimedijalnih), njihovo registrovanje i prosleđivanje, kao i obradu samo u svrhu pružanja usluge i čuvanje podataka u zakonom propisanom roku.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za svaku pruženu uslugu, pružalac usluge je u obavezi da vodi evidenciju o pruženoj usluzi, uključujući podatke o saobraćaju i statistiku o realizaciji usluge, a na zahtev Regulatora i evidencije o drugim podacima u vezi sa pružanjem usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da podatke iz stava 1. ovog člana čuva najmanje 12 meseci od dana pružanja usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-2"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da Regulatoru, koji vodi ažurnu bazu podataka o dodeljenim brojevima i kodovima za pristup uslugama u skladu sa članom 92. Zakona, dostavlja i redovno ažurira podatke koji su u vezi sa dodeljenim brojevima i kodovima za pristup uslugama, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-3/t-1",
+       "tekst": "1) broj ili kod koji se koristi za pristup uslugama;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-3/t-2",
+       "tekst": "2) naziv korisnika broja ili koda;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-3/t-3",
+       "tekst": "3) naziv, opis i cenu usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-3/t-4",
+       "tekst": "4) podatke o načinu na koji krajnji korisnik usluge (u daljem tekstu: krajnji korisnik) može da se informiše o usluzi, što obavezno uključuje veb prezentaciju, ukoliko postoji;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-3/t-5",
+       "tekst": "5) adresu i kontakt podatke za dostavu prigovora krajnjeg korisnika."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-3"
+    },
+    {
+     "tekst": "Regulator uspostavlja portal za unošenje podataka iz stava 1. ovog člana, a do uspostavljanja ovog portala pružalac usluge dostavlja podatke na zahtev Regulatora, i to najmanje jednom godišnje.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7/st-4"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluga se pruža i promoviše na način koji ne vređa i ne zloupotrebljava položaj i/ili osobine krajnjih korisnika, a posebno krajnjih korisnika sa invaliditetom, krajnjih korisnika starijeg životnog doba i krajnjih korisnika sa posebnim socijalnim potrebama, kao i maloletnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sadržaj usluge mora biti u skladu sa oglašenim sadržajem te usluge i dodeljenom numeracijom. U slučaju da sadržaj usluge ne odgovara dodeljenoj numeraciji, odnosno izdatoj dozvoli, to je razlog za oduzimanje iste.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-1"
+    },
+    {
+     "tekst": "Usluga koja se pruža mora da bude tačna i vremenski usklađena, i ne sme da podstiče krajnjeg korisnika na postupanje suprotno zakonu ili da olakšava takvo postupanje.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-2"
+    },
+    {
+     "tekst": "Usluga ne sme da naruši privatnost krajnjeg korisnika niti da izazove nepotreban strah, zabrinutost ili patnju krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-3"
+    },
+    {
+     "tekst": "Usluga kojom se od krajnjeg korisnika traže određeni lični podaci, mora da bude u skladu sa odredbama zakona kojim se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-4"
+    },
+    {
+     "tekst": "Uslugom ne sme da se omogući obmanjivanje krajnjeg korisnika pružanjem pogrešnih, nepotpunih ili drugih netačnih informacija koje ga mogu dovesti u zabludu, niti prikrivanje informacija koje su krajnjem korisniku potrebne za donošenje odluke o korišćenju usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-5"
+    },
+    {
+     "tekst": "Pružanju usluge mora prethoditi unos lozinke (OTP – One Time Password), što predstavlja pouzdan dokaz o datom pristanku krajnjeg korisnika da koristi uslugu.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-6"
+    },
+    {
+     "tekst": "Radi dodatne zaštite krajnjeg korisnika, operator mora da ponudi mogućnost da se na zahtev krajnjeg korisnika postavlja ograničenje za SIM karticu (tzv. SIM-barring), koje podrazumeva blokadu (zabranu) korišćenja određene usluge ili određenog opsega iz Plana numeracije koji je namenjen za usluge. Ograničenje se može ukloniti samo na zahtev krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9/st-7"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Opremu, uređaje i instalacije, koji će omogućiti čuvanje i zaštitu relevantnih podataka o saobraćaju, lokaciji i ličnosti u propisanom roku, dužan je da obezbedi pružalac usluge, samostalno ili u saradnji sa operatorom.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-10/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge i operator zaključuju ugovor kojim definišu tehničke i komercijalne uslove, uključujući i obaveze koje proističu iz ovog pravilnika sa ciljem pružanja usluge krajnjim korisnicima.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-10/st-2"
+    },
+    {
+     "tekst": "Pružalac usluge je odgovoran za pravilan obračun cene usluge, saglasno načinu tarifiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-10/st-3"
+    },
+    {
+     "tekst": "Naplatu usluge vrši operator ukoliko nije drugačije predviđeno ugovorom sa pružaocem usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-10/st-4"
+    },
+    {
+     "tekst": "U svrhu zaštite interesa krajnjeg korisnika, pružalac usluge i operator su u obavezi da na zahtev Regulatora, dostave tehničko-operativne podatke o načinu pružanja usluge, koji su potrebni za proveru podataka o pruženoj usluzi.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-10/st-5"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluga se pruža korišćenjem posebnih brojeva i kratkih kodova iz Plana numeracije namenjenih za te svrhe, koje pružaocu usluge dodeljuje Regulator.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-11/st-1"
+    },
+    {
+     "tekst": "Struktura brojeva i kratkih kodova za usluge propisana je Planom numeracije.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "1. Opšte obaveze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zloupotrebom usluge, u smislu ovog pravilnika, smatra se organizovanje kvizova i sličnih igara u kojima se obećavaju nagrade koje se nikada ne dodeljuju ili ih osvaja lice povezano sa organizatorom nagradnog kviza, lažna obaveštenja ili reklamne kampanje koje iniciraju pretplatu na uslugu i slično.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-12/st-1"
+    },
+    {
+     "tekst": "Zloupotrebom usluge smatra se i organizovanje kvizova i sličnih igara koje se tarifiraju po vremenu, u kojima se ostvari telefonski poziv, ali se nikada ne ostvari komunikacija sa govornom mašinom, spikerom ili voditeljem u televizijskom ili radijskom programu, odnosno uspostavi se veza, nakon čega se dobija informacija o čekanju na uključenje u program, koje se ne dešava.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "2. Oglašavanje usluge",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je prilikom oglašavanja svojih usluga u obavezi da na prikladan i lako razumljiv način objavi cenu usluge, odnosno svih njenih delova i način njene naplate.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da prilikom oglašavanja napravi jasnu razliku između obaveštenja o ceni usluge po trajanju razgovora ili po količini prenetih podataka i obaveštenja o ceni usluge po pozivu ili poruci, kao i da odvojeno prikaže cenu elektronske komunikacione usluge i cenu usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-2"
+    },
+    {
+     "tekst": "Prilikom pružanja usluge, pružalac usluge je u obavezi da obezbedi da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-3/t-1",
+       "tekst": "1) cena usluge bude jasno navedena (u zavisnosti od vrste usluge: u štampanim ili elektronskim medijima, aplikaciji, na veb prezentaciji, javnom mestu);"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-3/t-2",
+       "tekst": "2) cena bude napisana fontom koji je po veličini, boji, obliku i pozadini identičan fontu telefonskog broja za pružanje usluge (ako se objavljuje u štampanim ili elektronskim medijima ili aplikacijama);"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-3/t-3",
+       "tekst": "3) cena bude saopštena svaki put kada se saopšti broj za pružanje usluge (ako se objavljuje u televizijskom ili radio-programu);"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-3/t-4",
+       "tekst": "4) ukoliko se usluga realizuje pozivanjem telefonskog broja, korisnik usluge bude obavešten o ceni usluge nakon uspostavljanja veze, a pre početka tarifiranja usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-3/t-5",
+       "tekst": "5) ukoliko se radi o usluzi koja ima elemente igre na sreću, to bude jasno naznačeno u reklamnim porukama i obaveštenju pre početka tarifiranja."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13/st-3"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "2. Oglašavanje usluge",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U svim promotivnim aktivnostima usluga mora da bude detaljno opisana, uz uključivanje cene i načina naplate usluge, tako da opis usluge bude jasan, čitljiv i lako razumljiv njenom korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-1"
+    },
+    {
+     "tekst": "Ako je pored cene za uslugu potrebno dodatno plaćanje, isto je potrebno navesti u promotivnim aktivnostima iz stava 1. ovog člana, na jasan, lako razumljiv i čitljiv način.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-2"
+    },
+    {
+     "tekst": "Usluga može da bude označena kao „besplatna” za krajnje korisnike, samo ako se pruža pozivanjem brojeva iz Plana numeracije koji su namenjeni za usluge besplatnih poziva. Usluga besplatnog poziva mora da bude dostupna za sve krajnje korisnike, bez obzira na vrstu mreže iz koje je poziv upućen (mobilna mreža, fiksna mreža...).",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-3"
+    },
+    {
+     "tekst": "Pogodnosti koje se ostvaruju korišćenjem usluge treba da budu označene kao poklon koji se dobija za korišćenje usluge, a ne kao „besplatne”.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-4"
+    },
+    {
+     "tekst": "U okviru promotivnih aktivnosti obavezno je objavljivanje naziva, adrese i podataka za kontakt pružaoca usluge, uključujući i telefonski broj koji nije iz kategorije brojeva usluga sa dodatom vrednošću.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-5"
+    },
+    {
+     "tekst": "Cena usluge obavezno sadrži i iznos poreza na dodatu vrednost (u daljem tekstu: PDV).",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-6"
+    },
+    {
+     "tekst": "Ako se cene pristupa usluzi iz mobilne i fiksne elektronske komunikacione mreže razlikuju, obe cene treba da budu zasebno prikazane. Cena same usluge mora biti ista bez obzira da li poziv potiče iz fiksne ili mobilne mreže.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-7"
+    },
+    {
+     "tekst": "Kada cena usluge dostigne vrednost od 500,00 dinara (uključujući PDV), korisnik mora da potvrdi da želi da nastavi poziv. Moguće je uvesti ograničenje maksimalnog iznosa cene usluge, nakon kojeg bi poziv bio prekinut.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-8"
+    },
+    {
+     "tekst": "Vizuelni promotivni materijal obavezno sadrži informacije koje se jednostavno pronalaze i koje su jasne, lako razumljive i čitljive krajnjem korisniku, a odnose se na cenu usluge, naziv, adresu, adresu elektronske pošte, veb prezentaciju i kontakt telefonski broj pružaoca usluge, kao i na način njene naplate, način prijave za uslugu i način prekida korišćenja iste.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-9"
+    },
+    {
+     "tekst": "Promotivni materijal koji se samo sluša, bez vizuelne podrške (npr. radio-reklama), sadrži informacije o ceni usluge, nazivu, adresi i kontakt telefonskom broju pružaoca usluge, pročitane jasno i polako, kao i informacije o načinu naplate, načinu prijave za uslugu i načinu prekida njenog korišćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-10"
+    },
+    {
+     "tekst": "Kod promotivnih aktivnosti koje se prenose putem televizije ili nekih drugih audio-vizuelnih medija ili aplikacija, informacija o ceni prikazuje se vizuelno ili zvučno, na isti način na koji se prikazuje broj usluge, i treba da bude ponovljena svaki put kada se ponovi broj koji treba pozvati.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-11"
+    },
+    {
+     "tekst": "Veličina i brzina vizuelne prezentacije moraju da budu takve da mogu da se pročitaju i razumeju sa uobičajene udaljenosti od ekrana, a zvučne prezentacije izgovorene polako i jasno.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-12"
+    },
+    {
+     "tekst": "Prilikom oglašavanja brojeva, potrebno je da, ukoliko postoji, kôd propisan Planom numeracije za usluge, bude jasno odvojen od ostatka broja (npr. 9xx xxxxxx).",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-13"
+    },
+    {
+     "tekst": "Usluge koje pružaju sadržaj namenjen isključivo odraslim licima, pored informacije o ceni poziva i početku naplate, pre početka pružanja usluge moraju da imaju i poruku upozorenja.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-14"
+    },
+    {
+     "tekst": "Ukoliko se usluga koristi za prikupljanje donacija, kod svakog oglašavanja te usluge obavezno je naznačiti koliki deo cene usluge je namenjen donaciji za određenu svrhu, a koliki deo se odnosi na pokrivanje troškova pružaoca usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14/st-15"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "2. Oglašavanje usluge",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaki oglas za uslugu obavezno sadrži detaljan opis sadržaja usluge, njenu cenu, način prijave za uslugu, kao i način prekida njenog korišćenja.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-15/st-1"
+    },
+    {
+     "tekst": "Opis usluge treba bude jasan, lako razumljiv i čitljiv korisniku. Obmanjivanje, dovođenje u zabludu krajnjeg korisnika pružanjem pogrešnih, nepotpunih ili netačnih informacija, odnosno prikrivanje informacija koje su potrebne korisniku usluge da donese odluku o njenom korišćenju nije dozvoljeno.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-15/st-2"
+    },
+    {
+     "tekst": "Uz svaki oglas za uslugu objavljen u medijima potrebno je objaviti naziv, punu adresu sedišta i matični broj pružaoca usluge, kao i telefonski broj za kontakt sa pružaocem usluge koji ne sme biti iz kategorije brojeva sa dodatom vrednošću.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-15/st-3"
+    },
+    {
+     "tekst": "Oglasna poruka koja upućuje na telefonski broj za koji važi posebna tarifa treba da sadrži iznos te tarife, uočljiv tokom celog trajanja oglasne poruke.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-15/st-4"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "3. Uslovi početka i prestanka pružanja usluge",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je u obavezi da obezbedi da se na početku svakog poziva, a pre početka pružanja usluge, najavi cena poziva i početak naplate.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-1"
+    },
+    {
+     "tekst": "Potrebno je da se nakon najave iz prethodnog stava, omogući prekid poziva u roku od najmanje pet sekundi, a pre početka naplate poziva, kako bi krajnji korisnik mogao pravovremeno da odustane od korišćenja usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-2"
+    },
+    {
+     "tekst": "Uspostava poziva prema broju sa dodatom vrednošću ne sme da bude bezrazložno odložena, niti lice koje poziva može biti stavljeno na čekanje, osim ako se vreme provedeno na čekanju ne naplaćuje.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-3"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da obezbedi da cena usluge od početka do završetka pružanja iste bude jednaka, osim u slučaju da korisnik izričito potvrdi da pristaje na njenu promenu.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-4"
+    },
+    {
+     "tekst": "Nakon prekida, pozivalac može, ukoliko želi, da ponovi poziv.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-5"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da obezbedi da pozivi ne budu nerazumno produžavani ili zadržavani.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-6"
+    },
+    {
+     "tekst": "Pod nerazumnim produžavanjem ili zadržavanjem iz stava 6. ovog člana se naročito smatra:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-7/t-1",
+       "tekst": "1) davanje obmanjujuće informacije krajnjem korisniku da će, ako nastavi razgovor, komunicirati sa određenom osobom;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-7/t-2",
+       "tekst": "2) davanje obmanjujuće informacije krajnjem korisniku da će, ako dovoljno dugo nastavi razgovor, ostvariti određenu nematerijalnu ili stvarnu korist;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-7/t-3",
+       "tekst": "3) davanje informacije o postojanju smetnji ili teškoća u pružanju sadržaja usluge i, nakon toga, pozivanje krajnjeg korisnika da nastavi razgovor jer se očekuje uklanjanje smetnji."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-7"
+    },
+    {
+     "tekst": "Usluga koja se naplaćuje po minutu se pruža tako da se pozivalac ne zadržava na vezi duže nego što je neophodno za pružanje usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-8"
+    },
+    {
+     "tekst": "Za pozive na čekanju, pozivalac mora da bude informisan o tome da je u redu za čekanje, a svakog minuta obavešten o svom mestu u redu.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-9"
+    },
+    {
+     "tekst": "Kod pružanja usluga koje se ostvaruju slanjem/primanjem poruka, a koje nakon početne aktivacije, podrazumevaju višestruko sukcesivno pružanje i naplatu usluga (više od jedne), pružalac usluge ima sledeće obaveze:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-10/t-1",
+       "tekst": "1) slanja poruke krajnjem korisniku pre aktiviranja usluge, kojom se krajnji korisnik obaveštava o ceni usluge (uključujući i informaciju o naplati troškova slanja same poruke), učestalosti primanja poruka i načinu prekida korišćenja usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-10/t-2",
+       "tekst": "2) ako se uz cenu usluge, naplaćuje i trošak za prenos podataka, ta informacija se objavljuje u poruci iz tačke 1) ovog stava;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-10/t-3",
+       "tekst": "3) aktiviranja usluge tek nakon što krajnji korisnik potvrdi nameru korišćenja usluge unošenjem lozinke i slanjem odgovarajuće poruke čime potvrđuje da je saglasan sa uslovima pružanja usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-10/t-4",
+       "tekst": "4) omogućavanja krajnjem korisniku da u svakom trenutku može da prekine korišćenje usluge slanjem tekstualne poruke sadržaja „STOP” na kratki SMS kod."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-10"
+    },
+    {
+     "tekst": "Naplaćivanje poziva/poruka dozvoljeno je samo u terminima u kojima se može ostvariti svrha poziva (npr. kod interaktivnih kviz igara sa direktnim uključivanjem pozivalaca, samo u vreme kada se kviz emituje).",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-11"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da, bez naplate obaveštenja, obavesti krajnjeg korisnika o svakom iznosu većem od 1.000,00 dinara (uključujući PDV) potrošenom za poziv prema broju ili da prekine poziv kada njegovo trajanje dostigne deset minuta za konkretnu uslugu određenog pružaoca usluge, u zavisnosti od toga koja okolnost pre nastupi.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-12"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da, bez naplate obaveštenja, obavesti krajnjeg korisnika o svakom iznosu većem od 1.000,00 dinara (uključujući PDV) potrošenom za slanje poruka, odnosno nakon deset poslatih/primljenih poruka za konkretnu uslugu određenog pružaoca usluge, u zavisnosti od toga koja okolnost pre nastupi.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-13"
+    },
+    {
+     "tekst": "Obaveze iz st. 10. i 13. ovog člana ne odnose se na pružaoca usluge iz člana 3. stav 1. tačka 10) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16/st-14"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "3. Uslovi početka i prestanka pružanja usluge",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je dužan da obavesti krajnjeg korisnika o posebnim oblicima plaćanja usluge, pre njenog aktiviranja.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-17/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da krajnjem korisniku omogući prekid korišćenja usluge u bilo kom trenutku.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-17/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "4. Način obračuna i naplate usluga",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je dužan da obezbedi detaljnu specifikaciju računa za korišćenje usluge u skladu sa propisima koji uređuju zaštitu potrošača i zaštitu prava krajnjih korisnika u skladu sa propisima koji uređuju elektronske komunikacije, kao i da je na zahtev dostavi operatoru ukoliko je njemu krajnji korisnik uputio prigovor, odnosno krajnjem korisniku ukoliko se on direktno obratio pružaocu usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-18/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da, u skladu sa tehničkim mogućnostima, obezbedi detaljnu specifikaciju računa i u slučaju kada krajnji korisnik koristi uslugu sprečavanja prikazivanja identifikacije poziva.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-18/st-2"
+    },
+    {
+     "tekst": "Ukoliko pružalac usluge nije u mogućnosti da obezbedi detaljnu specifikaciju poziva, kao dokaz o obavljenom pozivu koristiće se detaljna specifikacija poziva operatora.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-18/st-3"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "5. Način obrade podataka",
+   "pododeljak": "a) Obrada podataka o ličnosti",
+   "stavovi": [
+    {
+     "tekst": "U cilju zaštite privatnosti i podataka o ličnosti, pružalac usluge je dužan da postupa u skladu sa propisima koji uređuju zaštitu podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-1"
+    },
+    {
+     "tekst": "Podaci o ličnosti prikupljeni pružanjem usluge mogu da se obrađuju samo u skladu sa propisima koji uređuju zaštitu podataka o ličnosti, i to isključivo u svrhu naplate pruženih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-2"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da obezbedi primenu svih tehničkih, organizacionih i kadrovskih mera u cilju obezbeđivanja zaštite podataka o ličnosti krajnjih korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-3"
+    },
+    {
+     "tekst": "Podaci dobijeni pružanjem usluge moraju da budu zaštićeni (kriptovani) i mogu im pristupati samo ovlašćena lica, i to u svrhu naplate pruženih usluga, kao i radi rešavanja prigovora.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-4"
+    },
+    {
+     "tekst": "Pružalac usluge je dužan da vodi i čuva evidenciju koja sadrži podatke o tome ko je, kada i iz kog razloga pristupao tim podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-5"
+    },
+    {
+     "tekst": "Sadržaji poruka i snimljeni razgovori, izuzev onih za koje je uložen prigovor, brišu se po isteku roka za prigovor, a ostali podaci brišu se u skladu sa Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-6"
+    },
+    {
+     "tekst": "Pružalac usluge i lica iz stava 4. ovog člana ne smeju davati na uvid drugim licima podatke o ličnosti krajnjih korisnika, osim u slučajevima kada je to predviđeno Zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19/st-7"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "5. Način obrade podataka",
+   "pododeljak": "b) Obrada podataka o saobraćaju",
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge koji obrađuje i čuva podatke o saobraćaju pretplatnika i krajnjih korisnika, dužan je da te podatke izbriše ili ih na odgovarajući način učini neprepoznatljivim tako da nije moguće odrediti lice na koje se ti podaci odnose, od trenutka kada podaci o saobraćaju prestanu da budu neophodni za prenos komunikacije, osim u slučajevima kada se radi o podacima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-20/st-1/t-1",
+       "tekst": "1) koje pružalac usluge koristi radi pružanja, oglašavanja i prodaje usluge, uz prethodni pristanak lica na koje se podaci odnose, u meri i vremenu neophodnom za te svrhe;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-20/st-1/t-2",
+       "tekst": "2) koji se zadržavaju u skladu sa odredbama Zakona."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-20/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da postupa u skladu sa odredbama člana 152. Zakona, kojima se uređuje obrada podataka o saobraćaju.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "5. Način obrade podataka",
+   "pododeljak": "v) Obrada podataka o lokaciji",
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge može obrađivati podatke o lokaciji krajnjeg korisnika, koji nisu podaci o saobraćaju, samo kada se obrade tako da na osnovu tih podataka nije moguće odrediti lica na koja se ti podaci odnose ili uz prethodni pristanak krajnjeg korisnika radi pružanja usluge, u meri i vremenu neophodnom za te svrhe.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-21/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da postupa u skladu sa odredbama člana 153. Zakona, kojima se uređuje obrada podataka o lokaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OBAVEZE OPERATORA I PRUŽAOCA USLUGE",
+   "odeljak": "6. Kontrola nedozvoljenog sadržaja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je dužan da u skladu sa tehničkim mogućnostima, preduzme sve razumne mere kako bi kontrolisao nedozvoljen sadržaj, a posebno onemogućio upotrebu usluge na način koji bi mogao ugroziti fizički, mentalni ili moralni razvoj maloletnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22/st-1"
+    },
+    {
+     "tekst": "Pod razumnim merama iz stava 1. ovog člana, između ostalog, podrazumeva se sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22/st-2/t-1",
+       "tekst": "1) ograničavanje promocije navedene usluge;"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22/st-2/t-2",
+       "tekst": "2) uključivanje, pre početka pružanja usluge, izjave da usluge pružaju sadržaj isključivo namenjen odraslima (npr. „Ako imate manje od 18 godina, a nemate dozvolu roditelja/staratelja, odmah prekinite poziv”);"
+      },
+      {
+       "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22/st-2/t-3",
+       "tekst": "3) utvrđivanje starosti krajnjeg korisnika pre početka pružanja usluge (npr. potvrda starosnog statusa krajnjeg korisnika – maloletnik mlađi od 12 godina, maloletnik mlađi od 16 godina, punoletna osoba)."
+      }
+     ],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22/st-2"
+    },
+    {
+     "tekst": "Usluge namenjene maloletnicima i njihova promocija ne smeju da ih podstiču na ponavljanje poziva istog broja, niti na upotrebu drugih usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22/st-3"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. REŠAVANJE PRIGOVORA KRAJNJIH KORISNIKA",
+   "odeljak": "1. Prigovor krajnjih korisnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge i operator dužni su da obezbede usluge službe za podršku krajnjim korisnicima putem telefona, elektronske pošte ili pisanim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-1"
+    },
+    {
+     "tekst": "Broj telefona službe za podršku krajnjim korisnicima obavezno je besplatan broj (800) ili broj koji se tarifira po ceni javno dostupne telefonske usluge u nacionalnoj mreži, a navedeni broj ne sme da bude broj namenjen za usluge sa dodatom vrednošću (9XX), niti broj u inostranstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-2"
+    },
+    {
+     "tekst": "Prigovor krajnjeg korisnika na iznos zaduženja i/ili na kvalitet usluge, podnosi se pružaocu usluge ili operatoru u pisanoj ili elektronskoj formi u roku od 30 dana od dana dospeća računa za uslugu, kada se radi o prigovoru na iznos računa, odnosno 30 dana od dana pružanja usluge ili od dana nemogućnosti korišćenja usluge, kada se radi o prigovoru na kvalitet usluge.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-3"
+    },
+    {
+     "tekst": "Kada je krajnji korisnik prigovor podneo operatoru, operator je dužan da bez odlaganja prigovor prosledi pružaocu usluge i smatraće se da je prigovor podnet pružaocu usluge u smislu člana 139. Zakona, i to danom podnošenja prigovora operatoru.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-4"
+    },
+    {
+     "tekst": "U slučaju iz stava 4. ovog člana pružalac usluge je dužan da postupa u skladu sa odredbama člana 139. Zakona, kojima se uređuje prigovor krajnjeg korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-5"
+    },
+    {
+     "tekst": "Operator je dužan da učestvuje u postupanju pružaoca usluge po prigovoru i proveri navoda iz prigovora. Pružalac usluge i operator su u obavezi da sprovedu administrativnu i tehničku proveru navoda iz prigovora.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-6"
+    },
+    {
+     "tekst": "Pružalac usluge je u obavezi da rešava prigovor krajnjeg korisnika saglasno Zakonu.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23/st-7"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. REŠAVANJE PRIGOVORA KRAJNJIH KORISNIKA",
+   "odeljak": "2. Vansudsko rešavanje sporova pred Regulatorom",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da pružalac usluge odbije prigovor krajnjeg korisnika ili se ne izjasni o prigovoru krajnjeg korisnika u rokovima iz člana 139. Zakona, uključujući i prigovor podnet u skladu sa članom 23. stav 4. ovog pravilnika, krajnji korisnik koji nije pokrenuo postupak vansudskog rešavanja spora pred drugim nadležnim telom, može se obratiti Regulatoru, u roku od 60 dana od dana dostavljanja odgovora pružaoca usluge, odnosno u roku od 60 dana od dana isteka roka u kojem je pružalac usluge bio dužan da se izjasni o prigovoru, saglasno članu 139. stav 9. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-24/st-1"
+    },
+    {
+     "tekst": "U slučajevima iz stava 1. ovog člana Regulator postupa u skladu sa Zakonom i podzakonskim aktom kojim se bliže propisuje postupak vansudskog rešavanja spora.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-24/st-2"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o obavezama operatora usluga sa dodatom vrednošću („Službeni glasnik RS”, broj 126/20).",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-obavezama-operatora-koji-prenosi-usluge-sa-dodatom-vrednoscu-i-pruzaoca-usluga/cl-26"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "26",
+   "tekst": [
+    "Broj 1-01-3400-17/24-6",
+    "U Beogradu, 28. marta 2025. godine",
+    "Predsednik Saveta,",
+    "Dragan Kovačević, s.r."
+   ]
+  }
+ ]
+}

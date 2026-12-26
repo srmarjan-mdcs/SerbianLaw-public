@@ -1,0 +1,91 @@
+{
+  "id": "pravilnik-o-opstim-uslovima-za-obavljanje-delatnosti-elektronskih-komunikacija-po-rezimu-o",
+  "naziv": "Pravilnik o opštim uslovima za obavljanje delatnosti elektronskih komunikacija po režimu opšteg ovlašćenja",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Regulatorne agencije za elektronske komunikacije i poštanske usluge, 18. jula 2018. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama-2010",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "8",
+        "23",
+        "37",
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Regulatorne agencije za elektronske komunikacije i poštanske usluge",
+      "pis_id": 419455,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-07-27"
+    },
+    {
+      "broj": "78/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d6f5b6c-5f61-4702-8827-bfa30521fa48",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d6f5b6c-5f61-4702-8827-bfa30521fa48?lawActId=432603",
+    "pis_guid": "3d6f5b6c-5f61-4702-8827-bfa30521fa48",
+    "pis_id": 432603,
+    "verzija_guid": "0F65407F-9D1F-4477-82A5-23A235974B06",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2018/58/1",
+    "glasnici_u_pis": [
+      "58/2018",
+      "78/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df3f8492ae7000233ad811828610c0bd6afc866a21801a998c455946ffb77a32",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

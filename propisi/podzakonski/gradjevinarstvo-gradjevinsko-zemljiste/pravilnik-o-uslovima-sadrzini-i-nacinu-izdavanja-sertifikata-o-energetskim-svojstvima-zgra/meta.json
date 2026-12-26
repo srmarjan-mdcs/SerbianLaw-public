@@ -1,0 +1,99 @@
+{
+  "id": "pravilnik-o-uslovima-sadrzini-i-nacinu-izdavanja-sertifikata-o-energetskim-svojstvima-zgra",
+  "naziv": "Pravilnik o uslovima, sadržini i načinu izdavanja sertifikata o energetskim svojstvima zgrada",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar životne sredine, rudarstva i prostornog planiranja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-planiranju-i-izgradnji",
+      "clanovi": [
+        "201",
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-07-20"
+    },
+    {
+      "broj": "48/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "111/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-07"
+    },
+    {
+      "broj": "102/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4b392f39-5acd-46a3-ab3a-03e67698334d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4b392f39-5acd-46a3-ab3a-03e67698334d?lawActId=439252",
+    "pis_guid": "4b392f39-5acd-46a3-ab3a-03e67698334d",
+    "pis_id": 439252,
+    "verzija_guid": "d18550d8-d3bd-44b1-b64d-f6f4d74ce377",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/69/4",
+    "glasnici_u_pis": [
+      "69/2012",
+      "48/2018",
+      "111/2022",
+      "102/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "123e6c3ee998583dd7998ced1cd696cd2c9f33e5670fc4cd5e1ea004af35e226",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[48/2018].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 69/2012, 44/2018, 111/2022, 102/2025; registar: 69/2012, 48/2018, 111/2022, 102/2025"
+    }
+  ]
+}

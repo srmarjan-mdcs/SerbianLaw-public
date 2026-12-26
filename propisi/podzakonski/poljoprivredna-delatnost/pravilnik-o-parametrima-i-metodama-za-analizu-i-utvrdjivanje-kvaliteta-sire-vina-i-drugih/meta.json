@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-parametrima-i-metodama-za-analizu-i-utvrdjivanje-kvaliteta-sire-vina-i-drugih",
+  "naziv": "Pravilnik o parametrima i metodama za analizu i utvrđivanje kvaliteta šire, vina i drugih proizvoda od grožđa, šire, kljuka i vina koji se koriste u proizvodnji vina",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede i zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vinu",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-08"
+    },
+    {
+      "broj": "72/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dae18a5a-ec1b-405a-92a6-86004ac607ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dae18a5a-ec1b-405a-92a6-86004ac607ca?lawActId=435964",
+    "pis_guid": "dae18a5a-ec1b-405a-92a6-86004ac607ca",
+    "pis_id": 435964,
+    "verzija_guid": "56D673FA-D106-4AB3-BEF3-CBC6017BFA6C",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/107/2",
+    "glasnici_u_pis": [
+      "107/2014",
+      "72/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "285773e312f0a99aca04592a0791a55ef500c5429c97d80e66f61f28c8a54d2e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

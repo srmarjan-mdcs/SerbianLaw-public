@@ -1,0 +1,90 @@
+{
+  "id": "uredba-o-granicnim-vrednostima-emisije-zagadjujucih-materija-u-vode-i-rokovima-za-njihovo",
+  "naziv": "Uredba o graničnim vrednostima emisije zagađujućih materija u vode i rokovima za njihovo dostizanje",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "93"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-13"
+    },
+    {
+      "broj": "48/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-05-10"
+    },
+    {
+      "broj": "1/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/351b2b12-745c-43fe-b51e-54a7f186996b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/351b2b12-745c-43fe-b51e-54a7f186996b?lawActId=421897",
+    "pis_guid": "351b2b12-745c-43fe-b51e-54a7f186996b",
+    "pis_id": 421897,
+    "verzija_guid": "A8B0674E-53C7-4B12-8CAA-E21E9A661E2A",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2011/67/4",
+    "glasnici_u_pis": [
+      "67/2011",
+      "48/2012",
+      "1/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f15d2b4ed2e63ab691225b8213ee0fe01fa7998d044619f27b9964d45d4abe26",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[1/2016].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 67/2011, 48/2012; registar: 67/2011, 48/2012, 1/2016"
+    }
+  ]
+}

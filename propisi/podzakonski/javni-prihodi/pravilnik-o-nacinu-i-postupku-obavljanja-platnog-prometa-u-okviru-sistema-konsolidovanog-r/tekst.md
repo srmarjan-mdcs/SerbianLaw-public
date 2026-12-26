@@ -202,37 +202,37 @@ o načinu i postupku obavljanja platnog prometa u okviru sistema konsolidovanog 
 
 <a id="cl17-st2"></a>Svi nalozi koji budu uneti u Sistem za devizna plaćanja do 13,00 časova, ukoliko budu zadovoljili uslove formalne kontrole ispravnosti naloga i dokumentacije u Upravi, biće obrađeni i poslati Narodnoj banci Srbije na izvršavanje. Svi nalozi koji budu uneti u periodu od 13,00 do 15,30 časova izvršavaće se narednog dana, osim u slučaju neodložnih poslova.
 
-<a id="cl17-st3"></a>DEVIZNA PLAĆANJA
+#### DEVIZNA PLAĆANJA
 
-<a id="cl17-st4"></a>Član. 18.
+###### Član 18
 
-<a id="cl17-st5"></a>Devizna plaćanja obuhvataju:
+<a id="cl18-st1"></a>Devizna plaćanja obuhvataju:
 
-<a id="cl17-st6"></a>– plaćanje prema inostranstvu po tekućim i kapitalnim poslovima;
+<a id="cl18-st2"></a>– plaćanje prema inostranstvu po tekućim i kapitalnim poslovima;
 
-<a id="cl17-st7"></a>– plaćanje i prenos rezidentu u devizama u slučajevima dozvoljenim zakonom kojim se uređuje devizno poslovanje;
+<a id="cl18-st3"></a>– plaćanje i prenos rezidentu u devizama u slučajevima dozvoljenim zakonom kojim se uređuje devizno poslovanje;
 
-<a id="cl17-st8"></a>– plaćanje rezidentu u devizama po osnovu akontacije za troškove službenog putovanja u inostranstvo kao i po osnovu obračuna troškova službenog putovanja u inostranstvo;
+<a id="cl18-st4"></a>– plaćanje rezidentu u devizama po osnovu akontacije za troškove službenog putovanja u inostranstvo kao i po osnovu obračuna troškova službenog putovanja u inostranstvo;
 
-<a id="cl17-st9"></a>– plaćanje prema partnerima na teritoriji Kosova i Metohije, u skladu sa propisima kojima se reguliše obavljanje platnog prometa sa Kosovom i Metohijom;
+<a id="cl18-st5"></a>– plaćanje prema partnerima na teritoriji Kosova i Metohije, u skladu sa propisima kojima se reguliše obavljanje platnog prometa sa Kosovom i Metohijom;
 
-<a id="cl17-st10"></a>– plaćanje troškova inobanke;
+<a id="cl18-st6"></a>– plaćanje troškova inobanke;
 
-<a id="cl17-st11"></a>– plaćanje troškova po osnovu plaćanja i naplate preko banke u Republici Srbiji;
+<a id="cl18-st7"></a>– plaćanje troškova po osnovu plaćanja i naplate preko banke u Republici Srbiji;
 
-<a id="cl17-st12"></a>– plaćanje SWIFT troškova;
+<a id="cl18-st8"></a>– plaćanje SWIFT troškova;
 
-<a id="cl17-st13"></a>– otplata kredita bankama u Republici Srbiji u devizama po kojima je Republika Srbija dužnik, odnosno garant;
+<a id="cl18-st9"></a>– otplata kredita bankama u Republici Srbiji u devizama po kojima je Republika Srbija dužnik, odnosno garant;
 
-<a id="cl17-st14"></a>– otplata inokredita u devizama po kojima je Republika Srbija dužnik, odnosno garant, a Narodna banka Srbije agent;
+<a id="cl18-st10"></a>– otplata inokredita u devizama po kojima je Republika Srbija dužnik, odnosno garant, a Narodna banka Srbije agent;
 
-<a id="cl17-st15"></a>– otplata, odnosno plaćanje troškova i drugih obaveza po inokreditima;
+<a id="cl18-st11"></a>– otplata, odnosno plaćanje troškova i drugih obaveza po inokreditima;
 
-<a id="cl17-st16"></a>– izmirivanje obaveza plaćanja kamate i drugih troškova prema Međunarodnom monetarnom fondu po osnovu korišćenja sredstava specijalnih prava vučenja;
+<a id="cl18-st12"></a>– izmirivanje obaveza plaćanja kamate i drugih troškova prema Međunarodnom monetarnom fondu po osnovu korišćenja sredstava specijalnih prava vučenja;
 
-<a id="cl17-st17"></a>– plaćanje kreditnih obaveza po kojima je Republika Srbija garant sa namenskog deviznog računa kod Narodne banke Srbije, kao i
+<a id="cl18-st13"></a>– plaćanje kreditnih obaveza po kojima je Republika Srbija garant sa namenskog deviznog računa kod Narodne banke Srbije, kao i
 
-<a id="cl17-st18"></a>– transfer deviznih sredstava sa namenskog deviznog računa kod Narodne banke Srbije na račun kod banke u Republici Srbiji po osnovu kreditne obaveze.
+<a id="cl18-st14"></a>– transfer deviznih sredstava sa namenskog deviznog računa kod Narodne banke Srbije na račun kod banke u Republici Srbiji po osnovu kreditne obaveze.
 
 ###### Član 19
 
@@ -290,21 +290,21 @@ o načinu i postupku obavljanja platnog prometa u okviru sistema konsolidovanog 
 
 <a id="cl21-st3"></a>Za obaveze koje plaća Narodna banka Srbije sa namenskih deviznih računa Uprave otvorenih u skladu sa zaključenim međunarodnim ugovorima i vode se kod Narodne banke Srbije, sredstva iz kupovine deviza odobravaju se na račun u Narodnoj banci Srbije, a evidentiraju se u Upravi na podračunu vanbilansne evidencije iz grupe podračuna 920.
 
-<a id="cl21-st4"></a>Član. 22.
+###### Član 22
 
-<a id="cl21-st5"></a>Ukoliko korisnik javnih sredstava uplati veći iznos dinarskih sredstava od potrebnog za kupovinu deviza, povraćaj više uplaćenih dinarskih sredstava vrši Narodna banka Srbije nakon izvršenja deviznog naloga, odnosno kupovine deviza, na dinarski podračun korisnika.
+<a id="cl22-st1"></a>Ukoliko korisnik javnih sredstava uplati veći iznos dinarskih sredstava od potrebnog za kupovinu deviza, povraćaj više uplaćenih dinarskih sredstava vrši Narodna banka Srbije nakon izvršenja deviznog naloga, odnosno kupovine deviza, na dinarski podračun korisnika.
 
-<a id="cl21-st6"></a>U slučaju da je kupovina deviza izvršena na osnovu više dinarskih uplata sa različitih dinarskih podračuna, iznos više uplaćenih dinarskih sredstava Narodna banka Srbije će izvršiti povraćaj na račun zaduženja iz prvog ispostavljenog dinarskog naloga.
+<a id="cl22-st2"></a>U slučaju da je kupovina deviza izvršena na osnovu više dinarskih uplata sa različitih dinarskih podračuna, iznos više uplaćenih dinarskih sredstava Narodna banka Srbije će izvršiti povraćaj na račun zaduženja iz prvog ispostavljenog dinarskog naloga.
 
-<a id="cl21-st7"></a>Korisnik javnih sredstava može da zahteva povraćaj celokupnog iznosa uplaćenih dinarskih sredstava za obezbeđenje deviza do momenta izvršenja kupovine deviza.
+<a id="cl22-st3"></a>Korisnik javnih sredstava može da zahteva povraćaj celokupnog iznosa uplaćenih dinarskih sredstava za obezbeđenje deviza do momenta izvršenja kupovine deviza.
 
-<a id="cl21-st8"></a>Ukoliko je dinarsko pokriće obezbeđeno u skladu sa članom 20. stav 1. tačka 1) ovog pravilnika, povraćaj iz stava 3. ovog člana vrši se na osnovu deviznog naloga za povraćaj dinarskih sredstava, koji se ispostavlja preko Uprave, a izvršava ga Narodna banka Srbije.
+<a id="cl22-st4"></a>Ukoliko je dinarsko pokriće obezbeđeno u skladu sa članom 20. stav 1. tačka 1) ovog pravilnika, povraćaj iz stava 3. ovog člana vrši se na osnovu deviznog naloga za povraćaj dinarskih sredstava, koji se ispostavlja preko Uprave, a izvršava ga Narodna banka Srbije.
 
-<a id="cl21-st9"></a>Ukoliko dinarska sredstva nisu uplaćena u skladu sa članom 20. stav 1. tačka 1) ovog pravilnika, povraćaj uplaćenih dinarskih sredstava vrši Narodna banka Srbije, na zahtev korisnika.
+<a id="cl22-st5"></a>Ukoliko dinarska sredstva nisu uplaćena u skladu sa članom 20. stav 1. tačka 1) ovog pravilnika, povraćaj uplaćenih dinarskih sredstava vrši Narodna banka Srbije, na zahtev korisnika.
 
-<a id="cl21-st10"></a>Direktni korisnici budžetskih sredstava Republike Srbije, koji su uključeni u Sistem za izvršenje budžeta Republike Srbije povraćaj iz stava 3. ovog člana vrše unosom deviznog naloga za povraćaj dinarskih sredstava preko Sistema za devizna plaćanja.
+<a id="cl22-st6"></a>Direktni korisnici budžetskih sredstava Republike Srbije, koji su uključeni u Sistem za izvršenje budžeta Republike Srbije povraćaj iz stava 3. ovog člana vrše unosom deviznog naloga za povraćaj dinarskih sredstava preko Sistema za devizna plaćanja.
 
-<a id="cl21-st11"></a>Korisnici javnih sredstava koji nisu uključeni u Sistem za izvršenje budžeta Republike Srbije i indirektni korisnici budžetskih sredstava Republike Srbije koji su uključeni u Sistem za izvršenje budžeta Republike Srbije zahtev za povraćaj iz stava 3. ovog člana dostavljaju filijali Uprave, kod koje imaju otvoren devizni podračun, zajedno sa instrukcijom za povraćaj u kojoj se navodi i poziv na broj odobrenja iz ispostavljenog dinarskog naloga.
+<a id="cl22-st7"></a>Korisnici javnih sredstava koji nisu uključeni u Sistem za izvršenje budžeta Republike Srbije i indirektni korisnici budžetskih sredstava Republike Srbije koji su uključeni u Sistem za izvršenje budžeta Republike Srbije zahtev za povraćaj iz stava 3. ovog člana dostavljaju filijali Uprave, kod koje imaju otvoren devizni podračun, zajedno sa instrukcijom za povraćaj u kojoj se navodi i poziv na broj odobrenja iz ispostavljenog dinarskog naloga.
 
 ###### Član 23
 
@@ -569,11 +569,11 @@ o načinu i postupku obavljanja platnog prometa u okviru sistema konsolidovanog 
 
 <a id="cl41-st2"></a>Potreban iznos deviznih sredstva iz stava 1. ovog člana, korisnik javnih sredstava je u obavezi da obezbedi na svom podračunu za obezbeđenje sredstava za devizno plaćanja iz grupe 830 koji se vodi kod Uprave u roku od pet radnih dana od dana prijema obaveštenja od Uprave.
 
-<a id="cl41-st3"></a>KONSOLIDACIJA SREDSTAVA I IZVEŠTAVANJE
+#### KONSOLIDACIJA SREDSTAVA I IZVEŠTAVANJE
 
-<a id="cl41-st4"></a>Član. 42.
+###### Član 42
 
-<a id="cl41-st5"></a>Konsolidovanje sredstava na računu sistema deviznog konsolidovanog računa trezora vrši se prilikom svakog pojedinačnog priliva i odliva sredstava na podračunima koji pripadaju tom računu.
+<a id="cl42-st1"></a>Konsolidovanje sredstava na računu sistema deviznog konsolidovanog računa trezora vrši se prilikom svakog pojedinačnog priliva i odliva sredstava na podračunima koji pripadaju tom računu.
 
 ###### Član 43
 

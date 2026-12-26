@@ -1,0 +1,62 @@
+{
+  "id": "pravilnik-o-savetniku-za-hemikalije-i-uslovima-za-obuku-i-proveru-znanja-savetnika-za-hemi",
+  "naziv": "Pravilnik o savetniku za hemikalije i uslovima za obuku i proveru znanja savetnika za hemikalije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-hemikalijama",
+      "clanovi": [
+        "34",
+        "35",
+        "36"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-11-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/83b2c87b-6507-4b13-9588-64a72168f11d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/83b2c87b-6507-4b13-9588-64a72168f11d?lawActId=436394",
+    "pis_guid": "83b2c87b-6507-4b13-9588-64a72168f11d",
+    "pis_id": 436394,
+    "verzija_guid": "50C761D0-6697-414D-9017-3B6E20A3BF44",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/96/4",
+    "glasnici_u_pis": [
+      "96/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58ade81b3521e49f8c84fbde55cd44386171602fc22972859dfa6d20408d390a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

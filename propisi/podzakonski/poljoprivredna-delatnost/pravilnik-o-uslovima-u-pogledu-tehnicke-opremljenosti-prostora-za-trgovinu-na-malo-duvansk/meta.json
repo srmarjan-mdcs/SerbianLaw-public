@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-tehnicke-opremljenosti-prostora-za-trgovinu-na-malo-duvansk",
+  "naziv": "Pravilnik o uslovima u pogledu tehničke opremljenosti prostora za trgovinu na malo duvanskim proizvodima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar trgovine, turizma i usluga",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-duvanu",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce237edf-012e-41b6-9303-a810848aeade",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce237edf-012e-41b6-9303-a810848aeade?lawActId=425654",
+    "pis_guid": "ce237edf-012e-41b6-9303-a810848aeade",
+    "pis_id": 425654,
+    "verzija_guid": "1AAF2B0D-7422-4BB6-B36F-866FE34D69C7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/116/3",
+    "glasnici_u_pis": [
+      "116/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0e28ffdc4ad156e9ef7af3c7af3d4504b93ecd2a5f5914696f84a36e2cb8d8a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[116/2005].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 116/2005"
+    }
+  ]
+}

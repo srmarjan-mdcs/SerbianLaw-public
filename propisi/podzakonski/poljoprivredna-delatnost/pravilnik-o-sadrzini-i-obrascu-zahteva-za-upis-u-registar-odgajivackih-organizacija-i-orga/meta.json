@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-sadrzini-i-obrascu-zahteva-za-upis-u-registar-odgajivackih-organizacija-i-orga",
+  "naziv": "Pravilnik o sadržini i obrascu zahteva za upis u Registar odgajivačkih organizacija i organizacija sa posebnim ovlašćenjima, kao i sadržini i načinu vođenja tog registra",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stocarstvu",
+      "clanovi": [
+        "13",
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "1. Stočarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-08-19"
+    },
+    {
+      "broj": "48/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9348e7b-1f4b-4d74-a65c-41eb07d20cc7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9348e7b-1f4b-4d74-a65c-41eb07d20cc7?lawActId=433900",
+    "pis_guid": "e9348e7b-1f4b-4d74-a65c-41eb07d20cc7",
+    "pis_id": 433900,
+    "verzija_guid": "E98DC751-CB67-4FFB-90FE-D1F04CDE74AC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/67/1",
+    "glasnici_u_pis": [
+      "67/2009",
+      "48/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6037085ccfd7fe28d1fa1184b25a40d19a0dad0e9be2f2e6354cf5d9d0ca9b90",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

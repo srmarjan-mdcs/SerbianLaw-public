@@ -1,0 +1,85 @@
+{
+  "id": "pravilnik-o-postupku-izdavanja-prijave-rodjenja-deteta-i-obrascu-prijave-rodjenja-deteta-u",
+  "naziv": "Pravilnik o postupku izdavanja prijave rođenja deteta i obrascu prijave rođenja deteta u zdravstvenoj ustanovi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za ljudska i manjinska prava, državnu upravu i lokalnu samoupravu i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-maticnim-knjigama",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "19. Matične knjige"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-04-12"
+    },
+    {
+      "broj": "9/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-05"
+    },
+    {
+      "broj": "16/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-26"
+    },
+    {
+      "broj": "36/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-04-08"
+    },
+    {
+      "broj": "103/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4217f7db-cd1f-4b8e-acdc-4c86355087ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4217f7db-cd1f-4b8e-acdc-4c86355087ad?lawActId=427469",
+    "pis_guid": "4217f7db-cd1f-4b8e-acdc-4c86355087ad",
+    "pis_id": 427469,
+    "verzija_guid": "9E029C3A-0665-4A92-B387-B42FB8B5C1DD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/25/2",
+    "glasnici_u_pis": [
+      "25/2011",
+      "9/2016",
+      "16/2016",
+      "36/2016",
+      "103/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "67b5300c53a0e546fcbbc11f4c228045c375025c1108ce52a002b35464bc22bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "uredba-o-upisu-u-sudski-registar",
+  "naziv": "Uredba o upisu u sudski registar",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postupku-za-upis-u-sudski-registar",
+      "clanovi": [
+        "99"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-01-03"
+    },
+    {
+      "broj": "5/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-01-31"
+    },
+    {
+      "broj": "13/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-03-08"
+    },
+    {
+      "broj": "55/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/43c6fe53-59c9-4f7e-b998-83cae3ea99c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/43c6fe53-59c9-4f7e-b998-83cae3ea99c9?lawActId=382426",
+    "pis_guid": "43c6fe53-59c9-4f7e-b998-83cae3ea99c9",
+    "pis_id": 382426,
+    "verzija_guid": "5F517E7F-9307-4AF7-A2BC-4D13EED19169",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1997/1/1",
+    "glasnici_u_pis": [
+      "1/1997",
+      "5/1997",
+      "13/2002",
+      "55/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d34ed4c0fb0933e881685a8c62729c894ebaefa0ab6340d054c426efb41827f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

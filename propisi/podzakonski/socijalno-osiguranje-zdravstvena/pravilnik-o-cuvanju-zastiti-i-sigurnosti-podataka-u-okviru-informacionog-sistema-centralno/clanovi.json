@@ -1,0 +1,319 @@
+{
+ "akt": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno",
+ "verzija": "48/2019",
+ "uvod": [
+  "Na osnovu člana 35. stav 4. Zakona o Centralnom registru obaveznog socijalnog osiguranja („Službeni glasnik RS”, broj 95/18),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o čuvanju, zaštiti i sigurnosti podataka u okviru informacionog sistema Centralnog registra obaveznog socijalnog osiguranja",
+  "\"Službeni glasnik RS\", broj 48 od 5. jula 2019."
+ ],
+ "sluzbeni_glasnik": [
+  "48/2019"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Sadržina Pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuju se procedure čuvanja, zaštite i sigurnosti podataka u okviru informacionog sistema Centralnog registra obaveznog socijalnog osiguranja (u daljem tekstu: informacioni sistem Centralnog registra).",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Ciljevi zaštite informacionog sistema",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ciljevi zaštite informacionog sistema Centralnog registra su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-2/st-1/t-1",
+       "tekst": "1) očuvanje poverljivosti podataka, čime se onemogućava neautorizovan uvid i korišćenje podataka iz informacionog sistema Centralnog registra;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-2/st-1/t-2",
+       "tekst": "2) zaštita integriteta podataka, čime se onemogućava izmena podataka i garantuje autentičnost podataka;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-2/st-1/t-3",
+       "tekst": "3) očuvanje raspoloživosti podataka, čime se omogućava rekonstrukcija podataka u slučaju njihovog namernog ili nenamernog oštećenja."
+      }
+     ],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-2/st-1"
+    },
+    {
+     "tekst": "Zaštita iz stava 1. ovog člana obezbeđuje se kroz zaštitu pristupa računarskoj opremi i mreži, koja se realizuje na mrežnom nivou kroz specijalizovane hardverske komponente i uz upotrebu protokola zaštite, kao i kroz zaštitu pristupa podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Čuvanje, zaštita i sigurnost podataka Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar je odgovoran za čuvanje, zaštitu i sigurnost podataka u okviru informacionog sistema Centralnog registra, što podrazumeva:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-1",
+       "tekst": "1) zaštitu od neovlašćenog pristupa resursima koji su predmet zaštite, njihovo neovlašćeno korišćenje ili manipulacije bazom podataka informacionog sistema od strane internih i eksternih korisnika;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-2",
+       "tekst": "2) zaštitu integriteta podataka, njihovu raspoloživost i neovlašćeni uvid u poverljive podatke;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-3",
+       "tekst": "3) zaštitu baze podataka od virusa i ostalih oblika malicioznih kodova;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-4",
+       "tekst": "4) osiguranje prenosa podataka iz Jedinstvene baze internim i eksternim korisnicima;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-5",
+       "tekst": "5) čuvanje podataka i upravljanje sigurnosnim kopijama baze podataka u okviru informacionog sistema;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-6",
+       "tekst": "6) politiku prenosnih računara u pogledu pristupa bazi podataka Jedinstvene baze i čuvanja podataka u jedinstvenoj bazi;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-7",
+       "tekst": "7) osiguranje kontinuiteta aktivnosti u slučaju požara, poplave, zemljotresa ili druge nepogode koja se smatra rezultatom više sile i koja dovodi do neuobičajenog prekida u radu informacionog sistema;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-8",
+       "tekst": "8) povraćaj sačuvanih podataka u slučaju gubitka, oštećenja ili uništenja računarske opreme informacionog sistema;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-9",
+       "tekst": "9) testiranje jedinstvene baze podataka radi otkrivanja sigurnosnih problema na redovnoj osnovi i nakon instaliranja novih verzija Jedinstvene baze podataka;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-10",
+       "tekst": "10) instaliranje softverske nadogradnje radi uklanjanja sigurnosnih problema koji se ustanove na Jedinstvenoj bazi u okviru informacionog sistema ili na povezanom softveru;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-11",
+       "tekst": "11) praćenje sigurnosnih incidenata u bazi podataka informacionog sistema radi preduzimanja korektivnih mera;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-12",
+       "tekst": "12) upravljanje sigurnosnim incidentima, edukacija i obuka svih ovlašćenih lica radi sticanja potrebnih znanja o čuvanju i sigurnosti podataka;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-13",
+       "tekst": "13) fizički pristup i zaštita baze podataka u okviru informacionog sistema i računarske opreme;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1/t-14",
+       "tekst": "14) održavanje računarske opreme informacionog sistema."
+      }
+     ],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Mere zaštite pristupa informacionom sistemu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mere zaštite pristupa informacionom sistemu Centralnog registra su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-1/t-1",
+       "tekst": "1) autentifikacija – koja predstavlja proces utvrđivanja identiteta lica koje želi da pristupi informacionom sistemu Centralnog registra;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-1/t-2",
+       "tekst": "2) autorizacija – koja predstavlja pravo pristupa i dozvoljenih operacija za autentifikovano lice;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-1/t-3",
+       "tekst": "3) zaštita tajnosti – što podrazumeva šifrovanje podataka u cilju sprečavanja neovlašćenog uvida;"
+      },
+      {
+       "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-1/t-4",
+       "tekst": "4) neporicanje odgovornosti – što podrazumeva obezbeđenje dokaza da je neko izvršio određenu radnju, odnosno transakciju."
+      }
+     ],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-1"
+    },
+    {
+     "tekst": "Realizacija sistema zaštite informacionog sistema Centralnog registra podrazumeva obaveznu primenu kvalifikovanih elektronskih sertifikata za pristup preko Portala i autentifikaciju transakcija, kao i za autentifikaciju pristupa Veb servisima.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-2"
+    },
+    {
+     "tekst": "Autentifikacija pristupa servisima od strane državnih organa i organizacija, sa kojima Centralni registar vrši razmenu podataka podrazumeva i obaveznu primenu serverskih sertifikata.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-3"
+    },
+    {
+     "tekst": "Izuzetno, osiguranici i osigurana lica, koji imaju pravo uvida u lične podatke koji se odnose na osiguranje, mogu pristupiti informacionim sistemu Centralnog registra na osnovu jedinstvenog broja i lozinke, koje dodeljuje Centralni registar.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Pristup informacionom sistemu Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar upravlja korisničkim nalozima, pravima pristupa i korisničkim lozinkama za interne i eksterne korisnike jedinstvene baze Centralnog registra.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-5/st-1"
+    },
+    {
+     "tekst": "Centralni registar dužan je da obezbedi pristup podacima u okviru informacionog sistema samo od strane ovlašćenih lica.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-5/st-2"
+    },
+    {
+     "tekst": "Svaki pristup informacionom sistemu mora biti automatski zabeležen jedinstvenim identifikatorom lica u bazi podataka jedinstvenog sistema, sa tačnim vremenom pristupa.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-5/st-3"
+    },
+    {
+     "tekst": "O saznanjima u vezi sa pokušajima neovlašćenog pristupa informacionom sistemu Centralnog registra, administratori Jedinstvene baze podataka dužni su da obaveste ovlašćeno lice.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Fizička zaštita podataka informacionog sistema i čuvanje bezbednosnih kopija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obezbeđenja neprekidnog funkcionisanja informacionog sistema, Centralni registar obezbeđuje fizičku zaštitu podataka primarnog informacionog sistema, formiranjem sekundarne baze podataka i sekundarnog računarskog sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-6/st-1"
+    },
+    {
+     "tekst": "Sekundarna baza podataka i sekundarni računarski sistem moraju biti udaljeni od mesta na kome se nalazi primarni informacioni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-6/st-2"
+    },
+    {
+     "tekst": "Lokacije iz st. 1. i 2. ovog člana moraju biti na adekvatan način zaštićene od požara i poplava, kao i imati 24-satni bezbednosni sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-6/st-3"
+    },
+    {
+     "tekst": "Pristup lokacijama na kojima se nalaze baze podataka informacionog sistema i čuvaju bezbednosne kopije imaju samo ovlašćena lica.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-6/st-4"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Održavanje, popravka i povlačenje iz upotrebe opreme za informacioni sistem",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar obezbeđuje održavanje računarske opreme za informacioni sistem a, u slučaju popravki, prethodno sprema bezbednosne kopije podataka, kako bi se sprečio gubitak podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-7/st-1"
+    },
+    {
+     "tekst": "Održavanje i popravka računarske opreme, vrši se isključivo pod nadzorom ovlašćenih zaposlenih u Centralnom registru.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-7/st-2"
+    },
+    {
+     "tekst": "U slučaju povlačenja računarske opreme iz informacionog sistema, svi podaci prethodno moraju biti trajno i sigurno izbrisani.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Prestanak važenja ranijeg propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o čuvanju, zaštiti i sigurnosti podataka u okviru informacionog sistema Centralnog registra obaveznog socijalnog osiguranja („Službeni glasnik RS”, broj 29/13)",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno/cl-9"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "9",
+   "tekst": [
+    "Broj 110-00-00375/2019-03",
+    "U Beogradu, 26. juna 2019. godine.",
+    "Ministar,",
+    "dr Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

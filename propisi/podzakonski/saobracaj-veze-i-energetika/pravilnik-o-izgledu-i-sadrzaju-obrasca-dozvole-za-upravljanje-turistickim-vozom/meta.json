@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-izgledu-i-sadrzaju-obrasca-dozvole-za-upravljanje-turistickim-vozom",
+  "naziv": "Pravilnik o izgledu i sadržaju obrasca dozvole za upravljanje turističkim vozom",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za bezbednost saobraćaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-09-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0fdc2939-2654-4216-b908-449332e1437d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0fdc2939-2654-4216-b908-449332e1437d?lawActId=423465",
+    "pis_guid": "0fdc2939-2654-4216-b908-449332e1437d",
+    "pis_id": 423465,
+    "verzija_guid": "6502167D-0301-4513-AB21-F3DACACFB0D8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2013/82/1",
+    "glasnici_u_pis": [
+      "82/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c556da57769fdc42a00f436e1fc7b5497e12ba9eedbb7e86d2ed85d3f50491b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

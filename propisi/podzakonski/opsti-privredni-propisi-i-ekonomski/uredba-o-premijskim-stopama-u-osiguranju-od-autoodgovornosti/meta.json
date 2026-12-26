@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-premijskim-stopama-u-osiguranju-od-autoodgovornosti",
+  "naziv": "Uredba o premijskim stopama u osiguranju od autoodgovornosti",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-osiguranju",
+      "clanovi": [
+        "111"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-05-02"
+    },
+    {
+      "broj": "36/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc806749-b7a0-4ab6-949b-12322d5bae12",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc806749-b7a0-4ab6-949b-12322d5bae12?lawActId=423880",
+    "pis_guid": "dc806749-b7a0-4ab6-949b-12322d5bae12",
+    "pis_id": 423880,
+    "verzija_guid": "FDDDD2FB-71D9-4574-B559-92B313E9A86B",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1997/20/1",
+    "glasnici_u_pis": [
+      "20/1997",
+      "36/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1124cc956313456c18b0ed5aae13782e73ad02cd7707256483c59b8e2cc356b1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

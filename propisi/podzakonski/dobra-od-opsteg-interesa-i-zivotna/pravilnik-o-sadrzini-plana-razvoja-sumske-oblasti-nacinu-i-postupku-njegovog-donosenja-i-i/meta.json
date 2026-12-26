@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-plana-razvoja-sumske-oblasti-nacinu-i-postupku-njegovog-donosenja-i-i",
+  "naziv": "Pravilnik o sadržini plana razvoja šumske oblasti, načinu i postupku njegovog donošenja i izrade",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sumama",
+      "clanovi": [
+        "21"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "5. Šume i šumsko zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8aa4c09c-3206-429e-9c89-7e65ec25627b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8aa4c09c-3206-429e-9c89-7e65ec25627b?lawActId=440255",
+    "pis_guid": "8aa4c09c-3206-429e-9c89-7e65ec25627b",
+    "pis_id": 440255,
+    "verzija_guid": "8cd0ce04-17bd-43e5-8965-2e6d536dce4e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/55/2",
+    "glasnici_u_pis": [
+      "55/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8f82a1064e8756e993855fd1c0928706327ab9e2a971ff79d2a7999698725863",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

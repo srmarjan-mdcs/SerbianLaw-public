@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-bitnim-osobinama-i-ispitivanju-novostvosrene-domace-sorte-borovnice-kao-i-o-ob",
+  "naziv": "Pravilnik o bitnim osobinama i ispitivanju novostvosrene domaće sorte borovnice, kao i o obradi podataka godišnjih i završnih rezultata dobijenih na oglednom polju, odnosno u laboratoriji",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 25. stav 2, člana 30. stav 2. i člana 35. stav 2. Zakona o sadnom materijalu voćaka, vinove loze i hmelja („Službeni glasnik RS”, broj 18/05)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d3bd051b-e0cb-421d-a1d8-d9491e692d7a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d3bd051b-e0cb-421d-a1d8-d9491e692d7a?lawActId=229413",
+    "pis_guid": "d3bd051b-e0cb-421d-a1d8-d9491e692d7a",
+    "pis_id": 229413,
+    "verzija_guid": "3B08FDF6-0472-4520-9905-C2D19D602548",
+    "eli": "/eli/rep/sgrs/ministarstva/odluka/2007/4/1",
+    "glasnici_u_pis": [
+      "4/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd9d77fc430c33adbbd10a1b912bdcfd3ab05d4cec4245e6e3d1b86a1a6cb3e7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[4/2007].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 4/2007"
+    }
+  ]
+}

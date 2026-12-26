@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-katastra-kontaminiranih-lokacija-vrsti-sadrzini-obr",
+  "naziv": "Pravilnik o sadržini i načinu vođenja Katastra kontaminiranih lokacija, vrsti, sadržini, obrascima, načinu i rokovima dostavljanja podataka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-zemljista",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe266421-7f2e-42e8-8c18-df6f4d51c3a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe266421-7f2e-42e8-8c18-df6f4d51c3a2?lawActId=428916",
+    "pis_guid": "fe266421-7f2e-42e8-8c18-df6f4d51c3a2",
+    "pis_id": 428916,
+    "verzija_guid": "449F8A49-4B7F-4A26-B82B-4238A59D4581",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/58/4",
+    "glasnici_u_pis": [
+      "58/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1121561ab859efa90fdd6d42b68f361ca17c625c3975025afa2fe252048b4e52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

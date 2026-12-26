@@ -1,0 +1,61 @@
+{
+  "id": "uredba-o-nacinu-izrade-utvrdjivanja-i-donosenja-jugoslovenskih-standarda",
+  "naziv": "Uredba o načinu izrade, utvrđivanja i donošenja jugoslovenskih standarda",
+  "vrsta": "uredba",
+  "donosilac": "Savezna vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "99",
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/35d6bacf-b6da-496d-a308-cac479a9d53f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/35d6bacf-b6da-496d-a308-cac479a9d53f?lawActId=421320",
+    "pis_guid": "35d6bacf-b6da-496d-a308-cac479a9d53f",
+    "pis_id": 421320,
+    "verzija_guid": "D2A855DF-A0FC-4990-B4D5-EC087CA0BF17",
+    "eli": "/eli/rep/slsrj/vlada/uredba/1997/4/1",
+    "glasnici_u_pis": [
+      "4/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27c5451e294d9db14cfac60a897c64d2be4c1f445898d706868c585e56870517",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

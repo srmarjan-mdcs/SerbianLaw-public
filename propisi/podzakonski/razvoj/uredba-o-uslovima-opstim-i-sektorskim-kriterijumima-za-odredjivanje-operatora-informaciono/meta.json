@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-uslovima-opstim-i-sektorskim-kriterijumima-za-odredjivanje-operatora-informaciono",
+  "naziv": "Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-informacionoj-bezbednosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b14a28e0-e0de-4e43-82c1-f3832c66e763",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b14a28e0-e0de-4e43-82c1-f3832c66e763?lawActId=440946",
+    "pis_guid": "b14a28e0-e0de-4e43-82c1-f3832c66e763",
+    "pis_id": 440946,
+    "verzija_guid": "954e766d-8d6a-4e9a-b350-bdee85d100f9",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/129/1",
+    "glasnici_u_pis": [
+      "129/2026"
+    ],
+    "preuzeto": "2026-12-24",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2e00f8117dfa4a536879ee955db943fbb217aee1f3f6ef64ca914d52edb8637c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

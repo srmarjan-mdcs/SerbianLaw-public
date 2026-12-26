@@ -1,0 +1,94 @@
+{
+  "id": "pravilnik-o-kvalitetu-i-drugim-zahtevima-za-fine-pekarske-proizvode-zita-za-dorucak-i-snek",
+  "naziv": "Pravilnik o kvalitetu i drugim zahtevima za fine pekarske proizvode, žita za doručak i snek proizvode",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "9",
+        "11"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-03-25"
+    },
+    {
+      "broj": "43/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-17"
+    },
+    {
+      "broj": "68/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-08-11"
+    },
+    {
+      "broj": "16/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-03-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/66a7d74d-c628-49a7-98f9-a9d4afd38de1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/66a7d74d-c628-49a7-98f9-a9d4afd38de1?lawActId=436935",
+    "pis_guid": "66a7d74d-c628-49a7-98f9-a9d4afd38de1",
+    "pis_id": 436935,
+    "verzija_guid": "3513bf95-771a-41fb-83bf-e241a29a3718",
+    "eli": "/eli/rep/slscg/ministarstva/pravilnik/2005/12/3",
+    "glasnici_u_pis": [
+      "12/2005",
+      "43/2013",
+      "68/2016",
+      "16/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bfca9b4147c6b0c84a7dacd0cfa7f5bae5bb7385e79a60282b0ae2ed1b995e6a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 38, 39, 40, 41"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pravilnik-o-uslovima-za-dobijanje-licence-za-obavljanje-radijacione-delatnosti",
+  "naziv": "Pravilnik o uslovima za dobijanje licence za obavljanje radijacione delatnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za zaštitu od jonizujućih zračenja i nuklearnu sigurnost Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 29. stav 2, člana 31. stav 4, člana 40. stav 4. i člana 66. stav 3. Zakona o zaštiti od jonizujućih zračenja i o nuklearnoj sigurnosti („Službeni glasnik RS”, broj 36/09) i tačke 8. stav 5. podtačka 5) Odluke o osnivanju Agencije za zaštitu od jonizujućih zračenja i nuklearnu sigurnost Srbije („Službeni glasnik RS”, broj 76/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "14. Zaštita od zračenja i nuklearna sigurnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-19"
+    },
+    {
+      "broj": "101/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "50/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-29"
+    },
+    {
+      "broj": "30/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-03-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a86e563-edc4-4bc8-91a3-d8842502e0d0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a86e563-edc4-4bc8-91a3-d8842502e0d0?lawActId=433723",
+    "pis_guid": "4a86e563-edc4-4bc8-91a3-d8842502e0d0",
+    "pis_id": 433723,
+    "verzija_guid": "F7CF7721-BAEE-4230-9A5D-E2A5244494A3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/61/2",
+    "glasnici_u_pis": [
+      "61/2011",
+      "101/2016",
+      "44/2018",
+      "50/2018",
+      "30/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aa4cfef4c2702546c96bcecf75787474d402a50a6c391e3c2daca8a88f18512f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 18 brojeva članova: 2, 3, 4, 5, 6, 7, 8, 9, 17, 18 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

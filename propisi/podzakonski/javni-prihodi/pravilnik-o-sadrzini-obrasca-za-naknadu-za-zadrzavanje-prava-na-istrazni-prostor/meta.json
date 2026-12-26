@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sadrzini-obrasca-za-naknadu-za-zadrzavanje-prava-na-istrazni-prostor",
+  "naziv": "Pravilnik o sadržini obrasca za naknadu za zadržavanje prava na istražni prostor",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/51e8b1f4-3276-485e-90dc-c1aaa4d7a0cf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/51e8b1f4-3276-485e-90dc-c1aaa4d7a0cf?lawActId=428052",
+    "pis_guid": "51e8b1f4-3276-485e-90dc-c1aaa4d7a0cf",
+    "pis_id": 428052,
+    "verzija_guid": "0A7E0A67-FB48-4FFB-ACF4-66C7CC017AC0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/20/4",
+    "glasnici_u_pis": [
+      "20/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "709f69a136d822ce07904c68784d259f8d3092b221bcc50c7982256de6e4cc5e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 974 znakova"
+    }
+  ]
+}

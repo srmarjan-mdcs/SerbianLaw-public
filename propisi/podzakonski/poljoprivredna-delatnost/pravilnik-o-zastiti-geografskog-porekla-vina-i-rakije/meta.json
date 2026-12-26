@@ -1,0 +1,93 @@
+{
+  "id": "pravilnik-o-zastiti-geografskog-porekla-vina-i-rakije",
+  "naziv": "Pravilnik o zaštiti geografskog porekla vina i rakije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vinu",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "30/1980",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1980-07-19"
+    },
+    {
+      "broj": "121/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-24"
+    },
+    {
+      "broj": "110/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cee71bd8-8706-4285-9cda-993850b3ab01",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cee71bd8-8706-4285-9cda-993850b3ab01?lawActId=420162",
+    "pis_guid": "cee71bd8-8706-4285-9cda-993850b3ab01",
+    "pis_id": 420162,
+    "verzija_guid": "D1FA475D-27AA-42DB-B859-31858D23DC41",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1980/23/4",
+    "glasnici_u_pis": [
+      "23/1980",
+      "30/1980",
+      "121/2012",
+      "110/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a0945b984f3a7bba24515921de55a8ce56ece1c3a5af95bf9c6e25248ef32d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[23/1980].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 30/1980, 121/2012, 110/2016; registar: 23/1980, 30/1980, 121/2012, 110/2016"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-izgledu-i-sadrzini-obrasca-izvestaja-o-obavljanju-linijskog-prevoza-po-odobren",
+  "naziv": "Pravilnik o izgledu i sadržini obrasca izveštaja o obavljanju linijskog prevoza po odobrenom redu vožnje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-prevozu-putnika-u-drumskom-saobracaju",
+      "clanovi": [
+        "120"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-06-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/97e4c849-e05f-4474-91c2-9dc9e643d41c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/97e4c849-e05f-4474-91c2-9dc9e643d41c?lawActId=437325",
+    "pis_guid": "97e4c849-e05f-4474-91c2-9dc9e643d41c",
+    "pis_id": 437325,
+    "verzija_guid": "c803b603-4999-41af-b9af-06b163978710",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/57/2",
+    "glasnici_u_pis": [
+      "57/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff8d7936a120f37e6ba8a8dc5bd6636927c8191ea1942ce45b2e6caa26f90f27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

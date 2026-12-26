@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-obliku-i-nacinu-vodjenja-i-postupku-upisa-i-brisanja-iz-evidencija-naucnoistra",
+  "naziv": "Pravilnik o obliku i načinu vođenja i postupku upisa i brisanja iz evidencija naučnoistraživačkih organizacija i istraživača",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar nauke, tehnološkog razvoja i inovacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nauci-i-istrazivanjima",
+      "clanovi": [
+        "68"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ec7a14f-f810-43bb-b606-64a231d4cd41",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ec7a14f-f810-43bb-b606-64a231d4cd41?lawActId=435131",
+    "pis_guid": "6ec7a14f-f810-43bb-b606-64a231d4cd41",
+    "pis_id": 435131,
+    "verzija_guid": "59C618A1-44F0-45CF-B045-516CA7080EF9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/14/4",
+    "glasnici_u_pis": [
+      "14/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4716a73fb3f254ad6c98d79cc826140b08da82a2c7bc00d668ca149cd5f93d78",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

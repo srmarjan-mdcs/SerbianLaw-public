@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-obrascu-registra-i-nacinu-njegovog-vodjenja-obrascu-prijave-i-postupku-prijavl",
+  "naziv": "Pravilnik o obrascu registra i načinu njegovog vođenja, obrascu prijave i postupku prijavljivanja i odjavljivanja određenih bolesti",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti",
+      "clanovi": [
+        "100"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-01-19"
+    },
+    {
+      "broj": "42/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-09-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/1986",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd44c5ff-9c11-4d4b-be2f-db3a4ff6f4b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd44c5ff-9c11-4d4b-be2f-db3a4ff6f4b9?lawActId=419372",
+    "pis_guid": "dd44c5ff-9c11-4d4b-be2f-db3a4ff6f4b9",
+    "pis_id": 419372,
+    "verzija_guid": "AFFFAFF2-E7FC-4223-BCA6-89DDA8380542",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1980/2/1",
+    "glasnici_u_pis": [
+      "2/1980",
+      "42/1986"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f5da953add368148f214825c8b96efc022e5d87fd67a5a326f643f240591fea9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-radu-osudjenog-lica",
+  "naziv": "Pravilnik o radu osuđenog lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-krivicnih-sankcija",
+      "clanovi": [
+        "112"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "145/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "145/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/995fb8da-bac1-4ae2-961b-8f6a46c6bb20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/995fb8da-bac1-4ae2-961b-8f6a46c6bb20?lawActId=397124",
+    "pis_guid": "995fb8da-bac1-4ae2-961b-8f6a46c6bb20",
+    "pis_id": 397124,
+    "verzija_guid": "D7ED1909-5934-4B7E-B5AD-E5D9BB374B89",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/145/1",
+    "glasnici_u_pis": [
+      "145/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f06c10e8bb39bc332ee864b4e59c1fbd613fa340b6874955147e497a1ff304c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

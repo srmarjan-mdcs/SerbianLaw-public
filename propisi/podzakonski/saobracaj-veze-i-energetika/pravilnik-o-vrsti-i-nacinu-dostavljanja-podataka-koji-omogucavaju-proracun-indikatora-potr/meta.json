@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-vrsti-i-nacinu-dostavljanja-podataka-koji-omogucavaju-proracun-indikatora-potr",
+  "naziv": "Pravilnik o vrsti i načinu dostavljanja podataka koji omogućavaju proračun indikatora potrošnje energije u drumskom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "131/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "131/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a5481ea-bfb6-4b07-bcd9-b7cb3c193ac5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a5481ea-bfb6-4b07-bcd9-b7cb3c193ac5?lawActId=433336",
+    "pis_guid": "2a5481ea-bfb6-4b07-bcd9-b7cb3c193ac5",
+    "pis_id": 433336,
+    "verzija_guid": "29AF089E-BFE0-490A-B904-52FC7192481B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/131/3",
+    "glasnici_u_pis": [
+      "131/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "36181b2b1a2458e53c9332de6056db58e634ca19873d4ed73351331df11394bc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

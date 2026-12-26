@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-dezinfekcije-prevoznih-sredstava-kojima-se-prevoze-posiljke-zivotinja-p",
+  "naziv": "Pravilnik o načinu dezinfekcije prevoznih sredstava kojima se prevoze pošiljke životinja, proizvoda, sirovina i otpadaka životinjskog porekla",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 24. stav 3. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ ”, br. 43/86), u saglasnosti sa predsednikom Saveznog komiteta za saobraćaj i veze, predsednik Saveznog komiteta za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-03-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd4605fe-8a19-4c03-be27-8d1b32a5135a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd4605fe-8a19-4c03-be27-8d1b32a5135a?lawActId=419124",
+    "pis_guid": "dd4605fe-8a19-4c03-be27-8d1b32a5135a",
+    "pis_id": 419124,
+    "verzija_guid": "9187C614-61E6-4840-BF53-FFCC8D785BB6",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1989/22/2",
+    "glasnici_u_pis": [
+      "22/1989"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "372a1cacbfa28cdc1be8dff91b0667f7e316018ae236679858c259d8c9967461",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

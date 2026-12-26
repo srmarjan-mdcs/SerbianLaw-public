@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-metroloskim-zahtevima-i-postupku-ispitivanja-prethodno-upakovanog-caja-biljnog",
+  "naziv": "Pravilnik o metrološkim zahtevima i postupku ispitivanja prethodno upakovanog čaja, biljnog čaja i njihovih proizvoda, proizvoda od kafe, surogata kafe i srodnih proizvoda",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-metrologiji",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-21"
+    },
+    {
+      "broj": "43/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb043520-9800-4866-ae0d-71e5b84dbd20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb043520-9800-4866-ae0d-71e5b84dbd20?lawActId=419650",
+    "pis_guid": "fb043520-9800-4866-ae0d-71e5b84dbd20",
+    "pis_id": 419650,
+    "verzija_guid": "17A0E57C-F0FB-4FCA-B06E-9463455D6FF8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/91/1",
+    "glasnici_u_pis": [
+      "91/2012",
+      "43/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "897f91214f83e5942aa2d76ecaefff37dfce8113241a26b6e8dc9fe6cf6d3e7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-dokazima-koji-se-prilazu-uz-zahtev-za-izdavanje-sanitarne-saglasnosti",
+  "naziv": "Pravilnik o dokazima koji se prilažu uz zahtev za izdavanje sanitarne saglasnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sanitarnom-nadzoru",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e350db4d-4dae-432c-9a1c-eeaa468253c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e350db4d-4dae-432c-9a1c-eeaa468253c0?lawActId=427115",
+    "pis_guid": "e350db4d-4dae-432c-9a1c-eeaa468253c0",
+    "pis_id": 427115,
+    "verzija_guid": "6580A5DB-74ED-4548-86EF-65D9F7F14F36",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/17/3",
+    "glasnici_u_pis": [
+      "17/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d001340bcabc306855f73dc50c3a2b34b4ec10d911b2d15f9830f10a5762e86e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

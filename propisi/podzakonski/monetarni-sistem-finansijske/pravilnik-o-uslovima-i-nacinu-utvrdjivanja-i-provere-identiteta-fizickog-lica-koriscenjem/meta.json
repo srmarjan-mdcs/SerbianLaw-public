@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-utvrdjivanja-i-provere-identiteta-fizickog-lica-koriscenjem",
+  "naziv": "Pravilnik o uslovima i načinu utvrđivanja i provere identiteta fizičkog lica korišćenjem sredstava elektronske komunikacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti sa sedištem u Beogradu, Zorana Žunkovića 5",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "327",
+        "352"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Komisije za hartije od vrednosti",
+      "pis_id": 439491,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d68f33bc-34df-403b-ad90-a644523b6af2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d68f33bc-34df-403b-ad90-a644523b6af2?lawActId=440864",
+    "pis_guid": "d68f33bc-34df-403b-ad90-a644523b6af2",
+    "pis_id": 440864,
+    "verzija_guid": "dfae2d6f-9b0a-4e95-a5a3-548679bb2ec3",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2026/112/2",
+    "glasnici_u_pis": [
+      "112/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5fd8b1103d62fd07b489cb06e71ad55b2928018bac9f02f7746ef9cdf700ea05",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

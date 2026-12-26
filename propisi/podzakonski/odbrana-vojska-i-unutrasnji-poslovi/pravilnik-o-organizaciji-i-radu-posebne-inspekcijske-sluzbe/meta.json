@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-organizaciji-i-radu-posebne-inspekcijske-sluzbe",
+  "naziv": "Pravilnik o organizaciji i radu posebne inspekcijske službe",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 82. stav 4. Zakona o opštenarodnoj odbrani („Službeni list SFRJ“, br. 21/82), savezni sekretar za narodnu odbranu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1987",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1987-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1987",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3658adf5-428b-4f44-936a-56bd66588df9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3658adf5-428b-4f44-936a-56bd66588df9?lawActId=401861",
+    "pis_guid": "3658adf5-428b-4f44-936a-56bd66588df9",
+    "pis_id": 401861,
+    "verzija_guid": "0EFD045D-BA90-4015-9ECE-24E5F435A6AB",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1987/49/1",
+    "glasnici_u_pis": [
+      "49/1987"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d6ed24509d346af80b152f28b21a93d77209b7f39f56a1a0be11020ac2379e22",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

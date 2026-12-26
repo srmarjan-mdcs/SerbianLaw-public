@@ -1,0 +1,100 @@
+{
+  "id": "pravilnik-o-dozvolama-letackog-osoblja",
+  "naziv": "Pravilnik o dozvolama letačkog osoblja",
+  "vrsta": "pravilnik",
+  "donosilac": "Generalni direktor Direktorata civilnog vazduhoplovstva države Srbije i države Crne Gore",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "112"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-04-05"
+    },
+    {
+      "broj": "56/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-19"
+    },
+    {
+      "broj": "39/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-05-26"
+    },
+    {
+      "broj": "68/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-09-21"
+    },
+    {
+      "broj": "98/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-23"
+    },
+    {
+      "broj": "33/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c3a9d689-f299-499b-8305-307295e7a66f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c3a9d689-f299-499b-8305-307295e7a66f?lawActId=413709",
+    "pis_guid": "c3a9d689-f299-499b-8305-307295e7a66f",
+    "pis_id": 413709,
+    "verzija_guid": "22E5D15E-D9E2-4AFC-B310-6C218391D0A7",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2005/30/1",
+    "glasnici_u_pis": [
+      "30/2005",
+      "56/2007",
+      "39/2009",
+      "68/2010",
+      "98/2011",
+      "33/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "490f7bf12ae733b9b52748d59ba61f6ee02d98bb92f48f7abab43ff47748d811",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

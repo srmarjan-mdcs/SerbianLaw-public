@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-buci-koju-emituje-oprema-koja-se-upotrebljava-na-otvorenom-prostoru",
+  "naziv": "Pravilnik o buci koju emituje oprema koja se upotrebljava na otvorenom prostoru",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8457fe6c-fd47-439d-9488-84e504c7ece0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8457fe6c-fd47-439d-9488-84e504c7ece0?lawActId=419042",
+    "pis_guid": "8457fe6c-fd47-439d-9488-84e504c7ece0",
+    "pis_id": 419042,
+    "verzija_guid": "FBA87515-17C1-4D15-9592-478E885A993B",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/1/2",
+    "glasnici_u_pis": [
+      "1/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1a9f92862f222236d7e149bb1f15db209793beda150cea6320778c76c8949807",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

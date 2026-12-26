@@ -1,0 +1,915 @@
+{
+ "akt": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple",
+ "verzija": "67/2018",
+ "uvod": [
+  "Na osnovu člana 41. Zakona o efikasnom korišćenju energije („Službeni glasnik RS”, broj 25/13),",
+  "Ministar rudarstva i energetike donosi",
+  "PRAVILNIK",
+  "o označavanju energetske efikasnosti grejača vode, rezervoara tople vode i kompleta grejača vode i solarnog uređaja",
+  "\"Službeni glasnik RS\", broj 67 od 31. avgusta 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "67/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se zahtevi u pogledu označavanja energetske efikasnosti grejača vode, rezervoara tople vode i kompleta grejača vode i solarnog uređaja, kao i drugi podaci o tim proizvodima.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik primenjuje se na grejače vode nominalne toplotne snage manje ili jednake 70 kW i rezervoare tople vode zapremine manje ili jednake 500 [l].",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-1"
+    },
+    {
+     "tekst": "Ovaj pravilnik se ne primenjuje na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-2/t-1",
+       "tekst": "1) grejače vode konstruisane za korišćenje gasovitih ili tečnih goriva pretežno proizvedenih iz biomase;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-2/t-2",
+       "tekst": "2) grejače vode na čvrsta goriva;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-2/t-3",
+       "tekst": "3) kombinovane grejače, u skladu u sa propisom kojim se propisuju zahtevi u pogledu označavanja energetske efikasnosti grejača prostora, kombinovanih grejača, kompleta grejača prostora, opreme za regulaciju temperature i solarnog uređaja i kompleta kombinovanog grejača, opreme za regulaciju temperature i solarnog uređaja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-2/t-4",
+       "tekst": "4) grejače vode koji ne zadovoljavaju profil opterećenja sa najmanjom referentnom energijom, naveden u tabeli 1. Priloga 6. koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 6);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-2/t-5",
+       "tekst": "5) grejače vode konstruisane samo za pripremanje toplih napitaka i/ili hrane."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-1",
+       "tekst": "1) grejač vode je uređaj koji:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-1/pt-1",
+         "tekst": "(1) je priključen na spoljni sistem snabdevanja vodom za piće ili sanitarnom vodom;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-1/pt-2",
+         "tekst": "(2) proizvodi i prenosi toplotu radi isporuke vode za piće ili sanitarne tople vode određene temperature, u određenim količinama i pri određenom masenom protoku u zadatim intervalima;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-1/pt-3",
+         "tekst": "(3) je opremljen najmanje jednim generatorom toplote;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-2",
+       "tekst": "2) generator toplote je deo grejača vode koji proizvodi toplotu na najmanje jedan od sledećih načina:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-2/pt-1",
+         "tekst": "(1) sagorevanjem fosilnih goriva i/ili goriva iz biomase;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-2/pt-2",
+         "tekst": "(2) po principu Džulovog efekta u elektro-otpornim grejačima;"
+        },
+        {
+         "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-2/pt-3",
+         "tekst": "(3) apsorpcijom toplote iz okoline: vazduha, vode, tla i/ili otpadne toplote;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-3",
+       "tekst": "3) nominalna toplotna snaga izražena u kW je deklarisana toplotna snaga grejača vode koji obavlja funkciju zagrevanja vode pri standardnim nominalnim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-4",
+       "tekst": "4) zapremina rezervoara (V) [l] je nominalna zapremina rezervoara tople vode;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-5",
+       "tekst": "5) standardni nominalni uslovi su radni uslovi grejača vode koji služe za utvrđivanje nominalne toplotne snage, stepena korisnosti zagrevanja vode i nivoa zvučne snage i radni uslovi rezervoara tople vode koji služe za utvrđivanje stalnog gubitka (S);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-6",
+       "tekst": "6) biomasa je biološki razgradiva frakcija proizvoda, otpada i ostataka biološkog porekla iz poljoprivrede (uključujući materije životinjskog i biljnog porekla), šumarstva i povezanih industrija, kao i biološki razgradiva frakcija industrijskog i komunalnog otpada;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-7",
+       "tekst": "7) biogorivo je gasovito ili tečno gorivo proizvedeno iz biomase;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-8",
+       "tekst": "8) fosilno gorivo je gasovito ili tečno gorivo fosilnog porekla;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-9",
+       "tekst": "9) rezervoar tople vode je rezervoar za skladištenje tople vode za potrebe zagrevanja vode i/ili zagrevanja prostora, uključujući aditive, koji nije opremljen generatorom toplote osim eventualno sa jednim ili više rezervnih elektro grejača;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-10",
+       "tekst": "10) rezervni elektro grejač je elektro-otporni grejač u kojem se stvara toplota po principu Džulovog efekta i deo je rezervoara tople vode, a toplotu proizvodi samo ako je spoljni izvor toplote nedostupan (uključujući i period održavanja) ili neispravan, ili grejač koji je deo solarnog rezervoara tople vode i proizvodi toplotu kada solarni izvor toplote nije dovoljan za ostvarivanje potrebnog nivoa udobnosti;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-11",
+       "tekst": "11) solarni uređaj je solarni sistem koji koristi isključivo solarnu energiju – solarni kolektor, solarni rezervoar tople vode ili pumpa u cirkulacionom krugu kolektora, koji su zasebno stavljeni na tržište;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-12",
+       "tekst": "12) solarni sistem koji koristi isključivo solarnu energiju je uređaj koji je opremljen najmanje jednim solarnim kolektorom i solarnim rezervoarom tople vode i eventualno pumpom u cirkulacionom krugu kolektora i drugim delovima, koji se stavlja na tržište kao poseban uređaj i nije opremljen generatorom toplote osim eventualno jednim ili više rezervnih elektro grejača;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-13",
+       "tekst": "13) komplet grejača vode i solarnog uređaja je komplet koji se nudi krajnjem korisniku, a sadrži najmanje jedan grejač vode i najmanje jedan solarni uređaj;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-14",
+       "tekst": "14) stepen korisnosti zagrevanja vode (ηwh) [%] je odnos korisne energije koju proizvodi grejač vode, ili komplet grejača vode i solarnog uređaja, i energije potrebne za njenu proizvodnju;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-15",
+       "tekst": "15) nivo zvučne snage (LWA) [dB] je A-ponderisan nivo zvučne snage u zatvorenom i/ili otvorenom prostoru;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-16",
+       "tekst": "16) stalni gubitak (S) [W] je toplota koja se u jedinici vremena gubi iz solarnog rezervoara tople vode pri određenoj temperaturi vode i okolnog vazduha;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-17",
+       "tekst": "17) toplotna pumpa za grejanje vode je grejač vode koji za proizvodnju toplote koristi toplotu iz okoline; iz vazduha, vode, tla, i/ili otpadnu toplotu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-18",
+       "tekst": "18) prikazni uređaj je svaki ekran, uključujući ekran na dodir, ili druga vizuelna tehnologija koja se koristi za prikazivanje korisnicima sadržaja sa interneta;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-19",
+       "tekst": "19) umetnuti displej je vizuelni interfejs kod koga se skupu slika ili podataka pristupa klikom miša, kretanjem miša ili širenjem ekrana na dodir na drugi skup slika ili podataka;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-20",
+       "tekst": "20) ekran na dodir je ekran koji reaguje na dodir, poput ekrana tablet računara, ili pametnog telefona;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-21",
+       "tekst": "21) alternativni tekst je tekst dat kao alternativa grafičkom prikazu, koji omogućava prikazivanje podataka u negrafičkom obliku u slučaju kada prikazni uređaji ne omogućavaju grafički prikaz, ili kao druga unapređenja kao što je unos u aplikacije za sintezu govora;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-22",
+       "tekst": "22) konvencionalni grejač vode je grejač vode koji proizvodi toplotu sagorevanjem fosilnih goriva i/ili goriva iz biomase i/ili po principu Džulovog efekta u elektro-otpornim grejačima;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-23",
+       "tekst": "23) solarni grejač vode je grejač vode koji je opremljen najmanje jednim solarnim kolektorom, solarnim rezervoarima tople vode, generatorima toplote i eventualno pumpama u kolektorskoj petlji i drugim delovima; solarni grejač vode stavlja se na tržište kao jedna jedinica;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-24",
+       "tekst": "24) profil opterećenja je određen redosled količina ispuštene vode, naveden u tabeli 1. Priloga 6; svakom grejaču vode odgovara najmanje jedan profil opterećenja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-25",
+       "tekst": "25) ispust vode je određena kombinacija korisnog protoka vode (f), korisne temperature vode (Tm), korisne energetske vrednosti (Qtar) i vršne temperature (Tp), navedena u tabeli 1. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-26",
+       "tekst": "26) korisni protok vode (f) [l/min] je najniži protok vode pri kome topla voda doprinosi referentnoj energiji, naveden u tabeli 1. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-27",
+       "tekst": "27) korisna temperatura vode (Tm) [°C] je temperatura vode pri kojoj topla voda počinje da doprinosi referentnoj energiji, navedena u tabeli 1. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-28",
+       "tekst": "28) korisna energetska vrednost (Qtar) [kWh] je energetska vrednost tople vode, obezbeđena na temperaturi jednakoj ili višoj od korisne temperature vode (Tm) i pri protoku vode jednakom ili većem od korisnog protoka vode (f), navedena u tabeli 1. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-29",
+       "tekst": "29) energetska vrednost tople vode je proizvod specifičnog toplotnog kapaciteta vode, prosečne razlike temperatura tople vode na izlazu i hladne vode na ulazu i ukupne mase isporučene tople vode;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-30",
+       "tekst": "30) vršna temperatura (Tp) [°C] je najniža temperatura vode koja se postiže tokom ispuštanja vode, navedena u tabeli 1. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-31",
+       "tekst": "31) referentna energija (Qref) [kWh] je zbir korisne energetske vrednosti ispuštene vode u određenom profilu opterećenja, naveden u tabeli 1. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-32",
+       "tekst": "32) najviši profil opterećenja je profil opterećenja s najvećom referentnom energijom koju grejač vode može osigurati pri temperaturi i protoku tog profila opterećenja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-33",
+       "tekst": "33) deklarisani profil opterećenja je profil opterećenja koji se koristi prilikom određivanja stepena korisnosti zagrevanja vode;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-34",
+       "tekst": "34) koeficijent konverzije (CC) je koeficijent koji odražava prosečnu efikasnost proizvodnje. Vrednost koeficijenta konverzije je CC=2,5;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-35",
+       "tekst": "35) dnevna potrošnja električne energije (Qeles), izražena u kWh finalne energije, jeste potrošnja električne energije za grejanje vode tokom 24 uzastopna sata prema deklarisanom profilu opterećenja;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-36",
+       "tekst": "36) dnevna potrošnja goriva (Qfuel) je potrošnja goriva za zagrevanje vode tokom 24 uzastopna sata prema deklarisanom profilu opterećenja i u određenim klimatskim uslovima, izražena u kWh određena na osnovu gornje toplotne moći (GCV), a za potrebe tačke 3. Priloga 7 koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 7) izražena u GJ i određena na osnovu gornje toplotne moći (GCV);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-37",
+       "tekst": "37) gornja toplotna moć (GCV) je količina toplote koja se oslobađa potpunim sagorevanjem jedinične količine goriva u prisustvu kiseonika, pri čemu se produkti sagorevanja dovode na temperaturu okoline; ta količina toplote obuhvata toplotu kondenzacije vodene pare sadržanu u gorivu i vodene pare nastale sagorevanjem vodonika iz goriva;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-38",
+       "tekst": "38) uređaj za pametno upravljanje je uređaj koji automatski prilagođava proces zagrevanja vode individualnim uslovima korišćenja sa ciljem smanjenja potrošnje energije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-39",
+       "tekst": "39) usklađenost sa uređajem za pametno upravljanje (smart) je mera u kojoj grejač vode opremljen uređajem za pametno upravljanje ispunjava kriterijum naveden u tački 4. Priloga 7;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-40",
+       "tekst": "40) faktor pametnog upravljanja (SCF) je poboljšanje energetske efikasnosti zagrevanja vode zahvaljujući pametnom upravljanju pod uslovima utvrđenim u tački 2. Priloga 6;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-41",
+       "tekst": "41) nedeljna potrošnja električne energije sa pametnim upravljanjem (Qeles,week,smart) je nedeljna potrošnja električne energije grejača vode sa uključenom funkcijom pametnog upravljanja, izražena u kWh finalne energije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-42",
+       "tekst": "42) nedeljna potrošnja goriva sa pametnim upravljanjem (Qfuel,week,smart) je nedeljna potrošnja goriva grejača vode sa uključenom funkcijom pametnog upravljanja, izražena u kWh i određena na osnovu gornje toplotne moći (GCV);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-43",
+       "tekst": "43) nedeljna potrošnja električne energije bez pametnog upravljanja (Qeles,week) je nedeljna potrošnja električne energije grejača vode sa isključenom funkcijom pametnog upravljanja, izražena u kWh finalne energije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-44",
+       "tekst": "44) nedeljna potrošnja goriva bez pametnog upravljanja (Qfuel,week) je nedeljna potrošnja goriva grejača vode sa isključenom funkcijom pametnog upravljanja, izražena u kWh i određena na osnovu gornje toplotne moći (GCV);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-45",
+       "tekst": "45) godišnja potrošnja električne energije (AES) je godišnja potrošnja električne energije grejača vode prema deklarisanom profilu opterećenja i u određenim klimatskim uslovima, izražena u kWh finalne energije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-46",
+       "tekst": "46) godišnja potrošnja goriva (AFS) je godišnja potrošnja fosilnih goriva i/ili goriva iz biomase grejača vode prema deklarisanom profilu opterećenja i u određenim klimatskim uslovima, izražena u GJ i određena na osnovu gornje toplotne moći (GCV);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-47",
+       "tekst": "47) korekcioni faktor uticaja okoline (Qsor) [kWh] je faktor kojim se uzima u obzir činjenica da mesto na kojem je grejač vode ugrađen nije izotermno;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-48",
+       "tekst": "48) gubitak toplote u stanju mirovanja (Pstby) [kW] je gubitak toplote toplotne pumpe za grejanje vode u režimima rada u kojima nema potražnje toplote;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-49",
+       "tekst": "49) prosečni klimatski uslovi, hladniji klimatski uslovi i topliji klimatski uslovi su uslovi u kojima su temperatura i globalno sunčevo zračenje karakteristični za gradove Strazbur, Helsinki i Atinu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-50",
+       "tekst": "50) godišnja potrošnja energije (Qtota) je godišnja potrošnja energije solarnog grejača vode, izražena u kWh primarne energije i/ili izražena u kWh i određena na osnovu gornje toplotne moći (GCV);"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-51",
+       "tekst": "51) godišnji udeo toplote koji nije ostvaren iz solarnih izvora (Qnonsol) je udeo električne energije (izražen u kWh primarne energije) i/ili goriva (izražen u kWh na osnovu gornje toplote moći – GCV) na godišnjem nivou, u korisnoj toploti solarnog grejača vode ili kompleta grejača vode i solarnog uređaja, uzimajući u obzir godišnju količinu toplote koju akumulira solarni kolektor i gubitke toplote solarnog rezervoara tople vode;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-52",
+       "tekst": "52) solarni kolektor je uređaj namenjen za apsorpciju globalnog sunčevog zračenja i prenos tako proizvedene toplote na fluid koji struji kroz kolektor;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-53",
+       "tekst": "53) globalno sunčevo zračenje [W/m2] je ukupna količina direktne i raspršene solarne energije koja pada na kolektor postavljen na površini zemlje pod nagibom od 45o i orijentisan prema jugu;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-54",
+       "tekst": "54) svetla površina kolektora (Asol) [m2] je najveća projektovana površina kroz koju nekoncentrisani sunčevi zraci prodiru u kolektor;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-55",
+       "tekst": "55) stepen korisnosti bez gubitaka (η0) je stepen korisnosti solarnog kolektora kad je srednja temperatura tečnosti solarnog kolektora jednaka temperaturi okolnog vazduha;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-56",
+       "tekst": "56) koeficijent prvog reda (a1) [W/(m2×K)] je koeficijent gubitka toplote solarnog kolektora;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-57",
+       "tekst": "57) koeficijent drugog reda (a2) [W/(m2×K2)] je koeficijent kojim se određuje zavisnost od temperature koeficijenta prvog reda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-58",
+       "tekst": "58) faktor upadnog ugla (IAM) je odnos korisne toplote solarnog kolektora pod određenim upadnim uglom i korisne toplote solarnog kolektora pod upadnim uglom od 0o;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-59",
+       "tekst": "59) upadni ugao je ugao između pravca prema suncu i pravca normalnog na svetlu površinu solarnog kolektora;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-60",
+       "tekst": "60) solarni rezervoar tople vode je rezervoar tople vode koji skladišti toplotu koju proizvede najmanje jedan solarni kolektor;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-61",
+       "tekst": "61) stepen korisnosti zagrevanja vode generatora toplote (ηwh,nonsol) [%] je stepen korisnosti zagrevanja vode generatora toplote koji je deo solarnog grejača vode, utvrđen pri prosečnim klimatskim uslovima i bez korišćenja solarne energije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-62",
+       "tekst": "62) dodatna potrošnja električne energije sistema koji koristi isključivo solarnu energiju (Qauh), izražena u kWh finalne energije jeste godišnja potrošnja električne energije tog sistema nastala potrošnjom energije pumpe i potrošnjom energije u stanju mirovanja, koja se za potrebe slike 1. u Prilogu 3. koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 3) naziva dodatna električna energija;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-63",
+       "tekst": "63) potrošnja energije pumpe (solrumr) [W] je nominalna potrošnja električne energije pumpe u cirkulacionom krugu kolektora sistema koji koristi isključivo solarnu energiju;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-64",
+       "tekst": "64) potrošnja energije sistema koji koristi solarnu energiju u stanju mirovanja (solstandbu) [W] je nominalna potrošnja električne energije sistema koji koristi isključivo solarnu energiju kada pumpa i generator toplote ne rade;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1/t-65",
+       "tekst": "65) identifikaciona oznaka modela je kôd koji je uglavnom slovnonumerički i po kome se određeni grejač vode, rezervoar tople vode, solarni uređaj ili komplet grejača vode i solarnog uređaja razlikuje od ostalih modela označenih istim zaštitnim znakom, nazivom isporučioca ili prodavca."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac za grejač vode",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac koji stavlja na tržište i/ili u upotrebu grejač vode, uključujući grejač u kompletu grejača vode i solarnog uređaja, u pogledu oznake energetske efikasnosti (u daljem tekstu: oznaka), liste sa podacima i tehničke dokumentacije obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-1",
+       "tekst": "1) da svaki grejač vode koji je u skladu sa klasama energetske efikasnosti zagrevanja vode iz tačke 1. Priloga 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 1) ima štampanu oznaku čija je sadržina u skladu sa tačkom 1. Priloga 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 2), a čiji su izgled i dizajn dati u tač. 4–6. Priloga 2, pri čemu se štampana oznaka za toplotnu pumpu za grejanje vode nalazi najmanje u pakovanju generatora toplote;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-2",
+       "tekst": "2) da svaki grejač vode koji se nalazi u kompletu grejača vode i solarnog uređaja ima posebnu štampanu oznaku čiji su izgled i dizajn dati u tački 3. Priloga 2;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-3",
+       "tekst": "3) dostupnost liste sa podacima o grejaču vode u skladu sa tačkom 1. Priloga 3, pri čemu je lista sa podacima o toplotnoj pumpi za grejanje vode dostupna najmanje za generator toplote, kao i dostupnost posebne liste sa podacima za svaki grejač vode u kompletu grejača vode i solarnog uređaja u skladu sa tačkom 4. Priloga 3;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-4",
+       "tekst": "4) da tehnička dokumentacija u skladu sa tačkom 1. Priloga 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 4) bude dostupna na zahtev nadležnim organima Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-5",
+       "tekst": "5) da svaki oglas koji se odnosi na određeni model grejača vode sadrži i klasu energetske efikasnosti zagrevanja vode tog modela pri prosečnim klimatskim uslovima, ako se prilikom oglašavanja navode podaci koji se odnose na potrošnju energije ili na cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-6",
+       "tekst": "6) da svi tehnički promotivni materijali koji se odnose na određeni model grejača vode i opisuju njegove specifične tehničke karakteristike sadrže i klasu energetske efikasnosti zagrevanja vode tog modela pri prosečnim klimatskim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-7",
+       "tekst": "7) da oznaka u elektronskom obliku, čija je sadržina u skladu sa tačkom 1. Priloga 2, a čiji su izgled i dizajn dati u tač. 4–6. Priloga 2, bude dostupna prodavcima za svaki model grejača prostora koji je u skladu sa klasama energetske efikasnosti zagrevanja vode iz tačke 1. Priloga 1;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1/t-8",
+       "tekst": "8) da lista sa podacima u elektronskom obliku, u skladu sa tačkom 1. Priloga 3, bude dostupna prodavcima za svaki model grejača vode, pri čemu je lista sa podacima u elektronskom obliku za toplotnu pumpu za grejanje vode dostupna prodavcima najmanje za generator toplote."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac za rezervoar tople vode",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac koji stavlja na tržište i/ili u upotrebu rezervoar tople vode, u pogledu oznake energetske efikasnosti, liste sa podacima i tehničke dokumentacije obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1/t-1",
+       "tekst": "1) da svaki rezervoar tople vode koji je u skladu sa klasama sezonske energetske efikasnosti zagrevanja vode iz tačke 2. Priloga 1. ima štampanu oznaku čija je sadržina u skladu sa tačkom 2. Priloga 2, a čiji su izgled i dizajn dati u tački 7. Priloga 2;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1/t-2",
+       "tekst": "2) dostupnost liste sa podacima o rezervoaru tople vode u skladu sa tačkom 2. Priloga 3;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1/t-3",
+       "tekst": "3) da tehnička dokumentacija u skladu sa tačkom 2. Priloga 4. bude dostupna na zahtev nadležnim organima Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1/t-4",
+       "tekst": "4) da svaki oglas koji se odnosi na određeni model rezervoara tople vode sadrži i klasu energetske efikasnosti tog modela, ako se prilikom oglašavanja navode podaci koji se odnose na potrošnju energije ili na cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1/t-5",
+       "tekst": "6) da oznaka u elektronskom obliku čija je sadržina u skladu sa tačkom 2. Priloga 2, a čiji su izgled i dizajn dati u tački 7. Priloga 2, bude dostupna prodavcima za svaki model rezervoara tople vode koji je u skladu sa klasama energetske efikasnosti iz tačke 2. Priloga 1;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1/t-6",
+       "tekst": "7) da lista sa podacima u elektronskom obliku u skladu sa tačkom 2. Priloga 3, bude dostupna prodavcima za svaki model rezervoara tople vode."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac za solarni uređaj",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac koji stavlja na tržište i/ili u upotrebu solarni uređaj u pogledu liste sa podacima i tehničke dokumentacije obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-6/st-1/t-1",
+       "tekst": "1) dostupnost liste sa podacima o solarnom uređaju u skladu sa tačkom 3. Priloga 3;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-6/st-1/t-2",
+       "tekst": "3) da tehnička dokumentacija u skladu sa tačkom 3. Priloga 4, bude dostupna na zahtev nadležnim organima Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-6/st-1/t-3",
+       "tekst": "3) da lista sa podacima u elektronskom obliku u skladu sa tačkom 3. Priloga 3, bude dostupna prodavcima za svaki model solarnog uređaja."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac za komplet grejača vode i solarnog uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac koji stavlja na tržište i/ili u upotrebu komplet grejača vode i solarnog uređaja u pogledu oznake energetske efikasnosti, liste sa podacima i tehničke dokumentacije obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-1",
+       "tekst": "1) da svaki komplet grejača vode i solarnog uređaja koji je u skladu sa klasama energetske efikasnosti zagrevanja vode iz tačke 1. Priloga 1. ima štampanu oznaku čija je sadržina u skladu sa tačkom 3. Priloga 2, a čiji su izgled i dizajn dati u tački 8. Priloga 2;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-2",
+       "tekst": "2) dostupnost liste sa podacima o kompletu grejača vode i solarnog uređaja u skladu sa tačkom 4. Priloga 3;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-3",
+       "tekst": "3) da tehnička dokumentacija u skladu sa tačkom 4. Priloga 4, bude dostupna na zahtev nadležnim organima Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-4",
+       "tekst": "4) da svaki oglas koji se odnosi na određeni model kompleta grejača vode i solarnog uređaja vode sadrži i klasu energetske efikasnosti zagrevanja vode tog modela pri prosečnim klimatskim uslovima, ako se prilikom oglašavanja navode podaci koji se odnose na potrošnju energije ili na cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-5",
+       "tekst": "5) da svi tehnički promotivni materijali koji se odnose na određeni model kompleta grejača vode i solarnog uređaja i opisuju njegove specifične tehničke karakteristike sadrže i klasu energetske efikasnosti zagrevanja vode tog modela pri prosečnim klimatskim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-6",
+       "tekst": "6) da oznaka u elektronskom obliku, čija je sadržina u skladu sa tačkom 3. Priloga 2, a čiji su izgled i dizajn dati u tački 8. Priloga 2, bude dostupna prodavcima za svaki model kompleta grejača vode i solarnog uređaja koji je u skladu sa klasama energetske efikasnosti zagrevanja vode iz tačke 1. Priloga 1;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1/t-7",
+       "tekst": "7) da lista sa podacima u elektronskom obliku u skladu sa tačkom 4. Priloga 3, bude dostupna prodavcima za svaki model kompleta grejača vode i solarnog uređaja."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Zahtevi koje obezbeđuje prodavac za grejač vode",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prodavac grejača vode obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-8/st-1/t-1",
+       "tekst": "1) da se na svakom grejaču vode koji se nalazi na prodajnom mestu na prednjoj strani postavi jasna i vidljiva oznaka koju obezbeđuje isporučilac u skladu sa članom 4. stav 1. tačka 1) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-8/st-1/t-2",
+       "tekst": "2) da se uz grejač vode koji se prodaje, prodaje na lizing ili daje u zakup, ako se od potrošača ne može očekivati da vidi izložen proizvod, prilože podaci koje obezbeđuje isporučilac u skladu sa tačkom 1. Priloga 5, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 5), osim u slučaju kada se proizvod nudi preko interneta, kada se primenjuju odredbe člana 15. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-8/st-1/t-3",
+       "tekst": "3) da svaki oglas koji se odnosi na određeni modela grejača prostora sadrži i klasu energetske efikasnosti zagrevanja vode tog modela pri prosečnim klimatskim uslovima, ako se prilikom oglašavanja navode podaci koji se odnose na potrošnju energije ili na cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-8/st-1/t-4",
+       "tekst": "4) da svi tehnički promotivni materijali koji se odnose na određeni model grejača vode i opisuju njegove specifične tehničke karakteristike sadrže i klasu energetske efikasnosti zagrevanja vode tog modela pri prosečnim klimatskim uslovima."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac za rezervoar tople vode",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prodavac rezervoara tople vode obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-9/st-1/t-1",
+       "tekst": "1) da se na svakom rezervoaru tople vode koji se nalazi na prodajnom mestu na prednjoj strani postavi jasna i vidljiva oznaka koju obezbeđuje isporučilac u skladu sa članom 5. stav 1. tačka 1) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-9/st-1/t-2",
+       "tekst": "2) da se uz rezervoar tople vode koji se prodaje, prodaje na lizing ili daje u zakup, ako se od potrošača ne može očekivati da vidi izložen proizvod, prilože podaci koje obezbeđuje isporučilac u skladu sa tačkom 2. Priloga 5, osim u slučaju kada se proizvod nudi preko interneta, kada se primenjuju odredbe člana 15. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-9/st-1/t-3",
+       "tekst": "3) da svaki oglas koji se odnosi na određeni model rezervoara tople vode sadrži i klasu energetske efikasnosti tog modela, ako se prilikom oglašavanja navode podaci koji se odnose na potrošnju energije ili na cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-9/st-1/t-4",
+       "tekst": "4) da svi tehnički promotivni materijali koji se odnose na određeni model rezervoara tople vode i opisuju njegove specifične tehničke karakteristike sadrže i klasu energetske efikasnosti tog modela."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Zahtevi koje obezbeđuje isporučilac za komplet grejača vode i solarnog uređaja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prodavac kompleta grejača vode i solarnog uređaja na osnovu oznake i liste sa podacima koje obezbeđuje isporučilac u skladu sa članom 4. i čl. 6. i 7. ovog pravilnika, obezbeđuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-10/st-1/t-1",
+       "tekst": "1) da svaka ponuda prodaje određenog kompleta grejača vode i solarnog uređaja sadrži podatke o stepenu korisnosti zagrevanja vode i klasi energetske efikasnosti zagrevanja vode tog kompleta pri hladnijim klimatskim uslovima, oznaku čija je sadržina u skladu sa tačkom 3. Priloga 2, a čiji su izgled i dizajn dati u tački 8. Priloga 2, kao i listu sa podacima pravilno popunjenu prema karakteristikama tog kompleta u skladu sa tačkom 4. Priloga 3;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-10/st-1/t-2",
+       "tekst": "2) da se uz komplet grejača vode i solarnog uređaja koji se prodaje, prodaje na lizing ili daje u zakup, ako se od potrošača ne može očekivati da vidi izložen proizvod, prilože podaci u skladu sa tačkom 3. Priloga 5, osim u slučaju kada se proizvod nudi preko interneta, kada se primenjuju odredbe člana 15. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-10/st-1/t-3",
+       "tekst": "3) da svaki oglas koji se odnosi na određeni komplet grejača vode i solarnog uređaja, sadrži klasu energetske efikasnosti zagrevanja vode tog kompleta pri prosečnim klimatskim uslovima, ako se prilikom oglašavanja navode podaci koji se odnose na potrošnju energije ili na cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-10/st-1/t-4",
+       "tekst": "4) da svi tehnički promotivni materijali koji se odnose na određeni komplet grejača vode i solarnog uređaja i opisuju njegove specifične tehničke karakteristike sadrže klasu energetske efikasnosti zagrevanja vode tog kompleta pri prosečnim klimatskim uslovima."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Oznaka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izgled i dizajn oznake grejača vode, rezervoara tople vode i kompleta grejača vode i solarnog uređaja, kao i sadržina podataka na oznaci dati su u Prilogu 2.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Lista sa podacima",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lista sa podacima o grejaču vode, rezervoaru tople vode, solarnom uređaju i kompletu grejača vode i solarnog uređaja sadrži podatke navedene u Prilogu 3.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Tehnička dokumentacija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehnička dokumentacija za grejač vode, rezervoar tople vode, solarni uređaj i komplet grejača vode i solarnog uređaja sadrži podatke navedene u Prilogu 4.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Podaci koji se navode prilikom prodaje na daljinu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom prodaje na daljinu (kataloška prodaja i sl.), kada se od potrošača ne može očekivati da vidi izložen proizvod osim na internetu, prodavac za grejač vode, rezervoar tople vode i komplet grejača vode i solarnog uređaja obezbeđuje podatke u skladu sa Prilogom 5.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-14/st-1"
+    },
+    {
+     "tekst": "Podaci iz ovog člana u štampanom tekstu se navode sa optimalnom veličinom i oblikom slova.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-14/st-2"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Podaci koji se navode prilikom prodaje, prodaje na lizing ili davanja u zakup preko interneta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom prodaje preko interneta, oznaka je vidljiva na prikaznom uređaju u blizini cene proizvoda ili kompleta. Oznaku proizvoda obezbeđuje isporučilac u skladu sa čl. 4–7. ovog pravilnika. Oznaka kompleta se popunjava na osnovu oznaka i lista sa podacima proizvoda, obezbeđenih od strane isporučioca, u skladu sa čl. 4–7. ovog pravilnika. Ako su izloženi proizvod i komplet, pri čemu je naznačena samo cena kompleta, prikazuje se samo oznaka za komplet.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-1"
+    },
+    {
+     "tekst": "Oznaka je jasno vidljiva, čitljiva i srazmerna veličini datoj u Prilogu 2.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-2"
+    },
+    {
+     "tekst": "Oznaka može biti prikazana pomoću umetnutog displeja. U tom slučaju slika koja se koristi za pristupanje oznaci ima redosled prikazivanja oznake u skladu sa stavom 4. ovog člana. Kad se koristi umetnut displej, oznaka se pojavljuje na prvi klik mišem, pokretom miša ili širenjem ekrana na dodir na slici.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-3"
+    },
+    {
+     "tekst": "Kad se koristi umetnuti displej, slika kojom se pristupa oznaci ima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-4/t-1",
+       "tekst": "1) strelicu u boji koja odgovara klasi energetske efikasnosti proizvoda ili kompleta na oznaci;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-4/t-2",
+       "tekst": "2) naznačenu klasu energetske efikasnosti proizvoda ili kompleta na strelici, u beloj boji, sa veličinom slova koja je jednaka veličini slova za cenu proizvoda;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-4/t-3",
+       "tekst": "3) jedan od sledeća dva formata:"
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-4"
+    },
+    {
+     "tekst": "Kad se koristi umetnuti displej, redosled prikazivanja oznake je sledeći:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-1",
+       "tekst": "1) slika iz stava 4. ovog člana prikazuje se na prikaznom uređaju u blizini cene proizvoda ili kompleta;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-2",
+       "tekst": "2) slika predstavlja vezu za oznaku;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-3",
+       "tekst": "3) oznaka se prikazuje na prvi klik mišem, pokretom miša ili širenjem ekrana na dodir na slici;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-4",
+       "tekst": "4) oznaka se prikazuje na iskačućem prozoru, novoj kartici, novoj strani ili umetnutom displeju;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-5",
+       "tekst": "5) za uvećanje oznake na ekranima na dodir primenjuju se pravila uređaja za uvećanje na dodir;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-6",
+       "tekst": "6) prikazivanje oznake prekida se pomoću opcije zatvaranja ili drugog standardnog mehanizma za zatvaranje;"
+      },
+      {
+       "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5/t-7",
+       "tekst": "7) alternativni tekst za grafički prikaz koji se prikazuje ako prikaz oznake nije funkcionalan, jeste klasa energetske efikasnosti proizvoda ili kompleta sa veličinom slova koja je jednaka veličini slova za cenu."
+      }
+     ],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-5"
+    },
+    {
+     "tekst": "Odgovarajuća lista sa podacima u elektronskom obliku je vidljiva na prikaznom uređaju u blizini cene proizvoda ili kompleta, u veličini u kojoj je ta lista sa podacima, tako da je jasno vidljiva i čitljiva. Kada se lista sa podacima vidi preko umetnutog displeja, u vezi ka listi sa podacima se jasno i čitljivo navodi „lista sa podacima”. Ako se koristi umetnuti displej, lista sa podacima pojavljuje se na prvi klik mišem, pokretom miša ili širenjem ekrana na dodir na slici.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15/st-6"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Merenja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Da bi se omogućila ocena tačnosti podataka sadržanih u čl. 11–13. ovog pravilnika obavljaju se merenja primenom pouzdanih, tačnih i ponovljivih postupaka merenja, uz poštovanje najsavremenijih opšte priznatih metoda merenja, uključujući metode sadržane u srpskim standardima koji su usaglašeni sa harmonizovanim evropskim standardima, na način iz Priloga 6.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Metodologija određivanja klase energetske efikasnosti",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metodologija određivanja klase energetske efikasnosti grejača vode i rezervoara tople vode data je u Prilogu 1.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Prilozi",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilozi 1–7. odštampani su uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Usklađenost sa propisima Evropske unije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik je usklađen sa svim načelima i bitnim zahtevima iz Delegirane uredbe Evropske komisije 812/2013 kojom se dopunjuje Direktiva Evropskog parlamenta i Saveta 2010/30/EU.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Prelazne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Isporučilac će obezbediti zahteve iz čl. 4–7. ovog pravilnika do 1. januara 2019. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-20/st-1"
+    },
+    {
+     "tekst": "Prodavac će obezbediti zahteve iz čl. 8–10. ovog pravilnika do 1. januara 2019. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Završna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-oznacavanju-energetske-efikasnosti-grejaca-vode-rezervoara-tople-vode-i-komple/cl-21"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "21",
+   "tekst": [
+    "Broj 312-01-00263/2018-06",
+    "U Beogradu, 16. avgusta 2018. godine",
+    "Ministar,",
+    "Aleksandar Antić, s.r.",
+    "Prilozi",
+    "Prilog 1 - Klase energetske efikasnosti",
+    "Prilog 2 - Izgled i dizajn oznake",
+    "Prilog 3 - Lista sa podacima",
+    "Prilog 4 - Tehnička dokumentacija",
+    "Prilog 5 - Podaci koji se navode prilikom prodaje na daljinu",
+    "Prilog 6 - Merenja",
+    "Prilog 7 - Metoda određivanja stepena korisnosti zagrevanja vode grejača vode"
+   ]
+  }
+ ]
+}

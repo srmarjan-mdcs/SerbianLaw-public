@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-orijentacionim-merilima-za-odredjivanje-potrebnog-broja-sudija-i-drugih-zaposl",
+  "naziv": "Pravilnik o orijentacionim merilima za određivanje potrebnog broja sudija i drugih zaposlenih u privrednim sudovima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 32. Zakona o sudovima (\"Službeni glasnik Republike Srbije\", br. 46/91 i 71/92)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-02-09"
+    },
+    {
+      "broj": "61/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a909c7fc-daee-4b1e-997e-dceacd25fe00",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a909c7fc-daee-4b1e-997e-dceacd25fe00?lawActId=420049",
+    "pis_guid": "a909c7fc-daee-4b1e-997e-dceacd25fe00",
+    "pis_id": 420049,
+    "verzija_guid": "791112F2-DF68-46EC-B0D1-AC913E9E8C16",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1994/14/3",
+    "glasnici_u_pis": [
+      "14/1994",
+      "61/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce1ac9cbb407a78a5c6f3fd06d6d557aaec76560faa6516c464b426e6d80d84b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 1, 2, 3"
+    }
+  ]
+}

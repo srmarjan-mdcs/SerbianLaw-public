@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-uslovima-za-obavljanje-poclova-dezinfekcije-dezinsekcije-i-deratizacije-u-obla",
+  "naziv": "Pravilnik o uslovima za obavljanje poclova dezinfekcije, dezinsekcije i deratizacije u oblasti zaštite bilja i biljnih proizvoda",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 15. stav 1. Zakona o zaštiti bilja (“Službeni list SRJ”, br. 24/98), Savezno ministarstvo za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8b7b0e7-375a-4cbb-aad8-6ae49d7a3ea4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e8b7b0e7-375a-4cbb-aad8-6ae49d7a3ea4?lawActId=425717",
+    "pis_guid": "e8b7b0e7-375a-4cbb-aad8-6ae49d7a3ea4",
+    "pis_id": 425717,
+    "verzija_guid": "CCAF97E0-EB43-4C44-A44C-06E6FA63918F",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1999/12/1",
+    "glasnici_u_pis": [
+      "12/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "47df66444e297217e8e27d4954bb92c511256d9ddf7883a405e00596bf2d93ee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/1999].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

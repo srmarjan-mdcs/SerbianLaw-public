@@ -1,0 +1,58 @@
+{
+  "id": "pravilnik-o-standardima-profesionalnog-ponasanja-javnih-izvrsitelja",
+  "naziv": "Pravilnik o standardima profesionalnog ponašanja javnih izvršitelja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-izvrsenju-i-obezbedjenju",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ee327dc7-ad9c-4400-9d7a-4e3c39db6a3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ee327dc7-ad9c-4400-9d7a-4e3c39db6a3b?lawActId=429514",
+    "pis_guid": "ee327dc7-ad9c-4400-9d7a-4e3c39db6a3b",
+    "pis_id": 429514,
+    "verzija_guid": "A1BAF4C4-1422-453C-AFFB-7921B34437AE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/90/7",
+    "glasnici_u_pis": [
+      "90/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ee9c6c2f2cca0038fdde86f4b69052448f0bcd0e5271b1468077b8b45b93d894",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

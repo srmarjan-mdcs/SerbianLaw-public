@@ -1,0 +1,78 @@
+{
+  "id": "uredba-o-vanrednoj-interventnoj-meri-podrske-proizvodjacima-brasna",
+  "naziv": "Uredba o vanrednoj interventnoj meri podrške proizvođačima brašna",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-uredjenju-trzista-poljoprivrednih-proizvoda",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-17"
+    },
+    {
+      "broj": "139/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc45846b-1745-4b7f-88d1-5b34f0821807",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc45846b-1745-4b7f-88d1-5b34f0821807?lawActId=434785",
+    "pis_guid": "dc45846b-1745-4b7f-88d1-5b34f0821807",
+    "pis_id": 434785,
+    "verzija_guid": "B49A37BC-AB98-4AE3-BFB1-C7A2472C8BAD",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2022/67/1",
+    "glasnici_u_pis": [
+      "67/2022",
+      "139/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "acdcab3ed20f2e9c3e7f1fff9368ae19c193abff3f55c268c592e9d77bfbb832",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

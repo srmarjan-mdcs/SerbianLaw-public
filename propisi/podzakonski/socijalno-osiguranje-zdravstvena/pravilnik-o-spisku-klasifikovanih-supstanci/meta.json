@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-spisku-klasifikovanih-supstanci",
+  "naziv": "Pravilnik o Spisku klasifikovanih supstanci",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministarstvo zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-hemikalijama",
+      "clanovi": [
+        "11"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bfdb9eb5-5979-4a60-91f0-59fb786e4661",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bfdb9eb5-5979-4a60-91f0-59fb786e4661?lawActId=439093",
+    "pis_guid": "bfdb9eb5-5979-4a60-91f0-59fb786e4661",
+    "pis_id": 439093,
+    "verzija_guid": "51d763f7-60ba-4e48-816a-f5a753a83f9d",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/88/1",
+    "glasnici_u_pis": [
+      "88/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "533aaf5b591ed5e11b5a97bfb020bbb0e16a524551a401a6f44fd030f21ef678",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

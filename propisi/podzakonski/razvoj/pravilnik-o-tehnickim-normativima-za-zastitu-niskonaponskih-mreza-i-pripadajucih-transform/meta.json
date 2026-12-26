@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-zastitu-niskonaponskih-mreza-i-pripadajucih-transform",
+  "naziv": "Pravilnik o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih transformatorskih stanica",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-03-17"
+    },
+    {
+      "broj": "37/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b17d819-d9b3-42af-9e88-2826b9c6c932",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b17d819-d9b3-42af-9e88-2826b9c6c932?lawActId=421462",
+    "pis_guid": "0b17d819-d9b3-42af-9e88-2826b9c6c932",
+    "pis_id": 421462,
+    "verzija_guid": "DD91A2B6-8F50-4607-A0AA-B1AC3131089C",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1978/13/2",
+    "glasnici_u_pis": [
+      "13/1978",
+      "37/1995"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "33f26eba366a034f028b822e04dfab2d9293edf9540d6fb04e33b3c0ace1a325",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 6"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

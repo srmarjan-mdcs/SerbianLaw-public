@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-evidencijama-koje-vode-pravna-lica-i-preduzetnici",
+  "naziv": "Pravilnik o evidencijama koje vode pravna lica i preduzetnici",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-oruzju-i-municiji",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "3/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-01-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5d0f9722-f7bc-455e-9621-150c956c8071",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5d0f9722-f7bc-455e-9621-150c956c8071?lawActId=418090",
+    "pis_guid": "5d0f9722-f7bc-455e-9621-150c956c8071",
+    "pis_id": 418090,
+    "verzija_guid": "6DE2E584-2943-442B-9D9C-DE7D2EE11F6A",
+    "eli": null,
+    "glasnici_u_pis": [
+      "3/2015",
+      "3/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "008e523d6dc29c138d829af4b8b060fdc483dfc855943f08317f0ae7cb3fdfe9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[3/2015].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 3/2016; registar: 3/2015, 3/2016"
+    }
+  ]
+}

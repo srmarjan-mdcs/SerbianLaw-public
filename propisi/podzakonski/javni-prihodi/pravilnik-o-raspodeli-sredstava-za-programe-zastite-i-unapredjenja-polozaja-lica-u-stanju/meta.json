@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-raspodeli-sredstava-za-programe-zastite-i-unapredjenja-polozaja-lica-u-stanju",
+  "naziv": "Pravilnik o raspodeli sredstava za programe zaštite i unapređenja položaja lica u stanju socijalne potrebe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o igrama na sreću",
+      "pis_id": 429521,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/11f0a273-6120-4e67-94b9-670d1f9082f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/11f0a273-6120-4e67-94b9-670d1f9082f2?lawActId=427972",
+    "pis_guid": "11f0a273-6120-4e67-94b9-670d1f9082f2",
+    "pis_id": 427972,
+    "verzija_guid": "91EED63F-CD60-45ED-88B4-154655BC0DC0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/15/7",
+    "glasnici_u_pis": [
+      "15/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eefe78314a3ba3a3c9b19dc6717cab789b5be1822708369686b8d7335736dfbb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

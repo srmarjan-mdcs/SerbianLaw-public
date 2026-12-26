@@ -1,0 +1,75 @@
+{
+  "id": "uredba-o-posebnom-nacinu-priznavanja-visokoskolskih-isprava-i-vrednovanja-studijskih-progr",
+  "naziv": "Uredba o posebnom načinu priznavanja visokoškolskih isprava i vrednovanja studijskih programa visokoškolskih ustanova sa teritorije Autonomne pokrajine Kosovo i Metohija koje obavljaju delatnost u skladu sa Rezolucijom 1244 Saveta bezbednosti Ujedinjenih nacija",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "36"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-14"
+    },
+    {
+      "broj": "16/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/77a4603d-e1b1-4138-bb5e-3a9cab2032c5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/77a4603d-e1b1-4138-bb5e-3a9cab2032c5?lawActId=422208",
+    "pis_guid": "77a4603d-e1b1-4138-bb5e-3a9cab2032c5",
+    "pis_id": 422208,
+    "verzija_guid": "AF0733DC-C241-41A1-AD6F-B0F8F276816B",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2014/125/1",
+    "glasnici_u_pis": [
+      "125/2014",
+      "16/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06701b25dea8deaa89b88e043ed393e7bd17a08d9967d9d6a691ef6f093048b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

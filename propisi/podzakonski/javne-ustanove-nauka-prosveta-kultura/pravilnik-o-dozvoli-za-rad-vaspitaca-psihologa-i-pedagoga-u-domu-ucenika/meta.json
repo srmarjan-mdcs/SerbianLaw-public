@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-dozvoli-za-rad-vaspitaca-psihologa-i-pedagoga-u-domu-ucenika",
+  "naziv": "Pravilnik o dozvoli za rad vaspitača, psihologa i pedagoga u domu učenika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ucenickom-i-studentskom-standardu",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86343d86-8115-4aca-8a72-39ef4c0c35e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86343d86-8115-4aca-8a72-39ef4c0c35e4?lawActId=420009",
+    "pis_guid": "86343d86-8115-4aca-8a72-39ef4c0c35e4",
+    "pis_id": 420009,
+    "verzija_guid": "77568752-310B-47C3-9592-385236F4F8C9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/37/2",
+    "glasnici_u_pis": [
+      "37/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce2d52d993c0b0a65c4eb05b1c3f3dc6009a848e86aedad17a76d6ea12259304",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

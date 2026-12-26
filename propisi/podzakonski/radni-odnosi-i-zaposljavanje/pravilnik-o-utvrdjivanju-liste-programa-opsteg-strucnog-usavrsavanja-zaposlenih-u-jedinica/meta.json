@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-liste-programa-opsteg-strucnog-usavrsavanja-zaposlenih-u-jedinica",
+  "naziv": "Pravilnik o utvrđivanju liste programa opšteg stručnog usavršavanja zaposlenih u jedinicama lokalne samouprave",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar državne uprave i lokalne samouprave",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+      "clanovi": [
+        "121"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "2. Radni odnosi u državnim organima, autonomnim pokrajinama i jedinicama lokalne samouprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/316b8d2a-c7f3-438b-a8ff-b9bc0bf91df3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/316b8d2a-c7f3-438b-a8ff-b9bc0bf91df3?lawActId=424167",
+    "pis_guid": "316b8d2a-c7f3-438b-a8ff-b9bc0bf91df3",
+    "pis_id": 424167,
+    "verzija_guid": "B915798D-26CD-477C-8F90-AD97947CBECA",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/95/1",
+    "glasnici_u_pis": [
+      "95/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1bb59ccf2f32f99e229cfa200d6c3492689f15d677151ed3f5fd7863d1df7799",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

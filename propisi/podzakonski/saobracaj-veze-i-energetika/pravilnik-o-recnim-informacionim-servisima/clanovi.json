@@ -1,0 +1,1074 @@
+{
+ "akt": "pravilnik-o-recnim-informacionim-servisima",
+ "verzija": "63/2015",
+ "uvod": [
+  "Na osnovu člana 180. Zakona o plovidbi i lukama na unutrašnjim vodama („Službeni glasnik RS”, br. 73/10, 121/12 i 18/15),",
+  "Ministar građevinarstva, saobraćaja i infrastrukture donosi",
+  "PRAVILNIK",
+  "o rečnim informacionim servisima",
+  "\"Službeni glasnik RS\", broj 63 od 17. jula 2015."
+ ],
+ "sluzbeni_glasnik": [
+  "63/2015"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se način organizacije i uspostavljanja Rečnih Informacionih Servisa (RIS), učesnici, ciljevi, zadaci i funkcije RIS-a, vrste informacija koje pruža RIS centar, servisi koje pružaju tehnički sistemi u okviru RIS-a, način i uslovi za izdavanje uverenja o odobrenju tipa, tehnički zahtevi za prenos RIS informacija, Inland ECDIS opremu, elektronsko izveštavanje sa brodova, elektronska saopštenja brodarstvu, kao i za lociranje i praćenje plovila.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skraćenice koje se koriste u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-1",
+       "tekst": "1) ADN – Evropski sporazum o međunarodnom transportu opasnog tereta unutrašnjim plovnim putevima;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-2",
+       "tekst": "2) ADND – Evropski sporazum o međunarodnom transportu opasnog tereta unutrašnjim plovnim putevima na Dunavu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-3",
+       "tekst": "3) ADNR – Evropski sporazum koji se odnosi na međunarodni transport opasnih tereta unutrašnjim plovnim putevima na Rajni;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-4",
+       "tekst": "4) AI – Indentifikator aplikacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-5",
+       "tekst": "5) AI-IP – Automatska identifikacija putem internet protokola;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-6",
+       "tekst": "6) AIS – Sistem automatske identifikacije (transponder);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-7",
+       "tekst": "7) ARGO – Napredna rečna plovidba;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-8",
+       "tekst": "8) ASCII – Američki standardni kod za razmenu informacija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-9",
+       "tekst": "9) ATIS – Identifikacioni sistem pomoću automatskog predajnika;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-10",
+       "tekst": "10) AtoN (A-to-N) – Pomoć u plovidbi (plovidbeni znak u sistemu obeležavanja);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-11",
+       "tekst": "11) AVV – Odeljenje za savetodavne usluge vezane za transport i saobraćaj u Holandiji;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-12",
+       "tekst": "12) BERMAN – Poruka za upravljanje mestima za stajanje plovila u lučkom području;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-13",
+       "tekst": "13) CAS – Podrška pri ublažavanju posledica nesrećnih slučajeva;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-14",
+       "tekst": "14) CCNR – Centralna komisija za plovidbu Rajnom;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-15",
+       "tekst": "15) CCTV – Televizija zatvorenog sistema;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-16",
+       "tekst": "16) CEVNI – Evropska pravila za unutrašnje plovne puteve;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-17",
+       "tekst": "17) CN – Kombinovana nomenklatura;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-18",
+       "tekst": "18) COG – Kurs kretanja plovila;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-19",
+       "tekst": "19) COMPRIS – Platforma za operativno upravljanje rečnim informacionim servisima (Razvojno–izdraživački projekat EU, 2003–2005. godine);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-20",
+       "tekst": "20) CSTDMA – Višestruki pristup sa vremenskom podelom;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-21",
+       "tekst": "21) D4D – Baza podataka za reku Dunav;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-22",
+       "tekst": "22) DAC – Dodeljeni kod područja;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-23",
+       "tekst": "23) DC – Dunavska komisija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-24",
+       "tekst": "24) DGNSS – Diferencijalni GNSS;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-25",
+       "tekst": "25) dGPS – Diferencijalni sistem globalnog pozicioniranja;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-26",
+       "tekst": "26) DSC – Digitalni selektivni poziv;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-27",
+       "tekst": "27) DWT – Nosivost plovila;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-28",
+       "tekst": "28) EAN – Međunardoni bar kod;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-29",
+       "tekst": "29) EBL – Elektronska linija azimuta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-30",
+       "tekst": "30) ECDIS – Sistem za elektronske karte i prikaz informacija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-31",
+       "tekst": "31) ECE – Ekonomska komisija (Ujedinjenih nacija) za Evropu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-32",
+       "tekst": "32) EDI – Elektronska razmena podataka;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-33",
+       "tekst": "33) EDI broj – Elektronska adresa pošiljaoca ili primaoca poruke;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-34",
+       "tekst": "34) EDI segment – Predefinisani i identifikovan skup funkcionalnosti koji se odnosi na elemente podataka koji su identifikovani njihovim sekvencijalnim položajem u nizu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-35",
+       "tekst": "35) EDIFACT – Elektronska razmena podataka za upravljanje, trgovinu i transport (UNECE standard);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-36",
+       "tekst": "36) EMMA – Evropski višeuslužni sistem za meteorološko obaveštavanje;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-37",
+       "tekst": "37) ENC – Elektronska plovidbena karta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-38",
+       "tekst": "38) ENI – Jedinstveni evropski identifikacioni broj plovila;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-39",
+       "tekst": "39) ERI – Međunarodno elektronsko izveštavanje;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-40",
+       "tekst": "40) ERINOT – ERI poruka;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-41",
+       "tekst": "41) ERIRSP – ERI poruka odgovora na ERINOT poruku;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-42",
+       "tekst": "42) ERN – Broj za elektronsko izveštavanje;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-43",
+       "tekst": "43) ETA – Planirano vreme dolaska;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-44",
+       "tekst": "44) ETD – Planirano vreme polaska;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-45",
+       "tekst": "45) ETSI – Evropski institut za standardizaciju u telekomunikacijama;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-46",
+       "tekst": "46) FI – Informacije o plovnom putu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-47",
+       "tekst": "47) FI – Identifikator funkcije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-48",
+       "tekst": "48) FIS – Usluga pružanja informacija o plovnom putu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-49",
+       "tekst": "49) FTM – Poruka u vezi sa plovnim putem i saobraćajem;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-50",
+       "tekst": "50) GLONASS – Globalni orbitni navigacioni satelitski sistem;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-51",
+       "tekst": "51) GlW – Referentni nivo vode u Nemačkoj (Gleichwertiger Wasserstand);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-52",
+       "tekst": "52) GNSS – Globalni navigacioni satelitski sistem;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-53",
+       "tekst": "53) GPRS – Opšti paket radio usluga;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-54",
+       "tekst": "54) GPS – Sistem globalnog pozicioniranja;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-55",
+       "tekst": "55) GSM – Globalni sistem za mobilnu komunikaciju;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-56",
+       "tekst": "56) GUI – Grafički korisnički interfejs;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-57",
+       "tekst": "57) HDG – Pravac kretanja plovila;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-58",
+       "tekst": "58) HF – Visoka frekvencija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-59",
+       "tekst": "59) HS kod – Usaglašen sistem za opis i kodiranje robe WCO;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-60",
+       "tekst": "60) HSC – Plovilo koje razvija velike brzine;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-61",
+       "tekst": "61) HTML – Jezik za označavanje hiperteksta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-62",
+       "tekst": "62) IAI – Međunarodni identifikator aplikacija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-63",
+       "tekst": "63) IALA – Međunarodno udruženje nadležnih organa za pomorski sistem obeležavanja i svetionike;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-64",
+       "tekst": "64) IANA – Nadležni organ za dodeljivanje IP adresa;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-65",
+       "tekst": "65) IBC kod – Međunardoni kod za izgradnju i opremanje brodova za transport rasutih opasnih hemikalija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-66",
+       "tekst": "66) ICEM – Poruka u vezi sa ledom;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-67",
+       "tekst": "67) ID – Identifikator;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-68",
+       "tekst": "68) IEC – Međunarodna elektrotehnička komisija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-69",
+       "tekst": "69) IEEE – Institut za inženjere elektrotehnike i elektronike;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-70",
+       "tekst": "70) IETF – Tim za inženjerske poslove vezane za Internet;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-71",
+       "tekst": "71) IFTDGN – Međunarodna elektronska poruka obaveštenja o transportu opasnih tereta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-72",
+       "tekst": "72) IGC kod – Međunarodni kod za izgradnju i opremanje brodova za transport gasova u tečnom stanju;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-73",
+       "tekst": "73) IHO – Međunarodna hidrografska oranizacija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-74",
+       "tekst": "74) IMDG – Međunarodni kod za opasne terete u pomorskoj plovidbi;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-75",
+       "tekst": "75) IMO – Međunarodna pomorska organizacija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-76",
+       "tekst": "76) INDRIS – Demonstrator rečnih informacionih servisa u unutrašnjoj plovidbi (razvojno–istraživački projekat EU, 1998–2000. godine);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-77",
+       "tekst": "77) Inland AIS – AIS za primenu u unutrašnjoj plovidbi;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-78",
+       "tekst": "78) Inland ECDIS (IENC) – Sistem za elektronske karte i prikaz informacija u unutrašnjoj plovidbi;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-79",
+       "tekst": "79) IENC – videti Inland ECDIS;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-80",
+       "tekst": "80) Inland SENC – Sistem za elektronske karte u unutrašnjoj plovidbi;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-81",
+       "tekst": "81) IP – Internet protokol;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-82",
+       "tekst": "82) ISO – Međunarodna organizacija za standardizaciju;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-83",
+       "tekst": "83) ISPS kod – Međunardni bezbednosti kod za plovila i luke;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-84",
+       "tekst": "84) IT – Informacione tehnologije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-85",
+       "tekst": "85) ITU – Međunarodna telekomunikaciona unija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-86",
+       "tekst": "86) LAN – Lokalna računarska mreža;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-87",
+       "tekst": "87) LBM – Upravljanje radom prevodnica i mostova;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-88",
+       "tekst": "88) LOCODE – UNECE kod lokacije za luke i pretovarna mesta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-89",
+       "tekst": "89) MHz – Megaherc;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-90",
+       "tekst": "90) MID – Pomorski identifikacioni brojevi;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-91",
+       "tekst": "91) MKD – Najmanje zahtevani tastatura i ekran;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-92",
+       "tekst": "92) MMS – Pomorski identifikator za mobilne usluge;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-93",
+       "tekst": "93) NST 2000 – Standardna klasifikacija roba za transportnu statistiku;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-94",
+       "tekst": "94) NST/R – Standardna klasifikacija roba za transportnu statistiku / revidovana;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-95",
+       "tekst": "95) NtS – Elektronska saopštenja brodarstvu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-96",
+       "tekst": "96) OFS – Zvanični broj broda;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-97",
+       "tekst": "97) OLR – Referenti nivo vode u Holandiji (Overeengekomen lage Rivierstand);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-98",
+       "tekst": "98) PAXLST – Lista putnika i posade;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-99",
+       "tekst": "99) PIANC – Svetska asocijacija za infrastrukturu vodnog transporta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-100",
+       "tekst": "100) PROTECT – Međunarodna organizacija evropskih morskih luka za implementaciju standardnih poruka o opasnim teretima;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-101",
+       "tekst": "101) PTM – Upravljanje radom luka i terminala;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-102",
+       "tekst": "102) RAI – Regionalni identifikator aplikacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-103",
+       "tekst": "103) RAIM – Prijemnik autonomnog nadzora integriteta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-104",
+       "tekst": "104) RIS – Rečni informacioni servisi;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-105",
+       "tekst": "105) RNW – Niski plovidbeni i regulacioni nivo, povezan sa trajanjem protoka od 94% tokom 30–godišnjeg perioda;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-106",
+       "tekst": "106) ROT – Brzina okreta (stepena u sekundi);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-107",
+       "tekst": "107) RTA – Zahtevano vreme dolaska;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-108",
+       "tekst": "108) SAR – Traganje i spasavanje;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-109",
+       "tekst": "109) SCAC – Jedinstveni standardni kod špeditera u vodnom transportu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-110",
+       "tekst": "110) SCAMIN – Najmanja razmera u kojoj se objekat može koristiti za prikaz u ECDIS–u;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-111",
+       "tekst": "111) SENC – videti Inland SENC;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-112",
+       "tekst": "112) SIGNI – Znaci i signali na unutrašnjim vodnim putevima;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-113",
+       "tekst": "113) SMS – Usluga kratkih poruka;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-114",
+       "tekst": "114) SOG – Brzina kretanja plovila;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-115",
+       "tekst": "115) SOLAS – Međunarodna konvencija o bezbednosti života na moru;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-116",
+       "tekst": "116) SOTDMA AIS – Samo-organizujući višestruki pristup sa vremenskom podelom sistema automatske identifikacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-117",
+       "tekst": "117) SQRT – Kvadratni koren;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-118",
+       "tekst": "118) STI – Strateške saobraćajne informacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-119",
+       "tekst": "119) TCP/IP – Protokol kontrole prenosa / Internet protokol;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-120",
+       "tekst": "120) TDMA – Višestruki pristup sa vremenskom podelom;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-121",
+       "tekst": "121) TI – Saobraćajne informacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-122",
+       "tekst": "122) TTI – Taktičke saobraćajne informacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-123",
+       "tekst": "123) UDP – Korisnički datogram protokol;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-124",
+       "tekst": "124) UMTS – Univerzalni sistem mobilne telekomunikacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-125",
+       "tekst": "125) UN – Ujedinjene nacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-126",
+       "tekst": "126) UN/CEFACT – Centar Ujedinjenih nacija za unapređenje trgovine i elektronskog poslovanja;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-127",
+       "tekst": "127) UNECE – Ekonomska komisija Ujedinjenih nacija za Evropu;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-128",
+       "tekst": "128) UN/EDIFACT – Elektronska razmena podataka za upravu, trgovinu i transport;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-129",
+       "tekst": "129) UNDG – Broj Ujedinjenih nacija za opasni teret;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-130",
+       "tekst": "130) UNTDID – Direktorijum Ujedinjenih nacija za razmenu trgovinskih podataka;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-131",
+       "tekst": "131) URL – Jedinstveni alokator resursa (internet adresa);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-132",
+       "tekst": "132) UTC – Univerzalno koordinisano vreme;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-133",
+       "tekst": "133) VDL – Link za VHF podatke;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-134",
+       "tekst": "134) VHF – Veoma visoka frekvencija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-135",
+       "tekst": "135) VRM – Promenljivi krug opsega;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-136",
+       "tekst": "136) VTC – Centar za brodski saobraćaj;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-137",
+       "tekst": "137) VTM – Upravljanje brodskim saobraćajem;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-138",
+       "tekst": "138) VTMIS – Upravljanje brodskim saobraćajem i informacione usluge (pomorska plovidba);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-139",
+       "tekst": "139) VTS – Servis za upravljanje brodskim saobraćajem;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-140",
+       "tekst": "140) WAP – Protokol za bežične aplikacije;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-141",
+       "tekst": "141) WCO – Svetska carinska organizacija;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-142",
+       "tekst": "142) WGS 84 – Svetski geodetski sistem od 1984. godine;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-143",
+       "tekst": "143) WiFi – Mreža za bežični prenos podataka;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-144",
+       "tekst": "144) WRM – Poruka u vezi sa vodostajem;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1/t-145",
+       "tekst": "145) XML – Nadograđen programski jezik za kodiranje."
+      }
+     ],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovni ciljevi RIS-a su doprinos:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-1/t-1",
+       "tekst": "1) unapređenju bezbednosti plovidbe;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-1/t-2",
+       "tekst": "2) unapređenju efikasnosti vodnog transporta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-1/t-3",
+       "tekst": "3) zaštiti životne sredine."
+      }
+     ],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-1"
+    },
+    {
+     "tekst": "Osnovne funkcije RIS-a podrazumevaju pružanje sledećih informacija:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-1",
+       "tekst": "1) informacije o plovnom putu (FIS);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-2",
+       "tekst": "2) saobraćajne informacije (TI);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-3",
+       "tekst": "3) upravljanje saobraćajem (TM);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-4",
+       "tekst": "4) podršku u ublažavanju nezgoda (CAS);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-5",
+       "tekst": "5) informacije za transport i logistiku (ITL);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-6",
+       "tekst": "6) informacije za sprovođenje zakona i propisa (ILE);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-7",
+       "tekst": "7) statističke informacije (ST);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2/t-8",
+       "tekst": "8) informacije o naknadama za korišćenje infrastrukture vodnih puteva i luka (CHD)."
+      }
+     ],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-2"
+    },
+    {
+     "tekst": "Detaljni opis ciljeva, funkcija i zadataka RIS-a dat je u Prilogu 1 – Smernice za RIS, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-3/st-3"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovni učesnici RIS-a su Nadležni organ (Ministarstvo građevinarstva, saobraćaja i infrastrukture), Organ za RIS (Ministarstvo građevinarstva, saobraćaja i infrastrukture – Direkcija za vodne puteve) i korisnici RIS-a.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-4/st-1"
+    },
+    {
+     "tekst": "Detaljni opis učesnika RIS-a dat je u Prilogu 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uspostavljanje RIS-a vrši se u skladu sa tehničkim smernicama za planiranje, implementaciju i operativnu upotrebu RIS-a koje su date u Prilogu 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-1"
+    },
+    {
+     "tekst": "Održavanje uspostavljenog RIS-a podrazumeva sve aktivnosti koje imaju za cilj obezbeđivanje neprekidne (24/7) funkcionalnosti RIS sistema:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-1",
+       "tekst": "1) tehničko održavanje svih komponenti, otklanjanje nefunkcionalnosti i, po potrebi, rekonfiguraciju instaliranih baznih stanica koje omogućavaju pokrivenost zone RIS-a signalom sistema automatske identifikacije (AIS);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-2",
+       "tekst": "2) tehničko održavanje svih komponenti, otklanjanje nefunkcionalnosti i, po potrebi, rekonfiguraciju instalirane IALA dGPS stanice;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-3",
+       "tekst": "3) tehničko održavanje svih komponenti, otklanjanje nefunkcionalnosti i, po potrebi, rekonfiguraciju integrisanog centralnog segmenta RIS sistema;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-4",
+       "tekst": "4) održavanje umreženosti AIS baznih stanica, IALA dGPS stanice i centralnog segmenta RIS sistema putem interneta;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-5",
+       "tekst": "5) ažuriranje, otklanjanje nefunkcionalnosti i, po potrebi, rekonfiguraciju softvera integrisanih na centralnom segmentu RIS sistema, uključujući softvere za:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-5/pt-1",
+         "tekst": "(1) lociranje i praćenje plovila (VTT),"
+        },
+        {
+         "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-5/pt-2",
+         "tekst": "(2) elektronska saopštenja brodarstvu (NtS),"
+        },
+        {
+         "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-5/pt-3",
+         "tekst": "(3) elektronsko izveštavanje sa plovila (ERI),"
+        },
+        {
+         "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-5/pt-4",
+         "tekst": "(4) bazu trupova plovila (HULL),"
+        },
+        {
+         "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-5/pt-5",
+         "tekst": "(5) upravljanje korisničkim nalozima (URM);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-6",
+       "tekst": "6) ažuriranje, otklanjanje nefunkcionalnosti i, po potrebi, rekonfiguraciju podsistema za nadzor nad radom RIS sistema;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-7",
+       "tekst": "7) obezbeđivanje i održavanje tehničkih resursa za čuvanje RIS podataka u periodu od najmanje tri godine;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-8",
+       "tekst": "8) obezbeđivanje zamene dotrajalih i nefunkcionalnih tehničkih resursa (opreme, delova opreme i potrošnog materijala) neophodnih za rad RIS sistema;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-9",
+       "tekst": "9) postavljanje ažuriranih elektronskih plovidbenih karata (ENC) za prikaz u Inland ECDIS-u na centralni segment RIS sistema;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-10",
+       "tekst": "10) upravljanje parametrima za pristup i korisničkim nalozima za RIS usluge;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-11",
+       "tekst": "11) obezbeđivanje resursa potrebnih za neprekidan (24/7) rad RIS centra i"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2/t-12",
+       "tekst": "12) druge aktivnosti neophodne za funkcionisanje uspostavljenog RIS sistema."
+      }
+     ],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-5/st-2"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "RIS centar iz koga se vrši koordinacija i upravljanje raspoloživim RIS uslugama uspostavlja se u Organu za RIS.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-1"
+    },
+    {
+     "tekst": "RIS centar pruža sledeće informacije:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-2/t-1",
+       "tekst": "1) informacije o plovnom putu (FI) koje sadrže geografske, hidrološke, saobraćajne i administrativne informacije vezane za plovni put u zoni RIS-a, koje zahtevaju korisnici RIS-a kako bi mogli da planiraju, izvršavaju i prate izvršenje putovanja. Ove informacije su jednosmerne i idu od RIS centra ka korisnicima RIS-a;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-2/t-2",
+       "tekst": "2) taktičke saobraćajne informacije (TTI) koje utiču na donošenje trenutnih odluka zapovednika plovila ili VTS operatera vezanih za plovidbu u stvarnoj saobraćajnoj situaciji i bližoj geografskoj okolini;"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-2/t-3",
+       "tekst": "3) strateške saobraćajne informacije (STI) koje utiču na srednjoročne i dugoročne odluke korisnika RIS-a."
+      }
+     ],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-2"
+    },
+    {
+     "tekst": "Organ za RIS prikuplja, objedinjuje, obrađuje, potvrđuje i objavljuje dinamičke i statičke informacije o stanju vodnih puteva i plovidbenim uslovima od značaja za unutrašnju plovidbu.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-3"
+    },
+    {
+     "tekst": "U cilju objedinjavanja informacija od značaja za unutrašnju plovidbu, Organ za RIS može sarađivati sa drugim državnim organima u čijoj nadležnosti je prikupljanje informacija koje su značajne za unutrašnju plovidbu.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-4"
+    },
+    {
+     "tekst": "Automatizacija procesa objavljivanja dinamičkih informacija o stanju vodnih puteva i plovidbenim uslovima vrši se integrisanjem relevantnih baza podataka. Obezbeđuje se automatsko kopiranje integrisanih baza podataka, u cilju njihovog adekvatnog elektronskog arhiviranja.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-5"
+    },
+    {
+     "tekst": "Ažuriranje objavljenih dinamičkih informacija vrši se dnevno ili časovno, u zavisnosti od aktuelnih plovidbenih uslova. Ažuriranje objavljenih statičkih informacija vrši se posle saznanja o nastanku njihovih promena, a koje mogu uticati na plovidbene uslove.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-6"
+    },
+    {
+     "tekst": "Organ za RIS obezbeđuje korisnicima vodnih puteva neprekidnu dostupnost informacija o stanju vodnih puteva i aktuelnim plovidbenim uslovima, putem internet stranice.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-7"
+    },
+    {
+     "tekst": "Uz informacije o stanju vodnih puteva i aktuelnim plovidbenim uslovima, Organ za RIS objavljuje pravila korišćenja tih informacija.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-8"
+    },
+    {
+     "tekst": "Informacije o stanju vodnih puteva i aktuelnim plovidbenim uslovima pružaju se kroz informacione sisteme.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-9"
+    },
+    {
+     "tekst": "Detaljan opis vrsta informacija koje pruža RIS centar dat je u Prilogu 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-6/st-10"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnovne vrste servisa koje pružaju tehnički sistemi u okviru RIS-a su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-7/st-1/t-1",
+       "tekst": "1) lociranje i praćenje plovila (VTT);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-7/st-1/t-2",
+       "tekst": "2) elektronsko izveštavanje sa plovila (ERI);"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-7/st-1/t-3",
+       "tekst": "3) elektronska saopštenja brodarstvu (NtS) i"
+      },
+      {
+       "id": "pravilnik-o-recnim-informacionim-servisima/cl-7/st-1/t-4",
+       "tekst": "4) elektronske plovidbene karte (ENC) za prikaz kroz Inland ECDIS."
+      }
+     ],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AIS uređaj koji se instalira na plovilu i koji omogućava lociranje i praćenje plovila mora da ispunjava tehničke zahteve koji su dati u Prilogu 2 – Tehnički zahtevi za lociranje i praćenje plovila i Inland AIS, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plovila u zoni RIS-a vrše elektronsko izveštavanje sa plovila kroz standardizovane ERI poruke dostupne u okviru RIS-a, u skladu sa tehničkim zahtevima datim u Prilogu 3 – Tehnički zahtevi za elektronsko izveštavanje sa plovila, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-9/st-1"
+    },
+    {
+     "tekst": "Pristupanje sistemu za elektronsko izveštavanje sa plovila i njegova upotreba od strane korisnika RIS-a vrši se u skladu sa smernicama koje Organ za RIS objavljuje na internet stranici.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronska saopštenja brodarstvu obuhvataju poruke vezane za plovni put i plovidbene uslove, poruke vezane za vodostaj i poruke o ledostaju i ledohodu.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-10/st-1"
+    },
+    {
+     "tekst": "Saopštenja brodarstvu se objavljuju u elektronskom obliku u okviru RIS-a, prema tehničkim zahtevima datim u Prilogu 4 – Tehnički zahtevi za elektronska saopštenja brodarstvu, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-10/st-2"
+    },
+    {
+     "tekst": "Elektronski oblik saopštenja brodarstvu podrazumeva kodiranu i standardizovanu poruku koja je dostupna svim korisnicima RIS–a preko internet stranice.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronske plovidbene karte za upotrebu na unutrašnjim vodnim putevima pripremaju se u skladu sa međunarodnim Inland ECDIS standardom i tehničkim zahtevima datim u Prilogu 5 – Tehnički zahtevi za Inland ECDIS, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-11/st-1"
+    },
+    {
+     "tekst": "Elektronske plovidbene karte priprema, obrađuje, ažurira i objavljuje Organ za RIS.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-11/st-2"
+    },
+    {
+     "tekst": "Organ za RIS vrši ažuriranje i objavljivanje elektronskih plovidbenih karata najmanje jednom u toku kalendarske godine, a po potrebi i češće, u skladu sa promenama na vodnom putu koje mogu uticati na bezbednost plovidbe.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-11/st-3"
+    },
+    {
+     "tekst": "Elektronske plovidbene karte moraju biti dostupne korisnicima RIS-a, putem internet stranice, u standardnom .000 formatu.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-11/st-4"
+    },
+    {
+     "tekst": "Zapovednici plovila koriste dostupne ažurne elektronske plovidbene karte.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-11/st-5"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavanje uverenja o odobrenju tipa za AIS uređaje vrši se u skladu sa tehničkim zahtevima datim u Prilogu 2 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-12/st-1"
+    },
+    {
+     "tekst": "Izdavanje uverenja o odobrenju tipa za Inland ECDIS uređaje vrši se u skladu sa tehničkim zahtevima datim u Prilogu 5 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-recnim-informacionim-servisima/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-recnim-informacionim-servisima/cl-13"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "13",
+   "tekst": [
+    "Broj 110-00-142/2015-06",
+    "U Beogradu, 3. jula 2015. godine",
+    "Ministar,",
+    "prof. dr Zorana Mihajlović, s.r.",
+    "Prilog 1 - Smernice za RIS",
+    "Prilog 2 - Tehnički zahtevi za lociranje i praćenje plovila i Inland AIS",
+    "Prilog 3 - Tehnički zahtevi za elektronsko izveštavanje sa plovila",
+    "Prilog 4 - Tehnički zahtevi za elektronska saopštenja brodarstvu",
+    "Prilog 5 - Tehnički zahtevi za Inland ECDIS"
+   ]
+  }
+ ]
+}

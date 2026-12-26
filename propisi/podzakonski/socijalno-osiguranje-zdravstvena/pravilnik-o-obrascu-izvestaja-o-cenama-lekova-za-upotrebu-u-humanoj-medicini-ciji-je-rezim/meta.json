@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-obrascu-izvestaja-o-cenama-lekova-za-upotrebu-u-humanoj-medicini-ciji-je-rezim",
+  "naziv": "Pravilnik o obrascu izveštaja o cenama lekova za upotrebu u humanoj medicini čiji je režim izdavanja bez recepta",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "58"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b10a5ad-e43d-4c23-9e40-a70fd56a22ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b10a5ad-e43d-4c23-9e40-a70fd56a22ca?lawActId=422804",
+    "pis_guid": "1b10a5ad-e43d-4c23-9e40-a70fd56a22ca",
+    "pis_id": 422804,
+    "verzija_guid": "3F8040EF-3785-416A-AA49-2C67448D84B9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/102/1",
+    "glasnici_u_pis": [
+      "102/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "901a482aed88c7728ca8d7e13ab7fb818b32273eb7c65d8296979c1a9c0f9ec2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

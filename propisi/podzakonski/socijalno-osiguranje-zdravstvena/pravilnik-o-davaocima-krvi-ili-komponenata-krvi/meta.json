@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-davaocima-krvi-ili-komponenata-krvi",
+  "naziv": "Pravilnik o davaocima krvi ili komponenata krvi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-transfuzijskoj-medicini",
+      "clanovi": [
+        "27",
+        "28",
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-01"
+    },
+    {
+      "broj": "54/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42d41c3d-702e-4f64-b06e-ceecc9021342",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42d41c3d-702e-4f64-b06e-ceecc9021342?lawActId=440249",
+    "pis_guid": "42d41c3d-702e-4f64-b06e-ceecc9021342",
+    "pis_id": 440249,
+    "verzija_guid": "1cbfb437-6059-4951-bca9-05cfe092dc7d",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/6/11",
+    "glasnici_u_pis": [
+      "6/2019",
+      "54/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e1525295bd83c37f20772f0fe2ab6c0c012bba752792c83fb339fbf133fbbb10",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-vodjenju-evidencije-i-izvestavanju-o-ostvarivanju-rodne-ravnopravnosti",
+  "naziv": "Pravilnik o vođenju evidencije i izveštavanju o ostvarivanju rodne ravnopravnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za ljudska i manjinska prava i društveni dijalog",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-rodnoj-ravnopravnosti",
+      "clanovi": [
+        "65",
+        "66"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/286c923d-248f-48b6-9355-875858cf274d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/286c923d-248f-48b6-9355-875858cf274d?lawActId=434097",
+    "pis_guid": "286c923d-248f-48b6-9355-875858cf274d",
+    "pis_id": 434097,
+    "verzija_guid": "A9ECCC66-25B9-47C1-B5D6-211D5074308E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/67/8",
+    "glasnici_u_pis": [
+      "67/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ed8298dfc5630ab0afa4a1c654e619d901348bf15bc395d340faac00db9294f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

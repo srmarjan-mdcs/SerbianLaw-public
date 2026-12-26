@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-ocenjivanju-usaglasenosti-cinilaca-interoperabilnosti-i-elemenata-strukturnih",
+  "naziv": "Pravilnik o ocenjivanju usaglašenosti činilaca interoperabilnosti i elemenata strukturnih podsistema, verifikaciji strukturnih podsistema i izdavanju dozvola za korišćenje strukturnih podsistema",
+  "vrsta": "pravilnik",
+  "donosilac": "Vršilac dužnosti direktora Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "113"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-interoperabilnosti-zeleznickog-sistema",
+      "clanovi": [
+        "14",
+        "17",
+        "21",
+        "22",
+        "28"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o interoperabilnosti železničkog sistema",
+      "pis_id": 433543,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-03-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/70cbb21d-029b-4587-b6f3-3daa02f0b85a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/70cbb21d-029b-4587-b6f3-3daa02f0b85a?lawActId=433761",
+    "pis_guid": "70cbb21d-029b-4587-b6f3-3daa02f0b85a",
+    "pis_id": 433761,
+    "verzija_guid": "1BD1CDCF-80B6-40D7-9C8D-2D1FE8CDABAA",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/33/1",
+    "glasnici_u_pis": [
+      "33/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9621564065e3da08a98637bc59ad4d19e52e528402d4ef3ddd97cc0d82a9a2bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

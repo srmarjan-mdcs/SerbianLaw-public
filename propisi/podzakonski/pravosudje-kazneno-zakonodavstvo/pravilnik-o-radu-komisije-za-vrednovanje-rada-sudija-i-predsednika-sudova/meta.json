@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-radu-komisije-za-vrednovanje-rada-sudija-i-predsednika-sudova",
+  "naziv": "Pravilnik o radu Komisije za vrednovanje rada sudija i predsednika sudova",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki savet sudstva",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-savetu-sudstva",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-07-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/58cdbdf1-2ebc-4bfa-9d05-2d5b9fa7f4e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/58cdbdf1-2ebc-4bfa-9d05-2d5b9fa7f4e2?lawActId=423428",
+    "pis_guid": "58cdbdf1-2ebc-4bfa-9d05-2d5b9fa7f4e2",
+    "pis_id": 423428,
+    "verzija_guid": "AA53FCE5-5967-456B-90E1-1276D2F30908",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2017/69/1",
+    "glasnici_u_pis": [
+      "69/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "018e073b40d1958709606b7af41c42d8628d99dbe25b105684a285615c066b33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-nacinu-rada-nacionalnog-spoljnotrgovinskog-jednosalterskog-sistema",
+  "naziv": "Pravilnik o načinu rada nacionalnog spoljnotrgovinskog jednošalterskog sistema",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnom-spoljnotrgovinskom-jednosalterskom-sistemu",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5dc2bbd7-3cc5-4a69-8479-14d7afcefe5b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5dc2bbd7-3cc5-4a69-8479-14d7afcefe5b?lawActId=440896",
+    "pis_guid": "5dc2bbd7-3cc5-4a69-8479-14d7afcefe5b",
+    "pis_id": 440896,
+    "verzija_guid": "9c3169bc-e7f6-4347-a543-ff50bcfef416",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/120/1",
+    "glasnici_u_pis": [
+      "120/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "52c7d4248f530870f1256dd9089c7eb4984582ffe3cd014cccb51bf347527f95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

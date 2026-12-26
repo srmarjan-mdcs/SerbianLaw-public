@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-posebnoj-radnoj-odeci-i-obuci-lica-koja-u-proizvodnji-i-prometu-dolaze-u-nepos",
+  "naziv": "Pravilnik o posebnoj radnoj odeći i obući lica koja u proizvodnji i prometu dolaze u neposredni dodir sa životnim namirnicama i lica koja rade u proizvodnji i prometu sredstava za održavanje lične higijene, negu i ulepšavanje lica i tela",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 12. stav 4. Zakona o zdravstvenom nadzoru nad životnim namirnicama i predmetima opšte upotrebe („Službeni glasnik SRS“, broj 47/73), Republički sekretarijat za zdravlje i socijalnu politiku, donosi",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/1974",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1974-05-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/1974",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f6f3a5b0-c7ec-42e6-a23a-aad7a9231b64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f6f3a5b0-c7ec-42e6-a23a-aad7a9231b64?lawActId=307989",
+    "pis_guid": "f6f3a5b0-c7ec-42e6-a23a-aad7a9231b64",
+    "pis_id": 307989,
+    "verzija_guid": "A4676570-6425-4098-B8C7-BFCD64468A38",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1974/22/2",
+    "glasnici_u_pis": [
+      "22/1974"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b42737f819f266fbabdd3dc3f88fd23f03b0e592db3a13321e782fa44ca15f3f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-tehnickim-zahtevima-za-beton",
+  "naziv": "Pravilnik o tehničkim zahtevima za beton",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-gradjevinskim-proizvodima",
+      "clanovi": [
+        "21",
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-06-09"
+    },
+    {
+      "broj": "78/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4017e89e-92ef-4f41-b650-3d7e019d8395",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4017e89e-92ef-4f41-b650-3d7e019d8395?lawActId=437627",
+    "pis_guid": "4017e89e-92ef-4f41-b650-3d7e019d8395",
+    "pis_id": 437627,
+    "verzija_guid": "89567882-c69f-401c-addf-03a59fbc7168",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/48/2",
+    "glasnici_u_pis": [
+      "48/2023",
+      "78/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27ce0233d39c035338370500d5e8149a417f2305478d4e0d461dc4eb2969d63f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

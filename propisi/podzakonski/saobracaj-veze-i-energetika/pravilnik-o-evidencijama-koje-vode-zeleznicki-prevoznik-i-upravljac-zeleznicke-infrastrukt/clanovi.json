@@ -1,0 +1,2391 @@
+{
+ "akt": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt",
+ "verzija": "5/2025",
+ "uvod": [
+  "Na osnovu člana 46. stav 4. Zakona o bezbednosti u železničkom saobraćaju („Službeni glasnik RSˮ, broj 41/18),",
+  "Vršilac dužnosti direktora Direkcije za železnice donosi",
+  "PRAVILNIK",
+  "o evidencijama koje vode železnički prevoznik i upravljač železničke infrastrukture",
+  "\"Službeni glasnik RS\", br. 56 od 7. avgusta 2019, 154 od 23. decembra 2020, 159 od 30. decembra 2020 - ispravka, 5 od 17. januara 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "56/2019",
+  "154/2020",
+  "159/2020",
+  "5/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se vrsta i sadržina evidencija koje železnički prevoznik (u daljem tekstu: prevoznik) za svaki voz vodi o voznom osoblju, sastavu, kočenju i kretanju voza, kao i o događajima koji utiču ili bi mogli uticati na red vožnje voza ili bezbednost železničkog saobraćaja, vrsta i sadržina evidencija koje vodi upravljač železničke infrastrukture (u daljem tekstu: upravljač) o kretanju vozova na železničkoj infrastrukturi kojom upravlja, kao i način vođenja, obrasci i rokovi čuvanja tih evidencija .",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Uvodne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2/st-1/t-1",
+       "tekst": "1) APB pruga je pruga sa automatskim pružnim blokom;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2/st-1/t-2",
+       "tekst": "2) MZ pruga je pruga opremljena uređajem međustanične zavisnosti;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2/st-1/t-3",
+       "tekst": "3) RDV je radio-dispečerska veza;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2/st-1/t-4",
+       "tekst": "4) TK pruga je pruga opremljena uređajima za daljinsko upravljanje saobraćajem – telekomanda saobraćaja;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2/st-1/t-5",
+       "tekst": "5) UIC objava je standard Međunarodne železničke unije."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Način vođenja evidencija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Opšte odredbe o evidencijama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencije koje vode prevoznik i upravljač popunjavaju se ručno (mastilom, hemijskom olovkom) ili se štampaju sa odgovarajućim sadržajem.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-1"
+    },
+    {
+     "tekst": "Evidencije za ručno vođenje su pojedinačni listovi ili listovi uvezani u knjigu ili u blok, sa numerisanim stranicama.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-2"
+    },
+    {
+     "tekst": "Evidencije za ručno vođenje koje se popunjavaju u više primeraka, kopiraju se pomoću indiga ukoliko poleđina obrazaca nije karbonizovana. Kopije koje su namenjene za uručenje, treba da budu perforirane na mestu gde se iscepljuju.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-3"
+    },
+    {
+     "tekst": "Kada postoji veliki broj tekstova koje treba upisati u neku evidenciju (npr. u Opšti nalog), tekstovi se mogu unapred otkucati, umnožiti i takvi biti pričvršćeni na odgovarajuće mesto u evidenciji.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-4"
+    },
+    {
+     "tekst": "Ukoliko na nekoj evidenciji postoji više ispisanih naređenja, a za voz važe samo određena, tada se zaokruživanjem rednog broja naglašavaju ona koja se moraju izvršiti. Po izvršenju pojedinih naređenja zaokruženi broj se precrtava kosom crtom kao znak da je naređenje izvršeno.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-5"
+    },
+    {
+     "tekst": "Pri upisivanju brojeva fonograma u evidencije važi sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-6/t-1",
+       "tekst": "1) da su brojevi proizvoljni i da nisu uzastopni;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-6/t-2",
+       "tekst": "2) da broj nije veći od dvocifrenog;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-6/t-3",
+       "tekst": "3) da se ne koristi često isti broj."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-6"
+    },
+    {
+     "tekst": "Kada je potrebno u jednu rubriku upisati dva broja fonograma, oni se unose kao razlomak. U brojiocu se upisuje broj primljenog ili predatog fonograma, a u imeniocu broj potvrde prijema fonograma.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-7"
+    },
+    {
+     "tekst": "Datumi se u ručno vođenim evidencijama upisuju u formatu dan/mesec/godina. Dan i mesec pišu se sa dve cifre, a godina sa četiri cifre (npr.: 01.01.2016.).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-8"
+    },
+    {
+     "tekst": "Vreme se prikazuje u satima i minutima sa po dve cifre, tako da se minuti odvajaju od sata zapetom (npr.: 01,01; 07,03; 11,23).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-9"
+    },
+    {
+     "tekst": "U ručno popunjenim evidencijama već uneti podaci mogu se ispraviti na način da se upisani podatak koji treba ispraviti precrta tankom talasastom linijom tako da je prvobitno upisani podatak vidljiv, a pravilni podatak se upisuje iznad ili ispod precrtanog podatka. Ispravka podataka se overava potpisom. Ako je evidencija popunjena u nekoliko primeraka, podaci se ispravljaju na isti način u svim primercima.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-10"
+    },
+    {
+     "tekst": "Evidencije, pored svog naziva, nose slovnu oznaku „Sˮ (saobraćaj) i broj.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3/st-11"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Rok čuvanja evidencija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Opšte odredbe o evidencijama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaka organizaciona jedinica i radna mesta moraju da imaju zalihu potrebnih evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-4/st-1"
+    },
+    {
+     "tekst": "Rok čuvanja popunjenih evidencija je godina dana, ne računajući godinu u kojoj su upotrebljene.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "1) Vrste evidencija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencije koje prevoznik vodi za svaki voz o voznom osoblju, sastavu, kočenju i kretanju voza, kao i o događajima koji utiču ili bi mogli uticati na red vožnje voza ili bezbednost železničkog saobraćaja su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-1",
+       "tekst": "1) Putni list voza (S-1);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-2",
+       "tekst": "2) Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kada saobraćaju kao voz (S-2);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-3",
+       "tekst": "3) Teretnica (S-3);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-4",
+       "tekst": "4) Izveštaj o sastavu i kočenju voza (S-4);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-5",
+       "tekst": "5) Izveštaj voznog osoblja o nepravilnostima na putu (S-5);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-6",
+       "tekst": "6) Ručni beležnik vozovođe – mašinovođe na TK-APB-MZ pruzi (S-6);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-7",
+       "tekst": "7) Raspored manevre (S-7);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1/t-8",
+       "tekst": "8) Evidencija spremnosti voza za otpremu (S-7a)."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Putni list voza (S-1)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Putni list voza (S-1) ispostavlja se u polaznoj stanici voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-1"
+    },
+    {
+     "tekst": "Putni list voza (S-1) ispostavlja vozovođa i predaje ga mašinovođi. U stanicama gde nema vozovođe putni list voza (S-1) mašinovođi ispostavlja i predaje pregledač kola ili drugo stručno osposobljeno lice koje odredi železnički prevoznik, ukoliko u stanicama nema ni pregledača kola.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-2"
+    },
+    {
+     "tekst": "Putni list voza (S-1), posle zaglavlja, sadrži šest odeljaka:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3/t-1",
+       "tekst": "1) odeljak I – Pripreme u polaznoj stanici;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3/t-2",
+       "tekst": "2) odeljak II – Izvršenje putovanja;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3/t-3",
+       "tekst": "3) odeljak III – Vozno osoblje;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3/t-4",
+       "tekst": "4) odeljak IV – Primedbe;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3/t-5",
+       "tekst": "5) odeljak V – Sastav motorne garniture;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3/t-6",
+       "tekst": "6) odeljak VI – Predaja propratnih isprava."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-3"
+    },
+    {
+     "tekst": "Zaglavlje sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-4/t-1",
+       "tekst": "1) naziv železničkog prevoznika koji pokreće voz;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-4/t-2",
+       "tekst": "2) polaznu i krajnju stanicu voza, a polazna stanica stavlja svoj žig;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-4/t-3",
+       "tekst": "3) dan polaska koji odgovara stvarnom vremenu polaska iz polazne stanice."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-4"
+    },
+    {
+     "tekst": "Odeljak I se popunjava kada je voz propisno sastavljen, u tehničkom pogledu ispravan, garnitura čista i osvetljena, kola zagrejana i snabdevena vodom i rezultat potpune probe kočnica pozitivan, tako što pregledni radnik potpisuje već odštampani tekst o izvršenoj probi kočnica i ispravnoj pripremi voza i upisuje datum i vreme izvršenog pregleda, odnosno probe kočnica.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-5"
+    },
+    {
+     "tekst": "Ukoliko neki od uslova navedenih u stavu 4. ovog člana nije ispunjen, o tome se sastavlja primedba: kola____nisu snabdevena vodom, kočnica kola ____ isključena, i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-6"
+    },
+    {
+     "tekst": "Vozovođa odnosno popisni vozovođa takođe svojim potpisom potvrđuje da je voz propisno sastavljen i opremljen signalima, uredno pripremljen i da je izvršena potpuna proba kočnica.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-7"
+    },
+    {
+     "tekst": "Ukoliko kod voza odnosno u stanici nema vozovođe odnosno popisnog vozovođe, putni list voza (C-1) u odeljku I umesto vozovođe, odnosno popisnog vozovođe, potpisuje mašinovođa.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-8"
+    },
+    {
+     "tekst": "Odeljak II između ostalog sadrži sve uvedene vanredne vozove sa kojima će se dotični voz ukrstiti i to samo na onim prugama gde se vozno osoblje obaveštava o promenama u saobraćaju i o promenama ukrštavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-9"
+    },
+    {
+     "tekst": "Podaci o izvršenom putovanju unose se hronološkim redom kako se ostvaruju u pogledu mesta zaustavljanja voza, vremena dolaska, bavljenja, polaska, kočene mase, obaveštenja, zakašnjenja, sastajanja i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-10"
+    },
+    {
+     "tekst": "U odeljku II kolona 1 sadrži naziv polazne stanice odnosno kilometarski položaj na otvorenoj pruzi, bez obzira da li voz saobraća na vreme ili ne. Ostale stanice unose se samo ako voz skrati ili produži vreme vožnje, ako se nepredviđeno zadrži u stanici ili na otvorenoj pruzi ili ako se zadržava duže ili kraće od vremena predviđenog redom vožnje, kao i kada u putni list treba da se unesu podaci o primljenim nalozima, sastajanju i drugim elementima koji su od uticaja na kretanje voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-11"
+    },
+    {
+     "tekst": "Kolona 1 sadrži i podatke o izuzetnom zaustavljanju na otvorenoj pruzi ili zadržavanju pred nekim od glavnih signala (ulazni, zaštitni, prostorni). Kod zaustavljanja na otvorenoj pruzi unosi se kilometarski položaj, pred prostornim signalom broj signala, a pred ulaznim ili zaštitnim signalom naziv signala i službenog mesta kome signal pripada.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-12"
+    },
+    {
+     "tekst": "U odeljku II kolone 2–4 sadrže stvarno vreme dolaska, bavljenja i polaska odnosno prolaska voza u službenim mestima. Upisivanje ovih podataka je obavezno u spojnim stanicama i drugim službenim mestima koje odredi železnički prevoznik. Vreme polaska i bavljenja (kolone 2 i 3) ne unosi se kod polazne stanice i kod službenih mesta koja voz prolazi bez zadržavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-13"
+    },
+    {
+     "tekst": "U odeljku II kolone 5 i 6 sadrže podatke o potrebnoj i stvarnoj kočnoj masi (u daljem tekstu: PKM i SKM) u polaznoj stanici i u stanicama gde se sastav odnosno masa voza menja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-14"
+    },
+    {
+     "tekst": "U odeljku II kolona 7 sadrži podatke o temperaturi, kao i podatke o vremenskim prilikama koje su nepovoljne za saobraćaj (kiša, rosa, magla, sneg, vejavica, jak vetar, oluja i sl.) u polaznoj stanici. Ako u toku putovanja dođe do nagle promene temperature i vremenskih prilika koji su od uticaja na dalje kretanje voza, onda se ti podaci unose i u usputnim službenim mestima.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-15"
+    },
+    {
+     "tekst": "U kolonu 7 unose se po rednim brojevima primljeni nalozi, prilozi opštem nalogu i pismene objave.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-16"
+    },
+    {
+     "tekst": "U kolonu 7 unose se i podaci koji su od uticaja na kretanje voza u službenim mestima i na otvorenoj pruzi (produžena vožnja i bavljenje, otprema voza pre vremena, bavljenje na otvorenoj pruzi i ispred signala i dr.). Ukoliko treba da se unese razlog za produženu vožnju i produženo bavljenje, prvo se unosi razlog za produženu vožnju. Ako je bilo više razloga, onda se hronološkim redom unosi svaki, uz naznačenje vremena do koga je trajao. Poslednji razlog unosi se bez vremenske naznake.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-17"
+    },
+    {
+     "tekst": "Pri upisivanju podataka o odstupanjima od reda vožnje koriste se sledeće skraćenice:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-18/t-1",
+       "tekst": "1) prevremena otprema voza"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-18"
+    },
+    {
+     "tekst": "pv;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-19/t-1",
+       "tekst": "2) duža vožnja"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-19"
+    },
+    {
+     "tekst": "dv;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-20/t-1",
+       "tekst": "3) lagana vožnja"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-20"
+    },
+    {
+     "tekst": "lv;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-21/t-1",
+       "tekst": "4) čeka na ukrštavanje sa vozom"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-21"
+    },
+    {
+     "tekst": "X v.....;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-22/t-1",
+       "tekst": "5) čeka na preticanje sa vozom"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-22"
+    },
+    {
+     "tekst": "→ v.....;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-23/t-1",
+       "tekst": "6) dodavanje kola"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-23"
+    },
+    {
+     "tekst": "+10;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-24/t-1",
+       "tekst": "7) ostavljanje kola"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-24"
+    },
+    {
+     "tekst": "‒ 10;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-25/t-1",
+       "tekst": "8) utovar (komada/kilograma)"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-25"
+    },
+    {
+     "tekst": "ut 10/300;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-26/t-1",
+       "tekst": "9) istovar (komada/kilograma)"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-26"
+    },
+    {
+     "tekst": "ist 10/300;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-27/t-1",
+       "tekst": "10) manipulacija lokomotive"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-27"
+    },
+    {
+     "tekst": "m lok;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-28/t-1",
+       "tekst": "11) čeka na vozno osoblje"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-28"
+    },
+    {
+     "tekst": "čeka os, MV, VV;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-29/t-1",
+       "tekst": "12) čeka na vezu priključnog voza"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-29"
+    },
+    {
+     "tekst": "veza ......;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-30/t-1",
+       "tekst": "13) čeka na odjavu"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-30"
+    },
+    {
+     "tekst": "odj ....... .",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-31"
+    },
+    {
+     "tekst": "Podatke u kolonu 7 u polaznoj stanici unosi popisni vozovođa odnosno vozovođa a ako ovih nema, onda podatke unosi mašinovođa. U usputnim stanicama podatke unosi vozovođa, a ako njega nema podatke unosi mašinovođa.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-32"
+    },
+    {
+     "tekst": "Podaci se upisuju prema usmenom obaveštenju otpravnika vozova, ili indirektno putem telefona, interfona, vozopratnog ili staničnog osoblja, odnosno prema ličnom saznanju.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-33"
+    },
+    {
+     "tekst": "U Odeljku III u kolone 1 i 2 unose se polazna i krajnja stanica pruge, ili više pruga, na kojoj je vozno osoblje vršilo dužnost.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-34"
+    },
+    {
+     "tekst": "U Odeljku III u kolone 3, 4 i 5 upisuju se serija i broj vučnog vozila i način njegove upotrebe (vozna, zaprega, potiskivalica). Kod motornih vozova upisuje se broj motornih i upravljačkih kola, a u kolonu 5 mesto posedanja (čelo, kraj).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-35"
+    },
+    {
+     "tekst": "Za vozopratno osoblje kolone 3, 4 i 5 se koriste za upisivanje brojeva kola koja posedaju vozni manevristi, odnosno brojeva kola koja su pod nadzorom konduktera.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-36"
+    },
+    {
+     "tekst": "U Odeljku III u kolonu 6 upisuju se imena i prezimena mašinovođe, pomoćnika mašinovođe i vozopratnog osoblja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-37"
+    },
+    {
+     "tekst": "U Odeljku III u kolonu 7 upisuju se podaci o radnom mestu voznog osoblja korišćenjem sledećih skraćenica:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-1",
+       "tekst": "1) MV – mašinovođa;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-2",
+       "tekst": "2) pom. – pomoćnik mašinovođe, ložač;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-3",
+       "tekst": "3) VV – vozovođa;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-4",
+       "tekst": "4) Kdk – kondukter;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-5",
+       "tekst": "5) VZM – vozni manevrista;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-6",
+       "tekst": "6) man. – manipulant;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38/t-7",
+       "tekst": "7) Dl. – drugo lice."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-38"
+    },
+    {
+     "tekst": "U Odeljku III u kolonu 8 upisuje se domicilna jedinica lokomotivskog osoblja odnosno domicilna stanica vozopratnog osoblja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-39"
+    },
+    {
+     "tekst": "Odeljak IV sadrži sledeće primedbe:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-1",
+       "tekst": "1) priloženi broj teretnica i izveštaja o sastavu i kočenju voza;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-2",
+       "tekst": "2) izvršena skraćena proba kočnica;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-3",
+       "tekst": "3) detaljnije objašnjenje o uzrocima odstupanja od reda vožnje koje nije moglo da se navede u odeljku II, kolona 7 ;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-4",
+       "tekst": "4) izvršen pregled vazdušnih kočnica kada je voz prošao pored signala koji je pokazivao signalni znak za zabranjenu vožnje ili službeno mesto u kome je trebalo da stane;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-5",
+       "tekst": "5) važnija naređenja i saopštenja voznom osoblju;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-6",
+       "tekst": "6) svrha saobraćaja službenog voza;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-7",
+       "tekst": "7) primedba da je brzinomer vučnog vozila u kvaru;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-8",
+       "tekst": "8) režim putovanja voznog osoblja, kao i putovanja ostalih lica vozovima kojima se redovno ne prevoze putnici i mesto njihovog smeštaja u vozu;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-9",
+       "tekst": "9) smanjenje ili povećenje planirane mase voza;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-10",
+       "tekst": "10) defekt vučnog vozila;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-11",
+       "tekst": "11) gubitak putnog lista i priloga, kao i ispostavljanje novog putnog lista;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40/t-12",
+       "tekst": "12) pravdanje produženog bavljenja zbog poštanske manipulacije, uz prilog potvrde sa žigom ambulantne pošte; i dr."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-40"
+    },
+    {
+     "tekst": "Odeljak V se koristi umesto teretnice za popis motornih garnitura.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-41"
+    },
+    {
+     "tekst": "U Odeljak V kolone 1 i 2 unose se polazna i krajnja stanica voza a ostale kolone popunjavaju se prema natpisima u zaglavlju odeljka.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-42"
+    },
+    {
+     "tekst": "Odeljak VI koristi se za zaključenje putnog lista u krajnjoj stanici voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-43"
+    },
+    {
+     "tekst": "Vozovođa odnosno mašinovođa pre predaje putnog lista sređuje priloge po vrsti i njihov ukupan broj upisuje na za to određeno mesto.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-44"
+    },
+    {
+     "tekst": "Primalac putnog lista proverava uredno vođenje izvršenog putovanja i urednu predaju propratnih isprava, potpisuje putni list i stavlja žig stanice.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-45"
+    },
+    {
+     "tekst": "Putni list voza (S-1) vodi se na obrascu datom u Prilogu 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6/st-46"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kada saobraćaju kao voz (S-2)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kada saobraćaju kao voz (S-2) ispostavlja se u polaznoj stanici voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-7/st-1"
+    },
+    {
+     "tekst": "Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kada saobraćaju kao voz (S-2) sadrži podatke: o polaznoj i krajnjoj stanici, voznom osoblju, primedbama, izvršenju putovanja, predaji propratnih isprava i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-7/st-2"
+    },
+    {
+     "tekst": "Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kada saobraćaju kao voz (S-2) vodi se na obrascu datom u Prilogu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-7/st-3"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Teretnica (S-3)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Teretnica (S-3) je pomoćni obrazac putnog lista iz koga se vidi sastav i masa voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-1"
+    },
+    {
+     "tekst": "Teretnica (S-3) vodi se za vozove za koje se upotrebljava putni list voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-2"
+    },
+    {
+     "tekst": "Teretnica (S-3) se ne vodi za garniture motornih vozova, već se brojevi kola i njihova masa upisuju u odeljku V putnog lista.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-3"
+    },
+    {
+     "tekst": "Teretnicu (S-3) sastavlja u polaznoj stanici vozovođa odnosno popisni vozovođa, popisivanjem sastavljenog voza od završnih kola prema čelu voza.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-4"
+    },
+    {
+     "tekst": "U stanicama gde nema vozovođe odnosno popisnog vozovođe Teretnicu (S-3) sastavlja pregledač kola ili drugo stručno osposobljeno lice koje odredi železnički prevoznik, ukoliko u stanicama nema ni pregledača kola.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-5"
+    },
+    {
+     "tekst": "Prevoznik određuje u koliko primeraka se umnožava Teretnica (S-3), zavisno od vrste voza, polazne stanice, relacije putovanja, promene sastava u usputnim stanicama i sl.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-6"
+    },
+    {
+     "tekst": "Obrazac Teretnice (S-3) je u listovima, formata A4, na papiru podesnom za kopiranje na kopirnim mašinama, odnosno u blokovima od 50 listova (lajmovano s leve strane), sa karbonizovanim ili hemijski prilagođenim listovima za ručno kopiranje .",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-7"
+    },
+    {
+     "tekst": "Kvalitet pripreme za kopiranje putem karbonizovanih listova sa podmetnutom podlogom mora omogućiti čitljivost najmanje za šest primeraka.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-8"
+    },
+    {
+     "tekst": "Teretnica (S-3) se može štampati i umnožavati na računskim mašinama.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-9"
+    },
+    {
+     "tekst": "Ukoliko treba odštampati i druge podatke za potrebe pojedinih ranžirnih stanica, ti podaci se unose u zaglavlje, pod uslovom da ne remete postojeće podatke zaglavlja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-10"
+    },
+    {
+     "tekst": "Teretnica (S-3) se vodi za sve vozove u unutrašnjem saobraćaju, kao i za međunarodne vozove za prevoz putnika ili robe, kod kojih se vrši primopredaja kola u graničnim stanicama.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-11"
+    },
+    {
+     "tekst": "Teretnica (S-3) se vodi na obrascu datom u Prilogu 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-12"
+    },
+    {
+     "tekst": "Obrazac teretnice za međunarodne teretne vozove kod koji se ne vrši primopredaja kola u graničnim stanicama propisan je UIC objavom 472.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8/st-13"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Izveštaj o sastavu i kočenju voza (S-4)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Izveštaj o sastavu i kočenju voza (S-4) sastavlja vozovođa odnosno popisni vozovođa u ranžirnoj, rasporednoj, polaznoj i u međustanicama pri promeni bruta na osnovu stvarnog stanja kočenja kod voza i predaje ga mašinovođi.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-1"
+    },
+    {
+     "tekst": "U stanicama gde nema vozovođe odnosno popisnog vozovođe, Izveštaj o sastavu i kočenju voza (S-4) sastavlja i predaje mašinovođi pregledač kola ili drugo stručno osposobljeno lice koje odredi železnički prevoznik, ukoliko u stanicama nema ni pregledača kola.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-2"
+    },
+    {
+     "tekst": "Izveštaj o sastavu i kočenju voza (S-4) sastavlja se i u slučajevima kada dođe do promene kočne mase voza zbog isključenja kočnica, izbacivanja kola sa kočnicama, smanjenja brzine voza, zbog nedovoljne SKM i u svim drugim slučajevima kada se menjaju elementi bitni za saobraćaj voza navedeni u izveštaju o sastavu i kočenju voza (S-4).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-3"
+    },
+    {
+     "tekst": "U slučajevima iz stava 2. ovog člana novi Izveštaj o sastavu i kočenju voza (S-4) ispostavlja vozovođa voza ili popisni vozovođa, a u stanicama gde ovih nema ili kada do promena dođe na otvorenoj pruzi, ispostavlja ga mašinovođa.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-4"
+    },
+    {
+     "tekst": "Izveštaj o sastavu i kočenju voza (S-4) vodi se na obrascu datom u Prilogu 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-5"
+    },
+    {
+     "tekst": "Kod vrsta kočenja koje su navedene u Izveštaju o sastavu i kočenju voza (S-4), radnik koji ga popunjava zaokružuje oznaku primenjene vrste kočenja a ostale precrtava.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-6"
+    },
+    {
+     "tekst": "Izveštaj o sastavu i kočenju voza (S-4) je povezan u blokove i ispostavlja se u tri primerka. Matica ostaje u bloku, jedna kopija se prilaže putnom listu, a treća se daje mašinovođi.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-7"
+    },
+    {
+     "tekst": "Izveštaj o sastavu i kočenju voza (S-4) ne ispostavlja se za vozove koji saobraćaju u sastavu motorne garniture, izuzev u slučajevima iz stava 3. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9/st-8"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Izveštaj voznog osoblja o nepravilnostima na putu (S-5)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Izveštajem voznog osoblja o nepravilnostima na putu (S-5) prijavljuju se nepravilnosti koje su se desile ili su zapažene za vreme putovanja voza, a naročito:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-1/t-1",
+       "tekst": "1) neosvetljeni mehanički signali;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-1/t-2",
+       "tekst": "2) nezatvoreni branici;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-1/t-3",
+       "tekst": "3) ulaz voza u skretanje kada vozno osoblje o tome nije prethodno obavešteno;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-1/t-4",
+       "tekst": "4) zaustavljanje voza zbog primećene smetnje na pruzi ili vozu;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-1/t-5",
+       "tekst": "5) nesreća ili nezgoda koja se desila za vreme vožnje voza."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-1"
+    },
+    {
+     "tekst": "Izveštaj voznog osoblja o nepravilnostima na putu (S-5) sastavlja se u dva primerka kopiranjem, od kojih matica ostaje u bloku a kopija se predaje otpravniku vozova odnosno ovlašćenom staničnom radniku prve naredne stanice.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-2"
+    },
+    {
+     "tekst": "Po završenoj vožnji kopija matice predaje se nadležnom licu prevoznika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-3"
+    },
+    {
+     "tekst": "Ukoliko se ne radi o slučajevima navedenim u stavu 1. ovog člana, Izveštaj voznog osoblja o nepravilnostima na putu (S-5) se može predati samo nadležnom licu prevoznika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-4"
+    },
+    {
+     "tekst": "Izveštaj voznog osoblja o nepravilnostima na putu (S-5) vodi se na obrascu datom u Prilogu 5, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Ručni beležnik vozovođe-mašinovođe na TK-APB-MZ pruzi (S-6)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Na levoj strani Ručnog beležnika vozovođe – mašinovođe na TK-APB-MZ pruzi (S-6) upisuju se obaveštenja koja vozovođa – mašinovođa putem telefona ili RDV daje TK-dispečeru ili susednima stanicama, a na desnoj strani upisuju se naređenja koja od njih prima kao odgovor na predata obaveštenja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-11/st-1"
+    },
+    {
+     "tekst": "Na APB i MZ prugama predaji obaveštenja i prijemu naređenja prisustvuje susedna stanica koja to potvrđuje pod brojem i prezimenom otpravnika vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-11/st-2"
+    },
+    {
+     "tekst": "Ručni beležnik vozovođe – mašinovođe na TK-APB-MZ (S-6) pruzi štampa se u blokovima, a listovi su numerisani rednim brojevima. Jedan blok sadrži 25 rednih brojeva po tri lista.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-11/st-3"
+    },
+    {
+     "tekst": "Ručni beležnik vozovođe – mašinovođe na TK-APB-MZ pruzi (S-6) ispunjava se u tri primerka pri čemu matica ostaje u bloku, prva kopija se prilaže putnom listu i na njoj mašinovođa potvrđuje prijem druge kopije koju po završetku vožnje predaje svojoj jedinici vuče.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-11/st-4"
+    },
+    {
+     "tekst": "Obrazac Ručnog beležnika vozovođe – mašinovođe na TK-APB-MZ pruzi (S-6) vodi se na obrascu datom u Prilogu 6, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-11/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Raspored manevre (S-7)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Prevoznik postavlja zahtev za obavljanje manevrisanja ispostavljanjem Rasporeda manevre (S-7) otpravniku vozova koji zatim naređuje izvršenje manevrisanja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12/st-1"
+    },
+    {
+     "tekst": "Za manevrisanja koja se redovno vrše, kao što su: sastav putničke garniture, dodavanje i ostavljanje direktnih kola i sve ostale manevarske radnje koje su predviđene Saobraćajno-transportnim uputstvom uz red vožnje i Poslovnim redom stanice, ne izdaje se poseban Raspored manevre (S-7).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12/st-2"
+    },
+    {
+     "tekst": "Pojedina radna mesta (tehničko-kolska služba, jedinica vuče, radionica, pružna deonica i dr.), kada imaju potrebu za obavljanjem manevre na svojim kolosecima, putem Rasporeda manevre (S-7) postavljaju zahtev za njeno izvršenje.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12/st-3"
+    },
+    {
+     "tekst": "Raspored manevre (S-7) se sastavlja kopiranjem u tri primerka. Matica ostaje u bloku i na njoj otpravnik vozova potvrđuje prijem. Prva kopija predaje se rukovaocu manevre a druga se zadržava i prema njoj kontroliše rad rukovaoca manevre.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12/st-4"
+    },
+    {
+     "tekst": "Raspored manevre (S-7) vodi se na obrascu datom u Prilogu 7, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12"
+  },
+  {
+   "broj": "12a",
+   "naslov": "Evidencija spremnosti voza za otpremu (S-7a)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Evidencije koje vodi prevoznik",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Vozovođa, pregledač kola ili drugo stručno osposobljeno lice koga odredi železnički prevoznik, popunjavanjem i potpisivanjem Evidencije spremnosti voza za otpremu (S-7a) potvrđuje otpravniku vozova (ovlašćenom staničnom radniku) u stanicama koje pokreću vozove kao i stanicama u kojima se menja sastav voza da je voz propisno sastavljen i u tehničkom pogledu ispravan, da je rezultat probe kočnica pozitivan i da je voz spreman za otpremu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12a/st-1"
+    },
+    {
+     "tekst": "Otpravnik vozova (ovlašćeni stanični radnik) svojim potpisom u Evidenciji spremnosti voza za otpremu (S-7a) potvrđuje da je upoznat o spremnosti voza za otpremu, da je upoznat da li se u vozu nalazi pošiljka koja se prati (pod OM brojem ili NP brojem), kao i da je upoznat sa uzrokom eventualnog smanjenja brzine od strane prevoznika i dozvoljenoj maksimalnoj brzini na odnosnoj relaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12a/st-2"
+    },
+    {
+     "tekst": "Evidencija spremnosti voza za otpremu (S-7a) ne vodi se za vozove za prevoz putnika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12a/st-3"
+    },
+    {
+     "tekst": "Evidencija spremnosti voza za otpremu (S-7a) izrađuje se na samokopirajućem (NCR) papiru. Sastoji se od matice koja posle potpisivanja ostaje u bloku i kopije koja se daje otpravniku vozova (ovlašćenom staničnom radniku).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12a/st-4"
+    },
+    {
+     "tekst": "Evidencija spremnosti voza za otpremu (S-7a) vodi se na obrascu datom u Prilogu 7a, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12a/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-12a"
+  },
+  {
+   "broj": "13",
+   "naslov": "1) Vrste evidencija",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencije koje vodi upravljač o kretanju vozova na železničkoj infrastrukturi kojom upravlja su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-1",
+       "tekst": "1) Saobraćajni dnevnik za ranžirne, rasporedne, polazne i krajnje stanice (C-8);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-2",
+       "tekst": "2) Saobraćajni dnevnik za međustanice sa potpunim elektromehaničkim – relejnim osiguranjem (C-9);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-3",
+       "tekst": "3) Saobraćajni dnevnik za međustanice bez potpunog elektromehaničkog – relejnog osiguranja (C-10);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-4",
+       "tekst": "4) Stvarni grafikon kretanja vozova (C-11) ;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-5",
+       "tekst": "5) Dnevnik zvonovnih signalnih znakova (C-12);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-6",
+       "tekst": "6) Beležnik zvonovnih signalnih znakova i ostalih obaveštenja za čuvara prelaza – pruga (C-13);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-7",
+       "tekst": "7) Signalno-odjavni dnevnik odjavničara (C-14);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-8",
+       "tekst": "8) Telegrafsko-telefonski dnevnik (C-15);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-9",
+       "tekst": "9) Beležnik voznih telegrama – fonograma za ranžirne, rasporedne, polazne i krajnje stanice sa potpunim elektromehaničkim – relejnim osiguranjem (C-16);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-10",
+       "tekst": "10) Beležnik voznih fonograma i fonograma za obezbeđenje puta vožnje za ranžirne i rasporedne stanice bez potpunog elektromehaničkog – relejnog osiguranja (C-17);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-11",
+       "tekst": "11) Beležnik fonograma za skretničare – blokare na stanicama sa potpunim elektromehaničkim – relejnim osiguranjem (C-18);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-12",
+       "tekst": "12) Beležnik fonograma o naređenom i izvršenom obezbeđenju puta vožnje za skretničko osoblje (C-19);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-13",
+       "tekst": "13) Opšti nalog (C-20);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-14",
+       "tekst": "14) Prilog A Opštem nalogu (C-21);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-15",
+       "tekst": "15) Prilog B Opštem nalogu (C-22);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-16",
+       "tekst": "16) Prilog C Opštem nalogu (C-23);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-17",
+       "tekst": "17) Nalog za ukrštavanje (C-24);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-18",
+       "tekst": "18) Propusnica za vožnju pružnog vozila (C-25);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1/t-19",
+       "tekst": "19) Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kada saobraćaju kao voz (S-2);"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Saobraćajni dnevnik za ranžirne, rasporedne, polazne i krajnje stanice (S-8)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "U Saobraćajni dnevnik za ranžirne, rasporedne, polazne i krajnje stanice (S-8) otpravnik vozova hronološkim redom unosi dolaske, odlaske i druge podatke o svim vozovima, manevarskim sastavima i pružnim vozilima koja odlaze i dolaze u stanicu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-1"
+    },
+    {
+     "tekst": "Korice Saobraćajnog dnevnika za ranžirne, rasporedne, polazne i krajnje stanice (S-8) sadrže redni broj dnevnika, datum i čas kada je započet odnosno završen, kao i prvi i zadnji broj voza unet u taj dnevnik. Redni brojevi ovog dnevnika počinju brojem 1 početkom godine.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-2"
+    },
+    {
+     "tekst": "Saobraćajni dnevnik za ranžirne, rasporedne, polazne i krajnje stanice (S-8) sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-1",
+       "tekst": "1) u koloni 1 – datum, koji se računa od 0 do 24 časa;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-2",
+       "tekst": "2) u koloni 2 – broj voza;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-3",
+       "tekst": "3) u kolonama 3, 4, 5 i 6 – vremenske podatke o odlasku i dolasku (sat i minut), na sledeći način: kao dolazak uzima se momenat kada voz stane u stanici, kao odlazak momenat kada voz krene, a kao prolazak kada lokomotiva prođe pored stanične zgrade (službenog mesta);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-4",
+       "tekst": "4) u koloni 7 – odstupanje od reda vožnje, i to: zakašnjenje voza unosi se u minutama i znakom + (plus), a saobraćaj pre vremena takođe u minutama i znakom – (minus). Dolazak i odlazak voza po redu vožnje označava se znakom „Rˮ (redovan);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-5",
+       "tekst": "5) u koloni 8 – podaci samo za vozove koji su kasnili u polasku, a kod vozova koji tranzitiraju stanicu samo ukoliko je produženo bavljenje predviđeno redom vožnje;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-6",
+       "tekst": "6) u koloni 9 – broj ulaznog odnosno izlaznog koloseka arapskim brojem;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-7",
+       "tekst": "7) u koloni 10 – podatke o zadržavanju voza na ulaznom koloseku;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-8",
+       "tekst": "8) u kolonama 11, 12 i 13 – broj kola, broj osovina i masa voza u tonama;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-9",
+       "tekst": "9) u koloni 14 – broj vučnog vozila;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-10",
+       "tekst": "10) u koloni 15 – naziv prevoznika čiji je voz;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-11",
+       "tekst": "11) u koloni 16 – podatke o temperaturi i vremenu koji se unose se svakih šest sati, i to u 0, 6, 12 i 18 sati, kao i u slučaju kada se temperatura i vremenske prilike naglo izmene;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3/t-12",
+       "tekst": "12) u koloni 17 – podatke o uzroku zadržavanja voza pred signalom i dr."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-3"
+    },
+    {
+     "tekst": "Saobraćajni dnevnik za ranžirne, rasporedne, polazne i krajnje stanice (S-8) vodi se na obrascu datom u Prilogu 8, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14/st-4"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Saobraćajni dnevnik za međustanice sa potpunim elektromehaničkim – relejnim osiguranjem (S-9)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Saobraćajni dnevnik za međustanice sa potpunim elektromehaničkim – relejnim osiguranjem (S-9) sadrži podatke o dolasku i odlasku vozova, sadržaje određenih voznih telegrama (fonograma) u skraćenom obimu i druga naređenja i obaveštenja koja otpravnik vozova daje blokarima.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-1"
+    },
+    {
+     "tekst": "Unošenje podataka u skraćenom obimu vrši se tako što se u zaglavlju ovog dnevnika iznad odgovarajućih kolona odštampa tekst voznog telegrama (fonograma), koji se pri davanju/primanju predaje (izgovora) u punom obliku, a u horizontalnim rubrikama beleže se samo podaci o vremenu (sat i minut) i broj telegrama (fonograma) koji služi kao kontrolni broj. Kontrolni broj daje se proizvoljno i ne može biti veći od dvocifrenog broja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-2"
+    },
+    {
+     "tekst": "Naređenja ili obaveštenja čiji tekst telegrama (fonograma) nije naveden u zaglavlju ovog dnevnika upisuju se u punom obliku u Telegrafsko-telefonski dnevnik (S-15).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-3"
+    },
+    {
+     "tekst": "Zaglavlje dnevnika podeljeno je na sedam delova, označenih rimskim brojevima, koji sadrže:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-1",
+       "tekst": "1) deo I – podatke o dolasku, odlasku i zakašnjenju vozova i ulaznom koloseku, na način propisan u člana 14. stav 3. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-2",
+       "tekst": "2) deo II – podatke o datom i primljenom dopuštenju. U kolonu 15 ovog dela upisuje se samo prezime otpravnika vozova naredne stanice koji daje pristanak. Kolone 9–15 ovog dela II popunjavanju se samo kada se daje dopuštenje za vozove koji saobraćaju na vreme ili u zakašnjenju. Sva ostala uslovna dopuštenja: pre vremena ili ona koja najavljuju potiskivalicu, naročitu pošiljku i dr. upisuju se punim tekstom u Telegrafsko-telefonski dnevnik (S-15) . U tom slučaju u kolone 9–14 ovog dela stavlja se crtica (–) a u kolonu 15 skraćenica: „S-15”;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-3",
+       "tekst": "3) deo III – podatke o primljenoj avizi od prethodne stanice odnosno o predatoj avizi narednoj stanici, uz naznačenje vremena prijema odnosno predaje avize i vremena stvarnog odlaska voza. Pri otpremi voza pre vremena kolone 16–19 i 20–23 ovog dela dele se horizontalno. U gornjem delu upisuje se: „pre Rˮ (pre vremena), a u donjem vreme. Fonogram predaviziranja upisuje se u Telegrafsko-telefonski dnevnik (S-15);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-4",
+       "tekst": "4) deo IV – podatke o potpunom ulasku voza dobijene od ulaznog i izlaznog blokara na sledeći način:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-4/pt-1",
+         "tekst": "(1) kod stanica sa elektromehaničkim blokom i sa postavnicama na obe strane u kolone 24 i 25 ovog dela upisuje se vreme kada se na blok-jedinici pokaže znak da je ulazni skretničar blokirao ulazni signal, a u kolonu 26: „Blokˮ. U kolone 27–29 ovog dela unose se podaci prema telefonskom izveštaju izlaznog skretničara,"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-4/pt-2",
+         "tekst": "(2) kod stanica sa jednom centralnom postavnicom gde skretničar nije u mogućnosti da pouzdano utvrdi potpun ulazak voza, kolone 24–29 ovog dela popunjavaju se prema izveštaju onog radnika koji je učestvovao u proveri potpunog ulaska voza. Tako se u kolone 26 i 29 ovog dela upisuje: „ličnoˮ, „z.v.ˮ (završni vozopratilac), „mvˮ (mašinovođa) i dr. Ukoliko međik nije slobodan, kolone se dele horizontalno. Gore se upisuje: „međik zauzetˮ, a u donjem delu vremenski podaci i kontrolni broj,"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-4/pt-3",
+         "tekst": "(3) kod stanica sa staničnim relejnim osiguranjem u kolone 24 i 25 ovog dela upisuje se vreme kad se otpravnik vozova osvedočio da je voz ceo ušao, a u kolonu 26: „ličnoˮ ili „z.v.ˮ. Ako u stanici ne postoji skretničar, kolone 27–29 ovog dela se ne popunjavaju,"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-4/pt-4",
+         "tekst": "(4) ukoliko po zaustavljanju voza međik nije slobodan na ulaznoj ili izlaznoj strani stanice, preko svih rubrika u kolonama 24–26 odnosno 27–29 ovog dela upisuje se „Međik zauzetˮ;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-5",
+       "tekst": "5) deo V – podatke o datoj i primljenoj odjavi. Brojevi odjave daju se u vidu razlomka. Brojilac daje službeno mesto koje daje odjavu, a imenilac službeno mesto koje prima odjavu, kao potvrdu da je primilo odjavu. U kolonu 36 ovog dela upisuje se samo prezime otpravnika vozova naredne stanice koji daje odjavu;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-6",
+       "tekst": "6) deo VI – podatke o naređenjima i obaveštenjima koja daje otpravnik vozova blokarima, koja se beleže u skraćenom obimu, i to: o promeni ulaznog koloseka, o premeštenom ukrštavanju, o zakašnjenju vozova i o promenama u saobraćaju. Kod promene ulaznog koloseka, broj koloseka upisuje se slovima u kolonu 42 ovog dela , a u kolone 43 i 44 ovog dela upisuje se „daˮ odnosno „neˮ, s obzirom na to da li je vozno osoblje o promeni ulaznog koloseka obavešteno ili nije. Na prugama gde se saobraćaj vozova reguliše bez utvrđivanja ukrštavanja, kolona 46 ovog dela se ne popunjava, a u kolonu 45 ovog dela upisuje se: „Ide pre dolaska ... (broj voza)ˮ. Kolone 47 i 48 ovog dela popunjavaju se kada se zavode i ostali podaci za odnosni voz. Ako u vreme davanja izveštaja nema voza, onda se u te kolone stavlja crtica (–);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4/t-7",
+       "tekst": "7) deo VII – podatke o temperaturi i vremenskim uslovima, o uzroku zakašnjenja, zaustavljanju pred ulaznim signalom i o drugim uzrocima vezanim za zakašnjenje voza."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-4"
+    },
+    {
+     "tekst": "Saobraćajni dnevnik za međustanice sa potpunim elektromehaničkim – relejnim osiguranjem (S-9) vodi se na obrascu datom u Prilogu 9, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Saobraćajni dnevnik za međustanice bez potpunog elektromehaničkog – relejnog osiguranja (S-10)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "U Saobraćajni dnevnik za međustanice bez potpunog elektromehaničkog – relejnog osiguranja (S-10) se, pored podataka o dolasku i odlasku vozova, unose u skraćenom obimu i drugi podaci o izvršenim postupcima za njihov saobraćaj (vozni telegrami – fonogrami, primljeni i dati zvonovni signalni znaci, fonogrami o naređenom i obezbeđenom putu vožnje, podaci o izmenama u saobraćaju vozova i dr.).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-1"
+    },
+    {
+     "tekst": "Beleženje podataka u skraćenom obimu omogućeno je tako što su u zaglavlju obrasca, iznad odgovarajućih kolona, odštampani tekstovi voznih i drugih telegrama (fonograma) kojima se reguliše saobraćaj, naređuje i obezbeđuje put vožnje, koji se pri davanju, odnosno primanju predaju, odnosno izgovaraju u punom obliku, a u horizontalnim rubrikama beleže se samo podaci o vremenu (sat i minut), broj telegrama (fonograma), koji služi kao kontrolni broj i upisuju prezimena određenih radnika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-2"
+    },
+    {
+     "tekst": "Kontrolni broj se daje proizvoljno i ne može biti veći od dvocifrenog broja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-3"
+    },
+    {
+     "tekst": "Telegrami (fonogrami) čiji tekst nije odštampan u zaglavlju upisuju se u punom obliku u Telegrafsko-telefonski dnevnik (S-15).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-4"
+    },
+    {
+     "tekst": "Saobraćajni dnevnik za međustanice bez potpunog elektromehaničkog – relejnog osiguranja (S-10) sadrži osam delova označenih rimskim brojevima, koji se popunjavaju na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1",
+       "tekst": "1) u deo I upisuju se:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1/pt-1",
+         "tekst": "(1) u kolonu 1 – redni brojevi počevši od rednog broja 1. Sa rednim brojem 1 može se početi početkom godine, početkom meseca ili svakog dana. Radi lakše orijentacije, s obzirom na veličinu obrasca, isti redni brojevi upisuju se i u kolone 46 i 76;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1/pt-2",
+         "tekst": "(2) u kolonu 2 – datum, koji se računa od 0 do 24 časa;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1/pt-3",
+         "tekst": "(3) u kolonu 3 – broj voza;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1/pt-4",
+         "tekst": "(4) u kolone 4, 5, 6 i 7 – vremenski podaci (sat i minut) o dolasku i odlasku voza na sledeći način: kao dolazak računa se momenat kada se voz zaustavi u stanici, kao odlazak momenat kada se voz pokrene iz stanice a kao prolazak momenat kada vučno vozilo prođe pored stanične zgrade službenog mesta. Prolazak se upisuje u kolone 6 i 7;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1/pt-5",
+         "tekst": "(5) u kolonu 8 – broj koloseka (ulaznog, izlaznog ili prolaznog) arapskim brojem;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-1/pt-6",
+         "tekst": "(6) u kolonu 9 – odstupanje od reda vožnje na sledeći način: dolazak i odlazak voza po redu vožnje označava se slovom „Rˮ (redovan), zakašnjenje voza unosi se u minutima sa znakom plus (+) ispred broja minuta, a saobraćaj voza pre vremena u minutima sa znakom minus (–) ispred broja minuta;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-2",
+       "tekst": "2) u deo II upisuju se podaci o datoj i primljenoj odjavi:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-2/pt-1",
+         "tekst": "(1) u kolone 10, 11 i 12 – podaci o datoj odjavi pozadnjoj stanici za prispeli voz (sat, minut i kontrolni broj);"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-2/pt-2",
+         "tekst": "(2) u kolone 13, 14, 15 i 16 – podaci o primljenoj odjavi od naredne stanice za otpremljeni voz (sat, minut, kontrolni broj i prezime otpravnika vozova ili odjavničara naredne stanice odnosno odjavnice). Pri davanju odjave način upisivanja brojeva u dnevnik vrši se na način propisan u članu 20. stav 5. ovog pravilnika;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-3",
+       "tekst": "3) u deo III upisuju se podaci o datom i primljenom dopuštenju:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-3/pt-1",
+         "tekst": "(1) u kolone 17, 18 i 19 – podaci o datom dopuštenju pozadnjoj stanici (sat, minut i kontrolni broj);"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-3/pt-2",
+         "tekst": "(2) u kolone 20, 21, 22 i 23 – podaci o primljenom dopuštenju od naredne stanice (sat, minut, kontrolni broj i prezime otpravnika vozova naredne stanice);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-4",
+       "tekst": "4) u deo IV upisuju se podaci o primljenim i datim zvonovnim signalnim znacima:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-4/pt-1",
+         "tekst": "(1) u kolone 24 i 25 – podaci (sat i minut) o primljenim zvonovnim signalnim znacima od pozadnje stanice;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-4/pt-2",
+         "tekst": "(2) u kolone 26 i 27 – podaci (sat i minut) o datim zvonovnim signalnim znacima narednoj stanici;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-5",
+       "tekst": "5) u deo V unose se podaci o datom i primljenom dopuštenju za saobraćaj voza pre vremena i saobraćaj voza s naročitom pošiljkom:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-5/pt-1",
+         "tekst": "(1) u kolone 28, 29 i 30 – podaci (sat, minut i kontrolni broj) dati pozadnjoj stanici,"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-5/pt-2",
+         "tekst": "(2) u kolone 31, 32, 33 i 34 – podaci (sat, minut, kontrolni broj i prezime otpravnika vozova) primljeni od naredne stanice;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-6",
+       "tekst": "6) u deo VI upisuju se podaci o primljenim i predatim predavizama i avizama sa potvrdom prijema za predate predavize i avize:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-6/pt-1",
+         "tekst": "(1) u kolone 35 i 36 – podaci (sat i minut) o primljenoj predavizi od pozadnje stanice;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-6/pt-2",
+         "tekst": "(2) u kolone 37 i 38 – podaci (sat i minut) o primljenoj avizi od pozadnje stanice;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-6/pt-3",
+         "tekst": "(3) u kolone 39 i 40 – podaci (sat i minut) o predatoj predavizi narednoj stanici i drugim službenim mestima (odjavnice, putni prelazi);"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-6/pt-4",
+         "tekst": "(4) u kolone 41 i 42 – podaci (sat i minut) o predatoj avizi narednoj stanici i drugim službenim mestima (odjavnice, putni prelazi);"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-6/pt-5",
+         "tekst": "(5) u kolone 43, 44 i 45 – skraćeni nazivi (pozivni znaci) naredne stanice i drugih službenih mesta koja učestvuju u obezbeđenju saobraćaja voza, njihovi kontrolni brojevi i prezimena radnika kojima je predaviza ili aviza predata;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7",
+       "tekst": "7) u deo VII upisuju se podaci o naređenjima i obaveštenjima u vezi sa ulaznim kolosekom i saobraćajem vozova:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-1",
+         "tekst": "(1) u kolonu 46 – redni broj, koji je isti kao i redni broj u koloni 1;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-2",
+         "tekst": "(2) u kolone 47, 48 i 49 – podaci o vremenu (sat i minut) i kontrolni broj izdatog naređenja;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-3",
+         "tekst": "(3) u kolonu 50 – reči „ulazˮ, „izlazˮ ili „prolazˮ, bez skraćivanja;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-4",
+         "tekst": "(4) u kolonu 51 – broj koloseka slovima;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-5",
+         "tekst": "(5) u kolonu 52 – novi broj koloseka (slovima) na koji se prima voz, za koji se ulazni kolosek menja, odnosno koloseka kroz koji će proći;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-6",
+         "tekst": "(6) u kolonu 53 – reč „DAˮ, kada je vozno osoblje obavešteno o promeni ulaznog koloseka;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-7",
+         "tekst": "(7) u kolonu 54 – reč „NEˮ, kada vozno osoblje nije obavešteno o promeni ulaznog koloseka;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-8",
+         "tekst": "(8) u kolonu 55 – podaci o promeni ukrštavanja;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-9",
+         "tekst": "(9) u kolonu 56 – podaci o otpremi voza ispred voza koji je u zakašnjenju. Na prugama gde se saobraćaj vozova reguliše bez utvrđivanja ukrštavanja, kolona 56 se ne popunjava, a u kolonu 55 upisuje se „Ide pre dolaska.....(broj voza iz suprotnog smera)ˮ;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-10",
+         "tekst": "(10) u kolone 57, 58, 59 i 60 – podaci svih radnih mesta koja su primila izdata naređenja i obaveštenja, i to: u kolonu 57 skraćeni naziv – pozivni znak radnog mesta, u kolone 58 i 59 podaci o vremenu (sat i minut) i u kolonu 60 kontrolni broj;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-11",
+         "tekst": "(11) u kolone 61, 62, 63, 64 i 65 – podaci primljeni od radnih mesta koja su učestvovala u obezbeđivanju puta vožnje, i to: u kolonu 61 skraćeni naziv – pozivni znak radnog mesta, u kolone 62 i 63 podaci o vremenu (sat i minut), u kolonu 64 kontrolni broj radnog mesta, a u kolonu 65 prezime radnika;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-12",
+         "tekst": "(12) u kolone 66 i 67 – podaci o vremenu (sat i minut) postavljanja, odnosno izdavanja naređenja za postavljanje ulaznog signala da pokazuje signalni znak za dozvoljenu vožnju;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-13",
+         "tekst": "(13) u kolone 68, 69, 70, 71 i 72 – podaci o prispeću i smeštaju voza unutar međika, i to: u kolone 68 i 69 podaci o vremenu (sat i minut) i u kolonu 70 kontrolni broj sa ulazne strane voza, a u kolone 71 i 72 podaci o vremenu (sat i minut) sa izlazne strane voza. Ako pri ulasku voza međik nije oslobođen, kolone 68, 69, 70, 71 i 72 dele se horizontalno. Na vrhu kolone se upisuje „MEĐIK ZAUZETˮ, a na dnu kolone vreme (sat i minut) i kontrolni broj. U stanicama gde radna mesta skretničara nisu posednuta na oba kraja ili stanica ima samo jednog skretničara, kolone 68, 69, 70, 71 i 72 popunjavaju se prema tome ko je učestvovao u proveri potpunog ulaska voza: otpravnik vozova, završni vozopratilac, mašinovođa ili drugi radnik;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-14",
+         "tekst": "(14) u kolonu 73 upisuju se podaci o zakašnjenju ili saobraćaju vozova pre vremena;"
+        },
+        {
+         "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-7/pt-15",
+         "tekst": "(15) u kolonu 74 podaci o promenama u saobraćaju vozova;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5/t-8",
+       "tekst": "8) u deo VIII, koji sadrži samo kolonu 75, upisuju se drugi podaci za koje nije predviđeno posebno mesto u obrascu, kao npr: stajanje voza pred ulaznim signalom, promena vozne lokomotive, promena vozopratnog osoblja, nedostatak završnog ili čeonog signala, podaci o vremenskim uslovima i dr. U kolonu 76 upisuje se isti redni broj kao i u kolone 1 i 46."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-5"
+    },
+    {
+     "tekst": "Saobraćajni dnevnik za međustanice bez potpunog elektromehaničkog – relejnog osiguranja (S-10) vodi se na obrascu datom u Prilogu 10, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16/st-6"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Stvarni grafikon kretanja vozova (S-11)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Stvarni grafikon kretanja vozova (S-11) vodi se za pruge gde nadzor nad hodom vozova na određenom dispečerskom području vrši vozni ili saobraćajni dispečer, kao i za pruge opremljene uređajima telekomande sa vozografom.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-1"
+    },
+    {
+     "tekst": "Na prugama koje odredi upravljač železničke infrastrukture može da se vodi linearni grafikon kretanja vozova. Za linearni grafikon kretanja vozova koristi se obrazac stvarnog grafikona kretanja vozova, na kojem se rukom izvlače linije samo polaznih, krajnjih i važnijih međustanica, a vremenski podaci se dobijaju samo od tih stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-2"
+    },
+    {
+     "tekst": "Stvarni grafikon kretanja vozova (S-11) vodi se za radni period od 18.00 do 18.00 časova.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-3"
+    },
+    {
+     "tekst": "U stvarni grafikon kretanja vozova upisuju se sledeći osnovni podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4/t-1",
+       "tekst": "1) vreme odlaska, dolaska ili prolaska svakog voza u svakom službenom mestu;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4/t-2",
+       "tekst": "2) linije kretanja vozova između službenih mesta;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4/t-3",
+       "tekst": "3) brojevi vozova;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4/t-4",
+       "tekst": "4) bavljenje vozova u službenim mestima, pred ulaznim signalima i na otvorenoj pruzi;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4/t-5",
+       "tekst": "5) zatvori pruge i koloseka;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4/t-6",
+       "tekst": "6) razlozi odstupanja od reda vožnje, kao i podaci o nesrećama i nezgodama."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-4"
+    },
+    {
+     "tekst": "Na stvarnom grafikonu kretanja vozova mogu se evidentirati i drugi podaci potrebni za pravilno upravljanje saobraćajem vozova, nadzor ili praćenje izvršenja rada, kao što su: sastav i masa vozova, broj i vrsta vučnog vozila, podaci o radu i efektu rada vozova itd.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-5"
+    },
+    {
+     "tekst": "Stvarni grafikon kretanja vozova (S-11) vodi se na obrascu datom u Prilogu 11, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17/st-6"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Dnevnik zvonovnih signalnih znakova (S-12)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Dnevnik zvonovnih signalnih znakova vodi se na mestima gde postoji poseban uređaj električnog signalnog zvona ili telefonskog budilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-18/st-1"
+    },
+    {
+     "tekst": "Dnevnik zvonovnih signalnih znakova sadrži svi primljene i date signalne znake.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-18/st-2"
+    },
+    {
+     "tekst": "Odjavnice ne vode poseban Dnevnik zvonovnih signalnih znakova (S-12) pošto se zvonovno signalni znaci vode u Signalno-odjavnom dnevniku odjavničara (S-14).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-18/st-3"
+    },
+    {
+     "tekst": "Popunjavanje se vrši prema tekstu datih kolona. U kolone 5 i 11 signalni znak se upisuje brojevima 3 3 3 ili 2 2 2.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-18/st-4"
+    },
+    {
+     "tekst": "Dnevnik zvonovnih signalnih znakova (S-12) vodi se na obrascu datom u Prilogu 12, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-18/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Beležnik zvonovnih signalnih znakova i ostalih obaveštenja za čuvare prelaza – pruga (S-13)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Beležnik zvonovnih signalnih znakova i ostalih obaveštenja za čuvare prelaza (S-13) vodi čuvar prelaza – pruge i u njega u skraćenom obimu unosi podatke o primljenoj predavizi voza, zvonovnom signalnom znaku i izveštaj o promenama u saobraćaju.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-1"
+    },
+    {
+     "tekst": "Podaci u skraćenom obimu unose se tako što je u zaglavlju ovog beležnika iznad odgovarajućih kolona odštampan tekst fonograma, koji radnik u nadležnom službenom mestu predaje (izgovara) u punom obliku, dok primalac (čuvar prelaza – pruge) u horizontalnim rubrikama beleži samo podatke o vremenu, broj voza i broj fonograma.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-2"
+    },
+    {
+     "tekst": "Obaveštenja čiji tekst nije odštampan u zaglavlju ovog beležnika upisuje čuvar prelaza – pruge u punom obimu preko svih kolona.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-3"
+    },
+    {
+     "tekst": "Primljeni podaci unose se u pojedine kolone na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-4/t-1",
+       "tekst": "1) kolona 1 – datum se upisuje pri vrhu ovog beležnika a pri promeni datuma zauzima se ceo horizontalni red i datum se upisuje na sredini reda;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-4/t-2",
+       "tekst": "2) kolona 2 – redni brojevi počinju brojem 1 pri promeni datuma;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-4/t-3",
+       "tekst": "3) kolona 3 – unosi se pun naziv službenog mesta od kojeg čuvar prelaza – pruge prima obaveštenje;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-4/t-4",
+       "tekst": "4) kolone 4–12 – popunjavaju se prema odgovarajućem tekstu u zaglavlju;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-4/t-5",
+       "tekst": "5) kolone 13 i 14 – kao vreme prolaska voza unosi se momenat kada vučno vozilo voza prođe pored čuvara prelaza – pruge."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-4"
+    },
+    {
+     "tekst": "Za svaki voz zauzima se jedan ceo horizontalni red.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-5"
+    },
+    {
+     "tekst": "Beležnik zvonovnih signalnih znakova i ostalih obaveštenja za čuvare prelaza – pruga (S-13) vodi se na obrascu datom u Prilogu 13, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19/st-6"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Signalno-odjavni dnevnik odjavničara (S-14)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Signalno-odjavni dnevnik odjavničara (S-14) vodi se na prugama gde vozovi saobraćaju u odjavnom razmaku i u njegove rubrike, osim podataka koji se odnose na odjavnu službu, upisuju se i sva telefonska obaveštenja koja se odnose na saobraćaj vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20/st-1"
+    },
+    {
+     "tekst": "U ovaj dnevnik ne treba upisivati prijave date budilnikom odjavnog telefona niti pozivne znake za davanje odjave.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20/st-2"
+    },
+    {
+     "tekst": "Ako usled kvara odjavnog telefona sporazumevanje nije moguće, pa se odjava daje i prima znacima budilnika, svi dati signalni znaci upisuju se u za to predviđene rubrike 1–4.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20/st-3"
+    },
+    {
+     "tekst": "Sva saopštenja (prijave, odjave, obaveštenja, kvarovi telefona) sa tačnim vremenom čitko se upisuju od reči do reči. Primalac ponovlja od reči do reči svako saopštenje i u slučaju neslaganja odmah vrši ispravku.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20/st-4"
+    },
+    {
+     "tekst": "Brojevi odjave u staničnom ili odjavnom razmaku uvek se daju u vidu razlomka. Brojilac daje službeno mesto koje daje odjavu, a imenilac službeno mesto koje prima odjavu, kao potvrdu da je primilo odjavu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20/st-5"
+    },
+    {
+     "tekst": "Signalno-odjavni dnevnik odjavničara (S-14) vodi se na obrascu datom u Prilogu 14, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20/st-6"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Telegrafsko-telefonski dnevnik (S-15)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Telegrafsko-telefonski dnevnik (S-15) sadrži evidenciju svih otpremljenih i primljenih telegrama (fonograma), kao i za upisivanje na uprošćen način nekih voznih telegrama čiji tekst nije naveden u zaglavlju evidencija iz čl. 15, 16, 22. i 23. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-1"
+    },
+    {
+     "tekst": "U međustanicama bez potpunog elektromehaničkog – relejnog osiguranja Telegrafsko-telefonski dnevnik (S-15) sadrži i ostale fonograme koji se daju skretničarima, kao što su: izveštaj o premeštenom ukrštanju, zakašnjenje vozova, saobraćaj vozova pre vremena, promena ulaznog koloseka, promene u saobraćaju i dr.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-2"
+    },
+    {
+     "tekst": "Telegrafsko-telefonski dnevnik (S-15) vodi se posebno za svako sredstvo veze, odnosno za svaki spojni put (vod) ako se jedno sredstvo veze koristi za rad na više spojnih puteva.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-3"
+    },
+    {
+     "tekst": "Za telegrame iz međunarodnog saobraćaja vode se posebni telegrafsko-telefonski dnevnici.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-4"
+    },
+    {
+     "tekst": "Pre početka korišćenja, na koricama svakog Telegrafsko-telefonskog dnevnika (S-15) se upisuju sledeći podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5/t-1",
+       "tekst": "1) naziv i žig stanice veze;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5/t-2",
+       "tekst": "2) vrsta sredstava veze za koje se vodi;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5/t-3",
+       "tekst": "3) oznaka spojnog puta (broj voda);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5/t-4",
+       "tekst": "4) redni broj upotrebljenog dnevnika (svake godine počinje brojem 1);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5/t-5",
+       "tekst": "5) datum početka vođenja;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5/t-6",
+       "tekst": "6) broj prvog upisanog telegrama."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-5"
+    },
+    {
+     "tekst": "Po upisivanju poslednjeg telegrama u ovaj dnevnik, a pre arhiviranja, na korice se upisuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-6/t-1",
+       "tekst": "1) datum završetka vođenja;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-6/t-2",
+       "tekst": "2) broj poslednjeg upisanog telegrama."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-6"
+    },
+    {
+     "tekst": "Na korice Telegrafsko-telefonskog dnevnika (S-15) za telegrame iz međunarodnog saobraćaja navodi se i oznaka „međunarodni saobraćajˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-7"
+    },
+    {
+     "tekst": "Listovi Telegrafsko-telefonskog dnevnika (S-15) se povezuju u knjigu i stranice obeležavaju rednim brojevima.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-8"
+    },
+    {
+     "tekst": "Podaci se u Telegrafsko-telefonski dnevnik (S-15) upisuju prema tekstu navedenom u zaglavlju kolona.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-9"
+    },
+    {
+     "tekst": "Za svaki upisani telegram upotrebljava se jedan redni broj, koji pri upisivanju telegrama radi otpreme predstavlja istovremeno i broj telegrama pod kojim se šalje i uručuje primaocu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-10"
+    },
+    {
+     "tekst": "Redni brojevi počinju brojem 1 svakog prvog u mesecu u 00.01 sati a mogu se odrediti stanice veze u kojima redni brojevi počinju brojem 1 svakog dana u 00.01 sati.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-11"
+    },
+    {
+     "tekst": "Svi primljeni i otpremljeni telegrami upisuju se u punom obimu osim voznih telegrama kojima se nudi premeštanje ukrštavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-12"
+    },
+    {
+     "tekst": "Za telegrame kojima se nudi premeštanje ukrštavanja, u kolone određene za upisivanje podataka otpremljenih iz sopstvene stanice unose se samo službene oznake, dok se tekst telegrama ponude ne upisuje u kolonu „Sadržajˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-13"
+    },
+    {
+     "tekst": "Kada pozvana stanica da pristanak za ukrštavanje, taj telegram se u punom obimu unosi u kolone koje su u zaglavlju Telegrafsko-telefonskog dnevnika (S-15) označene za prijem od drugih stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-14"
+    },
+    {
+     "tekst": "Kada pozvana stanica ne daje blagovremeno pristanak, ili odbija ponudu, prvo se u kolonu „Sadržajˮ upisuje tekst ponude (kolone određene za unošenje podataka primljenih od drugih stanica ostaju prazne), a u naredni red upisuje se telegram odbijanja, počev sa podacima o službenim oznakama telegrama primljenih od drugih stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-15"
+    },
+    {
+     "tekst": "U Telegrafsko-telefonski dnevnik (S-15) za rad registrofona upisuju se, za svaku traku posebno, sledeći podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-16/t-1",
+       "tekst": "1) registarski broj registrofonske – magnetofonske trake;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-16/t-2",
+       "tekst": "2) vreme (datum, sat i minut) početka i završetka snimanja;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-16/t-3",
+       "tekst": "3) nazivi krajnjih stanica sa brojevima vodova;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-16/t-4",
+       "tekst": "4) primedba: „neprekidno registrovanje od ___ do ___ (stanje kontrolnog mehanizma)ˮ;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-16/t-5",
+       "tekst": "5) drugi značajni podaci za rad registrofona (smetnje, kvarovi, prekidi u radu, privremena isključenja i sl.)"
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-16"
+    },
+    {
+     "tekst": "Podaci se upisuju preko svih kolona.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-17"
+    },
+    {
+     "tekst": "Ovlašćeni stanični radnik u TK-stanici u Telegrafsko-telefonski dnevnik (S-15) upisuje naređenja ili odobrenja za mesno i lokalno rukovanje uređajima i uključivanje stanične postavnice u mesni rad, kao i vraćanje rukovanja TK-dispečeru.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-18"
+    },
+    {
+     "tekst": "Telegrafsko-telefonski dnevnik (S-15) vodi se na obrascu datom u Prilogu 15, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21/st-19"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Beležnik voznih telegrama – fonograma za ranžirne, rasporedne, polazne i krajnje stanice sa potpunim elektromehaničkim – relejnim osiguranjem (S-16)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Beležnik voznih telegrama – fonograma za ranžirne, rasporedne, polazne i krajnje stanice sa potpunim elektromehaničkim – relejnim osiguranjem (S-16) sadrži podatke u skraćenom obliku o dopuštenju, avizi, odjavi, o slobodnosti međika i datim naređenjima blokarima koja se odnose na određeni voz.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-1"
+    },
+    {
+     "tekst": "Ukoliko blokarima treba predati naređenje ili obaveštenje čiji tekst nije naveden u zaglavlju beležnika, otpravnik vozova koristi Telegrafsko-telefonski dnevnik (S-15).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-2"
+    },
+    {
+     "tekst": "Beležnik je podeljen na pet delova, a unošenje podataka vrši se na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-3/t-1",
+       "tekst": "1) deo I – kolone 3–9 ovog dela popunjavaju se samo kada se daje dopuštenje za vozove koji saobraćaju na vreme ili u zakašnjenju. Sva ostala dopuštenja (uslovna, dopuštenja za voz pre vremena, ona koja najavljuju potiskivalicu, naročitu pošiljku i dr.) upisuju se punim tekstom u Telegrafsko-telefonski dnevnik (S-15) . U tom slučaju u kolone 3–8 ovog dela stavlja se crtica (–), a u kolonu 9 ovog dela skraćenica „S-15ˮ;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-3/t-2",
+       "tekst": "2) deo II – pri otpremi voza pre vremena kolone 10–13 i 14–17 ovog dela dele se horizontalno. Gore se upisuje „pre Rˮ, a dole vreme. Fonogram predaviziranja upisuje se u telegrafsko-telefonski dnevnik;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-3/t-3",
+       "tekst": "3) deo III – kod stanica sa elektromehaničkim blokom i sa postavnicama na obe strane, u kolone 18 i 19 ovog dela upisuje se vreme kada se na blok jedinici pokaže znak da je ulazni skretničar blokirao ulazni signal, a u kolonu 20 ovog dela upisuje se kontrolni broj koji je dao skretničar – blokar. U kolone 21–23 ovog dela unose se podaci prema telefonskom izveštaju izlaznog skretničara. Kod stanica s jednom centralnom postavnicom gde skretničar nije u mogućnosti da pouzdano utvrdi potpuni ulazak voza, kolone 18–23 ovog dela popunjavaju se prema tome ko je učestvovao u proveri potpunog ulaska voza. Tako se u kolone 20 i 23 ovog dela upisuje skraćenica: lično, z.v. (završni vozopratilac), mv (mašinovođa) i dr. Ukoliko međik nije slobodan, kolone se dele horizontalno. Gore se upisuje „međik zauzetˮ, a dole vreme i kontrolni broj. Kod stanica sa staničnim relejnim uređajem u kolone 18 i 19 ovog dela upisuje se vreme kada se otpravnik vozova osvedočio da je voz ceo ušao, a u kolonu 20 ovog dela skraćenica: lično ili z.v. Ako u stanici ne postoji skretničar, kolone 21–23 ovog dela se ne popunjavaju."
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-3/t-4",
+       "tekst": "4) deo IV – brojevi odjave daju se u vidu razlomka. Brojilac daje službeno mesto koje daje odjavu, a imenilac službeno mesto koje prima odjavu, kao potvrdu da je primilo odjavu. U kolonu 30 ovog dela upisuje se samo prezime otpravnika vozova naredne stanice koji daje odjavu;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-3/t-5",
+       "tekst": "5) deo V – kolone 41 i 42 ovog dela popunjavaju se u vreme zavođenja ostalih podataka za odnosni voz. Ako u vreme davanja izveštaja nema voza, u svim kolonama do kolone 41ovog dela stavlja se crtica (–). Na prugama gde se saobraćaj vozova reguliše bez utvrđivanja ukrštavanja kolona 40 ovog dela se ne popunjava, a u kolonu 39 ovog dela se upisuje: „ide pre dolaska ... (broj voza)ˮ."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-3"
+    },
+    {
+     "tekst": "Beležnik voznih telegrama – fonograma za ranžirne, rasporedne, polazne i krajnje stanice sa potpunim elektromehaničkim – relejnim osiguranjem vodi se na obrascu datom u Prilogu 16, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22/st-4"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Beležnik voznih fonograma i fonograma za obezbeđenje puta vožnje za ranžirne, rasporedne, polazne i krajnje stanice bez potpunog elektromehaničkog – relejnog osiguranja (S-17)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Beležnik voznih fonograma i fonograma za obezbeđenje puta vožnje za ranžirne, rasporedne, polazne i krajnje stanice bez potpunog elektromehaničkog – relejnog osiguranja sadrži u skraćenom obimu podaci o dopuštenju, avizi, odjavi, naređenom i obezbeđenom putu vožnje i slobodnosti međika, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1/t-1",
+       "tekst": "1) Deo I – kolone 3-9 popunjavaju se kada se daje dopuštenje za vozove koji saobraćaju na vreme ili u zakašnjenju. Sva ostala dopuštenja (uslovna, dopuštenja za voz pre vremena, ona koja najavljuju potiskivalicu, naročitu pošiljku i dr.) upisuju se punim tekstom u telegrafsko-telefonski dnevnik. U tom slučaju u kolone 3–8 ovog dela stavlja se crtica (–), a u kolonu 9 skraćenica „S-15”;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1/t-2",
+       "tekst": "2) Deo II – pri otpremi voza pre vremena kolone 10–13 i 14–17 dele se horizontalno. Gore se upisuje „pre Rˮ, a dole vremenski podaci. Fonogram predaviziranja upisuje se u telegrafsko-telefonski dnevnik;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1/t-3",
+       "tekst": "3) Deo III i IV – za vozove za koje se ne daje prolaz, kolone 18–22 dele se horizontalno. Gore se unose podaci o ulazu voza, a dole podaci o izlazu voza. Pri izuzetnoj promeni koloseka, podaci o vremenu „sat i minutˮ unose se u kolonu 18 i 19 u gornjem delu, a u donjem se upisuje skraćenica: „izuz.ˮ. Kolone 27 i 28 popunjavaju se ako u obezbeđenju puta vožnje učestvuje i neko drugo službeno mesto (putni prelaz i sl.);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1/t-4",
+       "tekst": "4) Deo V – ako ulaznim signalom rukuje otpravnik vozova, kolona 30 se ne popunjava, a ako signalom rukuje skretničar, otpravnik vozova ispunjava kolone 29 i 30. Kod privolnog blok-aparata u kolonu 30 upisuje se: (blok);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1/t-5",
+       "tekst": "5) Deo VI – ako pri ulasku voza međik nije oslobođen, kolone 31–34 dele se horizontalno. Gore se upisuje „međik zauzetˮ, a dole vremenski podaci i kontrolni brojevi;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1/t-6",
+       "tekst": "6) brojevi odjave daju se u vidu razlomka. Brojilac daje službeno mesto koje daje odjavu, a imenilac službeno mesto koje prima odjavu, kao potvrdu da je primilo odjavu. U kolonu 30 upisuje se samo prezime otpravnika vozova naredne stanice koji daje odjavu."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-1"
+    },
+    {
+     "tekst": "Beležnik voznih fonograma i fonograma za obezbeđenje puta vožnje za ranžirne, rasporedne, polazne i krajnje stanice bez potpunog elektromehaničkog – relejnog osiguranja vodi se na obrascu datom u Prilogu 17, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Beležnik fonograma za skretničare-blokare na stanicama sa potpunim elektromehaničkim – relejnim osiguranjem (S-18)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "U stanicama gde skretnice centralno postavljaju skretničari-blokari vodi se Beležnik fonograma za skretničare-blokare na stanicama sa potpunim elektromehaničkim – relejnim osiguranjem (S-18), u koji se unosi u skraćenom obimu:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-1",
+       "tekst": "1) u kolone 3, 4 i 5 – vreme prijema i broj zvonovnog signalnog znaka;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-2",
+       "tekst": "2) u kolonu 9 – naređenje o promeni redovnog ulaznog koloseka, uz upisivanje broja ulaznog koloseka slovima;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-3",
+       "tekst": "3) u kolonu 10 – reč „daˮ ako je vozno osoblje obavešteno, a u kolonu 11 – reč „neˮ ako vozno osoblje nije obavešteno o promeni ulaznog koloseka;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-4",
+       "tekst": "4) u kolonu 12 – pun naziv stanice;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-5",
+       "tekst": "5) u kolonu 14 – kod zakasnelih vozova broj voza, znak „+ˮ (plus) i zakašnjenje u minutima, a kada vozovi idu pre vremena, onda broj voza, znak „–ˮ (minus) i vreme u minutima za koliko voz ide pre vremena;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-6",
+       "tekst": "6) u kolonu 15 – izveštaj o promenama u saobraćaju, i to: znakom „+ˮ (plus) označava se saobraćaj vanrednih vozova, a znakom „–ˮ (minus) brojevi vozova koji izostaju;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-7",
+       "tekst": "7) u kolone 16, 18, 20, 22 i 24 – unose se podaci o vremenu, i to zajedno (sat i minut) u jednu rubriku;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1/t-8",
+       "tekst": "8) u kolone 17, 19, 23 i 25 – unose se kontrolni brojevi koje blokari daju kao potvrdu da su primili naređenje od otpravnika vozova, kao i brojevi kojima potvrđuju slobodnost koloseka, potpuni ulazak voza i slobodnost međika."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-1"
+    },
+    {
+     "tekst": "Beležnik fonograma za skretničare-blokare na stanicama sa potpunim elektromehaničkim – relejnim osiguranjem (S-18) vodi se na obrascu datom u Prilogu 18, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24/st-2"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Beležnik fonograma o naređenom i izvršenom obezbeđenju puta vožnje za skretničko osoblje (S-19)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Beležnik fonograma o naređenom i izvršenom obezbeđenju puta vožnje za skretničko osoblje (S-19) vodi nadzorni skretničar (skretničar) u stanicama bez potpunog elektromehaničkog – relejnog osiguranja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-1"
+    },
+    {
+     "tekst": "Podaci primljenih fonograma upisuju se u skraćenom obimu, prema tekstu odgovarajućih kolona navedenih u zaglavlju, na sledeći način:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-1",
+       "tekst": "1) u kolonu 2 upisuje se broj kojim otpravnik vozova naređuje obezbeđenje puta vožnje;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-2",
+       "tekst": "2) u kolone 5 i 11 upisuje se broj koloseka i to brojem i slovima;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-3",
+       "tekst": "3) u kolonu 8 upisuje se proizvoljan broj kojim skretničar obaveštava otpravnika vozova da je put vožnje obezbeđen;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-4",
+       "tekst": "4) u kolone 13–15 upisuje se broj koji daju službena mesta koja kao prisutna učestvuju u obezbeđenju puta vožnje (putni prelaz i dr.);"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-5",
+       "tekst": "5) izlazni nadzorni skretničar pri ulazu i prolazu voza koristi kolone 7–12 za fonogram o obezbeđenom putu vožnje na izlaznoj strani, koji daje ulaznom nadzornom skretničaru. Ulazni nadzorni skretničar broj tog fonograma upisuje u jednu od kolona 13–15;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-6",
+       "tekst": "6) u kolone 16–19 upisuju se podaci o naređenju za postavljanje ulaznog signala da pokazuje signalni znak za dozvoljenu vožnju, kao i potvrda ulaznog skretničara da je signal postavljen da pokazuje signalni znak za dozvoljenu vožnju;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-7",
+       "tekst": "7) u kolone 20–25 upisuju se podaci o izveštajima ulaznog skretničara (20, 21, 22) da je voz ušao potpuno i ceo i da je ulazni signal postavljen da pokazuje signalni znak za zabranjenu vožnju i izlaznog skretničara (23, 24, 25) da je međik na izlaznoj strani slobodan;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2/t-8",
+       "tekst": "8) u kolone 26–28 upisuju se podaci o izlasku voza iz stanice."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-2"
+    },
+    {
+     "tekst": "Nadzorni skretničar upisuje, bez skraćivanja, preko svih kolona fonograme čiji tekst nije odštampan u zaglavlju beležnika, kao što su fonogrami o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-3/t-1",
+       "tekst": "1) promeni ulaznog koloseka, uz obaveštenje da li je vozno osoblje obavešteno ili nije;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-3/t-2",
+       "tekst": "2) premeštenim ukrštavanjima;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-3/t-3",
+       "tekst": "3) zakasnelim vozovima i saobraćaju vozova pre vremena;"
+      },
+      {
+       "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-3/t-4",
+       "tekst": "4) promenama u saobraćaju vozova i dr."
+      }
+     ],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-3"
+    },
+    {
+     "tekst": "Beležnik fonograma o naređenom i izvršenom obezbeđenju puta vožnje za skretničko osoblje (S-19) vodi se na obrascu datom u Prilogu 19, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25/st-4"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Opšti nalog (S-20)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Opštim nalogom (S-20) sadrži pojedine postupke i potrebna obaveštenja za osoblje vučnog ososblja u vezi saobraćaja voza zbog nastalih promena na pruzi, a o kojima osoblje vučnog vozila nije ranije upoznato.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-1"
+    },
+    {
+     "tekst": "Opšti nalog (S-20) je bele boje, povezan je u blokove i ispostavlja se u tri primerka. Sva tri dela potpisuje otpravnik vozova u desnom donjem uglu. Prvi deo (matica), na kojoj mašinovođa potvrđuje prijem, ostaje u stanici, a drugi i treći deo predaje se mašinovođi. Drugi deo prilaže se putnom listu, a treći deo mašinovođa predaje svojoj jedinici vuče. Na drugom delu mašinovođa svojim potpisom potvrđuje prijem priloga.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-2"
+    },
+    {
+     "tekst": "Listovi opšteg naloga numerišu se arapskim brojevima u gornjem levom uglu. U desnom gornjem uglu rubrika za upisivanje broja telegrama ispunjava se u slučaju kada je zahtev za ispostavljanje naloga potekao od neke druge stanice. Broj telegrama upisuje se u vidu razlomka. U brojilac se unosi broj iz dnevnika sopstvene stanice, a u imenilac broj telegrama stanice koja je postavila zahtev.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-3"
+    },
+    {
+     "tekst": "Popunjavanje Opšteg naloga (S-20) vrši se prema tekstu datih rubrika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-4"
+    },
+    {
+     "tekst": "Sva ostala obaveštenja i naređenja upisuju se u rubriku „Ostala naređenja i obaveštenjaˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-5"
+    },
+    {
+     "tekst": "Kada se izdaje prilog A i/ili prilog B opštem nalogu, onda se u rubrici „Ostala naređenja i obaveštenjaˮ upisuje: „vidi Prilog Aˮ i/ili „vidi Prilog Bˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-6"
+    },
+    {
+     "tekst": "U slučaju potrebe da u već ispostavljenom Opštem nalogu (S-20) treba nešto da se izmeni ili dopuni, ispostavljeni opšti nalog se zamenjuje novim, u kome se (u sva tri primerka) pri vrhu upisuje: „Prethodno izdat opšti nalog broj (redni broj lista) zamenjenˮ, a zatim sledi potpis otpravnika vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-7"
+    },
+    {
+     "tekst": "Pogrešno ispostavljeni Opšti nalozi (S-20) se precrtavaju, a ako su već iskidani iz bloka, moraju se još i nalepiti ispod odgovarajuće matice.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-8"
+    },
+    {
+     "tekst": "Pre upotrebe svaki list opšteg naloga se žigoše.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-9"
+    },
+    {
+     "tekst": "Opšti nalog (S-20) vodi se na obrascu datom u Prilogu 20, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26/st-10"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Prilog A opštem nalogu (S-21)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Prilog A opštem nalogu (S-21) koristi se kada se u Opštem nalogu (S-21) u rubrici „Ostala naređenja i obaveštenjaˮ ne mogu upisati sva potrebna obaveštenja.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-27/st-1"
+    },
+    {
+     "tekst": "Listovi Priloga A opštem nalogu (S-21) numerišu se arapskim brojevima u gornjem levom uglu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-27/st-2"
+    },
+    {
+     "tekst": "Prilog A opštem nalogu (S-21) je istog formata kao i Opšti nalog (S-20) i ispostavlja se u tri dela. Sva tri dela potpisuje otpravnik vozova u desnom donjem uglu. Prvi deo (matica), na kojoj mašinovođa potvrđuje prijem, ostaje u stanici i lepi se uz maticu opšteg naloga, a drugi i treći deo predaju se mašinovođi. Drugi deo prilaže se putnom listu, a treći deo mašinovođa predaje svojoj jedinici vuče. Na drugom delu mašinovođa svojim potpisom potvrđuje prijem priloga.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-27/st-3"
+    },
+    {
+     "tekst": "Prilog A opštem nalogu (S-21) vodi se na obrascu datom u Prilogu 21, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-27/st-4"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Prilog B opštem nalogu (S-22)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Prilog B opštem nalogu (S-22) koristi se za obaveštavanje osoblja vučnog vozila o merama bezbednosti koje mora preduzeti za vreme vožnje po nepravilnom koloseku, ako se ova obaveštenja ne mogu dati opštim nalogom.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28/st-1"
+    },
+    {
+     "tekst": "Listovi Priloga B opštem nalogu (S-22) numerišu se arapskim brojevima u gornjem levom uglu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28/st-2"
+    },
+    {
+     "tekst": "Prilog B opštem nalogu (S-22) sadrži odštampane tekstove obaveštenja koja se najčešće daju pri zatvoru koloseka. Otpravnik vozova unosi samo odgovarajuće nazive i vremenske podatke i važeća obaveštenja obeležava zaokruživanjem brojeva upisanih naređenja. Nepotreban tekst u uokvirenom delu naređenja se koso precrtava.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28/st-3"
+    },
+    {
+     "tekst": "Prilog B opštem nalogu (S-22) je povezan u blokove i ispostavlja se u tri primerka.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28/st-4"
+    },
+    {
+     "tekst": "Sva tri dela potpisuje otpravnik vozova u desnom donjem uglu. Prvi deo (matica), na kojoj mašinovođa potvrđuje prijem, ostaje u stanici i lepi se uz maticu opšteg naloga, a drugi i treći deo predaju se mašinovođi. Drugi deo prilaže se putnom listu, a treći deo mašinovođa predaje svojoj jedinici vuče.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28/st-5"
+    },
+    {
+     "tekst": "Prilog B opštem nalogu (S-22) vodi se na obrascu datom u Prilogu 22, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28/st-6"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Prilog C opštem nalogu (S-23)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Prilogom C opšteg naloga (S-23) obaveštava se osoblje vučnog vozila o isključenju telekomande na delu TK-pruge i o preduzetim merama za bezbednost saobraćaja za vreme isključenja telekomande.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29/st-1"
+    },
+    {
+     "tekst": "Listovi Priloga C opštem nalogu (S-23) numerišu se arapskim brojevima u gornjem levom uglu.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29/st-2"
+    },
+    {
+     "tekst": "Prilog C opštem nalogu (S-23) sadrži odštampane tekstove obaveštenja koja se najčešće daju pri isključenju telekomande. Otpravnik vozova (ovlašćeni stanični radnik) unosi samo odgovarajuće nazive i vremenske podatke a važeće obaveštenje obeležava zaokruživanjem brojeva upisanih naređenja. Nepotreban tekst u zaokruženom naređenju precrtava se kosom crtom.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29/st-3"
+    },
+    {
+     "tekst": "Prilog C opštem nalogu (S-23) štampa se u vidu bloka, ispostavlja se u tri primerka.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29/st-4"
+    },
+    {
+     "tekst": "Sva tri dela potpisuje otpravnik vozova (ovlašćeni stanični radnik) u desnom donjem uglu. Prvi deo (matica), na kojoj mašinovođa potvrđuje prijem, ostaje u stanici i lepi se uz maticu opšteg naloga, a drugi i treći deo predaju se mašinovođi. Drugi deo prilaže se putnom listu, a treći deo mašinovođa predaje svojoj jedinici vuče.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29/st-5"
+    },
+    {
+     "tekst": "Prilog C opštem nalogu (S-23) vodi se na obrascu datom u Prilogu 23, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29/st-6"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Nalog za ukrštavanje (S-24)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Nalog za ukrštavanje (S-24) sadrži naređenja i obaveštenja osoblju vučnog vozila o premeštenom ili određenom ukrštavanju vozova.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-30/st-1"
+    },
+    {
+     "tekst": "Nalog za ukrštavanje (S-24) je crvene boje i numerisan arapskim brojevima u levom gornjem uglu. U desnom gornjem uglu upisuje se broj telegrama na način propisan u članu 26. stav 3. ovog pravilnika za Opšti nalog (S-20).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-30/st-2"
+    },
+    {
+     "tekst": "Nalog za ukrštavanje (S-24) ispostavlja se u tri primerka. Sva tri dela potpisuje otpravnik vozova u desnom donjem uglu. Prvi deo (matica), na kojoj mašinovođa potvrđuje prijem, ostaje u stanici, a drugi i treći deo predaje se mašinovođi. Drugi deo prilaže se putnom listu, a treći deo mašinovođa predaje svojoj jedinici vuče. Na drugom delu mašinovođa svojim potpisom potvrđuje prijem priloga.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-30/st-3"
+    },
+    {
+     "tekst": "Na pogrešno ispostavljeni Nalog za ukrštavanje (S-24), kao i na Nalog za ukrštavanje (S-24) koji treba izmeniti, shodno se primenjuju odredbe člana 26. st. 7. i 8. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-30/st-4"
+    },
+    {
+     "tekst": "Nalog za ukrštavanje (S-24) vodi se na obrascu datom u Prilogu 24, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-30/st-5"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Propusnica za vožnju pružnog vozila (S-25)",
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Evidencije koje vodi upravljač",
+   "pododeljak": "2) Sadržina i način vođenja evidencija",
+   "stavovi": [
+    {
+     "tekst": "Propusnica za vožnju pružnog vozila (S-25) služi vođi pružnog vozila kao dozvola za saobraćaj pružnog vozila između stanica kada ono ne saobraća kao voz.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-1"
+    },
+    {
+     "tekst": "Propusnica za vožnju pružnog vozila (S-25) sastoji se iz dva lista: matice i kopije.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-2"
+    },
+    {
+     "tekst": "Matice i kopije imaju u gornjem većem delu istovetne rubrike za unošenje opštih podataka, dok je donji deo različit. Matica ima rubrike u koje se unosi broj pod kojim je traženo dopuštenje i vreme odlaska iz stanice, a na kopiji se, u određenim rubrikama, evidentiraju podaci o kretanju pružnih vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-3"
+    },
+    {
+     "tekst": "List kopije je pri vrhu perforiran i po ispunjavanju predaje se vođi pružnog vozila. Prijem propusnice vođa pružnog vozila potvrđuje na matici i potpisuje da je upoznat sa stanjem na pruzi.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-4"
+    },
+    {
+     "tekst": "Vođa pružnog vozila po završenoj vožnji predaje Propusnicu za vožnju pružnog vozila (S-25) rukovodiocu, koju on pregleda i vraća stanici koja ju je izdala.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-5"
+    },
+    {
+     "tekst": "Otpravnik vozova kopiju vraćene Propusnice za vožnju pružnog vozila (S-25) lepi na perforiranom delu ispod matice.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-6"
+    },
+    {
+     "tekst": "Propusnica za vožnju pružnog vozila (S-25) štampa se u blokovima.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-7"
+    },
+    {
+     "tekst": "Propusnica za vožnju pružnog vozila (S-25) vodi se na obrascu datom u Prilogu 25, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-8"
+    },
+    {
+     "tekst": "Kada pružno vozilo saobraća kao voz, upravljač vodi sve potrebne evidencije koje su ovim pravilnikom propisane za prevoznika.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31/st-9"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog pravilnika prestaje da važi Uputstvo o obrascima za saobraćajne poslove i načinu njihovog vođenja („Službeni glasnik ZJŽ”, broj 9/84).",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2020. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-evidencijama-koje-vode-zeleznicki-prevoznik-i-upravljac-zeleznicke-infrastrukt/cl-33"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "33",
+   "tekst": "NAPOMENA IZDAVAČA: Pravilnikom o izmenama i dopunama Pravilnika o evidencijama koje vode železnički prevoznik i upravljač železničke infrastrukture (\"Službeni glasnik RS\", broj 154/2020) dodat je Prilog 7a, u Prilogu 11 brisani su nazivi obrazaca i obrasci B. Plan rada sa vozovima i V. Bruto u pokretu sa susednih sektora i prilozi 9, 10, 16, 18, 19, 23. i 24 zamenjeni su novim prilozima (vidi čl. 10, 11. i 12. Pravilnika - 154/2020-113)."
+  },
+  {
+   "posle_clana": "33",
+   "tekst": "Brisani su u prilogu 11 nazivi obrazaca i obrasci B. Plan rada sa vozovima i V. Bruto u pokretu sa susednih sektora (vidi član 11. Pravilnika 154/2020-113)"
+  },
+  {
+   "posle_clana": "9",
+   "tekst": "**Službeni glasnik RS, broj 159/2020"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "33",
+   "tekst": [
+    "Broj 340-1061/2019",
+    "U Beogradu, 30. jula 2019. godine",
+    "V d. direktora,",
+    "Lazar Mosurović, s.r.",
+    "Prilozi",
+    "Pravilnikom o izmenama Pravilnika o evidencijama koje vode železnički prevoznik i upravljač železničke infrastrukture (\"Službeni glasnik RS\", broj 5/2025) Prilog 7a zamenjen je novim Prilogom 7a (vidi član 2. Pravilnika - 5/2025-65).",
+    "Prilog 1 - Putni list voza",
+    "Prilog 2 - Putni list za lokomotivske vozove, motorne garniture van službe i motorna pružna vozila kad saobraćaju kao voz",
+    "Prilog 3 - Teretnica",
+    "Prilog 4 - Izveštaj o sastavu i kočenju voza",
+    "Prilog 5 - Izveštaj voznog osoblja o nepravilnostima na putu",
+    "Prilog 6 - Ručni beležnik vozovođe – mašinovođe na TK-APB-MZ pruzi",
+    "Prilog 7 - Raspored manevre br. ________",
+    "Prilog 7a - Evidencija spremnosti voza za otpremu",
+    "Prilog 8 - Saobraćajni dnevnik za ranžirne, rasporedne, polazne i krajnje stanice",
+    "Prilog 9 - Saobraćajni dnevnik za međustanice sa potpunim elektromehaničkim-relejnim osiguranjem",
+    "Prilog 10 - Saobraćajni dnevnik za međustanice bez potpunog elektromehaničkog-relejnog osiguranja",
+    "Prilog 11A - Stvarni grafikon kretanja vozova",
+    "Prilog 12 - Dnevnik zvonovnih signalnih znakova",
+    "Prilog 13 - Dnevnik zvonovnih signalnih znakova i ostalih obaveštenja za čvare prelaza-pruga",
+    "Prilog 14 - Signalno-odjavni dnevnik odjavničara",
+    "Prilog 15 - Telegrafsko-telefonski imenik",
+    "Prilog 16 - Beležnik voznih telegrama – fonograma za ranžirne, rasporedne, polazne i krajnje stanice sa potpunim elektromehaničkim-relejnim osiguranjem",
+    "Prilog 17 - Beležnik voznih fonograma i fonograma za obezbeđenje puta vožnje za ranžirne, rasporedne, polazne i krajnje stanice bez potpunog elektromehaničkog-relejnog osiguranja",
+    "Prilog 18 - Beležnik fonograma za skretničare – blokare na stanicama sa potpunim elektromehaničkim-relejnim osiguranjem",
+    "Prilog 19 - Beležnik fonograma o naređenom i izvršenom obezbeđenju puta vožnje za skretničko osoblje",
+    "Prilog 20 - Opšti nalog za voz br. ______",
+    "Prilog 21 - Prilog A opštem nalogu br. ______",
+    "Prilog 22 - Prilog B opštem nalogu br. ______",
+    "Prilog 23 - Prilog C opštem nalogu br. ______",
+    "Prilog 24 - Nalog za ukrštavanje za voz br. _____",
+    "Prilog 25 - Propusnica za vožnju pružnog vozila"
+   ]
+  }
+ ]
+}

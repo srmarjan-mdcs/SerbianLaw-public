@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-plana-izdavanja-prigodnih-postanskih-maraka-i-motiva-redovnih-izd-2026",
+  "naziv": "Pravilnik o utvrđivanju Plana izdavanja prigodnih poštanskih maraka i motiva redovnih izdanja poštanskih maraka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar informisanja i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-postanskim-uslugama",
+      "clanovi": [
+        "71"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fcd00be2-bbdb-43c8-9ff2-cf542c273bbd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fcd00be2-bbdb-43c8-9ff2-cf542c273bbd?lawActId=440951",
+    "pis_guid": "fcd00be2-bbdb-43c8-9ff2-cf542c273bbd",
+    "pis_id": 440951,
+    "verzija_guid": "050047f3-e31b-47e6-b0aa-a48819fa8207",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/129/3",
+    "glasnici_u_pis": [
+      "129/2026"
+    ],
+    "preuzeto": "2026-12-24",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1867cd0d455f1b8555429f3f5ccc2690e41b18b50bff4ad43edb640ed885f44a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

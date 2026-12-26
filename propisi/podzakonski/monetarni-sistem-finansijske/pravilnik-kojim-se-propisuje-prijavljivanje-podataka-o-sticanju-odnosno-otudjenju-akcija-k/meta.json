@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-kojim-se-propisuje-prijavljivanje-podataka-o-sticanju-odnosno-otudjenju-akcija-k",
+  "naziv": "Pravilnik kojim se propisuje prijavljivanje podataka o sticanju, odnosno otuđenju akcija kao i o vrednosti obavljenih sticanja, odnosno otuđenja za koje nije obavezno prijavljivanje",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [
+        "84"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-25"
+    },
+    {
+      "broj": "57/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41aeddb9-f512-426b-936e-4ebdfcf477a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41aeddb9-f512-426b-936e-4ebdfcf477a3?lawActId=426396",
+    "pis_guid": "41aeddb9-f512-426b-936e-4ebdfcf477a3",
+    "pis_id": 426396,
+    "verzija_guid": "8EE06725-B1A6-4DA9-BA6C-5A39CEEA5E23",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/89/16",
+    "glasnici_u_pis": [
+      "89/2011",
+      "57/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8f599a2cef8f79283a0a0306984b3f3c32bb2c032418b825e64724a26d03a48c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

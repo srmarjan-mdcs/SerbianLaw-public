@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-normi-casova-neposrednog-rada-sa-ucenicima-nastavnika-strucnih-saradnika-i-vas",
+  "naziv": "Pravilnik o normi časova neposrednog rada sa učenicima nastavnika, stručnih saradnika i vaspitača u osnovnoj školi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 80. stav 2. Zakona o osnovnoj školi (\"Službeni glasnik Republike Srbije\", broj 50/92)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "PROPISI IZ OBLASTI PROSVETE",
+    "II PREDŠKOLSKO I OSNOVNO OBRAZOVANjE I VASPITANjE",
+    "2. Osnovno obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-11-20"
+    },
+    {
+      "broj": "2/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b07b5bd-06fc-42c6-bf56-c41cd0ac6587",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b07b5bd-06fc-42c6-bf56-c41cd0ac6587?lawActId=408131",
+    "pis_guid": "6b07b5bd-06fc-42c6-bf56-c41cd0ac6587",
+    "pis_id": 408131,
+    "verzija_guid": "63C3DEA8-2989-4879-8B5D-AEE687D510CA",
+    "eli": "/eli/rep/pg/ministarstva/pravilnik/1992/2/3",
+    "glasnici_u_pis": [
+      "2/1992",
+      "2/2000"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c55d62e527ab8838c1debeeeb4b9c5cdfaee9b5cf152a009cf016a9faa5f4cca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

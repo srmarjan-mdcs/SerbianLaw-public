@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-standardima-i-postupku-za-samovrednovanje-i-ocenjivanje-kvaliteta-visokoskolsk",
+  "naziv": "Pravilnik o standardima i postupku za samovrednovanje i ocenjivanje kvaliteta visokoškolskih ustanova i studijskih programa",
+  "vrsta": "pravilnik",
+  "donosilac": "Nacionalni savet za visoko obrazovanje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-visokom-obrazovanju",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-28"
+    },
+    {
+      "broj": "78/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9009be96-09ba-4eb2-b546-741014ee0d79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9009be96-09ba-4eb2-b546-741014ee0d79?lawActId=437630",
+    "pis_guid": "9009be96-09ba-4eb2-b546-741014ee0d79",
+    "pis_id": 437630,
+    "verzija_guid": "b1155298-3cfd-42ad-8fa4-e76f0733e59a",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/13/6",
+    "glasnici_u_pis": [
+      "13/2019",
+      "78/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2d21b913aa54fa06dc0bd3371003c7b0a5020acee9b7bec2847f206659221fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

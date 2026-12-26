@@ -1,0 +1,80 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-2018-553",
+  "naziv": "Uredba komisije (EU) o sprovođenju broj 2018/553",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.9 Propisi objavljeni u 2018. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-15"
+    },
+    {
+      "broj": "1/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-01-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10f2a548-7983-409b-918e-e1ebd6277cb6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10f2a548-7983-409b-918e-e1ebd6277cb6?lawActId=426140",
+    "pis_guid": "10f2a548-7983-409b-918e-e1ebd6277cb6",
+    "pis_id": 426140,
+    "verzija_guid": "6424D6E9-76CA-4A1F-B87B-AB148E9FCC18",
+    "eli": "/eli/rep/sgrs/ministarstva/eu_sco/2018/46/5",
+    "glasnici_u_pis": [
+      "46/2018",
+      "1/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b303edeaafa184eb98909bef8d1a5395098e2681ead2edea39e93dbc3341634f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 46/2018; registar: 46/2018, 1/2019"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

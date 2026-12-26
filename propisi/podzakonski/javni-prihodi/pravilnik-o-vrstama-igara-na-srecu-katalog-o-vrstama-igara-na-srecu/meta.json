@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-vrstama-igara-na-srecu-katalog-o-vrstama-igara-na-srecu",
+  "naziv": "Pravilnik o vrstama igara na sreću (katalog o vrstama igara na sreću)",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "12"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    },
+    {
+      "broj": "31/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13b93552-e055-4460-8ea7-dda5608ce47c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13b93552-e055-4460-8ea7-dda5608ce47c?lawActId=438525",
+    "pis_guid": "13b93552-e055-4460-8ea7-dda5608ce47c",
+    "pis_id": 438525,
+    "verzija_guid": "33780830-3114-433a-abac-0821665655a8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/152/1",
+    "glasnici_u_pis": [
+      "152/2020",
+      "31/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5df1012c52bd2cd07bc3ddfa42ffb25f6db69253be4a3f82777dc517a0dae57f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -25,8 +25,8 @@ Upotreba:
     python alati/uvoz_podzakonskih.py osnovi              # osnov iz uvoda svih akata u kešu
     python alati/uvoz_podzakonskih.py redosled            # predlog redosleda talasa 3 (po zakonu)
 
-Akti bez podele na članove (odluke sa tačkama 1, 2 … ili I, II …, uputstva, objave) se za sada
-izostavljaju sa razlogom `nema_clanova`; njihova struktura (tačke kao osnovna jedinica) je poseban korak.
+Akti bez podele na članove (odluke sa tačkama 1, 2 … ili I, II …, uputstva, objave) dele se na tačke
+ili odeljke (`alati/bez_clanova.py`). Izostaju samo akti bez teksta u PIS-u (`nema_clanova`: objavljen je PDF).
 """
 from __future__ import annotations
 

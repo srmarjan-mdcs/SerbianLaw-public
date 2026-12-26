@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-cuvanju-zastiti-i-sigurnosti-podataka-u-okviru-informacionog-sistema-centralno",
+  "naziv": "Pravilnik o čuvanju, zaštiti i sigurnosti podataka u okviru informacionog sistema Centralnog registra obaveznog socijalnog osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-centralnom-registru-obaveznog-socijalnog-osiguranja",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f18e4a98-d7f8-4655-af44-79794a757335",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f18e4a98-d7f8-4655-af44-79794a757335?lawActId=428703",
+    "pis_guid": "f18e4a98-d7f8-4655-af44-79794a757335",
+    "pis_id": 428703,
+    "verzija_guid": "90744323-B753-4650-961C-9824A53734E1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/48/4",
+    "glasnici_u_pis": [
+      "48/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4d3651b61cd599b0f60bd45181d48510541ba68bdf7f83bd4aebb3c1955d269a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zajednickim-pokazateljima-bezbednosti-u-zeleznickom-saobracaju",
+  "naziv": "Pravilnik o zajedničkim pokazateljima bezbednosti u železničkom saobraćaju",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Direkcije za železnice",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-u-zeleznickom-saobracaju",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/962e6db2-29bd-4862-b0a5-9c379ac34c7e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/962e6db2-29bd-4862-b0a5-9c379ac34c7e?lawActId=428143",
+    "pis_guid": "962e6db2-29bd-4862-b0a5-9c379ac34c7e",
+    "pis_id": 428143,
+    "verzija_guid": "78F04547-FA37-4BC6-9DD1-23A242A4F070",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/25/1",
+    "glasnici_u_pis": [
+      "25/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dec74d7a2f2dfcbb6c4f7bd5deed39272971ad847073eabae2c928113dbc0e69",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

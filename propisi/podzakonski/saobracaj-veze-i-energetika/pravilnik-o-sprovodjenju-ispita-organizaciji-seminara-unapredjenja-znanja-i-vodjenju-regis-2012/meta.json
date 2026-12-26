@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-sprovodjenju-ispita-organizaciji-seminara-unapredjenja-znanja-i-vodjenju-regis-2012",
+  "naziv": "Pravilnik o sprovođenju ispita, organizaciji seminara unapređenja znanja i vođenju registra izdatih dozvola (licenci) za predavača teorijske obuke",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za bezbednost saobraćaja",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-agencijama",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-saobracaja-na-putevima",
+      "clanovi": [
+        "222"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aaf82e26-d58f-4ac5-9c99-c3c5e2ebc36e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aaf82e26-d58f-4ac5-9c99-c3c5e2ebc36e?lawActId=423472",
+    "pis_guid": "aaf82e26-d58f-4ac5-9c99-c3c5e2ebc36e",
+    "pis_id": 423472,
+    "verzija_guid": "F6A063EE-1C29-4919-8F21-D67284A83B06",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2012/25/2",
+    "glasnici_u_pis": [
+      "25/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "165ce049189d9dd9de0b9e18495923041fbab19076eefab78d53e10e844bcfb0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

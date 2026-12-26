@@ -576,8689 +576,8689 @@ o budžetu Republike Srbije za 2026. godinu
 
 <a id="cl2-st6"></a>Ukoliko se u toku godine obezbede primanja od privatizacije ili povoljnijih dugoročnih koncesionalnih zajmova, proporcionalno će se smanjivati drugi kreditni izvori i emisije državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu iz stava 1. ovog člana.
 
-<a id="cl2-st7"></a>Član 3.1
+###### Član 3
 
-<a id="cl2-st8"></a>A. U 2026. godini mogu se izdati garancije Republike Srbije do iznosa od 413.482.800.000 dinara (EUR 3.522.000.000), i to:1
+<a id="cl3-st1"></a>A. U 2026. godini mogu se izdati garancije Republike Srbije do iznosa od 413.482.800.000 dinara (EUR 3.522.000.000), i to:1
 
-<a id="cl2-st9"></a>Red.1
+<a id="cl3-st2"></a>Red.1
 
-<a id="cl2-st10"></a>broj1
+<a id="cl3-st3"></a>broj1
 
-<a id="cl2-st11"></a>Iznos
+<a id="cl3-st4"></a>Iznos
 
-<a id="cl2-st12"></a>u dinarima1
+<a id="cl3-st5"></a>u dinarima1
 
-<a id="cl2-st13"></a>Originalna
+<a id="cl3-st6"></a>Originalna
 
-<a id="cl2-st14"></a>valuta1
+<a id="cl3-st7"></a>valuta1
 
-<a id="cl2-st15"></a>Iznos u originalnoj valuti1
+<a id="cl3-st8"></a>Iznos u originalnoj valuti1
 
-<a id="cl2-st16"></a>I.1
+<a id="cl3-st9"></a>I.1
 
-<a id="cl2-st17"></a>Evropskoj banci za obnovu i razvoj1
+<a id="cl3-st10"></a>Evropskoj banci za obnovu i razvoj1
 
-<a id="cl2-st18"></a>1.1
+<a id="cl3-st11"></a>1.1
 
-<a id="cl2-st19"></a>AD ,,Srbijavoz”, Beograd – Nabavka 12 novih spavaćih kola1
+<a id="cl3-st12"></a>AD ,,Srbijavoz”, Beograd – Nabavka 12 novih spavaćih kola1
 
-<a id="cl2-st20"></a>4.930.800.0001
+<a id="cl3-st13"></a>4.930.800.0001
 
-<a id="cl2-st21"></a>EUR1
+<a id="cl3-st14"></a>EUR1
 
-<a id="cl2-st22"></a>42.000.0001
+<a id="cl3-st15"></a>42.000.0001
 
-<a id="cl2-st23"></a>Ukupno:1
+<a id="cl3-st16"></a>Ukupno:1
 
-<a id="cl2-st24"></a>4.930.800.0001
+<a id="cl3-st17"></a>4.930.800.0001
 
-<a id="cl2-st25"></a>EUR1
+<a id="cl3-st18"></a>EUR1
 
-<a id="cl2-st26"></a>42.000.0001
+<a id="cl3-st19"></a>42.000.0001
 
-<a id="cl2-st27"></a>II. 1
+<a id="cl3-st20"></a>II. 1
 
-<a id="cl2-st28"></a>Domaćim i stranim poslovnim bankama1
+<a id="cl3-st21"></a>Domaćim i stranim poslovnim bankama1
 
-<a id="cl2-st29"></a>1.1
+<a id="cl3-st22"></a>1.1
 
-<a id="cl2-st30"></a>AD ,,Elektroprivreda Srbije”, Beograd – Izgradnja OIE (SE Kolubara A i SE Morava)1
+<a id="cl3-st23"></a>AD ,,Elektroprivreda Srbije”, Beograd – Izgradnja OIE (SE Kolubara A i SE Morava)1
 
-<a id="cl2-st31"></a>11.153.000.0001
+<a id="cl3-st24"></a>11.153.000.0001
 
-<a id="cl2-st32"></a>EUR1
+<a id="cl3-st25"></a>EUR1
 
-<a id="cl2-st33"></a>95.000.0001
+<a id="cl3-st26"></a>95.000.0001
 
-<a id="cl2-st34"></a>2.1
+<a id="cl3-st27"></a>2.1
 
-<a id="cl2-st35"></a>AD ,,Elektroprivreda Srbije”, Beograd – Izgradnja samo-balansiranih solarnih elektrana kapaciteta 1 GW sa baterijskim sistemima za skladištenje električne energije1
+<a id="cl3-st28"></a>AD ,,Elektroprivreda Srbije”, Beograd – Izgradnja samo-balansiranih solarnih elektrana kapaciteta 1 GW sa baterijskim sistemima za skladištenje električne energije1
 
-<a id="cl2-st36"></a>223.060.000.0001
+<a id="cl3-st29"></a>223.060.000.0001
 
-<a id="cl2-st37"></a>EUR1
+<a id="cl3-st30"></a>EUR1
 
-<a id="cl2-st38"></a>1.900.000.0001
+<a id="cl3-st31"></a>1.900.000.0001
 
-<a id="cl2-st39"></a>3.1
+<a id="cl3-st32"></a>3.1
 
-<a id="cl2-st40"></a>„TRANSNAFTA” AD, Pančevo – Naftovod Srbija – Mađarska1
+<a id="cl3-st33"></a>„TRANSNAFTA” AD, Pančevo – Naftovod Srbija – Mađarska1
 
-<a id="cl2-st41"></a>17.610.000.0001
+<a id="cl3-st34"></a>17.610.000.0001
 
-<a id="cl2-st42"></a>EUR1
+<a id="cl3-st35"></a>EUR1
 
-<a id="cl2-st43"></a>150.000.0001
+<a id="cl3-st36"></a>150.000.0001
 
-<a id="cl2-st44"></a>4.1
+<a id="cl3-st37"></a>4.1
 
-<a id="cl2-st45"></a>JP ,,Srbijagas”, Novi Sad – Interkonekcija Srbija – Severna Makedonija sa izgradnjom novog gasovoda1
+<a id="cl3-st38"></a>JP ,,Srbijagas”, Novi Sad – Interkonekcija Srbija – Severna Makedonija sa izgradnjom novog gasovoda1
 
-<a id="cl2-st46"></a>19.958.000.0001
+<a id="cl3-st39"></a>19.958.000.0001
 
-<a id="cl2-st47"></a>EUR1
+<a id="cl3-st40"></a>EUR1
 
-<a id="cl2-st48"></a>170.000.0001
+<a id="cl3-st41"></a>170.000.0001
 
-<a id="cl2-st49"></a>5.1
+<a id="cl3-st42"></a>5.1
 
-<a id="cl2-st50"></a>AD „Srbijavoz”, Beograd – Nabavka vozova za gradski i prigradski saobraćaj1
+<a id="cl3-st43"></a>AD „Srbijavoz”, Beograd – Nabavka vozova za gradski i prigradski saobraćaj1
 
-<a id="cl2-st51"></a>36.981.000.0001
+<a id="cl3-st44"></a>36.981.000.0001
 
-<a id="cl2-st52"></a>EUR1
+<a id="cl3-st45"></a>EUR1
 
-<a id="cl2-st53"></a>315.000.0001
+<a id="cl3-st46"></a>315.000.0001
 
-<a id="cl2-st54"></a>6.1
+<a id="cl3-st47"></a>6.1
 
-<a id="cl2-st55"></a>AD ,,Elektroprivreda Srbije”, Beograd – Kredit za podršku OIE projektima1
+<a id="cl3-st48"></a>AD ,,Elektroprivreda Srbije”, Beograd – Kredit za podršku OIE projektima1
 
-<a id="cl2-st56"></a>35.220.000.0001
+<a id="cl3-st49"></a>35.220.000.0001
 
-<a id="cl2-st57"></a>EUR1
+<a id="cl3-st50"></a>EUR1
 
-<a id="cl2-st58"></a>300.000.0001
+<a id="cl3-st51"></a>300.000.0001
 
-<a id="cl2-st59"></a>7.1
+<a id="cl3-st52"></a>7.1
 
-<a id="cl2-st60"></a>AD ,,Elektroprivreda Srbije”, Beograd – Izgradnja vetroelektrana kapaciteta do 500MW1
+<a id="cl3-st53"></a>AD ,,Elektroprivreda Srbije”, Beograd – Izgradnja vetroelektrana kapaciteta do 500MW1
 
-<a id="cl2-st61"></a>23.480.000.0001
+<a id="cl3-st54"></a>23.480.000.0001
 
-<a id="cl2-st62"></a>EUR1
+<a id="cl3-st55"></a>EUR1
 
-<a id="cl2-st63"></a>200.000.0001
+<a id="cl3-st56"></a>200.000.0001
 
-<a id="cl2-st64"></a>8.1
+<a id="cl3-st57"></a>8.1
 
-<a id="cl2-st65"></a>JP ,,Srbijagas”, Novi Sad – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+<a id="cl3-st58"></a>JP ,,Srbijagas”, Novi Sad – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
 
-<a id="cl2-st66"></a>17.610.000.0001
+<a id="cl3-st59"></a>17.610.000.0001
 
-<a id="cl2-st67"></a>EUR1
+<a id="cl3-st60"></a>EUR1
 
-<a id="cl2-st68"></a>150.000.0001
+<a id="cl3-st61"></a>150.000.0001
 
-<a id="cl2-st69"></a>9.1
+<a id="cl3-st62"></a>9.1
 
-<a id="cl2-st70"></a>JP ,,Srbijagas”, Novi Sad – Gasovod i interkonekcija Rumunija – Srbija1
+<a id="cl3-st63"></a>JP ,,Srbijagas”, Novi Sad – Gasovod i interkonekcija Rumunija – Srbija1
 
-<a id="cl2-st71"></a>2.348.000.0001
+<a id="cl3-st64"></a>2.348.000.0001
 
-<a id="cl2-st72"></a>EUR1
+<a id="cl3-st65"></a>EUR1
 
-<a id="cl2-st73"></a>20.000.0001
+<a id="cl3-st66"></a>20.000.0001
 
-<a id="cl2-st74"></a>10.1
+<a id="cl3-st67"></a>10.1
 
-<a id="cl2-st75"></a>,,Elektrodistribucija Srbijeˮ d.o.o. Beograd – Modernizacija distributivne mreže1
+<a id="cl3-st68"></a>,,Elektrodistribucija Srbijeˮ d.o.o. Beograd – Modernizacija distributivne mreže1
 
-<a id="cl2-st76"></a>9.392.000.0001
+<a id="cl3-st69"></a>9.392.000.0001
 
-<a id="cl2-st77"></a>EUR1
+<a id="cl3-st70"></a>EUR1
 
-<a id="cl2-st78"></a>80.000.0001
+<a id="cl3-st71"></a>80.000.0001
 
-<a id="cl2-st79"></a>Ukupno:1
+<a id="cl3-st72"></a>Ukupno:1
 
-<a id="cl2-st80"></a>396.812.000.0001
+<a id="cl3-st73"></a>396.812.000.0001
 
-<a id="cl2-st81"></a>EUR1
+<a id="cl3-st74"></a>EUR1
 
-<a id="cl2-st82"></a>3.380.000.0001
+<a id="cl3-st75"></a>3.380.000.0001
 
-<a id="cl2-st83"></a>III. 1
+<a id="cl3-st76"></a>III. 1
 
-<a id="cl2-st84"></a>Evropskoj investicionoj banci1
+<a id="cl3-st77"></a>Evropskoj investicionoj banci1
 
-<a id="cl2-st85"></a>1.1
+<a id="cl3-st78"></a>1.1
 
-<a id="cl2-st86"></a>,,Elektrodistribucija Srbijeˮ d.o.o. Beograd – Unapređenje pouzdanosti DEES na EEO1
+<a id="cl3-st79"></a>,,Elektrodistribucija Srbijeˮ d.o.o. Beograd – Unapređenje pouzdanosti DEES na EEO1
 
-<a id="cl2-st87"></a>11.740.000.0001
+<a id="cl3-st80"></a>11.740.000.0001
 
-<a id="cl2-st88"></a>EUR1
+<a id="cl3-st81"></a>EUR1
 
-<a id="cl2-st89"></a>100.000.0001
+<a id="cl3-st82"></a>100.000.0001
 
-<a id="cl2-st90"></a>Ukupno:1
+<a id="cl3-st83"></a>Ukupno:1
 
-<a id="cl2-st91"></a>11.740.000.0001
+<a id="cl3-st84"></a>11.740.000.0001
 
-<a id="cl2-st92"></a>EUR1
+<a id="cl3-st85"></a>EUR1
 
-<a id="cl2-st93"></a>100.000.0001
+<a id="cl3-st86"></a>100.000.0001
 
-<a id="cl2-st94"></a>UKUPNO:1
+<a id="cl3-st87"></a>UKUPNO:1
 
-<a id="cl2-st95"></a>413.482.800.0001
+<a id="cl3-st88"></a>413.482.800.0001
 
-<a id="cl2-st96"></a>EUR1
+<a id="cl3-st89"></a>EUR1
 
-<a id="cl2-st97"></a>3.522.000.0001
+<a id="cl3-st90"></a>3.522.000.0001
 
-<a id="cl2-st98"></a>B. Republika Srbija u 2026. godini može odobriti projektne i programske zajmove do iznosa od 2.861.213.540.000 dinara (EUR 23.707.100.000 i RSD 78.000.000.000), i to sa:1
+<a id="cl3-st91"></a>B. Republika Srbija u 2026. godini može odobriti projektne i programske zajmove do iznosa od 2.861.213.540.000 dinara (EUR 23.707.100.000 i RSD 78.000.000.000), i to sa:1
 
-<a id="cl2-st99"></a>Red.
+<a id="cl3-st92"></a>Red.
 
-<a id="cl2-st100"></a>broj1
+<a id="cl3-st93"></a>broj1
 
-<a id="cl2-st101"></a>Iznos
+<a id="cl3-st94"></a>Iznos
 
-<a id="cl2-st102"></a>u dinarima1
+<a id="cl3-st95"></a>u dinarima1
 
-<a id="cl2-st103"></a>Originalna
+<a id="cl3-st96"></a>Originalna
 
-<a id="cl2-st104"></a>valuta1
+<a id="cl3-st97"></a>valuta1
 
-<a id="cl2-st105"></a>Iznos u originalnoj
+<a id="cl3-st98"></a>Iznos u originalnoj
 
-<a id="cl2-st106"></a>valuti1
+<a id="cl3-st99"></a>valuti1
 
-<a id="cl2-st107"></a>I.1
+<a id="cl3-st100"></a>I.1
 
-<a id="cl2-st108"></a>Svetskom bankom1
+<a id="cl3-st101"></a>Svetskom bankom1
 
-<a id="cl2-st109"></a>1.1
+<a id="cl3-st102"></a>1.1
 
-<a id="cl2-st110"></a>Projekat unapređenja inkluzivnog osnovnog obrazovanja i vaspitanja u Republici Srbiji1
+<a id="cl3-st103"></a>Projekat unapređenja inkluzivnog osnovnog obrazovanja i vaspitanja u Republici Srbiji1
 
-<a id="cl2-st111"></a>7.783.620.0001
+<a id="cl3-st104"></a>7.783.620.0001
 
-<a id="cl2-st112"></a>EUR1
+<a id="cl3-st105"></a>EUR1
 
-<a id="cl2-st113"></a>66.300.0001
+<a id="cl3-st106"></a>66.300.0001
 
-<a id="cl2-st114"></a>2.1
+<a id="cl3-st107"></a>2.1
 
-<a id="cl2-st115"></a>Projekat unapređenja usluga elektronske uprave – Faza 21
+<a id="cl3-st108"></a>Projekat unapređenja usluga elektronske uprave – Faza 21
 
-<a id="cl2-st116"></a>5.870.000.0001
+<a id="cl3-st109"></a>5.870.000.0001
 
-<a id="cl2-st117"></a>EUR1
+<a id="cl3-st110"></a>EUR1
 
-<a id="cl2-st118"></a>50.000.0001
+<a id="cl3-st111"></a>50.000.0001
 
-<a id="cl2-st119"></a>3.1
+<a id="cl3-st112"></a>3.1
 
-<a id="cl2-st120"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
+<a id="cl3-st113"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
 
-<a id="cl2-st121"></a>23.480.000.0001
+<a id="cl3-st114"></a>23.480.000.0001
 
-<a id="cl2-st122"></a>EUR1
+<a id="cl3-st115"></a>EUR1
 
-<a id="cl2-st123"></a>200.000.0001
+<a id="cl3-st116"></a>200.000.0001
 
-<a id="cl2-st124"></a>4.1
+<a id="cl3-st117"></a>4.1
 
-<a id="cl2-st125"></a>Strateški projekat gasne infrastrukture i institucionalnog jačanja – faza 11
+<a id="cl3-st118"></a>Strateški projekat gasne infrastrukture i institucionalnog jačanja – faza 11
 
-<a id="cl2-st126"></a>19.958.000.0001
+<a id="cl3-st119"></a>19.958.000.0001
 
-<a id="cl2-st127"></a>EUR1
+<a id="cl3-st120"></a>EUR1
 
-<a id="cl2-st128"></a>170.000.0001
+<a id="cl3-st121"></a>170.000.0001
 
-<a id="cl2-st129"></a>Ukupno:1
+<a id="cl3-st122"></a>Ukupno:1
 
-<a id="cl2-st130"></a>57.091.620.0001
+<a id="cl3-st123"></a>57.091.620.0001
 
-<a id="cl2-st131"></a>EUR1
+<a id="cl3-st124"></a>EUR1
 
-<a id="cl2-st132"></a>486.300.0001
+<a id="cl3-st125"></a>486.300.0001
 
-<a id="cl2-st133"></a>II.1
+<a id="cl3-st126"></a>II.1
 
-<a id="cl2-st134"></a>Evropskom investicionom bankom1
+<a id="cl3-st127"></a>Evropskom investicionom bankom1
 
-<a id="cl2-st135"></a>1.1
+<a id="cl3-st128"></a>1.1
 
-<a id="cl2-st136"></a>Održivo unapređenje mreže državnih i lokalnih puteva1
+<a id="cl3-st129"></a>Održivo unapređenje mreže državnih i lokalnih puteva1
 
-<a id="cl2-st137"></a>17.610.000.0001
+<a id="cl3-st130"></a>17.610.000.0001
 
-<a id="cl2-st138"></a>EUR1
+<a id="cl3-st131"></a>EUR1
 
-<a id="cl2-st139"></a>150.000.0001
+<a id="cl3-st132"></a>150.000.0001
 
-<a id="cl2-st140"></a>2.1
+<a id="cl3-st133"></a>2.1
 
-<a id="cl2-st141"></a>Rekonstrukcija kliničkih centara u Srbiji1
+<a id="cl3-st134"></a>Rekonstrukcija kliničkih centara u Srbiji1
 
-<a id="cl2-st142"></a>18.431.800.0001
+<a id="cl3-st135"></a>18.431.800.0001
 
-<a id="cl2-st143"></a>EUR1
+<a id="cl3-st136"></a>EUR1
 
-<a id="cl2-st144"></a>157.000.0001
+<a id="cl3-st137"></a>157.000.0001
 
-<a id="cl2-st145"></a>3.1
+<a id="cl3-st138"></a>3.1
 
-<a id="cl2-st146"></a>Rekonstrukcija deonica pruge na pruzi Beograd Centar – Rasputnica „G” – Rakovica – Mladenovac – Lapovo – Niš1
+<a id="cl3-st139"></a>Rekonstrukcija deonica pruge na pruzi Beograd Centar – Rasputnica „G” – Rakovica – Mladenovac – Lapovo – Niš1
 
-<a id="cl2-st147"></a>64.570.000.0001
+<a id="cl3-st140"></a>64.570.000.0001
 
-<a id="cl2-st148"></a>EUR1
+<a id="cl3-st141"></a>EUR1
 
-<a id="cl2-st149"></a>550.000.0001
+<a id="cl3-st142"></a>550.000.0001
 
-<a id="cl2-st150"></a>4.1
+<a id="cl3-st143"></a>4.1
 
-<a id="cl2-st151"></a>Rekonstrukcija kliničkih centara u Srbiji – faza 21
+<a id="cl3-st144"></a>Rekonstrukcija kliničkih centara u Srbiji – faza 21
 
-<a id="cl2-st152"></a>18.549.200.0001
+<a id="cl3-st145"></a>18.549.200.0001
 
-<a id="cl2-st153"></a>EUR1
+<a id="cl3-st146"></a>EUR1
 
-<a id="cl2-st154"></a>158.000.0001
+<a id="cl3-st147"></a>158.000.0001
 
-<a id="cl2-st155"></a>5.1
+<a id="cl3-st148"></a>5.1
 
-<a id="cl2-st156"></a>Rekonstrukcija i modernizacija pruge Brestovac – Preševo1
+<a id="cl3-st149"></a>Rekonstrukcija i modernizacija pruge Brestovac – Preševo1
 
-<a id="cl2-st157"></a>44.142.400.0001
+<a id="cl3-st150"></a>44.142.400.0001
 
-<a id="cl2-st158"></a>EUR1
+<a id="cl3-st151"></a>EUR1
 
-<a id="cl2-st159"></a>376.000.0001
+<a id="cl3-st152"></a>376.000.0001
 
-<a id="cl2-st160"></a>6.1
+<a id="cl3-st153"></a>6.1
 
-<a id="cl2-st161"></a>Rekonstrukcija i modernizacija pruge Ostružnica – Batajnica1
+<a id="cl3-st154"></a>Rekonstrukcija i modernizacija pruge Ostružnica – Batajnica1
 
-<a id="cl2-st162"></a>12.914.000.0001
+<a id="cl3-st155"></a>12.914.000.0001
 
-<a id="cl2-st163"></a>EUR1
+<a id="cl3-st156"></a>EUR1
 
-<a id="cl2-st164"></a>110.000.0001
+<a id="cl3-st157"></a>110.000.0001
 
-<a id="cl2-st165"></a>Ukupno:1
+<a id="cl3-st158"></a>Ukupno:1
 
-<a id="cl2-st166"></a>176.217.400.0001
+<a id="cl3-st159"></a>176.217.400.0001
 
-<a id="cl2-st167"></a>EUR1
+<a id="cl3-st160"></a>EUR1
 
-<a id="cl2-st168"></a>1.501.000.0001
+<a id="cl3-st161"></a>1.501.000.0001
 
-<a id="cl2-st169"></a>III.1
+<a id="cl3-st162"></a>III.1
 
-<a id="cl2-st170"></a>Evropskom bankom za obnovu i razvoj1
+<a id="cl3-st163"></a>Evropskom bankom za obnovu i razvoj1
 
-<a id="cl2-st171"></a>1.1
+<a id="cl3-st164"></a>1.1
 
-<a id="cl2-st172"></a>Izgradnja brane sa akumulacijom Pambukovica1
+<a id="cl3-st165"></a>Izgradnja brane sa akumulacijom Pambukovica1
 
-<a id="cl2-st173"></a>7.748.400.0001
+<a id="cl3-st166"></a>7.748.400.0001
 
-<a id="cl2-st174"></a>EUR1
+<a id="cl3-st167"></a>EUR1
 
-<a id="cl2-st175"></a>66.000.0001
+<a id="cl3-st168"></a>66.000.0001
 
-<a id="cl2-st176"></a>2.1
+<a id="cl3-st169"></a>2.1
 
-<a id="cl2-st177"></a>Energetska sanacija stambenih zgrada priključenih na sistem daljinskog grejanja1
+<a id="cl3-st170"></a>Energetska sanacija stambenih zgrada priključenih na sistem daljinskog grejanja1
 
-<a id="cl2-st178"></a>5.870.000.0001
+<a id="cl3-st171"></a>5.870.000.0001
 
-<a id="cl2-st179"></a>EUR1
+<a id="cl3-st172"></a>EUR1
 
-<a id="cl2-st180"></a>50.000.0001
+<a id="cl3-st173"></a>50.000.0001
 
-<a id="cl2-st181"></a>Ukupno:1
+<a id="cl3-st174"></a>Ukupno:1
 
-<a id="cl2-st182"></a>13.618.400.0001
+<a id="cl3-st175"></a>13.618.400.0001
 
-<a id="cl2-st183"></a>EUR1
+<a id="cl3-st176"></a>EUR1
 
-<a id="cl2-st184"></a>116.000.0001
+<a id="cl3-st177"></a>116.000.0001
 
-<a id="cl2-st185"></a>IV.1
+<a id="cl3-st178"></a>IV.1
 
-<a id="cl2-st186"></a>Bankom za razvoj Saveta Evrope1
+<a id="cl3-st179"></a>Bankom za razvoj Saveta Evrope1
 
-<a id="cl2-st187"></a>1.1
+<a id="cl3-st180"></a>1.1
 
-<a id="cl2-st188"></a>Izgradnja postrojenja za prečišćavanje otpadnih voda i kanalizacione mreže1
+<a id="cl3-st181"></a>Izgradnja postrojenja za prečišćavanje otpadnih voda i kanalizacione mreže1
 
-<a id="cl2-st189"></a>23.480.000.0001
+<a id="cl3-st182"></a>23.480.000.0001
 
-<a id="cl2-st190"></a>EUR1
+<a id="cl3-st183"></a>EUR1
 
-<a id="cl2-st191"></a>200.000.0001
+<a id="cl3-st184"></a>200.000.0001
 
-<a id="cl2-st192"></a>2.1
+<a id="cl3-st185"></a>2.1
 
-<a id="cl2-st193"></a>Izgradnja nove Univerzitetske dečje klinike Tiršova 21
+<a id="cl3-st186"></a>Izgradnja nove Univerzitetske dečje klinike Tiršova 21
 
-<a id="cl2-st194"></a>5.870.000.0001
+<a id="cl3-st187"></a>5.870.000.0001
 
-<a id="cl2-st195"></a>EUR1
+<a id="cl3-st188"></a>EUR1
 
-<a id="cl2-st196"></a>50.000.0001
+<a id="cl3-st189"></a>50.000.0001
 
-<a id="cl2-st197"></a>3.1
+<a id="cl3-st190"></a>3.1
 
-<a id="cl2-st198"></a>Javni zdravstveni sektor1
+<a id="cl3-st191"></a>Javni zdravstveni sektor1
 
-<a id="cl2-st199"></a>23.480.000.0001
+<a id="cl3-st192"></a>23.480.000.0001
 
-<a id="cl2-st200"></a>EUR1
+<a id="cl3-st193"></a>EUR1
 
-<a id="cl2-st201"></a>200.000.0001
+<a id="cl3-st194"></a>200.000.0001
 
-<a id="cl2-st202"></a>4.1
+<a id="cl3-st195"></a>4.1
 
-<a id="cl2-st203"></a>Izgradnja i opremanje novog zatvora u Subotici1
+<a id="cl3-st196"></a>Izgradnja i opremanje novog zatvora u Subotici1
 
-<a id="cl2-st204"></a>2.935.000.0001
+<a id="cl3-st197"></a>2.935.000.0001
 
-<a id="cl2-st205"></a>EUR1
+<a id="cl3-st198"></a>EUR1
 
-<a id="cl2-st206"></a>25.000.0001
+<a id="cl3-st199"></a>25.000.0001
 
-<a id="cl2-st207"></a>5.1
+<a id="cl3-st200"></a>5.1
 
-<a id="cl2-st208"></a>Projekat rehabilitacije postojeće lokalne putne mreže u slabo razvijenim opštinama1
+<a id="cl3-st201"></a>Projekat rehabilitacije postojeće lokalne putne mreže u slabo razvijenim opštinama1
 
-<a id="cl2-st209"></a>23.480.000.0001
+<a id="cl3-st202"></a>23.480.000.0001
 
-<a id="cl2-st210"></a>EUR1
+<a id="cl3-st203"></a>EUR1
 
-<a id="cl2-st211"></a>200.000.0001
+<a id="cl3-st204"></a>200.000.0001
 
-<a id="cl2-st212"></a>6.1
+<a id="cl3-st205"></a>6.1
 
-<a id="cl2-st213"></a>Univerzitetska dečja klinika Tiršova 2 – nabavka opreme1
+<a id="cl3-st206"></a>Univerzitetska dečja klinika Tiršova 2 – nabavka opreme1
 
-<a id="cl2-st214"></a>5.870.000.0001
+<a id="cl3-st207"></a>5.870.000.0001
 
-<a id="cl2-st215"></a>EUR1
+<a id="cl3-st208"></a>EUR1
 
-<a id="cl2-st216"></a>50.000.0001
+<a id="cl3-st209"></a>50.000.0001
 
-<a id="cl2-st217"></a>7.1
+<a id="cl3-st210"></a>7.1
 
-<a id="cl2-st218"></a>Izgradnja porodilišta1
+<a id="cl3-st211"></a>Izgradnja porodilišta1
 
-<a id="cl2-st219"></a>23.480.000.0001
+<a id="cl3-st212"></a>23.480.000.0001
 
-<a id="cl2-st220"></a>EUR1
+<a id="cl3-st213"></a>EUR1
 
-<a id="cl2-st221"></a>200.000.0001
+<a id="cl3-st214"></a>200.000.0001
 
-<a id="cl2-st222"></a>8.1
+<a id="cl3-st215"></a>8.1
 
-<a id="cl2-st223"></a>Projekat stambene obnove posle zemljotresa u Kraljevu1
+<a id="cl3-st216"></a>Projekat stambene obnove posle zemljotresa u Kraljevu1
 
-<a id="cl2-st224"></a>1.761.000.0001
+<a id="cl3-st217"></a>1.761.000.0001
 
-<a id="cl2-st225"></a>EUR1
+<a id="cl3-st218"></a>EUR1
 
-<a id="cl2-st226"></a>15.000.0001
+<a id="cl3-st219"></a>15.000.0001
 
-<a id="cl2-st227"></a>Ukupno:1
+<a id="cl3-st220"></a>Ukupno:1
 
-<a id="cl2-st228"></a>110.356.000.0001
+<a id="cl3-st221"></a>110.356.000.0001
 
-<a id="cl2-st229"></a>EUR1
+<a id="cl3-st222"></a>EUR1
 
-<a id="cl2-st230"></a>940.000.0001
+<a id="cl3-st223"></a>940.000.0001
 
-<a id="cl2-st231"></a>V.1
+<a id="cl3-st224"></a>V.1
 
-<a id="cl2-st232"></a>Nemačkom razvojnom bankom (KfW)1
+<a id="cl3-st225"></a>Nemačkom razvojnom bankom (KfW)1
 
-<a id="cl2-st233"></a>1.1
+<a id="cl3-st226"></a>1.1
 
-<a id="cl2-st234"></a>Energetska efikasnost u objektima javne namene faza 41
+<a id="cl3-st227"></a>Energetska efikasnost u objektima javne namene faza 41
 
-<a id="cl2-st235"></a>8.805.000.0001
+<a id="cl3-st228"></a>8.805.000.0001
 
-<a id="cl2-st236"></a>EUR1
+<a id="cl3-st229"></a>EUR1
 
-<a id="cl2-st237"></a>75.000.0001
+<a id="cl3-st230"></a>75.000.0001
 
-<a id="cl2-st238"></a>2.1
+<a id="cl3-st231"></a>2.1
 
-<a id="cl2-st239"></a>Program integrisanog upravljanja čvrstim otpadom, Faze II i III1
+<a id="cl3-st232"></a>Program integrisanog upravljanja čvrstim otpadom, Faze II i III1
 
-<a id="cl2-st240"></a>7.631.000.0001
+<a id="cl3-st233"></a>7.631.000.0001
 
-<a id="cl2-st241"></a>EUR1
+<a id="cl3-st234"></a>EUR1
 
-<a id="cl2-st242"></a>65.000.0001
+<a id="cl3-st235"></a>65.000.0001
 
-<a id="cl2-st243"></a>3.1
+<a id="cl3-st236"></a>3.1
 
-<a id="cl2-st244"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
+<a id="cl3-st237"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
 
-<a id="cl2-st245"></a>17.610.000.0001
+<a id="cl3-st238"></a>17.610.000.0001
 
-<a id="cl2-st246"></a>EUR1
+<a id="cl3-st239"></a>EUR1
 
-<a id="cl2-st247"></a>150.000.0001
+<a id="cl3-st240"></a>150.000.0001
 
-<a id="cl2-st248"></a>Ukupno:1
+<a id="cl3-st241"></a>Ukupno:1
 
-<a id="cl2-st249"></a>34.046.000.0001
+<a id="cl3-st242"></a>34.046.000.0001
 
-<a id="cl2-st250"></a>EUR1
+<a id="cl3-st243"></a>EUR1
 
-<a id="cl2-st251"></a>290.000.0001
+<a id="cl3-st244"></a>290.000.0001
 
-<a id="cl2-st252"></a>VI.1
+<a id="cl3-st245"></a>VI.1
 
-<a id="cl2-st253"></a>Francuskom agencijom za razvoj (AFD)1
+<a id="cl3-st246"></a>Francuskom agencijom za razvoj (AFD)1
 
-<a id="cl2-st254"></a>1.1
+<a id="cl3-st247"></a>1.1
 
-<a id="cl2-st255"></a>Nacionalni investicioni program modernizacije crpnih stanica za energetski efikasan sistem odvodnjavanja i navodnjavanja1
+<a id="cl3-st248"></a>Nacionalni investicioni program modernizacije crpnih stanica za energetski efikasan sistem odvodnjavanja i navodnjavanja1
 
-<a id="cl2-st256"></a>7.044.000.0001
+<a id="cl3-st249"></a>7.044.000.0001
 
-<a id="cl2-st257"></a>EUR1
+<a id="cl3-st250"></a>EUR1
 
-<a id="cl2-st258"></a>60.000.0001
+<a id="cl3-st251"></a>60.000.0001
 
-<a id="cl2-st259"></a>2.1
+<a id="cl3-st252"></a>2.1
 
-<a id="cl2-st260"></a>Održivo unapređenje mreže državnih i lokalnih puteva1
+<a id="cl3-st253"></a>Održivo unapređenje mreže državnih i lokalnih puteva1
 
-<a id="cl2-st261"></a>17.610.000.0001
+<a id="cl3-st254"></a>17.610.000.0001
 
-<a id="cl2-st262"></a>EUR1
+<a id="cl3-st255"></a>EUR1
 
-<a id="cl2-st263"></a>150.000.0001
+<a id="cl3-st256"></a>150.000.0001
 
-<a id="cl2-st264"></a>3.1
+<a id="cl3-st257"></a>3.1
 
-<a id="cl2-st265"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
+<a id="cl3-st258"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
 
-<a id="cl2-st266"></a>17.610.000.0001
+<a id="cl3-st259"></a>17.610.000.0001
 
-<a id="cl2-st267"></a>EUR1
+<a id="cl3-st260"></a>EUR1
 
-<a id="cl2-st268"></a>150.000.0001
+<a id="cl3-st261"></a>150.000.0001
 
-<a id="cl2-st269"></a>Ukupno:1
+<a id="cl3-st262"></a>Ukupno:1
 
-<a id="cl2-st270"></a>42.264.000.0001
+<a id="cl3-st263"></a>42.264.000.0001
 
-<a id="cl2-st271"></a>EUR1
+<a id="cl3-st264"></a>EUR1
 
-<a id="cl2-st272"></a>360.000.0001
+<a id="cl3-st265"></a>360.000.0001
 
-<a id="cl2-st273"></a>VII.1
+<a id="cl3-st266"></a>VII.1
 
-<a id="cl2-st274"></a>Azijskom infastrukturnom investicionom bankom (AIIB)1
+<a id="cl3-st267"></a>Azijskom infastrukturnom investicionom bankom (AIIB)1
 
-<a id="cl2-st275"></a>1.1
+<a id="cl3-st268"></a>1.1
 
-<a id="cl2-st276"></a>Podrška merama za ublažavanje posledica energetske krize 21
+<a id="cl3-st269"></a>Podrška merama za ublažavanje posledica energetske krize 21
 
-<a id="cl2-st277"></a>11.740.000.0001
+<a id="cl3-st270"></a>11.740.000.0001
 
-<a id="cl2-st278"></a>EUR1
+<a id="cl3-st271"></a>EUR1
 
-<a id="cl2-st279"></a>100.000.0001
+<a id="cl3-st272"></a>100.000.0001
 
-<a id="cl2-st280"></a>Ukupno:1
+<a id="cl3-st273"></a>Ukupno:1
 
-<a id="cl2-st281"></a>11.740.000.0001
+<a id="cl3-st274"></a>11.740.000.0001
 
-<a id="cl2-st282"></a>EUR1
+<a id="cl3-st275"></a>EUR1
 
-<a id="cl2-st283"></a>100.000.0001
+<a id="cl3-st276"></a>100.000.0001
 
-<a id="cl2-st284"></a>VIII.1
+<a id="cl3-st277"></a>VIII.1
 
-<a id="cl2-st285"></a>Stranim vladama i fondovima1
+<a id="cl3-st278"></a>Stranim vladama i fondovima1
 
-<a id="cl2-st286"></a>1.1
+<a id="cl3-st279"></a>1.1
 
-<a id="cl2-st287"></a>Republika Francuska – Trezor1
+<a id="cl3-st280"></a>Republika Francuska – Trezor1
 
-<a id="cl2-st288"></a>1.1.1
+<a id="cl3-st281"></a>1.1.1
 
-<a id="cl2-st289"></a>Projektovanje i izgradnja saobraćajnog sistema za Liniju 1 faza 1 beogradskog metroa1
+<a id="cl3-st282"></a>Projektovanje i izgradnja saobraćajnog sistema za Liniju 1 faza 1 beogradskog metroa1
 
-<a id="cl2-st290"></a>17.610.000.0001
+<a id="cl3-st283"></a>17.610.000.0001
 
-<a id="cl2-st291"></a>EUR1
+<a id="cl3-st284"></a>EUR1
 
-<a id="cl2-st292"></a>150.000.0001
+<a id="cl3-st285"></a>150.000.0001
 
-<a id="cl2-st293"></a>1.2.1
+<a id="cl3-st286"></a>1.2.1
 
-<a id="cl2-st294"></a>Projekat razvoja računara visokih performansi (superkompjuter) i veštačke inteligencije1
+<a id="cl3-st287"></a>Projekat razvoja računara visokih performansi (superkompjuter) i veštačke inteligencije1
 
-<a id="cl2-st295"></a>4.989.500.0001
+<a id="cl3-st288"></a>4.989.500.0001
 
-<a id="cl2-st296"></a>EUR1
+<a id="cl3-st289"></a>EUR1
 
-<a id="cl2-st297"></a>42.500.0001
+<a id="cl3-st290"></a>42.500.0001
 
-<a id="cl2-st298"></a>2.1
+<a id="cl3-st291"></a>2.1
 
-<a id="cl2-st299"></a>Finansiranje podrške budžetu Republike Srbije (uključujući, ali ne ograničavajući se na obezbeđivanje sredstava za finansiranje potreba Republike Srbije od nacionalnog značaja)1
+<a id="cl3-st292"></a>Finansiranje podrške budžetu Republike Srbije (uključujući, ali ne ograničavajući se na obezbeđivanje sredstava za finansiranje potreba Republike Srbije od nacionalnog značaja)1
 
-<a id="cl2-st300"></a>234.800.000.0001
+<a id="cl3-st293"></a>234.800.000.0001
 
-<a id="cl2-st301"></a>EUR1
+<a id="cl3-st294"></a>EUR1
 
-<a id="cl2-st302"></a>2.000.000.0001
+<a id="cl3-st295"></a>2.000.000.0001
 
-<a id="cl2-st303"></a>3.1
+<a id="cl3-st296"></a>3.1
 
-<a id="cl2-st304"></a>Izgradnja RHE Bistrica1
+<a id="cl3-st297"></a>Izgradnja RHE Bistrica1
 
-<a id="cl2-st305"></a>176.100.000.0001
+<a id="cl3-st298"></a>176.100.000.0001
 
-<a id="cl2-st306"></a>EUR1
+<a id="cl3-st299"></a>EUR1
 
-<a id="cl2-st307"></a>1.500.000.0001
+<a id="cl3-st300"></a>1.500.000.0001
 
-<a id="cl2-st308"></a>4.1
+<a id="cl3-st301"></a>4.1
 
-<a id="cl2-st309"></a>Cassa Depositi e Prestiti (CDP)1
+<a id="cl3-st302"></a>Cassa Depositi e Prestiti (CDP)1
 
-<a id="cl2-st310"></a>4.11
+<a id="cl3-st303"></a>4.11
 
-<a id="cl2-st311"></a>Projekti u oblastima železničke infrastrukture1
+<a id="cl3-st304"></a>Projekti u oblastima železničke infrastrukture1
 
-<a id="cl2-st312"></a>23.480.000.0001
+<a id="cl3-st305"></a>23.480.000.0001
 
-<a id="cl2-st313"></a>EUR1
+<a id="cl3-st306"></a>EUR1
 
-<a id="cl2-st314"></a>200.000.0001
+<a id="cl3-st307"></a>200.000.0001
 
-<a id="cl2-st315"></a>4.21
+<a id="cl3-st308"></a>4.21
 
-<a id="cl2-st316"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
+<a id="cl3-st309"></a>Programski zajam za budžetsku podršku za rast, energetsku tranziciju i digitalne javne usluge1
 
-<a id="cl2-st317"></a>17.610.000.0001
+<a id="cl3-st310"></a>17.610.000.0001
 
-<a id="cl2-st318"></a>EUR1
+<a id="cl3-st311"></a>EUR1
 
-<a id="cl2-st319"></a>150.000.0001
+<a id="cl3-st312"></a>150.000.0001
 
-<a id="cl2-st320"></a>Ukupno:1
+<a id="cl3-st313"></a>Ukupno:1
 
-<a id="cl2-st321"></a>474.589.500.0001
+<a id="cl3-st314"></a>474.589.500.0001
 
-<a id="cl2-st322"></a>EUR1
+<a id="cl3-st315"></a>EUR1
 
-<a id="cl2-st323"></a>4.042.500.0001
+<a id="cl3-st316"></a>4.042.500.0001
 
-<a id="cl2-st324"></a>IX. 1
+<a id="cl3-st317"></a>IX. 1
 
-<a id="cl2-st325"></a>Institucionalnim investitorima1
+<a id="cl3-st318"></a>Institucionalnim investitorima1
 
-<a id="cl2-st326"></a>1.1
+<a id="cl3-st319"></a>1.1
 
-<a id="cl2-st327"></a>Obveznice na međunarodnom finansijskom tržištu1
+<a id="cl3-st320"></a>Obveznice na međunarodnom finansijskom tržištu1
 
-<a id="cl2-st328"></a>352.200.000.0001
+<a id="cl3-st321"></a>352.200.000.0001
 
-<a id="cl2-st329"></a>EUR1
+<a id="cl3-st322"></a>EUR1
 
-<a id="cl2-st330"></a>3.000.000.0001
+<a id="cl3-st323"></a>3.000.000.0001
 
-<a id="cl2-st331"></a>Ukupno:1
+<a id="cl3-st324"></a>Ukupno:1
 
-<a id="cl2-st332"></a>352.200.000.0001
+<a id="cl3-st325"></a>352.200.000.0001
 
-<a id="cl2-st333"></a>EUR1
+<a id="cl3-st326"></a>EUR1
 
-<a id="cl2-st334"></a>3.000.000.0001
+<a id="cl3-st327"></a>3.000.000.0001
 
-<a id="cl2-st335"></a>X.1
+<a id="cl3-st328"></a>X.1
 
-<a id="cl2-st336"></a>Stranim investicionim korporacijama, fondovima i bankama1
+<a id="cl3-st329"></a>Stranim investicionim korporacijama, fondovima i bankama1
 
-<a id="cl2-st337"></a>1.1
+<a id="cl3-st330"></a>1.1
 
-<a id="cl2-st338"></a>Projekat izgradnje autoputa E-761, deonica Pojate-Preljina (Moravski koridor)1
+<a id="cl3-st331"></a>Projekat izgradnje autoputa E-761, deonica Pojate-Preljina (Moravski koridor)1
 
-<a id="cl2-st339"></a>35.220.000.0001
+<a id="cl3-st332"></a>35.220.000.0001
 
-<a id="cl2-st340"></a>EUR1
+<a id="cl3-st333"></a>EUR1
 
-<a id="cl2-st341"></a>300.000.0001
+<a id="cl3-st334"></a>300.000.0001
 
-<a id="cl2-st342"></a>2.1
+<a id="cl3-st335"></a>2.1
 
-<a id="cl2-st343"></a>Projekat izgradnje linijske infrastrukture za potrebe razvoja nove oblasti u okviru izgradnje Nacionalnog fudbalskog stadiona sa pratećim sadržajima na teritoriji gradske opštine Surčin u Beogradu1
+<a id="cl3-st336"></a>Projekat izgradnje linijske infrastrukture za potrebe razvoja nove oblasti u okviru izgradnje Nacionalnog fudbalskog stadiona sa pratećim sadržajima na teritoriji gradske opštine Surčin u Beogradu1
 
-<a id="cl2-st344"></a>22.306.000.0001
+<a id="cl3-st337"></a>22.306.000.0001
 
-<a id="cl2-st345"></a>EUR1
+<a id="cl3-st338"></a>EUR1
 
-<a id="cl2-st346"></a>190.000.0001
+<a id="cl3-st339"></a>190.000.0001
 
-<a id="cl2-st347"></a>3.1
+<a id="cl3-st340"></a>3.1
 
-<a id="cl2-st348"></a>Projekat izgradnje beogradskog metroa, faza I1
+<a id="cl3-st341"></a>Projekat izgradnje beogradskog metroa, faza I1
 
-<a id="cl2-st349"></a>176.100.000.0001
+<a id="cl3-st342"></a>176.100.000.0001
 
-<a id="cl2-st350"></a>EUR1
+<a id="cl3-st343"></a>EUR1
 
-<a id="cl2-st351"></a>1.500.000.0001
+<a id="cl3-st344"></a>1.500.000.0001
 
-<a id="cl2-st352"></a>4.1
+<a id="cl3-st345"></a>4.1
 
-<a id="cl2-st353"></a>Projekat izgradnje brze saobraćajnice Kragujevac – Mrčajevci1
+<a id="cl3-st346"></a>Projekat izgradnje brze saobraćajnice Kragujevac – Mrčajevci1
 
-<a id="cl2-st354"></a>35.220.000.0001
+<a id="cl3-st347"></a>35.220.000.0001
 
-<a id="cl2-st355"></a>EUR1
+<a id="cl3-st348"></a>EUR1
 
-<a id="cl2-st356"></a>300.000.0001
+<a id="cl3-st349"></a>300.000.0001
 
-<a id="cl2-st357"></a>5.1
+<a id="cl3-st350"></a>5.1
 
-<a id="cl2-st358"></a>Projekat izgradnje deponija čvrstog otpada1
+<a id="cl3-st351"></a>Projekat izgradnje deponija čvrstog otpada1
 
-<a id="cl2-st359"></a>32.872.000.0001
+<a id="cl3-st352"></a>32.872.000.0001
 
-<a id="cl2-st360"></a>EUR1
+<a id="cl3-st353"></a>EUR1
 
-<a id="cl2-st361"></a>280.000.0001
+<a id="cl3-st354"></a>280.000.0001
 
-<a id="cl2-st362"></a>6.1
+<a id="cl3-st355"></a>6.1
 
-<a id="cl2-st363"></a>Rekonstrukcija deonica pruge na pruzi Beograd Centar – Rasputnica „G” – Rakovica – Mladenovac – Lapovo – Niš1
+<a id="cl3-st356"></a>Rekonstrukcija deonica pruge na pruzi Beograd Centar – Rasputnica „G” – Rakovica – Mladenovac – Lapovo – Niš1
 
-<a id="cl2-st364"></a>70.440.000.0001
+<a id="cl3-st357"></a>70.440.000.0001
 
-<a id="cl2-st365"></a>EUR1
+<a id="cl3-st358"></a>EUR1
 
-<a id="cl2-st366"></a>600.000.0001
+<a id="cl3-st359"></a>600.000.0001
 
-<a id="cl2-st367"></a>7.1
+<a id="cl3-st360"></a>7.1
 
-<a id="cl2-st368"></a>Izgradnja reverzibilne hidroelektrane „Đerdap 3”1
+<a id="cl3-st361"></a>Izgradnja reverzibilne hidroelektrane „Đerdap 3”1
 
-<a id="cl2-st369"></a>176.100.000.0001
+<a id="cl3-st362"></a>176.100.000.0001
 
-<a id="cl2-st370"></a>EUR1
+<a id="cl3-st363"></a>EUR1
 
-<a id="cl2-st371"></a>1.500.000.0001
+<a id="cl3-st364"></a>1.500.000.0001
 
-<a id="cl2-st372"></a>8.1
+<a id="cl3-st365"></a>8.1
 
-<a id="cl2-st373"></a>Rekonstrukcija i modernizacija pruge Valjevo – Vrbnica – granica sa Crnom Gorom1
+<a id="cl3-st366"></a>Rekonstrukcija i modernizacija pruge Valjevo – Vrbnica – granica sa Crnom Gorom1
 
-<a id="cl2-st374"></a>98.616.000.0001
+<a id="cl3-st367"></a>98.616.000.0001
 
-<a id="cl2-st375"></a>EUR1
+<a id="cl3-st368"></a>EUR1
 
-<a id="cl2-st376"></a>840.000.0001
+<a id="cl3-st369"></a>840.000.0001
 
-<a id="cl2-st377"></a>9.1
+<a id="cl3-st370"></a>9.1
 
-<a id="cl2-st378"></a>Izgradnja brze saobraćajnice Kraljevo-Novi Pazar1
+<a id="cl3-st371"></a>Izgradnja brze saobraćajnice Kraljevo-Novi Pazar1
 
-<a id="cl2-st379"></a>82.180.000.0001
+<a id="cl3-st372"></a>82.180.000.0001
 
-<a id="cl2-st380"></a>EUR1
+<a id="cl3-st373"></a>EUR1
 
-<a id="cl2-st381"></a>700.000.0001
+<a id="cl3-st374"></a>700.000.0001
 
-<a id="cl2-st382"></a>10.1
+<a id="cl3-st375"></a>10.1
 
-<a id="cl2-st383"></a>Projekat izgradnje državnog puta I reda „Vožd Karađorđe”1
+<a id="cl3-st376"></a>Projekat izgradnje državnog puta I reda „Vožd Karađorđe”1
 
-<a id="cl2-st384"></a>117.400.000.0001
+<a id="cl3-st377"></a>117.400.000.0001
 
-<a id="cl2-st385"></a>EUR1
+<a id="cl3-st378"></a>EUR1
 
-<a id="cl2-st386"></a>1.000.000.0001
+<a id="cl3-st379"></a>1.000.000.0001
 
-<a id="cl2-st387"></a>11.1
+<a id="cl3-st380"></a>11.1
 
-<a id="cl2-st388"></a>Izgradnja mosta preko Dunava u Bačkoj Palanci1
+<a id="cl3-st381"></a>Izgradnja mosta preko Dunava u Bačkoj Palanci1
 
-<a id="cl2-st389"></a>15.262.000.0001
+<a id="cl3-st382"></a>15.262.000.0001
 
-<a id="cl2-st390"></a>EUR1
+<a id="cl3-st383"></a>EUR1
 
-<a id="cl2-st391"></a>130.000.0001
+<a id="cl3-st384"></a>130.000.0001
 
-<a id="cl2-st392"></a>12.1
+<a id="cl3-st385"></a>12.1
 
-<a id="cl2-st393"></a>Projektovanje i izgradnja postrojenja za prečišćavanje otpadnih voda centralnog kanalizacionog sistema grada Beograda1
+<a id="cl3-st386"></a>Projektovanje i izgradnja postrojenja za prečišćavanje otpadnih voda centralnog kanalizacionog sistema grada Beograda1
 
-<a id="cl2-st394"></a>55.882.400.0001
+<a id="cl3-st387"></a>55.882.400.0001
 
-<a id="cl2-st395"></a>EUR1
+<a id="cl3-st388"></a>EUR1
 
-<a id="cl2-st396"></a>476.000.0001
+<a id="cl3-st389"></a>476.000.0001
 
-<a id="cl2-st397"></a>13.1
+<a id="cl3-st390"></a>13.1
 
-<a id="cl2-st398"></a>Izgradnja brze saobraćajnice Bački Breg-Sombor-Kikinda1
+<a id="cl3-st391"></a>Izgradnja brze saobraćajnice Bački Breg-Sombor-Kikinda1
 
-<a id="cl2-st399"></a>35.220.000.0001
+<a id="cl3-st392"></a>35.220.000.0001
 
-<a id="cl2-st400"></a>EUR1
+<a id="cl3-st393"></a>EUR1
 
-<a id="cl2-st401"></a>300.000.0001
+<a id="cl3-st394"></a>300.000.0001
 
-<a id="cl2-st402"></a>14.1
+<a id="cl3-st395"></a>14.1
 
-<a id="cl2-st403"></a>Projekat izgradnje autoputa E-763,
+<a id="cl3-st396"></a>Projekat izgradnje autoputa E-763,
 
-<a id="cl2-st404"></a>deonica Požega – Boljare1
+<a id="cl3-st397"></a>deonica Požega – Boljare1
 
-<a id="cl2-st405"></a>181.970.000.0001
+<a id="cl3-st398"></a>181.970.000.0001
 
-<a id="cl2-st406"></a>EUR1
+<a id="cl3-st399"></a>EUR1
 
-<a id="cl2-st407"></a>1.550.000.0001
+<a id="cl3-st400"></a>1.550.000.0001
 
-<a id="cl2-st408"></a>15.1
+<a id="cl3-st401"></a>15.1
 
-<a id="cl2-st409"></a>Projekat izgradnje beogradske obilaznice Sektor C – faza 11
+<a id="cl3-st402"></a>Projekat izgradnje beogradske obilaznice Sektor C – faza 11
 
-<a id="cl2-st410"></a>17.610.000.0001
+<a id="cl3-st403"></a>17.610.000.0001
 
-<a id="cl2-st411"></a>EUR1
+<a id="cl3-st404"></a>EUR1
 
-<a id="cl2-st412"></a>150.000.0001
+<a id="cl3-st405"></a>150.000.0001
 
-<a id="cl2-st413"></a>16.1
+<a id="cl3-st406"></a>16.1
 
-<a id="cl2-st414"></a>Projektovanje i izgradnja saobraćajnog sistema za Liniju 1 faza 1 beogradskog metroa1
+<a id="cl3-st407"></a>Projektovanje i izgradnja saobraćajnog sistema za Liniju 1 faza 1 beogradskog metroa1
 
-<a id="cl2-st415"></a>99.790.000.0001
+<a id="cl3-st408"></a>99.790.000.0001
 
-<a id="cl2-st416"></a>EUR1
+<a id="cl3-st409"></a>EUR1
 
-<a id="cl2-st417"></a>850.000.0001
+<a id="cl3-st410"></a>850.000.0001
 
-<a id="cl2-st418"></a>17.1
+<a id="cl3-st411"></a>17.1
 
-<a id="cl2-st419"></a>Rekonstrukcija Palate Srbija1
+<a id="cl3-st412"></a>Rekonstrukcija Palate Srbija1
 
-<a id="cl2-st420"></a>17.610.000.0001
+<a id="cl3-st413"></a>17.610.000.0001
 
-<a id="cl2-st421"></a>EUR1
+<a id="cl3-st414"></a>EUR1
 
-<a id="cl2-st422"></a>150.000.0001
+<a id="cl3-st415"></a>150.000.0001
 
-<a id="cl2-st423"></a>Ukupno:1
+<a id="cl3-st416"></a>Ukupno:1
 
-<a id="cl2-st424"></a>1.269.798.400.0001
+<a id="cl3-st417"></a>1.269.798.400.0001
 
-<a id="cl2-st425"></a>EUR1
+<a id="cl3-st418"></a>EUR1
 
-<a id="cl2-st426"></a>10.816.000.0001
+<a id="cl3-st419"></a>10.816.000.0001
 
-<a id="cl2-st427"></a>XI.1
+<a id="cl3-st420"></a>XI.1
 
-<a id="cl2-st428"></a>Poslovnim bankama1
+<a id="cl3-st421"></a>Poslovnim bankama1
 
-<a id="cl2-st429"></a>1.1
+<a id="cl3-st422"></a>1.1
 
-<a id="cl2-st430"></a>Projekat izgradnje saobraćajnice Ruma-Šabac-Loznica i Slepčević-Badovinci1
+<a id="cl3-st423"></a>Projekat izgradnje saobraćajnice Ruma-Šabac-Loznica i Slepčević-Badovinci1
 
-<a id="cl2-st431"></a>5.000.000.0001
+<a id="cl3-st424"></a>5.000.000.0001
 
-<a id="cl2-st432"></a>RSD1
+<a id="cl3-st425"></a>RSD1
 
-<a id="cl2-st433"></a>5.000.000.0001
+<a id="cl3-st426"></a>5.000.000.0001
 
-<a id="cl2-st434"></a>2.1
+<a id="cl3-st427"></a>2.1
 
-<a id="cl2-st435"></a>Izgradnja brze saobraćajnice, deonica Požarevac – Golubac1
+<a id="cl3-st428"></a>Izgradnja brze saobraćajnice, deonica Požarevac – Golubac1
 
-<a id="cl2-st436"></a>9.000.000.0001
+<a id="cl3-st429"></a>9.000.000.0001
 
-<a id="cl2-st437"></a>RSD1
+<a id="cl3-st430"></a>RSD1
 
-<a id="cl2-st438"></a>9.000.000.0001
+<a id="cl3-st431"></a>9.000.000.0001
 
-<a id="cl2-st439"></a>3.1
+<a id="cl3-st432"></a>3.1
 
-<a id="cl2-st440"></a>Projekat izgradnje autoputa, deonica Beograd – Zrenjanin – Novi Sad1
+<a id="cl3-st433"></a>Projekat izgradnje autoputa, deonica Beograd – Zrenjanin – Novi Sad1
 
-<a id="cl2-st441"></a>35.000.000.0001
+<a id="cl3-st434"></a>35.000.000.0001
 
-<a id="cl2-st442"></a>RSD1
+<a id="cl3-st435"></a>RSD1
 
-<a id="cl2-st443"></a>35.000.000.0001
+<a id="cl3-st436"></a>35.000.000.0001
 
-<a id="cl2-st444"></a>4.1
+<a id="cl3-st437"></a>4.1
 
-<a id="cl2-st445"></a>Projekat izgradnje Severne obilaznice oko Kragujevca1
+<a id="cl3-st438"></a>Projekat izgradnje Severne obilaznice oko Kragujevca1
 
-<a id="cl2-st446"></a>17.000.000.0001
+<a id="cl3-st439"></a>17.000.000.0001
 
-<a id="cl2-st447"></a>RSD1
+<a id="cl3-st440"></a>RSD1
 
-<a id="cl2-st448"></a>17.000.000.0001
+<a id="cl3-st441"></a>17.000.000.0001
 
-<a id="cl2-st449"></a>5.1
+<a id="cl3-st442"></a>5.1
 
-<a id="cl2-st450"></a>Projekat sakupljanja i prečišćavanja otpadnih voda centralnog kanalizacionog sistema grada Beograda1
+<a id="cl3-st443"></a>Projekat sakupljanja i prečišćavanja otpadnih voda centralnog kanalizacionog sistema grada Beograda1
 
-<a id="cl2-st451"></a>12.000.000.0001
+<a id="cl3-st444"></a>12.000.000.0001
 
-<a id="cl2-st452"></a>RSD1
+<a id="cl3-st445"></a>RSD1
 
-<a id="cl2-st453"></a>12.000.000.0001
+<a id="cl3-st446"></a>12.000.000.0001
 
-<a id="cl2-st454"></a>6.1
+<a id="cl3-st447"></a>6.1
 
-<a id="cl2-st455"></a>Projekti u oblasti komunalno-ekološkog uređenja, sistema prečišćavanja otpadnih voda i vodosnabdevanja1
+<a id="cl3-st448"></a>Projekti u oblasti komunalno-ekološkog uređenja, sistema prečišćavanja otpadnih voda i vodosnabdevanja1
 
-<a id="cl2-st456"></a>7.044.000.0001
+<a id="cl3-st449"></a>7.044.000.0001
 
-<a id="cl2-st457"></a>EUR1
+<a id="cl3-st450"></a>EUR1
 
-<a id="cl2-st458"></a>60.000.0001
+<a id="cl3-st451"></a>60.000.0001
 
-<a id="cl2-st459"></a>7.1
+<a id="cl3-st452"></a>7.1
 
-<a id="cl2-st460"></a>Putna infrastruktura – izgradnja obilaznice oko Negotina i razvoj transportnih pravaca za prevoz komunalnog otpada na deponiju „Severna Bačka”1
+<a id="cl3-st453"></a>Putna infrastruktura – izgradnja obilaznice oko Negotina i razvoj transportnih pravaca za prevoz komunalnog otpada na deponiju „Severna Bačka”1
 
-<a id="cl2-st461"></a>4.696.000.0001
+<a id="cl3-st454"></a>4.696.000.0001
 
-<a id="cl2-st462"></a>EUR1
+<a id="cl3-st455"></a>EUR1
 
-<a id="cl2-st463"></a>40.000.0001
+<a id="cl3-st456"></a>40.000.0001
 
-<a id="cl2-st464"></a>8.1
+<a id="cl3-st457"></a>8.1
 
-<a id="cl2-st465"></a>Rekonstrukcija i modernizacija pruge Vrbas – Sombor1
+<a id="cl3-st458"></a>Rekonstrukcija i modernizacija pruge Vrbas – Sombor1
 
-<a id="cl2-st466"></a>30.934.900.0001
+<a id="cl3-st459"></a>30.934.900.0001
 
-<a id="cl2-st467"></a>EUR1
+<a id="cl3-st460"></a>EUR1
 
-<a id="cl2-st468"></a>263.500.0001
+<a id="cl3-st461"></a>263.500.0001
 
-<a id="cl2-st469"></a>9.1
+<a id="cl3-st462"></a>9.1
 
-<a id="cl2-st470"></a>Rekonstrukcija i modernizacija pruge Pančevo Glavna – Zrenjanin – Banatsko Miloševo – Senta – Subotica1
+<a id="cl3-st463"></a>Rekonstrukcija i modernizacija pruge Pančevo Glavna – Zrenjanin – Banatsko Miloševo – Senta – Subotica1
 
-<a id="cl2-st471"></a>106.775.300.0001
+<a id="cl3-st464"></a>106.775.300.0001
 
-<a id="cl2-st472"></a>EUR1
+<a id="cl3-st465"></a>EUR1
 
-<a id="cl2-st473"></a>909.500.0001
+<a id="cl3-st466"></a>909.500.0001
 
-<a id="cl2-st474"></a>10.1
+<a id="cl3-st467"></a>10.1
 
-<a id="cl2-st475"></a>Izgradnja brze saobraćajnice Bački Breg-Sombor-Kikinda1
+<a id="cl3-st468"></a>Izgradnja brze saobraćajnice Bački Breg-Sombor-Kikinda1
 
-<a id="cl2-st476"></a>35.220.000.0001
+<a id="cl3-st469"></a>35.220.000.0001
 
-<a id="cl2-st477"></a>EUR1
+<a id="cl3-st470"></a>EUR1
 
-<a id="cl2-st478"></a>300.000.0001
+<a id="cl3-st471"></a>300.000.0001
 
-<a id="cl2-st479"></a>11.1
+<a id="cl3-st472"></a>11.1
 
-<a id="cl2-st480"></a>Rekonstrukcija i modernizacija pruge (Beograd) – Stara Pazova – Šid – granica sa Hrvatskom1
+<a id="cl3-st473"></a>Rekonstrukcija i modernizacija pruge (Beograd) – Stara Pazova – Šid – granica sa Hrvatskom1
 
-<a id="cl2-st481"></a>56.622.020.0001
+<a id="cl3-st474"></a>56.622.020.0001
 
-<a id="cl2-st482"></a>EUR1
+<a id="cl3-st475"></a>EUR1
 
-<a id="cl2-st483"></a>482.300.0001
+<a id="cl3-st476"></a>482.300.0001
 
-<a id="cl2-st484"></a>Ukupno:1
+<a id="cl3-st477"></a>Ukupno:1
 
-<a id="cl2-st485"></a>78.000.000.000 241.292.220.0001
+<a id="cl3-st478"></a>78.000.000.000 241.292.220.0001
 
-<a id="cl2-st486"></a>RSD
+<a id="cl3-st479"></a>RSD
 
-<a id="cl2-st487"></a>EUR1
+<a id="cl3-st480"></a>EUR1
 
-<a id="cl2-st488"></a>78.000.000.000 2.055.300.0001
+<a id="cl3-st481"></a>78.000.000.000 2.055.300.0001
 
-<a id="cl2-st489"></a>EUR1
+<a id="cl3-st482"></a>EUR1
 
-<a id="cl2-st490"></a>23.707.100.0001
+<a id="cl3-st483"></a>23.707.100.0001
 
-<a id="cl2-st491"></a>UKUPNO:1
+<a id="cl3-st484"></a>UKUPNO:1
 
-<a id="cl2-st492"></a>2.861.213.540.0001
+<a id="cl3-st485"></a>2.861.213.540.0001
 
-<a id="cl2-st493"></a>RSD1
+<a id="cl3-st486"></a>RSD1
 
-<a id="cl2-st494"></a>78.000.000.0001
+<a id="cl3-st487"></a>78.000.000.0001
 
-<a id="cl2-st495"></a>U cilju racionalizacije troškova zaduživanja na predlog Ministarstva finansija, umesto projektnih zajmova Republika Srbija može emitovati državne hartije od vrednosti na domaćem i međunarodnom finansijskom tržištu za finansiranje projekata do iznosa navedenih u ovom članu.1
+<a id="cl3-st488"></a>U cilju racionalizacije troškova zaduživanja na predlog Ministarstva finansija, umesto projektnih zajmova Republika Srbija može emitovati državne hartije od vrednosti na domaćem i međunarodnom finansijskom tržištu za finansiranje projekata do iznosa navedenih u ovom članu.1
 
-<a id="cl2-st496"></a>U slučaju da nije moguće realizovati zajam sa navedenim zajmodavcem i/ili je moguće obezbediti bolje uslove finansiranja kod drugih zajmodavaca, moguća je promena zajmodavca za finansiranje projekata do iznosa planiranog zaduživanja navedenog u ovom članu.1
+<a id="cl3-st489"></a>U slučaju da nije moguće realizovati zajam sa navedenim zajmodavcem i/ili je moguće obezbediti bolje uslove finansiranja kod drugih zajmodavaca, moguća je promena zajmodavca za finansiranje projekata do iznosa planiranog zaduživanja navedenog u ovom članu.1
 
-<a id="cl2-st497"></a>V. Stanje javnog duga Republike Srbije, na dan 30. jun 2026. godine, iznosilo je 4.846.701.237.193 dinara (41.294.313.922 EUR). Projekcije rata glavnice indikativnog su karaktera i date su na osnovu stanja duga na dan 30. jun 2026. godine i ostalih raspoloživih informacija.1
+<a id="cl3-st490"></a>V. Stanje javnog duga Republike Srbije, na dan 30. jun 2026. godine, iznosilo je 4.846.701.237.193 dinara (41.294.313.922 EUR). Projekcije rata glavnice indikativnog su karaktera i date su na osnovu stanja duga na dan 30. jun 2026. godine i ostalih raspoloživih informacija.1
 
-<a id="cl2-st498"></a>I. DIREKTNE OBAVEZE:
+<a id="cl3-st491"></a>I. DIREKTNE OBAVEZE:
 
 - 1. Direktne obaveze – unutrašnji dug
 
-<a id="cl2-st499"></a>Red. broj1
+<a id="cl3-st492"></a>Red. broj1
 
-<a id="cl2-st500"></a>Naziv duga1
+<a id="cl3-st493"></a>Naziv duga1
 
-<a id="cl2-st501"></a>Uslovi1
+<a id="cl3-st494"></a>Uslovi1
 
-<a id="cl2-st502"></a>Stanje duga
+<a id="cl3-st495"></a>Stanje duga
 
-<a id="cl2-st503"></a>u EUR1
+<a id="cl3-st496"></a>u EUR1
 
-<a id="cl2-st504"></a>Stanje duga
+<a id="cl3-st497"></a>Stanje duga
 
-<a id="cl2-st505"></a>u RSD1
+<a id="cl3-st498"></a>u RSD1
 
-<a id="cl2-st506"></a>1.11
+<a id="cl3-st499"></a>1.11
 
-<a id="cl2-st507"></a>Preuzeta obaveza Republičkog fonda za PIO poljoprivrednika1
+<a id="cl3-st500"></a>Preuzeta obaveza Republičkog fonda za PIO poljoprivrednika1
 
-<a id="cl2-st508"></a>22.504.4711
+<a id="cl3-st501"></a>22.504.4711
 
-<a id="cl2-st509"></a>2.641.343.0521
+<a id="cl3-st502"></a>2.641.343.0521
 
-<a id="cl2-st510"></a>Prvi datum otplate glavnice1
+<a id="cl3-st503"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st511"></a>17.11.2006.1
+<a id="cl3-st504"></a>17.11.2006.1
 
-<a id="cl2-st512"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st505"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st513"></a>-1
+<a id="cl3-st506"></a>-1
 
-<a id="cl2-st514"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st507"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st515"></a>700.000 RSD1
+<a id="cl3-st508"></a>700.000 RSD1
 
-<a id="cl2-st516"></a>Kamatna stopa1
+<a id="cl3-st509"></a>Kamatna stopa1
 
-<a id="cl2-st517"></a>8,50%1
+<a id="cl3-st510"></a>8,50%1
 
-<a id="cl2-st518"></a>1.21
+<a id="cl3-st511"></a>1.21
 
-<a id="cl2-st519"></a>Preuzeta obaveza Republičkog fonda za PIO zaposlenih1
+<a id="cl3-st512"></a>Preuzeta obaveza Republičkog fonda za PIO zaposlenih1
 
-<a id="cl2-st520"></a>6.205.6871
+<a id="cl3-st513"></a>6.205.6871
 
-<a id="cl2-st521"></a>728.359.6721
+<a id="cl3-st514"></a>728.359.6721
 
-<a id="cl2-st522"></a>Prvi datum otplate glavnice1
+<a id="cl3-st515"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st523"></a>2005.1
+<a id="cl3-st516"></a>2005.1
 
-<a id="cl2-st524"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st517"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st525"></a>-1
+<a id="cl3-st518"></a>-1
 
-<a id="cl2-st526"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st519"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st527"></a>500.000 RSD1
+<a id="cl3-st520"></a>500.000 RSD1
 
-<a id="cl2-st528"></a>Kamatna stopa1
+<a id="cl3-st521"></a>Kamatna stopa1
 
-<a id="cl2-st529"></a>8,50%1
+<a id="cl3-st522"></a>8,50%1
 
-<a id="cl2-st530"></a>1.31
+<a id="cl3-st523"></a>1.31
 
-<a id="cl2-st531"></a>Stara devizna štednja – građani1
+<a id="cl3-st524"></a>Stara devizna štednja – građani1
 
-<a id="cl2-st532"></a>363.341.3321
+<a id="cl3-st525"></a>363.341.3321
 
-<a id="cl2-st533"></a>42.645.263.1041
+<a id="cl3-st526"></a>42.645.263.1041
 
-<a id="cl2-st534"></a>Prvi datum otplate glavnice1
+<a id="cl3-st527"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st535"></a>31.05.2002.1
+<a id="cl3-st528"></a>31.05.2002.1
 
-<a id="cl2-st536"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st529"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st537"></a>-1
+<a id="cl3-st530"></a>-1
 
-<a id="cl2-st538"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st531"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st539"></a>8.000.000 EUR1
+<a id="cl3-st532"></a>8.000.000 EUR1
 
-<a id="cl2-st540"></a>Kamatna stopa1
+<a id="cl3-st533"></a>Kamatna stopa1
 
-<a id="cl2-st541"></a>2,00%1
+<a id="cl3-st534"></a>2,00%1
 
-<a id="cl2-st542"></a>1.41
+<a id="cl3-st535"></a>1.41
 
-<a id="cl2-st543"></a>Neisplaćena devizna štednja građana položena kod banaka čije je sedište na teritoriji Republike Srbije i njihovim filijalama na teritorijama bivših republika SFRJ1
+<a id="cl3-st536"></a>Neisplaćena devizna štednja građana položena kod banaka čije je sedište na teritoriji Republike Srbije i njihovim filijalama na teritorijama bivših republika SFRJ1
 
-<a id="cl2-st544"></a>1.216.2721
+<a id="cl3-st537"></a>1.216.2721
 
-<a id="cl2-st545"></a>142.753.4331
+<a id="cl3-st538"></a>142.753.4331
 
-<a id="cl2-st546"></a>Prvi datum otplate glavnice1
+<a id="cl3-st539"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st547"></a>28.02.2020.1
+<a id="cl3-st540"></a>28.02.2020.1
 
-<a id="cl2-st548"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st541"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st549"></a>-1
+<a id="cl3-st542"></a>-1
 
-<a id="cl2-st550"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st543"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st551"></a>2.000.000 EUR1
+<a id="cl3-st544"></a>2.000.000 EUR1
 
-<a id="cl2-st552"></a>Kamatna stopa1
+<a id="cl3-st545"></a>Kamatna stopa1
 
-<a id="cl2-st553"></a>-1
+<a id="cl3-st546"></a>-1
 
-<a id="cl2-st554"></a>1.51
+<a id="cl3-st547"></a>1.51
 
-<a id="cl2-st555"></a>Obveznice zajma za privredni razvoj1
+<a id="cl3-st548"></a>Obveznice zajma za privredni razvoj1
 
-<a id="cl2-st556"></a>7.600.8261
+<a id="cl3-st549"></a>7.600.8261
 
-<a id="cl2-st557"></a>892.106.6621
+<a id="cl3-st550"></a>892.106.6621
 
-<a id="cl2-st558"></a>Prvi datum otplate glavnice1
+<a id="cl3-st551"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st559"></a>31.08.2004.1
+<a id="cl3-st552"></a>31.08.2004.1
 
-<a id="cl2-st560"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st553"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st561"></a>-1
+<a id="cl3-st554"></a>-1
 
-<a id="cl2-st562"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st555"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st563"></a>100.000 EUR1
+<a id="cl3-st556"></a>100.000 EUR1
 
-<a id="cl2-st564"></a>Kamatna stopa1
+<a id="cl3-st557"></a>Kamatna stopa1
 
-<a id="cl2-st565"></a>2,00%1
+<a id="cl3-st558"></a>2,00%1
 
-<a id="cl2-st566"></a>1.61
+<a id="cl3-st559"></a>1.61
 
-<a id="cl2-st567"></a>Dugoročne štedne obveznice denominovane u dinarima1
+<a id="cl3-st560"></a>Dugoročne štedne obveznice denominovane u dinarima1
 
-<a id="cl2-st568"></a>650.2191
+<a id="cl3-st561"></a>650.2191
 
-<a id="cl2-st569"></a>76.316.0001
+<a id="cl3-st562"></a>76.316.0001
 
-<a id="cl2-st570"></a>Prvi datum otplate glavnice1
+<a id="cl3-st563"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st571"></a>04.03.2019.1
+<a id="cl3-st564"></a>04.03.2019.1
 
-<a id="cl2-st572"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st565"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st573"></a>27.12.2027.1
+<a id="cl3-st566"></a>27.12.2027.1
 
-<a id="cl2-st574"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st567"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st575"></a>-1
+<a id="cl3-st568"></a>-1
 
-<a id="cl2-st576"></a>Kuponska stopa1
+<a id="cl3-st569"></a>Kuponska stopa1
 
-<a id="cl2-st577"></a>6,25%1
+<a id="cl3-st570"></a>6,25%1
 
-<a id="cl2-st578"></a>1.71
+<a id="cl3-st571"></a>1.71
 
-<a id="cl2-st579"></a>Dugoročne štedne obveznice denominovane u evrima1
+<a id="cl3-st572"></a>Dugoročne štedne obveznice denominovane u evrima1
 
-<a id="cl2-st580"></a>10.179.0001
+<a id="cl3-st573"></a>10.179.0001
 
-<a id="cl2-st581"></a>1.194.706.1761
+<a id="cl3-st574"></a>1.194.706.1761
 
-<a id="cl2-st582"></a>Prvi datum otplate glavnice1
+<a id="cl3-st575"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st583"></a>31.01.2019.1
+<a id="cl3-st576"></a>31.01.2019.1
 
-<a id="cl2-st584"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st577"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st585"></a>27.12.2027.1
+<a id="cl3-st578"></a>27.12.2027.1
 
-<a id="cl2-st586"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st579"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st587"></a>-1
+<a id="cl3-st580"></a>-1
 
-<a id="cl2-st588"></a>Kuponska stopa1
+<a id="cl3-st581"></a>Kuponska stopa1
 
-<a id="cl2-st589"></a>4,00%1
+<a id="cl3-st582"></a>4,00%1
 
-<a id="cl2-st590"></a>1.81
+<a id="cl3-st583"></a>1.81
 
-<a id="cl2-st591"></a>Hartije od vrednosti emitovane na domaćem finansijskom tržištu u dinarima1
+<a id="cl3-st584"></a>Hartije od vrednosti emitovane na domaćem finansijskom tržištu u dinarima1
 
-<a id="cl2-st592"></a>6.945.395.5321
+<a id="cl3-st585"></a>6.945.395.5321
 
-<a id="cl2-st593"></a>815.178.990.0001
+<a id="cl3-st586"></a>815.178.990.0001
 
-<a id="cl2-st594"></a>Prvi datum otplate glavnice1
+<a id="cl3-st587"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st595"></a>-1
+<a id="cl3-st588"></a>-1
 
-<a id="cl2-st596"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st589"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st597"></a>-1
+<a id="cl3-st590"></a>-1
 
-<a id="cl2-st598"></a>Rata glavnice (nominalna vrednost) za 2026. god.1
+<a id="cl3-st591"></a>Rata glavnice (nominalna vrednost) za 2026. god.1
 
-<a id="cl2-st599"></a>150.000.000.000 RSD1
+<a id="cl3-st592"></a>150.000.000.000 RSD1
 
-<a id="cl2-st600"></a>Izvršna stopa za zapise/Kuponska stopa za obveznice1
+<a id="cl3-st593"></a>Izvršna stopa za zapise/Kuponska stopa za obveznice1
 
-<a id="cl2-st601"></a>-petogodišnje obveznice1
+<a id="cl3-st594"></a>-petogodišnje obveznice1
 
-<a id="cl2-st602"></a>4,50%1
+<a id="cl3-st595"></a>4,50%1
 
-<a id="cl2-st603"></a>-sedmogodišnje obveznice1
+<a id="cl3-st596"></a>-sedmogodišnje obveznice1
 
-<a id="cl2-st604"></a>4,50%1
+<a id="cl3-st597"></a>4,50%1
 
-<a id="cl2-st605"></a>-osmogodišnje obveznice1
+<a id="cl3-st598"></a>-osmogodišnje obveznice1
 
-<a id="cl2-st606"></a>7,00%1
+<a id="cl3-st599"></a>7,00%1
 
-<a id="cl2-st607"></a>-desetogodišnje obveznice1
+<a id="cl3-st600"></a>-desetogodišnje obveznice1
 
-<a id="cl2-st608"></a>5,875%1
+<a id="cl3-st601"></a>5,875%1
 
-<a id="cl2-st609"></a>-desetipogodišnje obveznice1
+<a id="cl3-st602"></a>-desetipogodišnje obveznice1
 
-<a id="cl2-st610"></a>5,25%1
+<a id="cl3-st603"></a>5,25%1
 
-<a id="cl2-st611"></a>-dvanaestipogodišnje obveznice1
+<a id="cl3-st604"></a>-dvanaestipogodišnje obveznice1
 
-<a id="cl2-st612"></a>4,50%1
+<a id="cl3-st605"></a>4,50%1
 
-<a id="cl2-st613"></a>1.91
+<a id="cl3-st606"></a>1.91
 
-<a id="cl2-st614"></a>Hartije od vrednosti emitovane na domaćem finansijskom tržištu u evrima1
+<a id="cl3-st607"></a>Hartije od vrednosti emitovane na domaćem finansijskom tržištu u evrima1
 
-<a id="cl2-st615"></a>1.726.903.0001
+<a id="cl3-st608"></a>1.726.903.0001
 
-<a id="cl2-st616"></a>202.686.087.0391
+<a id="cl3-st609"></a>202.686.087.0391
 
-<a id="cl2-st617"></a>Prvi datum otplate glavnice1
+<a id="cl3-st610"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st618"></a>-1
+<a id="cl3-st611"></a>-1
 
-<a id="cl2-st619"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st612"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st620"></a>-1
+<a id="cl3-st613"></a>-1
 
-<a id="cl2-st621"></a>Rata glavnice (nominalna vrednost) za 2026. god.1
+<a id="cl3-st614"></a>Rata glavnice (nominalna vrednost) za 2026. god.1
 
-<a id="cl2-st622"></a>264.278.000 EUR1
+<a id="cl3-st615"></a>264.278.000 EUR1
 
-<a id="cl2-st623"></a>Izvršna stopa za zapise/Kuponska stopa za obveznice1
+<a id="cl3-st616"></a>Izvršna stopa za zapise/Kuponska stopa za obveznice1
 
-<a id="cl2-st624"></a>-trogodišnje obveznice1
+<a id="cl3-st617"></a>-trogodišnje obveznice1
 
-<a id="cl2-st625"></a>4,25%1
+<a id="cl3-st618"></a>4,25%1
 
-<a id="cl2-st626"></a>-desetogodišnje obveznice1
+<a id="cl3-st619"></a>-desetogodišnje obveznice1
 
-<a id="cl2-st627"></a>3,25%-3,50%1
+<a id="cl3-st620"></a>3,25%-3,50%1
 
-<a id="cl2-st628"></a>-dvanaestogodišnje obveznice1
+<a id="cl3-st621"></a>-dvanaestogodišnje obveznice1
 
-<a id="cl2-st629"></a>1,50%-5,00%1
+<a id="cl3-st622"></a>1,50%-5,00%1
 
-<a id="cl2-st630"></a>-petnaestogodišnje obveznice1
+<a id="cl3-st623"></a>-petnaestogodišnje obveznice1
 
-<a id="cl2-st631"></a>3,50%-5,10%1
+<a id="cl3-st624"></a>3,50%-5,10%1
 
-<a id="cl2-st632"></a>-dvadesetogodišnje obveznice1
+<a id="cl3-st625"></a>-dvadesetogodišnje obveznice1
 
-<a id="cl2-st633"></a>2,25%-3,50%1
+<a id="cl3-st626"></a>2,25%-3,50%1
 
-<a id="cl2-st634"></a>-dvadesetpetogodišnje obveznice1
+<a id="cl3-st627"></a>-dvadesetpetogodišnje obveznice1
 
-<a id="cl2-st635"></a>2,30%1
+<a id="cl3-st628"></a>2,30%1
 
-<a id="cl2-st636"></a>1.101
+<a id="cl3-st629"></a>1.101
 
-<a id="cl2-st637"></a>Državne obveznice emitovane radi regulisanja obaveza po osnovu obeštećenja za oduzetu imovinu1
+<a id="cl3-st630"></a>Državne obveznice emitovane radi regulisanja obaveza po osnovu obeštećenja za oduzetu imovinu1
 
-<a id="cl2-st638"></a>191.419.3261
+<a id="cl3-st631"></a>191.419.3261
 
-<a id="cl2-st639"></a>22.466.828.9151
+<a id="cl3-st632"></a>22.466.828.9151
 
-<a id="cl2-st640"></a>Prvi datum otplate glavnice1
+<a id="cl3-st633"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st641"></a>14.01.2023.1
+<a id="cl3-st634"></a>14.01.2023.1
 
-<a id="cl2-st642"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st635"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st643"></a>-1
+<a id="cl3-st636"></a>-1
 
-<a id="cl2-st644"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st637"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st645"></a>22.894.515 EUR1
+<a id="cl3-st638"></a>22.894.515 EUR1
 
-<a id="cl2-st646"></a>Kamatna stopa1
+<a id="cl3-st639"></a>Kamatna stopa1
 
-<a id="cl2-st647"></a>2,00%1
+<a id="cl3-st640"></a>2,00%1
 
-<a id="cl2-st648"></a>1.111
+<a id="cl3-st641"></a>1.111
 
-<a id="cl2-st649"></a>Dug po osnovu prenosa Republici Srbiji obaveza Vojvođanske banke a.d. Novi Sad prema NBS po osnovu odobrenog kredita za likvidnost iz primarne emisije1
+<a id="cl3-st642"></a>Dug po osnovu prenosa Republici Srbiji obaveza Vojvođanske banke a.d. Novi Sad prema NBS po osnovu odobrenog kredita za likvidnost iz primarne emisije1
 
-<a id="cl2-st650"></a>5.533.7761
+<a id="cl3-st643"></a>5.533.7761
 
-<a id="cl2-st651"></a>649.497.5841
+<a id="cl3-st644"></a>649.497.5841
 
-<a id="cl2-st652"></a>Prvi datum otplate glavnice1
+<a id="cl3-st645"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st653"></a>-1
+<a id="cl3-st646"></a>-1
 
-<a id="cl2-st654"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st647"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st655"></a>-1
+<a id="cl3-st648"></a>-1
 
-<a id="cl2-st656"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st649"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st657"></a>-1
+<a id="cl3-st650"></a>-1
 
-<a id="cl2-st658"></a>Kamatna stopa1
+<a id="cl3-st651"></a>Kamatna stopa1
 
-<a id="cl2-st659"></a>-1
+<a id="cl3-st652"></a>-1
 
-<a id="cl2-st660"></a>1.121
+<a id="cl3-st653"></a>1.121
 
-<a id="cl2-st661"></a>Obaveze SRJ prema NBS po osnovu Ugovora G. Br. 840 od 26. septembra 1995. godine1
+<a id="cl3-st654"></a>Obaveze SRJ prema NBS po osnovu Ugovora G. Br. 840 od 26. septembra 1995. godine1
 
-<a id="cl2-st662"></a>2.218.1711
+<a id="cl3-st655"></a>2.218.1711
 
-<a id="cl2-st663"></a>260.346.1201
+<a id="cl3-st656"></a>260.346.1201
 
-<a id="cl2-st664"></a>Prvi datum otplate glavnice1
+<a id="cl3-st657"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st665"></a>-1
+<a id="cl3-st658"></a>-1
 
-<a id="cl2-st666"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st659"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st667"></a>-1
+<a id="cl3-st660"></a>-1
 
-<a id="cl2-st668"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st661"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st669"></a>-1
+<a id="cl3-st662"></a>-1
 
-<a id="cl2-st670"></a>Kamatna stopa1
+<a id="cl3-st663"></a>Kamatna stopa1
 
-<a id="cl2-st671"></a>-1
+<a id="cl3-st664"></a>-1
 
-<a id="cl2-st672"></a>1.131
+<a id="cl3-st665"></a>1.131
 
-<a id="cl2-st673"></a>Obaveze SRJ prema NBS po osnovu Ugovora G. Br. 132 od 23. februara 2000. godine1
+<a id="cl3-st666"></a>Obaveze SRJ prema NBS po osnovu Ugovora G. Br. 132 od 23. februara 2000. godine1
 
-<a id="cl2-st674"></a>28.944.7151
+<a id="cl3-st667"></a>28.944.7151
 
-<a id="cl2-st675"></a>3.397.232.5411
+<a id="cl3-st668"></a>3.397.232.5411
 
-<a id="cl2-st676"></a>Prvi datum otplate glavnice1
+<a id="cl3-st669"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st677"></a>-1
+<a id="cl3-st670"></a>-1
 
-<a id="cl2-st678"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st671"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st679"></a>-1
+<a id="cl3-st672"></a>-1
 
-<a id="cl2-st680"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st673"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st681"></a>-1
+<a id="cl3-st674"></a>-1
 
-<a id="cl2-st682"></a>Kamatna stopa1
+<a id="cl3-st675"></a>Kamatna stopa1
 
-<a id="cl2-st683"></a>-1
+<a id="cl3-st676"></a>-1
 
-<a id="cl2-st684"></a>1.141
+<a id="cl3-st677"></a>1.141
 
-<a id="cl2-st685"></a>UniCredit Bank Srbija a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st678"></a>UniCredit Bank Srbija a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st686"></a>48.089.9221
+<a id="cl3-st679"></a>48.089.9221
 
-<a id="cl2-st687"></a>5.644.299.7741
+<a id="cl3-st680"></a>5.644.299.7741
 
-<a id="cl2-st688"></a>Prvi datum otplate glavnice1
+<a id="cl3-st681"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st689"></a>30.06.2023.1
+<a id="cl3-st682"></a>30.06.2023.1
 
-<a id="cl2-st690"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st683"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st691"></a>31.12.2029.1
+<a id="cl3-st684"></a>31.12.2029.1
 
-<a id="cl2-st692"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st685"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st693"></a>1.612.657.078 RSD1
+<a id="cl3-st686"></a>1.612.657.078 RSD1
 
-<a id="cl2-st694"></a>Kamatna stopa1
+<a id="cl3-st687"></a>Kamatna stopa1
 
-<a id="cl2-st695"></a>3M BELIBOR + 2,70%1
+<a id="cl3-st688"></a>3M BELIBOR + 2,70%1
 
-<a id="cl2-st696"></a>1.151
+<a id="cl3-st689"></a>1.151
 
-<a id="cl2-st697"></a>OTP banka Srbija a.d. Novi Sad – Projekat rekonstrukcije i modernizacije železničke pruge Subotica – Horgoš granica sa Mađarskom (Segedin)1
+<a id="cl3-st690"></a>OTP banka Srbija a.d. Novi Sad – Projekat rekonstrukcije i modernizacije železničke pruge Subotica – Horgoš granica sa Mađarskom (Segedin)1
 
-<a id="cl2-st698"></a>34.999.3351
+<a id="cl3-st691"></a>34.999.3351
 
-<a id="cl2-st699"></a>4.107.861.4881
+<a id="cl3-st692"></a>4.107.861.4881
 
-<a id="cl2-st700"></a>Prvi datum otplate glavnice1
+<a id="cl3-st693"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st701"></a>15.04.2024.1
+<a id="cl3-st694"></a>15.04.2024.1
 
-<a id="cl2-st702"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st695"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st703"></a>15.10.2028.1
+<a id="cl3-st696"></a>15.10.2028.1
 
-<a id="cl2-st704"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st697"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st705"></a>13.999.734 EUR1
+<a id="cl3-st698"></a>13.999.734 EUR1
 
-<a id="cl2-st706"></a>Kamatna stopa1
+<a id="cl3-st699"></a>Kamatna stopa1
 
-<a id="cl2-st707"></a>6M EURIBOR + 1,85%1
+<a id="cl3-st700"></a>6M EURIBOR + 1,85%1
 
-<a id="cl2-st708"></a>1.161
+<a id="cl3-st701"></a>1.161
 
-<a id="cl2-st709"></a>Banca Intesa a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st702"></a>Banca Intesa a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st710"></a>87.276.7291
+<a id="cl3-st703"></a>87.276.7291
 
-<a id="cl2-st711"></a>10.243.643.5251
+<a id="cl3-st704"></a>10.243.643.5251
 
-<a id="cl2-st712"></a>Prvi datum otplate glavnice1
+<a id="cl3-st705"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st713"></a>01.02.2024.1
+<a id="cl3-st706"></a>01.02.2024.1
 
-<a id="cl2-st714"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st707"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st715"></a>01.08.2031.1
+<a id="cl3-st708"></a>01.08.2031.1
 
-<a id="cl2-st716"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st709"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st717"></a>1.862.480.641 RSD1
+<a id="cl3-st710"></a>1.862.480.641 RSD1
 
-<a id="cl2-st718"></a>Kamatna stopa1
+<a id="cl3-st711"></a>Kamatna stopa1
 
-<a id="cl2-st719"></a>6M BELIBOR + 2,00%1
+<a id="cl3-st712"></a>6M BELIBOR + 2,00%1
 
-<a id="cl2-st720"></a>1.171
+<a id="cl3-st713"></a>1.171
 
-<a id="cl2-st721"></a>NLB Komercijalna banka a.d. Beograd – Projekat izgradnje puta IB reda, deonica brze saobraćajnice: Auto-put E-75 Beograd – Niš (petlja „Požarevac”) – Požarevac (Obilaznica) – Veliko Gradište – Golubac (Dunavska magistrala)1
+<a id="cl3-st714"></a>NLB Komercijalna banka a.d. Beograd – Projekat izgradnje puta IB reda, deonica brze saobraćajnice: Auto-put E-75 Beograd – Niš (petlja „Požarevac”) – Požarevac (Obilaznica) – Veliko Gradište – Golubac (Dunavska magistrala)1
 
-<a id="cl2-st722"></a>126.584.1431
+<a id="cl3-st715"></a>126.584.1431
 
-<a id="cl2-st723"></a>14.857.142.8501
+<a id="cl3-st716"></a>14.857.142.8501
 
-<a id="cl2-st724"></a>Prvi datum otplate glavnice1
+<a id="cl3-st717"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st725"></a>05.01.2026.1
+<a id="cl3-st718"></a>05.01.2026.1
 
-<a id="cl2-st726"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st719"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st727"></a>05.10.2032.1
+<a id="cl3-st720"></a>05.10.2032.1
 
-<a id="cl2-st728"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st721"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st729"></a>2.285.714.285 RSD1
+<a id="cl3-st722"></a>2.285.714.285 RSD1
 
-<a id="cl2-st730"></a>Kamatna stopa1
+<a id="cl3-st723"></a>Kamatna stopa1
 
-<a id="cl2-st731"></a>3M BELIBOR + 3,85%1
+<a id="cl3-st724"></a>3M BELIBOR + 3,85%1
 
-<a id="cl2-st732"></a>1.181
+<a id="cl3-st725"></a>1.181
 
-<a id="cl2-st733"></a>Banca Intesa a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st726"></a>Banca Intesa a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st734"></a>111.826.1361
+<a id="cl3-st727"></a>111.826.1361
 
-<a id="cl2-st735"></a>13.125.000.0001
+<a id="cl3-st728"></a>13.125.000.0001
 
-<a id="cl2-st736"></a>Prvi datum otplate glavnice1
+<a id="cl3-st729"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st737"></a>01.07.2025.1
+<a id="cl3-st730"></a>01.07.2025.1
 
-<a id="cl2-st738"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st731"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st739"></a>01.04.2033.1
+<a id="cl3-st732"></a>01.04.2033.1
 
-<a id="cl2-st740"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st733"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st741"></a>1.875.000.000 RSD1
+<a id="cl3-st734"></a>1.875.000.000 RSD1
 
-<a id="cl2-st742"></a>Kamatna stopa1
+<a id="cl3-st735"></a>Kamatna stopa1
 
-<a id="cl2-st743"></a>3M BELIBOR + 3,30%1
+<a id="cl3-st736"></a>3M BELIBOR + 3,30%1
 
-<a id="cl2-st744"></a>1.191
+<a id="cl3-st737"></a>1.191
 
-<a id="cl2-st745"></a>OTP Banka Srbija a.d. Novi Sad – Finansiranje projekta izgradnje brze saobraćajnice, deonica Požarevac – Golubac (Dunavska magistrala)1
+<a id="cl3-st738"></a>OTP Banka Srbija a.d. Novi Sad – Finansiranje projekta izgradnje brze saobraćajnice, deonica Požarevac – Golubac (Dunavska magistrala)1
 
-<a id="cl2-st746"></a>136.321.3841
+<a id="cl3-st739"></a>136.321.3841
 
-<a id="cl2-st747"></a>16.000.000.0001
+<a id="cl3-st740"></a>16.000.000.0001
 
-<a id="cl2-st748"></a>Prvi datum otplate glavnice1
+<a id="cl3-st741"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st749"></a>15.04.2027.1
+<a id="cl3-st742"></a>15.04.2027.1
 
-<a id="cl2-st750"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st743"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st751"></a>04.08.2033.1
+<a id="cl3-st744"></a>04.08.2033.1
 
-<a id="cl2-st752"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st745"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st753"></a>0 RSD1
+<a id="cl3-st746"></a>0 RSD1
 
-<a id="cl2-st754"></a>Kamatna stopa1
+<a id="cl3-st747"></a>Kamatna stopa1
 
-<a id="cl2-st755"></a>3M BELIBOR + 3,85%1
+<a id="cl3-st748"></a>3M BELIBOR + 3,85%1
 
-<a id="cl2-st756"></a>1.201
+<a id="cl3-st749"></a>1.201
 
-<a id="cl2-st757"></a>UniCredit Bank Srbija a.d. Beograd – Izgradnja linijske infrastrukture – Nacionalni stadion1
+<a id="cl3-st750"></a>UniCredit Bank Srbija a.d. Beograd – Izgradnja linijske infrastrukture – Nacionalni stadion1
 
-<a id="cl2-st758"></a>88.608.9001
+<a id="cl3-st751"></a>88.608.9001
 
-<a id="cl2-st759"></a>10.400.000.0001
+<a id="cl3-st752"></a>10.400.000.0001
 
-<a id="cl2-st760"></a>Prvi datum otplate glavnice1
+<a id="cl3-st753"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st761"></a>27.04.2026.1
+<a id="cl3-st754"></a>27.04.2026.1
 
-<a id="cl2-st762"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st755"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st763"></a>27.10.2032.1
+<a id="cl3-st756"></a>27.10.2032.1
 
-<a id="cl2-st764"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st757"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st765"></a>1.600.000.000 RSD1
+<a id="cl3-st758"></a>1.600.000.000 RSD1
 
-<a id="cl2-st766"></a>Kamatna stopa1
+<a id="cl3-st759"></a>Kamatna stopa1
 
-<a id="cl2-st767"></a>6M BELIBOR + 3,30%1
+<a id="cl3-st760"></a>6M BELIBOR + 3,30%1
 
-<a id="cl2-st768"></a>1.211
+<a id="cl3-st761"></a>1.211
 
-<a id="cl2-st769"></a>NLB Komercijalna banka a.d. Beograd – Izgradnja obilaznice oko Kragujevca1
+<a id="cl3-st762"></a>NLB Komercijalna banka a.d. Beograd – Izgradnja obilaznice oko Kragujevca1
 
-<a id="cl2-st770"></a>71.568.7271
+<a id="cl3-st763"></a>71.568.7271
 
-<a id="cl2-st771"></a>8.400.000.0001
+<a id="cl3-st764"></a>8.400.000.0001
 
-<a id="cl2-st772"></a>Prvi datum otplate glavnice1
+<a id="cl3-st765"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st773"></a>05.01.2027.1
+<a id="cl3-st766"></a>05.01.2027.1
 
-<a id="cl2-st774"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st767"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st775"></a>05.01.2034.1
+<a id="cl3-st768"></a>05.01.2034.1
 
-<a id="cl2-st776"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st769"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st777"></a>0 RSD1
+<a id="cl3-st770"></a>0 RSD1
 
-<a id="cl2-st778"></a>Kamatna stopa1
+<a id="cl3-st771"></a>Kamatna stopa1
 
-<a id="cl2-st779"></a>3M BELIBOR + 3,10%1
+<a id="cl3-st772"></a>3M BELIBOR + 3,10%1
 
-<a id="cl2-st780"></a>1.221
+<a id="cl3-st773"></a>1.221
 
-<a id="cl2-st781"></a>Banka Poštanska Štedionica a.d. -
+<a id="cl3-st774"></a>Banka Poštanska Štedionica a.d. -
 
-<a id="cl2-st782"></a>Izgradnja linijske infrastrukture – Nacionalni stadion1
+<a id="cl3-st775"></a>Izgradnja linijske infrastrukture – Nacionalni stadion1
 
-<a id="cl2-st783"></a>95.424.9691
+<a id="cl3-st776"></a>95.424.9691
 
-<a id="cl2-st784"></a>11.200.000.0001
+<a id="cl3-st777"></a>11.200.000.0001
 
-<a id="cl2-st785"></a>Prvi datum otplate glavnice1
+<a id="cl3-st778"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st786"></a>24.10.2026.1
+<a id="cl3-st779"></a>24.10.2026.1
 
-<a id="cl2-st787"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st780"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st788"></a>04.04.2033.1
+<a id="cl3-st781"></a>04.04.2033.1
 
-<a id="cl2-st789"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st782"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st790"></a>800.000.000 RSD1
+<a id="cl3-st783"></a>800.000.000 RSD1
 
-<a id="cl2-st791"></a>Kamatna stopa1
+<a id="cl3-st784"></a>Kamatna stopa1
 
-<a id="cl2-st792"></a>6M BELIBOR + 3,30%1
+<a id="cl3-st785"></a>6M BELIBOR + 3,30%1
 
-<a id="cl2-st793"></a>1.231
+<a id="cl3-st786"></a>1.231
 
-<a id="cl2-st794"></a>OTP Banka Srbija a.d. Novi Sad -
+<a id="cl3-st787"></a>OTP Banka Srbija a.d. Novi Sad -
 
-<a id="cl2-st795"></a>Izgradnja obilaznice oko Kragujevca1
+<a id="cl3-st788"></a>Izgradnja obilaznice oko Kragujevca1
 
-<a id="cl2-st796"></a>70.508.4671
+<a id="cl3-st789"></a>70.508.4671
 
-<a id="cl2-st797"></a>8.275.557.6221
+<a id="cl3-st790"></a>8.275.557.6221
 
-<a id="cl2-st798"></a>Prvi datum otplate glavnice1
+<a id="cl3-st791"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st799"></a>15.10.2027.1
+<a id="cl3-st792"></a>15.10.2027.1
 
-<a id="cl2-st800"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st793"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st801"></a>08.08.2034.1
+<a id="cl3-st794"></a>08.08.2034.1
 
-<a id="cl2-st802"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st795"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st803"></a>0 RSD1
+<a id="cl3-st796"></a>0 RSD1
 
-<a id="cl2-st804"></a>Kamatna stopa1
+<a id="cl3-st797"></a>Kamatna stopa1
 
-<a id="cl2-st805"></a>3M BELIBOR + 3,05%1
+<a id="cl3-st798"></a>3M BELIBOR + 3,05%1
 
-<a id="cl2-st806"></a>1.241
+<a id="cl3-st799"></a>1.241
 
-<a id="cl2-st807"></a>Banka Poštanska Štedionica a.d. – Projekat izgradnje urbane infrastrukture i nacionalnog stadiona sa pristupnim saobraćajnicama1
+<a id="cl3-st800"></a>Banka Poštanska Štedionica a.d. – Projekat izgradnje urbane infrastrukture i nacionalnog stadiona sa pristupnim saobraćajnicama1
 
-<a id="cl2-st808"></a>143.211.4281
+<a id="cl3-st801"></a>143.211.4281
 
-<a id="cl2-st809"></a>16.808.682.3021
+<a id="cl3-st802"></a>16.808.682.3021
 
-<a id="cl2-st810"></a>Prvi datum otplate glavnice1
+<a id="cl3-st803"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st811"></a>08.11.2027.1
+<a id="cl3-st804"></a>08.11.2027.1
 
-<a id="cl2-st812"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st805"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st813"></a>08.08.2035.1
+<a id="cl3-st806"></a>08.08.2035.1
 
-<a id="cl2-st814"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st807"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st815"></a>0 RSD1
+<a id="cl3-st808"></a>0 RSD1
 
-<a id="cl2-st816"></a>Kamatna stopa1
+<a id="cl3-st809"></a>Kamatna stopa1
 
-<a id="cl2-st817"></a>3M BELIBOR + 2,90%1
+<a id="cl3-st810"></a>3M BELIBOR + 2,90%1
 
-<a id="cl2-st818"></a>1.251
+<a id="cl3-st811"></a>1.251
 
-<a id="cl2-st819"></a>UniCredit Bank Srbija a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st812"></a>UniCredit Bank Srbija a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st820"></a>99.685.0121
+<a id="cl3-st813"></a>99.685.0121
 
-<a id="cl2-st821"></a>11.700.000.0001
+<a id="cl3-st814"></a>11.700.000.0001
 
-<a id="cl2-st822"></a>Prvi datum otplate glavnice1
+<a id="cl3-st815"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st823"></a>08.02.2027.1
+<a id="cl3-st816"></a>08.02.2027.1
 
-<a id="cl2-st824"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st817"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st825"></a>08.08.2033.1
+<a id="cl3-st818"></a>08.08.2033.1
 
-<a id="cl2-st826"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st819"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st827"></a>0 RSD1
+<a id="cl3-st820"></a>0 RSD1
 
-<a id="cl2-st828"></a>Kamatna stopa1
+<a id="cl3-st821"></a>Kamatna stopa1
 
-<a id="cl2-st829"></a>6M BELIBOR + 2,90%1
+<a id="cl3-st822"></a>6M BELIBOR + 2,90%1
 
-<a id="cl2-st830"></a>1.261
+<a id="cl3-st823"></a>1.261
 
-<a id="cl2-st831"></a>Banca Intesa a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st824"></a>Banca Intesa a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st832"></a>127.801.2981
+<a id="cl3-st825"></a>127.801.2981
 
-<a id="cl2-st833"></a>15.000.000.0001
+<a id="cl3-st826"></a>15.000.000.0001
 
-<a id="cl2-st834"></a>Prvi datum otplate glavnice1
+<a id="cl3-st827"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st835"></a>01.07.2026.1
+<a id="cl3-st828"></a>01.07.2026.1
 
-<a id="cl2-st836"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st829"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st837"></a>01.07.2034.1
+<a id="cl3-st830"></a>01.07.2034.1
 
-<a id="cl2-st838"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st831"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st839"></a>937.500.000 RSD1
+<a id="cl3-st832"></a>937.500.000 RSD1
 
-<a id="cl2-st840"></a>Kamatna stopa1
+<a id="cl3-st833"></a>Kamatna stopa1
 
-<a id="cl2-st841"></a>3M BELIBOR + 2,90%1
+<a id="cl3-st834"></a>3M BELIBOR + 2,90%1
 
-<a id="cl2-st842"></a>1.271
+<a id="cl3-st835"></a>1.271
 
-<a id="cl2-st843"></a>Banka Poštanska Štedionica a.d. – Izgradnja saobraćajnice sa infrastrukturom na Makiškom polju1
+<a id="cl3-st836"></a>Banka Poštanska Štedionica a.d. – Izgradnja saobraćajnice sa infrastrukturom na Makiškom polju1
 
-<a id="cl2-st844"></a>15.697.4371
+<a id="cl3-st837"></a>15.697.4371
 
-<a id="cl2-st845"></a>1.842.403.4531
+<a id="cl3-st838"></a>1.842.403.4531
 
-<a id="cl2-st846"></a>Prvi datum otplate glavnice1
+<a id="cl3-st839"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st847"></a>06.06.2030.1
+<a id="cl3-st840"></a>06.06.2030.1
 
-<a id="cl2-st848"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st841"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st849"></a>06.03.2040.1
+<a id="cl3-st842"></a>06.03.2040.1
 
-<a id="cl2-st850"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st843"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st851"></a>0 RSD1
+<a id="cl3-st844"></a>0 RSD1
 
-<a id="cl2-st852"></a>Kamatna stopa1
+<a id="cl3-st845"></a>Kamatna stopa1
 
-<a id="cl2-st853"></a>3M BELIBOR + 2,50%1
+<a id="cl3-st846"></a>3M BELIBOR + 2,50%1
 
-<a id="cl2-st854"></a>1.281
+<a id="cl3-st847"></a>1.281
 
-<a id="cl2-st855"></a>Banka Poštanska Štedionica a.d. – Projekat izgradnje tunelske veze između Karađorđeve ulice i Dunavske padine1
+<a id="cl3-st848"></a>Banka Poštanska Štedionica a.d. – Projekat izgradnje tunelske veze između Karađorđeve ulice i Dunavske padine1
 
-<a id="cl2-st856"></a>42.391.8661
+<a id="cl3-st849"></a>42.391.8661
 
-<a id="cl2-st857"></a>4.975.520.6131
+<a id="cl3-st850"></a>4.975.520.6131
 
-<a id="cl2-st858"></a>Prvi datum otplate glavnice1
+<a id="cl3-st851"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st859"></a>06.03.2029.1
+<a id="cl3-st852"></a>06.03.2029.1
 
-<a id="cl2-st860"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st853"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st861"></a>06.12.2034.1
+<a id="cl3-st854"></a>06.12.2034.1
 
-<a id="cl2-st862"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st855"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st863"></a>0 RSD1
+<a id="cl3-st856"></a>0 RSD1
 
-<a id="cl2-st864"></a>Kamatna stopa1
+<a id="cl3-st857"></a>Kamatna stopa1
 
-<a id="cl2-st865"></a>3M BELIBOR + 2,50%1
+<a id="cl3-st858"></a>3M BELIBOR + 2,50%1
 
-<a id="cl2-st866"></a>1.291
+<a id="cl3-st859"></a>1.291
 
-<a id="cl2-st867"></a>UniCredit Bank Srbija a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st860"></a>UniCredit Bank Srbija a.d. Beograd – Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st868"></a>45.664.5351
+<a id="cl3-st861"></a>45.664.5351
 
-<a id="cl2-st869"></a>5.359.632.7581
+<a id="cl3-st862"></a>5.359.632.7581
 
-<a id="cl2-st870"></a>Prvi datum otplate glavnice1
+<a id="cl3-st863"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st871"></a>14.09.2027.1
+<a id="cl3-st864"></a>14.09.2027.1
 
-<a id="cl2-st872"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st865"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st873"></a>14.03.2034.1
+<a id="cl3-st866"></a>14.03.2034.1
 
-<a id="cl2-st874"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st867"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st875"></a>0 RSD1
+<a id="cl3-st868"></a>0 RSD1
 
-<a id="cl2-st876"></a>Kamatna stopa1
+<a id="cl3-st869"></a>Kamatna stopa1
 
-<a id="cl2-st877"></a>6M BELIBOR + 2,50%1
+<a id="cl3-st870"></a>6M BELIBOR + 2,50%1
 
-<a id="cl2-st878"></a>1.301
+<a id="cl3-st871"></a>1.301
 
-<a id="cl2-st879"></a>Banca Intesa a.d. Beograd -Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
+<a id="cl3-st872"></a>Banca Intesa a.d. Beograd -Finansiranje projekta izgradnje saobraćajnice – Ruma – Šabac – Loznica1
 
-<a id="cl2-st880"></a>53.991.2281
+<a id="cl3-st873"></a>53.991.2281
 
-<a id="cl2-st881"></a>6.336.934.2691
+<a id="cl3-st874"></a>6.336.934.2691
 
-<a id="cl2-st882"></a>Prvi datum otplate glavnice1
+<a id="cl3-st875"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st883"></a>01.04.2027.1
+<a id="cl3-st876"></a>01.04.2027.1
 
-<a id="cl2-st884"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st877"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st885"></a>01.01.2035.1
+<a id="cl3-st878"></a>01.01.2035.1
 
-<a id="cl2-st886"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st879"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st887"></a>0 RSD1
+<a id="cl3-st880"></a>0 RSD1
 
-<a id="cl2-st888"></a>Kamatna stopa1
+<a id="cl3-st881"></a>Kamatna stopa1
 
-<a id="cl2-st889"></a>3M BELIBOR + 2,50%1
+<a id="cl3-st882"></a>3M BELIBOR + 2,50%1
 
-<a id="cl2-st890"></a>1.311
+<a id="cl3-st883"></a>1.311
 
-<a id="cl2-st891"></a>OTP Banka Srbija a.d. Novi Sad – Finansiranje projekta izgradnje brze saobraćajnice, deonica Požarevac – Golubac (Dunavska magistrala)1
+<a id="cl3-st884"></a>OTP Banka Srbija a.d. Novi Sad – Finansiranje projekta izgradnje brze saobraćajnice, deonica Požarevac – Golubac (Dunavska magistrala)1
 
-<a id="cl2-st892"></a>99.560.1401
+<a id="cl3-st885"></a>99.560.1401
 
-<a id="cl2-st893"></a>11.685.343.7911
+<a id="cl3-st886"></a>11.685.343.7911
 
-<a id="cl2-st894"></a>Prvi datum otplate glavnice1
+<a id="cl3-st887"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st895"></a>14.09.2028.1
+<a id="cl3-st888"></a>14.09.2028.1
 
-<a id="cl2-st896"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st889"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st897"></a>14.03.2035.1
+<a id="cl3-st890"></a>14.03.2035.1
 
-<a id="cl2-st898"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st891"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st899"></a>0 RSD1
+<a id="cl3-st892"></a>0 RSD1
 
-<a id="cl2-st900"></a>Kamatna stopa1
+<a id="cl3-st893"></a>Kamatna stopa1
 
-<a id="cl2-st901"></a>3M BELIBOR + 2,50%1
+<a id="cl3-st894"></a>3M BELIBOR + 2,50%1
 
-<a id="cl2-st902"></a>1.321
+<a id="cl3-st895"></a>1.321
 
-<a id="cl2-st903"></a>NLB Komercijalna banka a.d. Beograd – Projektovanje i izvođenje radova na izgradnji Autoputa Beograd-Zrenjanin-Novi Sad1
+<a id="cl3-st896"></a>NLB Komercijalna banka a.d. Beograd – Projektovanje i izvođenje radova na izgradnji Autoputa Beograd-Zrenjanin-Novi Sad1
 
-<a id="cl2-st904"></a>121.953.1121
+<a id="cl3-st897"></a>121.953.1121
 
-<a id="cl2-st905"></a>14.313.600.2241
+<a id="cl3-st898"></a>14.313.600.2241
 
-<a id="cl2-st906"></a>Prvi datum otplate glavnice1
+<a id="cl3-st899"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st907"></a>05.07.2029.1
+<a id="cl3-st900"></a>05.07.2029.1
 
-<a id="cl2-st908"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st901"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st909"></a>05.04.2036.1
+<a id="cl3-st902"></a>05.04.2036.1
 
-<a id="cl2-st910"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st903"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st911"></a>0 RSD1
+<a id="cl3-st904"></a>0 RSD1
 
-<a id="cl2-st912"></a>Kamatna stopa1
+<a id="cl3-st905"></a>Kamatna stopa1
 
-<a id="cl2-st913"></a>3M BELIBOR + 2,50%1
+<a id="cl3-st906"></a>3M BELIBOR + 2,50%1
 
-<a id="cl2-st914"></a>UKUPNO DIREKTNE OBAVEZE -UNUTRAŠNJI DUG1
+<a id="cl3-st907"></a>UKUPNO DIREKTNE OBAVEZE -UNUTRAŠNJI DUG1
 
-<a id="cl2-st915"></a>10.933.277.0951
+<a id="cl3-st908"></a>10.933.277.0951
 
-<a id="cl2-st916"></a>1.283.235.452.9671
+<a id="cl3-st909"></a>1.283.235.452.9671
 
-<a id="cl2-st917"></a>II. Direktne obaveze – spoljni dug1
+<a id="cl3-st910"></a>II. Direktne obaveze – spoljni dug1
 
-<a id="cl2-st918"></a>IBRD1
+<a id="cl3-st911"></a>IBRD1
 
-<a id="cl2-st919"></a>1.11
+<a id="cl3-st912"></a>1.11
 
-<a id="cl2-st920"></a>IBRD – Konsolidacioni zajam A1
+<a id="cl3-st913"></a>IBRD – Konsolidacioni zajam A1
 
-<a id="cl2-st921"></a>102.790.6811
+<a id="cl3-st914"></a>102.790.6811
 
-<a id="cl2-st922"></a>12.064.511.4181
+<a id="cl3-st915"></a>12.064.511.4181
 
-<a id="cl2-st923"></a>Prvi datum otplate glavnice1
+<a id="cl3-st916"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st924"></a>15.03.2005.1
+<a id="cl3-st917"></a>15.03.2005.1
 
-<a id="cl2-st925"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st918"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st926"></a>15.09.2031.1
+<a id="cl3-st919"></a>15.09.2031.1
 
-<a id="cl2-st927"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st920"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st928"></a>18.810.742 EUR1
+<a id="cl3-st921"></a>18.810.742 EUR1
 
-<a id="cl2-st929"></a>Kamatna stopa1
+<a id="cl3-st922"></a>Kamatna stopa1
 
-<a id="cl2-st930"></a>G1, G2 = 6M EURIBOR + 0,55%, G3=5,81%1
+<a id="cl3-st923"></a>G1, G2 = 6M EURIBOR + 0,55%, G3=5,81%1
 
-<a id="cl2-st931"></a>1.21
+<a id="cl3-st924"></a>1.21
 
-<a id="cl2-st932"></a>IBRD – Konsolidacioni zajam B1
+<a id="cl3-st925"></a>IBRD – Konsolidacioni zajam B1
 
-<a id="cl2-st933"></a>195.333.9461
+<a id="cl3-st926"></a>195.333.9461
 
-<a id="cl2-st934"></a>22.926.286.6231
+<a id="cl3-st927"></a>22.926.286.6231
 
-<a id="cl2-st935"></a>Prvi datum otplate glavnice1
+<a id="cl3-st928"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st936"></a>15.06.2005.1
+<a id="cl3-st929"></a>15.06.2005.1
 
-<a id="cl2-st937"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st930"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st938"></a>15.12.2031.1
+<a id="cl3-st931"></a>15.12.2031.1
 
-<a id="cl2-st939"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st932"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st940"></a>35.746.203 EUR1
+<a id="cl3-st933"></a>35.746.203 EUR1
 
-<a id="cl2-st941"></a>Kamatna stopa1
+<a id="cl3-st934"></a>Kamatna stopa1
 
-<a id="cl2-st942"></a>G1, G2= 6M EURIBOR + 0,55%, G3=5,79%1
+<a id="cl3-st935"></a>G1, G2= 6M EURIBOR + 0,55%, G3=5,79%1
 
-<a id="cl2-st943"></a>1.31
+<a id="cl3-st936"></a>1.31
 
-<a id="cl2-st944"></a>IBRD – Programski zajam za razvoj privatnog i finansijskog sektora1
+<a id="cl3-st937"></a>IBRD – Programski zajam za razvoj privatnog i finansijskog sektora1
 
-<a id="cl2-st945"></a>8.704.0601
+<a id="cl3-st938"></a>8.704.0601
 
-<a id="cl2-st946"></a>1.021.592.8901
+<a id="cl3-st939"></a>1.021.592.8901
 
-<a id="cl2-st947"></a>Prvi datum otplate glavnice1
+<a id="cl3-st940"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st948"></a>01.09.2017.1
+<a id="cl3-st941"></a>01.09.2017.1
 
-<a id="cl2-st949"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st942"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st950"></a>01.03.2029.1
+<a id="cl3-st943"></a>01.03.2029.1
 
-<a id="cl2-st951"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st944"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st952"></a>2.910.660 EUR1
+<a id="cl3-st945"></a>2.910.660 EUR1
 
-<a id="cl2-st953"></a>Kamatna stopa1
+<a id="cl3-st946"></a>Kamatna stopa1
 
-<a id="cl2-st954"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st947"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st955"></a>1.41
+<a id="cl3-st948"></a>1.41
 
-<a id="cl2-st956"></a>IBRD – Projekat autoput Koridor 101
+<a id="cl3-st949"></a>IBRD – Projekat autoput Koridor 101
 
-<a id="cl2-st957"></a>69.017.8541
+<a id="cl3-st950"></a>69.017.8541
 
-<a id="cl2-st958"></a>8.100.604.8051
+<a id="cl3-st951"></a>8.100.604.8051
 
-<a id="cl2-st959"></a>Prvi datum otplate glavnice1
+<a id="cl3-st952"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st960"></a>15.10.2017.1
+<a id="cl3-st953"></a>15.10.2017.1
 
-<a id="cl2-st961"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st954"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st962"></a>15.04.2029.1
+<a id="cl3-st955"></a>15.04.2029.1
 
-<a id="cl2-st963"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st956"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st964"></a>23.078.617 EUR1
+<a id="cl3-st957"></a>23.078.617 EUR1
 
-<a id="cl2-st965"></a>Kamatna stopa1
+<a id="cl3-st958"></a>Kamatna stopa1
 
-<a id="cl2-st966"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st959"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st967"></a>1.51
+<a id="cl3-st960"></a>1.51
 
-<a id="cl2-st968"></a>IBRD – Drugi programski zajam za razvoj privatnog i finansijskog sektora1
+<a id="cl3-st961"></a>IBRD – Drugi programski zajam za razvoj privatnog i finansijskog sektora1
 
-<a id="cl2-st969"></a>20.609.8801
+<a id="cl3-st962"></a>20.609.8801
 
-<a id="cl2-st970"></a>2.418.975.4331
+<a id="cl3-st963"></a>2.418.975.4331
 
-<a id="cl2-st971"></a>Prvi datum otplate glavnice1
+<a id="cl3-st964"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st972"></a>01.02.2018.1
+<a id="cl3-st965"></a>01.02.2018.1
 
-<a id="cl2-st973"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st966"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st974"></a>01.08.2029.1
+<a id="cl3-st967"></a>01.08.2029.1
 
-<a id="cl2-st975"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st968"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st976"></a>5.904.720 EUR1
+<a id="cl3-st969"></a>5.904.720 EUR1
 
-<a id="cl2-st977"></a>Kamatna stopa1
+<a id="cl3-st970"></a>Kamatna stopa1
 
-<a id="cl2-st978"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st971"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st979"></a>1.61
+<a id="cl3-st972"></a>1.61
 
-<a id="cl2-st980"></a>IBRD – Programski zajam za razvoj javnih finansija1
+<a id="cl3-st973"></a>IBRD – Programski zajam za razvoj javnih finansija1
 
-<a id="cl2-st981"></a>20.406.1101
+<a id="cl3-st974"></a>20.406.1101
 
-<a id="cl2-st982"></a>2.395.058.9891
+<a id="cl3-st975"></a>2.395.058.9891
 
-<a id="cl2-st983"></a>Prvi datum otplate glavnice1
+<a id="cl3-st976"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st984"></a>01.03.2018.1
+<a id="cl3-st977"></a>01.03.2018.1
 
-<a id="cl2-st985"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st978"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st986"></a>01.09.2029.1
+<a id="cl3-st979"></a>01.09.2029.1
 
-<a id="cl2-st987"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st980"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st988"></a>5.846.340 EUR1
+<a id="cl3-st981"></a>5.846.340 EUR1
 
-<a id="cl2-st989"></a>Kamatna stopa1
+<a id="cl3-st982"></a>Kamatna stopa1
 
-<a id="cl2-st990"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st983"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st991"></a>1.71
+<a id="cl3-st984"></a>1.71
 
-<a id="cl2-st992"></a>IBRD – Dodatno finansiranje projekat zdravstva1
+<a id="cl3-st985"></a>IBRD – Dodatno finansiranje projekat zdravstva1
 
-<a id="cl2-st993"></a>01
+<a id="cl3-st986"></a>01
 
-<a id="cl2-st994"></a>01
+<a id="cl3-st987"></a>01
 
-<a id="cl2-st995"></a>Prvi datum otplate glavnice1
+<a id="cl3-st988"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st996"></a>15.08.2014.1
+<a id="cl3-st989"></a>15.08.2014.1
 
-<a id="cl2-st997"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st990"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st998"></a>15.02.2026.1
+<a id="cl3-st991"></a>15.02.2026.1
 
-<a id="cl2-st999"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st992"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1000"></a>415.323 EUR1
+<a id="cl3-st993"></a>415.323 EUR1
 
-<a id="cl2-st1001"></a>Kamatna stopa1
+<a id="cl3-st994"></a>Kamatna stopa1
 
-<a id="cl2-st1002"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st995"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1003"></a>1.81
+<a id="cl3-st996"></a>1.81
 
-<a id="cl2-st1004"></a>IBRD – Drugi programski zajam za razvoj javnih finansija1
+<a id="cl3-st997"></a>IBRD – Drugi programski zajam za razvoj javnih finansija1
 
-<a id="cl2-st1005"></a>73.529.4121
+<a id="cl3-st998"></a>73.529.4121
 
-<a id="cl2-st1006"></a>8.630.124.9991
+<a id="cl3-st999"></a>8.630.124.9991
 
-<a id="cl2-st1007"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1000"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1008"></a>15.10.2026.1
+<a id="cl3-st1001"></a>15.10.2026.1
 
-<a id="cl2-st1009"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1002"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1010"></a>15.04.2031.1
+<a id="cl3-st1003"></a>15.04.2031.1
 
-<a id="cl2-st1011"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1004"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1012"></a>7.352.941 EUR1
+<a id="cl3-st1005"></a>7.352.941 EUR1
 
-<a id="cl2-st1013"></a>Kamatna stopa1
+<a id="cl3-st1006"></a>Kamatna stopa1
 
-<a id="cl2-st1014"></a>6M EURIBOR + 1,01%1
+<a id="cl3-st1007"></a>6M EURIBOR + 1,01%1
 
-<a id="cl2-st1015"></a>1.91
+<a id="cl3-st1008"></a>1.91
 
-<a id="cl2-st1016"></a>IBRD – Projekat rehabilitacije puteva i unapređenja bezbednosti saobraćaja1
+<a id="cl3-st1009"></a>IBRD – Projekat rehabilitacije puteva i unapređenja bezbednosti saobraćaja1
 
-<a id="cl2-st1017"></a>9.077.2251
+<a id="cl3-st1010"></a>9.077.2251
 
-<a id="cl2-st1018"></a>1.065.391.1901
+<a id="cl3-st1011"></a>1.065.391.1901
 
-<a id="cl2-st1019"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1012"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1020"></a>15.06.2018.1
+<a id="cl3-st1013"></a>15.06.2018.1
 
-<a id="cl2-st1021"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1014"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1022"></a>15.12.2027.1
+<a id="cl3-st1015"></a>15.12.2027.1
 
-<a id="cl2-st1023"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1016"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1024"></a>6.067.365 EUR1
+<a id="cl3-st1017"></a>6.067.365 EUR1
 
-<a id="cl2-st1025"></a>Kamatna stopa1
+<a id="cl3-st1018"></a>Kamatna stopa1
 
-<a id="cl2-st1026"></a>6M EURIBOR + 0,55%1
+<a id="cl3-st1019"></a>6M EURIBOR + 0,55%1
 
-<a id="cl2-st1027"></a>1.101
+<a id="cl3-st1020"></a>1.101
 
-<a id="cl2-st1028"></a>IBRD – Projekat hitne sanacije od poplava1
+<a id="cl3-st1021"></a>IBRD – Projekat hitne sanacije od poplava1
 
-<a id="cl2-st1029"></a>188.176.4031
+<a id="cl3-st1022"></a>188.176.4031
 
-<a id="cl2-st1030"></a>22.086.207.9571
+<a id="cl3-st1023"></a>22.086.207.9571
 
-<a id="cl2-st1031"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1024"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1032"></a>01.11.2023.1
+<a id="cl3-st1025"></a>01.11.2023.1
 
-<a id="cl2-st1033"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1026"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1034"></a>01.05.2044.1
+<a id="cl3-st1027"></a>01.05.2044.1
 
-<a id="cl2-st1035"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1028"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1036"></a>10.449.366 EUR1
+<a id="cl3-st1029"></a>10.449.366 EUR1
 
-<a id="cl2-st1037"></a>Kamatna stopa1
+<a id="cl3-st1030"></a>Kamatna stopa1
 
-<a id="cl2-st1038"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1031"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1039"></a>1.111
+<a id="cl3-st1032"></a>1.111
 
-<a id="cl2-st1040"></a>IBRD – Drugi Projekat razvoja zdravstva Srbije1
+<a id="cl3-st1033"></a>IBRD – Drugi Projekat razvoja zdravstva Srbije1
 
-<a id="cl2-st1041"></a>9.132.0771
+<a id="cl3-st1034"></a>9.132.0771
 
-<a id="cl2-st1042"></a>1.071.829.1671
+<a id="cl3-st1035"></a>1.071.829.1671
 
-<a id="cl2-st1043"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1036"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1044"></a>01.08.2019.1
+<a id="cl3-st1037"></a>01.08.2019.1
 
-<a id="cl2-st1045"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1038"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1046"></a>01.02.2029.1
+<a id="cl3-st1039"></a>01.02.2029.1
 
-<a id="cl2-st1047"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1040"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1048"></a>3.044.426 EUR1
+<a id="cl3-st1041"></a>3.044.426 EUR1
 
-<a id="cl2-st1049"></a>Kamatna stopa1
+<a id="cl3-st1042"></a>Kamatna stopa1
 
-<a id="cl2-st1050"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1043"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1051"></a>1.121
+<a id="cl3-st1044"></a>1.121
 
-<a id="cl2-st1052"></a>IBRD – Prvi programski zajam za razvoj i restrukturiranje državnih preduzeća1
+<a id="cl3-st1045"></a>IBRD – Prvi programski zajam za razvoj i restrukturiranje državnih preduzeća1
 
-<a id="cl2-st1053"></a>62.525.2301
+<a id="cl3-st1046"></a>62.525.2301
 
-<a id="cl2-st1054"></a>7.338.567.4791
+<a id="cl3-st1047"></a>7.338.567.4791
 
-<a id="cl2-st1055"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1048"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1056"></a>15.06.2023.1
+<a id="cl3-st1049"></a>15.06.2023.1
 
-<a id="cl2-st1057"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1050"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1058"></a>15.12.2034.1
+<a id="cl3-st1051"></a>15.12.2034.1
 
-<a id="cl2-st1059"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1052"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1060"></a>7.364.220 EUR1
+<a id="cl3-st1053"></a>7.364.220 EUR1
 
-<a id="cl2-st1061"></a>Kamatna stopa1
+<a id="cl3-st1054"></a>Kamatna stopa1
 
-<a id="cl2-st1062"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1055"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1063"></a>1.131
+<a id="cl3-st1056"></a>1.131
 
-<a id="cl2-st1064"></a>IBRD – Projekat unapređenja zemljišne administracije u Srbiji1
+<a id="cl3-st1057"></a>IBRD – Projekat unapređenja zemljišne administracije u Srbiji1
 
-<a id="cl2-st1065"></a>12.463.5121
+<a id="cl3-st1058"></a>12.463.5121
 
-<a id="cl2-st1066"></a>1.462.838.6211
+<a id="cl3-st1059"></a>1.462.838.6211
 
-<a id="cl2-st1067"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1060"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1068"></a>15.05.2019.1
+<a id="cl3-st1061"></a>15.05.2019.1
 
-<a id="cl2-st1069"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1062"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1070"></a>15.11.2029.1
+<a id="cl3-st1063"></a>15.11.2029.1
 
-<a id="cl2-st1071"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1064"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1072"></a>3.573.687 EUR1
+<a id="cl3-st1065"></a>3.573.687 EUR1
 
-<a id="cl2-st1073"></a>Kamatna stopa1
+<a id="cl3-st1066"></a>Kamatna stopa1
 
-<a id="cl2-st1074"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1067"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1075"></a>1.141
+<a id="cl3-st1068"></a>1.141
 
-<a id="cl2-st1076"></a>IBRD – Projekat za unapređenje konkurentnosti i zapošljavanja1
+<a id="cl3-st1069"></a>IBRD – Projekat za unapređenje konkurentnosti i zapošljavanja1
 
-<a id="cl2-st1077"></a>82.099.1591
+<a id="cl3-st1070"></a>82.099.1591
 
-<a id="cl2-st1078"></a>9.635.953.6291
+<a id="cl3-st1071"></a>9.635.953.6291
 
-<a id="cl2-st1079"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1072"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1080"></a>01.03.2026.1
+<a id="cl3-st1073"></a>01.03.2026.1
 
-<a id="cl2-st1081"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1074"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1082"></a>01.09.2040.1
+<a id="cl3-st1075"></a>01.09.2040.1
 
-<a id="cl2-st1083"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1076"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1084"></a>5.656.154 EUR1
+<a id="cl3-st1077"></a>5.656.154 EUR1
 
-<a id="cl2-st1085"></a>Kamatna stopa1
+<a id="cl3-st1078"></a>Kamatna stopa1
 
-<a id="cl2-st1086"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1079"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1087"></a>1.151
+<a id="cl3-st1080"></a>1.151
 
-<a id="cl2-st1088"></a>IBRD – Program modernizacije i optimizacije javne uprave1
+<a id="cl3-st1081"></a>IBRD – Program modernizacije i optimizacije javne uprave1
 
-<a id="cl2-st1089"></a>31.373.7481
+<a id="cl3-st1082"></a>31.373.7481
 
-<a id="cl2-st1090"></a>3.682.327.3911
+<a id="cl3-st1083"></a>3.682.327.3911
 
-<a id="cl2-st1091"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1084"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1092"></a>15.04.2021.1
+<a id="cl3-st1085"></a>15.04.2021.1
 
-<a id="cl2-st1093"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1086"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1094"></a>15.10.2032.1
+<a id="cl3-st1087"></a>15.10.2032.1
 
-<a id="cl2-st1095"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1088"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1096"></a>4.833.864 EUR1
+<a id="cl3-st1089"></a>4.833.864 EUR1
 
-<a id="cl2-st1097"></a>Kamatna stopa1
+<a id="cl3-st1090"></a>Kamatna stopa1
 
-<a id="cl2-st1098"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1091"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1099"></a>1.161
+<a id="cl3-st1092"></a>1.161
 
-<a id="cl2-st1100"></a>IBRD – Drugi programski zajam za razvoj i restrukturiranje državnih preduzeća1
+<a id="cl3-st1093"></a>IBRD – Drugi programski zajam za razvoj i restrukturiranje državnih preduzeća1
 
-<a id="cl2-st1101"></a>89.800.0001
+<a id="cl3-st1094"></a>89.800.0001
 
-<a id="cl2-st1102"></a>10.539.799.0601
+<a id="cl3-st1095"></a>10.539.799.0601
 
-<a id="cl2-st1103"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1096"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1104"></a>15.10.2031.1
+<a id="cl3-st1097"></a>15.10.2031.1
 
-<a id="cl2-st1105"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1098"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1106"></a>15.10.2031.1
+<a id="cl3-st1099"></a>15.10.2031.1
 
-<a id="cl2-st1107"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1100"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1108"></a>0 EUR1
+<a id="cl3-st1101"></a>0 EUR1
 
-<a id="cl2-st1109"></a>Kamatna stopa1
+<a id="cl3-st1102"></a>Kamatna stopa1
 
-<a id="cl2-st1110"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1103"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1111"></a>1.171
+<a id="cl3-st1104"></a>1.171
 
-<a id="cl2-st1112"></a>IBRD – Dodatno finansiranje za Projekat autoput Koridor 101
+<a id="cl3-st1105"></a>IBRD – Dodatno finansiranje za Projekat autoput Koridor 101
 
-<a id="cl2-st1113"></a>17.500.0001
+<a id="cl3-st1106"></a>17.500.0001
 
-<a id="cl2-st1114"></a>2.053.969.7621
+<a id="cl3-st1107"></a>2.053.969.7621
 
-<a id="cl2-st1115"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1108"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1116"></a>01.12.2021.1
+<a id="cl3-st1109"></a>01.12.2021.1
 
-<a id="cl2-st1117"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1110"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1118"></a>01.06.2031.1
+<a id="cl3-st1111"></a>01.06.2031.1
 
-<a id="cl2-st1119"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1112"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1120"></a>3.500.000 EUR1
+<a id="cl3-st1113"></a>3.500.000 EUR1
 
-<a id="cl2-st1121"></a>Kamatna stopa1
+<a id="cl3-st1114"></a>Kamatna stopa1
 
-<a id="cl2-st1122"></a>6M EURIBOR + 0,85%1
+<a id="cl3-st1115"></a>6M EURIBOR + 0,85%1
 
-<a id="cl2-st1123"></a>1.181
+<a id="cl3-st1116"></a>1.181
 
-<a id="cl2-st1124"></a>IBRD – Prvi programski zajam za razvojne politike u oblasti javnih rashoda i javnih preduzeća1
+<a id="cl3-st1117"></a>IBRD – Prvi programski zajam za razvojne politike u oblasti javnih rashoda i javnih preduzeća1
 
-<a id="cl2-st1125"></a>182.600.0001
+<a id="cl3-st1118"></a>182.600.0001
 
-<a id="cl2-st1126"></a>21.431.707.2201
+<a id="cl3-st1119"></a>21.431.707.2201
 
-<a id="cl2-st1127"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1120"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1128"></a>15.11.2036.1
+<a id="cl3-st1121"></a>15.11.2036.1
 
-<a id="cl2-st1129"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1122"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1130"></a>15.11.2036.1
+<a id="cl3-st1123"></a>15.11.2036.1
 
-<a id="cl2-st1131"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1124"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1132"></a>0 EUR1
+<a id="cl3-st1125"></a>0 EUR1
 
-<a id="cl2-st1133"></a>Kamatna stopa1
+<a id="cl3-st1126"></a>Kamatna stopa1
 
-<a id="cl2-st1134"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1127"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1135"></a>1.191
+<a id="cl3-st1128"></a>1.191
 
-<a id="cl2-st1136"></a>IBRD – Zajam za razvojne politike u oblasti upravljanja rizicima od elementarnih nepogoda sa opcijom odloženog povlačenja sredstava1
+<a id="cl3-st1129"></a>IBRD – Zajam za razvojne politike u oblasti upravljanja rizicima od elementarnih nepogoda sa opcijom odloženog povlačenja sredstava1
 
-<a id="cl2-st1137"></a>66.100.0001
+<a id="cl3-st1130"></a>66.100.0001
 
-<a id="cl2-st1138"></a>7.758.137.1701
+<a id="cl3-st1131"></a>7.758.137.1701
 
-<a id="cl2-st1139"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1132"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1140"></a>01.06.2027.1
+<a id="cl3-st1133"></a>01.06.2027.1
 
-<a id="cl2-st1141"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1134"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1142"></a>01.12.2036.1
+<a id="cl3-st1135"></a>01.12.2036.1
 
-<a id="cl2-st1143"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1136"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1144"></a>0 EUR1
+<a id="cl3-st1137"></a>0 EUR1
 
-<a id="cl2-st1145"></a>Kamatna stopa1
+<a id="cl3-st1138"></a>Kamatna stopa1
 
-<a id="cl2-st1146"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1139"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1147"></a>1.201
+<a id="cl3-st1140"></a>1.201
 
-<a id="cl2-st1148"></a>IBRD – Program unapređenja efikasnosti i održivosti infrastrukture1
+<a id="cl3-st1141"></a>IBRD – Program unapređenja efikasnosti i održivosti infrastrukture1
 
-<a id="cl2-st1149"></a>60.358.3231
+<a id="cl3-st1142"></a>60.358.3231
 
-<a id="cl2-st1150"></a>7.084.238.2681
+<a id="cl3-st1143"></a>7.084.238.2681
 
-<a id="cl2-st1151"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1144"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1152"></a>01.12.2022.1
+<a id="cl3-st1145"></a>01.12.2022.1
 
-<a id="cl2-st1153"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1146"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1154"></a>01.06.2037.1
+<a id="cl3-st1147"></a>01.06.2037.1
 
-<a id="cl2-st1155"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1148"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1156"></a>5.478.465 EUR1
+<a id="cl3-st1149"></a>5.478.465 EUR1
 
-<a id="cl2-st1157"></a>Kamatna stopa1
+<a id="cl3-st1150"></a>Kamatna stopa1
 
-<a id="cl2-st1158"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1151"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1159"></a>1.211
+<a id="cl3-st1152"></a>1.211
 
-<a id="cl2-st1160"></a>IBRD – Projekat inkluzivnog predškolskog obrazovanja i vaspitanja1
+<a id="cl3-st1153"></a>IBRD – Projekat inkluzivnog predškolskog obrazovanja i vaspitanja1
 
-<a id="cl2-st1161"></a>35.742.1321
+<a id="cl3-st1154"></a>35.742.1321
 
-<a id="cl2-st1162"></a>4.195.043.2531
+<a id="cl3-st1155"></a>4.195.043.2531
 
-<a id="cl2-st1163"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1156"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1164"></a>01.06.2022.1
+<a id="cl3-st1157"></a>01.06.2022.1
 
-<a id="cl2-st1165"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1158"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1166"></a>01.12.2037.1
+<a id="cl3-st1159"></a>01.12.2037.1
 
-<a id="cl2-st1167"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1160"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1168"></a>3.113.432 EUR1
+<a id="cl3-st1161"></a>3.113.432 EUR1
 
-<a id="cl2-st1169"></a>Kamatna stopa1
+<a id="cl3-st1162"></a>Kamatna stopa1
 
-<a id="cl2-st1170"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1163"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1171"></a>1.221
+<a id="cl3-st1164"></a>1.221
 
-<a id="cl2-st1172"></a>IBRD – Dodatno finansiranje za Drugi Projekat razvoja zdravstva Srbije1
+<a id="cl3-st1165"></a>IBRD – Dodatno finansiranje za Drugi Projekat razvoja zdravstva Srbije1
 
-<a id="cl2-st1173"></a>17.077.1431
+<a id="cl3-st1166"></a>17.077.1431
 
-<a id="cl2-st1174"></a>2.004.339.2081
+<a id="cl3-st1167"></a>2.004.339.2081
 
-<a id="cl2-st1175"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1168"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1176"></a>01.08.2023.1
+<a id="cl3-st1169"></a>01.08.2023.1
 
-<a id="cl2-st1177"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1170"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1178"></a>01.08.2032.1
+<a id="cl3-st1171"></a>01.08.2032.1
 
-<a id="cl2-st1179"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1172"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1180"></a>2.624.950 EUR1
+<a id="cl3-st1173"></a>2.624.950 EUR1
 
-<a id="cl2-st1181"></a>Kamatna stopa1
+<a id="cl3-st1174"></a>Kamatna stopa1
 
-<a id="cl2-st1182"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1175"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1183"></a>1.231
+<a id="cl3-st1176"></a>1.231
 
-<a id="cl2-st1184"></a>IBRD – Projekat pružanja podrške finansijskim institucijama u državnom vlasništvu1
+<a id="cl3-st1177"></a>IBRD – Projekat pružanja podrške finansijskim institucijama u državnom vlasništvu1
 
-<a id="cl2-st1185"></a>25.859.8551
+<a id="cl3-st1178"></a>25.859.8551
 
-<a id="cl2-st1186"></a>3.035.163.4751
+<a id="cl3-st1179"></a>3.035.163.4751
 
-<a id="cl2-st1187"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1180"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1188"></a>15.04.2023.1
+<a id="cl3-st1181"></a>15.04.2023.1
 
-<a id="cl2-st1189"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1182"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1190"></a>15.10.2032.1
+<a id="cl3-st1183"></a>15.10.2032.1
 
-<a id="cl2-st1191"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1184"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1192"></a>3.977.801 EUR1
+<a id="cl3-st1185"></a>3.977.801 EUR1
 
-<a id="cl2-st1193"></a>Kamatna stopa1
+<a id="cl3-st1186"></a>Kamatna stopa1
 
-<a id="cl2-st1194"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1187"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1195"></a>1.241
+<a id="cl3-st1188"></a>1.241
 
-<a id="cl2-st1196"></a>IBRD – Drugi programski zajam za razvojne politike u oblasti javnih rashoda i javnih preduzeća1
+<a id="cl3-st1189"></a>IBRD – Drugi programski zajam za razvojne politike u oblasti javnih rashoda i javnih preduzeća1
 
-<a id="cl2-st1197"></a>160.600.0001
+<a id="cl3-st1190"></a>160.600.0001
 
-<a id="cl2-st1198"></a>18.849.573.8201
+<a id="cl3-st1191"></a>18.849.573.8201
 
-<a id="cl2-st1199"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1192"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1200"></a>15.05.2027.1
+<a id="cl3-st1193"></a>15.05.2027.1
 
-<a id="cl2-st1201"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1194"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1202"></a>15.11.2037.1
+<a id="cl3-st1195"></a>15.11.2037.1
 
-<a id="cl2-st1203"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1196"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1204"></a>0 EUR1
+<a id="cl3-st1197"></a>0 EUR1
 
-<a id="cl2-st1205"></a>Kamatna stopa1
+<a id="cl3-st1198"></a>Kamatna stopa1
 
-<a id="cl2-st1206"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1199"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1207"></a>1.251
+<a id="cl3-st1200"></a>1.251
 
-<a id="cl2-st1208"></a>IBRD – Projekat unapređenja usluga elektronske uprave1
+<a id="cl3-st1201"></a>IBRD – Projekat unapređenja usluga elektronske uprave1
 
-<a id="cl2-st1209"></a>36.166.0451
+<a id="cl3-st1202"></a>36.166.0451
 
-<a id="cl2-st1210"></a>4.244.797.8921
+<a id="cl3-st1203"></a>4.244.797.8921
 
-<a id="cl2-st1211"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1204"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1212"></a>15.05.2024.1
+<a id="cl3-st1205"></a>15.05.2024.1
 
-<a id="cl2-st1213"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1206"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1214"></a>15.11.2033.1
+<a id="cl3-st1207"></a>15.11.2033.1
 
-<a id="cl2-st1215"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1208"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1216"></a>4.140.137 EUR1
+<a id="cl3-st1209"></a>4.140.137 EUR1
 
-<a id="cl2-st1217"></a>Kamatna stopa1
+<a id="cl3-st1210"></a>Kamatna stopa1
 
-<a id="cl2-st1218"></a>6M EURIBOR + 0,70%1
+<a id="cl3-st1211"></a>6M EURIBOR + 0,70%1
 
-<a id="cl2-st1219"></a>1.261
+<a id="cl3-st1212"></a>1.261
 
-<a id="cl2-st1220"></a>IBRD – Projekat modernizacije poreske administracije1
+<a id="cl3-st1213"></a>IBRD – Projekat modernizacije poreske administracije1
 
-<a id="cl2-st1221"></a>16.131.3851
+<a id="cl3-st1214"></a>16.131.3851
 
-<a id="cl2-st1222"></a>1.893.335.8721
+<a id="cl3-st1215"></a>1.893.335.8721
 
-<a id="cl2-st1223"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1216"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1224"></a>15.05.2024.1
+<a id="cl3-st1217"></a>15.05.2024.1
 
-<a id="cl2-st1225"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1218"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1226"></a>15.11.2033.1
+<a id="cl3-st1219"></a>15.11.2033.1
 
-<a id="cl2-st1227"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1220"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1228"></a>2.007.529 EUR1
+<a id="cl3-st1221"></a>2.007.529 EUR1
 
-<a id="cl2-st1229"></a>Kamatna stopa1
+<a id="cl3-st1222"></a>Kamatna stopa1
 
-<a id="cl2-st1230"></a>6M EURIBOR + 0,70%1
+<a id="cl3-st1223"></a>6M EURIBOR + 0,70%1
 
-<a id="cl2-st1231"></a>1.271
+<a id="cl3-st1224"></a>1.271
 
-<a id="cl2-st1232"></a>IBRD – Projekat unapređenja trgovine i saobraćaja Zapadnog Balkana uz primenu višefaznog programskog pristupa1
+<a id="cl3-st1225"></a>IBRD – Projekat unapređenja trgovine i saobraćaja Zapadnog Balkana uz primenu višefaznog programskog pristupa1
 
-<a id="cl2-st1233"></a>5.517.3721
+<a id="cl3-st1226"></a>5.517.3721
 
-<a id="cl2-st1234"></a>647.572.2731
+<a id="cl3-st1227"></a>647.572.2731
 
-<a id="cl2-st1235"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1228"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1236"></a>15.05.2022.1
+<a id="cl3-st1229"></a>15.05.2022.1
 
-<a id="cl2-st1237"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1230"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1238"></a>15.11.2030.1
+<a id="cl3-st1231"></a>15.11.2030.1
 
-<a id="cl2-st1239"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1232"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1240"></a>1.285.861 EUR1
+<a id="cl3-st1233"></a>1.285.861 EUR1
 
-<a id="cl2-st1241"></a>Kamatna stopa1
+<a id="cl3-st1234"></a>Kamatna stopa1
 
-<a id="cl2-st1242"></a>6M EURIBOR + 0,50%1
+<a id="cl3-st1235"></a>6M EURIBOR + 0,50%1
 
-<a id="cl2-st1243"></a>1.281
+<a id="cl3-st1236"></a>1.281
 
-<a id="cl2-st1244"></a>IBRD – Projekat za konkurentnu poljoprivredu1
+<a id="cl3-st1237"></a>IBRD – Projekat za konkurentnu poljoprivredu1
 
-<a id="cl2-st1245"></a>27.785.0601
+<a id="cl3-st1238"></a>27.785.0601
 
-<a id="cl2-st1246"></a>3.261.124.1501
+<a id="cl3-st1239"></a>3.261.124.1501
 
-<a id="cl2-st1247"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1240"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1248"></a>15.05.2023.1
+<a id="cl3-st1241"></a>15.05.2023.1
 
-<a id="cl2-st1249"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1242"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1250"></a>15.11.2031.1
+<a id="cl3-st1243"></a>15.11.2031.1
 
-<a id="cl2-st1251"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1244"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1252"></a>4.940.647 EUR1
+<a id="cl3-st1245"></a>4.940.647 EUR1
 
-<a id="cl2-st1253"></a>Kamatna stopa1
+<a id="cl3-st1246"></a>Kamatna stopa1
 
-<a id="cl2-st1254"></a>6M EURIBOR + 0,50%1
+<a id="cl3-st1247"></a>6M EURIBOR + 0,50%1
 
-<a id="cl2-st1255"></a>1.291
+<a id="cl3-st1248"></a>1.291
 
-<a id="cl2-st1256"></a>IBRD – Dodatno finansiranje za Projekat unapređenja zemljišne administracije u Srbiji1
+<a id="cl3-st1249"></a>IBRD – Dodatno finansiranje za Projekat unapređenja zemljišne administracije u Srbiji1
 
-<a id="cl2-st1257"></a>13.524.1921
+<a id="cl3-st1250"></a>13.524.1921
 
-<a id="cl2-st1258"></a>1.587.330.3701
+<a id="cl3-st1251"></a>1.587.330.3701
 
-<a id="cl2-st1259"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1252"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1260"></a>15.05.2023.1
+<a id="cl3-st1253"></a>15.05.2023.1
 
-<a id="cl2-st1261"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1254"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1262"></a>15.11.2031.1
+<a id="cl3-st1255"></a>15.11.2031.1
 
-<a id="cl2-st1263"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1256"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1264"></a>2.462.509 EUR1
+<a id="cl3-st1257"></a>2.462.509 EUR1
 
-<a id="cl2-st1265"></a>Kamatna stopa1
+<a id="cl3-st1258"></a>Kamatna stopa1
 
-<a id="cl2-st1266"></a>6M EURIBOR + 0,50%1
+<a id="cl3-st1259"></a>6M EURIBOR + 0,50%1
 
-<a id="cl2-st1267"></a>1.301
+<a id="cl3-st1260"></a>1.301
 
-<a id="cl2-st1268"></a>IBRD – Projekat akceleracije inovacija i podsticanja rasta preduzetništva u Republici Srbiji1
+<a id="cl3-st1261"></a>IBRD – Projekat akceleracije inovacija i podsticanja rasta preduzetništva u Republici Srbiji1
 
-<a id="cl2-st1269"></a>25.527.3731
+<a id="cl3-st1262"></a>25.527.3731
 
-<a id="cl2-st1270"></a>2.996.140.1681
+<a id="cl3-st1263"></a>2.996.140.1681
 
-<a id="cl2-st1271"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1264"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1272"></a>15.05.2023.1
+<a id="cl3-st1265"></a>15.05.2023.1
 
-<a id="cl2-st1273"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1266"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1274"></a>15.11.2031.1
+<a id="cl3-st1267"></a>15.11.2031.1
 
-<a id="cl2-st1275"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1268"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1276"></a>4.648.232 EUR1
+<a id="cl3-st1269"></a>4.648.232 EUR1
 
-<a id="cl2-st1277"></a>Kamatna stopa1
+<a id="cl3-st1270"></a>Kamatna stopa1
 
-<a id="cl2-st1278"></a>6M EURIBOR + 0,50%1
+<a id="cl3-st1271"></a>6M EURIBOR + 0,50%1
 
-<a id="cl2-st1279"></a>1.311
+<a id="cl3-st1272"></a>1.311
 
-<a id="cl2-st1280"></a>IBRD – Projekat „Hitan odgovor Republike Srbije na COVID – 19”1
+<a id="cl3-st1273"></a>IBRD – Projekat „Hitan odgovor Republike Srbije na COVID – 19”1
 
-<a id="cl2-st1281"></a>58.543.8641
+<a id="cl3-st1274"></a>58.543.8641
 
-<a id="cl2-st1282"></a>6.871.275.7231
+<a id="cl3-st1275"></a>6.871.275.7231
 
-<a id="cl2-st1283"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1276"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1284"></a>15.06.2023.1
+<a id="cl3-st1277"></a>15.06.2023.1
 
-<a id="cl2-st1285"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1278"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1286"></a>15.12.2031.1
+<a id="cl3-st1279"></a>15.12.2031.1
 
-<a id="cl2-st1287"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1280"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1288"></a>10.659.506 EUR1
+<a id="cl3-st1281"></a>10.659.506 EUR1
 
-<a id="cl2-st1289"></a>Kamatna stopa1
+<a id="cl3-st1282"></a>Kamatna stopa1
 
-<a id="cl2-st1290"></a>6M EURIBOR + 0,50%1
+<a id="cl3-st1283"></a>6M EURIBOR + 0,50%1
 
-<a id="cl2-st1291"></a>1.321
+<a id="cl3-st1284"></a>1.321
 
-<a id="cl2-st1292"></a>IBRD – Projekat integrisanog razvoja koridora reke Save i Drine primenom višefaznog programskog pristupa1
+<a id="cl3-st1285"></a>IBRD – Projekat integrisanog razvoja koridora reke Save i Drine primenom višefaznog programskog pristupa1
 
-<a id="cl2-st1293"></a>26.972.4331
+<a id="cl3-st1286"></a>26.972.4331
 
-<a id="cl2-st1294"></a>3.165.746.3421
+<a id="cl3-st1287"></a>3.165.746.3421
 
-<a id="cl2-st1295"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1288"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1296"></a>15.12.2023.1
+<a id="cl3-st1289"></a>15.12.2023.1
 
-<a id="cl2-st1297"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1290"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1298"></a>15.06.2032.1
+<a id="cl3-st1291"></a>15.06.2032.1
 
-<a id="cl2-st1299"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1292"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1300"></a>3.869.496 EUR1
+<a id="cl3-st1293"></a>3.869.496 EUR1
 
-<a id="cl2-st1301"></a>Kamatna stopa1
+<a id="cl3-st1294"></a>Kamatna stopa1
 
-<a id="cl2-st1302"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st1295"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st1303"></a>1.331
+<a id="cl3-st1296"></a>1.331
 
-<a id="cl2-st1304"></a>IBRD – Programski zajam za razvojne politike za efikasnost javnog sektora i zeleni oporavak1
+<a id="cl3-st1297"></a>IBRD – Programski zajam za razvojne politike za efikasnost javnog sektora i zeleni oporavak1
 
-<a id="cl2-st1305"></a>78.470.0001
+<a id="cl3-st1298"></a>78.470.0001
 
-<a id="cl2-st1306"></a>9.210.000.3591
+<a id="cl3-st1299"></a>9.210.000.3591
 
-<a id="cl2-st1307"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1300"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1308"></a>15.06.2026.1
+<a id="cl3-st1301"></a>15.06.2026.1
 
-<a id="cl2-st1309"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1302"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1310"></a>15.12.2035.1
+<a id="cl3-st1303"></a>15.12.2035.1
 
-<a id="cl2-st1311"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1304"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1312"></a>8.260.000 EUR1
+<a id="cl3-st1305"></a>8.260.000 EUR1
 
-<a id="cl2-st1313"></a>Kamatna stopa1
+<a id="cl3-st1306"></a>Kamatna stopa1
 
-<a id="cl2-st1314"></a>6M EURIBOR + 0,63%1
+<a id="cl3-st1307"></a>6M EURIBOR + 0,63%1
 
-<a id="cl2-st1315"></a>1.341
+<a id="cl3-st1308"></a>1.341
 
-<a id="cl2-st1316"></a>IBRD – Projekat modernizacije železničkog sektora u Srbiji primenom višefaznog programskog pristupa1
+<a id="cl3-st1309"></a>IBRD – Projekat modernizacije železničkog sektora u Srbiji primenom višefaznog programskog pristupa1
 
-<a id="cl2-st1317"></a>10.900.5701
+<a id="cl3-st1310"></a>10.900.5701
 
-<a id="cl2-st1318"></a>1.279.396.6311
+<a id="cl3-st1311"></a>1.279.396.6311
 
-<a id="cl2-st1319"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1312"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1320"></a>15.06.2024.1
+<a id="cl3-st1313"></a>15.06.2024.1
 
-<a id="cl2-st1321"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1314"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1322"></a>15.12.2032.1
+<a id="cl3-st1315"></a>15.12.2032.1
 
-<a id="cl2-st1323"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1316"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1324"></a>1.463.238 EUR1
+<a id="cl3-st1317"></a>1.463.238 EUR1
 
-<a id="cl2-st1325"></a>Kamatna stopa1
+<a id="cl3-st1318"></a>Kamatna stopa1
 
-<a id="cl2-st1326"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st1319"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st1327"></a>1.351
+<a id="cl3-st1320"></a>1.351
 
-<a id="cl2-st1328"></a>IBRD – Projekat čiste energije i energetske efikasnosti za građane1
+<a id="cl3-st1321"></a>IBRD – Projekat čiste energije i energetske efikasnosti za građane1
 
-<a id="cl2-st1329"></a>19.569.0131
+<a id="cl3-st1322"></a>19.569.0131
 
-<a id="cl2-st1330"></a>2.296.809.1641
+<a id="cl3-st1323"></a>2.296.809.1641
 
-<a id="cl2-st1331"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1324"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1332"></a>15.06.2025.1
+<a id="cl3-st1325"></a>15.06.2025.1
 
-<a id="cl2-st1333"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1326"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1334"></a>15.12.2033.1
+<a id="cl3-st1327"></a>15.12.2033.1
 
-<a id="cl2-st1335"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1328"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1336"></a>2.358.078 EUR1
+<a id="cl3-st1329"></a>2.358.078 EUR1
 
-<a id="cl2-st1337"></a>Kamatna stopa1
+<a id="cl3-st1330"></a>Kamatna stopa1
 
-<a id="cl2-st1338"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1331"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1339"></a>1.361
+<a id="cl3-st1332"></a>1.361
 
-<a id="cl2-st1340"></a>IBRD – Projekat razvoja lokalne infrastrukture i infrastrukturnog jačanja lokalnih samouprava1
+<a id="cl3-st1333"></a>IBRD – Projekat razvoja lokalne infrastrukture i infrastrukturnog jačanja lokalnih samouprava1
 
-<a id="cl2-st1341"></a>18.806.1791
+<a id="cl3-st1334"></a>18.806.1791
 
-<a id="cl2-st1342"></a>2.207.275.6051
+<a id="cl3-st1335"></a>2.207.275.6051
 
-<a id="cl2-st1343"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1336"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1344"></a>15.06.2025.1
+<a id="cl3-st1337"></a>15.06.2025.1
 
-<a id="cl2-st1345"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1338"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1346"></a>15.12.2036.1
+<a id="cl3-st1339"></a>15.12.2036.1
 
-<a id="cl2-st1347"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1340"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1348"></a>1.792.588 EUR1
+<a id="cl3-st1341"></a>1.792.588 EUR1
 
-<a id="cl2-st1349"></a>Kamatna stopa1
+<a id="cl3-st1342"></a>Kamatna stopa1
 
-<a id="cl2-st1350"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1343"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1351"></a>1.371
+<a id="cl3-st1344"></a>1.371
 
-<a id="cl2-st1352"></a>IBRD – Projekat unapređenja upravljanja javnim finansijama za zelenu tranziciju1
+<a id="cl3-st1345"></a>IBRD – Projekat unapređenja upravljanja javnim finansijama za zelenu tranziciju1
 
-<a id="cl2-st1353"></a>26.314.0001
+<a id="cl3-st1346"></a>26.314.0001
 
-<a id="cl2-st1354"></a>3.088.466.2861
+<a id="cl3-st1347"></a>3.088.466.2861
 
-<a id="cl2-st1355"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1348"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1356"></a>15.04.2027.1
+<a id="cl3-st1349"></a>15.04.2027.1
 
-<a id="cl2-st1357"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1350"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1358"></a>15.10.2034.1
+<a id="cl3-st1351"></a>15.10.2034.1
 
-<a id="cl2-st1359"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1352"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1360"></a>0 EUR1
+<a id="cl3-st1353"></a>0 EUR1
 
-<a id="cl2-st1361"></a>Kamatna stopa1
+<a id="cl3-st1354"></a>Kamatna stopa1
 
-<a id="cl2-st1362"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1355"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1363"></a>1.381
+<a id="cl3-st1356"></a>1.381
 
-<a id="cl2-st1364"></a>IBRD – Projekat razvoja tržišta kapitala1
+<a id="cl3-st1357"></a>IBRD – Projekat razvoja tržišta kapitala1
 
-<a id="cl2-st1365"></a>7.396.2311
+<a id="cl3-st1358"></a>7.396.2311
 
-<a id="cl2-st1366"></a>868.093.4001
+<a id="cl3-st1359"></a>868.093.4001
 
-<a id="cl2-st1367"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1360"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1368"></a>15.04.20271
+<a id="cl3-st1361"></a>15.04.20271
 
-<a id="cl2-st1369"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1362"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1370"></a>15.10.2034.1
+<a id="cl3-st1363"></a>15.10.2034.1
 
-<a id="cl2-st1371"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1364"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1372"></a>0 EUR1
+<a id="cl3-st1365"></a>0 EUR1
 
-<a id="cl2-st1373"></a>Kamatna stopa1
+<a id="cl3-st1366"></a>Kamatna stopa1
 
-<a id="cl2-st1374"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1367"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1375"></a>1.391
+<a id="cl3-st1368"></a>1.391
 
-<a id="cl2-st1376"></a>IBRD – Prvi zajam za razvojne politike zelenog rasta u Republici Srbiji1
+<a id="cl3-st1369"></a>IBRD – Prvi zajam za razvojne politike zelenog rasta u Republici Srbiji1
 
-<a id="cl2-st1377"></a>149.900.0001
+<a id="cl3-st1370"></a>149.900.0001
 
-<a id="cl2-st1378"></a>17.593.718.0301
+<a id="cl3-st1371"></a>17.593.718.0301
 
-<a id="cl2-st1379"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1372"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1380"></a>15.04.2027.1
+<a id="cl3-st1373"></a>15.04.2027.1
 
-<a id="cl2-st1381"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1374"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1382"></a>15.10.2034.1
+<a id="cl3-st1375"></a>15.10.2034.1
 
-<a id="cl2-st1383"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1376"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1384"></a>0 EUR1
+<a id="cl3-st1377"></a>0 EUR1
 
-<a id="cl2-st1385"></a>Kamatna stopa1
+<a id="cl3-st1378"></a>Kamatna stopa1
 
-<a id="cl2-st1386"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1379"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1387"></a>1.401
+<a id="cl3-st1380"></a>1.401
 
-<a id="cl2-st1388"></a>IBRD – Program modernizacije železničkog sektora u Srbiji primenom višefaznog programskog pristupa1
+<a id="cl3-st1381"></a>IBRD – Program modernizacije železničkog sektora u Srbiji primenom višefaznog programskog pristupa1
 
-<a id="cl2-st1389"></a>1.000.0001
+<a id="cl3-st1382"></a>1.000.0001
 
-<a id="cl2-st1390"></a>117.369.7001
+<a id="cl3-st1383"></a>117.369.7001
 
-<a id="cl2-st1391"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1384"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1392"></a>15.05.2027.1
+<a id="cl3-st1385"></a>15.05.2027.1
 
-<a id="cl2-st1393"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1386"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1394"></a>15.05.2036.1
+<a id="cl3-st1387"></a>15.05.2036.1
 
-<a id="cl2-st1395"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1388"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1396"></a>0 EUR1
+<a id="cl3-st1389"></a>0 EUR1
 
-<a id="cl2-st1397"></a>Kamatna stopa1
+<a id="cl3-st1390"></a>Kamatna stopa1
 
-<a id="cl2-st1398"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1391"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1399"></a>1.411
+<a id="cl3-st1392"></a>1.411
 
-<a id="cl2-st1400"></a>IBRD – Projekat prevencije i kontrole nezaraznih bolesti u Republici Srbiji1
+<a id="cl3-st1393"></a>IBRD – Projekat prevencije i kontrole nezaraznih bolesti u Republici Srbiji1
 
-<a id="cl2-st1401"></a>4.927.9601
+<a id="cl3-st1394"></a>4.927.9601
 
-<a id="cl2-st1402"></a>578.393.2101
+<a id="cl3-st1395"></a>578.393.2101
 
-<a id="cl2-st1403"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1396"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1404"></a>15.04.2027.1
+<a id="cl3-st1397"></a>15.04.2027.1
 
-<a id="cl2-st1405"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1398"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1406"></a>15.10.2035.1
+<a id="cl3-st1399"></a>15.10.2035.1
 
-<a id="cl2-st1407"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1400"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1408"></a>0 EUR1
+<a id="cl3-st1401"></a>0 EUR1
 
-<a id="cl2-st1409"></a>Kamatna stopa1
+<a id="cl3-st1402"></a>Kamatna stopa1
 
-<a id="cl2-st1410"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1403"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1411"></a>1.421
+<a id="cl3-st1404"></a>1.421
 
-<a id="cl2-st1412"></a>IBRD – Drugi projekat unapređenja zemljišne administracije u Srbiji1
+<a id="cl3-st1405"></a>IBRD – Drugi projekat unapređenja zemljišne administracije u Srbiji1
 
-<a id="cl2-st1413"></a>8.568.0371
+<a id="cl3-st1406"></a>8.568.0371
 
-<a id="cl2-st1414"></a>1.005.627.8951
+<a id="cl3-st1407"></a>1.005.627.8951
 
-<a id="cl2-st1415"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1408"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1416"></a>15.11.2027.1
+<a id="cl3-st1409"></a>15.11.2027.1
 
-<a id="cl2-st1417"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1410"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1418"></a>15.05.2036.1
+<a id="cl3-st1411"></a>15.05.2036.1
 
-<a id="cl2-st1419"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1412"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1420"></a>0 EUR1
+<a id="cl3-st1413"></a>0 EUR1
 
-<a id="cl2-st1421"></a>Kamatna stopa1
+<a id="cl3-st1414"></a>Kamatna stopa1
 
-<a id="cl2-st1422"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1415"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1423"></a>1.431
+<a id="cl3-st1416"></a>1.431
 
-<a id="cl2-st1424"></a>IBRD – Dodatno finansiranje za Projekat akceleracije inovacija1
+<a id="cl3-st1417"></a>IBRD – Dodatno finansiranje za Projekat akceleracije inovacija1
 
-<a id="cl2-st1425"></a>8.512.5001
+<a id="cl3-st1418"></a>8.512.5001
 
-<a id="cl2-st1426"></a>999.109.5711
+<a id="cl3-st1419"></a>999.109.5711
 
-<a id="cl2-st1427"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1420"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1428"></a>15.11.2027.1
+<a id="cl3-st1421"></a>15.11.2027.1
 
-<a id="cl2-st1429"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1422"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1430"></a>15.05.2036.1
+<a id="cl3-st1423"></a>15.05.2036.1
 
-<a id="cl2-st1431"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1424"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1432"></a>0 EUR1
+<a id="cl3-st1425"></a>0 EUR1
 
-<a id="cl2-st1433"></a>Kamatna stopa1
+<a id="cl3-st1426"></a>Kamatna stopa1
 
-<a id="cl2-st1434"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1427"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1435"></a>1.441
+<a id="cl3-st1428"></a>1.441
 
-<a id="cl2-st1436"></a>IBRD – Drugi zajam za politiku zelenog rasta u Republici Srbiji1
+<a id="cl3-st1429"></a>IBRD – Drugi zajam za politiku zelenog rasta u Republici Srbiji1
 
-<a id="cl2-st1437"></a>153.700.0001
+<a id="cl3-st1430"></a>153.700.0001
 
-<a id="cl2-st1438"></a>18.039.722.8901
+<a id="cl3-st1431"></a>18.039.722.8901
 
-<a id="cl2-st1439"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1432"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1440"></a>15.04.2028.1
+<a id="cl3-st1433"></a>15.04.2028.1
 
-<a id="cl2-st1441"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1434"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1442"></a>15.10.2036.1
+<a id="cl3-st1435"></a>15.10.2036.1
 
-<a id="cl2-st1443"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1436"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1444"></a>0 EUR1
+<a id="cl3-st1437"></a>0 EUR1
 
-<a id="cl2-st1445"></a>Kamatna stopa1
+<a id="cl3-st1438"></a>Kamatna stopa1
 
-<a id="cl2-st1446"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1439"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1447"></a>1.451
+<a id="cl3-st1440"></a>1.451
 
-<a id="cl2-st1448"></a>IBRD – Dodatno finansiranje projekta modernizacije poreske administracije1
+<a id="cl3-st1441"></a>IBRD – Dodatno finansiranje projekta modernizacije poreske administracije1
 
-<a id="cl2-st1449"></a>68.1251
+<a id="cl3-st1442"></a>68.1251
 
-<a id="cl2-st1450"></a>7.995.8111
+<a id="cl3-st1443"></a>7.995.8111
 
-<a id="cl2-st1451"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1444"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1452"></a>15.10.20281
+<a id="cl3-st1445"></a>15.10.20281
 
-<a id="cl2-st1453"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1446"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1454"></a>15.04.20351
+<a id="cl3-st1447"></a>15.04.20351
 
-<a id="cl2-st1455"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1448"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1456"></a>0 EUR1
+<a id="cl3-st1449"></a>0 EUR1
 
-<a id="cl2-st1457"></a>Kamatna stopa1
+<a id="cl3-st1450"></a>Kamatna stopa1
 
-<a id="cl2-st1458"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1451"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1459"></a>1.461
+<a id="cl3-st1452"></a>1.461
 
-<a id="cl2-st1460"></a>IBRD – Projekat unapređenja inkluzivnog osnovnog obrazovanja i vaspitanja u Republici Srbiji1
+<a id="cl3-st1453"></a>IBRD – Projekat unapređenja inkluzivnog osnovnog obrazovanja i vaspitanja u Republici Srbiji1
 
-<a id="cl2-st1461"></a>2.165.7501
+<a id="cl3-st1454"></a>2.165.7501
 
-<a id="cl2-st1462"></a>254.193.4281
+<a id="cl3-st1455"></a>254.193.4281
 
-<a id="cl2-st1463"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1456"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1464"></a>15.10.20281
+<a id="cl3-st1457"></a>15.10.20281
 
-<a id="cl2-st1465"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1458"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1466"></a>15.04.20351
+<a id="cl3-st1459"></a>15.04.20351
 
-<a id="cl2-st1467"></a>Rata glavnice za 2026. god.
+<a id="cl3-st1460"></a>Rata glavnice za 2026. god.
 
-<a id="cl2-st1468"></a>Kamatna stopa1
+<a id="cl3-st1461"></a>Kamatna stopa1
 
-<a id="cl2-st1469"></a>0 EUR
+<a id="cl3-st1462"></a>0 EUR
 
-<a id="cl2-st1470"></a>6M EURIBOR + promenljiva marža1
+<a id="cl3-st1463"></a>6M EURIBOR + promenljiva marža1
 
-<a id="cl2-st1471"></a>11
+<a id="cl3-st1464"></a>11
 
-<a id="cl2-st1472"></a>Ukupno1
+<a id="cl3-st1465"></a>Ukupno1
 
-<a id="cl2-st1473"></a>2.241.342.8391
+<a id="cl3-st1466"></a>2.241.342.8391
 
-<a id="cl2-st1474"></a>263.065.736.5971
+<a id="cl3-st1467"></a>263.065.736.5971
 
-<a id="cl2-st1475"></a>IDA1
+<a id="cl3-st1468"></a>IDA1
 
-<a id="cl2-st1476"></a>2.11
+<a id="cl3-st1469"></a>2.11
 
-<a id="cl2-st1477"></a>IDA – Dodatno finansiranje projekta energetske efikasnosti za Srbiju1
+<a id="cl3-st1470"></a>IDA – Dodatno finansiranje projekta energetske efikasnosti za Srbiju1
 
-<a id="cl2-st1478"></a>747.2281
+<a id="cl3-st1471"></a>747.2281
 
-<a id="cl2-st1479"></a>87.701.9771
+<a id="cl3-st1472"></a>87.701.9771
 
-<a id="cl2-st1480"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1473"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1481"></a>15.08.2017.1
+<a id="cl3-st1474"></a>15.08.2017.1
 
-<a id="cl2-st1482"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1475"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1483"></a>15.02.2027.1
+<a id="cl3-st1476"></a>15.02.2027.1
 
-<a id="cl2-st1484"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1477"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1485"></a>627.608 SDR1
+<a id="cl3-st1478"></a>627.608 SDR1
 
-<a id="cl2-st1486"></a>Kamatna stopa1
+<a id="cl3-st1479"></a>Kamatna stopa1
 
-<a id="cl2-st1487"></a>0,75% troškovi servisiranja1
+<a id="cl3-st1480"></a>0,75% troškovi servisiranja1
 
-<a id="cl2-st1488"></a>21
+<a id="cl3-st1481"></a>21
 
-<a id="cl2-st1489"></a>Ukupno1
+<a id="cl3-st1482"></a>Ukupno1
 
-<a id="cl2-st1490"></a>747.2281
+<a id="cl3-st1483"></a>747.2281
 
-<a id="cl2-st1491"></a>87.701.9771
+<a id="cl3-st1484"></a>87.701.9771
 
-<a id="cl2-st1492"></a>EIB1
+<a id="cl3-st1485"></a>EIB1
 
-<a id="cl2-st1493"></a>3.11
+<a id="cl3-st1486"></a>3.11
 
-<a id="cl2-st1494"></a>EIB – Obnova regionalnih bolnica1
+<a id="cl3-st1487"></a>EIB – Obnova regionalnih bolnica1
 
-<a id="cl2-st1495"></a>724.5131
+<a id="cl3-st1488"></a>724.5131
 
-<a id="cl2-st1496"></a>85.035.8721
+<a id="cl3-st1489"></a>85.035.8721
 
-<a id="cl2-st1497"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1490"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1498"></a>05.11.2009.1
+<a id="cl3-st1491"></a>05.11.2009.1
 
-<a id="cl2-st1499"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1492"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1500"></a>21.12.2026.1
+<a id="cl3-st1493"></a>21.12.2026.1
 
-<a id="cl2-st1501"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1494"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1502"></a>1.868.726 EUR1
+<a id="cl3-st1495"></a>1.868.726 EUR1
 
-<a id="cl2-st1503"></a>Kamatna stopa1
+<a id="cl3-st1496"></a>Kamatna stopa1
 
-<a id="cl2-st1504"></a>fiksna po tranšama1
+<a id="cl3-st1497"></a>fiksna po tranšama1
 
-<a id="cl2-st1505"></a>3.21
+<a id="cl3-st1498"></a>3.21
 
-<a id="cl2-st1506"></a>EIB – Projekat obnove škola1
+<a id="cl3-st1499"></a>EIB – Projekat obnove škola1
 
-<a id="cl2-st1507"></a>2.781.9941
+<a id="cl3-st1500"></a>2.781.9941
 
-<a id="cl2-st1508"></a>326.521.7841
+<a id="cl3-st1501"></a>326.521.7841
 
-<a id="cl2-st1509"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1502"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1510"></a>07.02.2012.1
+<a id="cl3-st1503"></a>07.02.2012.1
 
-<a id="cl2-st1511"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1504"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1512"></a>26.03.2029.1
+<a id="cl3-st1505"></a>26.03.2029.1
 
-<a id="cl2-st1513"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1506"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1514"></a>1.661.012 EUR1
+<a id="cl3-st1507"></a>1.661.012 EUR1
 
-<a id="cl2-st1515"></a>Kamatna stopa1
+<a id="cl3-st1508"></a>Kamatna stopa1
 
-<a id="cl2-st1516"></a>fiksna po tranšama1
+<a id="cl3-st1509"></a>fiksna po tranšama1
 
-<a id="cl2-st1517"></a>3.31
+<a id="cl3-st1510"></a>3.31
 
-<a id="cl2-st1518"></a>EIB – Opštinska i regionalna infrastruktura1
+<a id="cl3-st1511"></a>EIB – Opštinska i regionalna infrastruktura1
 
-<a id="cl2-st1519"></a>18.710.2531
+<a id="cl3-st1512"></a>18.710.2531
 
-<a id="cl2-st1520"></a>2.196.016.7721
+<a id="cl3-st1513"></a>2.196.016.7721
 
-<a id="cl2-st1521"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1514"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1522"></a>25.04.2016.1
+<a id="cl3-st1515"></a>25.04.2016.1
 
-<a id="cl2-st1523"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1516"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1524"></a>27.04.2037.1
+<a id="cl3-st1517"></a>27.04.2037.1
 
-<a id="cl2-st1525"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1518"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1526"></a>3.571.479 EUR1
+<a id="cl3-st1519"></a>3.571.479 EUR1
 
-<a id="cl2-st1527"></a>Kamatna stopa1
+<a id="cl3-st1520"></a>Kamatna stopa1
 
-<a id="cl2-st1528"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st1521"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st1529"></a>3.41
+<a id="cl3-st1522"></a>3.41
 
-<a id="cl2-st1530"></a>EIB – Istraživanje i razvoj u javnom sektoru1
+<a id="cl3-st1523"></a>EIB – Istraživanje i razvoj u javnom sektoru1
 
-<a id="cl2-st1531"></a>129.735.8511
+<a id="cl3-st1524"></a>129.735.8511
 
-<a id="cl2-st1532"></a>15.227.057.9021
+<a id="cl3-st1525"></a>15.227.057.9021
 
-<a id="cl2-st1533"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1526"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1534"></a>25.04.2016.1
+<a id="cl3-st1527"></a>25.04.2016.1
 
-<a id="cl2-st1535"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1528"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1536"></a>25.10.2044.1
+<a id="cl3-st1529"></a>25.10.2044.1
 
-<a id="cl2-st1537"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1530"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1538"></a>9.136.905 EUR1
+<a id="cl3-st1531"></a>9.136.905 EUR1
 
-<a id="cl2-st1539"></a>Kamatna stopa1
+<a id="cl3-st1532"></a>Kamatna stopa1
 
-<a id="cl2-st1540"></a>fiksna po tranšama1
+<a id="cl3-st1533"></a>fiksna po tranšama1
 
-<a id="cl2-st1541"></a>3.51
+<a id="cl3-st1534"></a>3.51
 
-<a id="cl2-st1542"></a>EIB – Projekat modernizacije škola1
+<a id="cl3-st1535"></a>EIB – Projekat modernizacije škola1
 
-<a id="cl2-st1543"></a>38.008.1741
+<a id="cl3-st1536"></a>38.008.1741
 
-<a id="cl2-st1544"></a>4.461.007.9211
+<a id="cl3-st1537"></a>4.461.007.9211
 
-<a id="cl2-st1545"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1538"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1546"></a>18.04.2016.1
+<a id="cl3-st1539"></a>18.04.2016.1
 
-<a id="cl2-st1547"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1540"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1548"></a>16.04.2046.1
+<a id="cl3-st1541"></a>16.04.2046.1
 
-<a id="cl2-st1549"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1542"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1550"></a>2.235.725 EUR1
+<a id="cl3-st1543"></a>2.235.725 EUR1
 
-<a id="cl2-st1551"></a>Kamatna stopa1
+<a id="cl3-st1544"></a>Kamatna stopa1
 
-<a id="cl2-st1552"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st1545"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st1553"></a>3.61
+<a id="cl3-st1546"></a>3.61
 
-<a id="cl2-st1554"></a>EIB – Klinički centri/A1
+<a id="cl3-st1547"></a>EIB – Klinički centri/A1
 
-<a id="cl2-st1555"></a>58.433.9001
+<a id="cl3-st1548"></a>58.433.9001
 
-<a id="cl2-st1556"></a>6.858.369.2561
+<a id="cl3-st1549"></a>6.858.369.2561
 
-<a id="cl2-st1557"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1550"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1558"></a>06.02.2014.1
+<a id="cl3-st1551"></a>06.02.2014.1
 
-<a id="cl2-st1559"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1552"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1560"></a>30.03.2044.1
+<a id="cl3-st1553"></a>30.03.2044.1
 
-<a id="cl2-st1561"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1554"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1562"></a>3.875.755 EUR1
+<a id="cl3-st1555"></a>3.875.755 EUR1
 
-<a id="cl2-st1563"></a>Kamatna stopa1
+<a id="cl3-st1556"></a>Kamatna stopa1
 
-<a id="cl2-st1564"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st1557"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st1565"></a>3.71
+<a id="cl3-st1558"></a>3.71
 
-<a id="cl2-st1566"></a>EIB – Klinički centri/B1
+<a id="cl3-st1559"></a>EIB – Klinički centri/B1
 
-<a id="cl2-st1567"></a>70.000.0001
+<a id="cl3-st1560"></a>70.000.0001
 
-<a id="cl2-st1568"></a>8.215.879.0001
+<a id="cl3-st1561"></a>8.215.879.0001
 
-<a id="cl2-st1569"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1562"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1570"></a>22.03.2027.1
+<a id="cl3-st1563"></a>22.03.2027.1
 
-<a id="cl2-st1571"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1564"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1572"></a>20.03.2047.1
+<a id="cl3-st1565"></a>20.03.2047.1
 
-<a id="cl2-st1573"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1566"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1574"></a>0 EUR1
+<a id="cl3-st1567"></a>0 EUR1
 
-<a id="cl2-st1575"></a>Kamatna stopa1
+<a id="cl3-st1568"></a>Kamatna stopa1
 
-<a id="cl2-st1576"></a>fiksna po tranšama1
+<a id="cl3-st1569"></a>fiksna po tranšama1
 
-<a id="cl2-st1577"></a>3.81
+<a id="cl3-st1570"></a>3.81
 
-<a id="cl2-st1578"></a>EIB – Klinički centri/C1
+<a id="cl3-st1571"></a>EIB – Klinički centri/C1
 
-<a id="cl2-st1579"></a>50.000.0001
+<a id="cl3-st1572"></a>50.000.0001
 
-<a id="cl2-st1580"></a>5.868.485.0001
+<a id="cl3-st1573"></a>5.868.485.0001
 
-<a id="cl2-st1581"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1574"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1582"></a>20.02.2029.1
+<a id="cl3-st1575"></a>20.02.2029.1
 
-<a id="cl2-st1583"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1576"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1584"></a>20.02.2050.1
+<a id="cl3-st1577"></a>20.02.2050.1
 
-<a id="cl2-st1585"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1578"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1586"></a>0 EUR1
+<a id="cl3-st1579"></a>0 EUR1
 
-<a id="cl2-st1587"></a>Kamatna stopa1
+<a id="cl3-st1580"></a>Kamatna stopa1
 
-<a id="cl2-st1588"></a>fiksna po tranšama1
+<a id="cl3-st1581"></a>fiksna po tranšama1
 
-<a id="cl2-st1589"></a>3.91
+<a id="cl3-st1582"></a>3.91
 
-<a id="cl2-st1590"></a>EIB – Koridor 10-Autoput (E80)-faza I1
+<a id="cl3-st1583"></a>EIB – Koridor 10-Autoput (E80)-faza I1
 
-<a id="cl2-st1591"></a>215.980.6491
+<a id="cl3-st1584"></a>215.980.6491
 
-<a id="cl2-st1592"></a>25.349.584.0221
+<a id="cl3-st1585"></a>25.349.584.0221
 
-<a id="cl2-st1593"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1586"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1594"></a>22.10.2018.1
+<a id="cl3-st1587"></a>22.10.2018.1
 
-<a id="cl2-st1595"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1588"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1596"></a>24.08.2048.1
+<a id="cl3-st1589"></a>24.08.2048.1
 
-<a id="cl2-st1597"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1590"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1598"></a>11.041.667 EUR1
+<a id="cl3-st1591"></a>11.041.667 EUR1
 
-<a id="cl2-st1599"></a>Kamatna stopa1
+<a id="cl3-st1592"></a>Kamatna stopa1
 
-<a id="cl2-st1600"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st1593"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st1601"></a>3.101
+<a id="cl3-st1594"></a>3.101
 
-<a id="cl2-st1602"></a>EIB – Koridor 10-Autoput (E75)1
+<a id="cl3-st1595"></a>EIB – Koridor 10-Autoput (E75)1
 
-<a id="cl2-st1603"></a>266.674.1271
+<a id="cl3-st1596"></a>266.674.1271
 
-<a id="cl2-st1604"></a>31.299.462.2591
+<a id="cl3-st1597"></a>31.299.462.2591
 
-<a id="cl2-st1605"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1598"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1606"></a>02.03.2020.1
+<a id="cl3-st1599"></a>02.03.2020.1
 
-<a id="cl2-st1607"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1600"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1608"></a>03.08.2048.1
+<a id="cl3-st1601"></a>03.08.2048.1
 
-<a id="cl2-st1609"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1602"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1610"></a>13.083.333 EUR1
+<a id="cl3-st1603"></a>13.083.333 EUR1
 
-<a id="cl2-st1611"></a>Kamatna stopa1
+<a id="cl3-st1604"></a>Kamatna stopa1
 
-<a id="cl2-st1612"></a>fiksna po tranšama1
+<a id="cl3-st1605"></a>fiksna po tranšama1
 
-<a id="cl2-st1613"></a>3.111
+<a id="cl3-st1606"></a>3.111
 
-<a id="cl2-st1614"></a>EIB – Unapređenje objekata pravosudnih organa1
+<a id="cl3-st1607"></a>EIB – Unapređenje objekata pravosudnih organa1
 
-<a id="cl2-st1615"></a>11.038.2191
+<a id="cl3-st1608"></a>11.038.2191
 
-<a id="cl2-st1616"></a>1.295.552.4601
+<a id="cl3-st1609"></a>1.295.552.4601
 
-<a id="cl2-st1617"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1610"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1618"></a>15.06.2020.1
+<a id="cl3-st1611"></a>15.06.2020.1
 
-<a id="cl2-st1619"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1612"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1620"></a>03.02.2042.1
+<a id="cl3-st1613"></a>03.02.2042.1
 
-<a id="cl2-st1621"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1614"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1622"></a>750.000 EUR1
+<a id="cl3-st1615"></a>750.000 EUR1
 
-<a id="cl2-st1623"></a>Kamatna stopa1
+<a id="cl3-st1616"></a>Kamatna stopa1
 
-<a id="cl2-st1624"></a>fiksna po tranšama1
+<a id="cl3-st1617"></a>fiksna po tranšama1
 
-<a id="cl2-st1625"></a>3.121
+<a id="cl3-st1618"></a>3.121
 
-<a id="cl2-st1626"></a>EIB – Apeks zajam za mala i srednja preduzeća i druge prioritete III/A1
+<a id="cl3-st1619"></a>EIB – Apeks zajam za mala i srednja preduzeća i druge prioritete III/A1
 
-<a id="cl2-st1627"></a>12.405.6551
+<a id="cl3-st1620"></a>12.405.6551
 
-<a id="cl2-st1628"></a>1.456.048.0171
+<a id="cl3-st1621"></a>1.456.048.0171
 
-<a id="cl2-st1629"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1622"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1630"></a>21.11.2016.1
+<a id="cl3-st1623"></a>21.11.2016.1
 
-<a id="cl2-st1631"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1624"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1632"></a>26.04.2028.1
+<a id="cl3-st1625"></a>26.04.2028.1
 
-<a id="cl2-st1633"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1626"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1634"></a>7.636.045 EUR1
+<a id="cl3-st1627"></a>7.636.045 EUR1
 
-<a id="cl2-st1635"></a>Kamatna stopa1
+<a id="cl3-st1628"></a>Kamatna stopa1
 
-<a id="cl2-st1636"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st1629"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st1637"></a>3.131
+<a id="cl3-st1630"></a>3.131
 
-<a id="cl2-st1638"></a>EIB – Rehabilitacija i bezbednost puteva1
+<a id="cl3-st1631"></a>EIB – Rehabilitacija i bezbednost puteva1
 
-<a id="cl2-st1639"></a>80.419.9141
+<a id="cl3-st1632"></a>80.419.9141
 
-<a id="cl2-st1640"></a>9.438.861.1221
+<a id="cl3-st1633"></a>9.438.861.1221
 
-<a id="cl2-st1641"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1634"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1642"></a>27.01.2020.1
+<a id="cl3-st1635"></a>27.01.2020.1
 
-<a id="cl2-st1643"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1636"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1644"></a>25.01.2038.1
+<a id="cl3-st1637"></a>25.01.2038.1
 
-<a id="cl2-st1645"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1638"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1646"></a>6.229.437 EUR1
+<a id="cl3-st1639"></a>6.229.437 EUR1
 
-<a id="cl2-st1647"></a>Kamatna stopa1
+<a id="cl3-st1640"></a>Kamatna stopa1
 
-<a id="cl2-st1648"></a>fiksna po tranšama1
+<a id="cl3-st1641"></a>fiksna po tranšama1
 
-<a id="cl2-st1649"></a>3.141
+<a id="cl3-st1642"></a>3.141
 
-<a id="cl2-st1650"></a>EIB – Opštinska i regionalna infrastruktura B1
+<a id="cl3-st1643"></a>EIB – Opštinska i regionalna infrastruktura B1
 
-<a id="cl2-st1651"></a>18.173.3241
+<a id="cl3-st1644"></a>18.173.3241
 
-<a id="cl2-st1652"></a>2.132.997.6271
+<a id="cl3-st1645"></a>2.132.997.6271
 
-<a id="cl2-st1653"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1646"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1654"></a>25.10.2022.1
+<a id="cl3-st1647"></a>25.10.2022.1
 
-<a id="cl2-st1655"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1648"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1656"></a>25.04.2039.1
+<a id="cl3-st1649"></a>25.04.2039.1
 
-<a id="cl2-st1657"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1650"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1658"></a>1.519.235 EUR1
+<a id="cl3-st1651"></a>1.519.235 EUR1
 
-<a id="cl2-st1659"></a>Kamatna stopa1
+<a id="cl3-st1652"></a>Kamatna stopa1
 
-<a id="cl2-st1660"></a>fiksna po tranšama1
+<a id="cl3-st1653"></a>fiksna po tranšama1
 
-<a id="cl2-st1661"></a>3.151
+<a id="cl3-st1654"></a>3.151
 
-<a id="cl2-st1662"></a>EIB – Unapređenje objekata pravosudnih organa B1
+<a id="cl3-st1655"></a>EIB – Unapređenje objekata pravosudnih organa B1
 
-<a id="cl2-st1663"></a>12.343.8701
+<a id="cl3-st1656"></a>12.343.8701
 
-<a id="cl2-st1664"></a>1.448.796.3121
+<a id="cl3-st1657"></a>1.448.796.3121
 
-<a id="cl2-st1665"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1658"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1666"></a>17.10.2022.1
+<a id="cl3-st1659"></a>17.10.2022.1
 
-<a id="cl2-st1667"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1660"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1668"></a>15.04.2044.1
+<a id="cl3-st1661"></a>15.04.2044.1
 
-<a id="cl2-st1669"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1662"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1670"></a>713.548 EUR1
+<a id="cl3-st1663"></a>713.548 EUR1
 
-<a id="cl2-st1671"></a>Kamatna stopa1
+<a id="cl3-st1664"></a>Kamatna stopa1
 
-<a id="cl2-st1672"></a>fiksna po tranšama1
+<a id="cl3-st1665"></a>fiksna po tranšama1
 
-<a id="cl2-st1673"></a>3.161
+<a id="cl3-st1666"></a>3.161
 
-<a id="cl2-st1674"></a>EIB – Apeks zajam za mala i srednja preduzeća i druge prioritete III/B1
+<a id="cl3-st1667"></a>EIB – Apeks zajam za mala i srednja preduzeća i druge prioritete III/B1
 
-<a id="cl2-st1675"></a>41.291.6981
+<a id="cl3-st1668"></a>41.291.6981
 
-<a id="cl2-st1676"></a>4.846.394.1661
+<a id="cl3-st1669"></a>4.846.394.1661
 
-<a id="cl2-st1677"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1670"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1678"></a>28.02.2018.1
+<a id="cl3-st1671"></a>28.02.2018.1
 
-<a id="cl2-st1679"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1672"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1680"></a>02.12.2032.1
+<a id="cl3-st1673"></a>02.12.2032.1
 
-<a id="cl2-st1681"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1674"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1682"></a>13.782.013 EUR1
+<a id="cl3-st1675"></a>13.782.013 EUR1
 
-<a id="cl2-st1683"></a>Kamatna stopa1
+<a id="cl3-st1676"></a>Kamatna stopa1
 
-<a id="cl2-st1684"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st1677"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st1685"></a>3.171
+<a id="cl3-st1678"></a>3.171
 
-<a id="cl2-st1686"></a>EIB – Razvoj rečne transportne infrastrukture u Srbiji1
+<a id="cl3-st1679"></a>EIB – Razvoj rečne transportne infrastrukture u Srbiji1
 
-<a id="cl2-st1687"></a>64.024.7441
+<a id="cl3-st1680"></a>64.024.7441
 
-<a id="cl2-st1688"></a>7.514.565.0501
+<a id="cl3-st1681"></a>7.514.565.0501
 
-<a id="cl2-st1689"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1682"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1690"></a>15.10.2024.1
+<a id="cl3-st1683"></a>15.10.2024.1
 
-<a id="cl2-st1691"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1684"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1692"></a>15.04.2055.1
+<a id="cl3-st1685"></a>15.04.2055.1
 
-<a id="cl2-st1693"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1686"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1694"></a>1.420.511 EUR1
+<a id="cl3-st1687"></a>1.420.511 EUR1
 
-<a id="cl2-st1695"></a>Kamatna stopa1
+<a id="cl3-st1688"></a>Kamatna stopa1
 
-<a id="cl2-st1696"></a>fiksna po tranšama1
+<a id="cl3-st1689"></a>fiksna po tranšama1
 
-<a id="cl2-st1697"></a>3.181
+<a id="cl3-st1690"></a>3.181
 
-<a id="cl2-st1698"></a>EIB – Železnička pruga Niš – Dimitrovgrad1
+<a id="cl3-st1691"></a>EIB – Železnička pruga Niš – Dimitrovgrad1
 
-<a id="cl2-st1699"></a>79.000.0001
+<a id="cl3-st1692"></a>79.000.0001
 
-<a id="cl2-st1700"></a>9.272.206.3001
+<a id="cl3-st1693"></a>9.272.206.3001
 
-<a id="cl2-st1701"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1694"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1702"></a>15.12.2028.1
+<a id="cl3-st1695"></a>15.12.2028.1
 
-<a id="cl2-st1703"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1696"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1704"></a>15.12.2049.1
+<a id="cl3-st1697"></a>15.12.2049.1
 
-<a id="cl2-st1705"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1698"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1706"></a>0 EUR1
+<a id="cl3-st1699"></a>0 EUR1
 
-<a id="cl2-st1707"></a>Kamatna stopa1
+<a id="cl3-st1700"></a>Kamatna stopa1
 
-<a id="cl2-st1708"></a>fiksna po tranšama1
+<a id="cl3-st1701"></a>fiksna po tranšama1
 
-<a id="cl2-st1709"></a>3.191
+<a id="cl3-st1702"></a>3.191
 
-<a id="cl2-st1710"></a>EIB – Revitalizacija javne infrastrukture u najugroženijim i najsiromašnijim opštinama u zemlji_Partnerstvo za lokalni razvoj1
+<a id="cl3-st1703"></a>EIB – Revitalizacija javne infrastrukture u najugroženijim i najsiromašnijim opštinama u zemlji_Partnerstvo za lokalni razvoj1
 
-<a id="cl2-st1711"></a>21.835.0001
+<a id="cl3-st1704"></a>21.835.0001
 
-<a id="cl2-st1712"></a>2.562.767.4001
+<a id="cl3-st1705"></a>2.562.767.4001
 
-<a id="cl2-st1713"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1706"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1714"></a>20.05.2025.1
+<a id="cl3-st1707"></a>20.05.2025.1
 
-<a id="cl2-st1715"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1708"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1716"></a>20.11.2048.1
+<a id="cl3-st1709"></a>20.11.2048.1
 
-<a id="cl2-st1717"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1710"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1718"></a>289.100 EUR1
+<a id="cl3-st1711"></a>289.100 EUR1
 
-<a id="cl2-st1719"></a>Kamatna stopa1
+<a id="cl3-st1712"></a>Kamatna stopa1
 
-<a id="cl2-st1720"></a>fiksna po tranšama1
+<a id="cl3-st1713"></a>fiksna po tranšama1
 
-<a id="cl2-st1721"></a>3.201
+<a id="cl3-st1714"></a>3.201
 
-<a id="cl2-st1722"></a>EIB – Okvir za jačanje otpornosti lokalne infrastrukture1
+<a id="cl3-st1715"></a>EIB – Okvir za jačanje otpornosti lokalne infrastrukture1
 
-<a id="cl2-st1723"></a>10.451.6131
+<a id="cl3-st1716"></a>10.451.6131
 
-<a id="cl2-st1724"></a>1.226.702.6731
+<a id="cl3-st1717"></a>1.226.702.6731
 
-<a id="cl2-st1725"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1718"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1726"></a>15.10.2024.1
+<a id="cl3-st1719"></a>15.10.2024.1
 
-<a id="cl2-st1727"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1720"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1728"></a>17.10.2039.1
+<a id="cl3-st1721"></a>17.10.2039.1
 
-<a id="cl2-st1729"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1722"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1730"></a>774.194 EUR1
+<a id="cl3-st1723"></a>774.194 EUR1
 
-<a id="cl2-st1731"></a>Kamatna stopa1
+<a id="cl3-st1724"></a>Kamatna stopa1
 
-<a id="cl2-st1732"></a>0,328%1
+<a id="cl3-st1725"></a>0,328%1
 
-<a id="cl2-st1733"></a>3.211
+<a id="cl3-st1726"></a>3.211
 
-<a id="cl2-st1734"></a>EIB – Autoput E-80 deonica Niš -Merdare faza I1
+<a id="cl3-st1727"></a>EIB – Autoput E-80 deonica Niš -Merdare faza I1
 
-<a id="cl2-st1735"></a>11.824.7981
+<a id="cl3-st1728"></a>11.824.7981
 
-<a id="cl2-st1736"></a>1.387.872.9521
+<a id="cl3-st1729"></a>1.387.872.9521
 
-<a id="cl2-st1737"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1730"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1738"></a>15.05.2027.1
+<a id="cl3-st1731"></a>15.05.2027.1
 
-<a id="cl2-st1739"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1732"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1740"></a>15.05.2054.1
+<a id="cl3-st1733"></a>15.05.2054.1
 
-<a id="cl2-st1741"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1734"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1742"></a>0 EUR1
+<a id="cl3-st1735"></a>0 EUR1
 
-<a id="cl2-st1743"></a>Kamatna stopa1
+<a id="cl3-st1736"></a>Kamatna stopa1
 
-<a id="cl2-st1744"></a>fiksna po tranšama1
+<a id="cl3-st1737"></a>fiksna po tranšama1
 
-<a id="cl2-st1745"></a>3.221
+<a id="cl3-st1738"></a>3.221
 
-<a id="cl2-st1746"></a>EIB – Gasni interkonektor Niš – Dimitrovgrad – Bugarska (granica)1
+<a id="cl3-st1739"></a>EIB – Gasni interkonektor Niš – Dimitrovgrad – Bugarska (granica)1
 
-<a id="cl2-st1747"></a>25.000.0001
+<a id="cl3-st1740"></a>25.000.0001
 
-<a id="cl2-st1748"></a>2.934.242.5001
+<a id="cl3-st1741"></a>2.934.242.5001
 
-<a id="cl2-st1749"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1742"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1750"></a>10.02.2028.1
+<a id="cl3-st1743"></a>10.02.2028.1
 
-<a id="cl2-st1751"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1744"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1752"></a>10.08.2048.1
+<a id="cl3-st1745"></a>10.08.2048.1
 
-<a id="cl2-st1753"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1746"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1754"></a>0 EUR1
+<a id="cl3-st1747"></a>0 EUR1
 
-<a id="cl2-st1755"></a>Kamatna stopa1
+<a id="cl3-st1748"></a>Kamatna stopa1
 
-<a id="cl2-st1756"></a>fiksna po tranšama1
+<a id="cl3-st1749"></a>fiksna po tranšama1
 
-<a id="cl2-st1757"></a>3.231
+<a id="cl3-st1750"></a>3.231
 
-<a id="cl2-st1758"></a>EIB – COVID – 19 Podrška Vladi Srbije za mala i srednja preduzeća i preduzeća srednje tržišne kapitalizacije1
+<a id="cl3-st1751"></a>EIB – COVID – 19 Podrška Vladi Srbije za mala i srednja preduzeća i preduzeća srednje tržišne kapitalizacije1
 
-<a id="cl2-st1759"></a>44.276.2441
+<a id="cl3-st1752"></a>44.276.2441
 
-<a id="cl2-st1760"></a>5.196.689.5091
+<a id="cl3-st1753"></a>5.196.689.5091
 
-<a id="cl2-st1761"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1754"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1762"></a>25.07.2023.1
+<a id="cl3-st1755"></a>25.07.2023.1
 
-<a id="cl2-st1763"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1756"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1764"></a>25.07.2035.1
+<a id="cl3-st1757"></a>25.07.2035.1
 
-<a id="cl2-st1765"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1758"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1766"></a>24.678.119 EUR1
+<a id="cl3-st1759"></a>24.678.119 EUR1
 
-<a id="cl2-st1767"></a>Kamatna stopa1
+<a id="cl3-st1760"></a>Kamatna stopa1
 
-<a id="cl2-st1768"></a>fiksna po tranšama1
+<a id="cl3-st1761"></a>fiksna po tranšama1
 
-<a id="cl2-st1769"></a>3.241
+<a id="cl3-st1762"></a>3.241
 
-<a id="cl2-st1770"></a>EIB – Povezane škole u Srbiji1
+<a id="cl3-st1763"></a>EIB – Povezane škole u Srbiji1
 
-<a id="cl2-st1771"></a>56.462.5681
+<a id="cl3-st1764"></a>56.462.5681
 
-<a id="cl2-st1772"></a>6.626.994.6921
+<a id="cl3-st1765"></a>6.626.994.6921
 
-<a id="cl2-st1773"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1766"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1774"></a>15.05.2025.1
+<a id="cl3-st1767"></a>15.05.2025.1
 
-<a id="cl2-st1775"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1768"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1776"></a>15.11.2034.1
+<a id="cl3-st1769"></a>15.11.2034.1
 
-<a id="cl2-st1777"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1770"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1778"></a>8.571.109 EUR1
+<a id="cl3-st1771"></a>8.571.109 EUR1
 
-<a id="cl2-st1779"></a>Kamatna stopa1
+<a id="cl3-st1772"></a>Kamatna stopa1
 
-<a id="cl2-st1780"></a>fiksna po tranšama1
+<a id="cl3-st1773"></a>fiksna po tranšama1
 
-<a id="cl2-st1781"></a>3.251
+<a id="cl3-st1774"></a>3.251
 
-<a id="cl2-st1782"></a>EIB – Železnički koridor X u Srbiji – Globalna kapija1
+<a id="cl3-st1775"></a>EIB – Železnički koridor X u Srbiji – Globalna kapija1
 
-<a id="cl2-st1783"></a>55.500.0001
+<a id="cl3-st1776"></a>55.500.0001
 
-<a id="cl2-st1784"></a>6.514.018.3501
+<a id="cl3-st1777"></a>6.514.018.3501
 
-<a id="cl2-st1785"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1778"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1786"></a>15.06.2031.1
+<a id="cl3-st1779"></a>15.06.2031.1
 
-<a id="cl2-st1787"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1780"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1788"></a>15.12.2050.1
+<a id="cl3-st1781"></a>15.12.2050.1
 
-<a id="cl2-st1789"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1782"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1790"></a>0 EUR1
+<a id="cl3-st1783"></a>0 EUR1
 
-<a id="cl2-st1791"></a>Kamatna stopa1
+<a id="cl3-st1784"></a>Kamatna stopa1
 
-<a id="cl2-st1792"></a>3,337%1
+<a id="cl3-st1785"></a>3,337%1
 
-<a id="cl2-st1793"></a>3.261
+<a id="cl3-st1786"></a>3.261
 
-<a id="cl2-st1794"></a>EIB – Razvoj rečne transportne infrastrukture u Srbiji B1
+<a id="cl3-st1787"></a>EIB – Razvoj rečne transportne infrastrukture u Srbiji B1
 
-<a id="cl2-st1795"></a>01
+<a id="cl3-st1788"></a>01
 
-<a id="cl2-st1796"></a>01
+<a id="cl3-st1789"></a>01
 
-<a id="cl2-st1797"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1790"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1798"></a>-1
+<a id="cl3-st1791"></a>-1
 
-<a id="cl2-st1799"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1792"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1800"></a>-1
+<a id="cl3-st1793"></a>-1
 
-<a id="cl2-st1801"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1794"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1802"></a>-1
+<a id="cl3-st1795"></a>-1
 
-<a id="cl2-st1803"></a>Kamatna stopa1
+<a id="cl3-st1796"></a>Kamatna stopa1
 
-<a id="cl2-st1804"></a>-1
+<a id="cl3-st1797"></a>-1
 
-<a id="cl2-st1805"></a>3.271
+<a id="cl3-st1798"></a>3.271
 
-<a id="cl2-st1806"></a>EIB – Okvirni zajam za infrastrukturu u obrazovanju Srbije1
+<a id="cl3-st1799"></a>EIB – Okvirni zajam za infrastrukturu u obrazovanju Srbije1
 
-<a id="cl2-st1807"></a>26.000.0001
+<a id="cl3-st1800"></a>26.000.0001
 
-<a id="cl2-st1808"></a>3.051.612.2001
+<a id="cl3-st1801"></a>3.051.612.2001
 
-<a id="cl2-st1809"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1802"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1810"></a>15.09.2028.1
+<a id="cl3-st1803"></a>15.09.2028.1
 
-<a id="cl2-st1811"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1804"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1812"></a>15.09.2050.1
+<a id="cl3-st1805"></a>15.09.2050.1
 
-<a id="cl2-st1813"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1806"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1814"></a>0 EUR1
+<a id="cl3-st1807"></a>0 EUR1
 
-<a id="cl2-st1815"></a>Kamatna stopa1
+<a id="cl3-st1808"></a>Kamatna stopa1
 
-<a id="cl2-st1816"></a>fiksna po tranšama1
+<a id="cl3-st1809"></a>fiksna po tranšama1
 
-<a id="cl2-st1817"></a>3.281
+<a id="cl3-st1810"></a>3.281
 
-<a id="cl2-st1818"></a>EIB – Povezane škole u Srbiji B1
+<a id="cl3-st1811"></a>EIB – Povezane škole u Srbiji B1
 
-<a id="cl2-st1819"></a>4.988.0001
+<a id="cl3-st1812"></a>4.988.0001
 
-<a id="cl2-st1820"></a>585.440.0641
+<a id="cl3-st1813"></a>585.440.0641
 
-<a id="cl2-st1821"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1814"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1822"></a>15.04.2027.1
+<a id="cl3-st1815"></a>15.04.2027.1
 
-<a id="cl2-st1823"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1816"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1824"></a>15.10.2034.1
+<a id="cl3-st1817"></a>15.10.2034.1
 
-<a id="cl2-st1825"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1818"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1826"></a>0 EUR1
+<a id="cl3-st1819"></a>0 EUR1
 
-<a id="cl2-st1827"></a>Kamatna stopa1
+<a id="cl3-st1820"></a>Kamatna stopa1
 
-<a id="cl2-st1828"></a>fiksna po tranšama1
+<a id="cl3-st1821"></a>fiksna po tranšama1
 
-<a id="cl2-st1829"></a>3.291
+<a id="cl3-st1822"></a>3.291
 
-<a id="cl2-st1830"></a>EIB – Rehabilitacija i bezbednost puteva B1
+<a id="cl3-st1823"></a>EIB – Rehabilitacija i bezbednost puteva B1
 
-<a id="cl2-st1831"></a>64.000.0001
+<a id="cl3-st1824"></a>64.000.0001
 
-<a id="cl2-st1832"></a>7.511.660.8001
+<a id="cl3-st1825"></a>7.511.660.8001
 
-<a id="cl2-st1833"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1826"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1834"></a>15.05.2028.1
+<a id="cl3-st1827"></a>15.05.2028.1
 
-<a id="cl2-st1835"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1828"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1836"></a>15.11.2040.1
+<a id="cl3-st1829"></a>15.11.2040.1
 
-<a id="cl2-st1837"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1830"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1838"></a>0 EUR1
+<a id="cl3-st1831"></a>0 EUR1
 
-<a id="cl2-st1839"></a>Kamatna stopa1
+<a id="cl3-st1832"></a>Kamatna stopa1
 
-<a id="cl2-st1840"></a>fiksna po tranšama1
+<a id="cl3-st1833"></a>fiksna po tranšama1
 
-<a id="cl2-st1841"></a>3.301
+<a id="cl3-st1834"></a>3.301
 
-<a id="cl2-st1842"></a>EIB – EPS AD "Zeleno finansiranje A"1
+<a id="cl3-st1835"></a>EIB – EPS AD "Zeleno finansiranje A"1
 
-<a id="cl2-st1843"></a>01
+<a id="cl3-st1836"></a>01
 
-<a id="cl2-st1844"></a>01
+<a id="cl3-st1837"></a>01
 
-<a id="cl2-st1845"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1838"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1846"></a>-1
+<a id="cl3-st1839"></a>-1
 
-<a id="cl2-st1847"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1840"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1848"></a>-1
+<a id="cl3-st1841"></a>-1
 
-<a id="cl2-st1849"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1842"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1850"></a>-1
+<a id="cl3-st1843"></a>-1
 
-<a id="cl2-st1851"></a>Kamatna stopa1
+<a id="cl3-st1844"></a>Kamatna stopa1
 
-<a id="cl2-st1852"></a>-1
+<a id="cl3-st1845"></a>-1
 
-<a id="cl2-st1853"></a>3.311
+<a id="cl3-st1846"></a>3.311
 
-<a id="cl2-st1854"></a>EIB – Železnička pruga Niš – Dimitrovgrad B1
+<a id="cl3-st1847"></a>EIB – Železnička pruga Niš – Dimitrovgrad B1
 
-<a id="cl2-st1855"></a>01
+<a id="cl3-st1848"></a>01
 
-<a id="cl2-st1856"></a>01
+<a id="cl3-st1849"></a>01
 
-<a id="cl2-st1857"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1850"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1858"></a>-1
+<a id="cl3-st1851"></a>-1
 
-<a id="cl2-st1859"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1852"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1860"></a>-1
+<a id="cl3-st1853"></a>-1
 
-<a id="cl2-st1861"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1854"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1862"></a>-1
+<a id="cl3-st1855"></a>-1
 
-<a id="cl2-st1863"></a>Kamatna stopa1
+<a id="cl3-st1856"></a>Kamatna stopa1
 
-<a id="cl2-st1864"></a>-1
+<a id="cl3-st1857"></a>-1
 
-<a id="cl2-st1865"></a>3.321
+<a id="cl3-st1858"></a>3.321
 
-<a id="cl2-st1866"></a>EIB – Klinički centri – faza II1
+<a id="cl3-st1859"></a>EIB – Klinički centri – faza II1
 
-<a id="cl2-st1867"></a>01
+<a id="cl3-st1860"></a>01
 
-<a id="cl2-st1868"></a>01
+<a id="cl3-st1861"></a>01
 
-<a id="cl2-st1869"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1862"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1870"></a>-1
+<a id="cl3-st1863"></a>-1
 
-<a id="cl2-st1871"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1864"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1872"></a>-1
+<a id="cl3-st1865"></a>-1
 
-<a id="cl2-st1873"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1866"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1874"></a>-1
+<a id="cl3-st1867"></a>-1
 
-<a id="cl2-st1875"></a>Kamatna stopa1
+<a id="cl3-st1868"></a>Kamatna stopa1
 
-<a id="cl2-st1876"></a>-1
+<a id="cl3-st1869"></a>-1
 
-<a id="cl2-st1877"></a>3.331
+<a id="cl3-st1870"></a>3.331
 
-<a id="cl2-st1878"></a>EIB – Održivo unapređenje putne mreže1
+<a id="cl3-st1871"></a>EIB – Održivo unapređenje putne mreže1
 
-<a id="cl2-st1879"></a>01
+<a id="cl3-st1872"></a>01
 
-<a id="cl2-st1880"></a>01
+<a id="cl3-st1873"></a>01
 
-<a id="cl2-st1881"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1874"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1882"></a>-1
+<a id="cl3-st1875"></a>-1
 
-<a id="cl2-st1883"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1876"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1884"></a>-1
+<a id="cl3-st1877"></a>-1
 
-<a id="cl2-st1885"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1878"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1886"></a>-1
+<a id="cl3-st1879"></a>-1
 
-<a id="cl2-st1887"></a>Kamatna stopa1
+<a id="cl3-st1880"></a>Kamatna stopa1
 
-<a id="cl2-st1888"></a>-1
+<a id="cl3-st1881"></a>-1
 
-<a id="cl2-st1889"></a>31
+<a id="cl3-st1882"></a>31
 
-<a id="cl2-st1890"></a>Ukupno1
+<a id="cl3-st1883"></a>Ukupno1
 
-<a id="cl2-st1891"></a>1.490.085.1081
+<a id="cl3-st1884"></a>1.490.085.1081
 
-<a id="cl2-st1892"></a>174.890.841.9821
+<a id="cl3-st1885"></a>174.890.841.9821
 
-<a id="cl2-st1893"></a>EBRD1
+<a id="cl3-st1886"></a>EBRD1
 
-<a id="cl2-st1894"></a>4.11
+<a id="cl3-st1887"></a>4.11
 
-<a id="cl2-st1895"></a>EBRD – Projekat rehabilitacije puteva i unapređenja bezbednosti saobraćaja1
+<a id="cl3-st1888"></a>EBRD – Projekat rehabilitacije puteva i unapređenja bezbednosti saobraćaja1
 
-<a id="cl2-st1896"></a>26.894.1511
+<a id="cl3-st1889"></a>26.894.1511
 
-<a id="cl2-st1897"></a>3.156.558.4581
+<a id="cl3-st1890"></a>3.156.558.4581
 
-<a id="cl2-st1898"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1891"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1899"></a>15.12.2016.1
+<a id="cl3-st1892"></a>15.12.2016.1
 
-<a id="cl2-st1900"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1893"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1901"></a>15.06.2028.1
+<a id="cl3-st1894"></a>15.06.2028.1
 
-<a id="cl2-st1902"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1895"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1903"></a>13.447.076 EUR1
+<a id="cl3-st1896"></a>13.447.076 EUR1
 
-<a id="cl2-st1904"></a>Kamatna stopa1
+<a id="cl3-st1897"></a>Kamatna stopa1
 
-<a id="cl2-st1905"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1898"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1906"></a>4.21
+<a id="cl3-st1899"></a>4.21
 
-<a id="cl2-st1907"></a>EBRD – Program za otpornost na klimatske promene i navodnjavanje u Srbiji – faza I1
+<a id="cl3-st1900"></a>EBRD – Program za otpornost na klimatske promene i navodnjavanje u Srbiji – faza I1
 
-<a id="cl2-st1908"></a>9.082.3951
+<a id="cl3-st1901"></a>9.082.3951
 
-<a id="cl2-st1909"></a>1.065.997.9381
+<a id="cl3-st1902"></a>1.065.997.9381
 
-<a id="cl2-st1910"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1903"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1911"></a>25.04.2023.1
+<a id="cl3-st1904"></a>25.04.2023.1
 
-<a id="cl2-st1912"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1905"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1913"></a>25.04.2038.1
+<a id="cl3-st1906"></a>25.04.2038.1
 
-<a id="cl2-st1914"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1907"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1915"></a>514.237 EUR1
+<a id="cl3-st1908"></a>514.237 EUR1
 
-<a id="cl2-st1916"></a>Kamatna stopa1
+<a id="cl3-st1909"></a>Kamatna stopa1
 
-<a id="cl2-st1917"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1910"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1918"></a>4.31
+<a id="cl3-st1911"></a>4.31
 
-<a id="cl2-st1919"></a>EBRD – Izgradnja autoputa E-80 Niš – Merdare, deonica Niš -Pločnik, faza I1
+<a id="cl3-st1912"></a>EBRD – Izgradnja autoputa E-80 Niš – Merdare, deonica Niš -Pločnik, faza I1
 
-<a id="cl2-st1920"></a>9.504.6831
+<a id="cl3-st1913"></a>9.504.6831
 
-<a id="cl2-st1921"></a>1.115.561.7551
+<a id="cl3-st1914"></a>1.115.561.7551
 
-<a id="cl2-st1922"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1915"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1923"></a>25.10.2024.1
+<a id="cl3-st1916"></a>25.10.2024.1
 
-<a id="cl2-st1924"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1917"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1925"></a>25.04.2035.1
+<a id="cl3-st1918"></a>25.04.2035.1
 
-<a id="cl2-st1926"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1919"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1927"></a>1.025.444 EUR1
+<a id="cl3-st1920"></a>1.025.444 EUR1
 
-<a id="cl2-st1928"></a>Kamatna stopa1
+<a id="cl3-st1921"></a>Kamatna stopa1
 
-<a id="cl2-st1929"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1922"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1930"></a>4.41
+<a id="cl3-st1923"></a>4.41
 
-<a id="cl2-st1931"></a>EBRD – Projekat izgradnje širokopojasne komunikacione infrastrukture u ruralnim predelima1
+<a id="cl3-st1924"></a>EBRD – Projekat izgradnje širokopojasne komunikacione infrastrukture u ruralnim predelima1
 
-<a id="cl2-st1932"></a>14.150.2301
+<a id="cl3-st1925"></a>14.150.2301
 
-<a id="cl2-st1933"></a>1.660.808.3011
+<a id="cl3-st1926"></a>1.660.808.3011
 
-<a id="cl2-st1934"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1927"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1935"></a>22.12.2023.1
+<a id="cl3-st1928"></a>22.12.2023.1
 
-<a id="cl2-st1936"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1929"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1937"></a>22.06.2035.1
+<a id="cl3-st1930"></a>22.06.2035.1
 
-<a id="cl2-st1938"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1931"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1939"></a>1.572.248 EUR1
+<a id="cl3-st1932"></a>1.572.248 EUR1
 
-<a id="cl2-st1940"></a>Kamatna stopa1
+<a id="cl3-st1933"></a>Kamatna stopa1
 
-<a id="cl2-st1941"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1934"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1942"></a>4.51
+<a id="cl3-st1935"></a>4.51
 
-<a id="cl2-st1943"></a>EBRD – Projekat daljinskog grejanja u Kragujevcu1
+<a id="cl3-st1936"></a>EBRD – Projekat daljinskog grejanja u Kragujevcu1
 
-<a id="cl2-st1944"></a>13.661.7471
+<a id="cl3-st1937"></a>13.661.7471
 
-<a id="cl2-st1945"></a>1.603.475.1661
+<a id="cl3-st1938"></a>1.603.475.1661
 
-<a id="cl2-st1946"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1939"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1947"></a>25.10.2024.1
+<a id="cl3-st1940"></a>25.10.2024.1
 
-<a id="cl2-st1948"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1941"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1949"></a>25.04.2038.1
+<a id="cl3-st1942"></a>25.04.2038.1
 
-<a id="cl2-st1950"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1943"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1951"></a>1.260.895 EUR1
+<a id="cl3-st1944"></a>1.260.895 EUR1
 
-<a id="cl2-st1952"></a>Kamatna stopa1
+<a id="cl3-st1945"></a>Kamatna stopa1
 
-<a id="cl2-st1953"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1946"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1954"></a>4.61
+<a id="cl3-st1947"></a>4.61
 
-<a id="cl2-st1955"></a>EBRD – Program za otpornost na klimatske promene i navodnjavanje u Srbiji – faza II1
+<a id="cl3-st1948"></a>EBRD – Program za otpornost na klimatske promene i navodnjavanje u Srbiji – faza II1
 
-<a id="cl2-st1956"></a>9.250.5211
+<a id="cl3-st1949"></a>9.250.5211
 
-<a id="cl2-st1957"></a>1.085.730.8501
+<a id="cl3-st1950"></a>1.085.730.8501
 
-<a id="cl2-st1958"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1951"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1959"></a>25.10.2025.1
+<a id="cl3-st1952"></a>25.10.2025.1
 
-<a id="cl2-st1960"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1953"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1961"></a>25.04.2038.1
+<a id="cl3-st1954"></a>25.04.2038.1
 
-<a id="cl2-st1962"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1955"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1963"></a>557.764 EUR1
+<a id="cl3-st1956"></a>557.764 EUR1
 
-<a id="cl2-st1964"></a>Kamatna stopa1
+<a id="cl3-st1957"></a>Kamatna stopa1
 
-<a id="cl2-st1965"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1958"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1966"></a>4.71
+<a id="cl3-st1959"></a>4.71
 
-<a id="cl2-st1967"></a>EBRD – Program čvrstog otpada u Srbiji1
+<a id="cl3-st1960"></a>EBRD – Program čvrstog otpada u Srbiji1
 
-<a id="cl2-st1968"></a>30.438.2961
+<a id="cl3-st1961"></a>30.438.2961
 
-<a id="cl2-st1969"></a>3.572.533.7011
+<a id="cl3-st1962"></a>3.572.533.7011
 
-<a id="cl2-st1970"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1963"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1971"></a>25.04.2027.1
+<a id="cl3-st1964"></a>25.04.2027.1
 
-<a id="cl2-st1972"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1965"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1973"></a>25.04.2036.1
+<a id="cl3-st1966"></a>25.04.2036.1
 
-<a id="cl2-st1974"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1967"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1975"></a>0 EUR1
+<a id="cl3-st1968"></a>0 EUR1
 
-<a id="cl2-st1976"></a>Kamatna stopa1
+<a id="cl3-st1969"></a>Kamatna stopa1
 
-<a id="cl2-st1977"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1970"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1978"></a>4.81
+<a id="cl3-st1971"></a>4.81
 
-<a id="cl2-st1979"></a>EBRD – Projekat izgradnje širokopojasne komunikacione infrastrukture u ruralnim predelima II1
+<a id="cl3-st1972"></a>EBRD – Projekat izgradnje širokopojasne komunikacione infrastrukture u ruralnim predelima II1
 
-<a id="cl2-st1980"></a>53.299.7501
+<a id="cl3-st1973"></a>53.299.7501
 
-<a id="cl2-st1981"></a>6.255.775.6991
+<a id="cl3-st1974"></a>6.255.775.6991
 
-<a id="cl2-st1982"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1975"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1983"></a>22.12.2024.1
+<a id="cl3-st1976"></a>22.12.2024.1
 
-<a id="cl2-st1984"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1977"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1985"></a>22.06.2039.1
+<a id="cl3-st1978"></a>22.06.2039.1
 
-<a id="cl2-st1986"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1979"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1987"></a>4.457.782 EUR1
+<a id="cl3-st1980"></a>4.457.782 EUR1
 
-<a id="cl2-st1988"></a>Kamatna stopa1
+<a id="cl3-st1981"></a>Kamatna stopa1
 
-<a id="cl2-st1989"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1982"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st1990"></a>4.91
+<a id="cl3-st1983"></a>4.91
 
-<a id="cl2-st1991"></a>EBRD – Železnički koridor X u Srbiji1
+<a id="cl3-st1984"></a>EBRD – Železnički koridor X u Srbiji1
 
-<a id="cl2-st1992"></a>20.138.6821
+<a id="cl3-st1985"></a>20.138.6821
 
-<a id="cl2-st1993"></a>2.363.671.0881
+<a id="cl3-st1986"></a>2.363.671.0881
 
-<a id="cl2-st1994"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1987"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st1995"></a>20.10.2027.1
+<a id="cl3-st1988"></a>20.10.2027.1
 
-<a id="cl2-st1996"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st1989"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st1997"></a>20.10.2037.1
+<a id="cl3-st1990"></a>20.10.2037.1
 
-<a id="cl2-st1998"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st1991"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st1999"></a>0 EUR1
+<a id="cl3-st1992"></a>0 EUR1
 
-<a id="cl2-st2000"></a>Kamatna stopa1
+<a id="cl3-st1993"></a>Kamatna stopa1
 
-<a id="cl2-st2001"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st1994"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2002"></a>4.101
+<a id="cl3-st1995"></a>4.101
 
-<a id="cl2-st2003"></a>EBRD – Projekat nauka1
+<a id="cl3-st1996"></a>EBRD – Projekat nauka1
 
-<a id="cl2-st2004"></a>41.697.8411
+<a id="cl3-st1997"></a>41.697.8411
 
-<a id="cl2-st2005"></a>4.894.063.0791
+<a id="cl3-st1998"></a>4.894.063.0791
 
-<a id="cl2-st2006"></a>Prvi datum otplate glavnice1
+<a id="cl3-st1999"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2007"></a>20.12.2025.1
+<a id="cl3-st2000"></a>20.12.2025.1
 
-<a id="cl2-st2008"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2001"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2009"></a>20.12.2032.1
+<a id="cl3-st2002"></a>20.12.2032.1
 
-<a id="cl2-st2010"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2003"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2011"></a>6.248.942 EUR1
+<a id="cl3-st2004"></a>6.248.942 EUR1
 
-<a id="cl2-st2012"></a>Kamatna stopa1
+<a id="cl3-st2005"></a>Kamatna stopa1
 
-<a id="cl2-st2013"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2006"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2014"></a>4.111
+<a id="cl3-st2007"></a>4.111
 
-<a id="cl2-st2015"></a>EBRD – Obnovljivi izvori energije u sistemima daljinskog grejanja u Srbiji1
+<a id="cl3-st2008"></a>EBRD – Obnovljivi izvori energije u sistemima daljinskog grejanja u Srbiji1
 
-<a id="cl2-st2016"></a>300.0001
+<a id="cl3-st2009"></a>300.0001
 
-<a id="cl2-st2017"></a>35.210.9101
+<a id="cl3-st2010"></a>35.210.9101
 
-<a id="cl2-st2018"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2011"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2019"></a>15.05.2027.1
+<a id="cl3-st2012"></a>15.05.2027.1
 
-<a id="cl2-st2020"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2013"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2021"></a>15.05.2039.1
+<a id="cl3-st2014"></a>15.05.2039.1
 
-<a id="cl2-st2022"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2015"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2023"></a>0 EUR1
+<a id="cl3-st2016"></a>0 EUR1
 
-<a id="cl2-st2024"></a>Kamatna stopa1
+<a id="cl3-st2017"></a>Kamatna stopa1
 
-<a id="cl2-st2025"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2018"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2026"></a>4.121
+<a id="cl3-st2019"></a>4.121
 
-<a id="cl2-st2027"></a>EBRD – Hitna obnova železničke infrastrukture Srbije1
+<a id="cl3-st2020"></a>EBRD – Hitna obnova železničke infrastrukture Srbije1
 
-<a id="cl2-st2028"></a>500.0001
+<a id="cl3-st2021"></a>500.0001
 
-<a id="cl2-st2029"></a>58.684.8501
+<a id="cl3-st2022"></a>58.684.8501
 
-<a id="cl2-st2030"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2023"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2031"></a>20.10.2027.1
+<a id="cl3-st2024"></a>20.10.2027.1
 
-<a id="cl2-st2032"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2025"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2033"></a>20.04.2039.1
+<a id="cl3-st2026"></a>20.04.2039.1
 
-<a id="cl2-st2034"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2027"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2035"></a>0 EUR1
+<a id="cl3-st2028"></a>0 EUR1
 
-<a id="cl2-st2036"></a>Kamatna stopa1
+<a id="cl3-st2029"></a>Kamatna stopa1
 
-<a id="cl2-st2037"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2030"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2038"></a>4.131
+<a id="cl3-st2031"></a>4.131
 
-<a id="cl2-st2039"></a>EBRD – Projekat solarno-termalne elektrane u Novom Sadu1
+<a id="cl3-st2032"></a>EBRD – Projekat solarno-termalne elektrane u Novom Sadu1
 
-<a id="cl2-st2040"></a>01
+<a id="cl3-st2033"></a>01
 
-<a id="cl2-st2041"></a>01
+<a id="cl3-st2034"></a>01
 
-<a id="cl2-st2042"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2035"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2043"></a>15.04.2029.1
+<a id="cl3-st2036"></a>15.04.2029.1
 
-<a id="cl2-st2044"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2037"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2045"></a>15.10.2039.1
+<a id="cl3-st2038"></a>15.10.2039.1
 
-<a id="cl2-st2046"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2039"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2047"></a>0 EUR1
+<a id="cl3-st2040"></a>0 EUR1
 
-<a id="cl2-st2048"></a>Kamatna stopa1
+<a id="cl3-st2041"></a>Kamatna stopa1
 
-<a id="cl2-st2049"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2042"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2050"></a>4.141
+<a id="cl3-st2043"></a>4.141
 
-<a id="cl2-st2051"></a>EBRD – Program čvrstog otpada u Srbiji 21
+<a id="cl3-st2044"></a>EBRD – Program čvrstog otpada u Srbiji 21
 
-<a id="cl2-st2052"></a>01
+<a id="cl3-st2045"></a>01
 
-<a id="cl2-st2053"></a>01
+<a id="cl3-st2046"></a>01
 
-<a id="cl2-st2054"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2047"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2055"></a>25.04.2027.1
+<a id="cl3-st2048"></a>25.04.2027.1
 
-<a id="cl2-st2056"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2049"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2057"></a>25.04.2036.1
+<a id="cl3-st2050"></a>25.04.2036.1
 
-<a id="cl2-st2058"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2051"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2059"></a>0 EUR1
+<a id="cl3-st2052"></a>0 EUR1
 
-<a id="cl2-st2060"></a>Kamatna stopa1
+<a id="cl3-st2053"></a>Kamatna stopa1
 
-<a id="cl2-st2061"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2054"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2062"></a>4.151
+<a id="cl3-st2055"></a>4.151
 
-<a id="cl2-st2063"></a>EBRD – Projekat unapređenja kvaliteta vazduha u Srbiji1
+<a id="cl3-st2056"></a>EBRD – Projekat unapređenja kvaliteta vazduha u Srbiji1
 
-<a id="cl2-st2064"></a>01
+<a id="cl3-st2057"></a>01
 
-<a id="cl2-st2065"></a>01
+<a id="cl3-st2058"></a>01
 
-<a id="cl2-st2066"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2059"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2067"></a>20.10.2029.1
+<a id="cl3-st2060"></a>20.10.2029.1
 
-<a id="cl2-st2068"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2061"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2069"></a>20.04.2040.1
+<a id="cl3-st2062"></a>20.04.2040.1
 
-<a id="cl2-st2070"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2063"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2071"></a>0 EUR1
+<a id="cl3-st2064"></a>0 EUR1
 
-<a id="cl2-st2072"></a>Kamatna stopa1
+<a id="cl3-st2065"></a>Kamatna stopa1
 
-<a id="cl2-st2073"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2066"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2074"></a>4.161
+<a id="cl3-st2067"></a>4.161
 
-<a id="cl2-st2075"></a>EBRD – Projekat izgradnje brane sa akumulacijom Pambukovica1
+<a id="cl3-st2068"></a>EBRD – Projekat izgradnje brane sa akumulacijom Pambukovica1
 
-<a id="cl2-st2076"></a>01
+<a id="cl3-st2069"></a>01
 
-<a id="cl2-st2077"></a>01
+<a id="cl3-st2070"></a>01
 
-<a id="cl2-st2078"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2071"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2079"></a>15.05.2030.1
+<a id="cl3-st2072"></a>15.05.2030.1
 
-<a id="cl2-st2080"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2073"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2081"></a>15.11.2040.1
+<a id="cl3-st2074"></a>15.11.2040.1
 
-<a id="cl2-st2082"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2075"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2083"></a>0 EUR1
+<a id="cl3-st2076"></a>0 EUR1
 
-<a id="cl2-st2084"></a>Kamatna stopa1
+<a id="cl3-st2077"></a>Kamatna stopa1
 
-<a id="cl2-st2085"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st2078"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st2086"></a>41
+<a id="cl3-st2079"></a>41
 
-<a id="cl2-st2087"></a>Ukupno1
+<a id="cl3-st2080"></a>Ukupno1
 
-<a id="cl2-st2088"></a>228.918.2961
+<a id="cl3-st2081"></a>228.918.2961
 
-<a id="cl2-st2089"></a>26.868.071.7951
+<a id="cl3-st2082"></a>26.868.071.7951
 
-<a id="cl2-st2090"></a>CEB1
+<a id="cl3-st2083"></a>CEB1
 
-<a id="cl2-st2091"></a>5.11
+<a id="cl3-st2084"></a>5.11
 
-<a id="cl2-st2092"></a>CEB – Klizišta 1: Rekonstrukcija i obnova stambene i prateće infrastrukture pogođene nizom klizišta na teritoriji jednog broja opština centralne Srbije1
+<a id="cl3-st2085"></a>CEB – Klizišta 1: Rekonstrukcija i obnova stambene i prateće infrastrukture pogođene nizom klizišta na teritoriji jednog broja opština centralne Srbije1
 
-<a id="cl2-st2093"></a>45.2001
+<a id="cl3-st2086"></a>45.2001
 
-<a id="cl2-st2094"></a>5.305.1101
+<a id="cl3-st2087"></a>5.305.1101
 
-<a id="cl2-st2095"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2088"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2096"></a>09.05.2014.1
+<a id="cl3-st2089"></a>09.05.2014.1
 
-<a id="cl2-st2097"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2090"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2098"></a>27.01.2027.1
+<a id="cl3-st2091"></a>27.01.2027.1
 
-<a id="cl2-st2099"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2092"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2100"></a>45.200 EUR1
+<a id="cl3-st2093"></a>45.200 EUR1
 
-<a id="cl2-st2101"></a>Kamatna stopa1
+<a id="cl3-st2094"></a>Kamatna stopa1
 
-<a id="cl2-st2102"></a>fiksna po tranšama1
+<a id="cl3-st2095"></a>fiksna po tranšama1
 
-<a id="cl2-st2103"></a>5.21
+<a id="cl3-st2096"></a>5.21
 
-<a id="cl2-st2104"></a>CEB – Obezbeđenje smeštaja za mlade istraživače u Srbiji 11
+<a id="cl3-st2097"></a>CEB – Obezbeđenje smeštaja za mlade istraživače u Srbiji 11
 
-<a id="cl2-st2105"></a>2.403.8461
+<a id="cl3-st2098"></a>2.403.8461
 
-<a id="cl2-st2106"></a>282.138.7071
+<a id="cl3-st2099"></a>282.138.7071
 
-<a id="cl2-st2107"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2100"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2108"></a>26.08.2014.1
+<a id="cl3-st2101"></a>26.08.2014.1
 
-<a id="cl2-st2109"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2102"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2110"></a>26.08.2026.1
+<a id="cl3-st2103"></a>26.08.2026.1
 
-<a id="cl2-st2111"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2104"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2112"></a>2.403.846 EUR1
+<a id="cl3-st2105"></a>2.403.846 EUR1
 
-<a id="cl2-st2113"></a>Kamatna stopa1
+<a id="cl3-st2106"></a>Kamatna stopa1
 
-<a id="cl2-st2114"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st2107"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st2115"></a>5.31
+<a id="cl3-st2108"></a>5.31
 
-<a id="cl2-st2116"></a>CEB – Obrazovanje za socijalnu inkluziju1
+<a id="cl3-st2109"></a>CEB – Obrazovanje za socijalnu inkluziju1
 
-<a id="cl2-st2117"></a>4.045.2991
+<a id="cl3-st2110"></a>4.045.2991
 
-<a id="cl2-st2118"></a>474.795.4891
+<a id="cl3-st2111"></a>474.795.4891
 
-<a id="cl2-st2119"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2112"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2120"></a>05.04.2014.1
+<a id="cl3-st2113"></a>05.04.2014.1
 
-<a id="cl2-st2121"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2114"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2122"></a>12.07.2033.1
+<a id="cl3-st2115"></a>12.07.2033.1
 
-<a id="cl2-st2123"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2116"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2124"></a>2.254.851 EUR1
+<a id="cl3-st2117"></a>2.254.851 EUR1
 
-<a id="cl2-st2125"></a>Kamatna stopa1
+<a id="cl3-st2118"></a>Kamatna stopa1
 
-<a id="cl2-st2126"></a>fiksna po tranšama1
+<a id="cl3-st2119"></a>fiksna po tranšama1
 
-<a id="cl2-st2127"></a>5.41
+<a id="cl3-st2120"></a>5.41
 
-<a id="cl2-st2128"></a>CEB – Obezbeđenje smeštaja za mlade istraživače u Srbiji 21
+<a id="cl3-st2121"></a>CEB – Obezbeđenje smeštaja za mlade istraživače u Srbiji 21
 
-<a id="cl2-st2129"></a>28.405.1281
+<a id="cl3-st2122"></a>28.405.1281
 
-<a id="cl2-st2130"></a>3.333.901.3861
+<a id="cl3-st2123"></a>3.333.901.3861
 
-<a id="cl2-st2131"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2124"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2132"></a>26.08.2014.1
+<a id="cl3-st2125"></a>26.08.2014.1
 
-<a id="cl2-st2133"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2126"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2134"></a>28.12.2034.1
+<a id="cl3-st2127"></a>28.12.2034.1
 
-<a id="cl2-st2135"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2128"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2136"></a>5.532.051 EUR1
+<a id="cl3-st2129"></a>5.532.051 EUR1
 
-<a id="cl2-st2137"></a>Kamatna stopa1
+<a id="cl3-st2130"></a>Kamatna stopa1
 
-<a id="cl2-st2138"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st2131"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st2139"></a>5.51
+<a id="cl3-st2132"></a>5.51
 
-<a id="cl2-st2140"></a>CEB – Zajam za delimično finansiranje izgradnje i opremanja nove zatvorske ustanove u Pančevu1
+<a id="cl3-st2133"></a>CEB – Zajam za delimično finansiranje izgradnje i opremanja nove zatvorske ustanove u Pančevu1
 
-<a id="cl2-st2141"></a>9.304.0471
+<a id="cl3-st2134"></a>9.304.0471
 
-<a id="cl2-st2142"></a>1.092.013.2121
+<a id="cl3-st2135"></a>1.092.013.2121
 
-<a id="cl2-st2143"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2136"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2144"></a>10.12.2016.1
+<a id="cl3-st2137"></a>10.12.2016.1
 
-<a id="cl2-st2145"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2138"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2146"></a>11.12.2032.1
+<a id="cl3-st2139"></a>11.12.2032.1
 
-<a id="cl2-st2147"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2140"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2148"></a>1.462.483 EUR1
+<a id="cl3-st2141"></a>1.462.483 EUR1
 
-<a id="cl2-st2149"></a>Kamatna stopa1
+<a id="cl3-st2142"></a>Kamatna stopa1
 
-<a id="cl2-st2150"></a>fiksna po tranšama1
+<a id="cl3-st2143"></a>fiksna po tranšama1
 
-<a id="cl2-st2151"></a>5.61
+<a id="cl3-st2144"></a>5.61
 
-<a id="cl2-st2152"></a>CEB – Saniranje posledica zemljotresa u Kraljevu1
+<a id="cl3-st2145"></a>CEB – Saniranje posledica zemljotresa u Kraljevu1
 
-<a id="cl2-st2153"></a>5.366.6671
+<a id="cl3-st2146"></a>5.366.6671
 
-<a id="cl2-st2154"></a>629.884.0561
+<a id="cl3-st2147"></a>629.884.0561
 
-<a id="cl2-st2155"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2148"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2156"></a>02.04.2019.1
+<a id="cl3-st2149"></a>02.04.2019.1
 
-<a id="cl2-st2157"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2150"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2158"></a>23.12.2034.1
+<a id="cl3-st2151"></a>23.12.2034.1
 
-<a id="cl2-st2159"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2152"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2160"></a>688.889 EUR1
+<a id="cl3-st2153"></a>688.889 EUR1
 
-<a id="cl2-st2161"></a>Kamatna stopa1
+<a id="cl3-st2154"></a>Kamatna stopa1
 
-<a id="cl2-st2162"></a>fiksna po tranšama1
+<a id="cl3-st2155"></a>fiksna po tranšama1
 
-<a id="cl2-st2163"></a>5.71
+<a id="cl3-st2156"></a>5.71
 
-<a id="cl2-st2164"></a>CEB – Zajam za Projekat izgradnje zatvora u Kragujevcu1
+<a id="cl3-st2157"></a>CEB – Zajam za Projekat izgradnje zatvora u Kragujevcu1
 
-<a id="cl2-st2165"></a>8.044.4441
+<a id="cl3-st2158"></a>8.044.4441
 
-<a id="cl2-st2166"></a>944.174.0351
+<a id="cl3-st2159"></a>944.174.0351
 
-<a id="cl2-st2167"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2160"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2168"></a>08.02.2020.1
+<a id="cl3-st2161"></a>08.02.2020.1
 
-<a id="cl2-st2169"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2162"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2170"></a>08.02.2034.1
+<a id="cl3-st2163"></a>08.02.2034.1
 
-<a id="cl2-st2171"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2164"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2172"></a>1.755.556 EUR1
+<a id="cl3-st2165"></a>1.755.556 EUR1
 
-<a id="cl2-st2173"></a>Kamatna stopa1
+<a id="cl3-st2166"></a>Kamatna stopa1
 
-<a id="cl2-st2174"></a>fiksna po tranšama1
+<a id="cl3-st2167"></a>fiksna po tranšama1
 
-<a id="cl2-st2175"></a>5.81
+<a id="cl3-st2168"></a>5.81
 
-<a id="cl2-st2176"></a>CEB – Projekat rehabilitacije javnih bolnica1
+<a id="cl3-st2169"></a>CEB – Projekat rehabilitacije javnih bolnica1
 
-<a id="cl2-st2177"></a>127.318.1821
+<a id="cl3-st2170"></a>127.318.1821
 
-<a id="cl2-st2178"></a>14.943.296.8051
+<a id="cl3-st2171"></a>14.943.296.8051
 
-<a id="cl2-st2179"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2172"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2180"></a>12.09.2020.1
+<a id="cl3-st2173"></a>12.09.2020.1
 
-<a id="cl2-st2181"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2174"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2182"></a>14.10.2042.1
+<a id="cl3-st2175"></a>14.10.2042.1
 
-<a id="cl2-st2183"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2176"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2184"></a>14.530.303 EUR1
+<a id="cl3-st2177"></a>14.530.303 EUR1
 
-<a id="cl2-st2185"></a>Kamatna stopa1
+<a id="cl3-st2178"></a>Kamatna stopa1
 
-<a id="cl2-st2186"></a>fiksna po tranšama1
+<a id="cl3-st2179"></a>fiksna po tranšama1
 
-<a id="cl2-st2187"></a>5.91
+<a id="cl3-st2180"></a>5.91
 
-<a id="cl2-st2188"></a>CEB – Projekat izgradnje nove Univerzitetske dečje klinike, Tiršova 2 u Beogradu1
+<a id="cl3-st2181"></a>CEB – Projekat izgradnje nove Univerzitetske dečje klinike, Tiršova 2 u Beogradu1
 
-<a id="cl2-st2189"></a>45.500.0001
+<a id="cl3-st2182"></a>45.500.0001
 
-<a id="cl2-st2190"></a>5.340.321.3501
+<a id="cl3-st2183"></a>5.340.321.3501
 
-<a id="cl2-st2191"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2184"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2192"></a>06.11.2021.1
+<a id="cl3-st2185"></a>06.11.2021.1
 
-<a id="cl2-st2193"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2186"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2194"></a>25.07.2034.1
+<a id="cl3-st2187"></a>25.07.2034.1
 
-<a id="cl2-st2195"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2188"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2196"></a>2.400.000 EUR1
+<a id="cl3-st2189"></a>2.400.000 EUR1
 
-<a id="cl2-st2197"></a>Kamatna stopa1
+<a id="cl3-st2190"></a>Kamatna stopa1
 
-<a id="cl2-st2198"></a>fiksna po tranšama1
+<a id="cl3-st2191"></a>fiksna po tranšama1
 
-<a id="cl2-st2199"></a>5.101
+<a id="cl3-st2192"></a>5.101
 
-<a id="cl2-st2200"></a>CEB – Energetska efikasnost u zgradama centralne vlasti1
+<a id="cl3-st2193"></a>CEB – Energetska efikasnost u zgradama centralne vlasti1
 
-<a id="cl2-st2201"></a>28.800.0001
+<a id="cl3-st2194"></a>28.800.0001
 
-<a id="cl2-st2202"></a>3.380.247.3601
+<a id="cl3-st2195"></a>3.380.247.3601
 
-<a id="cl2-st2203"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2196"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2204"></a>11.10.2029.1
+<a id="cl3-st2197"></a>11.10.2029.1
 
-<a id="cl2-st2205"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2198"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2206"></a>11.10.2033.1
+<a id="cl3-st2199"></a>11.10.2033.1
 
-<a id="cl2-st2207"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2200"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2208"></a>1.880.000 EUR1
+<a id="cl3-st2201"></a>1.880.000 EUR1
 
-<a id="cl2-st2209"></a>Kamatna stopa1
+<a id="cl3-st2202"></a>Kamatna stopa1
 
-<a id="cl2-st2210"></a>fiksna po tranšama1
+<a id="cl3-st2203"></a>fiksna po tranšama1
 
-<a id="cl2-st2211"></a>5.111
+<a id="cl3-st2204"></a>5.111
 
-<a id="cl2-st2212"></a>CEB – Vodosnabdevanje i postrojenja za prečišćavanje otpadnih voda1
+<a id="cl3-st2205"></a>CEB – Vodosnabdevanje i postrojenja za prečišćavanje otpadnih voda1
 
-<a id="cl2-st2213"></a>147.720.7821
+<a id="cl3-st2206"></a>147.720.7821
 
-<a id="cl2-st2214"></a>17.337.943.8371
+<a id="cl3-st2207"></a>17.337.943.8371
 
-<a id="cl2-st2215"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2208"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2216"></a>01.12.2022.1
+<a id="cl3-st2209"></a>01.12.2022.1
 
-<a id="cl2-st2217"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2210"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2218"></a>09.12.2035.1
+<a id="cl3-st2211"></a>09.12.2035.1
 
-<a id="cl2-st2219"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2212"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2220"></a>16.897.538 EUR1
+<a id="cl3-st2213"></a>16.897.538 EUR1
 
-<a id="cl2-st2221"></a>Kamatna stopa1
+<a id="cl3-st2214"></a>Kamatna stopa1
 
-<a id="cl2-st2222"></a>fiksna po tranšama1
+<a id="cl3-st2215"></a>fiksna po tranšama1
 
-<a id="cl2-st2223"></a>5.121
+<a id="cl3-st2216"></a>5.121
 
-<a id="cl2-st2224"></a>CEB – Podrška naporima Republike Srbije na ublažavanju pandemije COVID – 191
+<a id="cl3-st2217"></a>CEB – Podrška naporima Republike Srbije na ublažavanju pandemije COVID – 191
 
-<a id="cl2-st2225"></a>139.000.0001
+<a id="cl3-st2218"></a>139.000.0001
 
-<a id="cl2-st2226"></a>16.314.388.3011
+<a id="cl3-st2219"></a>16.314.388.3011
 
-<a id="cl2-st2227"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2220"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2228"></a>28.05.2022.1
+<a id="cl3-st2221"></a>28.05.2022.1
 
-<a id="cl2-st2229"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2222"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2230"></a>12.08.2037.1
+<a id="cl3-st2223"></a>12.08.2037.1
 
-<a id="cl2-st2231"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2224"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2232"></a>20.333.333 EUR1
+<a id="cl3-st2225"></a>20.333.333 EUR1
 
-<a id="cl2-st2233"></a>Kamatna stopa1
+<a id="cl3-st2226"></a>Kamatna stopa1
 
-<a id="cl2-st2234"></a>fiksna po tranšama1
+<a id="cl3-st2227"></a>fiksna po tranšama1
 
-<a id="cl2-st2235"></a>5.131
+<a id="cl3-st2228"></a>5.131
 
-<a id="cl2-st2236"></a>CEB – Infrastruktura u kulturi1
+<a id="cl3-st2229"></a>CEB – Infrastruktura u kulturi1
 
-<a id="cl2-st2237"></a>10.000.0001
+<a id="cl3-st2230"></a>10.000.0001
 
-<a id="cl2-st2238"></a>1.173.697.0001
+<a id="cl3-st2231"></a>1.173.697.0001
 
-<a id="cl2-st2239"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2232"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2240"></a>10.12.2022.1
+<a id="cl3-st2233"></a>10.12.2022.1
 
-<a id="cl2-st2241"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2234"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2242"></a>14.11.2035.1
+<a id="cl3-st2235"></a>14.11.2035.1
 
-<a id="cl2-st2243"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2236"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2244"></a>1.350.000 EUR1
+<a id="cl3-st2237"></a>1.350.000 EUR1
 
-<a id="cl2-st2245"></a>Kamatna stopa1
+<a id="cl3-st2238"></a>Kamatna stopa1
 
-<a id="cl2-st2246"></a>fiksna po tranšama1
+<a id="cl3-st2239"></a>fiksna po tranšama1
 
-<a id="cl2-st2247"></a>5.141
+<a id="cl3-st2240"></a>5.141
 
-<a id="cl2-st2248"></a>CEB – Studentsko stanovanje1
+<a id="cl3-st2241"></a>CEB – Studentsko stanovanje1
 
-<a id="cl2-st2249"></a>6.900.0001
+<a id="cl3-st2242"></a>6.900.0001
 
-<a id="cl2-st2250"></a>809.850.9301
+<a id="cl3-st2243"></a>809.850.9301
 
-<a id="cl2-st2251"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2244"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2252"></a>11.03.2023.1
+<a id="cl3-st2245"></a>11.03.2023.1
 
-<a id="cl2-st2253"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2246"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2254"></a>26.07.2034.1
+<a id="cl3-st2247"></a>26.07.2034.1
 
-<a id="cl2-st2255"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2248"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2256"></a>800.000 EUR1
+<a id="cl3-st2249"></a>800.000 EUR1
 
-<a id="cl2-st2257"></a>Kamatna stopa1
+<a id="cl3-st2250"></a>Kamatna stopa1
 
-<a id="cl2-st2258"></a>fiksna po tranšama1
+<a id="cl3-st2251"></a>fiksna po tranšama1
 
-<a id="cl2-st2259"></a>5.151
+<a id="cl3-st2252"></a>5.151
 
-<a id="cl2-st2260"></a>CEB – Univerzitetska infrastruktura1
+<a id="cl3-st2253"></a>CEB – Univerzitetska infrastruktura1
 
-<a id="cl2-st2261"></a>8.000.0001
+<a id="cl3-st2254"></a>8.000.0001
 
-<a id="cl2-st2262"></a>938.957.6001
+<a id="cl3-st2255"></a>938.957.6001
 
-<a id="cl2-st2263"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2256"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2264"></a>10.07.2024.1
+<a id="cl3-st2257"></a>10.07.2024.1
 
-<a id="cl2-st2265"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2258"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2266"></a>10.07.2033.1
+<a id="cl3-st2259"></a>10.07.2033.1
 
-<a id="cl2-st2267"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2260"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2268"></a>1.000.000 EUR1
+<a id="cl3-st2261"></a>1.000.000 EUR1
 
-<a id="cl2-st2269"></a>Kamatna stopa1
+<a id="cl3-st2262"></a>Kamatna stopa1
 
-<a id="cl2-st2270"></a>3,40%1
+<a id="cl3-st2263"></a>3,40%1
 
-<a id="cl2-st2271"></a>5.161
+<a id="cl3-st2264"></a>5.161
 
-<a id="cl2-st2272"></a>CEB – Centar za obuku za dualno obrazovanje1
+<a id="cl3-st2265"></a>CEB – Centar za obuku za dualno obrazovanje1
 
-<a id="cl2-st2273"></a>16.980.0001
+<a id="cl3-st2266"></a>16.980.0001
 
-<a id="cl2-st2274"></a>1.992.937.5061
+<a id="cl3-st2267"></a>1.992.937.5061
 
-<a id="cl2-st2275"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2268"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2276"></a>29.09.2024.1
+<a id="cl3-st2269"></a>29.09.2024.1
 
-<a id="cl2-st2277"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2270"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2278"></a>14.11.2035.1
+<a id="cl3-st2271"></a>14.11.2035.1
 
-<a id="cl2-st2279"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2272"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2280"></a>2.000.000 EUR1
+<a id="cl3-st2273"></a>2.000.000 EUR1
 
-<a id="cl2-st2281"></a>Kamatna stopa1
+<a id="cl3-st2274"></a>Kamatna stopa1
 
-<a id="cl2-st2282"></a>fiksna po tranšama1
+<a id="cl3-st2275"></a>fiksna po tranšama1
 
-<a id="cl2-st2283"></a>5.171
+<a id="cl3-st2276"></a>5.171
 
-<a id="cl2-st2284"></a>CEB – Zatvorski objekti u Kruševcu i Sremskoj Mitrovici1
+<a id="cl3-st2277"></a>CEB – Zatvorski objekti u Kruševcu i Sremskoj Mitrovici1
 
-<a id="cl2-st2285"></a>6.000.0001
+<a id="cl3-st2278"></a>6.000.0001
 
-<a id="cl2-st2286"></a>704.218.2001
+<a id="cl3-st2279"></a>704.218.2001
 
-<a id="cl2-st2287"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2280"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2288"></a>14.10.2026.1
+<a id="cl3-st2281"></a>14.10.2026.1
 
-<a id="cl2-st2289"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2282"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2290"></a>14.10.2035.1
+<a id="cl3-st2283"></a>14.10.2035.1
 
-<a id="cl2-st2291"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2284"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2292"></a>450.000 EUR1
+<a id="cl3-st2285"></a>450.000 EUR1
 
-<a id="cl2-st2293"></a>Kamatna stopa1
+<a id="cl3-st2286"></a>Kamatna stopa1
 
-<a id="cl2-st2294"></a>fiksna po tranšama1
+<a id="cl3-st2287"></a>fiksna po tranšama1
 
-<a id="cl2-st2295"></a>5.181
+<a id="cl3-st2288"></a>5.181
 
-<a id="cl2-st2296"></a>CEB – Zajam za finansiranje javnog zdravstvenog sektora (PFF)1
+<a id="cl3-st2289"></a>CEB – Zajam za finansiranje javnog zdravstvenog sektora (PFF)1
 
-<a id="cl2-st2297"></a>172.000.0001
+<a id="cl3-st2290"></a>172.000.0001
 
-<a id="cl2-st2298"></a>20.187.588.4001
+<a id="cl3-st2291"></a>20.187.588.4001
 
-<a id="cl2-st2299"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2292"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2300"></a>22.09.2024.1
+<a id="cl3-st2293"></a>22.09.2024.1
 
-<a id="cl2-st2301"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2294"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2302"></a>22.12.2038.1
+<a id="cl3-st2295"></a>22.12.2038.1
 
-<a id="cl2-st2303"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2296"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2304"></a>17.000.000 EUR1
+<a id="cl3-st2297"></a>17.000.000 EUR1
 
-<a id="cl2-st2305"></a>Kamatna stopa1
+<a id="cl3-st2298"></a>Kamatna stopa1
 
-<a id="cl2-st2306"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st2299"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st2307"></a>5.191
+<a id="cl3-st2300"></a>5.191
 
-<a id="cl2-st2308"></a>CEB – Projektni zajam za izgradnju BIO4 kampusa1
+<a id="cl3-st2301"></a>CEB – Projektni zajam za izgradnju BIO4 kampusa1
 
-<a id="cl2-st2309"></a>20.000.0001
+<a id="cl3-st2302"></a>20.000.0001
 
-<a id="cl2-st2310"></a>2.347.394.0001
+<a id="cl3-st2303"></a>2.347.394.0001
 
-<a id="cl2-st2311"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2304"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2312"></a>30.01.2025.1
+<a id="cl3-st2305"></a>30.01.2025.1
 
-<a id="cl2-st2313"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2306"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2314"></a>30.01.2034.1
+<a id="cl3-st2307"></a>30.01.2034.1
 
-<a id="cl2-st2315"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2308"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2316"></a>2.500.000 EUR1
+<a id="cl3-st2309"></a>2.500.000 EUR1
 
-<a id="cl2-st2317"></a>Kamatna stopa1
+<a id="cl3-st2310"></a>Kamatna stopa1
 
-<a id="cl2-st2318"></a>3,15%1
+<a id="cl3-st2311"></a>3,15%1
 
-<a id="cl2-st2319"></a>5.201
+<a id="cl3-st2312"></a>5.201
 
-<a id="cl2-st2320"></a>CEB – Univerzitetska dečja klinika, Tiršova 21
+<a id="cl3-st2313"></a>CEB – Univerzitetska dečja klinika, Tiršova 21
 
-<a id="cl2-st2321"></a>01
+<a id="cl3-st2314"></a>01
 
-<a id="cl2-st2322"></a>01
+<a id="cl3-st2315"></a>01
 
-<a id="cl2-st2323"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2316"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2324"></a>20.07.2027.1
+<a id="cl3-st2317"></a>20.07.2027.1
 
-<a id="cl2-st2325"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2318"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2326"></a>20.07.2041.1
+<a id="cl3-st2319"></a>20.07.2041.1
 
-<a id="cl2-st2327"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2320"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2328"></a>0 EUR1
+<a id="cl3-st2321"></a>0 EUR1
 
-<a id="cl2-st2329"></a>Kamatna stopa1
+<a id="cl3-st2322"></a>Kamatna stopa1
 
-<a id="cl2-st2330"></a>3,61%1
+<a id="cl3-st2323"></a>3,61%1
 
-<a id="cl2-st2331"></a>5.211
+<a id="cl3-st2324"></a>5.211
 
-<a id="cl2-st2332"></a>CEB – Rehabilitacija lokalnih puteva1
+<a id="cl3-st2325"></a>CEB – Rehabilitacija lokalnih puteva1
 
-<a id="cl2-st2333"></a>01
+<a id="cl3-st2326"></a>01
 
-<a id="cl2-st2334"></a>01
+<a id="cl3-st2327"></a>01
 
-<a id="cl2-st2335"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2328"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2336"></a>17.07.2027.1
+<a id="cl3-st2329"></a>17.07.2027.1
 
-<a id="cl2-st2337"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2330"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2338"></a>17.07.2041.1
+<a id="cl3-st2331"></a>17.07.2041.1
 
-<a id="cl2-st2339"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2332"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2340"></a>0 EUR1
+<a id="cl3-st2333"></a>0 EUR1
 
-<a id="cl2-st2341"></a>Kamatna stopa1
+<a id="cl3-st2334"></a>Kamatna stopa1
 
-<a id="cl2-st2342"></a>3,51%1
+<a id="cl3-st2335"></a>3,51%1
 
-<a id="cl2-st2343"></a>51
+<a id="cl3-st2336"></a>51
 
-<a id="cl2-st2344"></a>Ukupno1
+<a id="cl3-st2337"></a>Ukupno1
 
-<a id="cl2-st2345"></a>785.833.5951
+<a id="cl3-st2338"></a>785.833.5951
 
-<a id="cl2-st2346"></a>92.233.053.2841
+<a id="cl3-st2339"></a>92.233.053.2841
 
-<a id="cl2-st2347"></a>Krediti Export – Import Bank of China1
+<a id="cl3-st2340"></a>Krediti Export – Import Bank of China1
 
-<a id="cl2-st2348"></a>6.11
+<a id="cl3-st2341"></a>6.11
 
-<a id="cl2-st2349"></a>Export – Import Bank of China – Projekat most Zemun – Borča sa pripadajućim saobraćajnicama1
+<a id="cl3-st2342"></a>Export – Import Bank of China – Projekat most Zemun – Borča sa pripadajućim saobraćajnicama1
 
-<a id="cl2-st2350"></a>42.284.8361
+<a id="cl3-st2343"></a>42.284.8361
 
-<a id="cl2-st2351"></a>4.962.958.4621
+<a id="cl3-st2344"></a>4.962.958.4621
 
-<a id="cl2-st2352"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2345"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2353"></a>21.01.2016.1
+<a id="cl3-st2346"></a>21.01.2016.1
 
-<a id="cl2-st2354"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2347"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2355"></a>21.01.2029.1
+<a id="cl3-st2348"></a>21.01.2029.1
 
-<a id="cl2-st2356"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2349"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2357"></a>16.055.556 USD1
+<a id="cl3-st2350"></a>16.055.556 USD1
 
-<a id="cl2-st2358"></a>Kamatna stopa1
+<a id="cl3-st2351"></a>Kamatna stopa1
 
-<a id="cl2-st2359"></a>3,00%1
+<a id="cl3-st2352"></a>3,00%1
 
-<a id="cl2-st2360"></a>6.21
+<a id="cl3-st2353"></a>6.21
 
-<a id="cl2-st2361"></a>Export – Import Bank of China -Projekat izgradnje autoputa E763 (Obrenovac – Ljig)1
+<a id="cl3-st2354"></a>Export – Import Bank of China -Projekat izgradnje autoputa E763 (Obrenovac – Ljig)1
 
-<a id="cl2-st2362"></a>140.929.9431
+<a id="cl3-st2355"></a>140.929.9431
 
-<a id="cl2-st2363"></a>16.540.905.1781
+<a id="cl3-st2356"></a>16.540.905.1781
 
-<a id="cl2-st2364"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2357"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2365"></a>21.07.2019.1
+<a id="cl3-st2358"></a>21.07.2019.1
 
-<a id="cl2-st2366"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2359"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2367"></a>21.01.2034.1
+<a id="cl3-st2360"></a>21.01.2034.1
 
-<a id="cl2-st2368"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2361"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2369"></a>20.066.667 USD1
+<a id="cl3-st2362"></a>20.066.667 USD1
 
-<a id="cl2-st2370"></a>Kamatna stopa1
+<a id="cl3-st2363"></a>Kamatna stopa1
 
-<a id="cl2-st2371"></a>2,50%1
+<a id="cl3-st2364"></a>2,50%1
 
-<a id="cl2-st2372"></a>6.31
+<a id="cl3-st2365"></a>6.31
 
-<a id="cl2-st2373"></a>Export – Import Bank of China – Paket projekat Kostolac B / I faza1
+<a id="cl3-st2366"></a>Export – Import Bank of China – Paket projekat Kostolac B / I faza1
 
-<a id="cl2-st2374"></a>25.679.9201
+<a id="cl3-st2367"></a>25.679.9201
 
-<a id="cl2-st2375"></a>3.014.044.5271
+<a id="cl3-st2368"></a>3.014.044.5271
 
-<a id="cl2-st2376"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2369"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2377"></a>21.07.2017.1
+<a id="cl3-st2370"></a>21.07.2017.1
 
-<a id="cl2-st2378"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2371"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2379"></a>21.01.2027.1
+<a id="cl3-st2372"></a>21.01.2027.1
 
-<a id="cl2-st2380"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2373"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2381"></a>29.252.003 USD1
+<a id="cl3-st2374"></a>29.252.003 USD1
 
-<a id="cl2-st2382"></a>Kamatna stopa1
+<a id="cl3-st2375"></a>Kamatna stopa1
 
-<a id="cl2-st2383"></a>3,00%1
+<a id="cl3-st2376"></a>3,00%1
 
-<a id="cl2-st2384"></a>6.41
+<a id="cl3-st2377"></a>6.41
 
-<a id="cl2-st2385"></a>Export – Import Bank of China – Paket projekat Kostolac B / II faza1
+<a id="cl3-st2378"></a>Export – Import Bank of China – Paket projekat Kostolac B / II faza1
 
-<a id="cl2-st2386"></a>384.980.3931
+<a id="cl3-st2379"></a>384.980.3931
 
-<a id="cl2-st2387"></a>45.185.033.2681
+<a id="cl3-st2380"></a>45.185.033.2681
 
-<a id="cl2-st2388"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2381"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2389"></a>21.07.2022.1
+<a id="cl3-st2382"></a>21.07.2022.1
 
-<a id="cl2-st2390"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2383"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2391"></a>21.01.2035.1
+<a id="cl3-st2384"></a>21.01.2035.1
 
-<a id="cl2-st2392"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2385"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2393"></a>48.725.696 USD1
+<a id="cl3-st2386"></a>48.725.696 USD1
 
-<a id="cl2-st2394"></a>Kamatna stopa1
+<a id="cl3-st2387"></a>Kamatna stopa1
 
-<a id="cl2-st2395"></a>2,50%1
+<a id="cl3-st2388"></a>2,50%1
 
-<a id="cl2-st2396"></a>6.51
+<a id="cl3-st2389"></a>6.51
 
-<a id="cl2-st2397"></a>Export – Import Bank of China – Projekat izgradnje autoputa E-763 (Surčin – Obrenovac)1
+<a id="cl3-st2390"></a>Export – Import Bank of China – Projekat izgradnje autoputa E-763 (Surčin – Obrenovac)1
 
-<a id="cl2-st2398"></a>122.055.2991
+<a id="cl3-st2391"></a>122.055.2991
 
-<a id="cl2-st2399"></a>14.325.593.8581
+<a id="cl3-st2392"></a>14.325.593.8581
 
-<a id="cl2-st2400"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2393"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2401"></a>15.05.2022.1
+<a id="cl3-st2394"></a>15.05.2022.1
 
-<a id="cl2-st2402"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2395"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2403"></a>15.11.2036.1
+<a id="cl3-st2396"></a>15.11.2036.1
 
-<a id="cl2-st2404"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2397"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2405"></a>13.241.259 USD1
+<a id="cl3-st2398"></a>13.241.259 USD1
 
-<a id="cl2-st2406"></a>Kamatna stopa1
+<a id="cl3-st2399"></a>Kamatna stopa1
 
-<a id="cl2-st2407"></a>2,50%1
+<a id="cl3-st2400"></a>2,50%1
 
-<a id="cl2-st2408"></a>6.61
+<a id="cl3-st2401"></a>6.61
 
-<a id="cl2-st2409"></a>Export – Import Bank of China – Projekat modernizacije i rekonstrukcije mađarsko-srpske železničke veze na teritoriji Republike Srbije, za deonicu Beograd Centar – Stara Pazova1
+<a id="cl3-st2402"></a>Export – Import Bank of China – Projekat modernizacije i rekonstrukcije mađarsko-srpske železničke veze na teritoriji Republike Srbije, za deonicu Beograd Centar – Stara Pazova1
 
-<a id="cl2-st2410"></a>200.324.1211
+<a id="cl3-st2403"></a>200.324.1211
 
-<a id="cl2-st2411"></a>23.511.981.9261
+<a id="cl3-st2404"></a>23.511.981.9261
 
-<a id="cl2-st2412"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2405"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2413"></a>15.05.2023.1
+<a id="cl3-st2406"></a>15.05.2023.1
 
-<a id="cl2-st2414"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2407"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2415"></a>15.11.2037.1
+<a id="cl3-st2408"></a>15.11.2037.1
 
-<a id="cl2-st2416"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2409"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2417"></a>19.842.544 USD1
+<a id="cl3-st2410"></a>19.842.544 USD1
 
-<a id="cl2-st2418"></a>Kamatna stopa1
+<a id="cl3-st2411"></a>Kamatna stopa1
 
-<a id="cl2-st2419"></a>2,00%1
+<a id="cl3-st2412"></a>2,00%1
 
-<a id="cl2-st2420"></a>6.71
+<a id="cl3-st2413"></a>6.71
 
-<a id="cl2-st2421"></a>Export – Import Bank of China – Projekat izgradnje obilaznice oko Beograda na autoputu E70/E75, deonica: most preko reke Save kod Ostružnice – Bubanj Potok (Sektori 4, 5 i 6)**1
+<a id="cl3-st2414"></a>Export – Import Bank of China – Projekat izgradnje obilaznice oko Beograda na autoputu E70/E75, deonica: most preko reke Save kod Ostružnice – Bubanj Potok (Sektori 4, 5 i 6)**1
 
-<a id="cl2-st2422"></a>155.044.1551
+<a id="cl3-st2415"></a>155.044.1551
 
-<a id="cl2-st2423"></a>18.197.485.9561
+<a id="cl3-st2416"></a>18.197.485.9561
 
-<a id="cl2-st2424"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2417"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2425"></a>15.05.2024.1
+<a id="cl3-st2418"></a>15.05.2024.1
 
-<a id="cl2-st2426"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2419"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2427"></a>15.11.2038.1
+<a id="cl3-st2420"></a>15.11.2038.1
 
-<a id="cl2-st2428"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2421"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2429"></a>12.403.532 EUR1
+<a id="cl3-st2422"></a>12.403.532 EUR1
 
-<a id="cl2-st2430"></a>Kamatna stopa1
+<a id="cl3-st2423"></a>Kamatna stopa1
 
-<a id="cl2-st2431"></a>0,09%1
+<a id="cl3-st2424"></a>0,09%1
 
-<a id="cl2-st2432"></a>6.81
+<a id="cl3-st2425"></a>6.81
 
-<a id="cl2-st2433"></a>Export – Import Bank of China – Projekat izgradnje autoputa E-763, deonica Preljina – Požega1
+<a id="cl3-st2426"></a>Export – Import Bank of China – Projekat izgradnje autoputa E-763, deonica Preljina – Požega1
 
-<a id="cl2-st2434"></a>339.538.2221
+<a id="cl3-st2427"></a>339.538.2221
 
-<a id="cl2-st2435"></a>39.851.499.2501
+<a id="cl3-st2428"></a>39.851.499.2501
 
-<a id="cl2-st2436"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2429"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2437"></a>15.11.2024.1
+<a id="cl3-st2430"></a>15.11.2024.1
 
-<a id="cl2-st2438"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2431"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2439"></a>15.05.2039.1
+<a id="cl3-st2432"></a>15.05.2039.1
 
-<a id="cl2-st2440"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2433"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2441"></a>29.751.390 USD1
+<a id="cl3-st2434"></a>29.751.390 USD1
 
-<a id="cl2-st2442"></a>Kamatna stopa1
+<a id="cl3-st2435"></a>Kamatna stopa1
 
-<a id="cl2-st2443"></a>3,00%1
+<a id="cl3-st2436"></a>3,00%1
 
-<a id="cl2-st2444"></a>6.91
+<a id="cl3-st2437"></a>6.91
 
-<a id="cl2-st2445"></a>Export – Import Bank of China – Projekat modernizacije i rekonstrukcije mađarsko-srpske železničke veze na teritoriji Republike Srbije, za deonicu Novi Sad – Subotica – državna granica (Kelebija)1
+<a id="cl3-st2438"></a>Export – Import Bank of China – Projekat modernizacije i rekonstrukcije mađarsko-srpske železničke veze na teritoriji Republike Srbije, za deonicu Novi Sad – Subotica – državna granica (Kelebija)1
 
-<a id="cl2-st2446"></a>724.965.2451
+<a id="cl3-st2439"></a>724.965.2451
 
-<a id="cl2-st2447"></a>85.088.953.3481
+<a id="cl3-st2440"></a>85.088.953.3481
 
-<a id="cl2-st2448"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2441"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2449"></a>15.05.2025.1
+<a id="cl3-st2442"></a>15.05.2025.1
 
-<a id="cl2-st2450"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2443"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2451"></a>15.05.2039.1
+<a id="cl3-st2444"></a>15.05.2039.1
 
-<a id="cl2-st2452"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2445"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2453"></a>65.892.567 USD1
+<a id="cl3-st2446"></a>65.892.567 USD1
 
-<a id="cl2-st2454"></a>Kamatna stopa1
+<a id="cl3-st2447"></a>Kamatna stopa1
 
-<a id="cl2-st2455"></a>2,00%1
+<a id="cl3-st2448"></a>2,00%1
 
-<a id="cl2-st2456"></a>6.101
+<a id="cl3-st2449"></a>6.101
 
-<a id="cl2-st2457"></a>Export – Import Bank of China – Projekat izgradnje toplovoda Obrenovac – Novi Beograd1
+<a id="cl3-st2450"></a>Export – Import Bank of China – Projekat izgradnje toplovoda Obrenovac – Novi Beograd1
 
-<a id="cl2-st2458"></a>37.281.4521
+<a id="cl3-st2451"></a>37.281.4521
 
-<a id="cl2-st2459"></a>4.375.712.8381
+<a id="cl3-st2452"></a>4.375.712.8381
 
-<a id="cl2-st2460"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2453"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2461"></a>15.05.2025.1
+<a id="cl3-st2454"></a>15.05.2025.1
 
-<a id="cl2-st2462"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2455"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2463"></a>15.11.2036.1
+<a id="cl3-st2456"></a>15.11.2036.1
 
-<a id="cl2-st2464"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2457"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2465"></a>13.723.817 EUR1
+<a id="cl3-st2458"></a>13.723.817 EUR1
 
-<a id="cl2-st2466"></a>Kamatna stopa1
+<a id="cl3-st2459"></a>Kamatna stopa1
 
-<a id="cl2-st2467"></a>6M EURIBOR + 2,70%1
+<a id="cl3-st2460"></a>6M EURIBOR + 2,70%1
 
-<a id="cl2-st2468"></a>6.111
+<a id="cl3-st2461"></a>6.111
 
-<a id="cl2-st2469"></a>Export – Import Bank of China – Projekat izgradnje državnog puta 1b reda br. 27 Loznica – Valjevo -Lazarevac, deonica Iverak -Lajkovac (veza sa autoputem E-763 Beograd – Požega)1
+<a id="cl3-st2462"></a>Export – Import Bank of China – Projekat izgradnje državnog puta 1b reda br. 27 Loznica – Valjevo -Lazarevac, deonica Iverak -Lajkovac (veza sa autoputem E-763 Beograd – Požega)1
 
-<a id="cl2-st2470"></a>128.195.4551
+<a id="cl3-st2463"></a>128.195.4551
 
-<a id="cl2-st2471"></a>15.046.262.0421
+<a id="cl3-st2464"></a>15.046.262.0421
 
-<a id="cl2-st2472"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2465"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2473"></a>15.05.2026.1
+<a id="cl3-st2466"></a>15.05.2026.1
 
-<a id="cl2-st2474"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2467"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2475"></a>15.11.2036.1
+<a id="cl3-st2468"></a>15.11.2036.1
 
-<a id="cl2-st2476"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2469"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2477"></a>12.209.091 EUR1
+<a id="cl3-st2470"></a>12.209.091 EUR1
 
-<a id="cl2-st2478"></a>Kamatna stopa1
+<a id="cl3-st2471"></a>Kamatna stopa1
 
-<a id="cl2-st2479"></a>6M EURIBOR + 2,35%1
+<a id="cl3-st2472"></a>6M EURIBOR + 2,35%1
 
-<a id="cl2-st2480"></a>6.121
+<a id="cl3-st2473"></a>6.121
 
-<a id="cl2-st2481"></a>Export – Import Bank of China – Projekat izgradnje brze saobraćajnice Novi Sad – Ruma (,,Fruškogorski koridorˮ)1
+<a id="cl3-st2474"></a>Export – Import Bank of China – Projekat izgradnje brze saobraćajnice Novi Sad – Ruma (,,Fruškogorski koridorˮ)1
 
-<a id="cl2-st2482"></a>447.947.7421
+<a id="cl3-st2475"></a>447.947.7421
 
-<a id="cl2-st2483"></a>52.575.492.1441
+<a id="cl3-st2476"></a>52.575.492.1441
 
-<a id="cl2-st2484"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2477"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2485"></a>15.11.2027.1
+<a id="cl3-st2478"></a>15.11.2027.1
 
-<a id="cl2-st2486"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2479"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2487"></a>15.05.2042.1
+<a id="cl3-st2480"></a>15.05.2042.1
 
-<a id="cl2-st2488"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2481"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2489"></a>0 EUR1
+<a id="cl3-st2482"></a>0 EUR1
 
-<a id="cl2-st2490"></a>Kamatna stopa1
+<a id="cl3-st2483"></a>Kamatna stopa1
 
-<a id="cl2-st2491"></a>3,00%1
+<a id="cl3-st2484"></a>3,00%1
 
-<a id="cl2-st2492"></a>6.131
+<a id="cl3-st2485"></a>6.131
 
-<a id="cl2-st2493"></a>Export – Import Bank of China – Projekat izgradnje obilaznice oko Novog Sada sa mostom preko Dunava1
+<a id="cl3-st2486"></a>Export – Import Bank of China – Projekat izgradnje obilaznice oko Novog Sada sa mostom preko Dunava1
 
-<a id="cl2-st2494"></a>79.641.1251
+<a id="cl3-st2487"></a>79.641.1251
 
-<a id="cl2-st2495"></a>9.347.455.0021
+<a id="cl3-st2488"></a>9.347.455.0021
 
-<a id="cl2-st2496"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2489"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2497"></a>15.05.2029.1
+<a id="cl3-st2490"></a>15.05.2029.1
 
-<a id="cl2-st2498"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2491"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2499"></a>15.05.2034.1
+<a id="cl3-st2492"></a>15.05.2034.1
 
-<a id="cl2-st2500"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2493"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2501"></a>0 EUR1
+<a id="cl3-st2494"></a>0 EUR1
 
-<a id="cl2-st2502"></a>Kamatna stopa1
+<a id="cl3-st2495"></a>Kamatna stopa1
 
-<a id="cl2-st2503"></a>6M EURIBOR + 1,90%1
+<a id="cl3-st2496"></a>6M EURIBOR + 1,90%1
 
-<a id="cl2-st2504"></a>61
+<a id="cl3-st2497"></a>61
 
-<a id="cl2-st2505"></a>Ukupno1
+<a id="cl3-st2498"></a>Ukupno1
 
-<a id="cl2-st2506"></a>2.828.867.9081
+<a id="cl3-st2499"></a>2.828.867.9081
 
-<a id="cl2-st2507"></a>332.023.377.7991
+<a id="cl3-st2500"></a>332.023.377.7991
 
-<a id="cl2-st2508"></a>Krediti stranih vlada1
+<a id="cl3-st2501"></a>Krediti stranih vlada1
 
-<a id="cl2-st2509"></a>7.11
+<a id="cl3-st2502"></a>7.11
 
-<a id="cl2-st2510"></a>Ostale strane vlade – Reprogramirane obaveze – Kuvajt**1
+<a id="cl3-st2503"></a>Ostale strane vlade – Reprogramirane obaveze – Kuvajt**1
 
-<a id="cl2-st2511"></a>131.759.1311
+<a id="cl3-st2504"></a>131.759.1311
 
-<a id="cl2-st2512"></a>15.464.529.6721
+<a id="cl3-st2505"></a>15.464.529.6721
 
-<a id="cl2-st2513"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2506"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2514"></a>21.01.2015.1
+<a id="cl3-st2507"></a>21.01.2015.1
 
-<a id="cl2-st2515"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2508"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2516"></a>21.07.2034.1
+<a id="cl3-st2509"></a>21.07.2034.1
 
-<a id="cl2-st2517"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2510"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2518"></a>15.501.074 EUR1
+<a id="cl3-st2511"></a>15.501.074 EUR1
 
-<a id="cl2-st2519"></a>Kamatna stopa1
+<a id="cl3-st2512"></a>Kamatna stopa1
 
-<a id="cl2-st2520"></a>0,513% / 0,59%1
+<a id="cl3-st2513"></a>0,513% / 0,59%1
 
-<a id="cl2-st2521"></a>7.21
+<a id="cl3-st2514"></a>7.21
 
-<a id="cl2-st2522"></a>Vlada Republike Francuske – Bpifrance Assurance Export1
+<a id="cl3-st2515"></a>Vlada Republike Francuske – Bpifrance Assurance Export1
 
-<a id="cl2-st2523"></a>10.975.0001
+<a id="cl3-st2516"></a>10.975.0001
 
-<a id="cl2-st2524"></a>1.288.132.4581
+<a id="cl3-st2517"></a>1.288.132.4581
 
-<a id="cl2-st2525"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2518"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2526"></a>30.06.2031.1
+<a id="cl3-st2519"></a>30.06.2031.1
 
-<a id="cl2-st2527"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2520"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2528"></a>30.12.2054.1
+<a id="cl3-st2521"></a>30.12.2054.1
 
-<a id="cl2-st2529"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2522"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2530"></a>0 EUR1
+<a id="cl3-st2523"></a>0 EUR1
 
-<a id="cl2-st2531"></a>Kamatna stopa1
+<a id="cl3-st2524"></a>Kamatna stopa1
 
-<a id="cl2-st2532"></a>0,20%1
+<a id="cl3-st2525"></a>0,20%1
 
-<a id="cl2-st2533"></a>7.31
+<a id="cl3-st2526"></a>7.31
 
-<a id="cl2-st2534"></a>Vlada Republike Francuske – Bpifrance Assurance Export – Automatizacija i modernizacija elektrodistibutivne mreže1
+<a id="cl3-st2527"></a>Vlada Republike Francuske – Bpifrance Assurance Export – Automatizacija i modernizacija elektrodistibutivne mreže1
 
-<a id="cl2-st2535"></a>15.761.8791
+<a id="cl3-st2528"></a>15.761.8791
 
-<a id="cl2-st2536"></a>1.849.966.9941
+<a id="cl3-st2529"></a>1.849.966.9941
 
-<a id="cl2-st2537"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2530"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2538"></a>31.08.2028.1
+<a id="cl3-st2531"></a>31.08.2028.1
 
-<a id="cl2-st2539"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2532"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2540"></a>01.03.2038.1
+<a id="cl3-st2533"></a>01.03.2038.1
 
-<a id="cl2-st2541"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2534"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2542"></a>0 EUR1
+<a id="cl3-st2535"></a>0 EUR1
 
-<a id="cl2-st2543"></a>Kamatna stopa1
+<a id="cl3-st2536"></a>Kamatna stopa1
 
-<a id="cl2-st2544"></a>3,50%1
+<a id="cl3-st2537"></a>3,50%1
 
-<a id="cl2-st2545"></a>7.41
+<a id="cl3-st2538"></a>7.41
 
-<a id="cl2-st2546"></a>Libija – neregulisani dug SFRJ1
+<a id="cl3-st2539"></a>Libija – neregulisani dug SFRJ1
 
-<a id="cl2-st2547"></a>39.208.7461
+<a id="cl3-st2540"></a>39.208.7461
 
-<a id="cl2-st2548"></a>4.601.918.7511
+<a id="cl3-st2541"></a>4.601.918.7511
 
-<a id="cl2-st2549"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2542"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2550"></a>-1
+<a id="cl3-st2543"></a>-1
 
-<a id="cl2-st2551"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2544"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2552"></a>-1
+<a id="cl3-st2545"></a>-1
 
-<a id="cl2-st2553"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2546"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2554"></a>-1
+<a id="cl3-st2547"></a>-1
 
-<a id="cl2-st2555"></a>Kamatna stopa1
+<a id="cl3-st2548"></a>Kamatna stopa1
 
-<a id="cl2-st2556"></a>-1
+<a id="cl3-st2549"></a>-1
 
-<a id="cl2-st2557"></a>7.51
+<a id="cl3-st2550"></a>7.51
 
-<a id="cl2-st2558"></a>Vlada Ruske Federacije – Državni izvozni kredit Vladi Republike Srbije1
+<a id="cl3-st2551"></a>Vlada Ruske Federacije – Državni izvozni kredit Vladi Republike Srbije1
 
-<a id="cl2-st2559"></a>446.354.7241
+<a id="cl3-st2552"></a>446.354.7241
 
-<a id="cl2-st2560"></a>52.388.520.0431
+<a id="cl3-st2553"></a>52.388.520.0431
 
-<a id="cl2-st2561"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2554"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2562"></a>30.03.2019.1
+<a id="cl3-st2555"></a>30.03.2019.1
 
-<a id="cl2-st2563"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2556"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2564"></a>30.12.2035.1
+<a id="cl3-st2557"></a>30.12.2035.1
 
-<a id="cl2-st2565"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2558"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2566"></a>80.000.000 USD1
+<a id="cl3-st2559"></a>80.000.000 USD1
 
-<a id="cl2-st2567"></a>Kamatna stopa1
+<a id="cl3-st2560"></a>Kamatna stopa1
 
-<a id="cl2-st2568"></a>4,10%1
+<a id="cl3-st2561"></a>4,10%1
 
-<a id="cl2-st2569"></a>7.61
+<a id="cl3-st2562"></a>7.61
 
-<a id="cl2-st2570"></a>Vlada Ruske Federacije – Državni izvozni kredit Vladi Republike Srbije1
+<a id="cl3-st2563"></a>Vlada Ruske Federacije – Državni izvozni kredit Vladi Republike Srbije1
 
-<a id="cl2-st2571"></a>141.445.9671
+<a id="cl3-st2564"></a>141.445.9671
 
-<a id="cl2-st2572"></a>16.601.470.7471
+<a id="cl3-st2565"></a>16.601.470.7471
 
-<a id="cl2-st2573"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2566"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2574"></a>30.03.2026.1
+<a id="cl3-st2567"></a>30.03.2026.1
 
-<a id="cl2-st2575"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2568"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2576"></a>30.12.2030.1
+<a id="cl3-st2569"></a>30.12.2030.1
 
-<a id="cl2-st2577"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2570"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2578"></a>29.295.109 EUR1
+<a id="cl3-st2571"></a>29.295.109 EUR1
 
-<a id="cl2-st2579"></a>Kamatna stopa1
+<a id="cl3-st2572"></a>Kamatna stopa1
 
-<a id="cl2-st2580"></a>2,00%1
+<a id="cl3-st2573"></a>2,00%1
 
-<a id="cl2-st2581"></a>7.71
+<a id="cl3-st2574"></a>7.71
 
-<a id="cl2-st2582"></a>Vlada Emirata Abu Dabi (Ujedinjeni Arapski Emirati)1
+<a id="cl3-st2575"></a>Vlada Emirata Abu Dabi (Ujedinjeni Arapski Emirati)1
 
-<a id="cl2-st2583"></a>877.885.8601
+<a id="cl3-st2576"></a>877.885.8601
 
-<a id="cl2-st2584"></a>103.037.200.0001
+<a id="cl3-st2577"></a>103.037.200.0001
 
-<a id="cl2-st2585"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2578"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2586"></a>14.08.2027.1
+<a id="cl3-st2579"></a>14.08.2027.1
 
-<a id="cl2-st2587"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2580"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2588"></a>14.08.2027.1
+<a id="cl3-st2581"></a>14.08.2027.1
 
-<a id="cl2-st2589"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2582"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2590"></a>0 USD1
+<a id="cl3-st2583"></a>0 USD1
 
-<a id="cl2-st2591"></a>Kamatna stopa1
+<a id="cl3-st2584"></a>Kamatna stopa1
 
-<a id="cl2-st2592"></a>4,00%1
+<a id="cl3-st2585"></a>4,00%1
 
-<a id="cl2-st2593"></a>7.81
+<a id="cl3-st2586"></a>7.81
 
-<a id="cl2-st2594"></a>Fond za razvoj Abu Dabija za budžetsku podršku**1
+<a id="cl3-st2587"></a>Fond za razvoj Abu Dabija za budžetsku podršku**1
 
-<a id="cl2-st2595"></a>01
+<a id="cl3-st2588"></a>01
 
-<a id="cl2-st2596"></a>01
+<a id="cl3-st2589"></a>01
 
-<a id="cl2-st2597"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2590"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2598"></a>05.10.2021.1
+<a id="cl3-st2591"></a>05.10.2021.1
 
-<a id="cl2-st2599"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2592"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2600"></a>05.04.2026.1
+<a id="cl3-st2593"></a>05.04.2026.1
 
-<a id="cl2-st2601"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2594"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2602"></a>89.144.877 EUR1
+<a id="cl3-st2595"></a>89.144.877 EUR1
 
-<a id="cl2-st2603"></a>Kamatna stopa1
+<a id="cl3-st2596"></a>Kamatna stopa1
 
-<a id="cl2-st2604"></a>0,96%1
+<a id="cl3-st2597"></a>0,96%1
 
-<a id="cl2-st2605"></a>7.91
+<a id="cl3-st2598"></a>7.91
 
-<a id="cl2-st2606"></a>Fond za razvoj Abu Dabija – Razvoj sistema za navodnjavanje I faza1
+<a id="cl3-st2599"></a>Fond za razvoj Abu Dabija – Razvoj sistema za navodnjavanje I faza1
 
-<a id="cl2-st2607"></a>39.075.8451
+<a id="cl3-st2600"></a>39.075.8451
 
-<a id="cl2-st2608"></a>4.586.320.2441
+<a id="cl3-st2601"></a>4.586.320.2441
 
-<a id="cl2-st2609"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2602"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2610"></a>01.03.2019.1
+<a id="cl3-st2603"></a>01.03.2019.1
 
-<a id="cl2-st2611"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2604"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2612"></a>01.09.2033.1
+<a id="cl3-st2605"></a>01.09.2033.1
 
-<a id="cl2-st2613"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2606"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2614"></a>23.752.000 AED1
+<a id="cl3-st2607"></a>23.752.000 AED1
 
-<a id="cl2-st2615"></a>Kamatna stopa1
+<a id="cl3-st2608"></a>Kamatna stopa1
 
-<a id="cl2-st2616"></a>2,50% + 0,50% administrativni troškovi1
+<a id="cl3-st2609"></a>2,50% + 0,50% administrativni troškovi1
 
-<a id="cl2-st2617"></a>7.101
+<a id="cl3-st2610"></a>7.101
 
-<a id="cl2-st2618"></a>Fond za razvoj Abu Dabija – Zajam za finansiranje podrške budžetu Republike Srbije1
+<a id="cl3-st2611"></a>Fond za razvoj Abu Dabija – Zajam za finansiranje podrške budžetu Republike Srbije1
 
-<a id="cl2-st2619"></a>877.885.8601
+<a id="cl3-st2612"></a>877.885.8601
 
-<a id="cl2-st2620"></a>103.037.200.0001
+<a id="cl3-st2613"></a>103.037.200.0001
 
-<a id="cl2-st2621"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2614"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2622"></a>09.12.2027.1
+<a id="cl3-st2615"></a>09.12.2027.1
 
-<a id="cl2-st2623"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2616"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2624"></a>09.12.2027.1
+<a id="cl3-st2617"></a>09.12.2027.1
 
-<a id="cl2-st2625"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2618"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2626"></a>0 USD1
+<a id="cl3-st2619"></a>0 USD1
 
-<a id="cl2-st2627"></a>Kamatna stopa1
+<a id="cl3-st2620"></a>Kamatna stopa1
 
-<a id="cl2-st2628"></a>4,00%1
+<a id="cl3-st2621"></a>4,00%1
 
-<a id="cl2-st2629"></a>7.111
+<a id="cl3-st2622"></a>7.111
 
-<a id="cl2-st2630"></a>Fond za razvoj Saudijske Arabije – Projekat izgradnje BIO4 Kampusa u Beogradu1
+<a id="cl3-st2623"></a>Fond za razvoj Saudijske Arabije – Projekat izgradnje BIO4 Kampusa u Beogradu1
 
-<a id="cl2-st2631"></a>01
+<a id="cl3-st2624"></a>01
 
-<a id="cl2-st2632"></a>01
+<a id="cl3-st2625"></a>01
 
-<a id="cl2-st2633"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2626"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2634"></a>-1
+<a id="cl3-st2627"></a>-1
 
-<a id="cl2-st2635"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2628"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2636"></a>-1
+<a id="cl3-st2629"></a>-1
 
-<a id="cl2-st2637"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2630"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2638"></a>-1
+<a id="cl3-st2631"></a>-1
 
-<a id="cl2-st2639"></a>Kamatna stopa1
+<a id="cl3-st2632"></a>Kamatna stopa1
 
-<a id="cl2-st2640"></a>-1
+<a id="cl3-st2633"></a>-1
 
-<a id="cl2-st2641"></a>7.121
+<a id="cl3-st2634"></a>7.121
 
-<a id="cl2-st2642"></a>Fond za razvoj Saudijske Arabije – Projekat jačanja infrastrukture za navodnjavanje u različitim područjima1
+<a id="cl3-st2635"></a>Fond za razvoj Saudijske Arabije – Projekat jačanja infrastrukture za navodnjavanje u različitim područjima1
 
-<a id="cl2-st2643"></a>01
+<a id="cl3-st2636"></a>01
 
-<a id="cl2-st2644"></a>01
+<a id="cl3-st2637"></a>01
 
-<a id="cl2-st2645"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2638"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2646"></a>-1
+<a id="cl3-st2639"></a>-1
 
-<a id="cl2-st2647"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2640"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2648"></a>-1
+<a id="cl3-st2641"></a>-1
 
-<a id="cl2-st2649"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2642"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2650"></a>-1
+<a id="cl3-st2643"></a>-1
 
-<a id="cl2-st2651"></a>Kamatna stopa1
+<a id="cl3-st2644"></a>Kamatna stopa1
 
-<a id="cl2-st2652"></a>-1
+<a id="cl3-st2645"></a>-1
 
-<a id="cl2-st2653"></a>7.131
+<a id="cl3-st2646"></a>7.131
 
-<a id="cl2-st2654"></a>Fond za razvoj Saudijske Arabije – Projekat razvoja operatora prenosnog sistema (Faza 1)1
+<a id="cl3-st2647"></a>Fond za razvoj Saudijske Arabije – Projekat razvoja operatora prenosnog sistema (Faza 1)1
 
-<a id="cl2-st2655"></a>01
+<a id="cl3-st2648"></a>01
 
-<a id="cl2-st2656"></a>01
+<a id="cl3-st2649"></a>01
 
-<a id="cl2-st2657"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2650"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2658"></a>-1
+<a id="cl3-st2651"></a>-1
 
-<a id="cl2-st2659"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2652"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2660"></a>-1
+<a id="cl3-st2653"></a>-1
 
-<a id="cl2-st2661"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2654"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2662"></a>-1
+<a id="cl3-st2655"></a>-1
 
-<a id="cl2-st2663"></a>Kamatna stopa1
+<a id="cl3-st2656"></a>Kamatna stopa1
 
-<a id="cl2-st2664"></a>-1
+<a id="cl3-st2657"></a>-1
 
-<a id="cl2-st2665"></a>7.141
+<a id="cl3-st2658"></a>7.141
 
-<a id="cl2-st2666"></a>Vlada Republike Francuske (Bpifrance Assurance Export) – Projekat razvoja računara visokih performansi (superkompjuter) i veštačke inteligencije1
+<a id="cl3-st2659"></a>Vlada Republike Francuske (Bpifrance Assurance Export) – Projekat razvoja računara visokih performansi (superkompjuter) i veštačke inteligencije1
 
-<a id="cl2-st2667"></a>01
+<a id="cl3-st2660"></a>01
 
-<a id="cl2-st2668"></a>01
+<a id="cl3-st2661"></a>01
 
-<a id="cl2-st2669"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2662"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2670"></a>30.06.2031.1
+<a id="cl3-st2663"></a>30.06.2031.1
 
-<a id="cl2-st2671"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2664"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2672"></a>30.06.2038.1
+<a id="cl3-st2665"></a>30.06.2038.1
 
-<a id="cl2-st2673"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2666"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2674"></a>0 EUR1
+<a id="cl3-st2667"></a>0 EUR1
 
-<a id="cl2-st2675"></a>Kamatna stopa1
+<a id="cl3-st2668"></a>Kamatna stopa1
 
-<a id="cl2-st2676"></a>3,57%1
+<a id="cl3-st2669"></a>3,57%1
 
-<a id="cl2-st2677"></a>7.151
+<a id="cl3-st2670"></a>7.151
 
-<a id="cl2-st2678"></a>Vlada Republike Francuske (Bpifrance Assurance Export) – Projektovanje i izgradnja transportnog sistema za liniju 1 beogradskog metroa, Faza 11
+<a id="cl3-st2671"></a>Vlada Republike Francuske (Bpifrance Assurance Export) – Projektovanje i izgradnja transportnog sistema za liniju 1 beogradskog metroa, Faza 11
 
-<a id="cl2-st2679"></a>01
+<a id="cl3-st2672"></a>01
 
-<a id="cl2-st2680"></a>01
+<a id="cl3-st2673"></a>01
 
-<a id="cl2-st2681"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2674"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2682"></a>27.11.2031.1
+<a id="cl3-st2675"></a>27.11.2031.1
 
-<a id="cl2-st2683"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2676"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2684"></a>27.11.2046.1
+<a id="cl3-st2677"></a>27.11.2046.1
 
-<a id="cl2-st2685"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2678"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2686"></a>0 EUR1
+<a id="cl3-st2679"></a>0 EUR1
 
-<a id="cl2-st2687"></a>Kamatna stopa1
+<a id="cl3-st2680"></a>Kamatna stopa1
 
-<a id="cl2-st2688"></a>3,84%1
+<a id="cl3-st2681"></a>3,84%1
 
-<a id="cl2-st2689"></a>71
+<a id="cl3-st2682"></a>71
 
-<a id="cl2-st2690"></a>Ukupno1
+<a id="cl3-st2683"></a>Ukupno1
 
-<a id="cl2-st2691"></a>2.580.353.0121
+<a id="cl3-st2684"></a>2.580.353.0121
 
-<a id="cl2-st2692"></a>302.855.258.9091
+<a id="cl3-st2685"></a>302.855.258.9091
 
-<a id="cl2-st2693"></a>Pariski klub1
+<a id="cl3-st2686"></a>Pariski klub1
 
-<a id="cl2-st2694"></a>8.11
+<a id="cl3-st2687"></a>8.11
 
-<a id="cl2-st2695"></a>Pariski klub1
+<a id="cl3-st2688"></a>Pariski klub1
 
-<a id="cl2-st2696"></a>285.417.8241
+<a id="cl3-st2689"></a>285.417.8241
 
-<a id="cl2-st2697"></a>33.499.404.3301
+<a id="cl3-st2690"></a>33.499.404.3301
 
-<a id="cl2-st2698"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2691"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2699"></a>22.09.2005.1
+<a id="cl3-st2692"></a>22.09.2005.1
 
-<a id="cl2-st2700"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2693"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2701"></a>22.03.2041.1
+<a id="cl3-st2694"></a>22.03.2041.1
 
-<a id="cl2-st2702"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2695"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2703"></a>8.930.799 EUR1
+<a id="cl3-st2696"></a>8.930.799 EUR1
 
-<a id="cl2-st2704"></a>5.127.547 USD1
+<a id="cl3-st2697"></a>5.127.547 USD1
 
-<a id="cl2-st2705"></a>45.715.130 JPY1
+<a id="cl3-st2698"></a>45.715.130 JPY1
 
-<a id="cl2-st2706"></a>Kamatna stopa1
+<a id="cl3-st2699"></a>Kamatna stopa1
 
-<a id="cl2-st2707"></a>različita za svaku
+<a id="cl3-st2700"></a>različita za svaku
 
-<a id="cl2-st2708"></a>zemlju članicu
+<a id="cl3-st2701"></a>zemlju članicu
 
-<a id="cl2-st2709"></a>Pariskog kluba1
+<a id="cl3-st2702"></a>Pariskog kluba1
 
-<a id="cl2-st2710"></a>81
+<a id="cl3-st2703"></a>81
 
-<a id="cl2-st2711"></a>Ukupno1
+<a id="cl3-st2704"></a>Ukupno1
 
-<a id="cl2-st2712"></a>285.417.8241
+<a id="cl3-st2705"></a>285.417.8241
 
-<a id="cl2-st2713"></a>33.499.404.3301
+<a id="cl3-st2706"></a>33.499.404.3301
 
-<a id="cl2-st2714"></a>KfW1
+<a id="cl3-st2707"></a>KfW1
 
-<a id="cl2-st2715"></a>9.11
+<a id="cl3-st2708"></a>9.11
 
-<a id="cl2-st2716"></a>KfW – Vodovod i rehabilitacija u opštinama srednje veličine u Srbiji II – faza 21
+<a id="cl3-st2709"></a>KfW – Vodovod i rehabilitacija u opštinama srednje veličine u Srbiji II – faza 21
 
-<a id="cl2-st2717"></a>698.8701
+<a id="cl3-st2710"></a>698.8701
 
-<a id="cl2-st2718"></a>82.026.2001
+<a id="cl3-st2711"></a>82.026.2001
 
-<a id="cl2-st2719"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2712"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2720"></a>30.12.2014.1
+<a id="cl3-st2713"></a>30.12.2014.1
 
-<a id="cl2-st2721"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2714"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2722"></a>30.12.2026.1
+<a id="cl3-st2715"></a>30.12.2026.1
 
-<a id="cl2-st2723"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2716"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2724"></a>1.398.870 EUR1
+<a id="cl3-st2717"></a>1.398.870 EUR1
 
-<a id="cl2-st2725"></a>Kamatna stopa1
+<a id="cl3-st2718"></a>Kamatna stopa1
 
-<a id="cl2-st2726"></a>3,49%1
+<a id="cl3-st2719"></a>3,49%1
 
-<a id="cl2-st2727"></a>9.21
+<a id="cl3-st2720"></a>9.21
 
-<a id="cl2-st2728"></a>KfW – Program vodosnabdevanja i prečišćavanja otpadnih voda u opštinama srednje veličine u Srbiji III1
+<a id="cl3-st2721"></a>KfW – Program vodosnabdevanja i prečišćavanja otpadnih voda u opštinama srednje veličine u Srbiji III1
 
-<a id="cl2-st2729"></a>6.966.0941
+<a id="cl3-st2722"></a>6.966.0941
 
-<a id="cl2-st2730"></a>817.608.3851
+<a id="cl3-st2723"></a>817.608.3851
 
-<a id="cl2-st2731"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2724"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2732"></a>30.06.2016.1
+<a id="cl3-st2725"></a>30.06.2016.1
 
-<a id="cl2-st2733"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2726"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2734"></a>30.12.2027.1
+<a id="cl3-st2727"></a>30.12.2027.1
 
-<a id="cl2-st2735"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2728"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2736"></a>4.667.333 EUR1
+<a id="cl3-st2729"></a>4.667.333 EUR1
 
-<a id="cl2-st2737"></a>Kamatna stopa1
+<a id="cl3-st2730"></a>Kamatna stopa1
 
-<a id="cl2-st2738"></a>2,00%1
+<a id="cl3-st2731"></a>2,00%1
 
-<a id="cl2-st2739"></a>9.31
+<a id="cl3-st2732"></a>9.31
 
-<a id="cl2-st2740"></a>KfW – Projekat energetske efikasnosti u javnim objektima1
+<a id="cl3-st2733"></a>KfW – Projekat energetske efikasnosti u javnim objektima1
 
-<a id="cl2-st2741"></a>7.177.1931
+<a id="cl3-st2734"></a>7.177.1931
 
-<a id="cl2-st2742"></a>842.384.9391
+<a id="cl3-st2735"></a>842.384.9391
 
-<a id="cl2-st2743"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2736"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2744"></a>30.12.2017.1
+<a id="cl3-st2737"></a>30.12.2017.1
 
-<a id="cl2-st2745"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2738"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2746"></a>30.12.2029.1
+<a id="cl3-st2739"></a>30.12.2029.1
 
-<a id="cl2-st2747"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2740"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2748"></a>2.050.626 EUR1
+<a id="cl3-st2741"></a>2.050.626 EUR1
 
-<a id="cl2-st2749"></a>Kamatna stopa1
+<a id="cl3-st2742"></a>Kamatna stopa1
 
-<a id="cl2-st2750"></a>2,10%1
+<a id="cl3-st2743"></a>2,10%1
 
-<a id="cl2-st2751"></a>9.41
+<a id="cl3-st2744"></a>9.41
 
-<a id="cl2-st2752"></a>KfW – Program podsticanja obnovljive energije – Razvoj tržišta biomase u Republici Srbiji (prva komponenta)1
+<a id="cl3-st2745"></a>KfW – Program podsticanja obnovljive energije – Razvoj tržišta biomase u Republici Srbiji (prva komponenta)1
 
-<a id="cl2-st2753"></a>10.492.3051
+<a id="cl3-st2746"></a>10.492.3051
 
-<a id="cl2-st2754"></a>1.231.478.6431
+<a id="cl3-st2747"></a>1.231.478.6431
 
-<a id="cl2-st2755"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2748"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2756"></a>15.05.2022.1
+<a id="cl3-st2749"></a>15.05.2022.1
 
-<a id="cl2-st2757"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2750"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2758"></a>15.05.2032.1
+<a id="cl3-st2751"></a>15.05.2032.1
 
-<a id="cl2-st2759"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2752"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2760"></a>1.904.000 EUR1
+<a id="cl3-st2753"></a>1.904.000 EUR1
 
-<a id="cl2-st2761"></a>Kamatna stopa1
+<a id="cl3-st2754"></a>Kamatna stopa1
 
-<a id="cl2-st2762"></a>1,10%1
+<a id="cl3-st2755"></a>1,10%1
 
-<a id="cl2-st2763"></a>9.51
+<a id="cl3-st2756"></a>9.51
 
-<a id="cl2-st2764"></a>KfW – Program vodosnabdevanja i kanalizacije u opštinama srednje veličine u Srbiji V1
+<a id="cl3-st2757"></a>KfW – Program vodosnabdevanja i kanalizacije u opštinama srednje veličine u Srbiji V1
 
-<a id="cl2-st2765"></a>9.613.5681
+<a id="cl3-st2758"></a>9.613.5681
 
-<a id="cl2-st2766"></a>1.128.341.6391
+<a id="cl3-st2759"></a>1.128.341.6391
 
-<a id="cl2-st2767"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2760"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2768"></a>30.05.2022.1
+<a id="cl3-st2761"></a>30.05.2022.1
 
-<a id="cl2-st2769"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2762"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2770"></a>30.05.2032.1
+<a id="cl3-st2763"></a>30.05.2032.1
 
-<a id="cl2-st2771"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2764"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2772"></a>1.618.000 EUR1
+<a id="cl3-st2765"></a>1.618.000 EUR1
 
-<a id="cl2-st2773"></a>Kamatna stopa1
+<a id="cl3-st2766"></a>Kamatna stopa1
 
-<a id="cl2-st2774"></a>1,10%1
+<a id="cl3-st2767"></a>1,10%1
 
-<a id="cl2-st2775"></a>9.61
+<a id="cl3-st2768"></a>9.61
 
-<a id="cl2-st2776"></a>KfW – Projekat energetske efikasnosti u objektima javne namene – faza II1
+<a id="cl3-st2769"></a>KfW – Projekat energetske efikasnosti u objektima javne namene – faza II1
 
-<a id="cl2-st2777"></a>10.238.0951
+<a id="cl3-st2770"></a>10.238.0951
 
-<a id="cl2-st2778"></a>1.201.642.1681
+<a id="cl3-st2771"></a>1.201.642.1681
 
-<a id="cl2-st2779"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2772"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2780"></a>15.05.2024.1
+<a id="cl3-st2773"></a>15.05.2024.1
 
-<a id="cl2-st2781"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2774"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2782"></a>15.05.2034.1
+<a id="cl3-st2775"></a>15.05.2034.1
 
-<a id="cl2-st2783"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2776"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2784"></a>1.904.762 EUR1
+<a id="cl3-st2777"></a>1.904.762 EUR1
 
-<a id="cl2-st2785"></a>Kamatna stopa1
+<a id="cl3-st2778"></a>Kamatna stopa1
 
-<a id="cl2-st2786"></a>0,90%1
+<a id="cl3-st2779"></a>0,90%1
 
-<a id="cl2-st2787"></a>9.71
+<a id="cl3-st2780"></a>9.71
 
-<a id="cl2-st2788"></a>KfW – Projekat Energetska efikasnost u zgradama javne namene i obnovljivi izvori energije u sektoru daljinskog grejanja – Ozelenjavanje javnog sektora1
+<a id="cl3-st2781"></a>KfW – Projekat Energetska efikasnost u zgradama javne namene i obnovljivi izvori energije u sektoru daljinskog grejanja – Ozelenjavanje javnog sektora1
 
-<a id="cl2-st2789"></a>01
+<a id="cl3-st2782"></a>01
 
-<a id="cl2-st2790"></a>01
+<a id="cl3-st2783"></a>01
 
-<a id="cl2-st2791"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2784"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2792"></a>15.11.2025.1
+<a id="cl3-st2785"></a>15.11.2025.1
 
-<a id="cl2-st2793"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2786"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2794"></a>15.11.2035.1
+<a id="cl3-st2787"></a>15.11.2035.1
 
-<a id="cl2-st2795"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2788"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2796"></a>28.243 EUR1
+<a id="cl3-st2789"></a>28.243 EUR1
 
-<a id="cl2-st2797"></a>Kamatna stopa1
+<a id="cl3-st2790"></a>Kamatna stopa1
 
-<a id="cl2-st2798"></a>KfW stopa + 0,40%1
+<a id="cl3-st2791"></a>KfW stopa + 0,40%1
 
-<a id="cl2-st2799"></a>9.81
+<a id="cl3-st2792"></a>9.81
 
-<a id="cl2-st2800"></a>KfW – Program „Rehabilitacija sistema daljinskog grejanja u Srbiji – Faza V”1
+<a id="cl3-st2793"></a>KfW – Program „Rehabilitacija sistema daljinskog grejanja u Srbiji – Faza V”1
 
-<a id="cl2-st2801"></a>24.275.7881
+<a id="cl3-st2794"></a>24.275.7881
 
-<a id="cl2-st2802"></a>2.849.241.9741
+<a id="cl3-st2795"></a>2.849.241.9741
 
-<a id="cl2-st2803"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2796"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2804"></a>15.11.2024.1
+<a id="cl3-st2797"></a>15.11.2024.1
 
-<a id="cl2-st2805"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2798"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2806"></a>15.11.2034.1
+<a id="cl3-st2799"></a>15.11.2034.1
 
-<a id="cl2-st2807"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2800"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2808"></a>2.857.143 EUR1
+<a id="cl3-st2801"></a>2.857.143 EUR1
 
-<a id="cl2-st2809"></a>Kamatna stopa1
+<a id="cl3-st2802"></a>Kamatna stopa1
 
-<a id="cl2-st2810"></a>0,90%1
+<a id="cl3-st2803"></a>0,90%1
 
-<a id="cl2-st2811"></a>9.91
+<a id="cl3-st2804"></a>9.91
 
-<a id="cl2-st2812"></a>KfW – Program „Integrisano upravljanje čvrstim otpadom – Faza Iˮ1
+<a id="cl3-st2805"></a>KfW – Program „Integrisano upravljanje čvrstim otpadom – Faza Iˮ1
 
-<a id="cl2-st2813"></a>163.3201
+<a id="cl3-st2806"></a>163.3201
 
-<a id="cl2-st2814"></a>19.168.8191
+<a id="cl3-st2807"></a>19.168.8191
 
-<a id="cl2-st2815"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2808"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2816"></a>15.11.2024.1
+<a id="cl3-st2809"></a>15.11.2024.1
 
-<a id="cl2-st2817"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2810"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2818"></a>15.11.2034.1
+<a id="cl3-st2811"></a>15.11.2034.1
 
-<a id="cl2-st2819"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2812"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2820"></a>489.960 EUR1
+<a id="cl3-st2813"></a>489.960 EUR1
 
-<a id="cl2-st2821"></a>Kamatna stopa1
+<a id="cl3-st2814"></a>Kamatna stopa1
 
-<a id="cl2-st2822"></a>0,90%1
+<a id="cl3-st2815"></a>0,90%1
 
-<a id="cl2-st2823"></a>9.101
+<a id="cl3-st2816"></a>9.101
 
-<a id="cl2-st2824"></a>KfW – Program „Vodosnabdevanja i prečišćavanja otpadnih voda u opštinama srednje veličine u Srbiji VI (faza II)1
+<a id="cl3-st2817"></a>KfW – Program „Vodosnabdevanja i prečišćavanja otpadnih voda u opštinama srednje veličine u Srbiji VI (faza II)1
 
-<a id="cl2-st2825"></a>01
+<a id="cl3-st2818"></a>01
 
-<a id="cl2-st2826"></a>01
+<a id="cl3-st2819"></a>01
 
-<a id="cl2-st2827"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2820"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2828"></a>15.11.2026.1
+<a id="cl3-st2821"></a>15.11.2026.1
 
-<a id="cl2-st2829"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2822"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2830"></a>15.11.2036.1
+<a id="cl3-st2823"></a>15.11.2036.1
 
-<a id="cl2-st2831"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2824"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2832"></a>0 EUR1
+<a id="cl3-st2825"></a>0 EUR1
 
-<a id="cl2-st2833"></a>Kamatna stopa1
+<a id="cl3-st2826"></a>Kamatna stopa1
 
-<a id="cl2-st2834"></a>0,60%1
+<a id="cl3-st2827"></a>0,60%1
 
-<a id="cl2-st2835"></a>9.111
+<a id="cl3-st2828"></a>9.111
 
-<a id="cl2-st2836"></a>KfW – Zajam za politike (PBL) – Reforma sektora energetike i životne sredine u Republici1
+<a id="cl3-st2829"></a>KfW – Zajam za politike (PBL) – Reforma sektora energetike i životne sredine u Republici1
 
-<a id="cl2-st2837"></a>92.648.0001
+<a id="cl3-st2830"></a>92.648.0001
 
-<a id="cl2-st2838"></a>10.874.067.9661
+<a id="cl3-st2831"></a>10.874.067.9661
 
-<a id="cl2-st2839"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2832"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2840"></a>15.11.2025.1
+<a id="cl3-st2833"></a>15.11.2025.1
 
-<a id="cl2-st2841"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2834"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2842"></a>15.11.2033.1
+<a id="cl3-st2835"></a>15.11.2033.1
 
-<a id="cl2-st2843"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2836"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2844"></a>12.352.000 EUR1
+<a id="cl3-st2837"></a>12.352.000 EUR1
 
-<a id="cl2-st2845"></a>Kamatna stopa1
+<a id="cl3-st2838"></a>Kamatna stopa1
 
-<a id="cl2-st2846"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st2839"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st2847"></a>9.121
+<a id="cl3-st2840"></a>9.121
 
-<a id="cl2-st2848"></a>KfW – Projekat energetske efikasnosti u objektima javne namene – Faza 31
+<a id="cl3-st2841"></a>KfW – Projekat energetske efikasnosti u objektima javne namene – Faza 31
 
-<a id="cl2-st2849"></a>24.000.0001
+<a id="cl3-st2842"></a>24.000.0001
 
-<a id="cl2-st2850"></a>2.816.872.8001
+<a id="cl3-st2843"></a>2.816.872.8001
 
-<a id="cl2-st2851"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2844"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2852"></a>30.12.2028.1
+<a id="cl3-st2845"></a>30.12.2028.1
 
-<a id="cl2-st2853"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2846"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2854"></a>30.12.2038.1
+<a id="cl3-st2847"></a>30.12.2038.1
 
-<a id="cl2-st2855"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2848"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2856"></a>0 EUR1
+<a id="cl3-st2849"></a>0 EUR1
 
-<a id="cl2-st2857"></a>Kamatna stopa1
+<a id="cl3-st2850"></a>Kamatna stopa1
 
-<a id="cl2-st2858"></a>KfW stopa + 0,60%1
+<a id="cl3-st2851"></a>KfW stopa + 0,60%1
 
-<a id="cl2-st2859"></a>9.131
+<a id="cl3-st2852"></a>9.131
 
-<a id="cl2-st2860"></a>KfW – Razvoj tržišta biomase u Republici Srbiji (druga komponenta)1
+<a id="cl3-st2853"></a>KfW – Razvoj tržišta biomase u Republici Srbiji (druga komponenta)1
 
-<a id="cl2-st2861"></a>01
+<a id="cl3-st2854"></a>01
 
-<a id="cl2-st2862"></a>01
+<a id="cl3-st2855"></a>01
 
-<a id="cl2-st2863"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2856"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2864"></a>30.12.2028.1
+<a id="cl3-st2857"></a>30.12.2028.1
 
-<a id="cl2-st2865"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2858"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2866"></a>30.12.2038.1
+<a id="cl3-st2859"></a>30.12.2038.1
 
-<a id="cl2-st2867"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2860"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2868"></a>0 EUR1
+<a id="cl3-st2861"></a>0 EUR1
 
-<a id="cl2-st2869"></a>Kamatna stopa1
+<a id="cl3-st2862"></a>Kamatna stopa1
 
-<a id="cl2-st2870"></a>KfW stopa + 0,60%1
+<a id="cl3-st2863"></a>KfW stopa + 0,60%1
 
-<a id="cl2-st2871"></a>9.141
+<a id="cl3-st2864"></a>9.141
 
-<a id="cl2-st2872"></a>KfW – Projekat "Dobri poslovi za Srbiju", investicioni zajam1
+<a id="cl3-st2865"></a>KfW – Projekat "Dobri poslovi za Srbiju", investicioni zajam1
 
-<a id="cl2-st2873"></a>191.2361
+<a id="cl3-st2866"></a>191.2361
 
-<a id="cl2-st2874"></a>22.445.3131
+<a id="cl3-st2867"></a>22.445.3131
 
-<a id="cl2-st2875"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2868"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2876"></a>15.11.2029.1
+<a id="cl3-st2869"></a>15.11.2029.1
 
-<a id="cl2-st2877"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2870"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2878"></a>15.11.2039.1
+<a id="cl3-st2871"></a>15.11.2039.1
 
-<a id="cl2-st2879"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2872"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2880"></a>0 EUR1
+<a id="cl3-st2873"></a>0 EUR1
 
-<a id="cl2-st2881"></a>Kamatna stopa1
+<a id="cl3-st2874"></a>Kamatna stopa1
 
-<a id="cl2-st2882"></a>KfW stopa + 0,65%1
+<a id="cl3-st2875"></a>KfW stopa + 0,65%1
 
-<a id="cl2-st2883"></a>9.151
+<a id="cl3-st2876"></a>9.151
 
-<a id="cl2-st2884"></a>KfW – Program efikasnog vodosnabdevanja i prečišćavanja otpadnih voda za ekološke i održive gradove u Republici Srbiji („zeleni gradovi”) (DKTI)1
+<a id="cl3-st2877"></a>KfW – Program efikasnog vodosnabdevanja i prečišćavanja otpadnih voda za ekološke i održive gradove u Republici Srbiji („zeleni gradovi”) (DKTI)1
 
-<a id="cl2-st2885"></a>01
+<a id="cl3-st2878"></a>01
 
-<a id="cl2-st2886"></a>01
+<a id="cl3-st2879"></a>01
 
-<a id="cl2-st2887"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2880"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2888"></a>15.05.2030.1
+<a id="cl3-st2881"></a>15.05.2030.1
 
-<a id="cl2-st2889"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2882"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2890"></a>15.05.2040.1
+<a id="cl3-st2883"></a>15.05.2040.1
 
-<a id="cl2-st2891"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2884"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2892"></a>0 EUR1
+<a id="cl3-st2885"></a>0 EUR1
 
-<a id="cl2-st2893"></a>Kamatna stopa1
+<a id="cl3-st2886"></a>Kamatna stopa1
 
-<a id="cl2-st2894"></a>KfW stopa + 0,65%1
+<a id="cl3-st2887"></a>KfW stopa + 0,65%1
 
-<a id="cl2-st2895"></a>9.161
+<a id="cl3-st2888"></a>9.161
 
-<a id="cl2-st2896"></a>KfW – Zajam za politike (PBL) – Reforma sektora energetike i životne sredine u Republici Srbiji II1
+<a id="cl3-st2889"></a>KfW – Zajam za politike (PBL) – Reforma sektora energetike i životne sredine u Republici Srbiji II1
 
-<a id="cl2-st2897"></a>135.000.0001
+<a id="cl3-st2890"></a>135.000.0001
 
-<a id="cl2-st2898"></a>15.844.909.5001
+<a id="cl3-st2891"></a>15.844.909.5001
 
-<a id="cl2-st2899"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2892"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2900"></a>15.05.2027.1
+<a id="cl3-st2893"></a>15.05.2027.1
 
-<a id="cl2-st2901"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2894"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2902"></a>15.05.2035.1
+<a id="cl3-st2895"></a>15.05.2035.1
 
-<a id="cl2-st2903"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2896"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2904"></a>0 EUR1
+<a id="cl3-st2897"></a>0 EUR1
 
-<a id="cl2-st2905"></a>Kamatna stopa1
+<a id="cl3-st2898"></a>Kamatna stopa1
 
-<a id="cl2-st2906"></a>6M EURIBOR + 0,90%1
+<a id="cl3-st2899"></a>6M EURIBOR + 0,90%1
 
-<a id="cl2-st2907"></a>91
+<a id="cl3-st2900"></a>91
 
-<a id="cl2-st2908"></a>Ukupno1
+<a id="cl3-st2901"></a>Ukupno1
 
-<a id="cl2-st2909"></a>321.464.4691
+<a id="cl3-st2902"></a>321.464.4691
 
-<a id="cl2-st2910"></a>37.730.188.3461
+<a id="cl3-st2903"></a>37.730.188.3461
 
-<a id="cl2-st2911"></a>MMF1
+<a id="cl3-st2904"></a>MMF1
 
-<a id="cl2-st2912"></a>10.11
+<a id="cl3-st2905"></a>10.11
 
-<a id="cl2-st2913"></a>MMF – alokacija sredstava iz specijalnih prava vučenja1
+<a id="cl3-st2906"></a>MMF – alokacija sredstava iz specijalnih prava vučenja1
 
-<a id="cl2-st2914"></a>462.393.5791
+<a id="cl3-st2907"></a>462.393.5791
 
-<a id="cl2-st2915"></a>54.270.995.6701
+<a id="cl3-st2908"></a>54.270.995.6701
 
-<a id="cl2-st2916"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2909"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2917"></a>-1
+<a id="cl3-st2910"></a>-1
 
-<a id="cl2-st2918"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2911"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2919"></a>-1
+<a id="cl3-st2912"></a>-1
 
-<a id="cl2-st2920"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2913"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2921"></a>-1
+<a id="cl3-st2914"></a>-1
 
-<a id="cl2-st2922"></a>Kamatna stopa1
+<a id="cl3-st2915"></a>Kamatna stopa1
 
-<a id="cl2-st2923"></a>Kamatna stopa za alokacije MMF-a1
+<a id="cl3-st2916"></a>Kamatna stopa za alokacije MMF-a1
 
-<a id="cl2-st2924"></a>10.21
+<a id="cl3-st2917"></a>10.21
 
-<a id="cl2-st2925"></a>MMF – alokacija sredstava iz specijalnih prava vučenja1
+<a id="cl3-st2918"></a>MMF – alokacija sredstava iz specijalnih prava vučenja1
 
-<a id="cl2-st2926"></a>747.214.7991
+<a id="cl3-st2919"></a>747.214.7991
 
-<a id="cl2-st2927"></a>87.700.376.8481
+<a id="cl3-st2920"></a>87.700.376.8481
 
-<a id="cl2-st2928"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2921"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2929"></a>-1
+<a id="cl3-st2922"></a>-1
 
-<a id="cl2-st2930"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2923"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2931"></a>-1
+<a id="cl3-st2924"></a>-1
 
-<a id="cl2-st2932"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2925"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2933"></a>-1
+<a id="cl3-st2926"></a>-1
 
-<a id="cl2-st2934"></a>Kamatna stopa1
+<a id="cl3-st2927"></a>Kamatna stopa1
 
-<a id="cl2-st2935"></a>Kamatna stopa za alokacije MMF-a1
+<a id="cl3-st2928"></a>Kamatna stopa za alokacije MMF-a1
 
-<a id="cl2-st2936"></a>10.31
+<a id="cl3-st2929"></a>10.31
 
-<a id="cl2-st2937"></a>MMF – sredstva stendbaj aranžmana1
+<a id="cl3-st2930"></a>MMF – sredstva stendbaj aranžmana1
 
-<a id="cl2-st2938"></a>896.543.9131
+<a id="cl3-st2931"></a>896.543.9131
 
-<a id="cl2-st2939"></a>105.227.090.1021
+<a id="cl3-st2932"></a>105.227.090.1021
 
-<a id="cl2-st2940"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2933"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2941"></a>20.03.2026.1
+<a id="cl3-st2934"></a>20.03.2026.1
 
-<a id="cl2-st2942"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2935"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2943"></a>30.06.2028.1
+<a id="cl3-st2936"></a>30.06.2028.1
 
-<a id="cl2-st2944"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2937"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2945"></a>433.805.000 SDR1
+<a id="cl3-st2938"></a>433.805.000 SDR1
 
-<a id="cl2-st2946"></a>Kamatna stopa1
+<a id="cl3-st2939"></a>Kamatna stopa1
 
-<a id="cl2-st2947"></a>Kamatna stopa za alokacije MMF-a + 0,60%1
+<a id="cl3-st2940"></a>Kamatna stopa za alokacije MMF-a + 0,60%1
 
-<a id="cl2-st2948"></a>101
+<a id="cl3-st2941"></a>101
 
-<a id="cl2-st2949"></a>Ukupno1
+<a id="cl3-st2942"></a>Ukupno1
 
-<a id="cl2-st2950"></a>2.106.152.2911
+<a id="cl3-st2943"></a>2.106.152.2911
 
-<a id="cl2-st2951"></a>247.198.462.6201
+<a id="cl3-st2944"></a>247.198.462.6201
 
-<a id="cl2-st2952"></a>Krediti poslovnih banaka1
+<a id="cl3-st2945"></a>Krediti poslovnih banaka1
 
-<a id="cl2-st2953"></a>11.11
+<a id="cl3-st2946"></a>11.11
 
-<a id="cl2-st2954"></a>T.C. ZİRAAT BANKASI A.S. i DENİZBANK A. S. – Novi Pazar – Tutin; Sremska Rača – Kuzmin, i most preko reke Save1
+<a id="cl3-st2947"></a>T.C. ZİRAAT BANKASI A.S. i DENİZBANK A. S. – Novi Pazar – Tutin; Sremska Rača – Kuzmin, i most preko reke Save1
 
-<a id="cl2-st2955"></a>147.390.2121
+<a id="cl3-st2948"></a>147.390.2121
 
-<a id="cl2-st2956"></a>17.299.144.9791
+<a id="cl3-st2949"></a>17.299.144.9791
 
-<a id="cl2-st2957"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2950"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2958"></a>31.10.2022.1
+<a id="cl3-st2951"></a>31.10.2022.1
 
-<a id="cl2-st2959"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2952"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2960"></a>31.10.2032.1
+<a id="cl3-st2953"></a>31.10.2032.1
 
-<a id="cl2-st2961"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2954"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2962"></a>24.412.489 EUR1
+<a id="cl3-st2955"></a>24.412.489 EUR1
 
-<a id="cl2-st2963"></a>Kamatna stopa1
+<a id="cl3-st2956"></a>Kamatna stopa1
 
-<a id="cl2-st2964"></a>2,50%1
+<a id="cl3-st2957"></a>2,50%1
 
-<a id="cl2-st2965"></a>11.21
+<a id="cl3-st2958"></a>11.21
 
-<a id="cl2-st2966"></a>JP MORGAN CHASE BANK – Projekat izgradnje infrastrukturnog koridora autoputa E-761 deonice Pojate-Preljina (Moravski koridor) – UKEF garancija1
+<a id="cl3-st2959"></a>JP MORGAN CHASE BANK – Projekat izgradnje infrastrukturnog koridora autoputa E-761 deonice Pojate-Preljina (Moravski koridor) – UKEF garancija1
 
-<a id="cl2-st2967"></a>345.348.5861
+<a id="cl3-st2960"></a>345.348.5861
 
-<a id="cl2-st2968"></a>40.533.459.9611
+<a id="cl3-st2961"></a>40.533.459.9611
 
-<a id="cl2-st2969"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2962"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2970"></a>16.12.2024.1
+<a id="cl3-st2963"></a>16.12.2024.1
 
-<a id="cl2-st2971"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2964"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2972"></a>16.06.2034.1
+<a id="cl3-st2965"></a>16.06.2034.1
 
-<a id="cl2-st2973"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2966"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2974"></a>43.168.573 EUR1
+<a id="cl3-st2967"></a>43.168.573 EUR1
 
-<a id="cl2-st2975"></a>Kamatna stopa1
+<a id="cl3-st2968"></a>Kamatna stopa1
 
-<a id="cl2-st2976"></a>Interpolirana kotirana stopa + 0,50%1
+<a id="cl3-st2969"></a>Interpolirana kotirana stopa + 0,50%1
 
-<a id="cl2-st2977"></a>11.31
+<a id="cl3-st2970"></a>11.31
 
-<a id="cl2-st2978"></a>JP MORGAN CHASE BANK – Projekat izgradnje infrastrukturnog koridora autoputa E-761 deonice Pojate -Preljina (Moravski koridor) – MIGA garancija1
+<a id="cl3-st2971"></a>JP MORGAN CHASE BANK – Projekat izgradnje infrastrukturnog koridora autoputa E-761 deonice Pojate -Preljina (Moravski koridor) – MIGA garancija1
 
-<a id="cl2-st2979"></a>425.000.0001
+<a id="cl3-st2972"></a>425.000.0001
 
-<a id="cl2-st2980"></a>49.882.122.5001
+<a id="cl3-st2973"></a>49.882.122.5001
 
-<a id="cl2-st2981"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2974"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2982"></a>10.06.2025.1
+<a id="cl3-st2975"></a>10.06.2025.1
 
-<a id="cl2-st2983"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2976"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2984"></a>10.12.2034.1
+<a id="cl3-st2977"></a>10.12.2034.1
 
-<a id="cl2-st2985"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2978"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2986"></a>50.000.000 EUR1
+<a id="cl3-st2979"></a>50.000.000 EUR1
 
-<a id="cl2-st2987"></a>Kamatna stopa1
+<a id="cl3-st2980"></a>Kamatna stopa1
 
-<a id="cl2-st2988"></a>Interpolirana kotirana stopa + 0,55%1
+<a id="cl3-st2981"></a>Interpolirana kotirana stopa + 0,55%1
 
-<a id="cl2-st2989"></a>11.41
+<a id="cl3-st2982"></a>11.41
 
-<a id="cl2-st2990"></a>BANK OF CHINA LIMITED HUNGARIAN BRANCH – Projekat izgradnje komunalne infrastrukture i infrastrukture za odlaganje komunalnog čvrstog otpada „Čista Srbija” I1
+<a id="cl3-st2983"></a>BANK OF CHINA LIMITED HUNGARIAN BRANCH – Projekat izgradnje komunalne infrastrukture i infrastrukture za odlaganje komunalnog čvrstog otpada „Čista Srbija” I1
 
-<a id="cl2-st2991"></a>135.755.7941
+<a id="cl3-st2984"></a>135.755.7941
 
-<a id="cl2-st2992"></a>15.933.616.8201
+<a id="cl3-st2985"></a>15.933.616.8201
 
-<a id="cl2-st2993"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2986"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st2994"></a>01.09.2027.1
+<a id="cl3-st2987"></a>01.09.2027.1
 
-<a id="cl2-st2995"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st2988"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st2996"></a>01.03.2037.1
+<a id="cl3-st2989"></a>01.03.2037.1
 
-<a id="cl2-st2997"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st2990"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st2998"></a>0 EUR1
+<a id="cl3-st2991"></a>0 EUR1
 
-<a id="cl2-st2999"></a>Kamatna stopa1
+<a id="cl3-st2992"></a>Kamatna stopa1
 
-<a id="cl2-st3000"></a>Interpolirana kotirana stopa + 1,00%1
+<a id="cl3-st2993"></a>Interpolirana kotirana stopa + 1,00%1
 
-<a id="cl2-st3001"></a>11.51
+<a id="cl3-st2994"></a>11.51
 
-<a id="cl2-st3002"></a>BANK OF CHINA LIMITED LUXEMBOURG BRANCH – Projekat izgradnje komunalne infrastrukture i infrastrukture za odlaganje komunalnog čvrstog otpada „Čista Srbija” II1
+<a id="cl3-st2995"></a>BANK OF CHINA LIMITED LUXEMBOURG BRANCH – Projekat izgradnje komunalne infrastrukture i infrastrukture za odlaganje komunalnog čvrstog otpada „Čista Srbija” II1
 
-<a id="cl2-st3003"></a>135.749.9621
+<a id="cl3-st2996"></a>135.749.9621
 
-<a id="cl2-st3004"></a>15.932.932.2881
+<a id="cl3-st2997"></a>15.932.932.2881
 
-<a id="cl2-st3005"></a>Prvi datum otplate glavnice1
+<a id="cl3-st2998"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3006"></a>18.03.2030.1
+<a id="cl3-st2999"></a>18.03.2030.1
 
-<a id="cl2-st3007"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3000"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3008"></a>18.09.2039.1
+<a id="cl3-st3001"></a>18.09.2039.1
 
-<a id="cl2-st3009"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3002"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3010"></a>0 EUR1
+<a id="cl3-st3003"></a>0 EUR1
 
-<a id="cl2-st3011"></a>Kamatna stopa1
+<a id="cl3-st3004"></a>Kamatna stopa1
 
-<a id="cl2-st3012"></a>6M EURIBOR + 1,75%1
+<a id="cl3-st3005"></a>6M EURIBOR + 1,75%1
 
-<a id="cl2-st3013"></a>11.61
+<a id="cl3-st3006"></a>11.61
 
-<a id="cl2-st3014"></a>BNP PARIBAS FORTIS SA NV/ BNP PARIBAS SA – Ugovor o finansiranju uklanjanja starog mosta na Savi i izgradnju novog čeličnog lučnog mosta1
+<a id="cl3-st3007"></a>BNP PARIBAS FORTIS SA NV/ BNP PARIBAS SA – Ugovor o finansiranju uklanjanja starog mosta na Savi i izgradnju novog čeličnog lučnog mosta1
 
-<a id="cl2-st3015"></a>57.709.1091
+<a id="cl3-st3008"></a>57.709.1091
 
-<a id="cl2-st3016"></a>6.773.300.7641
+<a id="cl3-st3009"></a>6.773.300.7641
 
-<a id="cl2-st3017"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3010"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3018"></a>25.01.2028.1
+<a id="cl3-st3011"></a>25.01.2028.1
 
-<a id="cl2-st3019"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3012"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3020"></a>26.07.2034.1
+<a id="cl3-st3013"></a>26.07.2034.1
 
-<a id="cl2-st3021"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3014"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3022"></a>0 EUR1
+<a id="cl3-st3015"></a>0 EUR1
 
-<a id="cl2-st3023"></a>Kamatna stopa1
+<a id="cl3-st3016"></a>Kamatna stopa1
 
-<a id="cl2-st3024"></a>6M EURIBOR + 1,05%1
+<a id="cl3-st3017"></a>6M EURIBOR + 1,05%1
 
-<a id="cl2-st3025"></a>11.71
+<a id="cl3-st3018"></a>11.71
 
-<a id="cl2-st3026"></a>JP MORGAN CHASE BANK – Projekat izgradnje infrastrukturnog koridora autoputa E-761 deonice Pojate – Preljina (Moravski koridor) – MIGA II garancija1
+<a id="cl3-st3019"></a>JP MORGAN CHASE BANK – Projekat izgradnje infrastrukturnog koridora autoputa E-761 deonice Pojate – Preljina (Moravski koridor) – MIGA II garancija1
 
-<a id="cl2-st3027"></a>700.000.0001
+<a id="cl3-st3020"></a>700.000.0001
 
-<a id="cl2-st3028"></a>82.158.790.0001
+<a id="cl3-st3021"></a>82.158.790.0001
 
-<a id="cl2-st3029"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3022"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3030"></a>26.03.2027.1
+<a id="cl3-st3023"></a>26.03.2027.1
 
-<a id="cl2-st3031"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3024"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3032"></a>27.09.2038.1
+<a id="cl3-st3025"></a>27.09.2038.1
 
-<a id="cl2-st3033"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3026"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3034"></a>0 EUR1
+<a id="cl3-st3027"></a>0 EUR1
 
-<a id="cl2-st3035"></a>Kamatna stopa1
+<a id="cl3-st3028"></a>Kamatna stopa1
 
-<a id="cl2-st3036"></a>6M EURIBOR + 0,75%1
+<a id="cl3-st3029"></a>6M EURIBOR + 0,75%1
 
-<a id="cl2-st3037"></a>11.81
+<a id="cl3-st3030"></a>11.81
 
-<a id="cl2-st3038"></a>Deutsche Bank AG, Filiale Hong Kong – Projekat izgradnje Depoa Makiš1
+<a id="cl3-st3031"></a>Deutsche Bank AG, Filiale Hong Kong – Projekat izgradnje Depoa Makiš1
 
-<a id="cl2-st3039"></a>6.248.0281
+<a id="cl3-st3032"></a>6.248.0281
 
-<a id="cl2-st3040"></a>733.329.1841
+<a id="cl3-st3033"></a>733.329.1841
 
-<a id="cl2-st3041"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3034"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3042"></a>10.06.2030.1
+<a id="cl3-st3035"></a>10.06.2030.1
 
-<a id="cl2-st3043"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3036"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3044"></a>10.12.2037.1
+<a id="cl3-st3037"></a>10.12.2037.1
 
-<a id="cl2-st3045"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3038"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3046"></a>0 EUR1
+<a id="cl3-st3039"></a>0 EUR1
 
-<a id="cl2-st3047"></a>Kamatna stopa1
+<a id="cl3-st3040"></a>Kamatna stopa1
 
-<a id="cl2-st3048"></a>6M EURIBOR + 1,65%1
+<a id="cl3-st3041"></a>6M EURIBOR + 1,65%1
 
-<a id="cl2-st3049"></a>11.91
+<a id="cl3-st3042"></a>11.91
 
-<a id="cl2-st3050"></a>Deutsche Bank S.P.A. & Société Générale – SACE kreditni aranžman za opšte budžetske i operativne potrebe1
+<a id="cl3-st3043"></a>Deutsche Bank S.P.A. & Société Générale – SACE kreditni aranžman za opšte budžetske i operativne potrebe1
 
-<a id="cl2-st3051"></a>188.888.8891
+<a id="cl3-st3044"></a>188.888.8891
 
-<a id="cl2-st3052"></a>22.169.832.2221
+<a id="cl3-st3045"></a>22.169.832.2221
 
-<a id="cl2-st3053"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3046"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3054"></a>28.02.2026.1
+<a id="cl3-st3047"></a>28.02.2026.1
 
-<a id="cl2-st3055"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3048"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3056"></a>30.08.2034.1
+<a id="cl3-st3049"></a>30.08.2034.1
 
-<a id="cl2-st3057"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3050"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3058"></a>22.222.222 EUR1
+<a id="cl3-st3051"></a>22.222.222 EUR1
 
-<a id="cl2-st3059"></a>Kamatna stopa1
+<a id="cl3-st3052"></a>Kamatna stopa1
 
-<a id="cl2-st3060"></a>6M EURIBOR + 1,65%1
+<a id="cl3-st3053"></a>6M EURIBOR + 1,65%1
 
-<a id="cl2-st3061"></a>11.101
+<a id="cl3-st3054"></a>11.101
 
-<a id="cl2-st3062"></a>Natixis – Nabavka dvanaest Rafal aviona i njihovih povezanih proizvoda i usluga1
+<a id="cl3-st3055"></a>Natixis – Nabavka dvanaest Rafal aviona i njihovih povezanih proizvoda i usluga1
 
-<a id="cl2-st3063"></a>686.250.0001
+<a id="cl3-st3056"></a>686.250.0001
 
-<a id="cl2-st3064"></a>80.544.956.6251
+<a id="cl3-st3057"></a>80.544.956.6251
 
-<a id="cl2-st3065"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3058"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3066"></a>13.11.2029.1
+<a id="cl3-st3059"></a>13.11.2029.1
 
-<a id="cl2-st3067"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3060"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3068"></a>13.05.2036.1
+<a id="cl3-st3061"></a>13.05.2036.1
 
-<a id="cl2-st3069"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3062"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3070"></a>0 EUR1
+<a id="cl3-st3063"></a>0 EUR1
 
-<a id="cl2-st3071"></a>Kamatna stopa1
+<a id="cl3-st3064"></a>Kamatna stopa1
 
-<a id="cl2-st3072"></a>6M EURIBOR + 0,98%1
+<a id="cl3-st3065"></a>6M EURIBOR + 0,98%1
 
-<a id="cl2-st3073"></a>11.111
+<a id="cl3-st3066"></a>11.111
 
-<a id="cl2-st3074"></a>JPMorgan Chase Bank – Izgradnja infrastrukturnog koridora autoputa E-761 deonice Pojate – Preljina (Moravski koridor) – UKEF II garancija1
+<a id="cl3-st3067"></a>JPMorgan Chase Bank – Izgradnja infrastrukturnog koridora autoputa E-761 deonice Pojate – Preljina (Moravski koridor) – UKEF II garancija1
 
-<a id="cl2-st3075"></a>122.701.6401
+<a id="cl3-st3068"></a>122.701.6401
 
-<a id="cl2-st3076"></a>14.401.454.7271
+<a id="cl3-st3069"></a>14.401.454.7271
 
-<a id="cl2-st3077"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3070"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3078"></a>31.10.2027.1
+<a id="cl3-st3071"></a>31.10.2027.1
 
-<a id="cl2-st3079"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3072"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3080"></a>30.04.2037.1
+<a id="cl3-st3073"></a>30.04.2037.1
 
-<a id="cl2-st3081"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3074"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3082"></a>0 EUR1
+<a id="cl3-st3075"></a>0 EUR1
 
-<a id="cl2-st3083"></a>Kamatna stopa1
+<a id="cl3-st3076"></a>Kamatna stopa1
 
-<a id="cl2-st3084"></a>6M EURIBOR + 0,60%1
+<a id="cl3-st3077"></a>6M EURIBOR + 0,60%1
 
-<a id="cl2-st3085"></a>11.121
+<a id="cl3-st3078"></a>11.121
 
-<a id="cl2-st3086"></a>BNP Paribas, Crédit Agricole Corporate and Investment Bank, Société Générale – Projektovanje i izgradnja sistema transporta za prvu liniju beogradskog metroa – Faza 11
+<a id="cl3-st3079"></a>BNP Paribas, Crédit Agricole Corporate and Investment Bank, Société Générale – Projektovanje i izgradnja sistema transporta za prvu liniju beogradskog metroa – Faza 11
 
-<a id="cl2-st3087"></a>01
+<a id="cl3-st3080"></a>01
 
-<a id="cl2-st3088"></a>01
+<a id="cl3-st3081"></a>01
 
-<a id="cl2-st3089"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3082"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3090"></a>30.06.2031.1
+<a id="cl3-st3083"></a>30.06.2031.1
 
-<a id="cl2-st3091"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3084"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3092"></a>31.12.2045.1
+<a id="cl3-st3085"></a>31.12.2045.1
 
-<a id="cl2-st3093"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3086"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3094"></a>0 EUR1
+<a id="cl3-st3087"></a>0 EUR1
 
-<a id="cl2-st3095"></a>Kamatna stopa1
+<a id="cl3-st3088"></a>Kamatna stopa1
 
-<a id="cl2-st3096"></a>6M EURIBOR + 0,75%1
+<a id="cl3-st3089"></a>6M EURIBOR + 0,75%1
 
-<a id="cl2-st3097"></a>111
+<a id="cl3-st3090"></a>111
 
-<a id="cl2-st3098"></a>Ukupno1
+<a id="cl3-st3091"></a>Ukupno1
 
-<a id="cl2-st3099"></a>2.951.042.2201
+<a id="cl3-st3092"></a>2.951.042.2201
 
-<a id="cl2-st3100"></a>346.362.940.0701
+<a id="cl3-st3093"></a>346.362.940.0701
 
-<a id="cl2-st3101"></a>Francuska agencija za razvoj1
+<a id="cl3-st3094"></a>Francuska agencija za razvoj1
 
-<a id="cl2-st3102"></a>12.11
+<a id="cl3-st3095"></a>12.11
 
-<a id="cl2-st3103"></a>Francuska agencija za razvoj – Projekat modernizacije železničkog sektora, faza 11
+<a id="cl3-st3096"></a>Francuska agencija za razvoj – Projekat modernizacije železničkog sektora, faza 11
 
-<a id="cl2-st3104"></a>12.900.0001
+<a id="cl3-st3097"></a>12.900.0001
 
-<a id="cl2-st3105"></a>1.514.069.1301
+<a id="cl3-st3098"></a>1.514.069.1301
 
-<a id="cl2-st3106"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3099"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3107"></a>15.12.2027.1
+<a id="cl3-st3100"></a>15.12.2027.1
 
-<a id="cl2-st3108"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3101"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3109"></a>15.06.2031.1
+<a id="cl3-st3102"></a>15.06.2031.1
 
-<a id="cl2-st3110"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3103"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3111"></a>0 EUR1
+<a id="cl3-st3104"></a>0 EUR1
 
-<a id="cl2-st3112"></a>Kamatna stopa1
+<a id="cl3-st3105"></a>Kamatna stopa1
 
-<a id="cl2-st3113"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st3106"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st3114"></a>12.21
+<a id="cl3-st3107"></a>12.21
 
-<a id="cl2-st3115"></a>Francuska agencija za razvoj – Realizacija programa urbane sredine otporne na klimatske promene1
+<a id="cl3-st3108"></a>Francuska agencija za razvoj – Realizacija programa urbane sredine otporne na klimatske promene1
 
-<a id="cl2-st3116"></a>38.888.8891
+<a id="cl3-st3109"></a>38.888.8891
 
-<a id="cl2-st3117"></a>4.564.377.2211
+<a id="cl3-st3110"></a>4.564.377.2211
 
-<a id="cl2-st3118"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3111"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3119"></a>15.12.2024.1
+<a id="cl3-st3112"></a>15.12.2024.1
 
-<a id="cl2-st3120"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3113"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3121"></a>15.06.2033.1
+<a id="cl3-st3114"></a>15.06.2033.1
 
-<a id="cl2-st3122"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3115"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3123"></a>5.555.556 EUR1
+<a id="cl3-st3116"></a>5.555.556 EUR1
 
-<a id="cl2-st3124"></a>Kamatna stopa1
+<a id="cl3-st3117"></a>Kamatna stopa1
 
-<a id="cl2-st3125"></a>1,13%1
+<a id="cl3-st3118"></a>1,13%1
 
-<a id="cl2-st3126"></a>12.31
+<a id="cl3-st3119"></a>12.31
 
-<a id="cl2-st3127"></a>Francuska agencija za razvoj – Deo 1 i Deo 2 Programa za čvrsti otpad u Srbiji1
+<a id="cl3-st3120"></a>Francuska agencija za razvoj – Deo 1 i Deo 2 Programa za čvrsti otpad u Srbiji1
 
-<a id="cl2-st3128"></a>30.438.2961
+<a id="cl3-st3121"></a>30.438.2961
 
-<a id="cl2-st3129"></a>3.572.533.7021
+<a id="cl3-st3122"></a>3.572.533.7021
 
-<a id="cl2-st3130"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3123"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3131"></a>25.04.2028.1
+<a id="cl3-st3124"></a>25.04.2028.1
 
-<a id="cl2-st3132"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3125"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3133"></a>25.10.2036.1
+<a id="cl3-st3126"></a>25.10.2036.1
 
-<a id="cl2-st3134"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3127"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3135"></a>0 EUR1
+<a id="cl3-st3128"></a>0 EUR1
 
-<a id="cl2-st3136"></a>Kamatna stopa1
+<a id="cl3-st3129"></a>Kamatna stopa1
 
-<a id="cl2-st3137"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3130"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3138"></a>12.41
+<a id="cl3-st3131"></a>12.41
 
-<a id="cl2-st3139"></a>Francuska agencija za razvoj – Projekat razvoja lokalne infrastrukture i institucionalnog jačanja lokalnih samouprava 1
+<a id="cl3-st3132"></a>Francuska agencija za razvoj – Projekat razvoja lokalne infrastrukture i institucionalnog jačanja lokalnih samouprava 1
 
-<a id="cl2-st3140"></a>41.595.3071
+<a id="cl3-st3133"></a>41.595.3071
 
-<a id="cl2-st3141"></a>4.882.028.7041
+<a id="cl3-st3134"></a>4.882.028.7041
 
-<a id="cl2-st3142"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3135"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3143"></a>15.06.2029.1
+<a id="cl3-st3136"></a>15.06.2029.1
 
-<a id="cl2-st3144"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3137"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3145"></a>15.12.2034.1
+<a id="cl3-st3138"></a>15.12.2034.1
 
-<a id="cl2-st3146"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3139"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3147"></a>0 EUR1
+<a id="cl3-st3140"></a>0 EUR1
 
-<a id="cl2-st3148"></a>Kamatna stopa1
+<a id="cl3-st3141"></a>Kamatna stopa1
 
-<a id="cl2-st3149"></a>6M EURIBOR + 0,87%1
+<a id="cl3-st3142"></a>6M EURIBOR + 0,87%1
 
-<a id="cl2-st3150"></a>12.51
+<a id="cl3-st3143"></a>12.51
 
-<a id="cl2-st3151"></a>Francuska agencija za razvoj – Razvojna politika zelenog rasta u Srbiji1
+<a id="cl3-st3144"></a>Francuska agencija za razvoj – Razvojna politika zelenog rasta u Srbiji1
 
-<a id="cl2-st3152"></a>135.000.0001
+<a id="cl3-st3145"></a>135.000.0001
 
-<a id="cl2-st3153"></a>15.844.909.5001
+<a id="cl3-st3146"></a>15.844.909.5001
 
-<a id="cl2-st3154"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3147"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3155"></a>15.10.2026.1
+<a id="cl3-st3148"></a>15.10.2026.1
 
-<a id="cl2-st3156"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3149"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3157"></a>15.04.2033.1
+<a id="cl3-st3150"></a>15.04.2033.1
 
-<a id="cl2-st3158"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3151"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3159"></a>9.642.857 EUR1
+<a id="cl3-st3152"></a>9.642.857 EUR1
 
-<a id="cl2-st3160"></a>Kamatna stopa1
+<a id="cl3-st3153"></a>Kamatna stopa1
 
-<a id="cl2-st3161"></a>3,56%1
+<a id="cl3-st3154"></a>3,56%1
 
-<a id="cl2-st3162"></a>12.61
+<a id="cl3-st3155"></a>12.61
 
-<a id="cl2-st3163"></a>Francuska agencija za razvoj – Program unapređenja upravljanja javnim finansijama za zelenu tranziciju Srbije1
+<a id="cl3-st3156"></a>Francuska agencija za razvoj – Program unapređenja upravljanja javnim finansijama za zelenu tranziciju Srbije1
 
-<a id="cl2-st3164"></a>26.189.0001
+<a id="cl3-st3157"></a>26.189.0001
 
-<a id="cl2-st3165"></a>3.073.795.0731
+<a id="cl3-st3158"></a>3.073.795.0731
 
-<a id="cl2-st3166"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3159"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3167"></a>15.10.2029.1
+<a id="cl3-st3160"></a>15.10.2029.1
 
-<a id="cl2-st3168"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3161"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3169"></a>15.10.2033.1
+<a id="cl3-st3162"></a>15.10.2033.1
 
-<a id="cl2-st3170"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3163"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3171"></a>0 EUR1
+<a id="cl3-st3164"></a>0 EUR1
 
-<a id="cl2-st3172"></a>Kamatna stopa1
+<a id="cl3-st3165"></a>Kamatna stopa1
 
-<a id="cl2-st3173"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st3166"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st3174"></a>12.71
+<a id="cl3-st3167"></a>12.71
 
-<a id="cl2-st3175"></a>Francuska agencija za razvoj – Projekat modernizacije železničkog sektora u Srbiji – faza 21
+<a id="cl3-st3168"></a>Francuska agencija za razvoj – Projekat modernizacije železničkog sektora u Srbiji – faza 21
 
-<a id="cl2-st3176"></a>1.000.0001
+<a id="cl3-st3169"></a>1.000.0001
 
-<a id="cl2-st3177"></a>117.369.7001
+<a id="cl3-st3170"></a>117.369.7001
 
-<a id="cl2-st3178"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3171"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3179"></a>15.11.2030.1
+<a id="cl3-st3172"></a>15.11.2030.1
 
-<a id="cl2-st3180"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3173"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3181"></a>15.05.2034.1
+<a id="cl3-st3174"></a>15.05.2034.1
 
-<a id="cl2-st3182"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3175"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3183"></a>0 EUR1
+<a id="cl3-st3176"></a>0 EUR1
 
-<a id="cl2-st3184"></a>Kamatna stopa1
+<a id="cl3-st3177"></a>Kamatna stopa1
 
-<a id="cl2-st3185"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st3178"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st3186"></a>12.81
+<a id="cl3-st3179"></a>12.81
 
-<a id="cl2-st3187"></a>Francuska agencija za razvoj – Faza III Programa za čvrsti otpad u Republici Srbiji1
+<a id="cl3-st3180"></a>Francuska agencija za razvoj – Faza III Programa za čvrsti otpad u Republici Srbiji1
 
-<a id="cl2-st3188"></a>01
+<a id="cl3-st3181"></a>01
 
-<a id="cl2-st3189"></a>01
+<a id="cl3-st3182"></a>01
 
-<a id="cl2-st3190"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3183"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3191"></a>25.04.2029.1
+<a id="cl3-st3184"></a>25.04.2029.1
 
-<a id="cl2-st3192"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3185"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3193"></a>25.10.2036.1
+<a id="cl3-st3186"></a>25.10.2036.1
 
-<a id="cl2-st3194"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3187"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3195"></a>0 EUR1
+<a id="cl3-st3188"></a>0 EUR1
 
-<a id="cl2-st3196"></a>Kamatna stopa1
+<a id="cl3-st3189"></a>Kamatna stopa1
 
-<a id="cl2-st3197"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3190"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3198"></a>12.91
+<a id="cl3-st3191"></a>12.91
 
-<a id="cl2-st3199"></a>Francuska agencija za razvoj – Razvojna politika zelenog rasta u Srbiji (Druga kreditna linija) (DPL)1
+<a id="cl3-st3192"></a>Francuska agencija za razvoj – Razvojna politika zelenog rasta u Srbiji (Druga kreditna linija) (DPL)1
 
-<a id="cl2-st3200"></a>135.000.0001
+<a id="cl3-st3193"></a>135.000.0001
 
-<a id="cl2-st3201"></a>15.844.909.5001
+<a id="cl3-st3194"></a>15.844.909.5001
 
-<a id="cl2-st3202"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3195"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3203"></a>15.10.2027.1
+<a id="cl3-st3196"></a>15.10.2027.1
 
-<a id="cl2-st3204"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3197"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3205"></a>15.04.2034.1
+<a id="cl3-st3198"></a>15.04.2034.1
 
-<a id="cl2-st3206"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3199"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3207"></a>0 EUR1
+<a id="cl3-st3200"></a>0 EUR1
 
-<a id="cl2-st3208"></a>Kamatna stopa1
+<a id="cl3-st3201"></a>Kamatna stopa1
 
-<a id="cl2-st3209"></a>6M EURIBOR + 0,60%1
+<a id="cl3-st3202"></a>6M EURIBOR + 0,60%1
 
-<a id="cl2-st3210"></a>121
+<a id="cl3-st3203"></a>121
 
-<a id="cl2-st3211"></a>Ukupno1
+<a id="cl3-st3204"></a>Ukupno1
 
-<a id="cl2-st3212"></a>421.011.4921
+<a id="cl3-st3205"></a>421.011.4921
 
-<a id="cl2-st3213"></a>49.413.992.5301
+<a id="cl3-st3206"></a>49.413.992.5301
 
-<a id="cl2-st3214"></a>Eurobond1
+<a id="cl3-st3207"></a>Eurobond1
 
-<a id="cl2-st3215"></a>13.11
+<a id="cl3-st3208"></a>13.11
 
-<a id="cl2-st3216"></a>Eurobond 20291
+<a id="cl3-st3209"></a>Eurobond 20291
 
-<a id="cl2-st3217"></a>1.550.000.0001
+<a id="cl3-st3210"></a>1.550.000.0001
 
-<a id="cl2-st3218"></a>181.923.035.0001
+<a id="cl3-st3211"></a>181.923.035.0001
 
-<a id="cl2-st3219"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3212"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3220"></a>26.06.2029.1
+<a id="cl3-st3213"></a>26.06.2029.1
 
-<a id="cl2-st3221"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3214"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3222"></a>26.06.2029.1
+<a id="cl3-st3215"></a>26.06.2029.1
 
-<a id="cl2-st3223"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3216"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3224"></a>0 EUR1
+<a id="cl3-st3217"></a>0 EUR1
 
-<a id="cl2-st3225"></a>Kamatna stopa1
+<a id="cl3-st3218"></a>Kamatna stopa1
 
-<a id="cl2-st3226"></a>1,50%1
+<a id="cl3-st3219"></a>1,50%1
 
-<a id="cl2-st3227"></a>13.21
+<a id="cl3-st3220"></a>13.21
 
-<a id="cl2-st3228"></a>Eurobond 20271
+<a id="cl3-st3221"></a>Eurobond 20271
 
-<a id="cl2-st3229"></a>1.129.238.0001
+<a id="cl3-st3222"></a>1.129.238.0001
 
-<a id="cl2-st3230"></a>132.538.325.2891
+<a id="cl3-st3223"></a>132.538.325.2891
 
-<a id="cl2-st3231"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3224"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3232"></a>08.05.2026.1
+<a id="cl3-st3225"></a>08.05.2026.1
 
-<a id="cl2-st3233"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3226"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3234"></a>15.05.2027.1
+<a id="cl3-st3227"></a>15.05.2027.1
 
-<a id="cl2-st3235"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3228"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3236"></a>870.762.000 EUR1
+<a id="cl3-st3229"></a>870.762.000 EUR1
 
-<a id="cl2-st3237"></a>Kamatna stopa1
+<a id="cl3-st3230"></a>Kamatna stopa1
 
-<a id="cl2-st3238"></a>3,125%1
+<a id="cl3-st3231"></a>3,125%1
 
-<a id="cl2-st3239"></a>13.31
+<a id="cl3-st3232"></a>13.31
 
-<a id="cl2-st3240"></a>Eurobond 2030**1
+<a id="cl3-st3233"></a>Eurobond 2030**1
 
-<a id="cl2-st3241"></a>1.016.432.3231
+<a id="cl3-st3234"></a>1.016.432.3231
 
-<a id="cl2-st3242"></a>119.298.356.7691
+<a id="cl3-st3235"></a>119.298.356.7691
 
-<a id="cl2-st3243"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3236"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3244"></a>1.12.2030.1
+<a id="cl3-st3237"></a>1.12.2030.1
 
-<a id="cl2-st3245"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3238"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3246"></a>1.12.2030.1
+<a id="cl3-st3239"></a>1.12.2030.1
 
-<a id="cl2-st3247"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3240"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3248"></a>0 EUR1
+<a id="cl3-st3241"></a>0 EUR1
 
-<a id="cl2-st3249"></a>Kamatna stopa1
+<a id="cl3-st3242"></a>Kamatna stopa1
 
-<a id="cl2-st3250"></a>1,263% / 1,236%1
+<a id="cl3-st3243"></a>1,263% / 1,236%1
 
-<a id="cl2-st3251"></a>13.41
+<a id="cl3-st3244"></a>13.41
 
-<a id="cl2-st3252"></a>Eurobond 20331
+<a id="cl3-st3245"></a>Eurobond 20331
 
-<a id="cl2-st3253"></a>1.000.000.0001
+<a id="cl3-st3246"></a>1.000.000.0001
 
-<a id="cl2-st3254"></a>117.369.700.0001
+<a id="cl3-st3247"></a>117.369.700.0001
 
-<a id="cl2-st3255"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3248"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3256"></a>03.03.2033.1
+<a id="cl3-st3249"></a>03.03.2033.1
 
-<a id="cl2-st3257"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3250"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3258"></a>03.03.2033.1
+<a id="cl3-st3251"></a>03.03.2033.1
 
-<a id="cl2-st3259"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3252"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3260"></a>0 EUR1
+<a id="cl3-st3253"></a>0 EUR1
 
-<a id="cl2-st3261"></a>Kamatna stopa1
+<a id="cl3-st3254"></a>Kamatna stopa1
 
-<a id="cl2-st3262"></a>1,65%1
+<a id="cl3-st3255"></a>1,65%1
 
-<a id="cl2-st3263"></a>13.51
+<a id="cl3-st3256"></a>13.51
 
-<a id="cl2-st3264"></a>Eurobond 20361
+<a id="cl3-st3257"></a>Eurobond 20361
 
-<a id="cl2-st3265"></a>750.000.0001
+<a id="cl3-st3258"></a>750.000.0001
 
-<a id="cl2-st3266"></a>88.027.275.0001
+<a id="cl3-st3259"></a>88.027.275.0001
 
-<a id="cl2-st3267"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3260"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3268"></a>23.09.2036.1
+<a id="cl3-st3261"></a>23.09.2036.1
 
-<a id="cl2-st3269"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3262"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3270"></a>23.09.2036.1
+<a id="cl3-st3263"></a>23.09.2036.1
 
-<a id="cl2-st3271"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3264"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3272"></a>0 EUR1
+<a id="cl3-st3265"></a>0 EUR1
 
-<a id="cl2-st3273"></a>Kamatna stopa1
+<a id="cl3-st3266"></a>Kamatna stopa1
 
-<a id="cl2-st3274"></a>2,05%1
+<a id="cl3-st3267"></a>2,05%1
 
-<a id="cl2-st3275"></a>13.61
+<a id="cl3-st3268"></a>13.61
 
-<a id="cl2-st3276"></a>Eurobond 20281
+<a id="cl3-st3269"></a>Eurobond 20281
 
-<a id="cl2-st3277"></a>1.000.000.0001
+<a id="cl3-st3270"></a>1.000.000.0001
 
-<a id="cl2-st3278"></a>117.369.700.0001
+<a id="cl3-st3271"></a>117.369.700.0001
 
-<a id="cl2-st3279"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3272"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3280"></a>23.09.2028.1
+<a id="cl3-st3273"></a>23.09.2028.1
 
-<a id="cl2-st3281"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3274"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3282"></a>23.09.2028.1
+<a id="cl3-st3275"></a>23.09.2028.1
 
-<a id="cl2-st3283"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3276"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3284"></a>0 EUR1
+<a id="cl3-st3277"></a>0 EUR1
 
-<a id="cl2-st3285"></a>Kamatna stopa1
+<a id="cl3-st3278"></a>Kamatna stopa1
 
-<a id="cl2-st3286"></a>1,00%1
+<a id="cl3-st3279"></a>1,00%1
 
-<a id="cl2-st3287"></a>13.71
+<a id="cl3-st3280"></a>13.71
 
-<a id="cl2-st3288"></a>Eurobond 2028**1
+<a id="cl3-st3281"></a>Eurobond 2028**1
 
-<a id="cl2-st3289"></a>693.866.2231
+<a id="cl3-st3282"></a>693.866.2231
 
-<a id="cl2-st3290"></a>81.438.870.3861
+<a id="cl3-st3283"></a>81.438.870.3861
 
-<a id="cl2-st3291"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3284"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3292"></a>26.05.2028.1
+<a id="cl3-st3285"></a>26.05.2028.1
 
-<a id="cl2-st3293"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3286"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3294"></a>26.05.2028.1
+<a id="cl3-st3287"></a>26.05.2028.1
 
-<a id="cl2-st3295"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3288"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3296"></a>0 EUR1
+<a id="cl3-st3289"></a>0 EUR1
 
-<a id="cl2-st3297"></a>Kamatna stopa1
+<a id="cl3-st3290"></a>Kamatna stopa1
 
-<a id="cl2-st3298"></a>6M EURIBOR + 2,908%1
+<a id="cl3-st3291"></a>6M EURIBOR + 2,908%1
 
-<a id="cl2-st3299"></a>13.81
+<a id="cl3-st3292"></a>13.81
 
-<a id="cl2-st3300"></a>Eurobond 2033**1
+<a id="cl3-st3293"></a>Eurobond 2033**1
 
-<a id="cl2-st3301"></a>924.727.2051
+<a id="cl3-st3294"></a>924.727.2051
 
-<a id="cl2-st3302"></a>108.534.954.6881
+<a id="cl3-st3295"></a>108.534.954.6881
 
-<a id="cl2-st3303"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3296"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3304"></a>26.09.2033.1
+<a id="cl3-st3297"></a>26.09.2033.1
 
-<a id="cl2-st3305"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3298"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3306"></a>26.09.2033.1
+<a id="cl3-st3299"></a>26.09.2033.1
 
-<a id="cl2-st3307"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3300"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3308"></a>0 EUR1
+<a id="cl3-st3301"></a>0 EUR1
 
-<a id="cl2-st3309"></a>Kamatna stopa1
+<a id="cl3-st3302"></a>Kamatna stopa1
 
-<a id="cl2-st3310"></a>6M EURIBOR + 3,286% / 6M EURIBOR + 3,450% /
+<a id="cl3-st3303"></a>6M EURIBOR + 3,286% / 6M EURIBOR + 3,450% /
 
-<a id="cl2-st3311"></a>6M EURIBOR + 3,473%1
+<a id="cl3-st3304"></a>6M EURIBOR + 3,473%1
 
-<a id="cl2-st3312"></a>13.91
+<a id="cl3-st3305"></a>13.91
 
-<a id="cl2-st3313"></a>Eurobond 2034**1
+<a id="cl3-st3306"></a>Eurobond 2034**1
 
-<a id="cl2-st3314"></a>1.381.724.3921
+<a id="cl3-st3307"></a>1.381.724.3921
 
-<a id="cl2-st3315"></a>162.172.577.3761
+<a id="cl3-st3308"></a>162.172.577.3761
 
-<a id="cl2-st3316"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3309"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3317"></a>12.06.2034.1
+<a id="cl3-st3310"></a>12.06.2034.1
 
-<a id="cl2-st3318"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3311"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3319"></a>12.06.2034.1
+<a id="cl3-st3312"></a>12.06.2034.1
 
-<a id="cl2-st3320"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3313"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3321"></a>0 EUR1
+<a id="cl3-st3314"></a>0 EUR1
 
-<a id="cl2-st3322"></a>Kamatna stopa1
+<a id="cl3-st3315"></a>Kamatna stopa1
 
-<a id="cl2-st3323"></a>4,754% /1
+<a id="cl3-st3316"></a>4,754% /1
 
-<a id="cl2-st3324"></a>6M EURIBOR + 2,250%1
+<a id="cl3-st3317"></a>6M EURIBOR + 2,250%1
 
-<a id="cl2-st3325"></a>13.101
+<a id="cl3-st3318"></a>13.101
 
-<a id="cl2-st3326"></a>Eurobond 2036**1
+<a id="cl3-st3319"></a>Eurobond 2036**1
 
-<a id="cl2-st3327"></a>1.068.741.4501
+<a id="cl3-st3320"></a>1.068.741.4501
 
-<a id="cl2-st3328"></a>125.437.863.3701
+<a id="cl3-st3321"></a>125.437.863.3701
 
-<a id="cl2-st3329"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3322"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3330"></a>06.05.2036.1
+<a id="cl3-st3323"></a>06.05.2036.1
 
-<a id="cl2-st3331"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3324"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3332"></a>06.05.2036.1
+<a id="cl3-st3325"></a>06.05.2036.1
 
-<a id="cl2-st3333"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3326"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3334"></a>0 EUR1
+<a id="cl3-st3327"></a>0 EUR1
 
-<a id="cl2-st3335"></a>Kamatna stopa1
+<a id="cl3-st3328"></a>Kamatna stopa1
 
-<a id="cl2-st3336"></a>4,6595%1
+<a id="cl3-st3329"></a>4,6595%1
 
-<a id="cl2-st3337"></a>13.111
+<a id="cl3-st3330"></a>13.111
 
-<a id="cl2-st3338"></a>Eurobond 20311
+<a id="cl3-st3331"></a>Eurobond 20311
 
-<a id="cl2-st3339"></a>1.000.000.0001
+<a id="cl3-st3332"></a>1.000.000.0001
 
-<a id="cl2-st3340"></a>117.369.700.0001
+<a id="cl3-st3333"></a>117.369.700.0001
 
-<a id="cl2-st3341"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3334"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3342"></a>06.05.2031.1
+<a id="cl3-st3335"></a>06.05.2031.1
 
-<a id="cl2-st3343"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3336"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3344"></a>06.05.2031.1
+<a id="cl3-st3337"></a>06.05.2031.1
 
-<a id="cl2-st3345"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3338"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3346"></a>0 EUR1
+<a id="cl3-st3339"></a>0 EUR1
 
-<a id="cl2-st3347"></a>Kamatna stopa1
+<a id="cl3-st3340"></a>Kamatna stopa1
 
-<a id="cl2-st3348"></a>4,250%1
+<a id="cl3-st3341"></a>4,250%1
 
-<a id="cl2-st3349"></a>13.121
+<a id="cl3-st3342"></a>13.121
 
-<a id="cl2-st3350"></a>Eurobond 20381
+<a id="cl3-st3343"></a>Eurobond 20381
 
-<a id="cl2-st3351"></a>900.000.0001
+<a id="cl3-st3344"></a>900.000.0001
 
-<a id="cl2-st3352"></a>105.632.730.0001
+<a id="cl3-st3345"></a>105.632.730.0001
 
-<a id="cl2-st3353"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3346"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3354"></a>06.05.2038.1
+<a id="cl3-st3347"></a>06.05.2038.1
 
-<a id="cl2-st3355"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3348"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3356"></a>06.05.2038.1
+<a id="cl3-st3349"></a>06.05.2038.1
 
-<a id="cl2-st3357"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3350"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3358"></a>0 EUR1
+<a id="cl3-st3351"></a>0 EUR1
 
-<a id="cl2-st3359"></a>Kamatna stopa1
+<a id="cl3-st3352"></a>Kamatna stopa1
 
-<a id="cl2-st3360"></a>4,875%1
+<a id="cl3-st3353"></a>4,875%1
 
-<a id="cl2-st3361"></a>131
+<a id="cl3-st3354"></a>131
 
-<a id="cl2-st3362"></a>Ukupno1
+<a id="cl3-st3355"></a>Ukupno1
 
-<a id="cl2-st3363"></a>12.414.729.5931
+<a id="cl3-st3356"></a>12.414.729.5931
 
-<a id="cl2-st3364"></a>1.457.113.087.8781
+<a id="cl3-st3357"></a>1.457.113.087.8781
 
-<a id="cl2-st3365"></a>Evropska unija1
+<a id="cl3-st3358"></a>Evropska unija1
 
-<a id="cl2-st3366"></a>14.11
+<a id="cl3-st3359"></a>14.11
 
-<a id="cl2-st3367"></a>Evropska unija – Instrument za reformu i rast za Zapadni Balkan1
+<a id="cl3-st3360"></a>Evropska unija – Instrument za reformu i rast za Zapadni Balkan1
 
-<a id="cl2-st3368"></a>77.968.2361
+<a id="cl3-st3361"></a>77.968.2361
 
-<a id="cl2-st3369"></a>9.151.108.4481
+<a id="cl3-st3362"></a>9.151.108.4481
 
-<a id="cl2-st3370"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3363"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3371"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3364"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3372"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3365"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3373"></a>Kamatna stopa1
+<a id="cl3-st3366"></a>Kamatna stopa1
 
-<a id="cl2-st3374"></a>20.06.2034.1
+<a id="cl3-st3367"></a>20.06.2034.1
 
-<a id="cl2-st3375"></a>20.12.2064.1
+<a id="cl3-st3368"></a>20.12.2064.1
 
-<a id="cl2-st3376"></a>0 EUR1
+<a id="cl3-st3369"></a>0 EUR1
 
-<a id="cl2-st3377"></a>–1
+<a id="cl3-st3370"></a>–1
 
-<a id="cl2-st3378"></a>141
+<a id="cl3-st3371"></a>141
 
-<a id="cl2-st3379"></a>Ukupno1
+<a id="cl3-st3372"></a>Ukupno1
 
-<a id="cl2-st3380"></a>77.968.2361
+<a id="cl3-st3373"></a>77.968.2361
 
-<a id="cl2-st3381"></a>9.151.108.4481
+<a id="cl3-st3374"></a>9.151.108.4481
 
-<a id="cl2-st3382"></a>UKUPNO DIREKTNE OBAVEZE – SPOLJNI DUG1
+<a id="cl3-st3375"></a>UKUPNO DIREKTNE OBAVEZE – SPOLJNI DUG1
 
-<a id="cl2-st3383"></a>28.733.934.1111
+<a id="cl3-st3376"></a>28.733.934.1111
 
-<a id="cl2-st3384"></a>3.372.493.226.5651
+<a id="cl3-st3377"></a>3.372.493.226.5651
 
-<a id="cl2-st3385"></a>UKUPNO DIREKTNE OBAVEZE (spoljni + unutrašnji dug)1
+<a id="cl3-st3378"></a>UKUPNO DIREKTNE OBAVEZE (spoljni + unutrašnji dug)1
 
-<a id="cl2-st3386"></a>39.667.211.2061
+<a id="cl3-st3379"></a>39.667.211.2061
 
-<a id="cl2-st3387"></a>4.655.728.679.5321
+<a id="cl3-st3380"></a>4.655.728.679.5321
 
-<a id="cl2-st3388"></a>II. INDIREKTNE OBAVEZE:1
+<a id="cl3-st3381"></a>II. INDIREKTNE OBAVEZE:1
 
 - 1. Indirektne obaveze – unutrašnji dug1
 
-<a id="cl2-st3389"></a>Red. broj1
+<a id="cl3-st3382"></a>Red. broj1
 
-<a id="cl2-st3390"></a>Naziv duga1
+<a id="cl3-st3383"></a>Naziv duga1
 
-<a id="cl2-st3391"></a>Uslovi1
+<a id="cl3-st3384"></a>Uslovi1
 
-<a id="cl2-st3392"></a>Stanje duga
+<a id="cl3-st3385"></a>Stanje duga
 
-<a id="cl2-st3393"></a>u EUR1
+<a id="cl3-st3386"></a>u EUR1
 
-<a id="cl2-st3394"></a>Stanje duga
+<a id="cl3-st3387"></a>Stanje duga
 
-<a id="cl2-st3395"></a>u RSD1
+<a id="cl3-st3388"></a>u RSD1
 
-<a id="cl2-st3396"></a>1.11
+<a id="cl3-st3389"></a>1.11
 
-<a id="cl2-st3397"></a>UniCredit Bank Srbija a.d. Beograd – JP „Skijališta Srbijeˮ – Izgradnja žičare-gondole Brzeće (Bela reka) – Mali Karaman na Kopaoniku, sa pratećim sadržajima1
+<a id="cl3-st3390"></a>UniCredit Bank Srbija a.d. Beograd – JP „Skijališta Srbijeˮ – Izgradnja žičare-gondole Brzeće (Bela reka) – Mali Karaman na Kopaoniku, sa pratećim sadržajima1
 
-<a id="cl2-st3398"></a>5.442.8021
+<a id="cl3-st3391"></a>5.442.8021
 
-<a id="cl2-st3399"></a>638.820.0001
+<a id="cl3-st3392"></a>638.820.0001
 
-<a id="cl2-st3400"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3393"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3401"></a>10.09.2022.1
+<a id="cl3-st3394"></a>10.09.2022.1
 
-<a id="cl2-st3402"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3395"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3403"></a>10.03.2027.1
+<a id="cl3-st3396"></a>10.03.2027.1
 
-<a id="cl2-st3404"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3397"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3405"></a>638.820.000 RSD1
+<a id="cl3-st3398"></a>638.820.000 RSD1
 
-<a id="cl2-st3406"></a>Kamatna stopa1
+<a id="cl3-st3399"></a>Kamatna stopa1
 
-<a id="cl2-st3407"></a>1M BELIBOR + 1,80%1
+<a id="cl3-st3400"></a>1M BELIBOR + 1,80%1
 
-<a id="cl2-st3408"></a>1.21
+<a id="cl3-st3401"></a>1.21
 
-<a id="cl2-st3409"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Gasifikacija Kolubarskog okruga i izgradnju razvodnog gasovoda Beograd – Valjevo – Loznica1
+<a id="cl3-st3402"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Gasifikacija Kolubarskog okruga i izgradnju razvodnog gasovoda Beograd – Valjevo – Loznica1
 
-<a id="cl2-st3410"></a>37.500.0001
+<a id="cl3-st3403"></a>37.500.0001
 
-<a id="cl2-st3411"></a>4.401.363.7501
+<a id="cl3-st3404"></a>4.401.363.7501
 
-<a id="cl2-st3412"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3405"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3413"></a>21.09.2023.1
+<a id="cl3-st3406"></a>21.09.2023.1
 
-<a id="cl2-st3414"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3407"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3415"></a>21.06.2029.1
+<a id="cl3-st3408"></a>21.06.2029.1
 
-<a id="cl2-st3416"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3409"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3417"></a>12.500.000 EUR1
+<a id="cl3-st3410"></a>12.500.000 EUR1
 
-<a id="cl2-st3418"></a>Kamatna stopa1
+<a id="cl3-st3411"></a>Kamatna stopa1
 
-<a id="cl2-st3419"></a>3M EURIBOR + 1,85%1
+<a id="cl3-st3412"></a>3M EURIBOR + 1,85%1
 
-<a id="cl2-st3420"></a>1.31
+<a id="cl3-st3413"></a>1.31
 
-<a id="cl2-st3421"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas” – Finansiranje razvodnog gasovoda Leskovac – Vranje1
+<a id="cl3-st3414"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas” – Finansiranje razvodnog gasovoda Leskovac – Vranje1
 
-<a id="cl2-st3422"></a>15.166.6671
+<a id="cl3-st3415"></a>15.166.6671
 
-<a id="cl2-st3423"></a>1.780.107.1141
+<a id="cl3-st3416"></a>1.780.107.1141
 
-<a id="cl2-st3424"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3417"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3425"></a>19.10.2023.1
+<a id="cl3-st3418"></a>19.10.2023.1
 
-<a id="cl2-st3426"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3419"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3427"></a>19.07.2029.1
+<a id="cl3-st3420"></a>19.07.2029.1
 
-<a id="cl2-st3428"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3421"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3429"></a>4.666.667 EUR1
+<a id="cl3-st3422"></a>4.666.667 EUR1
 
-<a id="cl2-st3430"></a>Kamatna stopa1
+<a id="cl3-st3423"></a>Kamatna stopa1
 
-<a id="cl2-st3431"></a>3M EURIBOR + 1,78%1
+<a id="cl3-st3424"></a>3M EURIBOR + 1,78%1
 
-<a id="cl2-st3432"></a>1.41
+<a id="cl3-st3425"></a>1.41
 
-<a id="cl2-st3433"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas” – Gasifikacija Borskog i Zaječarskog okruga i izgradnju razvodnog gasovoda Paraćin – Boljevac – Rgotina – Negotin – Prahovo1
+<a id="cl3-st3426"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas” – Gasifikacija Borskog i Zaječarskog okruga i izgradnju razvodnog gasovoda Paraćin – Boljevac – Rgotina – Negotin – Prahovo1
 
-<a id="cl2-st3434"></a>38.500.0001
+<a id="cl3-st3427"></a>38.500.0001
 
-<a id="cl2-st3435"></a>4.518.733.4501
+<a id="cl3-st3428"></a>4.518.733.4501
 
-<a id="cl2-st3436"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3429"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3437"></a>20.01.2024.1
+<a id="cl3-st3430"></a>20.01.2024.1
 
-<a id="cl2-st3438"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3431"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3439"></a>20.10.2029.1
+<a id="cl3-st3432"></a>20.10.2029.1
 
-<a id="cl2-st3440"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3433"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3441"></a>11.000.000 EUR1
+<a id="cl3-st3434"></a>11.000.000 EUR1
 
-<a id="cl2-st3442"></a>Kamatna stopa1
+<a id="cl3-st3435"></a>Kamatna stopa1
 
-<a id="cl2-st3443"></a>3M EURIBOR + 1,78%1
+<a id="cl3-st3436"></a>3M EURIBOR + 1,78%1
 
-<a id="cl2-st3444"></a>1.51
+<a id="cl3-st3437"></a>1.51
 
-<a id="cl2-st3445"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+<a id="cl3-st3438"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
 
-<a id="cl2-st3446"></a>6.250.0001
+<a id="cl3-st3439"></a>6.250.0001
 
-<a id="cl2-st3447"></a>733.560.6211
+<a id="cl3-st3440"></a>733.560.6211
 
-<a id="cl2-st3448"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3441"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3449"></a>14.04.2024.1
+<a id="cl3-st3442"></a>14.04.2024.1
 
-<a id="cl2-st3450"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3443"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3451"></a>14.01.2030.1
+<a id="cl3-st3444"></a>14.01.2030.1
 
-<a id="cl2-st3452"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3445"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3453"></a>1.666.667 EUR1
+<a id="cl3-st3446"></a>1.666.667 EUR1
 
-<a id="cl2-st3454"></a>Kamatna stopa1
+<a id="cl3-st3447"></a>Kamatna stopa1
 
-<a id="cl2-st3455"></a>3M EURIBOR + 1,48%1
+<a id="cl3-st3448"></a>3M EURIBOR + 1,48%1
 
-<a id="cl2-st3456"></a>1.61
+<a id="cl3-st3449"></a>1.61
 
-<a id="cl2-st3457"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+<a id="cl3-st3450"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
 
-<a id="cl2-st3458"></a>15.000.0001
+<a id="cl3-st3451"></a>15.000.0001
 
-<a id="cl2-st3459"></a>1.760.545.5021
+<a id="cl3-st3452"></a>1.760.545.5021
 
-<a id="cl2-st3460"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3453"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3461"></a>04.02.2025.1
+<a id="cl3-st3454"></a>04.02.2025.1
 
-<a id="cl2-st3462"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3455"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3463"></a>04.11.2030.1
+<a id="cl3-st3456"></a>04.11.2030.1
 
-<a id="cl2-st3464"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3457"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3465"></a>3.333.333 EUR1
+<a id="cl3-st3458"></a>3.333.333 EUR1
 
-<a id="cl2-st3466"></a>Kamatna stopa1
+<a id="cl3-st3459"></a>Kamatna stopa1
 
-<a id="cl2-st3467"></a>3M EURIBOR + 1,57%1
+<a id="cl3-st3460"></a>3M EURIBOR + 1,57%1
 
-<a id="cl2-st3468"></a>1.71
+<a id="cl3-st3461"></a>1.71
 
-<a id="cl2-st3469"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
+<a id="cl3-st3462"></a>Raiffeisen banka a.d. Beograd – JP „Srbijagas” – Jačanje transportnih kapaciteta gasovoda u Republici Srbiji1
 
-<a id="cl2-st3470"></a>6.250.0001
+<a id="cl3-st3463"></a>6.250.0001
 
-<a id="cl2-st3471"></a>733.560.6211
+<a id="cl3-st3464"></a>733.560.6211
 
-<a id="cl2-st3472"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3465"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3473"></a>14.04.2024.1
+<a id="cl3-st3466"></a>14.04.2024.1
 
-<a id="cl2-st3474"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3467"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3475"></a>14.01.2030.1
+<a id="cl3-st3468"></a>14.01.2030.1
 
-<a id="cl2-st3476"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3469"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3477"></a>1.666.667 EUR1
+<a id="cl3-st3470"></a>1.666.667 EUR1
 
-<a id="cl2-st3478"></a>Kamatna stopa1
+<a id="cl3-st3471"></a>Kamatna stopa1
 
-<a id="cl2-st3479"></a>3M EURIBOR + 1,53%1
+<a id="cl3-st3472"></a>3M EURIBOR + 1,53%1
 
-<a id="cl2-st3480"></a>1.81
+<a id="cl3-st3473"></a>1.81
 
-<a id="cl2-st3481"></a>AIK Banka a.d. Beograd – JP „Srbijagas”1
+<a id="cl3-st3474"></a>AIK Banka a.d. Beograd – JP „Srbijagas”1
 
-<a id="cl2-st3482"></a>8.759.7141
+<a id="cl3-st3475"></a>8.759.7141
 
-<a id="cl2-st3483"></a>1.028.125.0001
+<a id="cl3-st3476"></a>1.028.125.0001
 
-<a id="cl2-st3484"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3477"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3485"></a>27.05.2024.1
+<a id="cl3-st3478"></a>27.05.2024.1
 
-<a id="cl2-st3486"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3479"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3487"></a>27.02.2028.1
+<a id="cl3-st3480"></a>27.02.2028.1
 
-<a id="cl2-st3488"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3481"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3489"></a>587.500.000 RSD1
+<a id="cl3-st3482"></a>587.500.000 RSD1
 
-<a id="cl2-st3490"></a>Kamatna stopa1
+<a id="cl3-st3483"></a>Kamatna stopa1
 
-<a id="cl2-st3491"></a>referentna kamatna stopa NBS + 3,00%1
+<a id="cl3-st3484"></a>referentna kamatna stopa NBS + 3,00%1
 
-<a id="cl2-st3492"></a>1.91
+<a id="cl3-st3485"></a>1.91
 
-<a id="cl2-st3493"></a>NLB Komercijalna banka a.d. Beograd – JP „Srbijagas” 1
+<a id="cl3-st3486"></a>NLB Komercijalna banka a.d. Beograd – JP „Srbijagas” 1
 
-<a id="cl2-st3494"></a>13.125.0001
+<a id="cl3-st3487"></a>13.125.0001
 
-<a id="cl2-st3495"></a>1.540.477.3131
+<a id="cl3-st3488"></a>1.540.477.3131
 
-<a id="cl2-st3496"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3489"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3497"></a>27.05.2024.1
+<a id="cl3-st3490"></a>27.05.2024.1
 
-<a id="cl2-st3498"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3491"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3499"></a>27.02.2028.1
+<a id="cl3-st3492"></a>27.02.2028.1
 
-<a id="cl2-st3500"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3493"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3501"></a>7.500.000 EUR1
+<a id="cl3-st3494"></a>7.500.000 EUR1
 
-<a id="cl2-st3502"></a>Kamatna stopa1
+<a id="cl3-st3495"></a>Kamatna stopa1
 
-<a id="cl2-st3503"></a>3M EURIBOR + 3,95%1
+<a id="cl3-st3496"></a>3M EURIBOR + 3,95%1
 
-<a id="cl2-st3504"></a>1.101
+<a id="cl3-st3497"></a>1.101
 
-<a id="cl2-st3505"></a>UniCredit Bank Srbija a.d. Beograd – JP „Srbijagas”1
+<a id="cl3-st3498"></a>UniCredit Bank Srbija a.d. Beograd – JP „Srbijagas”1
 
-<a id="cl2-st3506"></a>32.812.5001
+<a id="cl3-st3499"></a>32.812.5001
 
-<a id="cl2-st3507"></a>3.851.193.2811
+<a id="cl3-st3500"></a>3.851.193.2811
 
-<a id="cl2-st3508"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3501"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3509"></a>27.05.2024.1
+<a id="cl3-st3502"></a>27.05.2024.1
 
-<a id="cl2-st3510"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3503"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3511"></a>27.02.2028.1
+<a id="cl3-st3504"></a>27.02.2028.1
 
-<a id="cl2-st3512"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3505"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3513"></a>18.750.000 EUR1
+<a id="cl3-st3506"></a>18.750.000 EUR1
 
-<a id="cl2-st3514"></a>Kamatna stopa1
+<a id="cl3-st3507"></a>Kamatna stopa1
 
-<a id="cl2-st3515"></a>3M EURIBOR + 3,95%1
+<a id="cl3-st3508"></a>3M EURIBOR + 3,95%1
 
-<a id="cl2-st3516"></a>1.111
+<a id="cl3-st3509"></a>1.111
 
-<a id="cl2-st3517"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas”1
+<a id="cl3-st3510"></a>OTP banka Srbija a.d. Novi Sad – JP „Srbijagas”1
 
-<a id="cl2-st3518"></a>55.000.0001
+<a id="cl3-st3511"></a>55.000.0001
 
-<a id="cl2-st3519"></a>6.455.333.5001
+<a id="cl3-st3512"></a>6.455.333.5001
 
-<a id="cl2-st3520"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3513"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3521"></a>25.08.2024.1
+<a id="cl3-st3514"></a>25.08.2024.1
 
-<a id="cl2-st3522"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3515"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3523"></a>25.05.2028.1
+<a id="cl3-st3516"></a>25.05.2028.1
 
-<a id="cl2-st3524"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3517"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3525"></a>27.500.000 EUR1
+<a id="cl3-st3518"></a>27.500.000 EUR1
 
-<a id="cl2-st3526"></a>Kamatna stopa1
+<a id="cl3-st3519"></a>Kamatna stopa1
 
-<a id="cl2-st3527"></a>3M EURIBOR + 3,95%1
+<a id="cl3-st3520"></a>3M EURIBOR + 3,95%1
 
-<a id="cl2-st3528"></a>1.121
+<a id="cl3-st3521"></a>1.121
 
-<a id="cl2-st3529"></a>OTP Banka Srbija a.d. Novi Sad – „Elektrodistribucija Srbije” d.o.o Beograd – Unapređenje distributivne mreže1
+<a id="cl3-st3522"></a>OTP Banka Srbija a.d. Novi Sad – „Elektrodistribucija Srbije” d.o.o Beograd – Unapređenje distributivne mreže1
 
-<a id="cl2-st3530"></a>40.000.0001
+<a id="cl3-st3523"></a>40.000.0001
 
-<a id="cl2-st3531"></a>4.694.788.0001
+<a id="cl3-st3524"></a>4.694.788.0001
 
-<a id="cl2-st3532"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3525"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3533"></a>10.02.2027.1
+<a id="cl3-st3526"></a>10.02.2027.1
 
-<a id="cl2-st3534"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3527"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3535"></a>10.08.2030.1
+<a id="cl3-st3528"></a>10.08.2030.1
 
-<a id="cl2-st3536"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3529"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3537"></a>0 EUR1
+<a id="cl3-st3530"></a>0 EUR1
 
-<a id="cl2-st3538"></a>Kamatna stopa1
+<a id="cl3-st3531"></a>Kamatna stopa1
 
-<a id="cl2-st3539"></a>6M EURIBOR + 4,95%1
+<a id="cl3-st3532"></a>6M EURIBOR + 4,95%1
 
-<a id="cl2-st3540"></a>1.131
+<a id="cl3-st3533"></a>1.131
 
-<a id="cl2-st3541"></a>Banca Intesa a.d. Beograd – „Elektrodistribucija Srbije” d.o.o Beograd – Unapređenje distributivne mreže1
+<a id="cl3-st3534"></a>Banca Intesa a.d. Beograd – „Elektrodistribucija Srbije” d.o.o Beograd – Unapređenje distributivne mreže1
 
-<a id="cl2-st3542"></a>10.000.0001
+<a id="cl3-st3535"></a>10.000.0001
 
-<a id="cl2-st3543"></a>1.173.697.0001
+<a id="cl3-st3536"></a>1.173.697.0001
 
-<a id="cl2-st3544"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3537"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3545"></a>10.02.2027.1
+<a id="cl3-st3538"></a>10.02.2027.1
 
-<a id="cl2-st3546"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3539"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3547"></a>10.08.2030.1
+<a id="cl3-st3540"></a>10.08.2030.1
 
-<a id="cl2-st3548"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3541"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3549"></a>0 EUR1
+<a id="cl3-st3542"></a>0 EUR1
 
-<a id="cl2-st3550"></a>Kamatna stopa1
+<a id="cl3-st3543"></a>Kamatna stopa1
 
-<a id="cl2-st3551"></a>6M EURIBOR + 4,94%1
+<a id="cl3-st3544"></a>6M EURIBOR + 4,94%1
 
-<a id="cl2-st3552"></a>1.141
+<a id="cl3-st3545"></a>1.141
 
-<a id="cl2-st3553"></a>Banka Poštanska Štedionica a.d. Beograd – AD „Srbija Kargo” – Kredit za kupovinu osnovnih sredstava i opreme1
+<a id="cl3-st3546"></a>Banka Poštanska Štedionica a.d. Beograd – AD „Srbija Kargo” – Kredit za kupovinu osnovnih sredstava i opreme1
 
-<a id="cl2-st3554"></a>6.647.0001
+<a id="cl3-st3547"></a>6.647.0001
 
-<a id="cl2-st3555"></a>780.156.3961
+<a id="cl3-st3548"></a>780.156.3961
 
-<a id="cl2-st3556"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3549"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3557"></a>13.02.2027.1
+<a id="cl3-st3550"></a>13.02.2027.1
 
-<a id="cl2-st3558"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3551"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3559"></a>13.08.2032.1
+<a id="cl3-st3552"></a>13.08.2032.1
 
-<a id="cl2-st3560"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3553"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3561"></a>0 EUR1
+<a id="cl3-st3554"></a>0 EUR1
 
-<a id="cl2-st3562"></a>Kamatna stopa1
+<a id="cl3-st3555"></a>Kamatna stopa1
 
-<a id="cl2-st3563"></a>6M EURIBOR + 4,00%1
+<a id="cl3-st3556"></a>6M EURIBOR + 4,00%1
 
-<a id="cl2-st3564"></a>1.151
+<a id="cl3-st3557"></a>1.151
 
-<a id="cl2-st3565"></a>Banka Poštanska Štedionica a.d. Beograd – JP „Srbijagas” – Finansiranje razvoja distributivne mreže, merne stanice, rehabilitacija i jačanje kapaciteta1
+<a id="cl3-st3558"></a>Banka Poštanska Štedionica a.d. Beograd – JP „Srbijagas” – Finansiranje razvoja distributivne mreže, merne stanice, rehabilitacija i jačanje kapaciteta1
 
-<a id="cl2-st3566"></a>51.000.0001
+<a id="cl3-st3559"></a>51.000.0001
 
-<a id="cl2-st3567"></a>5.985.854.7001
+<a id="cl3-st3560"></a>5.985.854.7001
 
-<a id="cl2-st3568"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3561"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3569"></a>13.02.2028.1
+<a id="cl3-st3562"></a>13.02.2028.1
 
-<a id="cl2-st3570"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3563"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3571"></a>13.11.2032.1
+<a id="cl3-st3564"></a>13.11.2032.1
 
-<a id="cl2-st3572"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3565"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3573"></a>0 EUR1
+<a id="cl3-st3566"></a>0 EUR1
 
-<a id="cl2-st3574"></a>Kamatna stopa1
+<a id="cl3-st3567"></a>Kamatna stopa1
 
-<a id="cl2-st3575"></a>3M EURIBOR + 2,20%1
+<a id="cl3-st3568"></a>3M EURIBOR + 2,20%1
 
-<a id="cl2-st3576"></a>1.161
+<a id="cl3-st3569"></a>1.161
 
-<a id="cl2-st3577"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Izgradnja razvodnog gasovoda Beograd-Valjevo-Loznica1
+<a id="cl3-st3570"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Izgradnja razvodnog gasovoda Beograd-Valjevo-Loznica1
 
-<a id="cl2-st3578"></a>28.125.0001
+<a id="cl3-st3571"></a>28.125.0001
 
-<a id="cl2-st3579"></a>3.301.022.8131
+<a id="cl3-st3572"></a>3.301.022.8131
 
-<a id="cl2-st3580"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3573"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3581"></a>20.06.2026.1
+<a id="cl3-st3574"></a>20.06.2026.1
 
-<a id="cl2-st3582"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3575"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3583"></a>20.03.2030.1
+<a id="cl3-st3576"></a>20.03.2030.1
 
-<a id="cl2-st3584"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3577"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3585"></a>5.625.000 EUR1
+<a id="cl3-st3578"></a>5.625.000 EUR1
 
-<a id="cl2-st3586"></a>Kamatna stopa1
+<a id="cl3-st3579"></a>Kamatna stopa1
 
-<a id="cl2-st3587"></a>3M EURIBOR + 1,22%1
+<a id="cl3-st3580"></a>3M EURIBOR + 1,22%1
 
-<a id="cl2-st3588"></a>1.171
+<a id="cl3-st3581"></a>1.171
 
-<a id="cl2-st3589"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Izgradnja razvodnog gasovoda Leskovac–Vranje1
+<a id="cl3-st3582"></a>Banca Intesa a.d. Beograd – JP „Srbijagas” – Izgradnja razvodnog gasovoda Leskovac–Vranje1
 
-<a id="cl2-st3590"></a>42.187.5001
+<a id="cl3-st3583"></a>42.187.5001
 
-<a id="cl2-st3591"></a>4.951.534.2191
+<a id="cl3-st3584"></a>4.951.534.2191
 
-<a id="cl2-st3592"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3585"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3593"></a>20.06.2026.1
+<a id="cl3-st3586"></a>20.06.2026.1
 
-<a id="cl2-st3594"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3587"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3595"></a>20.03.2030.1
+<a id="cl3-st3588"></a>20.03.2030.1
 
-<a id="cl2-st3596"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3589"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3597"></a>8.437.500 EUR1
+<a id="cl3-st3590"></a>8.437.500 EUR1
 
-<a id="cl2-st3598"></a>Kamatna stopa1
+<a id="cl3-st3591"></a>Kamatna stopa1
 
-<a id="cl2-st3599"></a>3M EURIBOR + 1,22%1
+<a id="cl3-st3592"></a>3M EURIBOR + 1,22%1
 
-<a id="cl2-st3600"></a>1.181
+<a id="cl3-st3593"></a>1.181
 
-<a id="cl2-st3601"></a>Banka Poštanska Štedionica a.d. Beograd – JP „Srbijagas” – Izgradnja razvodnog gasovoda Leskovac–Vranje1
+<a id="cl3-st3594"></a>Banka Poštanska Štedionica a.d. Beograd – JP „Srbijagas” – Izgradnja razvodnog gasovoda Leskovac–Vranje1
 
-<a id="cl2-st3602"></a>15.000.0001
+<a id="cl3-st3595"></a>15.000.0001
 
-<a id="cl2-st3603"></a>1.760.545.5001
+<a id="cl3-st3596"></a>1.760.545.5001
 
-<a id="cl2-st3604"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3597"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3605"></a>13.02.2027.1
+<a id="cl3-st3598"></a>13.02.2027.1
 
-<a id="cl2-st3606"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3599"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3607"></a>13.11.2030.1
+<a id="cl3-st3600"></a>13.11.2030.1
 
-<a id="cl2-st3608"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3601"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3609"></a>0 EUR1
+<a id="cl3-st3602"></a>0 EUR1
 
-<a id="cl2-st3610"></a>Kamatna stopa1
+<a id="cl3-st3603"></a>Kamatna stopa1
 
-<a id="cl2-st3611"></a>3M EURIBOR + 1,20%1
+<a id="cl3-st3604"></a>3M EURIBOR + 1,20%1
 
-<a id="cl2-st3612"></a>1.191
+<a id="cl3-st3605"></a>1.191
 
-<a id="cl2-st3613"></a>OTP Banka Srbija a.d. Novi Sad – JP „Srbijagas” – Izgradnja primopredajnih stanica Horgoš, podzemno skladište gasa Banatski Dvor i Loznica1
+<a id="cl3-st3606"></a>OTP Banka Srbija a.d. Novi Sad – JP „Srbijagas” – Izgradnja primopredajnih stanica Horgoš, podzemno skladište gasa Banatski Dvor i Loznica1
 
-<a id="cl2-st3614"></a>42.187.5001
+<a id="cl3-st3607"></a>42.187.5001
 
-<a id="cl2-st3615"></a>4.951.534.2191
+<a id="cl3-st3608"></a>4.951.534.2191
 
-<a id="cl2-st3616"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3609"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3617"></a>20.06.2026.1
+<a id="cl3-st3610"></a>20.06.2026.1
 
-<a id="cl2-st3618"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3611"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3619"></a>20.03.2030.1
+<a id="cl3-st3612"></a>20.03.2030.1
 
-<a id="cl2-st3620"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3613"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3621"></a>8.437.500 EUR1
+<a id="cl3-st3614"></a>8.437.500 EUR1
 
-<a id="cl2-st3622"></a>Kamatna stopa1
+<a id="cl3-st3615"></a>Kamatna stopa1
 
-<a id="cl2-st3623"></a>3M EURIBOR + 1,45%1
+<a id="cl3-st3616"></a>3M EURIBOR + 1,45%1
 
-<a id="cl2-st3624"></a>1.201
+<a id="cl3-st3617"></a>1.201
 
-<a id="cl2-st3625"></a>Banka Poštanska Štedionica a.d. Beograd – JP „Srbijagas” – Izgradnja primopredajnih stanica Horgoš, podzemno skladište gasa Banatski Dvor i Loznica1
+<a id="cl3-st3618"></a>Banka Poštanska Štedionica a.d. Beograd – JP „Srbijagas” – Izgradnja primopredajnih stanica Horgoš, podzemno skladište gasa Banatski Dvor i Loznica1
 
-<a id="cl2-st3626"></a>14.062.5001
+<a id="cl3-st3619"></a>14.062.5001
 
-<a id="cl2-st3627"></a>1.650.511.4061
+<a id="cl3-st3620"></a>1.650.511.4061
 
-<a id="cl2-st3628"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3621"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3629"></a>20.06.2026.1
+<a id="cl3-st3622"></a>20.06.2026.1
 
-<a id="cl2-st3630"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3623"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3631"></a>20.03.2030.1
+<a id="cl3-st3624"></a>20.03.2030.1
 
-<a id="cl2-st3632"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3625"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3633"></a>2.812.500 EUR1
+<a id="cl3-st3626"></a>2.812.500 EUR1
 
-<a id="cl2-st3634"></a>Kamatna stopa1
+<a id="cl3-st3627"></a>Kamatna stopa1
 
-<a id="cl2-st3635"></a>3M EURIBOR + 1,20%1
+<a id="cl3-st3628"></a>3M EURIBOR + 1,20%1
 
-<a id="cl2-st3636"></a>1.211
+<a id="cl3-st3629"></a>1.211
 
-<a id="cl2-st3637"></a>OTP Banka Srbija a.d. Novi Sad – „Elektrodistribucija Srbije” d.o.o Beograd – Projekat unapređenja distributivne mreže1
+<a id="cl3-st3630"></a>OTP Banka Srbija a.d. Novi Sad – „Elektrodistribucija Srbije” d.o.o Beograd – Projekat unapređenja distributivne mreže1
 
-<a id="cl2-st3638"></a>9.985.6741
+<a id="cl3-st3631"></a>9.985.6741
 
-<a id="cl2-st3639"></a>1.172.015.5121
+<a id="cl3-st3632"></a>1.172.015.5121
 
-<a id="cl2-st3640"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3633"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3641"></a>15.11.2027.1
+<a id="cl3-st3634"></a>15.11.2027.1
 
-<a id="cl2-st3642"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3635"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3643"></a>15.05.2033.1
+<a id="cl3-st3636"></a>15.05.2033.1
 
-<a id="cl2-st3644"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3637"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3645"></a>0 EUR1
+<a id="cl3-st3638"></a>0 EUR1
 
-<a id="cl2-st3646"></a>Kamatna stopa1
+<a id="cl3-st3639"></a>Kamatna stopa1
 
-<a id="cl2-st3647"></a>6M EURIBOR + 1,34%1
+<a id="cl3-st3640"></a>6M EURIBOR + 1,34%1
 
-<a id="cl2-st3648"></a>1.221
+<a id="cl3-st3641"></a>1.221
 
-<a id="cl2-st3649"></a>Banca Intesa a.d. Beograd – „Elektrodistribucija Srbije” d.o.o Beograd – Projekat unapređenja distributivne mreže1
+<a id="cl3-st3642"></a>Banca Intesa a.d. Beograd – „Elektrodistribucija Srbije” d.o.o Beograd – Projekat unapređenja distributivne mreže1
 
-<a id="cl2-st3650"></a>22.467.7581
+<a id="cl3-st3643"></a>22.467.7581
 
-<a id="cl2-st3651"></a>2.637.034.0621
+<a id="cl3-st3644"></a>2.637.034.0621
 
-<a id="cl2-st3652"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3645"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3653"></a>10.12.2028.1
+<a id="cl3-st3646"></a>10.12.2028.1
 
-<a id="cl2-st3654"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3647"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3655"></a>10.06.2032.1
+<a id="cl3-st3648"></a>10.06.2032.1
 
-<a id="cl2-st3656"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3649"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3657"></a>0 EUR1
+<a id="cl3-st3650"></a>0 EUR1
 
-<a id="cl2-st3658"></a>Kamatna stopa1
+<a id="cl3-st3651"></a>Kamatna stopa1
 
-<a id="cl2-st3659"></a>6M EURIBOR + 1,33%1
+<a id="cl3-st3652"></a>6M EURIBOR + 1,33%1
 
-<a id="cl2-st3660"></a>1.231
+<a id="cl3-st3653"></a>1.231
 
-<a id="cl2-st3661"></a>Banka Poštanska Štedionica a.d. Beograd – „Elektrodistribucija Srbije” d.o.o Beograd – Projekat unapređenja distributivne mreže1
+<a id="cl3-st3654"></a>Banka Poštanska Štedionica a.d. Beograd – „Elektrodistribucija Srbije” d.o.o Beograd – Projekat unapređenja distributivne mreže1
 
-<a id="cl2-st3662"></a>19.971.3411
+<a id="cl3-st3655"></a>19.971.3411
 
-<a id="cl2-st3663"></a>2.344.030.2761
+<a id="cl3-st3656"></a>2.344.030.2761
 
-<a id="cl2-st3664"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3657"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3665"></a>25.12.2028.1
+<a id="cl3-st3658"></a>25.12.2028.1
 
-<a id="cl2-st3666"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3659"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3667"></a>25.06.2032.1
+<a id="cl3-st3660"></a>25.06.2032.1
 
-<a id="cl2-st3668"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3661"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3669"></a>0 EUR1
+<a id="cl3-st3662"></a>0 EUR1
 
-<a id="cl2-st3670"></a>Kamatna stopa1
+<a id="cl3-st3663"></a>Kamatna stopa1
 
-<a id="cl2-st3671"></a>6M EURIBOR + 1,33%1
+<a id="cl3-st3664"></a>6M EURIBOR + 1,33%1
 
-<a id="cl2-st3672"></a>1.241
+<a id="cl3-st3665"></a>1.241
 
-<a id="cl2-st3673"></a>Banka Poštanska Štedionica a.d. Beograd – AD „Srbijavoz” – Finansiranje 15% vrednosti komercijalnog ugovora za isporuku 30 novih elektromotornih vozova za Srbijavoz1
+<a id="cl3-st3666"></a>Banka Poštanska Štedionica a.d. Beograd – AD „Srbijavoz” – Finansiranje 15% vrednosti komercijalnog ugovora za isporuku 30 novih elektromotornih vozova za Srbijavoz1
 
-<a id="cl2-st3674"></a>01
+<a id="cl3-st3667"></a>01
 
-<a id="cl2-st3675"></a>01
+<a id="cl3-st3668"></a>01
 
-<a id="cl2-st3676"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3669"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3677"></a>30.07.2027.1
+<a id="cl3-st3670"></a>30.07.2027.1
 
-<a id="cl2-st3678"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3671"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3679"></a>30.06.2036.1
+<a id="cl3-st3672"></a>30.06.2036.1
 
-<a id="cl2-st3680"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3673"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3681"></a>0 EUR1
+<a id="cl3-st3674"></a>0 EUR1
 
-<a id="cl2-st3682"></a>Kamatna stopa1
+<a id="cl3-st3675"></a>Kamatna stopa1
 
-<a id="cl2-st3683"></a>1M BELIBOR + 1,90%1
+<a id="cl3-st3676"></a>1M BELIBOR + 1,90%1
 
-<a id="cl2-st3684"></a>1.251
+<a id="cl3-st3677"></a>1.251
 
-<a id="cl2-st3685"></a>Banca Intesa a.d. Beograd – JP „Srbijagas”, Novi Sad – Ugovor o kreditu radi izgradnje razvodnog gasovoda Paraćin–Boljevac–Rgotina–Negotin–Prahovo1
+<a id="cl3-st3678"></a>Banca Intesa a.d. Beograd – JP „Srbijagas”, Novi Sad – Ugovor o kreditu radi izgradnje razvodnog gasovoda Paraćin–Boljevac–Rgotina–Negotin–Prahovo1
 
-<a id="cl2-st3686"></a>01
+<a id="cl3-st3679"></a>01
 
-<a id="cl2-st3687"></a>01
+<a id="cl3-st3680"></a>01
 
-<a id="cl2-st3688"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3681"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3689"></a>01.07.2027.1
+<a id="cl3-st3682"></a>01.07.2027.1
 
-<a id="cl2-st3690"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3683"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3691"></a>01.04.2031.1
+<a id="cl3-st3684"></a>01.04.2031.1
 
-<a id="cl2-st3692"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3685"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3693"></a>0 EUR1
+<a id="cl3-st3686"></a>0 EUR1
 
-<a id="cl2-st3694"></a>Kamatna stopa1
+<a id="cl3-st3687"></a>Kamatna stopa1
 
-<a id="cl2-st3695"></a>3M EURIBOR + 1,76%1
+<a id="cl3-st3688"></a>3M EURIBOR + 1,76%1
 
-<a id="cl2-st3696"></a>1.261
+<a id="cl3-st3689"></a>1.261
 
-<a id="cl2-st3697"></a>UniCredit Bank Srbija a.d. Beograd – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Beograd–Valjevo–Loznica1
+<a id="cl3-st3690"></a>UniCredit Bank Srbija a.d. Beograd – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Beograd–Valjevo–Loznica1
 
-<a id="cl2-st3698"></a>01
+<a id="cl3-st3691"></a>01
 
-<a id="cl2-st3699"></a>01
+<a id="cl3-st3692"></a>01
 
-<a id="cl2-st3700"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3693"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3701"></a>30.07.2027.1
+<a id="cl3-st3694"></a>30.07.2027.1
 
-<a id="cl2-st3702"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3695"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3703"></a>30.04.2031.1
+<a id="cl3-st3696"></a>30.04.2031.1
 
-<a id="cl2-st3704"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3697"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3705"></a>0 EUR1
+<a id="cl3-st3698"></a>0 EUR1
 
-<a id="cl2-st3706"></a>Kamatna stopa1
+<a id="cl3-st3699"></a>Kamatna stopa1
 
-<a id="cl2-st3707"></a>3M EURIBOR + 2,55%1
+<a id="cl3-st3700"></a>3M EURIBOR + 2,55%1
 
-<a id="cl2-st3708"></a>1.271
+<a id="cl3-st3701"></a>1.271
 
-<a id="cl2-st3709"></a>OTP Banka Srbija a.d. Novi Sad – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu za izvođenje radova inženjerske zaštite na deonici gasne interkonekcije Srbija – Bugarska1
+<a id="cl3-st3702"></a>OTP Banka Srbija a.d. Novi Sad – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu za izvođenje radova inženjerske zaštite na deonici gasne interkonekcije Srbija – Bugarska1
 
-<a id="cl2-st3710"></a>01
+<a id="cl3-st3703"></a>01
 
-<a id="cl2-st3711"></a>01
+<a id="cl3-st3704"></a>01
 
-<a id="cl2-st3712"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3705"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3713"></a>30.07.2027.1
+<a id="cl3-st3706"></a>30.07.2027.1
 
-<a id="cl2-st3714"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3707"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3715"></a>30.07.2031.1
+<a id="cl3-st3708"></a>30.07.2031.1
 
-<a id="cl2-st3716"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3709"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3717"></a>0 EUR1
+<a id="cl3-st3710"></a>0 EUR1
 
-<a id="cl2-st3718"></a>Kamatna stopa1
+<a id="cl3-st3711"></a>Kamatna stopa1
 
-<a id="cl2-st3719"></a>3M EURIBOR + 1,95%1
+<a id="cl3-st3712"></a>3M EURIBOR + 1,95%1
 
-<a id="cl2-st3720"></a>1.281
+<a id="cl3-st3713"></a>1.281
 
-<a id="cl2-st3721"></a>Banka Poštanska Štedionica a.d. Beograd – AD „Srbijavoz” – Ugovor o dugoročnom kreditu radi gasifikacije Zlatiborskog okruga1
+<a id="cl3-st3714"></a>Banka Poštanska Štedionica a.d. Beograd – AD „Srbijavoz” – Ugovor o dugoročnom kreditu radi gasifikacije Zlatiborskog okruga1
 
-<a id="cl2-st3722"></a>01
+<a id="cl3-st3715"></a>01
 
-<a id="cl2-st3723"></a>01
+<a id="cl3-st3716"></a>01
 
-<a id="cl2-st3724"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3717"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3725"></a>30.07.2027.1
+<a id="cl3-st3718"></a>30.07.2027.1
 
-<a id="cl2-st3726"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3719"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3727"></a>30.07.2031.1
+<a id="cl3-st3720"></a>30.07.2031.1
 
-<a id="cl2-st3728"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3721"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3729"></a>0 EUR1
+<a id="cl3-st3722"></a>0 EUR1
 
-<a id="cl2-st3730"></a>Kamatna stopa1
+<a id="cl3-st3723"></a>Kamatna stopa1
 
-<a id="cl2-st3731"></a>3M EURIBOR + 2,60%1
+<a id="cl3-st3724"></a>3M EURIBOR + 2,60%1
 
-<a id="cl2-st3732"></a>1.291
+<a id="cl3-st3725"></a>1.291
 
-<a id="cl2-st3733"></a>Banca Intesa a.d. Beograd – JP „Srbijagas”, Novi Sad – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje i tri primopredajne stanice1
+<a id="cl3-st3726"></a>Banca Intesa a.d. Beograd – JP „Srbijagas”, Novi Sad – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje i tri primopredajne stanice1
 
-<a id="cl2-st3734"></a>01
+<a id="cl3-st3727"></a>01
 
-<a id="cl2-st3735"></a>01
+<a id="cl3-st3728"></a>01
 
-<a id="cl2-st3736"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3729"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3737"></a>30.10.2027.1
+<a id="cl3-st3730"></a>30.10.2027.1
 
-<a id="cl2-st3738"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3731"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3739"></a>30.07.2031.1
+<a id="cl3-st3732"></a>30.07.2031.1
 
-<a id="cl2-st3740"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3733"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3741"></a>0 EUR1
+<a id="cl3-st3734"></a>0 EUR1
 
-<a id="cl2-st3742"></a>Kamatna stopa1
+<a id="cl3-st3735"></a>Kamatna stopa1
 
-<a id="cl2-st3743"></a>3M EURIBOR + 1,91%1
+<a id="cl3-st3736"></a>3M EURIBOR + 1,91%1
 
-<a id="cl2-st3744"></a>1.301
+<a id="cl3-st3737"></a>1.301
 
-<a id="cl2-st3745"></a>UniCredit Bank Srbija a.d. Beograd – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje i tri primopredajne stanice1
+<a id="cl3-st3738"></a>UniCredit Bank Srbija a.d. Beograd – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje i tri primopredajne stanice1
 
-<a id="cl2-st3746"></a>01
+<a id="cl3-st3739"></a>01
 
-<a id="cl2-st3747"></a>01
+<a id="cl3-st3740"></a>01
 
-<a id="cl2-st3748"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3741"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3749"></a>30.07.2027.1
+<a id="cl3-st3742"></a>30.07.2027.1
 
-<a id="cl2-st3750"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3743"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3751"></a>30.07.2031.1
+<a id="cl3-st3744"></a>30.07.2031.1
 
-<a id="cl2-st3752"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3745"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3753"></a>0 EUR1
+<a id="cl3-st3746"></a>0 EUR1
 
-<a id="cl2-st3754"></a>Kamatna stopa1
+<a id="cl3-st3747"></a>Kamatna stopa1
 
-<a id="cl2-st3755"></a>3M EURIBOR + 2,55%1
+<a id="cl3-st3748"></a>3M EURIBOR + 2,55%1
 
-<a id="cl2-st3756"></a>1.311
+<a id="cl3-st3749"></a>1.311
 
-<a id="cl2-st3757"></a>OTP Banka Srbija a.d. Novi Sad – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje i tri primopredajne stanice1
+<a id="cl3-st3750"></a>OTP Banka Srbija a.d. Novi Sad – JP „Srbijagas” – Ugovor o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje i tri primopredajne stanice1
 
-<a id="cl2-st3758"></a>01
+<a id="cl3-st3751"></a>01
 
-<a id="cl2-st3759"></a>01
+<a id="cl3-st3752"></a>01
 
-<a id="cl2-st3760"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3753"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3761"></a>30.07.2027.1
+<a id="cl3-st3754"></a>30.07.2027.1
 
-<a id="cl2-st3762"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3755"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3763"></a>30.07.2031.1
+<a id="cl3-st3756"></a>30.07.2031.1
 
-<a id="cl2-st3764"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3757"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3765"></a>0 EUR1
+<a id="cl3-st3758"></a>0 EUR1
 
-<a id="cl2-st3766"></a>Kamatna stopa1
+<a id="cl3-st3759"></a>Kamatna stopa1
 
-<a id="cl2-st3767"></a>3M EURIBOR + 1,95%1
+<a id="cl3-st3760"></a>3M EURIBOR + 1,95%1
 
-<a id="cl2-st3768"></a>UKUPNO INDIREKTNE OBAVEZE – UNUTRAŠNJI DUG1
+<a id="cl3-st3761"></a>UKUPNO INDIREKTNE OBAVEZE – UNUTRAŠNJI DUG1
 
-<a id="cl2-st3769"></a>535.440.9561
+<a id="cl3-st3762"></a>535.440.9561
 
-<a id="cl2-st3770"></a>62.844.544.2551
+<a id="cl3-st3763"></a>62.844.544.2551
 
-<a id="cl2-st3771"></a>II Indirektne obaveze – spoljni dug1
+<a id="cl3-st3764"></a>II Indirektne obaveze – spoljni dug1
 
-<a id="cl2-st3772"></a>Red. broj1
+<a id="cl3-st3765"></a>Red. broj1
 
-<a id="cl2-st3773"></a>Naziv duga1
+<a id="cl3-st3766"></a>Naziv duga1
 
-<a id="cl2-st3774"></a>Uslovi1
+<a id="cl3-st3767"></a>Uslovi1
 
-<a id="cl2-st3775"></a>Stanje duga
+<a id="cl3-st3768"></a>Stanje duga
 
-<a id="cl2-st3776"></a>u EUR1
+<a id="cl3-st3769"></a>u EUR1
 
-<a id="cl2-st3777"></a>Stanje duga
+<a id="cl3-st3770"></a>Stanje duga
 
-<a id="cl2-st3778"></a>u RSD1
+<a id="cl3-st3771"></a>u RSD1
 
-<a id="cl2-st3779"></a>1.11
+<a id="cl3-st3772"></a>1.11
 
-<a id="cl2-st3780"></a>EBRD – AD „Infrastruktura železnice Srbije” – Projekat rehabilitacije i modernizacija mreže pruga na Koridoru X1
+<a id="cl3-st3773"></a>EBRD – AD „Infrastruktura železnice Srbije” – Projekat rehabilitacije i modernizacija mreže pruga na Koridoru X1
 
-<a id="cl2-st3781"></a>7.526.1661
+<a id="cl3-st3774"></a>7.526.1661
 
-<a id="cl2-st3782"></a>883.343.7901
+<a id="cl3-st3775"></a>883.343.7901
 
-<a id="cl2-st3783"></a>Prvi datum otplate glavnice*1
+<a id="cl3-st3776"></a>Prvi datum otplate glavnice*1
 
-<a id="cl2-st3784"></a>10.08.2017.1
+<a id="cl3-st3777"></a>10.08.2017.1
 
-<a id="cl2-st3785"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3778"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3786"></a>10.08.2026.1
+<a id="cl3-st3779"></a>10.08.2026.1
 
-<a id="cl2-st3787"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3780"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3788"></a>15.052.331 EUR1
+<a id="cl3-st3781"></a>15.052.331 EUR1
 
-<a id="cl2-st3789"></a>Kamatna stopa1
+<a id="cl3-st3782"></a>Kamatna stopa1
 
-<a id="cl2-st3790"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3783"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3791"></a>1.21
+<a id="cl3-st3784"></a>1.21
 
-<a id="cl2-st3792"></a>EBRD – AD „Srbijavoz” – Remont i modernizacija pet elektromotornih garnitura1
+<a id="cl3-st3785"></a>EBRD – AD „Srbijavoz” – Remont i modernizacija pet elektromotornih garnitura1
 
-<a id="cl2-st3793"></a>220.2111
+<a id="cl3-st3786"></a>220.2111
 
-<a id="cl2-st3794"></a>25.846.1241
+<a id="cl3-st3787"></a>25.846.1241
 
-<a id="cl2-st3795"></a>Prvi datum otplate glavnice*1
+<a id="cl3-st3788"></a>Prvi datum otplate glavnice*1
 
-<a id="cl2-st3796"></a>10.08.2018.1
+<a id="cl3-st3789"></a>10.08.2018.1
 
-<a id="cl2-st3797"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3790"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3798"></a>10.08.2026.1
+<a id="cl3-st3791"></a>10.08.2026.1
 
-<a id="cl2-st3799"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3792"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3800"></a>440.422 EUR1
+<a id="cl3-st3793"></a>440.422 EUR1
 
-<a id="cl2-st3801"></a>Kamatna stopa1
+<a id="cl3-st3794"></a>Kamatna stopa1
 
-<a id="cl2-st3802"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3795"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3803"></a>1.31
+<a id="cl3-st3796"></a>1.31
 
-<a id="cl2-st3804"></a>EBRD – AD „Elektroprivreda Srbije” – Projekat restrukturiranja EPS-a 1
+<a id="cl3-st3797"></a>EBRD – AD „Elektroprivreda Srbije” – Projekat restrukturiranja EPS-a 1
 
-<a id="cl2-st3805"></a>59.259.2591
+<a id="cl3-st3798"></a>59.259.2591
 
-<a id="cl2-st3806"></a>6.955.241.4761
+<a id="cl3-st3799"></a>6.955.241.4761
 
-<a id="cl2-st3807"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3800"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3808"></a>15.06.2017.1
+<a id="cl3-st3801"></a>15.06.2017.1
 
-<a id="cl2-st3809"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3802"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3810"></a>17.06.2030.1
+<a id="cl3-st3803"></a>17.06.2030.1
 
-<a id="cl2-st3811"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3804"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3812"></a>14.814.815 EUR1
+<a id="cl3-st3805"></a>14.814.815 EUR1
 
-<a id="cl2-st3813"></a>Kamatna stopa1
+<a id="cl3-st3806"></a>Kamatna stopa1
 
-<a id="cl2-st3814"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3807"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3815"></a>1.41
+<a id="cl3-st3808"></a>1.41
 
-<a id="cl2-st3816"></a>EBRD – AD „Srbijavoz” – Projekat tehničko – putničke stanice Zemun – faza I1
+<a id="cl3-st3809"></a>EBRD – AD „Srbijavoz” – Projekat tehničko – putničke stanice Zemun – faza I1
 
-<a id="cl2-st3817"></a>16.391.4701
+<a id="cl3-st3810"></a>16.391.4701
 
-<a id="cl2-st3818"></a>1.923.861.9651
+<a id="cl3-st3811"></a>1.923.861.9651
 
-<a id="cl2-st3819"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3812"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3820"></a>17.05.2021.1
+<a id="cl3-st3813"></a>17.05.2021.1
 
-<a id="cl2-st3821"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3814"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3822"></a>15.11.2032.1
+<a id="cl3-st3815"></a>15.11.2032.1
 
-<a id="cl2-st3823"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3816"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3824"></a>2.521.765 EUR1
+<a id="cl3-st3817"></a>2.521.765 EUR1
 
-<a id="cl2-st3825"></a>Kamatna stopa1
+<a id="cl3-st3818"></a>Kamatna stopa1
 
-<a id="cl2-st3826"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3819"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3827"></a>1.51
+<a id="cl3-st3820"></a>1.51
 
-<a id="cl2-st3828"></a>EBRD – AD „Srbijavoz” – Projekat tehničko – putničke stanice Zemun – faza II1
+<a id="cl3-st3821"></a>EBRD – AD „Srbijavoz” – Projekat tehničko – putničke stanice Zemun – faza II1
 
-<a id="cl2-st3829"></a>14.757.8271
+<a id="cl3-st3822"></a>14.757.8271
 
-<a id="cl2-st3830"></a>1.732.121.7711
+<a id="cl3-st3823"></a>1.732.121.7711
 
-<a id="cl2-st3831"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3824"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3832"></a>16.05.2022.1
+<a id="cl3-st3825"></a>16.05.2022.1
 
-<a id="cl2-st3833"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3826"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3834"></a>15.11.2033.1
+<a id="cl3-st3827"></a>15.11.2033.1
 
-<a id="cl2-st3835"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3828"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3836"></a>1.967.710 EUR1
+<a id="cl3-st3829"></a>1.967.710 EUR1
 
-<a id="cl2-st3837"></a>Kamatna stopa1
+<a id="cl3-st3830"></a>Kamatna stopa1
 
-<a id="cl2-st3838"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3831"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3839"></a>1.61
+<a id="cl3-st3832"></a>1.61
 
-<a id="cl2-st3840"></a>EBRD – AD „Srbijavoz” – Nabavka voznih sredstava1
+<a id="cl3-st3833"></a>EBRD – AD „Srbijavoz” – Nabavka voznih sredstava1
 
-<a id="cl2-st3841"></a>76.626.9331
+<a id="cl3-st3834"></a>76.626.9331
 
-<a id="cl2-st3842"></a>8.993.680.1261
+<a id="cl3-st3835"></a>8.993.680.1261
 
-<a id="cl2-st3843"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3836"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3844"></a>15.11.2023.1
+<a id="cl3-st3837"></a>15.11.2023.1
 
-<a id="cl2-st3845"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3838"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3846"></a>15.05.2034.1
+<a id="cl3-st3839"></a>15.05.2034.1
 
-<a id="cl2-st3847"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3840"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3848"></a>9.578.367 EUR1
+<a id="cl3-st3841"></a>9.578.367 EUR1
 
-<a id="cl2-st3849"></a>Kamatna stopa1
+<a id="cl3-st3842"></a>Kamatna stopa1
 
-<a id="cl2-st3850"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3843"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3851"></a>1.71
+<a id="cl3-st3844"></a>1.71
 
-<a id="cl2-st3852"></a>EBRD – „Elektrodistribucija Srbije” d.o.o. – Pametna brojila1
+<a id="cl3-st3845"></a>EBRD – „Elektrodistribucija Srbije” d.o.o. – Pametna brojila1
 
-<a id="cl2-st3853"></a>34.586.5391
+<a id="cl3-st3846"></a>34.586.5391
 
-<a id="cl2-st3854"></a>4.059.411.7231
+<a id="cl3-st3847"></a>4.059.411.7231
 
-<a id="cl2-st3855"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3848"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3856"></a>10.11.2025.1
+<a id="cl3-st3849"></a>10.11.2025.1
 
-<a id="cl2-st3857"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3850"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3858"></a>10.05.2034.1
+<a id="cl3-st3851"></a>10.05.2034.1
 
-<a id="cl2-st3859"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3852"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3860"></a>3.863.415 EUR1
+<a id="cl3-st3853"></a>3.863.415 EUR1
 
-<a id="cl2-st3861"></a>Kamatna stopa1
+<a id="cl3-st3854"></a>Kamatna stopa1
 
-<a id="cl2-st3862"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3855"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3863"></a>1.81
+<a id="cl3-st3856"></a>1.81
 
-<a id="cl2-st3864"></a>EBRD – AD „Srbija Kargo” – Obnova teretnog voznog parka Srbije1
+<a id="cl3-st3857"></a>EBRD – AD „Srbija Kargo” – Obnova teretnog voznog parka Srbije1
 
-<a id="cl2-st3865"></a>468.2501
+<a id="cl3-st3858"></a>468.2501
 
-<a id="cl2-st3866"></a>54.958.3621
+<a id="cl3-st3859"></a>54.958.3621
 
-<a id="cl2-st3867"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3860"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3868"></a>20.04.2027.1
+<a id="cl3-st3861"></a>20.04.2027.1
 
-<a id="cl2-st3869"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3862"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3870"></a>20.10.2037.1
+<a id="cl3-st3863"></a>20.10.2037.1
 
-<a id="cl2-st3871"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3864"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3872"></a>0 EUR1
+<a id="cl3-st3865"></a>0 EUR1
 
-<a id="cl2-st3873"></a>Kamatna stopa1
+<a id="cl3-st3866"></a>Kamatna stopa1
 
-<a id="cl2-st3874"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3867"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3875"></a>1.91
+<a id="cl3-st3868"></a>1.91
 
-<a id="cl2-st3876"></a>EBRD – AD „Elektroprivreda Srbije” – Zajam za likvidnost1
+<a id="cl3-st3869"></a>EBRD – AD „Elektroprivreda Srbije” – Zajam za likvidnost1
 
-<a id="cl2-st3877"></a>150.000.0001
+<a id="cl3-st3870"></a>150.000.0001
 
-<a id="cl2-st3878"></a>17.605.455.0001
+<a id="cl3-st3871"></a>17.605.455.0001
 
-<a id="cl2-st3879"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3872"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3880"></a>20.08.2024.1
+<a id="cl3-st3873"></a>20.08.2024.1
 
-<a id="cl2-st3881"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3874"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3882"></a>20.02.2028.1
+<a id="cl3-st3875"></a>20.02.2028.1
 
-<a id="cl2-st3883"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3876"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3884"></a>75.000.000 EUR1
+<a id="cl3-st3877"></a>75.000.000 EUR1
 
-<a id="cl2-st3885"></a>Kamatna stopa1
+<a id="cl3-st3878"></a>Kamatna stopa1
 
-<a id="cl2-st3886"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3879"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3887"></a>1.101
+<a id="cl3-st3880"></a>1.101
 
-<a id="cl2-st3888"></a>EBRD – AD „Srbijavoz” – Finansiranje programa rehabilitacije i izgradnje regionalnih depoa za održavanje voznih sredstava Zajmoprimca, nabavku nove opreme za održavanje i konsultante za nadzor1
+<a id="cl3-st3881"></a>EBRD – AD „Srbijavoz” – Finansiranje programa rehabilitacije i izgradnje regionalnih depoa za održavanje voznih sredstava Zajmoprimca, nabavku nove opreme za održavanje i konsultante za nadzor1
 
-<a id="cl2-st3889"></a>529.5211
+<a id="cl3-st3882"></a>529.5211
 
-<a id="cl2-st3890"></a>62.149.7331
+<a id="cl3-st3883"></a>62.149.7331
 
-<a id="cl2-st3891"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3884"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3892"></a>15.11.2026.1
+<a id="cl3-st3885"></a>15.11.2026.1
 
-<a id="cl2-st3893"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3886"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3894"></a>15.05.2038.1
+<a id="cl3-st3887"></a>15.05.2038.1
 
-<a id="cl2-st3895"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3888"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3896"></a>22.063 EUR1
+<a id="cl3-st3889"></a>22.063 EUR1
 
-<a id="cl2-st3897"></a>Kamatna stopa1
+<a id="cl3-st3890"></a>Kamatna stopa1
 
-<a id="cl2-st3898"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3891"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3899"></a>1.111
+<a id="cl3-st3892"></a>1.111
 
-<a id="cl2-st3900"></a>EBRD – AD „Elektroprivreda Srbije” – Revitalizacija Vlasinskih HE1
+<a id="cl3-st3893"></a>EBRD – AD „Elektroprivreda Srbije” – Revitalizacija Vlasinskih HE1
 
-<a id="cl2-st3901"></a>26.400.9171
+<a id="cl3-st3894"></a>26.400.9171
 
-<a id="cl2-st3902"></a>3.098.667.7001
+<a id="cl3-st3895"></a>3.098.667.7001
 
-<a id="cl2-st3903"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3896"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3904"></a>30.04.2029.1
+<a id="cl3-st3897"></a>30.04.2029.1
 
-<a id="cl2-st3905"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3898"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3906"></a>30.10.2039.1
+<a id="cl3-st3899"></a>30.10.2039.1
 
-<a id="cl2-st3907"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3900"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3908"></a>0 EUR1
+<a id="cl3-st3901"></a>0 EUR1
 
-<a id="cl2-st3909"></a>Kamatna stopa1
+<a id="cl3-st3902"></a>Kamatna stopa1
 
-<a id="cl2-st3910"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3903"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3911"></a>1.121
+<a id="cl3-st3904"></a>1.121
 
-<a id="cl2-st3912"></a>EBRD – AD „Srbijavoz” – Spavaća kola1
+<a id="cl3-st3905"></a>EBRD – AD „Srbijavoz” – Spavaća kola1
 
-<a id="cl2-st3913"></a>420.0001
+<a id="cl3-st3906"></a>420.0001
 
-<a id="cl2-st3914"></a>49.295.2741
+<a id="cl3-st3907"></a>49.295.2741
 
-<a id="cl2-st3915"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3908"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3916"></a>15.11.2028.1
+<a id="cl3-st3909"></a>15.11.2028.1
 
-<a id="cl2-st3917"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3910"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3918"></a>15.05.2040.1
+<a id="cl3-st3911"></a>15.05.2040.1
 
-<a id="cl2-st3919"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3912"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3920"></a>0 EUR1
+<a id="cl3-st3913"></a>0 EUR1
 
-<a id="cl2-st3921"></a>Kamatna stopa1
+<a id="cl3-st3914"></a>Kamatna stopa1
 
-<a id="cl2-st3922"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st3915"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st3923"></a>11
+<a id="cl3-st3916"></a>11
 
-<a id="cl2-st3924"></a>Ukupno1
+<a id="cl3-st3917"></a>Ukupno1
 
-<a id="cl2-st3925"></a>387.187.0931
+<a id="cl3-st3918"></a>387.187.0931
 
-<a id="cl2-st3926"></a>45.444.033.0441
+<a id="cl3-st3919"></a>45.444.033.0441
 
-<a id="cl2-st3927"></a>2.11
+<a id="cl3-st3920"></a>2.11
 
-<a id="cl2-st3928"></a>EIB – JP „Putevi Srbije” – Rehabilitacija postojećih puteva1
+<a id="cl3-st3921"></a>EIB – JP „Putevi Srbije” – Rehabilitacija postojećih puteva1
 
-<a id="cl2-st3929"></a>655.0001
+<a id="cl3-st3922"></a>655.0001
 
-<a id="cl2-st3930"></a>76.877.1541
+<a id="cl3-st3923"></a>76.877.1541
 
-<a id="cl2-st3931"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3924"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3932"></a>15.02.2009.1
+<a id="cl3-st3925"></a>15.02.2009.1
 
-<a id="cl2-st3933"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3926"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3934"></a>17.08.2026.1
+<a id="cl3-st3927"></a>17.08.2026.1
 
-<a id="cl2-st3935"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3928"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3936"></a>1.443.333 EUR1
+<a id="cl3-st3929"></a>1.443.333 EUR1
 
-<a id="cl2-st3937"></a>Kamatna stopa1
+<a id="cl3-st3930"></a>Kamatna stopa1
 
-<a id="cl2-st3938"></a>fiksna po tranšama1
+<a id="cl3-st3931"></a>fiksna po tranšama1
 
-<a id="cl2-st3939"></a>2.21
+<a id="cl3-st3932"></a>2.21
 
-<a id="cl2-st3940"></a>EIB – AD „Elektromreža Srbije” – Rekonstrukcija energetskog sistema1
+<a id="cl3-st3933"></a>EIB – AD „Elektromreža Srbije” – Rekonstrukcija energetskog sistema1
 
-<a id="cl2-st3941"></a>1.978.6841
+<a id="cl3-st3934"></a>1.978.6841
 
-<a id="cl2-st3942"></a>232.237.5051
+<a id="cl3-st3935"></a>232.237.5051
 
-<a id="cl2-st3943"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3936"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3944"></a>10.11.2011.1
+<a id="cl3-st3937"></a>10.11.2011.1
 
-<a id="cl2-st3945"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3938"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3946"></a>10.11.2028.1
+<a id="cl3-st3939"></a>10.11.2028.1
 
-<a id="cl2-st3947"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3940"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3948"></a>1.534.807 EUR1
+<a id="cl3-st3941"></a>1.534.807 EUR1
 
-<a id="cl2-st3949"></a>Kamatna stopa1
+<a id="cl3-st3942"></a>Kamatna stopa1
 
-<a id="cl2-st3950"></a>fiksna po tranšama1
+<a id="cl3-st3943"></a>fiksna po tranšama1
 
-<a id="cl2-st3951"></a>2.31
+<a id="cl3-st3944"></a>2.31
 
-<a id="cl2-st3952"></a>EIB – Grad Beograd – Projekat obnove grada Beograda1
+<a id="cl3-st3945"></a>EIB – Grad Beograd – Projekat obnove grada Beograda1
 
-<a id="cl2-st3953"></a>14.641.9991
+<a id="cl3-st3946"></a>14.641.9991
 
-<a id="cl2-st3954"></a>1.718.527.0031
+<a id="cl3-st3947"></a>1.718.527.0031
 
-<a id="cl2-st3955"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3948"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3956"></a>10.08.2010.1
+<a id="cl3-st3949"></a>10.08.2010.1
 
-<a id="cl2-st3957"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3950"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3958"></a>10.09.2032.1
+<a id="cl3-st3951"></a>10.09.2032.1
 
-<a id="cl2-st3959"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3952"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3960"></a>5.590.581 EUR1
+<a id="cl3-st3953"></a>5.590.581 EUR1
 
-<a id="cl2-st3961"></a>Kamatna stopa1
+<a id="cl3-st3954"></a>Kamatna stopa1
 
-<a id="cl2-st3962"></a>fiksna po tranšama1
+<a id="cl3-st3955"></a>fiksna po tranšama1
 
-<a id="cl2-st3963"></a>2.41
+<a id="cl3-st3956"></a>2.41
 
-<a id="cl2-st3964"></a>EIB – AD „Elektroprivreda Srbije” – Uređaji za energetski sistem1
+<a id="cl3-st3957"></a>EIB – AD „Elektroprivreda Srbije” – Uređaji za energetski sistem1
 
-<a id="cl2-st3965"></a>560.0001
+<a id="cl3-st3958"></a>560.0001
 
-<a id="cl2-st3966"></a>65.726.9991
+<a id="cl3-st3959"></a>65.726.9991
 
-<a id="cl2-st3967"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3960"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3968"></a>25.11.2010.1
+<a id="cl3-st3961"></a>25.11.2010.1
 
-<a id="cl2-st3969"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3962"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3970"></a>09.12.2027.1
+<a id="cl3-st3963"></a>09.12.2027.1
 
-<a id="cl2-st3971"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3964"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3972"></a>746.666 EUR1
+<a id="cl3-st3965"></a>746.666 EUR1
 
-<a id="cl2-st3973"></a>Kamatna stopa1
+<a id="cl3-st3966"></a>Kamatna stopa1
 
-<a id="cl2-st3974"></a>fiksna po tranšama1
+<a id="cl3-st3967"></a>fiksna po tranšama1
 
-<a id="cl2-st3975"></a>2.51
+<a id="cl3-st3968"></a>2.51
 
-<a id="cl2-st3976"></a>EIB – JP „Putevi Srbije” – Projekat evropskih puteva B1
+<a id="cl3-st3969"></a>EIB – JP „Putevi Srbije” – Projekat evropskih puteva B1
 
-<a id="cl2-st3977"></a>52.411.1111
+<a id="cl3-st3970"></a>52.411.1111
 
-<a id="cl2-st3978"></a>6.151.476.3841
+<a id="cl3-st3971"></a>6.151.476.3841
 
-<a id="cl2-st3979"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3972"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3980"></a>15.02.2011.1
+<a id="cl3-st3973"></a>15.02.2011.1
 
-<a id="cl2-st3981"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3974"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3982"></a>15.02.2038.1
+<a id="cl3-st3975"></a>15.02.2038.1
 
-<a id="cl2-st3983"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3976"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3984"></a>6.400.000 EUR1
+<a id="cl3-st3977"></a>6.400.000 EUR1
 
-<a id="cl2-st3985"></a>Kamatna stopa1
+<a id="cl3-st3978"></a>Kamatna stopa1
 
-<a id="cl2-st3986"></a>fiksna po tranšama1
+<a id="cl3-st3979"></a>fiksna po tranšama1
 
-<a id="cl2-st3987"></a>2.61
+<a id="cl3-st3980"></a>2.61
 
-<a id="cl2-st3988"></a>EIB – Grad Novi Sad – Hitna obnova sistema vodosnabdevanja1
+<a id="cl3-st3981"></a>EIB – Grad Novi Sad – Hitna obnova sistema vodosnabdevanja1
 
-<a id="cl2-st3989"></a>7.010.4031
+<a id="cl3-st3982"></a>7.010.4031
 
-<a id="cl2-st3990"></a>822.808.9461
+<a id="cl3-st3983"></a>822.808.9461
 
-<a id="cl2-st3991"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3984"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st3992"></a>21.08.2017.1
+<a id="cl3-st3985"></a>21.08.2017.1
 
-<a id="cl2-st3993"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3986"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st3994"></a>22.08.2033.1
+<a id="cl3-st3987"></a>22.08.2033.1
 
-<a id="cl2-st3995"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st3988"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st3996"></a>944.400 EUR1
+<a id="cl3-st3989"></a>944.400 EUR1
 
-<a id="cl2-st3997"></a>Kamatna stopa1
+<a id="cl3-st3990"></a>Kamatna stopa1
 
-<a id="cl2-st3998"></a>fiksna po tranšama1
+<a id="cl3-st3991"></a>fiksna po tranšama1
 
-<a id="cl2-st3999"></a>2.71
+<a id="cl3-st3992"></a>2.71
 
-<a id="cl2-st4000"></a>EIB – AD „Železnice Srbije” – Projekat obnove železnica II1
+<a id="cl3-st3993"></a>EIB – AD „Železnice Srbije” – Projekat obnove železnica II1
 
-<a id="cl2-st4001"></a>29.603.3351
+<a id="cl3-st3994"></a>29.603.3351
 
-<a id="cl2-st4002"></a>3.474.534.5161
+<a id="cl3-st3995"></a>3.474.534.5161
 
-<a id="cl2-st4003"></a>Prvi datum otplate glavnice1
+<a id="cl3-st3996"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4004"></a>18.06.2014.1
+<a id="cl3-st3997"></a>18.06.2014.1
 
-<a id="cl2-st4005"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st3998"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4006"></a>06.07.2037.1
+<a id="cl3-st3999"></a>06.07.2037.1
 
-<a id="cl2-st4007"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4000"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4008"></a>4.999.350 EUR1
+<a id="cl3-st4001"></a>4.999.350 EUR1
 
-<a id="cl2-st4009"></a>Kamatna stopa1
+<a id="cl3-st4002"></a>Kamatna stopa1
 
-<a id="cl2-st4010"></a>fiksna/varijabilna
+<a id="cl3-st4003"></a>fiksna/varijabilna
 
-<a id="cl2-st4011"></a>po tranšama1
+<a id="cl3-st4004"></a>po tranšama1
 
-<a id="cl2-st4012"></a>2.81
+<a id="cl3-st4005"></a>2.81
 
-<a id="cl2-st4013"></a>EIB – JP „Putevi Srbije” – Rehabilitacija mosta Gazela1
+<a id="cl3-st4006"></a>EIB – JP „Putevi Srbije” – Rehabilitacija mosta Gazela1
 
-<a id="cl2-st4014"></a>10.066.6671
+<a id="cl3-st4007"></a>10.066.6671
 
-<a id="cl2-st4015"></a>1.181.521.6471
+<a id="cl3-st4008"></a>1.181.521.6471
 
-<a id="cl2-st4016"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4009"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4017"></a>17.08.2015.1
+<a id="cl3-st4010"></a>17.08.2015.1
 
-<a id="cl2-st4018"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4011"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4019"></a>17.02.2031.1
+<a id="cl3-st4012"></a>17.02.2031.1
 
-<a id="cl2-st4020"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4013"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4021"></a>2.200.000 EUR1
+<a id="cl3-st4014"></a>2.200.000 EUR1
 
-<a id="cl2-st4022"></a>Kamatna stopa1
+<a id="cl3-st4015"></a>Kamatna stopa1
 
-<a id="cl2-st4023"></a>fiksna po tranšama1
+<a id="cl3-st4016"></a>fiksna po tranšama1
 
-<a id="cl2-st4024"></a>2.91
+<a id="cl3-st4017"></a>2.91
 
-<a id="cl2-st4025"></a>EIB – JP „Putevi Srbije” – Rehabilitacija puteva i mostova B21
+<a id="cl3-st4018"></a>EIB – JP „Putevi Srbije” – Rehabilitacija puteva i mostova B21
 
-<a id="cl2-st4026"></a>11.100.0001
+<a id="cl3-st4019"></a>11.100.0001
 
-<a id="cl2-st4027"></a>1.302.803.6701
+<a id="cl3-st4020"></a>1.302.803.6701
 
-<a id="cl2-st4028"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4021"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4029"></a>16.02.2015.1
+<a id="cl3-st4022"></a>16.02.2015.1
 
-<a id="cl2-st4030"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4023"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4031"></a>16.02.2033.1
+<a id="cl3-st4024"></a>16.02.2033.1
 
-<a id="cl2-st4032"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4025"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4033"></a>2.200.000 EUR1
+<a id="cl3-st4026"></a>2.200.000 EUR1
 
-<a id="cl2-st4034"></a>Kamatna stopa1
+<a id="cl3-st4027"></a>Kamatna stopa1
 
-<a id="cl2-st4035"></a>fiksna po tranšama1
+<a id="cl3-st4028"></a>fiksna po tranšama1
 
-<a id="cl2-st4036"></a>2.101
+<a id="cl3-st4029"></a>2.101
 
-<a id="cl2-st4037"></a>EIB – JP „Putevi Srbije” – Obilaznica oko Beograda1
+<a id="cl3-st4030"></a>EIB – JP „Putevi Srbije” – Obilaznica oko Beograda1
 
-<a id="cl2-st4038"></a>42.273.6491
+<a id="cl3-st4031"></a>42.273.6491
 
-<a id="cl2-st4039"></a>4.961.645.4601
+<a id="cl3-st4032"></a>4.961.645.4601
 
-<a id="cl2-st4040"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4033"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4041"></a>16.08.2017.1
+<a id="cl3-st4034"></a>16.08.2017.1
 
-<a id="cl2-st4042"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4035"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4043"></a>16.08.2044.1
+<a id="cl3-st4036"></a>16.08.2044.1
 
-<a id="cl2-st4044"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4037"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4045"></a>3.040.541 EUR1
+<a id="cl3-st4038"></a>3.040.541 EUR1
 
-<a id="cl2-st4046"></a>Kamatna stopa1
+<a id="cl3-st4039"></a>Kamatna stopa1
 
-<a id="cl2-st4047"></a>fiksna po tranšama1
+<a id="cl3-st4040"></a>fiksna po tranšama1
 
-<a id="cl2-st4048"></a>2.111
+<a id="cl3-st4041"></a>2.111
 
-<a id="cl2-st4049"></a>EIB – AD „Elektromreža Srbije”: Projekat unapređenja elektromreže 1
+<a id="cl3-st4042"></a>EIB – AD „Elektromreža Srbije”: Projekat unapređenja elektromreže 1
 
-<a id="cl2-st4050"></a>9.956.0921
+<a id="cl3-st4043"></a>9.956.0921
 
-<a id="cl2-st4051"></a>1.168.543.5661
+<a id="cl3-st4044"></a>1.168.543.5661
 
-<a id="cl2-st4052"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4045"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4053"></a>15.04.2016.1
+<a id="cl3-st4046"></a>15.04.2016.1
 
-<a id="cl2-st4054"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4047"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4055"></a>17.04.2034.1
+<a id="cl3-st4048"></a>17.04.2034.1
 
-<a id="cl2-st4056"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4049"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4057"></a>1.463.075 EUR1
+<a id="cl3-st4050"></a>1.463.075 EUR1
 
-<a id="cl2-st4058"></a>Kamatna stopa1
+<a id="cl3-st4051"></a>Kamatna stopa1
 
-<a id="cl2-st4059"></a>fiksna po tranšama1
+<a id="cl3-st4052"></a>fiksna po tranšama1
 
-<a id="cl2-st4060"></a>2.121
+<a id="cl3-st4053"></a>2.121
 
-<a id="cl2-st4061"></a>EIB – JP „Putevi Srbije” – Obilaznica oko Beograda B1
+<a id="cl3-st4054"></a>EIB – JP „Putevi Srbije” – Obilaznica oko Beograda B1
 
-<a id="cl2-st4062"></a>29.861.1111
+<a id="cl3-st4055"></a>29.861.1111
 
-<a id="cl2-st4063"></a>3.504.789.6591
+<a id="cl3-st4056"></a>3.504.789.6591
 
-<a id="cl2-st4064"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4057"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4065"></a>16.02.2019.1
+<a id="cl3-st4058"></a>16.02.2019.1
 
-<a id="cl2-st4066"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4059"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4067"></a>16.02.2043.1
+<a id="cl3-st4060"></a>16.02.2043.1
 
-<a id="cl2-st4068"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4061"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4069"></a>2.222.222 EUR1
+<a id="cl3-st4062"></a>2.222.222 EUR1
 
-<a id="cl2-st4070"></a>Kamatna stopa1
+<a id="cl3-st4063"></a>Kamatna stopa1
 
-<a id="cl2-st4071"></a>fiksna po tranšama1
+<a id="cl3-st4064"></a>fiksna po tranšama1
 
-<a id="cl2-st4072"></a>2.131
+<a id="cl3-st4065"></a>2.131
 
-<a id="cl2-st4073"></a>EIB – Grad Beograd – Most na Savi A1
+<a id="cl3-st4066"></a>EIB – Grad Beograd – Most na Savi A1
 
-<a id="cl2-st4074"></a>35.362.6541
+<a id="cl3-st4067"></a>35.362.6541
 
-<a id="cl2-st4075"></a>4.150.504.0791
+<a id="cl3-st4068"></a>4.150.504.0791
 
-<a id="cl2-st4076"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4069"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4077"></a>15.10.2015.1
+<a id="cl3-st4070"></a>15.10.2015.1
 
-<a id="cl2-st4078"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4071"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4079"></a>15.04.2037.1
+<a id="cl3-st4072"></a>15.04.2037.1
 
-<a id="cl2-st4080"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4073"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4081"></a>3.414.634 EUR1
+<a id="cl3-st4074"></a>3.414.634 EUR1
 
-<a id="cl2-st4082"></a>Kamatna stopa1
+<a id="cl3-st4075"></a>Kamatna stopa1
 
-<a id="cl2-st4083"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st4076"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st4084"></a>2.141
+<a id="cl3-st4077"></a>2.141
 
-<a id="cl2-st4085"></a>EIB – Grad Beograd – Most na Savi B1
+<a id="cl3-st4078"></a>EIB – Grad Beograd – Most na Savi B1
 
-<a id="cl2-st4086"></a>52.940.5201
+<a id="cl3-st4079"></a>52.940.5201
 
-<a id="cl2-st4087"></a>6.213.612.9731
+<a id="cl3-st4080"></a>6.213.612.9731
 
-<a id="cl2-st4088"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4081"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4089"></a>17.04.2017.1
+<a id="cl3-st4082"></a>17.04.2017.1
 
-<a id="cl2-st4090"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4083"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4091"></a>15.04.2042.1
+<a id="cl3-st4084"></a>15.04.2042.1
 
-<a id="cl2-st4092"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4085"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4093"></a>4.278.522 EUR1
+<a id="cl3-st4086"></a>4.278.522 EUR1
 
-<a id="cl2-st4094"></a>Kamatna stopa1
+<a id="cl3-st4087"></a>Kamatna stopa1
 
-<a id="cl2-st4095"></a>fiksna/varijabilna po tranšama1
+<a id="cl3-st4088"></a>fiksna/varijabilna po tranšama1
 
-<a id="cl2-st4096"></a>2.151
+<a id="cl3-st4089"></a>2.151
 
-<a id="cl2-st4097"></a>EIB – „Elektrodistribucija Srbije” d.o.o – Projekat ugradnje pametnih brojila1
+<a id="cl3-st4090"></a>EIB – „Elektrodistribucija Srbije” d.o.o – Projekat ugradnje pametnih brojila1
 
-<a id="cl2-st4098"></a>01
+<a id="cl3-st4091"></a>01
 
-<a id="cl2-st4099"></a>01
+<a id="cl3-st4092"></a>01
 
-<a id="cl2-st4100"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4093"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4101"></a>-1
+<a id="cl3-st4094"></a>-1
 
-<a id="cl2-st4102"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4095"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4103"></a>-1
+<a id="cl3-st4096"></a>-1
 
-<a id="cl2-st4104"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4097"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4105"></a>-1
+<a id="cl3-st4098"></a>-1
 
-<a id="cl2-st4106"></a>Kamatna stopa1
+<a id="cl3-st4099"></a>Kamatna stopa1
 
-<a id="cl2-st4107"></a>-1
+<a id="cl3-st4100"></a>-1
 
-<a id="cl2-st4108"></a>21
+<a id="cl3-st4101"></a>21
 
-<a id="cl2-st4109"></a>Ukupno1
+<a id="cl3-st4102"></a>Ukupno1
 
-<a id="cl2-st4110"></a>298.421.2251
+<a id="cl3-st4103"></a>298.421.2251
 
-<a id="cl2-st4111"></a>35.025.609.5611
+<a id="cl3-st4104"></a>35.025.609.5611
 
-<a id="cl2-st4112"></a>Eurofima1
+<a id="cl3-st4105"></a>Eurofima1
 
-<a id="cl2-st4113"></a>3.11
+<a id="cl3-st4106"></a>3.11
 
-<a id="cl2-st4114"></a>Eurofima – AD „Srbijavoz”1
+<a id="cl3-st4107"></a>Eurofima – AD „Srbijavoz”1
 
-<a id="cl2-st4115"></a>01
+<a id="cl3-st4108"></a>01
 
-<a id="cl2-st4116"></a>01
+<a id="cl3-st4109"></a>01
 
-<a id="cl2-st4117"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4110"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4118"></a>-1
+<a id="cl3-st4111"></a>-1
 
-<a id="cl2-st4119"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4112"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4120"></a>-1
+<a id="cl3-st4113"></a>-1
 
-<a id="cl2-st4121"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4114"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4122"></a>-1
+<a id="cl3-st4115"></a>-1
 
-<a id="cl2-st4123"></a>Kamatna stopa1
+<a id="cl3-st4116"></a>Kamatna stopa1
 
-<a id="cl2-st4124"></a>-1
+<a id="cl3-st4117"></a>-1
 
-<a id="cl2-st4125"></a>31
+<a id="cl3-st4118"></a>31
 
-<a id="cl2-st4126"></a>Ukupno1
+<a id="cl3-st4119"></a>Ukupno1
 
-<a id="cl2-st4127"></a>01
+<a id="cl3-st4120"></a>01
 
-<a id="cl2-st4128"></a>01
+<a id="cl3-st4121"></a>01
 
-<a id="cl2-st4129"></a>KfW1
+<a id="cl3-st4122"></a>KfW1
 
-<a id="cl2-st4130"></a>4.11
+<a id="cl3-st4123"></a>4.11
 
-<a id="cl2-st4131"></a>KfW – AD „Elektromreža Srbije” – Regionalni program za energetsku efikasnost u prenosnom sistemu1
+<a id="cl3-st4124"></a>KfW – AD „Elektromreža Srbije” – Regionalni program za energetsku efikasnost u prenosnom sistemu1
 
-<a id="cl2-st4132"></a>6.792.0961
+<a id="cl3-st4125"></a>6.792.0961
 
-<a id="cl2-st4133"></a>797.186.2591
+<a id="cl3-st4126"></a>797.186.2591
 
-<a id="cl2-st4134"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4127"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4135"></a>30.12.2020.1
+<a id="cl3-st4128"></a>30.12.2020.1
 
-<a id="cl2-st4136"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4129"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4137"></a>30.06.2031.1
+<a id="cl3-st4130"></a>30.06.2031.1
 
-<a id="cl2-st4138"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4131"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4139"></a>1.477.025 EUR1
+<a id="cl3-st4132"></a>1.477.025 EUR1
 
-<a id="cl2-st4140"></a>Kamatna stopa1
+<a id="cl3-st4133"></a>Kamatna stopa1
 
-<a id="cl2-st4141"></a>0,80%1
+<a id="cl3-st4134"></a>0,80%1
 
-<a id="cl2-st4142"></a>4.21
+<a id="cl3-st4135"></a>4.21
 
-<a id="cl2-st4143"></a>KfW – AD „Elektroprivreda Srbije” – Projekat obnovljivi izvori energije – Vetropark Kostolac1
+<a id="cl3-st4136"></a>KfW – AD „Elektroprivreda Srbije” – Projekat obnovljivi izvori energije – Vetropark Kostolac1
 
-<a id="cl2-st4144"></a>61.163.0601
+<a id="cl3-st4137"></a>61.163.0601
 
-<a id="cl2-st4145"></a>7.178.690.0611
+<a id="cl3-st4138"></a>7.178.690.0611
 
-<a id="cl2-st4146"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4139"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4147"></a>30.12.2021.1
+<a id="cl3-st4140"></a>30.12.2021.1
 
-<a id="cl2-st4148"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4141"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4149"></a>30.12.2034.1
+<a id="cl3-st4142"></a>30.12.2034.1
 
-<a id="cl2-st4150"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4143"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4151"></a>7.194.948 EUR1
+<a id="cl3-st4144"></a>7.194.948 EUR1
 
-<a id="cl2-st4152"></a>Kamatna stopa1
+<a id="cl3-st4145"></a>Kamatna stopa1
 
-<a id="cl2-st4153"></a>0,85%1
+<a id="cl3-st4146"></a>0,85%1
 
-<a id="cl2-st4154"></a>4.31
+<a id="cl3-st4147"></a>4.31
 
-<a id="cl2-st4155"></a>KfW – AD „Elektromreža Srbije” – Regionalni program za energetsku efikasnost u prenosnom sistemu II1
+<a id="cl3-st4148"></a>KfW – AD „Elektromreža Srbije” – Regionalni program za energetsku efikasnost u prenosnom sistemu II1
 
-<a id="cl2-st4156"></a>13.680.9401
+<a id="cl3-st4149"></a>13.680.9401
 
-<a id="cl2-st4157"></a>1.605.727.8721
+<a id="cl3-st4150"></a>1.605.727.8721
 
-<a id="cl2-st4158"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4151"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4159"></a>15.11.2027.1
+<a id="cl3-st4152"></a>15.11.2027.1
 
-<a id="cl2-st4160"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4153"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4161"></a>15.11.2037.1
+<a id="cl3-st4154"></a>15.11.2037.1
 
-<a id="cl2-st4162"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4155"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4163"></a>0 EUR1
+<a id="cl3-st4156"></a>0 EUR1
 
-<a id="cl2-st4164"></a>Kamatna stopa1
+<a id="cl3-st4157"></a>Kamatna stopa1
 
-<a id="cl2-st4165"></a>KfW stopa + 0,45%1
+<a id="cl3-st4158"></a>KfW stopa + 0,45%1
 
-<a id="cl2-st4166"></a>4.41
+<a id="cl3-st4159"></a>4.41
 
-<a id="cl2-st4167"></a>KfW – AD „Elektromreža Srbije” – Projekat Transbalkanski koridor za prenos električne energije, sekcija 4 – 2h400 kV DV Bajina Bašta (RS) – Pljevlja (ME) – Višegrad (BiH)1
+<a id="cl3-st4160"></a>KfW – AD „Elektromreža Srbije” – Projekat Transbalkanski koridor za prenos električne energije, sekcija 4 – 2h400 kV DV Bajina Bašta (RS) – Pljevlja (ME) – Višegrad (BiH)1
 
-<a id="cl2-st4168"></a>01
+<a id="cl3-st4161"></a>01
 
-<a id="cl2-st4169"></a>01
+<a id="cl3-st4162"></a>01
 
-<a id="cl2-st4170"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4163"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4171"></a>15.03.2028.1
+<a id="cl3-st4164"></a>15.03.2028.1
 
-<a id="cl2-st4172"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4165"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4173"></a>15.03.2038.1
+<a id="cl3-st4166"></a>15.03.2038.1
 
-<a id="cl2-st4174"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4167"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4175"></a>0 EUR1
+<a id="cl3-st4168"></a>0 EUR1
 
-<a id="cl2-st4176"></a>Kamatna stopa1
+<a id="cl3-st4169"></a>Kamatna stopa1
 
-<a id="cl2-st4177"></a>KfW stopa + 0,45%1
+<a id="cl3-st4170"></a>KfW stopa + 0,45%1
 
-<a id="cl2-st4178"></a>4.51
+<a id="cl3-st4171"></a>4.51
 
-<a id="cl2-st4179"></a>KfW – AD „Elektroprivreda Srbije” – Program za ubrzanje razvoja obnovljivih izvora energije u Srbiji (APRES) – faza I1
+<a id="cl3-st4172"></a>KfW – AD „Elektroprivreda Srbije” – Program za ubrzanje razvoja obnovljivih izvora energije u Srbiji (APRES) – faza I1
 
-<a id="cl2-st4180"></a>93.334.0001
+<a id="cl3-st4173"></a>93.334.0001
 
-<a id="cl2-st4181"></a>10.954.583.5801
+<a id="cl3-st4174"></a>10.954.583.5801
 
-<a id="cl2-st4182"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4175"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4183"></a>15.03.2026.1
+<a id="cl3-st4176"></a>15.03.2026.1
 
-<a id="cl2-st4184"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4177"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4185"></a>15.03.2033.1
+<a id="cl3-st4178"></a>15.03.2033.1
 
-<a id="cl2-st4186"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4179"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4187"></a>13.332.000 EUR1
+<a id="cl3-st4180"></a>13.332.000 EUR1
 
-<a id="cl2-st4188"></a>Kamatna stopa1
+<a id="cl3-st4181"></a>Kamatna stopa1
 
-<a id="cl2-st4189"></a>6M EURIBOR + 0,65%1
+<a id="cl3-st4182"></a>6M EURIBOR + 0,65%1
 
-<a id="cl2-st4190"></a>4.61
+<a id="cl3-st4183"></a>4.61
 
-<a id="cl2-st4191"></a>KfW – AD „Elektromreža Srbije” – Regionalni program energetske efikasnosti u prenosnom sektoru II – Transbalkanski elektroenergetski koridor, sekcija III i sekcija IV1
+<a id="cl3-st4184"></a>KfW – AD „Elektromreža Srbije” – Regionalni program energetske efikasnosti u prenosnom sektoru II – Transbalkanski elektroenergetski koridor, sekcija III i sekcija IV1
 
-<a id="cl2-st4192"></a>01
+<a id="cl3-st4185"></a>01
 
-<a id="cl2-st4193"></a>01
+<a id="cl3-st4186"></a>01
 
-<a id="cl2-st4194"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4187"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4195"></a>15.11.2029.1
+<a id="cl3-st4188"></a>15.11.2029.1
 
-<a id="cl2-st4196"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4189"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4197"></a>15.11.2039.1
+<a id="cl3-st4190"></a>15.11.2039.1
 
-<a id="cl2-st4198"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4191"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4199"></a>0 EUR1
+<a id="cl3-st4192"></a>0 EUR1
 
-<a id="cl2-st4200"></a>Kamatna stopa1
+<a id="cl3-st4193"></a>Kamatna stopa1
 
-<a id="cl2-st4201"></a>6M EURIBOR + 0,67%1
+<a id="cl3-st4194"></a>6M EURIBOR + 0,67%1
 
-<a id="cl2-st4202"></a>4.71
+<a id="cl3-st4195"></a>4.71
 
-<a id="cl2-st4203"></a>KfW – AD „Elektroprivreda Srbije” – Projekat obnovljivih izvora energije Kostolac – Vetropark1
+<a id="cl3-st4196"></a>KfW – AD „Elektroprivreda Srbije” – Projekat obnovljivih izvora energije Kostolac – Vetropark1
 
-<a id="cl2-st4204"></a>3.217.9731
+<a id="cl3-st4197"></a>3.217.9731
 
-<a id="cl2-st4205"></a>377.692.4691
+<a id="cl3-st4198"></a>377.692.4691
 
-<a id="cl2-st4206"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4199"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4207"></a>15.11.2029.1
+<a id="cl3-st4200"></a>15.11.2029.1
 
-<a id="cl2-st4208"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4201"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4209"></a>15.11.2039.1
+<a id="cl3-st4202"></a>15.11.2039.1
 
-<a id="cl2-st4210"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4203"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4211"></a>0 EUR1
+<a id="cl3-st4204"></a>0 EUR1
 
-<a id="cl2-st4212"></a>Kamatna stopa1
+<a id="cl3-st4205"></a>Kamatna stopa1
 
-<a id="cl2-st4213"></a>3,15%1
+<a id="cl3-st4206"></a>3,15%1
 
-<a id="cl2-st4214"></a>41
+<a id="cl3-st4207"></a>41
 
-<a id="cl2-st4215"></a>Ukupno1
+<a id="cl3-st4208"></a>Ukupno1
 
-<a id="cl2-st4216"></a>178.188.0691
+<a id="cl3-st4209"></a>178.188.0691
 
-<a id="cl2-st4217"></a>20.913.880.2411
+<a id="cl3-st4210"></a>20.913.880.2411
 
-<a id="cl2-st4218"></a>Ostali kreditori1
+<a id="cl3-st4211"></a>Ostali kreditori1
 
-<a id="cl2-st4219"></a>5.11
+<a id="cl3-st4212"></a>5.11
 
-<a id="cl2-st4220"></a>Davanje garancije Republike Srbije za obaveze JP „Jugoimport” – SDPR po osnovu izvoznog posla sa Ministarstvom odbrane NDR Alžir1
+<a id="cl3-st4213"></a>Davanje garancije Republike Srbije za obaveze JP „Jugoimport” – SDPR po osnovu izvoznog posla sa Ministarstvom odbrane NDR Alžir1
 
-<a id="cl2-st4221"></a>4.596.6691
+<a id="cl3-st4214"></a>4.596.6691
 
-<a id="cl2-st4222"></a>539.509.6891
+<a id="cl3-st4215"></a>539.509.6891
 
-<a id="cl2-st4223"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4216"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4224"></a>-1
+<a id="cl3-st4217"></a>-1
 
-<a id="cl2-st4225"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4218"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4226"></a>-1
+<a id="cl3-st4219"></a>-1
 
-<a id="cl2-st4227"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4220"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4228"></a>-1
+<a id="cl3-st4221"></a>-1
 
-<a id="cl2-st4229"></a>Kamatna stopa1
+<a id="cl3-st4222"></a>Kamatna stopa1
 
-<a id="cl2-st4230"></a>-1
+<a id="cl3-st4223"></a>-1
 
-<a id="cl2-st4231"></a>5.21
+<a id="cl3-st4224"></a>5.21
 
-<a id="cl2-st4232"></a>JICA – AD „Elektroprivreda Srbije” – Projekat za izgradnju postrojenja za odsumporavanje za TE „Nikola Tesla”1
+<a id="cl3-st4225"></a>JICA – AD „Elektroprivreda Srbije” – Projekat za izgradnju postrojenja za odsumporavanje za TE „Nikola Tesla”1
 
-<a id="cl2-st4233"></a>16.585.5831
+<a id="cl3-st4226"></a>16.585.5831
 
-<a id="cl2-st4234"></a>1.946.644.9301
+<a id="cl3-st4227"></a>1.946.644.9301
 
-<a id="cl2-st4235"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4228"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4236"></a>20.11.2016.1
+<a id="cl3-st4229"></a>20.11.2016.1
 
-<a id="cl2-st4237"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4230"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4238"></a>20.11.2026.1
+<a id="cl3-st4231"></a>20.11.2026.1
 
-<a id="cl2-st4239"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4232"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4240"></a>6.128.376.000 JPY1
+<a id="cl3-st4233"></a>6.128.376.000 JPY1
 
-<a id="cl2-st4241"></a>Kamatna stopa1
+<a id="cl3-st4234"></a>Kamatna stopa1
 
-<a id="cl2-st4242"></a>0,60% i 0,01%1
+<a id="cl3-st4235"></a>0,60% i 0,01%1
 
-<a id="cl2-st4243"></a>5.31
+<a id="cl3-st4236"></a>5.31
 
-<a id="cl2-st4244"></a>Kuvajtski fond za arapski ekonomski razvoj – AD „Železnice Srbije” – Projekat železnička stanica Beograd centar1
+<a id="cl3-st4237"></a>Kuvajtski fond za arapski ekonomski razvoj – AD „Železnice Srbije” – Projekat železnička stanica Beograd centar1
 
-<a id="cl2-st4245"></a>10.992.9101
+<a id="cl3-st4238"></a>10.992.9101
 
-<a id="cl2-st4246"></a>1.290.234.5341
+<a id="cl3-st4239"></a>1.290.234.5341
 
-<a id="cl2-st4247"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4240"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4248"></a>01.02.2018.1
+<a id="cl3-st4241"></a>01.02.2018.1
 
-<a id="cl2-st4249"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4242"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4250"></a>01.08.2031.1
+<a id="cl3-st4243"></a>01.08.2031.1
 
-<a id="cl2-st4251"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4244"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4252"></a>714.000 KWD1
+<a id="cl3-st4245"></a>714.000 KWD1
 
-<a id="cl2-st4253"></a>Kamatna stopa1
+<a id="cl3-st4246"></a>Kamatna stopa1
 
-<a id="cl2-st4254"></a>3,00 % + 0,50% administrativni troškovi1
+<a id="cl3-st4247"></a>3,00 % + 0,50% administrativni troškovi1
 
-<a id="cl2-st4255"></a>5.41
+<a id="cl3-st4248"></a>5.41
 
-<a id="cl2-st4256"></a>OTP Bank NYRT – JP „Srbijagas”1
+<a id="cl3-st4249"></a>OTP Bank NYRT – JP „Srbijagas”1
 
-<a id="cl2-st4257"></a>30.000.0001
+<a id="cl3-st4250"></a>30.000.0001
 
-<a id="cl2-st4258"></a>3.521.091.0001
+<a id="cl3-st4251"></a>3.521.091.0001
 
-<a id="cl2-st4259"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4252"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4260"></a>25.08.2024.1
+<a id="cl3-st4253"></a>25.08.2024.1
 
-<a id="cl2-st4261"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4254"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4262"></a>25.05.2028.1
+<a id="cl3-st4255"></a>25.05.2028.1
 
-<a id="cl2-st4263"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4256"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4264"></a>15.000.000 EUR1
+<a id="cl3-st4257"></a>15.000.000 EUR1
 
-<a id="cl2-st4265"></a>Kamatna stopa1
+<a id="cl3-st4258"></a>Kamatna stopa1
 
-<a id="cl2-st4266"></a>3M EURIBOR + 3,95%1
+<a id="cl3-st4259"></a>3M EURIBOR + 3,95%1
 
-<a id="cl2-st4267"></a>5.51
+<a id="cl3-st4260"></a>5.51
 
-<a id="cl2-st4268"></a>DSK Bank AD – JP „Srbijagas”1
+<a id="cl3-st4261"></a>DSK Bank AD – JP „Srbijagas”1
 
-<a id="cl2-st4269"></a>27.500.0001
+<a id="cl3-st4262"></a>27.500.0001
 
-<a id="cl2-st4270"></a>3.227.666.7501
+<a id="cl3-st4263"></a>3.227.666.7501
 
-<a id="cl2-st4271"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4264"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4272"></a>25.08.2024.1
+<a id="cl3-st4265"></a>25.08.2024.1
 
-<a id="cl2-st4273"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4266"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4274"></a>25.05.2028.1
+<a id="cl3-st4267"></a>25.05.2028.1
 
-<a id="cl2-st4275"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4268"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4276"></a>13.750.000 EUR1
+<a id="cl3-st4269"></a>13.750.000 EUR1
 
-<a id="cl2-st4277"></a>Kamatna stopa1
+<a id="cl3-st4270"></a>Kamatna stopa1
 
-<a id="cl2-st4278"></a>3M EURIBOR + 3,95%1
+<a id="cl3-st4271"></a>3M EURIBOR + 3,95%1
 
-<a id="cl2-st4279"></a>5.61
+<a id="cl3-st4272"></a>5.61
 
-<a id="cl2-st4280"></a>Deutsche Bank AG – „Elektrodistribucija Srbije” d.o.o – Projekat upravljanja elektrodistributivnom mrežom u Republici Srbiji1
+<a id="cl3-st4273"></a>Deutsche Bank AG – „Elektrodistribucija Srbije” d.o.o – Projekat upravljanja elektrodistributivnom mrežom u Republici Srbiji1
 
-<a id="cl2-st4281"></a>62.890.2111
+<a id="cl3-st4274"></a>62.890.2111
 
-<a id="cl2-st4282"></a>7.381.405.2471
+<a id="cl3-st4275"></a>7.381.405.2471
 
-<a id="cl2-st4283"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4276"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4284"></a>30.06.2028.1
+<a id="cl3-st4277"></a>30.06.2028.1
 
-<a id="cl2-st4285"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4278"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4286"></a>31.12.2037.1
+<a id="cl3-st4279"></a>31.12.2037.1
 
-<a id="cl2-st4287"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4280"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4288"></a>0 EUR1
+<a id="cl3-st4281"></a>0 EUR1
 
-<a id="cl2-st4289"></a>Kamatna stopa1
+<a id="cl3-st4282"></a>Kamatna stopa1
 
-<a id="cl2-st4290"></a>6M EURIBOR + 0,70%1
+<a id="cl3-st4283"></a>6M EURIBOR + 0,70%1
 
-<a id="cl2-st4291"></a>5.71
+<a id="cl3-st4284"></a>5.71
 
-<a id="cl2-st4292"></a>Cassa Depositi e Prestiti S.p.A – AD „Elektroprivreda Srbije” – Zajam za likvidnost1
+<a id="cl3-st4285"></a>Cassa Depositi e Prestiti S.p.A – AD „Elektroprivreda Srbije” – Zajam za likvidnost1
 
-<a id="cl2-st4293"></a>75.000.0001
+<a id="cl3-st4286"></a>75.000.0001
 
-<a id="cl2-st4294"></a>8.802.727.5001
+<a id="cl3-st4287"></a>8.802.727.5001
 
-<a id="cl2-st4295"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4288"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4296"></a>30.12.2025.1
+<a id="cl3-st4289"></a>30.12.2025.1
 
-<a id="cl2-st4297"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4290"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4298"></a>30.06.2029.1
+<a id="cl3-st4291"></a>30.06.2029.1
 
-<a id="cl2-st4299"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4292"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4300"></a>25.000.000 EUR1
+<a id="cl3-st4293"></a>25.000.000 EUR1
 
-<a id="cl2-st4301"></a>Kamatna stopa1
+<a id="cl3-st4294"></a>Kamatna stopa1
 
-<a id="cl2-st4302"></a>6M EURIBOR + 1,00%1
+<a id="cl3-st4295"></a>6M EURIBOR + 1,00%1
 
-<a id="cl2-st4303"></a>5.81
+<a id="cl3-st4296"></a>5.81
 
-<a id="cl2-st4304"></a>Francuska agencija za razvoj – AD „Elektromreža Srbije” – Projekat modernizacije i digitalizacije postojeće električne trafostanice Pančevo 11
+<a id="cl3-st4297"></a>Francuska agencija za razvoj – AD „Elektromreža Srbije” – Projekat modernizacije i digitalizacije postojeće električne trafostanice Pančevo 11
 
-<a id="cl2-st4305"></a>300.0001
+<a id="cl3-st4298"></a>300.0001
 
-<a id="cl2-st4306"></a>35.210.9101
+<a id="cl3-st4299"></a>35.210.9101
 
-<a id="cl2-st4307"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4300"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4308"></a>10.02.2030.1
+<a id="cl3-st4301"></a>10.02.2030.1
 
-<a id="cl2-st4309"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4302"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4310"></a>10.08.2039.1
+<a id="cl3-st4303"></a>10.08.2039.1
 
-<a id="cl2-st4311"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4304"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4312"></a>0 EUR1
+<a id="cl3-st4305"></a>0 EUR1
 
-<a id="cl2-st4313"></a>Kamatna stopa1
+<a id="cl3-st4306"></a>Kamatna stopa1
 
-<a id="cl2-st4314"></a>6M EURIBOR + 0,97%1
+<a id="cl3-st4307"></a>6M EURIBOR + 0,97%1
 
-<a id="cl2-st4315"></a>5.91
+<a id="cl3-st4308"></a>5.91
 
-<a id="cl2-st4316"></a>Deutsche Bank AG – AD „Srbijavoz” – Nabavka 30 novih elektromotornih vozova (EMU) za gradsko-prigradski železnički sistem (CESCE)1
+<a id="cl3-st4309"></a>Deutsche Bank AG – AD „Srbijavoz” – Nabavka 30 novih elektromotornih vozova (EMU) za gradsko-prigradski železnički sistem (CESCE)1
 
-<a id="cl2-st4317"></a>01
+<a id="cl3-st4310"></a>01
 
-<a id="cl2-st4318"></a>01
+<a id="cl3-st4311"></a>01
 
-<a id="cl2-st4319"></a>Prvi datum otplate glavnice1
+<a id="cl3-st4312"></a>Prvi datum otplate glavnice1
 
-<a id="cl2-st4320"></a>14.07.2031.1
+<a id="cl3-st4313"></a>14.07.2031.1
 
-<a id="cl2-st4321"></a>Poslednji datum otplate glavnice1
+<a id="cl3-st4314"></a>Poslednji datum otplate glavnice1
 
-<a id="cl2-st4322"></a>14.01.2048.1
+<a id="cl3-st4315"></a>14.01.2048.1
 
-<a id="cl2-st4323"></a>Rata glavnice za 2026. god.1
+<a id="cl3-st4316"></a>Rata glavnice za 2026. god.1
 
-<a id="cl2-st4324"></a>0 EUR1
+<a id="cl3-st4317"></a>0 EUR1
 
-<a id="cl2-st4325"></a>Kamatna stopa1
+<a id="cl3-st4318"></a>Kamatna stopa1
 
-<a id="cl2-st4326"></a>6M EURIBOR + 0,75%1
+<a id="cl3-st4319"></a>6M EURIBOR + 0,75%1
 
-<a id="cl2-st4327"></a>51
+<a id="cl3-st4320"></a>51
 
-<a id="cl2-st4328"></a>Ukupno1
+<a id="cl3-st4321"></a>Ukupno1
 
-<a id="cl2-st4329"></a>227.865.3731
+<a id="cl3-st4322"></a>227.865.3731
 
-<a id="cl2-st4330"></a>26.744.490.5601
+<a id="cl3-st4323"></a>26.744.490.5601
 
-<a id="cl2-st4331"></a>UKUPNO INDIREKTNE OBAVEZE – SPOLJNI DUG1
+<a id="cl3-st4324"></a>UKUPNO INDIREKTNE OBAVEZE – SPOLJNI DUG1
 
-<a id="cl2-st4332"></a>1.091.661.7601
+<a id="cl3-st4325"></a>1.091.661.7601
 
-<a id="cl2-st4333"></a>128.128.013.4061
+<a id="cl3-st4326"></a>128.128.013.4061
 
-<a id="cl2-st4334"></a>UKUPNO INDIREKTNE OBAVEZE (spoljni + unutrašnji)1
+<a id="cl3-st4327"></a>UKUPNO INDIREKTNE OBAVEZE (spoljni + unutrašnji)1
 
-<a id="cl2-st4335"></a>1.627.102.7161
+<a id="cl3-st4328"></a>1.627.102.7161
 
-<a id="cl2-st4336"></a>190.972.557.6611
+<a id="cl3-st4329"></a>190.972.557.6611
 
-<a id="cl2-st4337"></a>UKUPNO UNUTRAŠNJI DUG (direktne + indirektne obaveze) 1
+<a id="cl3-st4330"></a>UKUPNO UNUTRAŠNJI DUG (direktne + indirektne obaveze) 1
 
-<a id="cl2-st4338"></a>11.468.718.0511
+<a id="cl3-st4331"></a>11.468.718.0511
 
-<a id="cl2-st4339"></a>1.346.079.997.2221
+<a id="cl3-st4332"></a>1.346.079.997.2221
 
-<a id="cl2-st4340"></a>UKUPNO SPOLJNI DUG (direktne + indirektne obaveze) 1
+<a id="cl3-st4333"></a>UKUPNO SPOLJNI DUG (direktne + indirektne obaveze) 1
 
-<a id="cl2-st4341"></a>29.825.595.8711
+<a id="cl3-st4334"></a>29.825.595.8711
 
-<a id="cl2-st4342"></a>3.500.621.239.9711
+<a id="cl3-st4335"></a>3.500.621.239.9711
 
-<a id="cl2-st4343"></a>UKUPNO STANJE DUGA1
+<a id="cl3-st4336"></a>UKUPNO STANJE DUGA1
 
-<a id="cl2-st4344"></a>41.294.313.9221
+<a id="cl3-st4337"></a>41.294.313.9221
 
-<a id="cl2-st4345"></a>4.846.701.237.1931
+<a id="cl3-st4338"></a>4.846.701.237.1931
 
-<a id="cl2-st4346"></a>* Prema Ugovoru o novaciji1
+<a id="cl3-st4339"></a>* Prema Ugovoru o novaciji1
 
 #### ** Posle realizovane swap transakcije prikazano u EUR”.1
 

@@ -1,0 +1,1824 @@
+{
+ "akt": "pravilnik-o-informacionom-sistemu-isem",
+ "verzija": "18/2023",
+ "uvod": [
+  "Na osnovu člana 14. stav 6. Zakona o energetskoj efikasnosti i racionalnoj upotrebi energije („Službeni glasnik RS”, broj 40/21),",
+  "Ministar rudarstva i energetike donosi",
+  "PRAVILNIK",
+  "o informacionom sistemu ISEM",
+  "\"Službeni glasnik RS\", broj 18 od 3. marta 2023."
+ ],
+ "sluzbeni_glasnik": [
+  "18/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju vrste ovlašćenja za pristup, način i pravila korišćenja informacionog sistema za praćenje i analizu potrošnje energije i vode u javnim objektima koji služi za potrebe sistema energetskog menadžmenta i kojim upravlja ministarstvo nadležno za poslove energetike (u daljem tekstu: ISEM), metodologija prikupljanja i obrade podataka koji se unose u ISEM, kao i tehnički i drugi uslovi za njegovo korišćenje.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-1",
+       "tekst": "1) javni objekti/objekti su zgrade i drugi objekti, uključujući i objekte javnog osvetljenja, česme, fontane i dr., za koje troškove za energiju ili vodu snose korisnici javnih sredstava;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-2",
+       "tekst": "2) energetska troškovna celina (u daljem tekstu: ETC) je funkcionalna celina za koju je moguće meriti pripadajuću potrošnju energije i/ili vode i parametre koji na tu potrošnju utiču, koju može činiti kompleks zgrada, zgrada unutar kompleksa zgrada, slobodnostojeća zgrada, deo zgrade ili objekat javnog osvetljenja;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-3",
+       "tekst": "3) javno osvetljenje je sistem osvetljavanja javnih površina, javnih puteva, kao i nekategorisanih puteva koji prolaze kroz naselja u smislu zakona kojim se uređuju putevi;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-4",
+       "tekst": "4) objekat javnog osvetljenja čine: transformatorska stanica sa blokom javnog osvetljenja, izvodi javnog osvetljenja sa pripadajućim obračunskim električnim brojilima, napojni vodovi, priključna mesta i svetiljke sa izvorima svetlosti;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-5",
+       "tekst": "5) obračunski merni uređaji su brojila i merači isporučene količine energije, odnosno vode, koji služe za merenje potrošene energije ili vode od strane distributera energije ili vršioca komunalne usluge;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-6",
+       "tekst": "6) kontrolni merni uređaji su brojila i merači koje korisnik ETC postavlja na objekat radi definisanja ETC ili boljeg uvida u potrošnju energije objekta, odnosno delova objekta. Kontrolno brojilo ili merač ne služe za obračun potrošene količine energije ili vode;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-7",
+       "tekst": "7) obračunsko merno mesto je adresa objekta na kojoj se nalazi obračunski merni uređaj za merenje potrošnje energije ili vode, na osnovu čijeg očitavanja se izdaju računi od strane snabdevača energijom ili vršioca komunalne usluge;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-8",
+       "tekst": "8) matični korisnik objekta je korisnik javnih sredstava koji finansira troškove energije i vode u objektu, kao i troškove tekućeg i/ili investicionog održavanja i koji je unutar organizacione strukture ISEM nadređen korisniku objekta;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-9",
+       "tekst": "9) korisnik objekta je pravno lice koje neposredno koristi objekat i koje dobija sredstva za finansiranje troškova objekta od matičnog korisnika;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-10",
+       "tekst": "10) potkorisnik objekta je organizaciona jedinica korisnika objekta ili drugo pravno lice koje neposredno koristi objekat ili deo objekta korisnika;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-11",
+       "tekst": "11) administrator sistema je fizičko lice koje dodeljuje korisničko ime i lozinku i odgovarajuća ovlašćenja za pristup korisnicima ISEM u skladu sa ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-12",
+       "tekst": "12) lokalni donosilac odluka je odgovorno lice matičnog korisnika objekta, korisnika objekata ili obveznika sistema energetskog menadžmenta (u daljem tekstu: Obveznik sistema);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-13",
+       "tekst": "13) pošiljalac podataka je pravno lice (matični korisnik objekta, korisnik objekta, snabdevač ili distributer energije, pružalac komunalne usluge, Republički hidrometeorološki zavod i javna preduzeća i ustanove koji za svoje potrebe mere temperaturu i ostale parametre spoljašnjeg vazduha, Narodna banka Srbije, kao i ostala pravna lica koja za potrebe matičnog korisnika ili korisnika objekta vrše odgovarajuća merenja ili prikupljaju odgovarajuće podatke u vezi sa objektom), koje ima ovlašćenje da automatski, preko interneta unosi podatke u ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-14",
+       "tekst": "14) korisnik na nivou objekta je fizičko lice koje ima ovlašćenje za unos podataka u ISEM o konkretnom objektu ili o više objekata, odnosno o jednoj ili više ETC;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-15",
+       "tekst": "15) snabdevač energijom ili vodom je pravno lice koje obavlja delatnost snabdevanja energijom ili vodom;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-16",
+       "tekst": "16) sistem daljinskog merenja sastoji se od naprednog mernog sistema i komunikacionog sistema koji očitane podatke sa mernih uređaja obrađuje i putem interneta šalje u ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-17",
+       "tekst": "17) verifikovani podaci su podaci koje je proverio i potvrdio energetski menadžer Obveznika sistema ili odgovorno lice korisnika objekta;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-18",
+       "tekst": "18) agregatni podaci su obrađeni numerički ili nenumerički podaci koji kombinuju i objedinjuju međusobno zavisne podatke koji se prikupljaju iz više izvora i/ili o više mera, varijabli ili objekata. Agregatni podaci su obrađeni na način da predstavljaju integralne podatke ili sažetke podataka i koriste se za poređenja, prikazivanje trendova, kao i za ostale vrste izveštavanja;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-19",
+       "tekst": "19) normalizovana potrošnja energije je agregatni podatak koji predstavlja potrošnju energije u objektu ili u ETC, korigovan s obzirom na ostvareni broj stepen-dana grejanja i broj stepen-dana hlađenja;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-20",
+       "tekst": "20) upravljanje ISEM je hosting, održavanje i razvoj ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-21",
+       "tekst": "21) demo verzija ISEM je kompjuterski program identičan ISEM kojim upravlja ministarstvo nadležno za poslove energetike (u daljem tekstu: Ministarstvo), kome se pristupa putem interneta, namenjen isključivo za obuku budućih korisnika ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-22",
+       "tekst": "22) operativni troškovi objekta su troškovi za energiju i vodu i tekuće održavanje objekta;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-23",
+       "tekst": "23) praćenje potrošnje i troškova za energiju i vodu je skup aktivnosti čiji rezultat energetskom menadžeru ili korisniku na nivou objekta pruža informacije o potrošnji i troškovima za energiju i vodu i načinu korišćenja ETC, a lokalnim donosiocima odluka i Ministarstvu podatke potrebne za analizu lokalnih i nacionalnih potreba za energijom i vodom, za definisanje potencijala za smanjenje potrošnje i troškova za energiju i vodu, kao i za planiranje mera energetske efikasnosti i korišćenja obnovljivih izvora energije;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1/t-24",
+       "tekst": "24) javno dostupni podaci u ISEM su agregatni i ako je moguće normalizovani podaci o objektu koji su javno dostupni zainteresovanim licima."
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi upotrebljeni u ovom pravilniku, koji nisu definisani u stavu 1. ovog člana, imaju značenje određeno zakonom kojim se uređuju energetska efikasnost i racionalna upotreba energije.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. VRSTE OVLAŠĆENJA ZA PRISTUP",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste ovlašćenja za pristup ISEM određene su ulogom korisnika ISEM u organizacionoj strukturi ISEM, koja prema redosledu nivoa korisnika može biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-1",
+       "tekst": "1) administrator sistema;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-2",
+       "tekst": "2) korisnik iz Ministarstva;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-3",
+       "tekst": "3) lokalni donosilac odluka, odnosno odgovorno lice matičnog korisnika objekta, korisnika objekata ili Obveznika sistema;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-4",
+       "tekst": "4) energetski menadžer (jedinice lokalne samouprave/gradske opštine, korisnika objekta, javnog preduzeća, organa/organizacije ili ustanove);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-5",
+       "tekst": "5) korisnik na nivou objekta koji je zadužen za unos podataka u ISEM o konkretnom objektu ili o više objekata, odnosno o jednoj ili više ETC;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-6",
+       "tekst": "6) pošiljalac podataka, i to:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-6/pt-1",
+         "tekst": "(1) snabdevač ili distributer energije ili pružalac komunalne usluge za konkretni objekat;"
+        },
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-6/pt-2",
+         "tekst": "(2) Republički hidrometeorološki zavod, kao i javna preduzeća i ustanove koji za svoje potrebe mere temperaturu i ostale parametre spoljašnjeg vazduha;"
+        },
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-6/pt-3",
+         "tekst": "(3) Narodna banka Srbije;"
+        },
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1/t-6/pt-4",
+         "tekst": "(4) druga pravna lica koja za potrebe matičnog korisnika objekta ili korisnika objekta vrše odgovarajuća merenja ili prikupljaju odgovarajuće podatke u vezi sa objektom."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-1"
+    },
+    {
+     "tekst": "Tabelarni pregled uloga i ovlašćenja korisnika ISEM iz stava 1. ovog člana dat je u Prilogu 1 – Tabelarni pregled vrsta ovlašćenja za pristup ISEM, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Način korišćenja",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnici koriste ISEM na osnovu ovlašćenja iz člana 3. ovog pravilnika, upotrebom korisničkog imena i lozinke dodeljenih od strane administratora sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-4/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, energetski menadžer dodeljuje ovlašćenja i parametre za pristup korisnicima na nivou objekta kod Obveznika sistema koji ga je imenovao.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-4/st-2"
+    },
+    {
+     "tekst": "Administrator sistema uparuje šifre objekata u bazi pošiljaoca podataka sa šiframa objekata u ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Pravila korišćenja za administratora sistema",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Administrator sistema koristi ISEM u skladu sa sledećim pravilima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-1",
+       "tekst": "1) održava stabilan i pouzdan rad ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-2",
+       "tekst": "2) učestvuje u redovnom sistemskom održavanju ISEM, kao i sistemskog softvera (Oracle);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-3",
+       "tekst": "3) učestvuje u redovnim sistemskim ažuriranjima i podešavanjima ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-4",
+       "tekst": "4) komunicira sa subjektima sistema energetskog menadžmenta u vezi sa pitanjima od značaja za tekuće funkcionisanje i dalji razvoj ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-5",
+       "tekst": "5) učestvuje u razvoju ISEM – u saradnji sa Ministarstvom predlaže razvoj novih funkcionalnosti, priprema projektne zadatke u vezi sa razvojem i održavanjem ISEM, učestvuje u javnim nabavkama usluga razvoja i/ili održavanja sistema, itd.;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-6",
+       "tekst": "6) daje i oduzima ovlašćenja korisnicima ISEM u skladu sa njihovom ulogom u organizacionoj strukturi ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-7",
+       "tekst": "7) upravlja objektima u okviru ISEM – definiše objekte i energetske troškovne celine, merače i brojila, način unosa podataka, itd.;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-8",
+       "tekst": "8) vrši geo-administraciju, odnosno definiše vrste objekata, upravlja matičnim korisnicima objekta i korisnicima objekta, definiše geografske parametre, definiše meteorološke stanice i povezuje ih sa objektima koje pokrivaju, itd.;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-9",
+       "tekst": "9) vrši energo-administraciju, odnosno upravlja bazom snabdevača, definiše energente, tarife, energetske sisteme, upravlja automatskim slanjem podataka, itd.;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1/t-10",
+       "tekst": "10) u saradnji sa Ministarstvom kreira formate izveštaja i grafikona."
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-1"
+    },
+    {
+     "tekst": "Administrator sistema ima sopstveni interfejs koji je detaljan i razlikuje se od ostalih korisničkih interfejsa.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-2"
+    },
+    {
+     "tekst": "Administrator sistema može da vrši sve funkcije korisnika ISEM na nižim nivoima organizacione strukture ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Pravila korišćenja za korisnika ISEM iz Ministarstva",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik ISEM iz Ministarstva je službenik Ministarstva koji obavlja poslove koji se odnose na sistem energetskog menadžmenta.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-6/st-1"
+    },
+    {
+     "tekst": "Ministarstvo dodeljuje ulogu korisnika ISEM zaposlenima iz Ministarstva.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-6/st-2"
+    },
+    {
+     "tekst": "Korisnik ISEM iz Ministarstva nema mogućnost unosa, ni izmene postojećih podataka ali ima detaljan uvid u podatke i izveštaje o svim objektima unetim u ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-6/st-3"
+    },
+    {
+     "tekst": "Funkciju unosa i izmene podataka u ISEM u ime Ministarstva po potrebi obavlja administrator sistema.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-6/st-4"
+    },
+    {
+     "tekst": "Korisnik ISEM iz Ministarstva ima sopstveni interfejs.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Pravila korišćenja za lokalnog donosioca odluka",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalni donosilac odluka nema mogućnost unosa, ni izmene postojećih podataka u ISEM, ali ima uvid u podatke i izveštaje o objektu ili grupi objekata za koje je zadužen u pogledu plaćanja operativnih i/ili investicionih troškova.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-7/st-1"
+    },
+    {
+     "tekst": "Lokalni donosilac odluka ima sopstveni interfejs.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Pravila korišćenja za energetskog menadžera",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Energetski menadžer nakon dostavljanja Ministarstvu obaveštenja o njegovom imenovanju, na osnovu kog dobija korisničko ime i lozinku, upravlja procesom prikupljanja i unosa podataka u ISEM za objekte pravnog lica koje ga je imenovalo, analizira prikupljene podatke i po potrebi izveštava odgovorno lice tog pravnog lica i Ministarstvo na osnovu podataka iz ISEM. Energetski menadžer ima uvid u podatke i izveštaje za objekte pravnog lica koje ga je imenovalo.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-1"
+    },
+    {
+     "tekst": "Energetski menadžer koristi ISEM u skladu sa sledećim pravilima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-1",
+       "tekst": "1) daje i oduzima ovlašćenja korisnicima na nivou objekta, odnosno ETC za koje je zadužen;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-2",
+       "tekst": "2) definiše objekte u ISEM, odnosno ETC za koje je zadužen, uključujući pripadajuća brojila, merače, itd.;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-3",
+       "tekst": "3) delimično vrši geo-administraciju za objekte pravnog lica koje ga je imenovalo;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-4",
+       "tekst": "4) delimično vrši energo-administraciju za objekte pravnog lica koje ga je imenovalo;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-5",
+       "tekst": "5) vrši nadzor automatskog unosa podataka u ISEM od strane pošiljalaca podataka;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-6",
+       "tekst": "6) komunicira sa lokalnim donosiocem odluka u vezi sa pitanjima od značaja za funkcionisanje objekata za koje je lokalni donosilac odluka odgovoran;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-7",
+       "tekst": "7) kreira različite izveštaje za potrebe korisnika ISEM na višim nivoima organizacione strukture ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-8",
+       "tekst": "8) komunicira sa administratorom sistema i subjektima sistema energetskog menadžmenta o pitanjima u vezi sa radom u ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-9",
+       "tekst": "9) kreira formate za unos podataka od strane korisnika na nivou objekta pravnog lica koje ga je imenovalo, nadzire unos tih podataka i najmanje jednom godišnje verifikuje unete podatke;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-10",
+       "tekst": "10) vrši prenos izračunatih agregatnih podataka koji su potrebni za izradu godišnjeg izveštaja o ostvarivanju ciljeva uštede energije (u daljem tekstu: Godišnji izveštaj) iz ISEM u SEMIS;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2/t-11",
+       "tekst": "11) komunicira i sarađuje sa administratorom sistema o pitanjima u vezi sa radom u ISEM."
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-2"
+    },
+    {
+     "tekst": "Energetski menadžer obaveštava Ministarstvo i/ili administratora sistema o promenama i problemima u funkcionisanju ISEM u vezi sa podacima koji se odnose na objekte pravnog lica koje ga je imenovalo.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-3"
+    },
+    {
+     "tekst": "Energetski menadžer po potrebi može da vrši sve vrste ovlašćenja korisnika na nivou objekata pravnog lica koje ga je imenovalo.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-4"
+    },
+    {
+     "tekst": "Energetski menadžer ima sopstveni interfejs.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Pravila korišćenja za korisnika na nivou objekta",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik na nivou objekta nakon što je određen za tu ulogu od strane odgovornog lica pravnog lica zaduženog za objekat, koristi ISEM u skladu sa sledećim pravilima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-1/t-1",
+       "tekst": "1) unosi sporo promenljive podatke o objektu, odnosno ETC za koje je zadužen (opšti podaci, konstrukcioni podaci, podaci o energetskim sistemima u objektu, dokumenti, itd.);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-1/t-2",
+       "tekst": "2) unosi brzo promenljive podatke koji se odnose na potrošnju i troškove za energiju i vodu objekta, odnosno ETC za koje je zadužen;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-1/t-3",
+       "tekst": "3) vrši jednostavne analize unetih podataka i kreira jednostavne izveštaje;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-1/t-4",
+       "tekst": "4) komunicira i sarađuje sa energetskim menadžerom, odnosno sa lokalnim donosiocem odluka o pitanjima u vezi sa podacima u ISEM koji se odnose na objekat za koji je zadužen;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-1/t-5",
+       "tekst": "5) obaveštava energetskog menadžera ili odgovorno lice pravnog lica zaduženog za objekat ili administratora sistema o svim promenama i problemima u vezi sa funkcionisanjem ISEM koji se odnose na objekte za koje je zadužen."
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-1"
+    },
+    {
+     "tekst": "Korisnik na nivou objekta ima sopstveni interfejs koji omogućava jednostavnu navigaciju i aktiviranje dostupnih funkcionalnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Pravila korišćenja za pošiljaoca podataka",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pošiljalac podataka šalje u ISEM podatke u odgovarajućem elektronskom formatu koji je prilagođen za preuzimanje u ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-10/st-1"
+    },
+    {
+     "tekst": "Pošiljalac podataka iz člana 3. stav 1. tačka 6) podtačka (1) ovog pravilnika šalje u ISEM: zaglavlje računa (podaci o objektu, tarifnoj grupi, periodu obračuna i sl.), stavke računa (naziv stavke, količina, jedinična cena, iznos/procenat poreza na dodatu vrednost) u skladu sa pravilima za povezivanje i automatsko slanje podataka sa računa, kao i za daljinsko očitavanje u ISEM, koja se objavljuju na naslovnoj strani korisničkog interfejsa ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-10/st-2"
+    },
+    {
+     "tekst": "Pošiljalac podataka može da šalje podatke u vremenskim intervalima različitim od intervala izdavanja računa, kao i podatke očitavanja u realnom vremenu, ako u objektu postoje odgovarajući merači ili brojila i ako pošiljalac ima potrebne tehničke mogućnosti, u skladu sa pravilima iz stava 2. ovoga člana.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-10/st-3"
+    },
+    {
+     "tekst": "Pošiljalac podataka ima sopstveni interfejs koji omogućava jednostavnu navigaciju i aktiviranje dostupnih funkcionalnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-10/st-4"
+    },
+    {
+     "tekst": "Pošiljalac podataka ima pristup samo podacima koje šalje u ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-10/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Pravila korišćenja javno dostupnih podataka",
+   "deo": null,
+   "glava": "III. NAČIN I PRAVILA KORIŠĆENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javno dostupni podaci u ISEM su samo agregatni i ako je moguće normalizovani podaci o objektu.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-11/st-1"
+    },
+    {
+     "tekst": "Pre nego što agregatni i normalizovani podaci iz stava 1. ovog člana postanu javno dostupni, verifikuju se svi podaci koji se koriste za dobijanje tih podataka (npr. podaci o potrošnji i troškovima za energiju, o površini objekta, broju korisnika, radnom vremenu i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-11/st-2"
+    },
+    {
+     "tekst": "Na zahtev tražioca podataka, izdavanje podataka iz stava 1. ovog člana vrši se u skladu sa zakonom kojim se uređuje slobodan pristup informacijama od javnog značaja.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-11/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prikupljanje podataka",
+   "deo": null,
+   "glava": "IV. METODOLOGIJA PRIKUPLJANJA PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o potrošnji energije i/ili vode prikupljaju se u ISEM sa izdatih računa za potrošnju energije ili vode, ili očitavanjem sa merača ili brojila.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-12/st-1"
+    },
+    {
+     "tekst": "Unos podataka iz stava 1. ovog člana može biti manuelan ili direktan putem interneta, automatskim slanjem podataka od strane pošiljaoca podataka sa računa za energiju i/ili vodu ili automatskim očitavanjem odgovarajućih merača ili brojila.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Manuelan unos podataka",
+   "deo": null,
+   "glava": "IV. METODOLOGIJA PRIKUPLJANJA PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Manuelan unos podataka obuhvata unos podataka o potrošnji i troškovima za energiju ili vodu sa izdatih računa i vrši se u intervalima izdavanja računa (najčešće mesečno).",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-13/st-1"
+    },
+    {
+     "tekst": "Podaci o potrošnji energije ili vode unose se sa izdatih računa za svako obračunsko merno mesto u objektu.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-13/st-2"
+    },
+    {
+     "tekst": "Manuelan unos podataka na osnovu očitavanja brojila i merača je unos očitanih stanja brojila i merača potrošene energije ili vode u izabranim vremenskim intervalima, koje određuje odgovorno lice korisnika objekta na preporuku korisnika na nivou objekta ili energetskog menadžera.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-13/st-3"
+    },
+    {
+     "tekst": "Za manuelan unos podataka koristi se interfejs koji odgovara nivou u organizacionoj strukturi korisnika ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Direktan unos podataka u ISEM",
+   "deo": null,
+   "glava": "IV. METODOLOGIJA PRIKUPLJANJA PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktan unos podataka sa izdatih računa vrši se u intervalu izdavanja računa tako da podaci u potpunosti odgovaraju podacima sa računa koje izdaje konkretni pošiljalac podataka iz člana 3. stav 1. tačka 6) podtačka (1) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-14/st-1"
+    },
+    {
+     "tekst": "Direktan unos podataka koji pošiljalac podataka vrši na osnovu automatskog očitavanja odgovarajućih brojila i merača u objektu putem sistema daljinskog merenja i slanja podataka, vrši se u intervalu praćenja jednakom jednom satu, koji po potrebi može biti i kraći.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-14/st-2"
+    },
+    {
+     "tekst": "Uneta vrednost jednaka je srednjoj satnoj vrednosti izmerenih vrednosti u intervalima merenja merača ili brojila.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-14/st-3"
+    },
+    {
+     "tekst": "Satno direktno očitavanje potrošnje iz stava 2. ovog člana vrši se za ETC čiji ukupni godišnji trošak za potrošenu energiju i vodu iznosi najmanje 6.000.000 dinara.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-14/st-4"
+    },
+    {
+     "tekst": "Za ETC za koju postoji sistematsko satno praćenje potrošnje, ne vrši se prikupljanje podataka o potrošnji u drugim intervalima, ali se prikupljaju podaci o mesečnoj potrošnji energije i vode za koje su izdati računi.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Podaci kojima se bliže određuju objekat i ETC",
+   "deo": null,
+   "glava": "IV. METODOLOGIJA PRIKUPLJANJA PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U ISEM se prikupljaju sledeći podaci kojima se bliže određuje objekat, odnosno ETC u sastavu objekta:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-1",
+       "tekst": "1) geografska lokacija ETC (region, okrug, opština/gradska opština/grad, ulica i broj i sl.) u skladu sa članom 18. ovog pravilnika i Prilogom 2 – Šifra lokacije objekta SR-xyzw, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 2.);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-2",
+       "tekst": "2) grupa i podgrupa kojoj objekat pripada u skladu sa članom 19. ovog pravilnika i Prilogom 3 – Podela objekata po grupama i podgrupama, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 3.);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-3",
+       "tekst": "3) podaci koji se odnose na finansiranje i zaduženost za plaćanje operativnih troškova;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-4",
+       "tekst": "4) konstrukcione karakteristike ETC (spratnost, površina, i sl.);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-5",
+       "tekst": "5) energetski sistemi u ETC – sistem grejanja, sistem klimatizacije, sistem unutrašnjeg osvetljenja i sl.;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-6",
+       "tekst": "6) merači i brojila u ETC sa pripadajućim podacima o snabdevačima/distributerima, kao i o količini energije i vode koju troše;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-7",
+       "tekst": "7) fizička lica zadužena za praćenje potrošnje i troškova za energiju i vodu u ETC (lokalni donosilac odluka, energetski menadžer, odgovorno lice korisnika objekta i korisnik na nivou objekta);"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-8",
+       "tekst": "8) najbliža meteorološka stanica koja meri lokalnu temperaturu spoljašnjeg vazduha, na osnovu koje se vrši normalizacija potrošnje energije u odnosu na meteorološke uslove;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-9",
+       "tekst": "9) podaci o izmerenoj i obračunatoj potrošnji i troškovima za energiju i vodu u ETC;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1/t-10",
+       "tekst": "10) ostali podaci (podaci iz sertifikata o energetskim svojstvima zgrade, ako postoji, podaci o sprovedenom energetskom pregledu, o sprovedenoj energetskoj sanaciji i sl.)."
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Podaci o temperaturi spoljašnjeg vazduha",
+   "deo": null,
+   "glava": "IV. METODOLOGIJA PRIKUPLJANJA PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republički hidrometeorološki zavod, kao i javna preduzeća i ustanove koji za svoje potrebe mere temperaturu spoljašnjeg vazduha, automatski, putem interneta dostavljaju u ISEM podatke o temperaturi izmerenoj na lokaciji meteorološke stanice, odnosno opservatorije u ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-16/st-1"
+    },
+    {
+     "tekst": "Upis izmerene temperature spoljašnjeg vazduha u ISEM vrši se na svaki sat. Upisana vrednost jednaka je srednjoj satnoj vrednosti izmerenih vrednosti temperature u intervalima merenja meteorološke stanice, odnosno opservatorije.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-16/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metodologija obrade podataka koji se unose u ISEM obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-1",
+       "tekst": "1) obradu podataka u cilju definisanja objekata;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-2",
+       "tekst": "2) obradu podataka u cilju podele objekata na grupe i podgrupe;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-3",
+       "tekst": "3) obradu podataka koji se odnose na finansiranje i zaduženost za plaćanje operativnih troškova;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-4",
+       "tekst": "4) obradu podataka u cilju normalizacije potrošnje energije;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-5",
+       "tekst": "5) obradu podataka u cilju praćenja potrošnje i troškova za energiju i vodu;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-6",
+       "tekst": "6) obradu podataka koji se odnose na izračunavanje potrošnje primarne energije i emisije ugljendioksida;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-7",
+       "tekst": "7) obradu podataka u cilju evidentiranja i preračunavanja troškova;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1/t-8",
+       "tekst": "8) obradu podataka u cilju prenosa podataka iz ISEM u SEMIS."
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Definisanje objekata",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Objekat u ISEM definisan je skupom od devet slova i brojeva svrstanih u različite grupe podataka. Svaka grupa podataka pruža osnov za sprovođenje specifičnih analiza.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-1"
+    },
+    {
+     "tekst": "Prve tri grupe podataka sadržane su u šifri objekta, koja u opštem obliku glasi SR-xyzw-pqrs-k-(A), a odnose se na lokaciju objekta i njegove ETC, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-1",
+       "tekst": "1) podaci koji se odnose na lokaciju objekta prikazani su u Prilogu 2. i obuhvataju:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-1/pt-1",
+         "tekst": "(1) slovnu oznaku Republike Srbije – SR;"
+        },
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-1/pt-2",
+         "tekst": "(2) opštinu/gradsku opštinu – četvorocifreni broj xyzw koji u sebi sadrži redni broj regiona (x), redni broj upravnog okruga/mesta unutar regiona (y) i redni broj opštine/grada/gradske opštine unutar upravnog okruga/mesta u okviru konkretnog regiona (zw);"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-2",
+       "tekst": "2) redni broj objekta u okviru konkretne opštine/grada/gradske opštine je pqrs i formira se po redosledu unošenja objekta u ISEM;"
+      },
+      {
+       "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-3",
+       "tekst": "3) podaci koji se odnose na ETC koja predstavlja objekat k-(A):",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-3/pt-1",
+         "tekst": "(1) k = 0 – za kompleks zgrada;"
+        },
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-3/pt-2",
+         "tekst": "(2) k > 0 – redni broj zgrade unutar kompleksa, pri čemu je k = 1 za slobodnostojeću zgradu koja nije unutar kompleksa;"
+        },
+        {
+         "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2/t-3/pt-3",
+         "tekst": "(3) (A) – deo zgrade. U slučaju kada ima više delova zgrade koji predstavljaju posebne ETC, koriste se slovne oznake abecednim redom: B,C, D, itd."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Podela objekata",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Objekti u ISEM dele se po nameni na devet grupa.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-19/st-1"
+    },
+    {
+     "tekst": "Unutar svake grupe iz stava 1. ovog člana utvrđene su odgovarajuće podgrupe objekata sličnih po nameni od koje najviše zavisi potrošnja energije i vode.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-19/st-2"
+    },
+    {
+     "tekst": "Grupe i podgrupe objekata iz st. 1. i 2. ovog člana date su u Prilogu 3.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Finansiranje i zaduženost za plaćanje operativnih troškova",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični korisnici objekta definišu se u skladu sa vrstom budžeta iz kog se finansiraju operativni troškovi objekata, kao što je opisano u Prilogu 4 – Matični korisnici objekta i vrste budžeta iz kog se finansiraju operativni troškovi objekata, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo (u daljem tekstu: Prilog 4.).",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-20/st-1"
+    },
+    {
+     "tekst": "Za svaku vrstu matičnog korisnika objekta definiše se korisnik budžeta, odnosno konkretan matični korisnik objekta (ministarstvo, opština, grad, itd.) u skladu sa Prilogom 4.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-20/st-2"
+    },
+    {
+     "tekst": "U slučaju da postoji, definiše se i korisnik budžeta matičnog korisnika objekta, odnosno pravno lice koje je zaduženo za plaćanje operativnih troškova objekta (ustanova, preduzeće i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-20/st-3"
+    },
+    {
+     "tekst": "U slučaju da postoje, definišu se i potkorisnici objekta (npr. područne ambulante matičnih domova zdravlja, područna odeljenja matičnih škola, područna odeljenja matičnih predškolskih ustanova i sl.).",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-20/st-4"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Normalizacija potrošnje energije",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Normalizacija potrošnje energije vrši se u odnosu na ostvareni broj stepen-dana grejanja i broj stepen-dana hlađenja, prema podacima za izmerenu temperaturu spoljašnjeg vazduha na meteorološkoj stanici ili opservatoriji koja je najbliža objektu čija potrošnja je predmet normalizacije.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Praćenje potrošnje i troškova za energiju i vodu",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Praćenje potrošnje i troškova za energiju i vodu vrši se na osnovu podataka unetih u ISEM o potrošnji i troškovima za energiju i vodu za koje je izdat račun.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-22/st-1"
+    },
+    {
+     "tekst": "Praćenje potrošnje i troškova za energiju i vodu može da se vrši na osnovu nenormalizovanih i normalizovanih podatka.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-22/st-2"
+    },
+    {
+     "tekst": "Za ETC za koje postoji sistematsko satno praćenje potrošnje, korisnik ISEM koji vrši praćenje obrađuje podatke o periodu praćenja, intervalu praćenja i o praćenju nenormalizovanih ili normalizovanih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-22/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Izračunavanje potrošnje primarne energije i emisije ugljendioksida",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izračunavanje potrošnje primarne energije u ETC, odnosno u objektu, kao i pripadajuće emisije ugljendioksida vrši se u skladu sa propisom kojim se uređuju faktori konverzije finalne energije u primarnu i faktori emisije ugljendioksida.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Evidentiranje i preračunavanje troškova",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Troškovi za energiju i vodu u ISEM izražavaju se u dinarima.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-24/st-1"
+    },
+    {
+     "tekst": "Troškovi za energiju i vodu iz stava 1. ovog člana mogu da se izražavaju i u evrima po srednjem kursu Narodne banke Srbije na dan izdavanja računa.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-24/st-2"
+    },
+    {
+     "tekst": "ISEM automatski preuzima podatke o srednjem dnevnom kursu evra sa internet stranice Narodne banke Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Prenos podataka iz ISEM u SEMIS",
+   "deo": null,
+   "glava": "V. METODOLOGIJA OBRADE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agregatni podaci o objektima koji se na osnovu prikupljenih podataka izračunavaju u ISEM i koji su neophodni za izradu Godišnjeg izveštaja, prenose se iz ISEM u SEMIS na način opisan na naslovnoj strani korisničkog interfejsa ISEM. U Godišnji izveštaj se prenose verifikovani i nenormalizovani podaci.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-25/st-1"
+    },
+    {
+     "tekst": "Broj stepen-dana grejanja i broj stepen-dana hlađenja, izračunati na osnovu podataka iz člana 16. st. 1. i 2. ovog pravilnika za period od godinu dana, prenosi se iz ISEM u SEMIS na način opisan na naslovnoj strani korisničkog interfejsa ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-25/st-2"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Tehnički uslovi za direktno slanje podataka u ISEM",
+   "deo": null,
+   "glava": "VI. TEHNIČKI I DRUGI USLOVI ZA KORIŠĆENJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktno slanje podataka u ISEM vrši se u skladu sa tehničkim uslovima za direktno slanje podataka u ISEM, koje su dati na naslovnoj strani korisničkog interfejsa ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Obuka za korišćenje ISEM",
+   "deo": null,
+   "glava": "VI. TEHNIČKI I DRUGI USLOVI ZA KORIŠĆENJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslov za korišćenje ISEM je pohađenje obuke za korišćenje ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-27/st-1"
+    },
+    {
+     "tekst": "Obuka budućih korisnika ISEM na svim nivoima vrši se u demo verziji ISEM, kreiranjem odgovarajuće uloge korisnika, povezivanjem tog korisnika sa objektom i/ili Obveznikom sistema i dodeljivanjem parametara za pristup korisnika demo verziji ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-27/st-2"
+    },
+    {
+     "tekst": "Obuka korisnika na nivou objekta traje dva školska časa i vrši se u računarskoj učionici za grupu od najviše 12 polaznika.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-27/st-3"
+    },
+    {
+     "tekst": "Obuka obuhvata pojednostavljene instrukcije za pristupanje ISEM, pronalaženje objekta, unos podataka sa računa u ISEM, praćenje i interpretaciju podataka i kreiranje jednostavnih izveštaja.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-27/st-4"
+    },
+    {
+     "tekst": "Nakon završene obuke, polazniku se dodeljuje uloga korisnika na nivou objekta, povezuje se sa objektima i mernim mestima koji su mu dodeljeni i dodeljuju mu se parametri za pristup ISEM.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-27/st-5"
+    },
+    {
+     "tekst": "Obuka za korišćenje ISEM za energetske menadžere vrši se u skladu sa propisom kojim se uređuju obuka i ispit za energetskog menadžera.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-27/st-6"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-informacionom-sistemu-isem/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-informacionom-sistemu-isem/cl-28"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "28",
+   "tekst": [
+    "Broj 110-00-45/2022-06",
+    "U Beogradu, 2. marta 2023. godine",
+    "Ministar,",
+    "Dubravka Đedović, s.r.",
+    "Prilog 1",
+    "TABELARNI PREGLED VRSTA OVLAŠĆENJA ZA PRISTUP ISEM",
+    "Uloga korisnika ISEM",
+    "Lice koje kreira ulogu",
+    "korisniku ISEM",
+    "Ostali korisnici ISEM koje vidi korisnik ISEM",
+    "Objekti",
+    "koje korisnik ISEM",
+    "kreira",
+    "Objekti koje korisnik ISEM vidi",
+    "Snabdevači/distributeri/ pružaoci komunalnih usluga koje korisnik ISEM kreira",
+    "Snabdevači/ distributeri/pružaoci komunalnih usluga",
+    "koje korisnik ISEM vidi",
+    "Snabdevači/ distributeri/pružaoci komunalnih usluga",
+    "koje korisnik ISEM može da menja",
+    "Merači i brojila koje kreira korisnik ISEM",
+    "Potrošnja i troškovi za energiju i vodu koje vidi korisnik ISEM",
+    "Izveštaji",
+    "koje kreira korisnik ISEM",
+    "Administrator",
+    "Administrator",
+    "Sve",
+    "Sve",
+    "Sve",
+    "Sve",
+    "Sve",
+    "Sve",
+    "Sve",
+    "Sve",
+    "Izveštaj za jedan ili više objekata korisnika objekta, izveštaj za objekte matičnog korisnika objekta i izveštaj za objekte više matičnih korisnika objekta",
+    "Ministarstvo",
+    "Administrator",
+    "Sve",
+    "Nijedan",
+    "Sve",
+    "Nijednog",
+    "Sve",
+    "Nijednog",
+    "Nijedno",
+    "Sve",
+    "Izveštaj za jedan ili više objekata korisnika objekta, izveštaj za objekte matičnog korisnika objekta i izveštaj za objekte više matičnih korisnika objekta",
+    "Lokalni donosilac odluka",
+    "Administrator",
+    "Samo energetske menadžere i korisnike na nivou objekta u objektima za koje je zadužen",
+    "Nijedan",
+    "Objekti za koje je zadužen",
+    "Nijednog",
+    "Sve",
+    "Nijednog",
+    "Nijedno",
+    "Samo za energiju i vodu koju troše objekti za koje je zadužen",
+    "Izveštaj za jedan ili više objekata korisnika objekta, izveštaj za objekte matičnog korisnika objekta",
+    "Energetski menadžer",
+    "Administrator",
+    "Samo korisnike na nivou objekta u objektima za koje je zadužen",
+    "Objekti pravnog lica koje ga je imenovalo",
+    "Objekti za koje je zadužen",
+    "Nijednog",
+    "Sve",
+    "Nijednog",
+    "Samo one koji se nalaze u objektima za koje je zadužen",
+    "Samo za energiju i vodu koju troše objekti za koje je zadužen",
+    "Izveštaj za jedan ili više objekata korisnika objekta i izveštaj za objekte matičnog korisnika objekta",
+    "Korisnik na nivou objekta",
+    "Administrator/energetski menadžer",
+    "Samo sebe",
+    "Nijedan",
+    "Objekat za koji je zadužen",
+    "Nijednog",
+    "Snabdevači/ distributeri/pružaoci komunalnih usluga za objekte za koji je zadužen",
+    "Nijednog",
+    "Samo one koji se nalaze u objektu za koji je zadužen",
+    "Samo za energiju i vodu koju troši objekat za koji je zadužen",
+    "Izveštaj za jedan objekat korisnika objekta",
+    "Prilog 2",
+    "ŠIFRA LOKACIJE OBJEKTA SR-xyzw",
+    "Redni",
+    "broj",
+    "regiona (h)",
+    "Naziv regiona",
+    "Redni broj upravnog okruga/mesta unutar regiona",
+    "(y)",
+    "Šifra",
+    "upravnog okruga/mesta",
+    "Naziv",
+    "upravnog okruga/mesta",
+    "Redni broj unutar",
+    "upravnog okruga/mesta",
+    "(zw)",
+    "Naziv opštine/",
+    "grada/gradske opštine",
+    "1",
+    "grad Beograd",
+    "1",
+    "BGD",
+    "grad Beograd",
+    "1",
+    "Barajevo",
+    "2",
+    "Čukarica",
+    "3",
+    "Grocka",
+    "4",
+    "Lazarevac",
+    "5",
+    "Mladenovac",
+    "6",
+    "Novi Beograd",
+    "7",
+    "Obrenovac",
+    "8",
+    "Palilula",
+    "9",
+    "Rakovica",
+    "10",
+    "Savski venac",
+    "11",
+    "Sopot",
+    "12",
+    "Stari grad",
+    "13",
+    "Surčin",
+    "14",
+    "Voždovac",
+    "15",
+    "Vračar",
+    "16",
+    "Zemun",
+    "17",
+    "Zvezdara",
+    "Rezerva",
+    "2",
+    "Vojvodina",
+    "1",
+    "ZABČ",
+    "Zapadnobački",
+    "1",
+    "Apatin",
+    "2",
+    "Kula",
+    "3",
+    "Odžaci",
+    "4",
+    "Sombor",
+    "Rezerva",
+    "2",
+    "JUBA",
+    "Južnobanatski",
+    "1",
+    "Alibunar",
+    "2",
+    "Bela Crkva",
+    "3",
+    "Kovačica",
+    "4",
+    "Kovin",
+    "5",
+    "Opovo",
+    "6",
+    "Pančevo",
+    "7",
+    "Plandište",
+    "8",
+    "Vršac",
+    "Rezerva",
+    "3",
+    "JUBČ",
+    "Južnobački",
+    "1",
+    "Bač",
+    "2",
+    "Bačka Palanka",
+    "3",
+    "Bački Petrovac",
+    "4",
+    "Bečej",
+    "5",
+    "Beočin",
+    "6",
+    "Novi Sad",
+    "7",
+    "Petrovaradin",
+    "8",
+    "Srbobran",
+    "9",
+    "Sremski Karlovci",
+    "10",
+    "Temerin",
+    "11",
+    "Titel",
+    "12",
+    "Vrbas",
+    "13",
+    "Žabalj",
+    "Rezerva",
+    "4",
+    "SEBA",
+    "Severnobanatski",
+    "1",
+    "Ada",
+    "2",
+    "Čoka",
+    "3",
+    "Kanjiža",
+    "4",
+    "Kikinda",
+    "5",
+    "Novi Kneževac",
+    "6",
+    "Senta",
+    "Rezerva",
+    "5",
+    "SEBČ",
+    "Severnobački",
+    "1",
+    "Bačka Topola",
+    "2",
+    "Mali Iđoš",
+    "3",
+    "Subotica",
+    "Rezerva",
+    "6",
+    "SRBA",
+    "Srednjobanatski",
+    "1",
+    "Nova Crnja",
+    "2",
+    "Novi Bečej",
+    "3",
+    "Sečanj",
+    "4",
+    "Žitište",
+    "5",
+    "Zrenjanin",
+    "Rezerva",
+    "7",
+    "SREM",
+    "Sremski",
+    "1",
+    "Inđija",
+    "2",
+    "Irig",
+    "3",
+    "Pećinci",
+    "4",
+    "Ruma",
+    "5",
+    "Šid",
+    "6",
+    "Sremska Mitrovica",
+    "7",
+    "Stara Pazova",
+    "Rezerva",
+    "3",
+    "Šumadija i Zapadna Srbija",
+    "1",
+    "ZLT",
+    "Zlatiborski",
+    "1",
+    "Arilje",
+    "2",
+    "Bajina Bašta",
+    "3",
+    "Čajetina",
+    "4",
+    "Kosjerić",
+    "5",
+    "Nova Varoš",
+    "6",
+    "Požega",
+    "7",
+    "Priboj",
+    "8",
+    "Prijepolje",
+    "9",
+    "Sjenica",
+    "10",
+    "Užice",
+    "Rezerva",
+    "2",
+    "KOL",
+    "Kolubarski",
+    "1",
+    "Lajkovac",
+    "2",
+    "Ljig",
+    "3",
+    "Mionica",
+    "4",
+    "Osečina",
+    "5",
+    "Ub",
+    "6",
+    "Valjevo",
+    "Rezerva",
+    "3",
+    "MAČ",
+    "Mačvanski",
+    "1",
+    "Bogatić",
+    "2",
+    "Koceljeva",
+    "3",
+    "Krupanj",
+    "4",
+    "Ljubovija",
+    "5",
+    "Loznica",
+    "6",
+    "Mali Zvornik",
+    "7",
+    "Šabac",
+    "8",
+    "Vladimirci",
+    "Rezerva",
+    "4",
+    "MOR",
+    "Moravički",
+    "1",
+    "Čačak",
+    "2",
+    "Gornji Milanovac",
+    "3",
+    "Ivanjica",
+    "4",
+    "Lučani",
+    "Rezerva",
+    "5",
+    "POM",
+    "Pomoravski",
+    "2",
+    "Ćuprija",
+    "3",
+    "Despotovac",
+    "6",
+    "Jagodina",
+    "8",
+    "Paraćin",
+    "9",
+    "Rekovac",
+    "10",
+    "Svilajnac",
+    "Rezerva",
+    "6",
+    "RAS",
+    "Rasinski",
+    "1",
+    "Aleksandrovac",
+    "2",
+    "Brus",
+    "3",
+    "Ćićevac",
+    "4",
+    "Kruševac",
+    "5",
+    "Trstenik",
+    "6",
+    "Varvarin",
+    "Rezerva",
+    "7",
+    "RAŠ",
+    "Raški",
+    "1",
+    "Kraljevo",
+    "2",
+    "Novi Pazar",
+    "3",
+    "Raška",
+    "4",
+    "Tutin",
+    "5",
+    "Vrnjačka Banja",
+    "Rezerva",
+    "8",
+    "ŠUM",
+    "Šumadijski",
+    "1",
+    "Aranđelovac",
+    "2",
+    "Batočina",
+    "3",
+    "Knić",
+    "4",
+    "Kragujevac",
+    "5",
+    "Lapovo",
+    "6",
+    "Rača",
+    "7",
+    "Topola",
+    "Rezerva",
+    "4",
+    "Južna i Istočna Srbija",
+    "1",
+    "BOR",
+    "Borski",
+    "1",
+    "Bor",
+    "2",
+    "Kladovo",
+    "3",
+    "Majdanpek",
+    "4",
+    "Negotin",
+    "Rezerva",
+    "2",
+    "BRAN",
+    "Braničevski",
+    "1",
+    "Golubac",
+    "2",
+    "Kučevo",
+    "3",
+    "Malo Crniće",
+    "4",
+    "Petrovac",
+    "5",
+    "Požarevac",
+    "6",
+    "Veliko Gradište",
+    "7",
+    "Žabari",
+    "8",
+    "Žagubica",
+    "9",
+    "Kostolac",
+    "Rezerva",
+    "3",
+    "ZAJ",
+    "Zaječarski",
+    "1",
+    "Boljevac",
+    "2",
+    "Knjaževac",
+    "3",
+    "Sokobanja",
+    "4",
+    "Zaječar",
+    "Rezerva",
+    "4",
+    "JABL",
+    "Jablanički",
+    "1",
+    "Bojnik",
+    "2",
+    "Crna Trava",
+    "3",
+    "Lebane",
+    "4",
+    "Leskovac",
+    "5",
+    "Medveđa",
+    "6",
+    "Vlasotince",
+    "Rezerva",
+    "5",
+    "NIŠ",
+    "Nišavski",
+    "1",
+    "Aleksinac",
+    "2",
+    "Doljevac",
+    "3",
+    "Gadžin Han",
+    "4",
+    "Merošina",
+    "5",
+    "Crveni Krst",
+    "6",
+    "Medijana",
+    "7",
+    "Palilula",
+    "8",
+    "Pantalej",
+    "9",
+    "Niška Banja",
+    "10",
+    "Ražanj",
+    "11",
+    "Svrljig",
+    "Rezerva",
+    "6",
+    "PIR",
+    "Pirotski",
+    "1",
+    "Babušnica",
+    "2",
+    "Bela Palanka",
+    "3",
+    "Dimitrovgrad",
+    "4",
+    "Pirot",
+    "Rezerva",
+    "7",
+    "PODN",
+    "Podunavski",
+    "1",
+    "Smederevo",
+    "2",
+    "Smederevska Palanka",
+    "3",
+    "Velika Plana",
+    "Rezerva",
+    "8",
+    "PČI",
+    "Pčinjski",
+    "1",
+    "Bosilegrad",
+    "2",
+    "Bujanovac",
+    "3",
+    "Preševo",
+    "4",
+    "Surdulica",
+    "5",
+    "Trgovište",
+    "6",
+    "Vladičin Han",
+    "8",
+    "Vranje",
+    "9",
+    "Vranjska banja",
+    "Rezerva",
+    "9",
+    "TOPL",
+    "Toplički",
+    "1",
+    "Blace",
+    "2",
+    "Kuršumlija",
+    "3",
+    "Prokuplje",
+    "4",
+    "Žitorađa",
+    "Rezerva",
+    "Prilog 3",
+    "PODELA OBJEKATA PO GRUPAMA I PODGRUPAMA",
+    "Šifra grupe objekata",
+    "Grupa objekata",
+    "Šifra podgrupe objekata",
+    "Podgrupa objekata",
+    "A",
+    "Objekti obrazovnih institucija",
+    "01",
+    "Vrtići i jaslice",
+    "02",
+    "Osnovne škole",
+    "03",
+    "Srednje škole",
+    "04",
+    "Više škole",
+    "05",
+    "Fakulteti",
+    "06",
+    "Specijalne škole",
+    "…",
+    "…",
+    "99",
+    "Ostalo",
+    "B",
+    "Zdravstvene ustanove",
+    "01",
+    "Ambulante",
+    "02",
+    "Domovi zdravlja",
+    "03",
+    "Klinike",
+    "04",
+    "Bolnice",
+    "05",
+    "Stacionari",
+    "06",
+    "Klinički centri",
+    "07",
+    "Apoteke",
+    "…",
+    "…",
+    "99",
+    "Ostalo",
+    "C",
+    "Objekti kolektivnog smeštaja",
+    "01",
+    "Domovi za stara lica",
+    "02",
+    "Studentski i učenički domovi",
+    "03",
+    "Domovi za nezbrinutu decu",
+    "04",
+    "Popravni domovi",
+    "05",
+    "Kazneno-popravni zavodi",
+    "Kasarne",
+    "…",
+    "…",
+    "99",
+    "Ostalo",
+    "D",
+    "Objekti institucija kulture",
+    "01",
+    "Domovi kulture",
+    "02",
+    "Bioskopi",
+    "03",
+    "Pozorišta",
+    "04",
+    "Muzeji",
+    "05",
+    "Biblioteke",
+    "...",
+    "…",
+    "99",
+    "Ostalo",
+    "E",
+    "Sportski objekti",
+    "01",
+    "Sportski centri",
+    "02",
+    "Bazeni otvoreni",
+    "03",
+    "Bazeni zatvoreni",
+    "04",
+    "Sportske hale",
+    "05",
+    "Stadioni",
+    "06",
+    "Klizališta",
+    "...",
+    "…",
+    "99",
+    "Ostalo",
+    "F",
+    "Administrativni objekti",
+    "01",
+    "Mesne kancelarije",
+    "02",
+    "Zgrade opštinske uprave",
+    "03",
+    "Zgrade gradske uprave",
+    "04",
+    "Zgrade državne uprave",
+    "05",
+    "Sudovi",
+    "06",
+    "Policija",
+    "...",
+    "…",
+    "99",
+    "Ostalo",
+    "G",
+    "Objekti javnog transporta",
+    "01",
+    "Autobuske stanice",
+    "Železničke stanice",
+    "Aerodromi",
+    "…",
+    "...",
+    "99",
+    "Ostalo",
+    "H",
+    "Ugostiteljski objekti",
+    "01",
+    "Kuhinje",
+    "02",
+    "Restorani",
+    "03",
+    "Odmarališta",
+    "04",
+    "Moteli",
+    "05",
+    "Hoteli",
+    "06",
+    "Hosteli",
+    "...",
+    "...",
+    "99",
+    "Ostalo",
+    "I",
+    "Objekti javnog komunalnog preduzeća",
+    "01",
+    "Proizvodni objekti javnih komunalnih preduzeća",
+    "javnoko",
+    "02",
+    "Administrativni objekti javnih komunalnih preduzeća",
+    "03",
+    "Trafo stanice javnih preduzeća i javnih komunalnih preduzeća",
+    "...",
+    "…",
+    "99",
+    "Ostalo",
+    "J",
+    "Ostalo",
+    "01",
+    "Ostalo",
+    "…",
+    "…",
+    "99",
+    "Ostalo",
+    "Prilog 4",
+    "MATIČNI KORISNICI OBJEKTA I VRSTE BUDŽETA IZ KOG SE FINANSIRAJU OPERATIVNI TROŠKOVI OBJEKATA",
+    "Šifra vrste matičnog korisnika objekta",
+    "PRIMERI vrsta matičnih korisnika objekta = vrsta budžeta iz koga se finansiraju operativni troškovi objekata",
+    "O",
+    "Opština",
+    "G",
+    "Grad",
+    "REP",
+    "Republika",
+    "POK",
+    "Pokrajina",
+    "JKP",
+    "Javno komunalno preduzeće",
+    "JP",
+    "Javno preduzeće",
+    "INST",
+    "Ostale institucije i ustanove",
+    "ORG",
+    "Organizacije",
+    "KOM",
+    "Komercijalni objekti",
+    "PRIVAT",
+    "Stambeni objekti",
+    "OST",
+    "Ostalo",
+    "Način definisanja matičnog korisnika objekta",
+    "Vrsta matičnog korisnika objekta = vrsta budžeta iz kojeg se finansiraju operativni troškovi objekata",
+    "Primeri konkretnih matičnih korisnika objekta",
+    "Opština/gradska opština",
+    "Kula",
+    "Vračar",
+    "Brus",
+    "Grad Beograd",
+    "Sekretarijat za obrazovanje",
+    "Sekretarijat za kulturu",
+    "Republika",
+    "Ministarstvo rudarstva i energetike",
+    "Ministarstvo zdravlja",
+    "Ministarstvo odbrane",
+    "Republička direkcija za …",
+    "Republička agencija za …",
+    "Pokrajina",
+    "Pokrajinski sekretarijat za …",
+    "Pokrajinski sekretarijat za …",
+    "Javno komunalno preduzeće",
+    "Javno komunalno preduzeće „Beogradske elektraneˮ, Beograd",
+    "Javno komunalno preduzeće „Beogradski vodovod i kanalizacijaˮ, Beograd kanalizacija",
+    "Javno preduzeće",
+    "Javno preduzeće „Elektroprivreda Srbijeˮ, Beograd",
+    "Javno preduzeće za gazdovanje šumama „Srbijašumeˮ sa p.o. Beograd",
+    "Ostale institucije i ustanove",
+    "Privredna komora Srbije",
+    "Organizacije",
+    "Auto-moto savez Srbije",
+    "Komercijalni objekti*",
+    "Osiguravajuće društvo „hh”",
+    "* Opciono"
+   ]
+  }
+ ]
+}

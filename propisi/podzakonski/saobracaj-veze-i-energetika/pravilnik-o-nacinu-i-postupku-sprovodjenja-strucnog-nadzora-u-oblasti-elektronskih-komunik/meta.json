@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-sprovodjenja-strucnog-nadzora-u-oblasti-elektronskih-komunik",
+  "naziv": "Pravilnik o načinu i postupku sprovođenja stručnog nadzora u oblasti elektronskih komunikacija",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar informisanja i telekomunikacija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "161"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa3b92dc-b5dd-4b50-b379-5b5d69e42602",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa3b92dc-b5dd-4b50-b379-5b5d69e42602?lawActId=437702",
+    "pis_guid": "fa3b92dc-b5dd-4b50-b379-5b5d69e42602",
+    "pis_id": 437702,
+    "verzija_guid": "e09602a6-d7f7-43e7-80dc-e1ce54e756fb",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/84/1",
+    "glasnici_u_pis": [
+      "84/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0cff75d7f64d7df5b6f7d107c617ff8cf9e985c8af807e52b969fc7262651e3e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

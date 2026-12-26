@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-registra-javnih-glasila",
+  "naziv": "Pravilnik o načinu vođenja Registra javnih glasila",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 14b Zakona o javnom informisanju („Službeni glasnik RS”, br. 43/03, 61/05 i 71/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-10-06"
+    },
+    {
+      "broj": "86/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5088616a-6050-43ce-abef-77ea5680a2a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5088616a-6050-43ce-abef-77ea5680a2a2?lawActId=394788",
+    "pis_guid": "5088616a-6050-43ce-abef-77ea5680a2a2",
+    "pis_id": 394788,
+    "verzija_guid": "04561D0A-6F80-4A8E-BD9F-3D2B2DAEFDC4",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/82/2",
+    "glasnici_u_pis": [
+      "82/2009",
+      "86/2009"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "770cab66b6ed95d596aa1d2379a6374d557b5cfba9fdb44b94ea02c754e3b927",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

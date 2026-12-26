@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eu-o-sprovodjenju-broj-875-2011-od-31-avgusta-2011-godine-u-vezi-sa-svrsta",
+  "naziv": "Uredba Komisije (EU) o sprovođenju broj 875/2011 od 31. avgusta 2011. godine u vezi sa svrstavanjem određenih roba prema Kombinovanoj nomenklaturi",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.16 Propisi objavljeni u 2011. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5f01fd8-6bfa-44e7-82fb-383cb6ac390d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5f01fd8-6bfa-44e7-82fb-383cb6ac390d?lawActId=417497",
+    "pis_guid": "a5f01fd8-6bfa-44e7-82fb-383cb6ac390d",
+    "pis_id": 417497,
+    "verzija_guid": "50EF5DAB-8D57-4AFC-84BE-A32575D5F51C",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2011/76/3",
+    "glasnici_u_pis": [
+      "76/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "00eddf7bcc5cfad730f215d1804c22c4786cf7712d1c74d77d2cd434b9946247",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-zajednickim-pravilima-za-dodelu-slotova-i-uskladjivanju-redova-letenja-na-aero",
+  "naziv": "Pravilnik o zajedničkim pravilima za dodelu slotova i usklađivanju redova letenja na aerodromima",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Direktorata civilnog vazduhoplovstva Republike Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vazdusnom-saobracaju",
+      "clanovi": [
+        "237",
+        "265"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c9844a9-51b7-42d7-bfe7-5d6adc9ff65e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c9844a9-51b7-42d7-bfe7-5d6adc9ff65e?lawActId=413645",
+    "pis_guid": "6c9844a9-51b7-42d7-bfe7-5d6adc9ff65e",
+    "pis_id": 413645,
+    "verzija_guid": "695479D5-3386-4F29-9525-5106CF2DFD15",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2014/10/2",
+    "glasnici_u_pis": [
+      "10/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2acb603343a0c6019084bc83c9b4787f6b4cb2fc48526d38414fc6ba32562829",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

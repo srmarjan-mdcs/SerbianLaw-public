@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-informaciono-komunikacionom-sistemu-za-priredjivanje-posebnih-igara-na-srecu-n",
+  "naziv": "Pravilnik o informaciono-komunikacionom sistemu za priređivanje posebnih igara na sreću na automatima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-igrama-na-srecu",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "152/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b8eea14-a39f-4610-a67e-5d8a70425965",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b8eea14-a39f-4610-a67e-5d8a70425965?lawActId=431295",
+    "pis_guid": "0b8eea14-a39f-4610-a67e-5d8a70425965",
+    "pis_id": 431295,
+    "verzija_guid": "D27C95A2-2136-4FBB-BEBA-2EFFCEAE1B69",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/152/9",
+    "glasnici_u_pis": [
+      "152/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd383802e6c0798e537944f7d2c9b52ec1330bdaa9a0e38e10d7042c4cb06958",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,2332 @@
+{
+ "akt": "pravilnik-o-radionicama-za-tahografe",
+ "verzija": "61/2022",
+ "uvod": [
+  "Na osnovu člana 31. stav 10, člana 33. stav 9. i člana 42. stav 7. Zakona o radnom vremenu posade vozila u drumskom prevozu i tahografima („Službeni glasnik RS”, br. 96/15 i 95/18),",
+  "Ministar građevinarstva, saobraćaja i infrastrukture donosi",
+  "PRAVILNIK",
+  "o radionicama za tahografe",
+  "\"Službeni glasnik RS\", br. 118 od 9. decembra 2021, 61 od 26. maja 2022."
+ ],
+ "sluzbeni_glasnik": [
+  "118/2021",
+  "61/2022"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se: bliži opis poslova radionice; sadržina Uverenja o ispravnosti tahografa i informativne nalepnice; način vođenja evidencije o poslovima radionice; uslovi koje mora da ispuni privredno društvo, odnosno javno preduzeće; način dokazivanja ispunjavanja uslova; sadržina zahteva za izdavanje, produžetak i izmenu dozvole radionice za tahografe (u daljem tekstu: dozvola); sadržina i način vođenja evidencije o radionicama za tahografe i tehničarima.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Definicije",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrazi korišćeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-1",
+       "tekst": "1) Senzor kretanja je deo tahografa koji obezbeđuje signal koji predstavlja brzinu vozila i/ili pređeni put;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-2",
+       "tekst": "2) Nezavisni izvor signala kretanja (IMS) je dodatni i nezavisni izvor signala koji tahografu obezbeđuje podatak o kretanju vozila;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-3",
+       "tekst": "3) Konstanta tahografa je brojčana vrednost koja je jednaka vrednosti ulaznih signala neophodnih za prikaz i evidentiranje pređenog puta od jednog kilometra i izražava se ili u broju impulsa po kilometru (k = … imp/km) ili u broju obrtaja po kilometru (k = … obr/km);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-4",
+       "tekst": "4) Karakteristični koeficijent vozila je brojčana vrednost koja je jednaka broju izlaznih signala koji emituje deo vozila koji je povezan sa tahografom (glavno vratilo menjačkog prenosnika) dok vozilo prelazi put od jednog kilometra i izražava se ili u broju impulsa po kilometru (w = … imp/km) ili broju obrtaja po kilometru (w = … obr/km);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-5",
+       "tekst": "5) Efektivni obim točkova je prosečan pređeni put koji pređu točkovi na pogonskoj osovini tokom jednog punog obrtaja i izražava se na sledeći način: „l = … mm”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-6",
+       "tekst": "6) Univerzalno vreme (UTC) je vreme koje odgovara nultoj vremenskoj zoni, odnosno vremenu po meridijanu Griniča, a po kome se evidentiraju aktivnosti vozača na digitalnom tahografu;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-7",
+       "tekst": "7) Adapter je deo tahografa, različit od nezavisnog izvora signala kretanja (IMS), koji obezbeđuje signal koji predstavlja brzinu vozila i/ili pređeni put i koji se:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-7/pt-1",
+         "tekst": "(1) ugrađuje i koristi samo u vozilima vrste M1 i N1,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-7/pt-2",
+         "tekst": "(2) ugrađuje u slučaju da ne postoji tehnička mogućnost ugradnje nijednog drugog senzora kretanja koji zadovoljava zahteve AETR sporazuma,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-7/pt-3",
+         "tekst": "(3) ugrađuje između jedinice u vozilu i mesta generisanja signala brzine vozila i/ili pređenog puta integrisanim senzorima ili alternativnim vezama;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-8",
+       "tekst": "8) Generacija tahografa označava skup karakteristika tahografa, u pogledu konstrukcije i funkcionalnosti, propisanih AETR sporazumom, odnosno Uredbom (EU) broj 165/2014 Evropskog parlamenta i Saveta i Sprovedbenom Uredbom Komisije (EU) broj 2016/799 koje važe ili su važile u određenom vremenskom periodu;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-9",
+       "tekst": "9) GNSS prijemnik je elektronski uređaj jedinice u vozilu „smartˮ tahografa koji prima i digitalno obrađuje signale od jednog ili više globalnih satelitskih navigacionih sistema u cilju obezbeđivanja informacije o poziciji, brzini i vremenu i može biti izveden kao unutrašnji ili spoljašnji uređaj;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1/t-10",
+       "tekst": "10) Uređaj za daljinsku komunikaciju kratkog dometa (DSRC modul) je uređaj na jedinici u vozilu „smart” tahografa koji se koristi za razmenu podataka u cilju vršenja nadzora na putu."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "1. Ugradnja tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao ugradnje tahografa u motorno vozilo vrši tehničar zaposlen u radionici za tahografe (u daljem tekstu: radionica) koja vrši ugradnju, u skladu sa uputstvom proizvođača tahografa odnosno smernicama proizvođača motornog vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-1"
+    },
+    {
+     "tekst": "Jedinica u vozilu se mora ugraditi u vozilo na način da vozač iz svog sedišta može jasno da vidi brzinomer, odometar i sat, a da istovremeno svi delovi tih instrumenata, uključujući i elemente prenosa, budu zaštićeni od slučajnog oštećenja.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-2"
+    },
+    {
+     "tekst": "Tahograf namenjen za ugradnju u vozilo mora, u pogledu konstrukcije i funkcionalnosti, da zadovoljava zahteve propisane AETR sporazumom, odnosno Uredbom (EU) broj 165/2014 Evropskog parlamenta i Saveta i Sprovedbenom Uredbom Komisije (EU) broj 2016/799 i da u pogledu tačnosti prikazivanja i beleženja ispunjava zahteve najveće dozvoljene greške date u tački 1) Priloga 1 – NAJVEĆE DOZVOLJENE GREŠKE, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo i da u pogledu generacije tahografa zadovoljava zahteve propisane za ugradnju, odnosno zamenu dela tahografa iz Priloga 2 – Zahtevi u pogledu generacije tahografa, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-3"
+    },
+    {
+     "tekst": "Serijski broj tahografa, određen od proizvođača tahografa, jednoznačno određuje svaki pojedinačni tahograf.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-4"
+    },
+    {
+     "tekst": "Pri ugradnji tahografa u vozilo mora se izvršiti prilagođavanje konstante tahografa „k” i karakterističnog koeficijenta vozila „w”.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-5"
+    },
+    {
+     "tekst": "Vozila sa dva ili više prenosna odnosa zadnje osovine moraju da imaju takvu preklopnu napravu kojom se automatski obezbeđuje prilagođavanje različitih prenosnih odnosa sa prenosnim odnosom kome je tahograf prilagođen pri ugradnji.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-6"
+    },
+    {
+     "tekst": "Prilikom ugradnje tahografa u vozila vrste M1 i N1 gde ne postoji tehnička mogućnost priključenja senzora kretanja na menjački prenosnik, ugrađuje se adapter što je bliže moguće onom delu vozila koji daje ulazne impulse.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-7"
+    },
+    {
+     "tekst": "Radionica koja je izvršila ugradnju tahografa u vozila vrste M1 i N1 postavlja dodatnu informativnu nalepnicu pored informativne nalepnice tahografa koja od podataka sadrži najmanje sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-8/t-1",
+       "tekst": "1) deo vozila gde je ugrađen adapter, ukoliko postoji;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-8/t-2",
+       "tekst": "2) deo vozila gde je senzor kretanja ugrađen, ako nije priključen na menjački prenosnik ili ako se adapter ne koristi;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-8/t-3",
+       "tekst": "3) opis boje kabla koji povezuje adapter i deo vozila sa kojeg se obezbeđuju ulazni impulsi brzine i/ili pređenog puta, za digitalne tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-8/t-4",
+       "tekst": "4) serijski broj senzora kretanja u adapteru, za digitalne tahografe."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-8"
+    },
+    {
+     "tekst": "Posao ugradnje tahografa podrazumeva i sačinjavanje Zapisnika o ugradnji i opravci tahografa čiji je sadržaj i izgled dat na Obrascu 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-9"
+    },
+    {
+     "tekst": "Podatke iz Zapisnika o ugradnji i opravci tahografa radionica unosi u informacioni sistem Agencije za bezbednost saobraćaja (u daljem tekstu: Agencija) i pridružuje, ukoliko je potrebno, fotografije sačinjene prilikom ugradnje tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-3/st-10"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "2. Aktivacija tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao aktivacije podrazumeva, nakon ugradnje tahografa u vozilo, aktiviranje funkcije evidentiranja i čuvanja podataka kod digitalnog tahografa korišćenjem kartice radionice.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "3. Kontrola tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao kontrole podrazumeva utvrđivanje stanja tahografa kako bi se, pre pristupanja ugradnji novog ili opravljenog tahografa, odnosno pregledu tahografa, utvrdilo da li tahograf, odnosno vozilo zadovoljava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-1",
+       "tekst": "1) da na svim mestima navedenim u članu 15. stav 1. tač. 1) do 5) ovog pravilnika, za analogne tahografe, odnosno u članu 15. stav 2. tač. 2) do 4) ovog pravilnika, za digitalne tahografe, postoje neoštećene, jednoobrazne i važeće plombe sa žigom za pregled tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-2",
+       "tekst": "2) da na mestima koja sprečavaju otvaranje kućišta tahografa postoje neoštećene, jednoobrazne i važeće plombe sa originalnim žigom proizvođača tahografa ili žigom za opravku tahografa ili žigom za prvo overavanje tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-3",
+       "tekst": "3) da ne postoji uređaj ili naprava za manipulaciju koji može da dovede do neovlašćene izmene signala ili podataka sa tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-4",
+       "tekst": "4) da se serijski broj tahografa, odnosno senzora kretanja sa natpisne pločice i iz memorije tahografa, odnosno senzora kretanja podudaraju, za tahografe, odnosno senzore kretanja kod kojih je to primenljivo;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-5",
+       "tekst": "5) da vozilo ima, u skladu sa propisima, ugrađen i uključen ispravan graničnik brzine i da je graničnik brzine odgovarajuće podešen;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-6",
+       "tekst": "6) da tahograf ugrađen u vozilo, u pogledu generacije i verzije tahografa, zadovoljava zahteve propisane za kontrolu i pregled tahografa iz Priloga 2 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-7",
+       "tekst": "7) da stanje ukupnog pređenog puta na odometru nije manje od poslednjeg dostupnog podatka o ukupnom pređenom putu tog vozila u informacionom sistemu;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1/t-8",
+       "tekst": "8) da na adapteru i njegovim spojevima postoje neoštećene plombe za pregled tahografa, za vozila vrste M1 i N1."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-1"
+    },
+    {
+     "tekst": "U slučaju da se u postupku kontrole utvrdi da tahograf, odnosno vozilo ne zadovoljava neki od uslova iz stava 1. tač. 2)–7) ovog člana radionica neće pristupiti pregledu tahografa dok se utvrđena nepravilnost ne otkloni.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-2"
+    },
+    {
+     "tekst": "Posao kontrole podrazumeva i sačinjavanje Zapisnika o kontroli tahografa ukoliko je u postupku kontrole utvrđeno da nije zadovoljen neki od uslova iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-3"
+    },
+    {
+     "tekst": "Sadržaj i izgled Zapisnika o kontroli tahografa dat je na Obrascu 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-4"
+    },
+    {
+     "tekst": "Podatke iz Zapisnika o kontroli tahografa radionica unosi u informacioni sistem Agencije i pridružuje, ukoliko postoje, sačinjene fotografije utvrđenih nepravilnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-5/st-5"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Pregled analognog tahografa",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao pregleda analognog tahografa podrazumeva preduzimanje radnji kojima se, na praznom, tehnički ispravnom vozilu sa pravilno podešenim pritiskom u pneumaticima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-1",
+       "tekst": "1) vrši spoljašnji pregled i identifikacija tahografa, kojima se utvrđuje da li tahograf u pogledu izgleda, natpisa i oznaka odgovara tipskim karakteristikama, tj. da li postoji natpisna pločica, da li na tahografu postoje mehanička oštećenja (npr. brave, skale, odometra, prednje maske), postojanje i ispravnost sijalice za osvetljenje skale i drugih propisanih sastavnih delova tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-2",
+       "tekst": "2) vrši određivanje karakterističnog koeficijenta vozila „w”, na poligonu sa mernom stazom ili na valjcima, i merenje efektivnog obima točkova „l”, sa odgovarajućim tahografskim listićima umetnutim u tahograf koji je podešen na zvanično vreme u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-3",
+       "tekst": "3) testira probni rad, odnosno vrši provera rada tahografa (otklon kazaljke u celom opsegu skale, rad odometra, ispravnost signalizacije tahografa, provera autodijagnostike, ispravno funkcionisanje uređaja za promenu aktivnosti vozača, ispravno funkcionisanje dodatnih sklopova u tahografu i dr.), sa odgovarajućim tahografskim listićima umetnutim u tahograf koji je podešen na zvanično vreme u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-4",
+       "tekst": "4) sa tahografom podešenim na 3:00 časa i odgovarajućim tahografskim listićima umetnutim u tahograf otpočinje provera usklađenosti satnog mehanizma i pisača, provera satnog mehanizma, brzinomera i odometra, odnosno utvrđuje da li je prikaz vremena, brzine i pređenog puta u okviru najveće dozvoljene greške date u tački 1), podtačka (1) Priloga 1 i formira ispitni dijagram u automatskom režimu rada uređaja za merenje brzine i pređenog puta ili ručno, ukoliko uređaj nema tu opciju, radi provere beleženja tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-5",
+       "tekst": "5) upotrebom sredstva za kontrolu zapisa (šablonom) proverava beleženje tahografa, odnosno da li je beleženje ispravno i da li se na tahografskom listiću zapis svih pisača, u istom trenutku vremena, nalazi unutar ucrtanih polja tolerancije sredstva za kontrolu zapisa (šablona). Beleženje brzine je ispravno ako je zapis brzine unutar ucrtanog polja za granice dozvoljene greške za tu mernu tačku. Beleženje radnih aktivnosti je ispravno ako se radijalne linije koje odgovaraju oznakama radnih aktivnosti nalaze unutar odgovarajućeg ucrtanog polja na šablonu u zavisnosti od tipa tahografa i ako imaju odgovarajuću debljinu zapisa. Beleženje pređenog puta je ispravno ako je linija za beleženje pređenog puta testerasta sa oštrim vrhovima i ako se dužina pređenog puta očitana sa odometra, u granicama ±1%, podudara sa dužinom pređenog puta označenom na tahografskom listiću. Satni mehanizam i pisač su usklađeni ako je zapis na listiću u granicama ±5 min u odnosu na vreme na tahografu;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-6",
+       "tekst": "6) vrši usklađivanje karakterističnog koeficijenta vozila „w” i konstante tahografa „k”, što podrazumeva podešavanje kojim se postiže da odstupanje „k” od „w”, posle ugradnje u vozilo, nije veće od ±2%;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1/t-7",
+       "tekst": "7) obavlja probna vožnja sa tahografom podešenim na zvanično vreme u Republici Srbiji i sa tahografskim listićima koji su bili u tahografu od početka pregleda umetnutim u tahograf. U toku probne vožnje se proverava funkcionisanje tahografa, signalizatora, indikatora na instrument tabli vozila i ručnih komandi na uređaju za upravljanje. Poslovi radionice u vezi sa radnjama probne vožnje podrazumevaju i to da se nakon probne vožnje izvade tahografski listići, izvrši njihova vizuelna kontrola i u odgovarajući zapisnik o pregledu tahografa upiše stanje na odometru, a u tahograf se vrate tahografski listići sa kojima je vozilo primljeno na pregled overeni pečatom radionice."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-1"
+    },
+    {
+     "tekst": "Pri pregledu tahografa na vozilima vrste M1 i N1 koja koriste adapter, vrše se i provere da li adapter ima odgovarajuću oznaku odobrenja tipa (slovo „e”, karakterističnu brojčanu oznaku države koja je dala odobrenje i broj odobrenja tipa) i da li su plombe na adapteru i njegovim spojevima neoštećene.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-2"
+    },
+    {
+     "tekst": "Na ispravan analogni tahograf, čija podešavanja odgovaraju parametrima vozila i sa kojim nije povezan uređaj ili naprava za manipulaciju, radionica postavlja plombe sa žigom za pregled tahografa na svim mestima navedenim u članu 15. stav 1. tač. 1)–5) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-3"
+    },
+    {
+     "tekst": "Posao pregleda analognog tahografa podrazumeva i sačinjavanje Zapisnika o pregledu analognog tahografa čiji je sadržaj i izgled dat na Obrascu 3, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-4"
+    },
+    {
+     "tekst": "Uz Zapisnik o pregledu analognog tahografa prilažu se i čuvaju odgovarajući tahografski listići koji su korišćeni prilikom pregleda tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-5"
+    },
+    {
+     "tekst": "Podatke iz Zapisnika o pregledu analognog tahografa radionica unosi u informacioni sistem Agencije i uz njih pridružuje odgovarajuće fotografije tahografa i vozila sačinjene prilikom pregleda.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-6/st-6"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Pregled digitalnog tahografa",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao pregleda digitalnog tahografa podrazumeva preduzimanje radnji kojima se, u skladu sa uputstvom proizvođača za dati tip, na praznom, tehnički ispravnom vozilu sa pravilno podešenim pritiskom u pneumaticima vrši najmanje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-1",
+       "tekst": "1) identifikacija i spoljašnji pregled tahografa kojima se utvrđuje da li tahograf ima natpisnu pločicu i da li se podaci sa natpisne pločice i sa ispisa tehničkih podataka iz memorije tahografa podudaraju, kao i da li na tahografu postoje mehanička oštećenja (npr. displej, tasteri, interfejs, štampač);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-2",
+       "tekst": "2) provera da li je ugrađen odgovarajući senzor kretanja i ispravan i uključen nezavisni izvor signala kretanja (IMS) u skladu sa zahtevima propisanim za kontrolu i pregled tahografa iz Priloga 2 ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-3",
+       "tekst": "3) provera, na poligonu, da li je ugrađen ispravan, uključen i uparen GNSS prijemnik, za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-4",
+       "tekst": "4) provera da li je ugrađen ispravan, uključen i uparen uređaj za daljinsku komunikaciju, koristeći uređaj za proveru tačnosti uređaja za daljinsku komunikaciju kratkog dometa (DSRC modul), za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-5",
+       "tekst": "5) štampanje i analiza ispisa događaja i grešaka sa tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-6",
+       "tekst": "6) zamena baterije, za jedinice u vozilu kod kojih je zamena predviđena;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-7",
+       "tekst": "7) provera integriteta sistema digitalnog tahografa prilikom koje se: vrši vizuelni pregled senzora kretanja i jedinice u vozilu i proverava da li se serijski brojevi senzora kretanja sa ispisa na početku i kraju provere integriteta podudaraju;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-8",
+       "tekst": "8) provera podešenosti univerzalnog vremena (UTC) na tahografu i njegovo podešavanje, ukoliko je potrebno;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-9",
+       "tekst": "9) provera brzinomera i odometra, odnosno utvrđivanje da li prikaz vremena, brzine i pređenog puta ispunjava zahteve najveće dozvoljene greške date u tački 1), podtačka (2) Priloga 1;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-10",
+       "tekst": "10) određivanje karakterističnog koeficijenta vozila „w” na poligonu sa mernom stazom ili na valjcima, i merenje efektivnog obima točkova „l”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-11",
+       "tekst": "11) kalibracija tahografa, kojom se ažuriraju ili potvrđuju parametri vozila i postiže izjednačavanje konstante tahografa „k” i karakterističnog koeficijenta vozila „w”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1/t-12",
+       "tekst": "12) štampanje ispisa tehničkih podataka radi provere podataka o izvršenoj kalibraciji."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-1"
+    },
+    {
+     "tekst": "Na ispravan digitalni tahograf, čija podešavanja odgovaraju parametrima vozila i sa kojim nije povezan uređaj ili naprava za manipulaciju, radionica postavlja plombe sa žigom za pregled tahografa na svim mestima navedenim u članu 15. stav 2. tač. 2) i 4) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, na ispravan „smartˮ tahograf čija podešavanja odgovaraju parametrima vozila i sa kojim nije povezan uređaj ili naprava za manipulaciju radionica postavlja plombe koje imaju odobrenje tipa sa utisnutim žigom za pregled tahografa na svim mestima navedenim u članu 15. stav 2. tač. 2) i 3) ovog pravilnika i plombu sa žigom za pregled tahografa na mestu navedenom u članu 15. stav 2. tačka 4) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-3"
+    },
+    {
+     "tekst": "Pri pregledu tahografa na vozilima vrste M1 i N1 koja koriste adapter, vrše se i sledeće provere:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-4/t-1",
+       "tekst": "1) da adapter ima odgovarajuću oznaku odobrenja tipa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-4/t-2",
+       "tekst": "2) da su plombe na adapteru i njegovim spojevima neoštećene;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-4/t-3",
+       "tekst": "3) da je adapter ugrađen kako je navedeno na dodatnoj informativnoj nalepnici iz člana 3. ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-4/t-4",
+       "tekst": "4) da je adapter ugrađen na način koji je predvideo proizvođač adaptera, odnosno proizvođač vozila."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-4"
+    },
+    {
+     "tekst": "Tehničar radionice najmanje jednom u 30 dana vrši preuzimanje i skladištenje podataka o izvršenim kalibracijama sa kartice radionice na računar sa odgovarajućim softverom za čuvanje podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-5"
+    },
+    {
+     "tekst": "Posao pregleda digitalnog tahografa podrazumeva i sačinjavanje Zapisnika o kalibraciji digitalnog tahografa čiji je sadržaj i izgled dat na Obrascu 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-6"
+    },
+    {
+     "tekst": "Posao pregleda „smartˮ tahografa podrazumeva i sačinjavanje Zapisnika o pregledu „smartˮ tahografa čiji je sadržaj i izgled dat na Obrascu 5, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-7"
+    },
+    {
+     "tekst": "Uz Zapisnik o kalibraciji digitalnog tahografa, odnosno Zapisnika o pregledu „smartˮ tahografa prilažu se i čuvaju odgovarajući ispisi koji su sačinjeni prilikom pregleda tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-8"
+    },
+    {
+     "tekst": "Podatke iz Zapisnika o kalibraciji digitalnog tahografa, odnosno Zapisnika o pregledu „smartˮ tahografa radionica unosi u informacioni sistem Agencije i uz njih pridružuje odgovarajuće fotografije tahografa i vozila sačinjene prilikom pregleda.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-7/st-9"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Kontrolni pregled tahografa",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao kontrolnog pregleda tahografa, nakon upućivanja od strane nadzornog organa na putu, obuhvata kontrolu i pregled tahografa na vozilu u zatečenom stanju, kao i proveru da li se podaci sa informativne nalepnice tahografa slažu sa stvarnim stanjem na vozilu, odnosno tahografu.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-1"
+    },
+    {
+     "tekst": "Posao kontrolnog pregleda tahografa podrazumeva i sačinjavanje Zapisnika o pregledu analognog tahografa ili Zapisnika o kalibraciji digitalnog tahografa ili Zapisnika o pregledu „smartˮ tahografa, odnosno izdavanje Uverenja o ispravnosti tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-2"
+    },
+    {
+     "tekst": "Prilikom vršenja kontrolnog pregleda tahografa na vozilu koje nije prazno, kada se određuje karakteristični koeficijent vozila potrebno je umanjiti dužinu merne staze za korekcijski faktor:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3/t-1",
+       "tekst": "1) za poluopterećeno vozilo:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3/t-1/pt-1",
+         "tekst": "(1) – 0,3% za radijalne pneumatike,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3/t-1/pt-2",
+         "tekst": "(2) – 0,6% za ostale pneumatike;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3/t-2",
+       "tekst": "2) za vozilo pod punim opterećenjem:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3/t-2/pt-1",
+         "tekst": "(1) – 0,6% za radijalne pneumatike,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3/t-2/pt-2",
+         "tekst": "(2) – 1,2% za ostale pneumatike."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-3"
+    },
+    {
+     "tekst": "Ukoliko se prilikom kontrolnog pregleda utvrdi da tahograf, odnosno vozilo ne zadovoljava neki od uslova člana 5. stav 1. ovog pravilnika, odnosno da se dimenzije pneumatika sa informativne nalepnice tahografa ne slažu sa stvarnim stanjem na vozilu sačinjava se Zapisnik o kontroli tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-8/st-4"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju zamene jedinice u vozilu, odnosno ugradnje tahografa, odometar na jedinici u vozilu koja se postavlja se podešava na vrednost ukupnog pređenog puta sa prethodne jedinice u vozilu, odnosno na vrednost sa prikazivača ukupnog pređenog puta sa vozila ukoliko ne postoji jedinica u vozilu i postavlja se nalepnica na kojoj su upisani datum podešavanja odometra, prethodno stanje na odometru, podešeno stanje na odometru i oznaka žiga za opravku tahografa radionice koja je izvršila zamenu jedinice u vozilu, odnosno ugradnju tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-9/st-1"
+    },
+    {
+     "tekst": "Ako ne postoji podatak o ukupnom pređenom putu na vozilu, odnosno tahografu, stanje na odometru se podešava na poslednji dostupni podatak o ukupnom pređenom putu tog vozila u informacionom sistemu, odnosno prema pismenoj izjavi vlasnika, odnosno korisnika vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Informativna nalepnica tahografa i uverenje o ispravnosti tahografa",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak pregleda tahografa završava se izdavanjem uverenja o ispravnosti tahografa i postavljanjem informativne nalepnice tahografa i nalepnice sa konstantom tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-10/st-1"
+    },
+    {
+     "tekst": "Uverenje o ispravnosti tahografa izdaje se na osnovu zapisnika o pregledu analognog tahografa, odnosno zapisnika o kalibraciji digitalnog tahografa, odnosno zapisnika o pregledu „smartˮ tahografa ne starijeg od 30 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-10/st-2"
+    },
+    {
+     "tekst": "Uverenje o ispravnosti tahografa se za analogne tahografe izdaje sa rokom važenja od jedne godine, a za digitalne tahografe sa rokom važenja od dve godine, od dana pregleda tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-10/st-3"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Informativna nalepnica tahografa postavlja se na vozilo na lako uočljivom i dostupnom mestu.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-1"
+    },
+    {
+     "tekst": "Nalepnica sa konstantom tahografa postavlja se na kućište tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-2"
+    },
+    {
+     "tekst": "Preko informativne nalepnice tahografa i nalepnice sa konstantom tahografa postavlja se providna zaštitna folija.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-3"
+    },
+    {
+     "tekst": "Informativna nalepnica tahografa od podatka sadrži najmanje sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-1",
+       "tekst": "1) naziv, adresu i oznaku žiga za pregled tahografa radionice koja potvrđuje ispravnost tahografa i njegovu pravilnu ugradnju;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-2",
+       "tekst": "2) efektivni obim točkova, u obliku „l = … mm”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-3",
+       "tekst": "3) dimenzije pneumatika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-4",
+       "tekst": "4) konstantu tahografa, u obliku „k = … imp/km” ili „k = … obr/km”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-5",
+       "tekst": "5) karakteristični koeficijent vozila, u obliku „w = … imp/km” ili „w = … obr/km”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-6",
+       "tekst": "6) identifikacionu oznaku vozilu (VIN);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-7",
+       "tekst": "7) serijski broj tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-8",
+       "tekst": "8) datum pregleda, kada je određen karakteristični koeficijent vozila i izmeren efektivni obim točkova;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-9",
+       "tekst": "9) brzinu propisana za tu vrstu vozila, u obliku „V = … km/h”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-10",
+       "tekst": "10) informaciju o prisutnosti GNSS prijemnika kao spoljašnjeg uređaja, za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-11",
+       "tekst": "11) serijski broj GNSS prijemnika kao spoljašnjeg uređaja, za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-12",
+       "tekst": "12) serijski broj uređaja za daljinsku komunikaciju, za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4/t-13",
+       "tekst": "13) oznake na plombama na tahografu."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-11/st-4"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "4. Pregled tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uverenje o ispravnosti tahografa od podataka sadrži najmanje sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-1",
+       "tekst": "1) o radionici:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-1/pt-1",
+         "tekst": "(1) naziv,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-1/pt-2",
+         "tekst": "(2) adresa,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-1/pt-3",
+         "tekst": "(3) oznaka žiga za pregled tahografa;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-2",
+       "tekst": "2) o vlasniku/korisniku vozilu:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-2/pt-1",
+         "tekst": "(1) ime i prezime, odnosno naziv,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-2/pt-2",
+         "tekst": "(2) adresa;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3",
+       "tekst": "3) o vozilu:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-1",
+         "tekst": "(1) identifikaciona oznaka vozila (VIN),"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-2",
+         "tekst": "(2) registarska oznaka,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-3",
+         "tekst": "(3) marka (proizvođač), komercijalna oznaka i tip,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-4",
+         "tekst": "(4) efektivni obim točkova, u obliku „l = … mm”,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-5",
+         "tekst": "(5) karakteristični koeficijent vozila, u obliku „w = … imp/km” ili „w = … obr/km”,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-6",
+         "tekst": "(6) dimenzije pneumatika,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-7",
+         "tekst": "(7) pritisak u pogonskim pneumaticima,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-3/pt-8",
+         "tekst": "(8) brzina propisana za tu vrstu vozila, u obliku „V = … km/h”;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4",
+       "tekst": "4) o tahografu:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-1",
+         "tekst": "(1) proizvođač i tip,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-2",
+         "tekst": "(2) serijski broj,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-3",
+         "tekst": "(3) konstanta tahografa, u obliku „k = … imp/km” ili „k = … obr/km”,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-4",
+         "tekst": "(4) merni opseg,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-5",
+         "tekst": "(5) informaciju o prisutnosti GNSS prijemnika kao spoljašnjeg uređaja, za „smartˮ tahografe,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-6",
+         "tekst": "(6) serijski broj GNSS prijemnika kao spoljašnjeg uređaja, za „smartˮ tahografe,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-7",
+         "tekst": "(7) serijski broj uređaja za daljinsku komunikaciju, za „smartˮ tahografe,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-4/pt-8",
+         "tekst": "(8) oznake na plombama na tahografu;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-5",
+       "tekst": "5) o pregledu tahografa:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-5/pt-1",
+         "tekst": "(1) datum pregleda tahografa, kada je određen karakteristični koeficijent vozila i izmeren efektivni obim točkova,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-5/pt-2",
+         "tekst": "(2) broj kartice radionice kojom je izvršen pregled digitalnog tahografa,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1/t-5/pt-3",
+         "tekst": "(3) potpis tehničara koji je izvršio pregled."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-1"
+    },
+    {
+     "tekst": "Za štampanje uverenja o ispravnosti tahografa, radionica koristi informacioni sistem Agencije.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-2"
+    },
+    {
+     "tekst": "Uverenje o ispravnosti tahografa i informativna nalepnica tahografa štampa se na numerisanom i zaštićenom obrascu koji radionicama izdaje Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-12/st-3"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "5. Opravka tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao opravke analognog tahografa podrazumeva preduzimanje radnji kojima se, nakon utvrđene neispravnosti tahografa ili oštećenja, odnosno nepostojanja jedne ili više plombi sa originalnim žigom proizvođača tahografa ili sa žigom radionice za opravku tahografa, tahograf, uz upotrebu originalnih rezervnih delova koji moraju odgovarati tipu tahografa i prema uputstvu proizvođača, dovodi u ispravno stanje.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-13/st-1"
+    },
+    {
+     "tekst": "Posao opravke digitalnog tahografa podrazumeva preduzimanje samo onih radnji, odnosno one vrste opravki koje je predvideo proizvođač digitalnog tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-13/st-2"
+    },
+    {
+     "tekst": "Posao opravke tahografa podrazumeva i sačinjavanje Zapisnika o ugradnji i opravci tahografa čiji je sadržaj i izgled dat na Obrascu 1.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-13/st-3"
+    },
+    {
+     "tekst": "Podatke iz Zapisnika o ugradnji i opravci tahografa radionica unosi u informacioni sistem Agencije i uz njih, po potrebi, pridružuje odgovarajuću dokumentaciju i fotografije tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "6. Demontaža tahografa",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao demontaže analognog tahografa podrazumeva preduzimanje radnji, kojima se tahograf, u skladu sa uputstvom proizvođača tahografa, skida sa vozila za potrebe opravke ili zamene tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-14/st-1"
+    },
+    {
+     "tekst": "Posao demontaže digitalnog tahografa podrazumeva preduzimanje radnji, kojima se tahograf ili jedinica u vozilu, u skladu sa uputstvom proizvođača tahografa, skida sa vozila za potrebe opravke ili zamene tahografa ili jedinice u vozilu.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-14/st-2"
+    },
+    {
+     "tekst": "Tehničar vrši zamenu jedinice u vozilu, odnosno drugog dela tahografa za istu ili noviju generaciju, u skladu sa Prilogom 2.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-14/st-3"
+    },
+    {
+     "tekst": "Radionica unosi u informacioni sistem Agencije podatke o demontaži tahografa, odnosno zameni dela tahografa i uz njih pridružuje, ukoliko je potrebno, fotografije sačinjene prilikom demontaže tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-14/st-4"
+    },
+    {
+     "tekst": "Sadržaj i izgled Zapisnika o demontaži digitalnog tahografa dat je na Obrascu 6, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-14/st-5"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "7. Plombe i žigovi",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na analognom tahografu sledeći delovi moraju biti plombirani:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1/t-1",
+       "tekst": "1) krajevi voda na tahografu i veza tahografa i vozila;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1/t-2",
+       "tekst": "2) uređaj za prilagođavanje i mesto gde se on ubacuje u vod;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1/t-3",
+       "tekst": "3) preklopna naprava, kod vozila sa dva ili više prenosnih odnosa osovina;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1/t-4",
+       "tekst": "4) veze (spojevi) uređaja za prilagođavanje i preklopne naprave sa ostalim delovima tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1/t-5",
+       "tekst": "5) svaki poklopac koji omogućava pristup sredstvima za prilagođavanje konstante tahografa karakterističnom koeficijentu vozila;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1/t-6",
+       "tekst": "6) kućište tahografa na mestima na kojima su moguće intervencije koje utiču na tačnost, a koja su za taj tip tahografa određena u sertifikatu o odobrenju tipa i koja je odredio proizvođač tahografa."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-1"
+    },
+    {
+     "tekst": "Na digitalnom tahografu sledeći delovi moraju biti plombirani:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-2/t-1",
+       "tekst": "1) kućište tahografa, na mestima na kojima su moguće intervencije koje utiču na tačnost, a koja su za taj tip tahografa određena u sertifikatu o odobrenju tipa i koja je odredio proizvođač tahografa, plombom sa žigom proizvođača tahografa ili plombom sa žigom za opravku tahografa ukoliko je to predvideo proizvođač tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-2/t-2",
+       "tekst": "2) veza senzora kretanja i vozila;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-2/t-3",
+       "tekst": "3) sva mesta i spojevi na kojima su moguće intervencije koje mogu dovesti do izmena ili gubitka podataka koje ne ostaju zabeležene, plombama koje imaju odobrenje tipa, za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-2/t-4",
+       "tekst": "4) poklopac baterije, ukoliko postoji."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-2"
+    },
+    {
+     "tekst": "Na digitalnom tahografu, na vozilima vrste M1 i N1 koja koriste adapter i sledeći delovi moraju biti plombirani:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-3/t-1",
+       "tekst": "1) kućište adaptera;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-3/t-2",
+       "tekst": "2) kućište ugrađenog senzora za kućište adaptera, osim ako ugrađeni senzor nije moguće ukloniti bez oštećenja plombe (plombi) kućišta adaptera;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-3/t-3",
+       "tekst": "3) veza kućišta adaptera i vozila;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-3/t-4",
+       "tekst": "4) veza adaptera i opreme sa koje dobija ulazne impulse, na oba kraja, ukoliko je moguće."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-3"
+    },
+    {
+     "tekst": "Žig za pregled tahografa, koji se utiskuje na plombe koje se nalaze na mestima navedenim u stavu 1. tač. 1)–5) i stavu 2. tač. 2)–4) ovog člana, je u okviru kruga prečnika 7 mm, podeljen je na dve jednake polovine i u gornjoj polovini nosi oznaku „SRB 10”, a u donjoj polovini brojčanu oznaku koju Agencija dozvolom dodeljuje radionici.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-4"
+    },
+    {
+     "tekst": "Žig za opravku tahografa, koji se utiskuje na plombe koje se nalaze na mestima navedenim u stavu 1. tačka 6) i stavu 2. tačka 1) ovog člana, usklađen je unutar servisne mreže proizvođača tahografa ili njegovog predstavnika u Republici Srbiji i radionici ga dozvolom dodeljuje Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-5"
+    },
+    {
+     "tekst": "Izuzetno, u slučaju da je proizvođač tahografa prestao da postoji, na mestima navedenim u stavu 1. tačka 6) i stavu 2. tačka 1) ovog člana, radionica postavlja plombu sa utisnutim žigom za prvo overavanje tahografa koji je u okviru kruga i nosi slovno brojčanu oznaku koju radionici dodeljuje Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-6"
+    },
+    {
+     "tekst": "Izgled žiga za pregled tahografa i žiga za prvo overavanje tahografa dat je u Prilogu 3 – IZGLED ŽIGOVA, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-7"
+    },
+    {
+     "tekst": "Radionica može utisnuti na plombu samo žig koji joj je dodeljen dozvolom.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-8"
+    },
+    {
+     "tekst": "Spisak dozvolama dodeljenih žigova u Republici Srbiji Agencija objavljuje na svojoj internet stranici.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-15/st-9"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Kontrola graničnika brzine",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "8. Poslovi na graničniku brzine",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrola graničnika brzine podrazumeva vršenje radnji kojima se proverava ispravnost i podešenost graničnika brzine tako da najveća brzina vozila pri kojoj graničnik brzine ne dozvoljava odziv nakon pozitivnog dejstva na komandu ubrzanja (u daljem tekstu: limitirana brzina) ne prelazi brzinu propisanu za tu vrstu vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-16/st-1"
+    },
+    {
+     "tekst": "Kontrola graničnika brzine se sprovodi u stanju mirovanja vozila. Ukoliko je tahograf izvor signala brzine, analogni tahograf, čija podešavanja odgovaraju parametrima vozila, mora biti podešen na zvanično vreme u Republici Srbiji sa umetnutim odgovarajućim tahografskim listićima, odnosno digitalni tahograf, čija podešavanja odgovaraju parametrima vozila, mora biti podešen na univerzalno vreme (UTC) sa umetnutom karticom radionice.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-16/st-2"
+    },
+    {
+     "tekst": "Kod vozila koja su konstruktivno izvedena tako da se ne može izvršiti kontrola graničnika brzine u stanju mirovanja vozila, postavljanjem signala brzine iz tahografa, radionica proverava ispravnost i podešenost graničnika brzine na osnovu važeće potvrde o podešenoj brzini graničnika brzine (Vset) izdate od proizvođača vozila, odnosno njegovog ovlašćenog predstavnika, odnosno ovlašćenog servisa proizvođača vozila, ne starije od 15 dana.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-16/st-3"
+    },
+    {
+     "tekst": "Ukoliko u postupku kontrole utvrdi da je graničnik brzine ispravan i odgovarajuće podešen, tehničar upisuje brzinu propisanu za tu vrstu vozila u informativnu nalepnicu, u obliku „V = … km/h”.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-16/st-4"
+    },
+    {
+     "tekst": "Podatak o limitiranoj brzini se upisuje u Zapisnik o pregledu analognog tahografa ili Zapisnik o kalibraciji digitalnog tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-16/st-5"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Naknadna ugradnja graničnika brzine",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "8. Poslovi na graničniku brzine",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posao naknadne ugradnje graničnika brzine u motorno vozilo vrši tehničar stručno osposobljen za naknadnu ugradnju tog tipa graničnika brzine, zaposlen u radionici koja ima dozvolu da obavlja posao naknadne ugradnje graničnika brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-1"
+    },
+    {
+     "tekst": "Tehničar je dužan da se prilikom ugradnje pridržava uputstva proizvođača graničnika brzine i da koristi mernu i dodatnu opremu koja je navedena u uputstvu za ugradnju tog tipa graničnika brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-2"
+    },
+    {
+     "tekst": "Nakon ugradnje graničnika brzine u vozilo, na sva mesta na kojima je moguće uticati na podešavanje graničnika brzine, koja su predviđena u sertifikatu o odobrenju tipa graničnika brzine, postavljaju se plombe sa žigom za naknadnu ugradnju graničnika brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-3"
+    },
+    {
+     "tekst": "Žig za naknadnu ugradnju graničnika brzine je u okviru kruga, podeljen je na dve jednake polovine i u gornjoj polovini nosi oznaku „SRB 10”, a u donjoj polovini oznaku „SL” i brojčanu oznaku dozvolom dodeljenu radionici.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-4"
+    },
+    {
+     "tekst": "Izgled žiga za naknadnu ugradnju graničnika brzine dat je u Prilogu 3.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-5"
+    },
+    {
+     "tekst": "Ukoliko je tahograf izvor signala brzine, podešavanja tahografa moraju odgovarati parametrima vozila.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-6"
+    },
+    {
+     "tekst": "Nakon ugradnje graničnika brzine u vozilo vrši se kontrola graničnika brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-7"
+    },
+    {
+     "tekst": "Na sva spojna mesta graničnika brzine i izvora signala brzine postavljaju se plombe sa odgovarajućim žigom, tako da se onemogući ugradnja uređaja ili naprave za manipulaciju koji može da dovede do izmene signala koji se šalje graničniku brzine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-8"
+    },
+    {
+     "tekst": "Naknadna ugradnja graničnika brzine podrazumeva i sačinjavanje Zapisnika o naknadnoj ugradnji graničnika brzine koji sadrži najmanje sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-1",
+       "tekst": "1) naziv, adresu i oznaku žiga za naknadnu ugradnju graničnika brzine radionice koja vrši naknadnu ugradnju graničnika brzine;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-2",
+       "tekst": "2) oznaku odobrenja tipa graničnika brzine (slovo „e”, karakteristična brojčana oznaka države koja je izdala odobrenje i broj odobrenja tipa);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-3",
+       "tekst": "3) datum naknadne ugradnje graničnika brzine;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-4",
+       "tekst": "4) identifikacionu oznaku vozila (VIN);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-5",
+       "tekst": "5) limitiranu brzinu, u obliku „V = … km/h”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-6",
+       "tekst": "6) karakteristični koeficijent vozila, u obliku „w = … imp/km” ili „w = … obr/km”, ukoliko je tahograf izvor signala brzine;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-7",
+       "tekst": "7) konstantu tahografa, u obliku „k = … imp/km” ili „k = … obr/km” , ukoliko je tahograf izvor signala brzine;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-8",
+       "tekst": "8) efektivni obim točkova, u obliku „l = … mm”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9/t-9",
+       "tekst": "9) potpis tehničara koji je izvršio naknadnu ugradnju."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-17/st-9"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Informacioni sistem",
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "9. Evidencija o poslovima radionice",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi dostavljanja podataka o poslovima radionice i druge dokumentacije, štampanja i arhiviranja uverenja i zapisnika i vođenja evidencije o poslovima radionice, radionica koristi informacioni sistem Agencije.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-18/st-1"
+    },
+    {
+     "tekst": "Za tahografe koji nemaju natpisnu pločicu ili je serijski broj oštećen radionica kroz informacioni sistem Agencije dodeljuje novi serijski broj, usklađen kod proizvođača tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-18/st-2"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. POSLOVI RADIONICE",
+   "odeljak": "9. Evidencija o poslovima radionice",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radionica je dužna da vodi i čuva evidenciju o svim poslovima radionice koje obavlja.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-19/st-1"
+    },
+    {
+     "tekst": "Radionica evidenciju o poslovima radionice vodi i čuva u skladu sa Zakonom o radnom vremenu posade vozila u drumskom prevozu i tahografima (u daljem tekstu: Zakon), ovim pravilnikom i standardom sistema menadžmenta kvalitetom sa kojim je usklađeno poslovanje radionice.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-19/st-2"
+    },
+    {
+     "tekst": "Sve zapise i dokumentaciju vezane za kontrolu graničnika brzine radionica čuva uz evidenciju o pregledu tahografa.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-19/st-3"
+    },
+    {
+     "tekst": "Sve neiskorišćene, neispravno popunjene i oštećene obrasce uverenja o ispravnosti tahografa radionica čuva u sefu.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-19/st-4"
+    },
+    {
+     "tekst": "Evidencije o poslovima radionice koje radionica vodi čuvaju se u službenoj prostoriji radionice.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-19/st-5"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. USLOVI KOJE MORA DA ISPUNJAVA RADIONICA",
+   "odeljak": "1. Merna oprema, uređaji, oprema i alat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obavljanja poslova sa tahografom i graničnikom brzine radionica mora da poseduje sledeću mernu opremu, uređaje, opremu i alat:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-1",
+       "tekst": "1) uređaj za pregled tahografa, sa odgovarajućim i ažuriranim softverom;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-2",
+       "tekst": "2) uređaj za ispitivanje satnog mehanizma;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-3",
+       "tekst": "3) uređaj za određivanje karakterističnog koeficijenta vozila „w” i konstante tahografa „k”;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-4",
+       "tekst": "4) uređaj za proveru tačnosti GNSS prijemnika, za obavljanje poslova za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-5",
+       "tekst": "5) uređaj za proveru tačnosti uređaja za daljinsku komunikaciju kratkog dometa (DSRC modul), za obavljanje poslova za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-6",
+       "tekst": "6) sredstvo za kontrolu zapisa na tahografskom listiću sa ucrtanim poljima za granice dozvoljene greške (šabloni prema uputstvu proizvođača tahografa) i lupu za očitavanje tahografskog listića;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-7",
+       "tekst": "7) stalak za smeštaj tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-8",
+       "tekst": "8) pomoćnu opremu za merenje obima točka;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-9",
+       "tekst": "9) manometar za merenje pritiska u pneumaticima;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-10",
+       "tekst": "10) računar sa mogućnošću mrežne komunikacije preko statičke IP adrese, u realnom vremenu, sa serverom i informacionim sistemom Agencije;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-11",
+       "tekst": "11) čitač saobraćajne dozvole;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-12",
+       "tekst": "12) spoljni uređaj za čuvanje rezervne kopije elektronskih podataka;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-13",
+       "tekst": "13) uređaj za preuzimanje podataka o kalibraciji;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-14",
+       "tekst": "14) štampač;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-15",
+       "tekst": "15) digitalni fotoaparat;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1/t-16",
+       "tekst": "16) obrtne valjke uređaja za merenje brzine i pređenog puta (u daljem tekstu: valjci), ako nema poligon sa mernom stazom."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-1"
+    },
+    {
+     "tekst": "Pored opreme i uređaja iz stava 1. ovog člana, radionica koja obavlja poslove naknadne ugradnje graničnika brzine mora da poseduje mernu opremu za podešavanje brzine graničnika brzine i dodatnu opremu u skladu sa uputstvom proizvođača graničnika brzine za tip koji ugrađuje.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. USLOVI KOJE MORA DA ISPUNJAVA RADIONICA",
+   "odeljak": "1. Merna oprema, uređaji, oprema i alat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merna oprema iz člana 20. ovog pravilnika mora da bude etalonirana, periodično – na svake dve godine, odnosno overena, periodično – svake godine, od strane organa nadležnog za poslove metrologije, odnosno od akreditovane laboratorije za etaloniranje, odnosno akreditovanog kontrolnog tela, kao i da bude održavana, uz dokumentovanje postupaka održavanja.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-21/st-1"
+    },
+    {
+     "tekst": "Softver uređaja za pregled tahografa se redovno ažurira na verziju softvera koja omogućava pregled svih tahografa koji su u upotrebi u Republici Srbiji.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-21/st-2"
+    },
+    {
+     "tekst": "Merna oprema iz člana 20. ovog pravilnika se koristi na način koji je predvideo proizvođač merne opreme.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-21/st-3"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. USLOVI KOJE MORA DA ISPUNJAVA RADIONICA",
+   "odeljak": "2. Objekti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obavljanja poslova sa tahografom i graničnikom brzine radionica mora da poseduje sledeće objekte:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-1/t-1",
+       "tekst": "1) poligon, osim za obavljanje poslova demontaže i opravke tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-1/t-2",
+       "tekst": "2) službenu prostoriju;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-1/t-3",
+       "tekst": "3) prijemnu prostoriju – čekaonicu."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-1"
+    },
+    {
+     "tekst": "Poligon iz stava 1. tačka 1) ovog člana može biti sa mernom stazom ili sa valjcima i mora da ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-2/t-1",
+       "tekst": "1) da je podloga od savremenog kolovoznog zastora (od asfalta, betona ili od drugog materijala koji obezbeđuje najmanje kvalitet koji imaju podloge od asfalta i betona);"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-2/t-2",
+       "tekst": "2) da nije deo javnog puta;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-2/t-3",
+       "tekst": "3) da se nalazi u neposrednoj blizini službenih prostorija radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-2/t-4",
+       "tekst": "4) može se koristiti samo za obavljanje poslova radionice i poslova tehničkog pregleda vozila;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-2/t-5",
+       "tekst": "5) da je dostupan tokom celog radnog vremena radionice."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-2"
+    },
+    {
+     "tekst": "Dodatno, poligon sa mernom stazom mora da ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-3/t-1",
+       "tekst": "1) da nema nagib veći od 2%;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-3/t-2",
+       "tekst": "2) da ima širinu od najmanje 3 m i dužinu od najmanje 38 m, u pravcu, koja se sastoji od:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-3/t-2/pt-1",
+         "tekst": "(1) prostora namenjenog za pristup vozila dužine od najmanje 15 m, ispred merne staze;"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-3/t-2/pt-2",
+         "tekst": "(2) merne staze dužine 20 m, obeležene podužnom linijom širine najmanje 0,1 m i poprečnim linijama širine 0,1 m koje obeležavaju početak i kraj staze;"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-3/t-2/pt-3",
+         "tekst": "(3) prostora namenjenog za zaustavljanje i manevrisanje vozila dužine od najmanje 3 m, iza merne staze."
+        }
+       ]
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-3"
+    },
+    {
+     "tekst": "Dodatno, poligon sa valjcima mora da ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-4/t-1",
+       "tekst": "1) da ima dužinu od najmanje 23 m, u pravcu, i širinu od najmanje 3 m;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-4/t-2",
+       "tekst": "2) da podloga ispred valjaka u dužini od najmanje 7 m i iza valjaka u dužini od najmanje 6 m, mereno od ose valjaka, ima nagib koji nije veći od 2%;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-4/t-3",
+       "tekst": "3) da je obeležen podužnim linijama širine najmanje 0,1 m i poprečnim linijama širine 0,1 m koje obeležavaju granice poligona."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 4. tačka 1) ovog člana ukoliko radionica ima pokretne valjke poligon sa valjcima mora da ima dužinu od najmanje 18,75 m.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-5"
+    },
+    {
+     "tekst": "Službena prostorija iz stava 1. tačka 2) ovog člana mora da:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-6/t-1",
+       "tekst": "1) se koristi samo za obavljanje poslova radionice i da bude dostupna samo osoblju radionice, sa ulazom kontrolisanim na način koji odgovara njenoj nameni;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-6/t-2",
+       "tekst": "2) bude izgrađena u skladu sa tehničkim normativima i opremljena odgovarajućim izvorima energije potrebnim za opremu koja se koristi za poslove radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-6/t-3",
+       "tekst": "3) raspolaže dovoljnom površinom da se merna oprema, uređaji, oprema i alat iz člana 20. ovog pravilnika, arhiva sa svom dokumentacijom koja se odnosi na poslove radionice, kao i osoblje može smestiti tako da je tehničarima omogućeno slobodno kretanje;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-6/t-4",
+       "tekst": "4) bude obezbeđena sigurnosnom bravom i da ima sef za bezbedno čuvanje obrazaca uverenja o ispravnosti tahografa, plombi, alata za žigosanje, kartica radionice kada nisu u upotrebi i spoljnjeg uređaja za čuvanje rezervne kopije elektronskih podataka."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-6"
+    },
+    {
+     "tekst": "Prijemna prostorija – čekaonica iz stava 1. tačka 3) ovog člana mora da bude izgrađena u skladu sa tehničkim normativima.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-7"
+    },
+    {
+     "tekst": "U prijemnoj prostoriji – čekaonici radionice, na vidnom mestu, mora da se nalazi oglasna tabla, na kojoj moraju da budu istaknuti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8/t-1",
+       "tekst": "1) kopija dozvole;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8/t-2",
+       "tekst": "2) spisak osoblja radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8/t-3",
+       "tekst": "3) radno vreme radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8/t-4",
+       "tekst": "4) spisak poslova koje radionica obavlja;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8/t-5",
+       "tekst": "5) cenovnik usluga radionice, uključujući i cenu radnog sata;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8/t-6",
+       "tekst": "6) obaveštenja, upozorenja i nalozi Agencije."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-22/st-8"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. USLOVI KOJE MORA DA ISPUNJAVA RADIONICA",
+   "odeljak": "3. Prilaz",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilaz objektima radionice mora da bude jednostavan, građevinski uređen, bez prepreka, neposredno dostupan sa javnog puta i mora da omogućava bezbedno isključivanje i uključivanje vozila u saobraćaj.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Izdavanje dozvole",
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za izdavanje dozvole podnosi se Agenciji, za svaku lokaciju radionice ponaosob, i od podataka sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-1",
+       "tekst": "1) o podnosiocu zahteva:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-1/pt-1",
+         "tekst": "(1) poslovno ime,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-1/pt-2",
+         "tekst": "(2) matični broj,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-1/pt-3",
+         "tekst": "(3) sedište;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-2",
+       "tekst": "2) o objektima radionice:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-2/pt-1",
+         "tekst": "(1) adresa na kojoj se nalaze objekti radionice,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-2/pt-2",
+         "tekst": "(2) katastarska opština u kojoj se nalaze objekti radionice,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-2/pt-3",
+         "tekst": "(3) broj katastarske parcele na kojoj se nalaze objekti radionice;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-3",
+       "tekst": "3) kontakt podatke radionice:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-3/pt-1",
+         "tekst": "(1) broj telefona,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-3/pt-2",
+         "tekst": "(2) adresa elektronske pošte,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-3/pt-3",
+         "tekst": "(3) statička IP adresa;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-4",
+       "tekst": "4) poslovi radionice za koje se podnosi zahtev za izdavanje dozvole;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-5",
+       "tekst": "5) o rukovodiocu radionice za tahografe:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-5/pt-1",
+         "tekst": "(1) ime i prezime,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-5/pt-2",
+         "tekst": "(2) jedinstveni matični broj građana,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-5/pt-3",
+         "tekst": "(3) opština prebivališta;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-6",
+       "tekst": "6) o tehničarima radionice:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-6/pt-1",
+         "tekst": "(1) ime i prezime,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-6/pt-2",
+         "tekst": "(2) jedinstveni matični broj građana;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-7",
+       "tekst": "7) podatke o uplati propisane administrativne takse;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1/t-8",
+       "tekst": "8) izjavu o standardu sistema menadžmenta kvalitetom sa kojim je usklađeno poslovanje radionice."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dokazivanje ispunjenosti uslova za izdavanje dozvole vrši se dostavljanjem, odnosno pribavljanjem odgovarajućih dokaza i utvrđivanjem ispunjenosti uslova u prostorijama podnosioca zahteva na lokaciji za koju se podnosi zahtev.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podnosilac zahteva za izdavanje dozvole mora da ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-1",
+       "tekst": "1) da ima status privrednog društva, odnosno javnog preduzeća registrovanog u Republici Srbiji, što se dokazuje podacima iz registra privrednih subjekata Agencije za privredne registre;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-2",
+       "tekst": "2) da ima rukovodioca radionice za tahografe koji:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-2/pt-1",
+         "tekst": "(1) je imenovan od organa upravljanja ili odgovornog lica u privrednom društvu, odnosno javnom preduzeću, što se dokazuje odlukom o imenovanju,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-2/pt-2",
+         "tekst": "(2) je zaposlen na neodređeno vreme s punim radnim vremenom u radionici i prijavljen na obavezno socijalno osiguranje, što se dokazuje podacima iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-2/pt-3",
+         "tekst": "(3) u prethodnih pet godina nije bio rukovodilac radionice za tahografe kojoj je oduzeta dozvola zbog nepropisnog obavljanja poslova iz člana 31. Zakona, što se dokazuje podacima iz službene evidencije Agencije,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-2/pt-4",
+         "tekst": "(4) u prethodnih pet godina nije pravnosnažno osuđivan za krivično delo iz grupa krivičnih dela protiv privrede, protiv državnih organa, protiv pravnog saobraćaja i protiv službene dužnosti, što se dokazuje podacima iz kaznene evidencije,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-2/pt-5",
+         "tekst": "(5) nije u radnom odnosu kod drugog poslodavca i ne obavlja iste ili slične poslove izvan radionice, što se dokazuje podacima iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-3",
+       "tekst": "3) da ima najmanje dva tehničara koji:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-3/pt-1",
+         "tekst": "(1) su zaposleni na neodređeno vreme s punim radnim vremenom u radionici i prijavljen na obavezno socijalno osiguranje, što se dokazuje podacima iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-3/pt-2",
+         "tekst": "(2) imaju važeću licencu tehničara, što se dokazuje podacima iz službene evidencije Agencije,"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-4",
+       "tekst": "4) da najmanje jedan tehničar iz stava 1. tačka 3) ovog člana bude stručno osposobljen za naknadnu ugradnju graničnika brzine, ako se zahtev podnosi za obavljanje posla naknadne ugradnje graničnika brzine, što se dokazuje potvrdom o stručnoj osposobljenosti izdatom od proizvođača graničnika brzine, odnosno njegovog predstavnika, iz koje se mora videti za koji tip graničnika brzine je tehničar stručno osposobljen;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-5",
+       "tekst": "5) da najmanje jedan tehničar iz stava 1. tačka 3) ovog člana bude stručno osposobljen za obavljanje poslova za „smartˮ tahografe, ukoliko se zahtev podnosi za obavljanje poslova iz člana 31. stav 1. Zakona za „smartˮ tahografe, što se dokazuje potvrdom o stručnoj osposobljenosti izdatom od proizvođača „smartˮ tahografa, odnosno njegovog predstavnika, iz koje se mora videti za koji tip „smartˮ tahografa je tehničar stručno osposobljen;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-6",
+       "tekst": "6) da ima odgovarajuću mernu opremu za obavljanje poslova za koje podnosi zahtev, što se dokazuje uverenjem o etaloniranju, odnosno overavanju merne opreme;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-7",
+       "tekst": "7) da poseduje odgovarajuće objekte za obavljanje poslova za koje podnosi zahtev, što se dokazuje podacima iz baze katastra nepokretnosti, dostavljanjem skice ili nacrta objekata radionice, u razmeri, sa ucrtanim prostornim rasporedom objekata na katastarskoj parceli i smerom kretanja vozila i, po potrebi, drugim dokazom o osnovu prava korišćenja;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1/t-8",
+       "tekst": "8) da ima uređen odnos sa proizvođačem tahografa, odnosno njegovim predstavnikom u Republici Srbiji, ako zahtev podnosi za obavljanje poslova ugradnje, aktivacije, demontaže ili opravke tahografa, odnosno poslova iz člana 31. stav 1. Zakona za „smartˮ tahografe, što se dokazuje memorandumom o međusobnom razumevanju između podnosioca zahteva i proizvođača tahografa, odnosno njegovog predstavnika u Republici Srbiji;"
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-1"
+    },
+    {
+     "tekst": "Oblast saradnje treba da obuhvata dostupnost uputstava i tehničke dokumentacije proizvođača tahografa, mogućnost obuke tehničara u skladu sa potrebama, mogućnost nabavke originalnih rezervnih delova i pristup servisnoj mreži proizvođača tahografa;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-2/t-1",
+       "tekst": "9) da ima uređen odnos sa proizvođačem graničnika brzine, odnosno njegovim predstavnikom, ako zahtev podnosi za obavljanje posla naknadne ugradnje graničnika brzine, što se dokazuje memorandumom o međusobnom razumevanju između podnosioca zahteva i proizvođača graničnika brzine, odnosno njegovog predstavnika;"
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-2"
+    },
+    {
+     "tekst": "Oblast saradnje treba da obuhvata dostupnost uputstava i tehničke dokumentacije proizvođača graničnika brzine, mogućnost obuke tehničara u skladu sa potrebama, mogućnost nabavke originalnih rezervnih delova i pristup servisnoj mreži proizvođača graničnika brzine;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-3/t-1",
+       "tekst": "10) da nema evidentirane osnove i naloge u prinudnoj naplati, što se dokazuje podacima iz registra Narodne banke Srbije;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-3/t-2",
+       "tekst": "11) da nije u postupku likvidacije i da nad njim nije otvoren postupak stečaja koji se sprovodi bankrotstvom, što se dokazuje podacima iz registra privrednih subjekata Agencije za privredne registre;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-3/t-3",
+       "tekst": "12) da je izmirio troškove propisane administrativne takse, odnosno cene usluge za poslove koje vrši Agencija, što Agencija proverava po službenoj dužnosti;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-3/t-4",
+       "tekst": "13) da je poslovanje radionice usklađeno sa odgovarajućim standardom sistema menadžmenta kvalitetom, što se dokazuje dokumentima sistema kvaliteta (poslovnik, procedure i uputstva sistema kvaliteta)."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-3"
+    },
+    {
+     "tekst": "Uz zahtev za izdavanje dozvole iz člana 24. ovog pravilnika, podnosilac zahteva prilaže odgovarajuća dokumenta i dokaze o ispunjenosti propisanih uslova iz stava 1. tačka 2) podtačka (1), tač. 4), 5), 6), 7), 8) i 9) ovog člana, kao i druga dokumenta i dokaze o ispunjenosti propisanih uslova iz stava 1. ovog člana za koje ne dostavi saglasnost za proveru, odnosno pribavljanje podataka po službenoj dužnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-4"
+    },
+    {
+     "tekst": "Na osnovu podataka dostavljenih u zahtevu Agencija, uz saglasnost podnosioca zahteva, po službenoj dužnosti proverava ili pribavlja podatke u vezi sa podnosiocem zahteva potrebne za sprovođenje ovog postupka, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-1",
+       "tekst": "1) podatke iz registra privrednih subjekata Agencije za privredne registre o ispunjenosti uslova iz stava 1. tač. 1) i 11) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-2",
+       "tekst": "2) za rukovodioca radionice za tahografe:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-2/pt-1",
+         "tekst": "(1) podatke iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja o ispunjenosti uslova iz stava 1. tačka 2) podtač. (2) i (5) ovog člana,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-2/pt-2",
+         "tekst": "(2) podatke iz službene evidencije Agencije o ispunjenosti uslova iz stava 1. tačka 2) podtačka (3) ovog člana,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-2/pt-3",
+         "tekst": "(3) podatke iz kaznene evidencije o ispunjenosti uslova iz stava 1. tačka 2) podtačka (4) ovog člana;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-3",
+       "tekst": "3) za tehničara:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-3/pt-1",
+         "tekst": "(1) podatke iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja o ispunjenosti uslova iz stava 1. tačka 3) podtačka (1) ovog člana,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-3/pt-2",
+         "tekst": "(2) podatke iz službene evidencije Agencije o ispunjenosti uslova iz stava 1. tačka 3) podtačka (2) ovog člana;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-4",
+       "tekst": "4) podatke iz baze podataka katastra nepokretnosti o ispunjenosti uslova iz stava 1. tačka 7) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-5",
+       "tekst": "5) podatke iz registra Narodne banke Srbije o ispunjenosti uslova iz stava 1. tačka 10) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5/t-6",
+       "tekst": "6) podatke o izvršenoj uplati propisane administrativne takse, odnosno cene usluge za poslove koje vrši Agencija, o ispunjenosti uslova iz stava 1. tačka 12) ovog člana."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-26/st-5"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom utvrđivanja ispunjenosti uslova za obavljanje poslova u vezi sa tahografom i graničnikom brzine u prostorijama podnosioca zahteva utvrđuje se da li:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1/t-1",
+       "tekst": "1) je rukovodilac radionice upoznat sa propisima kojima je uređena oblast tahografa i graničnika brzine ili poseduje licencu za tehničara radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1/t-2",
+       "tekst": "2) poseduje odgovarajuću opremu iz ovog pravilnika za obavljanje poslova za koje se podnosi zahtev;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1/t-3",
+       "tekst": "3) postoje propisani objekti i da li su ispunjeni uslovi za objekte, odnosno broj, veličina i opremljenost prostorija i prilaz radnom prostoru;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1/t-4",
+       "tekst": "4) je poslovanje radionice usklađeno sa odgovarajućim standardom sistema menadžmenta kvalitetom i da li postoje uputstva koja definišu način obavljanja poslova radionice u skladu sa mernom opremom i softverom koji se koriste;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1/t-5",
+       "tekst": "5) je obezbeđeno vođenje evidencije o svim poslovima koje radionica obavlja, u skladu sa Zakonom, ovim pravilnikom i standardom sistema menadžmenta kvalitetom sa kojim je usklađeno poslovanje radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1/t-6",
+       "tekst": "6) je obezbeđena nepristrasnost i nezavisnost, tj. da li su identifikovani rizici po nepristrasnost i preduzete dodatne mere za otklanjanje odnosno svođenje rizika na najmanju moguću meru, u slučaju kada zahtev za izdavanje dozvole podnosi privredno društvo, odnosno javno preduzeće koje je prevoznik, u smislu Zakona."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Produženje važenja dozvole",
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Važnost dozvole produžava se tako što se na zahtev radionice izdaje nova dozvola.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-1"
+    },
+    {
+     "tekst": "Zahtev za produženje važenja dozvole iz stava 1. ovog člana sadrži podatke iz člana 24. stav 1. tač. 1) do 7) ovog pravilnika kao i podatke o broju i datumu izdavanja dozvole radionice za čije se produženje važenja podnosi zahtev.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-2"
+    },
+    {
+     "tekst": "Zahtev za produženje važenja dozvole podnosi se najranije šest meseci, a najkasnije tri meseca pre isteka roka na koji je dozvola izdata.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-3"
+    },
+    {
+     "tekst": "Radi produženja važenja dozvole proverava se ispunjenost uslova iz člana 26. stav 1. tačka 1), tačka 2) podtač. (2) do (5), tač. 3), 6), 7), 8), 9), 10), 11), 12) i 13) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-4"
+    },
+    {
+     "tekst": "Uz zahtev za produženje važenja dozvole podnosilac zahteva prilaže odgovarajuća dokumenta i dokaze o ispunjenosti propisanih uslova iz člana 26. stav 1. tač. 6), 7), 8) i 9) ovog pravilnika, osim skice ili nacrta objekata radionice, kao i druga dokumenta i dokaze o ispunjenosti propisanih uslova iz stava 4. ovog člana za koje ne dostavi saglasnost za proveru, odnosno pribavljanje podataka po službenoj dužnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-5"
+    },
+    {
+     "tekst": "Podnosilac zahteva dužan je da u zahtevu navede i sve izmenjene činjenice ili okolnosti koje utiču na produženje važenja dozvole.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-6"
+    },
+    {
+     "tekst": "Dokazivanje ispunjenosti uslova za produženje dozvole vrši se dostavljanjem, odnosno pribavljanjem dokaza i utvrđivanjem ispunjenosti uslova u prostorijama radionice prilikom koga se proverava ispunjenost uslova iz člana 27. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-7"
+    },
+    {
+     "tekst": "Na osnovu podataka dostavljenih u zahtevu Agencija, uz saglasnost podnosioca zahteva, po službenoj dužnosti proverava ili pribavlja podatke potrebne za sprovođenje ovog postupka a u vezi sa podnosiocem zahteva, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-1",
+       "tekst": "1) podatke iz registra privrednih subjekata Agencije za privredne registre o ispunjenosti uslova iz člana 26. stav 1. tač. 1) i 11) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-2",
+       "tekst": "2) za rukovodioca radionice za tahografe:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-2/pt-1",
+         "tekst": "(1) podatke iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja o ispunjenosti uslova iz člana 26. stav 1. tačka 2) podtač. (2) i (5) ovog pravilnika,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-2/pt-2",
+         "tekst": "(2) podatke iz službene evidencije Agencije o ispunjenosti uslova iz člana 26. stav 1. tačka 2) podtačka (3) ovog pravilnika,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-2/pt-3",
+         "tekst": "(3) podatke iz kaznene evidencije o ispunjenosti uslova iz člana 26. stav 1. tačka 2) podtačka (4) ovog pravilnika;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-3",
+       "tekst": "3) za tehničara:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-3/pt-1",
+         "tekst": "(1) podatke iz Jedinstvene baze Centralnog registra obaveznog socijalnog osiguranja o ispunjenosti uslova iz člana 26. stav 1. tačka 3) podtačka (1) ovog pravilnika,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-3/pt-2",
+         "tekst": "(2) podatke iz službene evidencije Agencije o ispunjenosti uslova iz člana 26. stav 1. tačka 3) podtačka (2) ovog pravilnika;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-4",
+       "tekst": "4) podatke iz baze podataka katastra nepokretnosti o ispunjenosti uslova iz člana 26. stav 1. tačka 7) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-5",
+       "tekst": "5) podatke iz registra Narodne banke Srbije o ispunjenosti uslova iz člana 26. stav 1. tačka 10) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8/t-6",
+       "tekst": "6) podatke o izvršenoj uplati propisane administrativne takse, odnosno cene usluge za poslove koje vrši Agencija, o ispunjenosti uslova iz člana 26. stav 1. tačka 12) ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-28/st-8"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Izmena dozvole",
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za izmenu dozvole podnosi se Agenciji i od podataka sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-1",
+       "tekst": "1) o podnosiocu zahteva:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-1/pt-1",
+         "tekst": "(1) poslovno ime,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-1/pt-2",
+         "tekst": "(2) matični broj,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-1/pt-3",
+         "tekst": "(3) sedište;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-2",
+       "tekst": "2) o dozvoli radionice za čiju izmenu se podnosi zahtev:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-2/pt-1",
+         "tekst": "(1) broj dozvole radionice,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-2/pt-2",
+         "tekst": "(2) datum izdavanja;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-3",
+       "tekst": "3) o objektima radionice, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene objekta radionice:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-3/pt-1",
+         "tekst": "(1) adresa na kojoj se nalazi objekat radionice,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-3/pt-2",
+         "tekst": "(2) katastarska opština u kojoj se nalazi objekat radionice,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-3/pt-3",
+         "tekst": "(3) broj katastarske parcele na kojoj se nalazi objekat radionice;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-4",
+       "tekst": "4) kontakt podatke radionice:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-4/pt-1",
+         "tekst": "(1) broj telefona,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-4/pt-2",
+         "tekst": "(2) adresa elektronske pošte,"
+        },
+        {
+         "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-4/pt-3",
+         "tekst": "(3) statička IP adresa;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1/t-5",
+       "tekst": "5) razlog za podnošenje zahteva za izmenu dozvole, shodno članu 34. stav 1. Zakona."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-1"
+    },
+    {
+     "tekst": "Radi izmene dozvole uz zahtev za izmenu dozvole dostavljaju se, odnosno pribavljaju odgovarajuća dokumenta i dokazi o ispunjenosti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-1",
+       "tekst": "1) uslova iz člana 26. stav 1. tač. 7) i 12) ovog pravilnika, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene objekata radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-2",
+       "tekst": "2) uslova iz člana 26. stav 1. tač. 6), 7) i 12) ovog pravilnika, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene poslova radionice, za obavljanje poslova kontrole i pregleda tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-3",
+       "tekst": "3) uslova iz člana 26. stav 1. tač. 6), 7), 8) i 12) ovog pravilnika, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene poslova radionice, za obavljanje poslova ugradnje i aktivacije tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-4",
+       "tekst": "4) uslova iz člana 26. stav 1. tač. 8) i 12) ovog pravilnika, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene poslova radionice, za obavljanje poslova demontaže i opravke tahografa;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-5",
+       "tekst": "5) uslova iz člana 26. stav 1. tač. 4), 6), 7), 9) i 12) ovog pravilnika, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene poslova radionice, za obavljanje posla naknadne ugradnje graničnika brzine;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-6",
+       "tekst": "6) uslova iz člana 26. stav 1. tač. 5), 6), 7), 8) i 12) ovog pravilnika, ukoliko se zahtev za izmenu dozvole podnosi u slučaju promene poslova radionice, za obavljanje nekog od poslova iz člana 31. stav 1. Zakona za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-7",
+       "tekst": "7) uslova iz člana 26. stav 1. tačka 12), ukoliko se zahtev podnosi u slučaju promene poslova, za prestanak obavljanja posla radionice određenog dozvolom radionice za čiju izmenu se podnosi zahtev;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2/t-8",
+       "tekst": "8) uslova iz člana 26. stav 1. tačka 12) i prijavu o gubitku alata za žigosanje podnetu nadležnoj policijskoj upravi, ukoliko se zahtev podnosi u slučaju gubitka alata za žigosanje."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-2"
+    },
+    {
+     "tekst": "Na osnovu podataka dostavljenih u zahtevu Agencija po službenoj dužnosti, uz saglasnost podnosioca zahteva, proverava ili pribavlja podatke potrebne za sprovođenje ovog postupka a u vezi sa podnosiocem zahteva, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-3/t-1",
+       "tekst": "1) podatke iz baze podataka katastra nepokretnosti o ispunjenosti uslova iz člana 26. stav 1. tačka 7) ovog pravilnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-3/t-2",
+       "tekst": "2) podatke o izvršenoj uplati propisane administrativne takse, odnosno cene usluge za poslove koje vrši Agencija, o ispunjenosti uslova iz člana 26. stav 1. tačka 12) ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-29/st-3"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. SADRŽINA ZAHTEVA ZA IZDAVANJE, PRODUŽENJE VAŽENJA ILI IZMENU DOZVOLE RADIONICI I NAČIN DOKAZIVANJA ISPUNJENOSTI USLOVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju promene objekata radionice i u slučaju promene poslova radionice, gde je potrebno utvrditi da li postoje propisani objekti i da li su ispunjeni uslovi za objekte, pored dostavljanja odgovarajućih dokumenta i dokaza iz člana 29. stav 2. ovog pravilnika, dokazivanje ispunjenosti uslova za izmenu dozvole vrši se i utvrđivanjem ispunjenosti uslova u prostorijama podnosioca zahteva prilikom koga se proveravaju zahtevi iz člana 27. tač. 2)–5) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-30/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. EVIDENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija vodi evidenciju za svaku radionicu o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-1",
+       "tekst": "1) poslovnom imenu privrednog društva, odnosno javnog preduzeća, odnosno preduzetnika;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-2",
+       "tekst": "2) adresi sedišta radionice i adresi na kojoj se nalaze objekti radionice, ukoliko se objekti ne nalaze u sedištu radionice;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-3",
+       "tekst": "3) broju i datumu izdavanja dozvole, produžetka dozvole, izmene dozvole, rešenja o privremenom oduzimanju dozvole, odnosno rešenja o oduzimanju dozvole;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-4",
+       "tekst": "4) periodu važenja dozvole;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-5",
+       "tekst": "5) vrsti poslova radionice za koje je izdata, izmenjena, produžena, privremeno oduzeta, odnosno oduzeta dozvola;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-6",
+       "tekst": "6) činjenicama na osnovu kojih je utvrđeno da radionica ispunjava uslove za izdavanje, produženje važenja, odnosno izmenu dozvole, odnosno da su se stekli uslovi za njeno oduzimanje;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-7",
+       "tekst": "7) oznaci žiga koji je dodeljen radionici;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1/t-8",
+       "tekst": "8) izgledu i sadržini pečata kojim radionica overava uverenja, zapisnike, i potvrde, sa otiskom tog pečata."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-1"
+    },
+    {
+     "tekst": "Agencija vodi evidenciju, za svakog tehničara, o:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2/t-1",
+       "tekst": "1) izdatoj licenci tehničara i periodu važenja licence tehničara;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2/t-2",
+       "tekst": "2) potvrdi o stručnoj osposobljenosti kod proizvođača „smartˮ tahografa, odnosno njegovog predstavnika, u slučaju da obavlja poslove za „smartˮ tahografe;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2/t-3",
+       "tekst": "3) potvrdi o stručnoj osposobljenosti kod proizvođača graničnika brzine, odnosno njegovog predstavnika, u slučaju da obavlja posao naknadne ugradnje graničnika brzine;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2/t-4",
+       "tekst": "4) prisustvu seminaru unapređenja znanja;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2/t-5",
+       "tekst": "5) rešenju o suspenziji licence tehničara;"
+      },
+      {
+       "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2/t-6",
+       "tekst": "6) rešenju o oduzimanju licence tehničara."
+      }
+     ],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-31/st-2"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. EVIDENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija propisane podatke evidentira u papirnom i elektronskom obliku i čuva ih trajno.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-32/st-1"
+    },
+    {
+     "tekst": "Podaci iz dozvole objavljuju se na internet stranici Agencije, u skladu sa propisima kojima se uređuje zaštita tajnih podataka i zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-32/st-2"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dozvole izdate do dana stupanja na snagu ovog pravilnika važe do isteka roka na koje su izdate.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-33/st-1"
+    },
+    {
+     "tekst": "Ugovor o poslovno-tehničkoj saradnji između radionice za tahografe i proizvođača tahografa, odnosno njegovog zastupnika u Republici Srbiji koji je zaključen i dostavljen Agenciji do dana stupanja na snagu ovog pravilnika smatraće se valjanim dokazom o ispunjavanju uslova propisanog članom 26. stav 1. tačka 8) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-33/st-2"
+    },
+    {
+     "tekst": "Ugovor o poslovno-tehničkoj saradnji između radionice za tahografe i proizvođača graničnika brzine, odnosno njegovog zastupnika koji je zaključen i dostavljen Agenciji do dana stupanja na snagu ovog pravilnika smatraće se valjanim dokazom o ispunjavanju uslova propisanog članom 26. stav 1. tačka 9) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-33/st-3"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radionice za tahografe koje na dan stupanja na snagu ovog pravilnika radi obavljanja poslova sa tahografom i graničnikom brzine poseduju poligon sa valjcima dužne su da poligon obeleže na način propisan ovim pravilnikom najkasnije do 31. decembra 2021. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupci koji do dana stupanja na snagu ovog pravilnika nisu okončani, okončaće se u skladu sa propisima prema kojima su započeti.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o radionicama za tahografe („Službeni glasnik RS”, br. 13/17 i 80/18).",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba čl. 2, 3, 7, 8, 10, 11, 12, 15, 20, 26, 29. i 31. ovog pravilnika koje se odnose na „smartˮ tahografe koje počinju da se primenjuju od 1. oktobra 2022. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/cl-37"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmeni Pravilnika o radionicama za tahografe",
+    "sluzbeni_glasnik": [
+     "61/2022"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-1"
+    },
+    {
+     "tekst": "Prilozi",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-2"
+    },
+    {
+     "tekst": "Prilog 1 - Najveće dozvoljene greške",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-3"
+    },
+    {
+     "tekst": "Prilog 2 - Zahtevi u pogledu generacije tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-4"
+    },
+    {
+     "tekst": "Prilog 3 - Izgled žigova",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-5"
+    },
+    {
+     "tekst": "Obrazac 1 - Zapisnik o ugradnji i opravci tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-6"
+    },
+    {
+     "tekst": "Obrazac 2 - Zapisnik o kontroli tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-7"
+    },
+    {
+     "tekst": "Obrazac 3 - Zapisnik o pregledu analognog tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-8"
+    },
+    {
+     "tekst": "Obrazac 4 - Zapisnik o kalibraciji digitalnog tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-9"
+    },
+    {
+     "tekst": "Obrazac 5 - Zapisnik o pregledu \"smart\" tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-10"
+    },
+    {
+     "tekst": "Obrazac 6 - Zapisnik o demontaži digitalnog tahografa",
+     "tacke": [],
+     "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2/st-11"
+    }
+   ],
+   "id": "pravilnik-o-radionicama-za-tahografe/izm-61-2022/cl-2"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "37",
+   "tekst": [
+    "Broj 110-00-00151/2021",
+    "U Beogradu, 19. novembra 2021. godine",
+    "Ministar,",
+    "Tomislav Momirović, s.r."
+   ]
+  }
+ ]
+}

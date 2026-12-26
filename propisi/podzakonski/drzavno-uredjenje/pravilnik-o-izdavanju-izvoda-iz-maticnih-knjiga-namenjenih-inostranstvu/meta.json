@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-izdavanju-izvoda-iz-maticnih-knjiga-namenjenih-inostranstvu",
+  "naziv": "Pravilnik o izdavanju izvoda iz matičnih knjiga namenjenih inostranstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za državnu upravu i lokalnu samoupravu",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-maticnim-knjigama",
+      "clanovi": [
+        "86"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "19. Matične knjige"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-19"
+    },
+    {
+      "broj": "102/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-31"
+    },
+    {
+      "broj": "103/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34ac52f2-5208-40bc-a9a5-05edf3faa5e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34ac52f2-5208-40bc-a9a5-05edf3faa5e5?lawActId=427467",
+    "pis_guid": "34ac52f2-5208-40bc-a9a5-05edf3faa5e5",
+    "pis_id": 427467,
+    "verzija_guid": "2A26FD0E-D7A9-404F-8A3C-6D363D3226A6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/15/7",
+    "glasnici_u_pis": [
+      "15/2010",
+      "102/2011",
+      "103/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dbd01c2af7c7f8743ff04c82d3ca611c35128e75530ababc96e06f946866cc23",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

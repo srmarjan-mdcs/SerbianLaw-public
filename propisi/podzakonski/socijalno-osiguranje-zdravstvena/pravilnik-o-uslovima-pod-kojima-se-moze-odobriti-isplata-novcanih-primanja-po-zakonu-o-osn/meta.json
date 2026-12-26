@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-pod-kojima-se-moze-odobriti-isplata-novcanih-primanja-po-zakonu-o-osn",
+  "naziv": "Pravilnik o uslovima pod kojima se može odobriti isplata novčanih primanja po Zakonu o osnovnim pravima vojnih invalida i porodica palih boraca licima sa prebivalištem u inostranstvu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 115. stav 3. Zakona o osnovnim pravima vojnih invalida i porodica palih boraca („Službeni list SFRJ“, br. 68/81 i 41/83), Savezni komitet za pitanja boraca i vojnih invalida propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d1e528a-1bbd-4ed2-97b5-7d291ef4a8f7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d1e528a-1bbd-4ed2-97b5-7d291ef4a8f7?lawActId=423548",
+    "pis_guid": "9d1e528a-1bbd-4ed2-97b5-7d291ef4a8f7",
+    "pis_id": 423548,
+    "verzija_guid": "0838D039-599B-4B1B-8C24-15B5A1F6CE48",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1984/33/2",
+    "glasnici_u_pis": [
+      "33/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ed87c77e961d75a46d61669310108af93a9a270e5d0d339d55e4f99b4ae51bd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

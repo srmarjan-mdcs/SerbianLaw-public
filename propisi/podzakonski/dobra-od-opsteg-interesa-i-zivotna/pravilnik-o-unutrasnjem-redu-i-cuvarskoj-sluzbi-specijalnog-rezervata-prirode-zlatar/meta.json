@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-specijalnog-rezervata-prirode-zlatar",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Specijalnog rezervata prirode „Zlatar”",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Privrednog društva za gazdovanje šumama „Srbijašume” d.o.o. Beograd",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "23",
+        "56"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o proglašenju Specijalnog rezervata prirode „Zlatar”",
+      "pis_id": 439208,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71517ec7-ae33-4e75-97d1-09fab9bde907",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71517ec7-ae33-4e75-97d1-09fab9bde907?lawActId=440006",
+    "pis_guid": "71517ec7-ae33-4e75-97d1-09fab9bde907",
+    "pis_id": 440006,
+    "verzija_guid": "ccd357fc-f197-4d33-866c-60c61ad1ceef",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2026/36/1",
+    "glasnici_u_pis": [
+      "36/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72c017c0f91dc1e12447dcf865db67c7e56bf41053f8931089314ef73ecd0fa6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

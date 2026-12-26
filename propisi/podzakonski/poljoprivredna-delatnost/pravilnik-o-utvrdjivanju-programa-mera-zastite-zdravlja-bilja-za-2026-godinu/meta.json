@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-programa-mera-zastite-zdravlja-bilja-za-2026-godinu",
+  "naziv": "Pravilnik o utvrđivanju Programa mera zaštite zdravlja bilja za 2026. godinu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3c50946-dd0c-4105-9ed2-7fda5056a16e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3c50946-dd0c-4105-9ed2-7fda5056a16e?lawActId=440216",
+    "pis_guid": "a3c50946-dd0c-4105-9ed2-7fda5056a16e",
+    "pis_id": 440216,
+    "verzija_guid": "bf1b4f2e-8c50-467d-849f-8396cbdfaa5e",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/53/3",
+    "glasnici_u_pis": [
+      "53/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bf882d303c1bc132e9598a15cbfbc4b02bc540d38c5f88f7d3fe1da7b0457819",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

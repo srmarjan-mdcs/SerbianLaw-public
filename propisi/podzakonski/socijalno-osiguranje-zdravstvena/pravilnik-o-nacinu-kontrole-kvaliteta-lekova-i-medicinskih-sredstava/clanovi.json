@@ -1,0 +1,1625 @@
+{
+ "akt": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava",
+ "verzija": "63/2024",
+ "uvod": [
+  "Na osnovu člana 147. stav 7, člana 149. stav 6. i člana 202. stav 3. Zakona o lekovima i medicinskim sredstvima („Službeni glasnik RS”, broj 30/10),",
+  "Ministar zdravlja donosi",
+  "PRAVILNIK",
+  "o načinu kontrole kvaliteta lekova i medicinskih sredstava",
+  "\"Službeni glasnik RS\", br. 64 od 31. avgusta 2011, 63 od 19. jula 2013, 99 od 18. decembra 2018 - dr. pravilnik, 93 od 19. avgusta 2022, 102 od 7. septembra 2022, 87 od 13. oktobra 2023, 63 od 26. jula 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "64/2011",
+  "63/2013",
+  "99/2018",
+  "93/2022",
+  "102/2022",
+  "87/2023",
+  "63/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "1. Sadržina pravilnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se način kontrole kvaliteta lekova i medicinskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": "2. Značenje izraza",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrazi upotrebljeni u ovom pravilniku, ako nije drugačije određeno, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-1/t-1",
+       "tekst": "1) farmaceutsko ispitivanje leka, odnosno medicinskog sredstva je fizičko-hemijsko, biološko, odnosno mikrobiološko ispitivanje kojim se utvrđuje kvalitet leka, odnosno medicinskog sredstva (u daljem tekstu: analitičko ispitivanje);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-1/t-2",
+       "tekst": "2) serija je definisana količina polaznih materijala (polaznih supstanci ili materijala za pakovanje) ili proizvoda izrađenih tokom jednog procesa proizvodnje, odnosno izrade ili u seriji procesa proizvodnje, a koja zbog toga treba da bude homogena. Serija leka podrazumeva ukupnu količinu leka (finalnog farmaceutskog oblika) koja je proizvedena, odnosno izrađena od iste početne količine polaznih materijala, izrađena tokom jednog procesa proizvodnje, odnosno izrade ili jednog postupka sterilizacije, a u slučaju kontinuirane proizvodnje, odnosno izrade, ukupna količina leka koja je proizvedena, odnosno izrađena u određenom periodu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-1/t-3",
+       "tekst": "3) specifikacija predstavlja parametre kvaliteta sa granicama prihvatljivosti (specifikacijske granice) za svaki pojedinačni parametar, sa navedenom metodom ispitivanja, odnosno, pozivom na metode;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-1/t-4",
+       "tekst": "4) dokumentaciona kontrola kvaliteta uvezenog leka je postupak ocene sertifikata analize kvaliteta leka, koji izdaje proizvođač ili stručno telo za kontrolu kvaliteta lekova zemlje Evropske unije ili druge zemlje koja ima iste ili slične zahteve za izdavanje dozvole za stavljanje leka u promet (u daljem tekstu: dozvola za lek), kao i leka koji nema dozvolu za lek (neregistrovan lek), odnosno leka koji je uvezen na osnovu odobrenja Agencije za lekove i medicinska sredstva Srbije (u daljem tekstu: Agencija);"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-1"
+    },
+    {
+     "tekst": "Dokumentaciona kontrola kvaliteta obuhvata i procenu usklađenosti spoljnjeg i unutrašnjeg pakovanja leka (u daljem tekstu: pakovanje) i uputstva za lek u odnosu na podatke iz dozvole za lek.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-2/t-1",
+       "tekst": "5) laboratorijska kontrola kvaliteta je postupak analitičkog ispitivanja leka, odnosno medicinskog sredstva, koje se vrši prema propisima evropske farmakopeje, nacionalne farmakopeje, drugim priznatim farmakopejama ili proverenim metodama analize, kao i prema analitičkim postupcima prihvaćenim od strane Agencije, odnosno u skladu sa priznatim standardima i metodama za oblast medicinskih sredstava;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-2/t-2",
+       "tekst": "6) prvom serijom leka smatra se serija leka, koja je proizvedena ili uvezena posle izdavanja dozvole za lek, radi stavljanja u promet i čija je veličina odobrena u postupku izdavanja dozvole za lek;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-2/t-3",
+       "tekst": "7) sistematska kontrola je kontrola kvaliteta leka, odnosno medicinskog sredstva na slučajnim uzorcima leka, odnosno medicinskog sredstva uzetim iz prometa na veliko i prometa na malo (u daljem tekstu: sistematska kontrola);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-2/t-4",
+       "tekst": "8) vanredna kontrola je kontrola kvaliteta koja se vrši u cilju rešavanja identifikovanih problema u kvalitetu leka, odnosno medicinskog sredstva (u daljem tekstu: vanredna kontrola);"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-2"
+    },
+    {
+     "tekst": "Vanredna kontrola obuhvata i kontrolu kvaliteta koja se vrši u slučaju prijave sumnje u kvalitet leka, odnosno medicinskog sredstva, odnosno odstupanja od standarda kvaliteta leka odnosno medicinskog sredstva, kao i u slučaju sumnje da se radi o lažnom leku, odnosno medicinskom sredstvu.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-3/t-1",
+       "tekst": "9) lažni lek, odnosno medicinsko sredstvo je lek, odnosno medicinsko sredstvo koji se proizvode, odnosno izrađuju, odnosno stavljaju u promet, odnosno nalaze u prometu s namerom da se obmanu lica koja ih upotrebljavju ili na bilo koji način rukuju lekom, odnosno medicinskim sredstvom, koji imaju lažne podatke o identifikaciji (proizvođaču, mestu proizvodnje, nosiocu dozvole za lek, odnosno nosiocu upisa u registar koji vodi Agencija, sertifikatu o analizi, kao i druge podatke i dokumentaciju koja se odnosi na lek, odnosno medicinsko sredstvo), odnosno koji mogu da sadrže ispravne ili pogrešne sastojke u odnosu na deklarisani sastav, odnosno da ne sadrže aktivne supstance, odnosno da ne sadrže dovoljnu količinu aktivnih supstanci, odnosno da imaju lažno pakovanje, kao i drugi lek odnosno medicinsko sredstvo koji se smatraju lažnim lekom, odnosno medicinskim sredstvom prema standardima zemalja Evropske unije ili Svetske zdravstvene organizacije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-3/t-2",
+       "tekst": "10) posebna kontrola je kontrola kvaliteta lekova koja obuhvata obaveznu kontrolu svake serije vakcina, seruma, toksina, alergena, lekova iz krvi i krvne plazme, kao i ispitivanje kvaliteta osetljivih lekova, odnosno lekova čije farmaceutsko-hemijsko-biološke karakteristike upućuju na povećan rizik za zdravlje, pre njihovog puštanja u promet (u daljem tekstu: posebna kontrola);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-3/t-3",
+       "tekst": "11) referentna supstanca je dobro definisana supstanca koja se koristi kao osnova za poređenje svojstava ili dejstava ispitivane supstance u postupku laboratorijske kontrole kvaliteta (u daljem tekstu: referentni standard);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-3/t-4",
+       "tekst": "12) sertifikat o izvršenoj kontroli kvaliteta leka, odnosno medicinskog sredstva je potvrda kojom se utvrđuje da lek, odnosno medicinsko sredstvo odgovaraju, odnosno ne odgovaraju propisanim standardima kvaliteta (u daljem tekstu: sertifikat analize);"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-3"
+    },
+    {
+     "tekst": "Sertifikatom analize, u smislu ovog pravilnika smatraju se sertifikat o laboratorijskoj kontroli kvaliteta, sertifikat o dokumentacionoj kontroli kvaliteta i sertifikat o puštanju serije leka u promet od strane Agencije (batch release sertifikat).",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-4/t-1",
+       "tekst": "12a) Sertifikat o usklađenosti, odnosno sertifikat o puštanju serije leka u promet (batch release sertifikat), u smislu ovog pravilnika, je sertifikat kojim odgovorno lice proizvođača potvrđuje da je serija proizvedena i kontrolisana u skladu sa Smernicama Dobre proizvođačke prakse za lekove (u daljem tekstu: GMP Smernice) i dokumentacijom dozvole za lek Republike Srbije ili zemlje gde je lek u prometu;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-4/t-2",
+       "tekst": "13) odstupanje od standarda kvaliteta leka je svaka razlika u izgledu, fizičko-hemijskim, mikrobiološkim i farmaceutsko-tehnološkim osobinama između leka i podataka iz dozvole za lek."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-4"
+    },
+    {
+     "tekst": "Odstupanje od kvaliteta je i svaka neusklađenost spoljnjeg i unutrašnjeg pakovanja leka (u daljem tekstu: pakovanje) i uputstva za lek u odnosu na podatke iz dozvole za lek;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-1",
+       "tekst": "14) odstupanje od standarda kvaliteta medicinskog sredstva je svaka razlika u izgledu, fizičko-hemijskim, mikrobiološkim i tehničko-tehnološkim osobinama medicinskog sredstva kao i svaka neusklađenost spoljnjeg i unutrašnjeg pakovanja medicinskog sredstva (u daljem tekstu: pakovanje) i uputstvu za upotrebu medicinskog sredstva sa podacima iz rešenja o upisu medicinskog sredstva u Registar medicinskih sredstava (u daljem tekstu: Registar);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-2",
+       "tekst": "15) odstupanje od standarda kvaliteta klase I obuhvata odstupanja od standarda kvaliteta leka, odnosno medicinskog sredstva koje može da prouzrokuje opasnost po život ili predstavlja ozbiljnu opasnost po zdravlje ljudi i životinja;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-3",
+       "tekst": "16) odstupanje od standarda kvaliteta klase II obuhvata odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva koje može da prouzrokuje stanje bolesti ili neodgovarajuće lečenje, a nije obuhvaćeno odstupanjem od standarda kvaliteta klase I;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-4",
+       "tekst": "17) odstupanje od standarda kvaliteta klase III obuhvata odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva koje ne može da izazove ozbiljne posledice po zdravlje ljudi i životinja, ali lek može da se povuče iz prometa iz drugih razloga;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-5",
+       "tekst": "18) podnosilac zahteva za kontrolu kvaliteta radi izdavanja sertifikata analize za lek, odnosno medicinsko sredstvo je nosilac dozvole za lek, odnosno nosilac upisa medicinskog sredstva u Registar ili od njih ovlašćeno pravno lice koje je nosilac dozvole za promet na veliko lekova, odnosno medicinskih sredstava (u daljem tekstu: podnosilac zahteva);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-6",
+       "tekst": "19) uzorak serije leka, odnosno medicinskog sredstva je količina leka, odnosno medicinskog sredstva potrebna za dva analitička ispitivanja prema metodama ispitivanja prihvaćenim u postupku dobijanja dozvole za lek, izmena i dopuna dozvole (u daljem tekstu: varijacije), kao i obnove dozvole, odnosno upisa u medicinskog sredstva u Registar;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-7",
+       "tekst": "20) Sistem brzog obaveštavanja (RAN-Rapid Alert Notification) je međunarodni sistem brzog obaveštavanja od strane organa ili institucija nadležnih za lekove u zemljama EU, Evropske ekonomske zone, Evropskog direktorata za kvalitet lekova (EDQM), Mreže saradnje ispektorata (PIC/S) i zemlje sa kojom Evropska unija ima sklopljen sporazum o međusobnom priznavanju (MRA), o sumnji u kvalitet leka, odnosno odstupanju od standarda kvaliteta, odnosno o potrebi pokretanja postupka povlačenja leka, odnosno serije leka;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5/t-8",
+       "tekst": "21) mreža OMCL je Evropska mreža kontrolnih laboratorija za ispitivanje lekova (Official Medicines Control Laboratories).*"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrola kvaliteta leka, bez obzira na vrstu dozvole za lek, odnosno medicinskog sredstva u skladu sa rešenjem o upisu u Registar vrši se:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-3/st-1/t-1",
+       "tekst": "1) laboratorijskom kontrolom kvaliteta,"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-3/st-1/t-2",
+       "tekst": "2) dokumentacionom kontrolom kvaliteta."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-3/st-1"
+    },
+    {
+     "tekst": "Pre početka laboratorijske kontrole kvaliteta leka, odnosno medicinskog sredstva, Agencija vrši dokumentacionu kontrolu kvaliteta leka, odnosno medicinskog sredstva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "a) Laboratorijska kontrola kvaliteta leka*",
+   "stavovi": [
+    {
+     "tekst": "Laboratorijska kontrola kvaliteta leka vrši se prilikom:*",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1/t-1",
+       "tekst": "1) kontrole prve serije;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1/t-2",
+       "tekst": "2) posebne kontrole;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1/t-3",
+       "tekst": "3) sistematske kontrole;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1/t-4",
+       "tekst": "4) vanredne kontrole;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1/t-5",
+       "tekst": "5) kontrole kvaliteta svake serije leka uvezene iz zemlje van Evropske unije, odnosno zemlje koja nema iste ili slične zahteve za izdavanje dozvole za lek;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1/t-6",
+       "tekst": "6) kontrole magistralnih i galenskih lekova.*"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. tačka 1) ovog člana, prilikom kontrole prve serije leka za naprednu terapiju za koji je izdata dozvola za lek na teritoriji Evropske unije po centralizovanom postupku i mesto puštanja serije leka u promet je u zemlji članici Evropske unije, ukoliko je veličina serije odobrena u postupku izdavanja dozvole za lek mala i nedovoljna za analitičko ispitivanje leka ili je rok upotrebe leka kratak, kontrola prve serije se vrši kao dokumentaciona kontrola kvaliteta leka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-2"
+    },
+    {
+     "tekst": "U slučaju iz stava 2. ovog člana, nosilac dozvole za lek u Republici Srbiji uz zahtev za kontrolu kvaliteta leka dostavlja i izjavu kvalifikovanog farmaceuta odgovornog za puštanje serije leka u promet u zemljama Evropske unije kojom obrazlaže ispunjenost navedenih uslova.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. tačka 2) ovog člana, prilikom posebne kontrole serije leka za koju je izdat sertifikat o puštanju serije leka u promet (batch release certificate) od strane stručnog tela za kontrolu kvaliteta leka iz zemlje Evropske unije ili zemlje koja ima iste ili slične zahteve za izdavanje dozvole za lek, odnosno članice mreže OMCL, posebna kontrola vrši se kao dokumentaciona kontrola kvaliteta leka.*",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-4"
+    },
+    {
+     "tekst": "Prilikom posebne kontrole serije veterinarskog leka za koju je izdat sertifikat o puštanju serije leka u promet (batch release sertifisate) ili sertifikat o pregledu protokola serije (batch protocol review certificate) od strane stručnog tela za kontrolu kvaliteta leka iz zemlje Evropske unije ili zemlje koja ima iste ili slične zahteve za izdavanje dozvole za lek, odnosno članice mreže OMCL, izuzetno od stava 1. tačka 2) ovog člana posebna kontrola vrši se kao dokumentaciona kontrola kvaliteta leka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "b) Laboratorijska kontrola kvaliteta medicinskog sredstva*",
+   "stavovi": [
+    {
+     "tekst": "Laboratorijska kontrola kvaliteta medicinskog sredstva vrši se prilikom:*",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-5/st-1/t-1",
+       "tekst": "1) kontrole kvaliteta svake serije medicinskog sredstva koje nije usaglašeno sa propisima Evropske unije ili sa propisima zemalja koje imaju iste ili slične zahteve za stavljanje u promet medicinskih sredstava;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-5/st-1/t-2",
+       "tekst": "2) sistematske kontrole;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-5/st-1/t-3",
+       "tekst": "3) vanredne kontrole.*"
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "v) Laboratorijska kontrola kvaliteta leka, odnosno medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Laboratorijska kontrola kvaliteta leka, odnosno medicinskog sredstva iz čl. 4. i 5. ovog pravilnika vrši se u skladu sa specifikacijama i analitičkim postupcima prihvaćenim u postupku izdavanja dozvole za lek, postupku izmene i dopune dozvole za lek (u daljem tekstu: varijacije), odnosno obnove dozvole za lek, kao i kod upisa, izmene i dopune upisa, odnosno obnove upisa medicinskog stredstva u Registar.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-6/st-1"
+    },
+    {
+     "tekst": "Laboratorijska kontrola kvaliteta leka vrši se u skladu sa evropskom ili nacionalnom farmakopejom ili sa drugim priznatim farmakopejama ili proverenim metodama analize, odnosno magistralnim formulama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-6/st-2"
+    },
+    {
+     "tekst": "Laboratorijska kontrola kvaliteta leka koja obuhvata kontrolu prve serije, sistematsku kontrolu i vanrednu kontrolu leka koji ima dozvolu za lek, vrši se na osnovu specifikacije u roku trajanja leka („shelf life“) odobrene u postupku izdavanja dozvole za lek.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-6/st-3"
+    },
+    {
+     "tekst": "Laboratorijska kontrola kvaliteta medicinskog sredstva vrši se i u skladu sa priznatim standardima, metodama, kao i drugim proverenim metodama za oblast medicinskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-6/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "g) Sadržaj zahteva za laboratorijsku kontrolu kvaliteta leka",
+   "stavovi": [
+    {
+     "tekst": "Uz zahtev za laboratorijsku kontrolu kvaliteta leka Agenciji se dostavlja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1/t-1",
+       "tekst": "1) uzorak serije leka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1/t-2",
+       "tekst": "2) sertifikat analize za tu seriju leka, koji izdaje proizvođač ili stručno telo za kontrolu kvaliteta leka iz zemlje Evropske unije ili zemlje koja ima iste ili slične zahteve za izdavanje dozvole za lek;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1/t-3",
+       "tekst": "2a) sertifikat o usklađenosti, odnosno sertifikat o puštanju serije leka u promet (batch release sertifikat), ukoliko sertifikat analize iz tačke 2) ovog člana ne sadrži izjavu da je serija proizvedena i kontrolisana u skladu sa GMP Smernicama i dokumentacijom dozvole za lek;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1/t-4",
+       "tekst": "3) referentni standardi sa odgovarajućim sertifikatima;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1/t-5",
+       "tekst": "3a) dokaz o plaćenoj tarifi;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1/t-6",
+       "tekst": "4) druga dokumentacija, na zahtev Agencije."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "d) Sadržaj zahteva za laboratorijsku kontrolu kvaliteta medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Uz zahtev za laboratorijsku kontrolu kvaliteta medicinskog sredstva Agenciji se dostavlja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8/st-1/t-1",
+       "tekst": "1) uzorak serije medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8/st-1/t-2",
+       "tekst": "2) sertifikat analize za tu seriju medicinskog sredstva, koje izdaje proizvođač medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8/st-1/t-3",
+       "tekst": "3) referentni standardi sa odgovarajućim sertifikatima;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8/st-1/t-4",
+       "tekst": "3a) dokaz o plaćenoj tarifi;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8/st-1/t-5",
+       "tekst": "4) druga dokumentacija, na zahtev Agencije."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "đ) Specifična laboratorijska kontrola kvaliteta",
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "d) Sadržaj zahteva za laboratorijsku kontrolu kvaliteta medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Agencija može, u skladu sa Zakonom, za specifične laboratorijske kontrole koje ne vrši, da zaključi ugovor o obavljanju ovih kontrola sa drugim pravnim licem, s tim da sertifikat analize izdaje Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-9/st-1"
+    },
+    {
+     "tekst": "Ugovor iz stava 1. ovog člana Agencija zaključuje radi izdavanja sertifikata laboratorijske kontrole kvaliteta leka iz člana 4. tač 1)-5) i člana 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "1. Laboratorijska kontrola kvaliteta",
+   "pododeljak": "e) Kontrola kvaliteta magistralnih i galenskih lekova",
+   "stavovi": [
+    {
+     "tekst": "Kontrola kvaliteta magistralnih i galenskih lekova vrši se prema propisima nacionalne farmakopeje, magistralnih formula i drugim proverenim metodama kontrole kvaliteta leka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "a) Dokumentaciona kontrola kvaliteta leka",
+   "stavovi": [
+    {
+     "tekst": "Dokumentaciona kontrola kvaliteta leka obuhvata:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-11/st-1/t-1",
+       "tekst": "1) kontrolu kvaliteta svake serije leka uvezene iz zemalja Evropske unije ili druge zemlje koja ima iste ili slične zahteve za izdavanje dozvole za lek,"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-11/st-1/t-2",
+       "tekst": "2) kontrolu kvaliteta svake serije uvezenog leka, koji nema dozvolu za lek i za koji je Agencija izdala odobrenje za uvoz u skladu sa članom 141. stav 1. Zakona o lekovima i medicinskim sredstvima."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "b) Dokumentaciona kontrola kvaliteta medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Dokumentaciona kontrola kvaliteta medicinskog sredstva je postupak ocene sertifikata analize izdatog od strane proizvođača medicinskog sredstva koje nije upisano u Registar i za koje je Agencija izdala odobrenje za uvoz na osnovu člana 195. stav 1. Zakona o lekovima i medicinskim sredstvima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "b) Dokumentaciona kontrola kvaliteta medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Ako Agencija u postupku dokumentacione kontrole kvaliteta leka i medicinskog sredstva oceni da je neophodno izvršiti i laboratorijsku kontrolu kvaliteta, podnosilac zahteva dostavlja Agenciji dodatne uzorke, kao i referentne standarde.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "v) Podaci u sertifikatu analize proizvođača ili stručnog tela za kontrolu kvaliteta",
+   "stavovi": [
+    {
+     "tekst": "U oceni sertifikata analize iz člana 7. tačka 2) i člana 8. tačka 2) ovog pravilnika Agencija proverava podatke koji se odnose na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-1",
+       "tekst": "1) broj, odnosno, oznaku sertifikata analize leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-2",
+       "tekst": "2) ime leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-3",
+       "tekst": "3) farmaceutski oblik, jačinu i veličinu pakovanja leka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-4",
+       "tekst": "4) broj serije leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-5",
+       "tekst": "5) veličinu serije leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-6",
+       "tekst": "6) datum proizvodnje leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-7",
+       "tekst": "7) rok upotrebe (mesec, godina) leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-8",
+       "tekst": "8) ime i adresu proizvođača leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-9",
+       "tekst": "9) podatke o izvršenoj laboratorijskoj kontroli kvaliteta leka, odnosno medicinskog sredstva koja sadrži:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-9/pt-1",
+         "tekst": "a) ispitivane parametre specifikacije za lek, odnosno medicinsko sredstvo;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-9/pt-2",
+         "tekst": "b) specifikacijske granice;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-9/pt-3",
+         "tekst": "v) rezultate ispitivanja;"
+        },
+        {
+         "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-9/pt-4",
+         "tekst": "g) zaključak da lek, odnosno medicinsko sredstvo odgovara standardu kvaliteta;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1/t-10",
+       "tekst": "10) ime i potpis lica odgovornog za puštanje serije leka, odnosno medicinskog sredstva u promet."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "g) Dodatni podaci",
+   "stavovi": [
+    {
+     "tekst": "Agencija može, ako je to potrebno, od podnosioca zahteva da traži dodatne podatke, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-15/st-1/t-1",
+       "tekst": "1) o kvalitetu materijala za pakovanje;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-15/st-1/t-2",
+       "tekst": "2) o uslovima čuvanja i transporta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-15/st-1/t-3",
+       "tekst": "3) kopiju važeće dozvole za lek."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "d) Sadržaj zahteva za dokumentacionu kontrolu leka i medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Uz zahtev za dokumentacionu kontrolu kvaliteta leka, odnosno medicinskog sredstva Agenciji se dostavlja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16/st-1/t-1",
+       "tekst": "1) uzorak serije leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16/st-1/t-2",
+       "tekst": "2) sertifikat analize za tu seriju leka, odnosno medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16/st-1/t-3",
+       "tekst": "2a) dokaz o plaćenoj tarifi;*"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16/st-1/t-4",
+       "tekst": "2b) sertifikat o usklađenosti, odnosno sertifikat o puštanju serije leka u promet (batch release sertifikat), ukoliko sertifikat analize iz tačke 2) ovog člana ne sadrži izjavu da je serija proizvedena i kontrolisana u skladu sa GMP Smernicama i dokumentacijom dozvole za lek;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16/st-1/t-5",
+       "tekst": "3) druga dokumentacija, na zahtev Agencije."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16"
+  },
+  {
+   "broj": "16a",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "d) Sadržaj zahteva za dokumentacionu kontrolu leka i medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Izuzetno, u slučaju leka namenjenog za naprednu terapiju čije je mesto puštanja serije leka u promet u Republici Srbiji, zemlji članici Evropske unije, Evropske ekonomske zone (EEA) ili zemlji koja ima iste ili slične zahteve za izdavanje dozvole za lek, a kojima se smatraju zemlje koje su osnivači ili stalni članovi ICH (SAD, Japan, Kanada, Švajcarska), uz zahtev za dokumentacionu kontrolu kvaliteta Agenciji se ne dostavlja uzorak serije leka ukoliko je veličina serije leka mala odnosno namenjena pojedinačnom pacijentu ili je rok upotrebe leka kratak.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16a/st-1"
+    },
+    {
+     "tekst": "U slučaju iz stava 1. ovog člana, podnosilac zahteva za kontrolu kvaliteta leka uz zahtev za kontrolu kvaliteta leka dostavlja i izjavu kvalifikovanog farmaceuta odgovornog za puštanje serije leka u promet kojom obrazlaže ispunjenost navedenih uslova.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16a/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16a"
+  },
+  {
+   "broj": "16b",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "2. Dokumentaciona kontrola kvaliteta",
+   "pododeljak": "d) Sadržaj zahteva za dokumentacionu kontrolu leka i medicinskog sredstva",
+   "stavovi": [
+    {
+     "tekst": "Izuzetno od člana 16. tačka 1) ovog pravilnika, u slučaju kontrole kvaliteta leka u skladu sa članom 11. tačka 2) ovog pravilnika, a za koji je Agencija izdala odobrenje za uvoz u skladu sa članom 20. Pravilnika o dokumentaciji i načinu uvoza lekova koji nemaju dozvolu za lek, odnosno medicinskih sredstava koja nisu upisana u Registar medicinskih sredstava, Agenciji se ne dostavlja uzorak serije leka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16b/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-16b"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "3. Usaglašenost pakovanja leka i medicinskog sredstva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija u postupku kontrole kvaliteta leka, odnosno medicinskog sredstva iz čl. 4, 5, 11. i 12. ovog pravilnika vrši i ocenu usklađenosti pakovanja kao i uputstva za lek, sa dokumentacijom odobrenom u postupku izdavanja dozvole za lek, odnosno ocenu usklađenosti pakovanja kao i uputstva za upotrebu medicinskog sredstva sa dokumentacijom prihvaćenom u postupku upisa medicinskog sredstva u Registar.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "4. Dostavljanje uzorka termolabilnog leka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju kontrole kvaliteta leka koji zahteva poseban temperaturni režim skladištenja i transporta, podnosilac zahteva dostavlja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18/st-1/t-1",
+       "tekst": "1) uzorak leka i referentne standarde u odgovarajućem kontejneru sa temperaturnim monitoringom;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18/st-1/t-2",
+       "tekst": "2) zapis o kontinuiranom temperaturnom monitoringu u toku skladištenja i transporta uzorka leka i referentnih standarda;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18/st-1/t-3",
+       "tekst": "3) odgovarajuću dokumentaciju o obezbeđenju posebnog temperaturnog režima, u toku skladištenja i transporta leka van mesta proizvodnje."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18"
+  },
+  {
+   "broj": "18a",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "4. Dostavljanje uzorka termolabilnog leka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izuzetno za lekove iz čl. 16a i 16b ovog pravilnika podnosilac zahteva ne dostavlja Agenciji uzorke, referentne standarde i zapise propisane članom 18. tač. 1) i 2) ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18a/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-18a"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "5. Kontrola kvaliteta prve serije leka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podnosilac zahteva, nakon dobijanja dozvole za lek, a pre puštanja u promet tog leka podnosi zahtev Agenciji za kontrolu kvaliteta prve proizvedene, odnosno uvezene serije leka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-19/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "5. Kontrola kvaliteta prve serije leka",
+   "pododeljak": "a) Sadržaj zahteva za kontrolu kvaliteta prve serije leka",
+   "stavovi": [
+    {
+     "tekst": "Uz zahtev za kontrolu prve serije leka koji podleže posebnoj kontroli kvaliteta u skladu sa ovim pravilnikom, podnosilac zahteva, pored podataka iz člana 7. ovog pravilnika dostavlja i proizvodnu dokumentaciju te serije leka i podatke o kontroli kvaliteta - sumarni protokol i sertifikat o puštanju navedene serije leka u promet od ovlašćene laboratorije Evropske unije ili zemlje proizvođača, kao i zapis o temperaturnom monitoringu iz člana 18. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-20/st-1"
+    },
+    {
+     "tekst": "Uz zahtev za kontrolu prve serije veterinarskog leka, koji podleže posebnoj kontroli kvaliteta, Agencija može da prihvati dokaz nadležnog organa zemlje porekla da se za taj lek ne izdaje sertifikat o puštanju navedene serije gotovog leka u promet od strane ovlašćene laboratorije zemlje proizvođača ili Evropske unije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-20/st-2"
+    },
+    {
+     "tekst": "Ukoliko postoji potreba kontrole kvaliteta polaznih materijala podnosilac zahteva mora dostaviti detaljne podatke o polaznim materijalima, izveštaj o sprovedenim ispitivanjima i dovoljan broj uzoraka polaznih materijala.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-20/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "5. Kontrola kvaliteta prve serije leka",
+   "pododeljak": "a) Sadržaj zahteva za kontrolu kvaliteta prve serije leka",
+   "stavovi": [
+    {
+     "tekst": "Agencija u kontroli kvaliteta prve serije leka ocenjuje usaglašenost pakovanja i uputstva za lek.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-21/st-1"
+    },
+    {
+     "tekst": "Ukoliko podaci na pakovanju leka i uputstvu za lek nisu u skladu sa Zakonom o lekovima i medicinskim sredstvima i propisima donetim za njegovo sprovođenje koji se odnose na obeležavanje, Agencija o tome obaveštava podnosioca zahteva i nadležno ministarstvo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "5. Kontrola kvaliteta prve serije leka",
+   "pododeljak": "a) Sadržaj zahteva za kontrolu kvaliteta prve serije leka",
+   "stavovi": [
+    {
+     "tekst": "Agencija, u postupku kontrole kvaliteta prve serije leka, može da zatraži od podnosioca zahteva dodatnu količinu uzoraka i referentnih standarda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "5. Kontrola kvaliteta prve serije leka",
+   "pododeljak": "a) Sadržaj zahteva za kontrolu kvaliteta prve serije leka",
+   "stavovi": [
+    {
+     "tekst": "U slučaju kontrole kvaliteta prve serije novog imunološkog leka ili imunološkog leka koji se proizvodi primenom novih ili izmenjenih vrsta tehnologija, odnosno tehnologija koje su nove za određenog proizvođača, a za koji je dozvola za promet na teritoriji Evropske unije izdata po centralizovanom postupku, Agencija može u postupku laboratorijske kontrole kvaliteta da dokumentaciono proceni pojedine parametre iz specifikacije proizvođača, ako je to stručno opravdano.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-23/st-1"
+    },
+    {
+     "tekst": "Količinu uzoraka i referentnih standarda, koje je potrebno dostaviti prilikom kontrole kvaliteta iz stava 1. ovog člana određuje Agencija u saradnji sa nosiocem dozvole.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "6. Sistematska kontrola lekova i medicinskih sredstava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistematska kontrola lekova i medicinskih sredstava vrši se na osnovu plana sistematske kontrole za svaku kalendarsku godinu, u čijoj pripremi učestvuje Agencija. Plan sistematske kontrole za humane lekove priprema se na osnovu podataka dobijenih metodom analize rizika, kao i na osnovu drugih stručnih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-24/st-1"
+    },
+    {
+     "tekst": "Podaci dobijeni metodom analize rizika iz stava 1. ovog člana obuhvataju podatke koji se odnose na farmaceutske osobine leka (stabilnost, kvalitet, generički ili referentni lek), obim potrošnje leka i podatke vezane za bezbednost leka (način primene, uska terapijska širina, dugotrajna primena, ugroženost ciljne populacije).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-24/st-2"
+    },
+    {
+     "tekst": "Stručni podaci iz stava 1. ovog člana odnose se na nalaze inspektora za lekove i medicinska sredstva, izveštaje o proceni dokumentacije o leku, rezultate prethodnih laboratorijskih kontrola lekova, informacije o farmakovigilanci, podatke o aktivnim supstancama i lažnim lekovima.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "6. Sistematska kontrola lekova i medicinskih sredstava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uzorkovanje lekova i medicinskih sredstava iz prometa u svrhu sistematske kontrole vrše inspektori za lekove i medicinska sredstva nadležnog ministarstva u saradnji sa zaposlenima iz Agencije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "6. Sistematska kontrola lekova i medicinskih sredstava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistematska kontrola kvaliteta leka, odnosno medicinskog sredstva obuhvata i proveru usaglašenosti podataka na pakovanju, uputstvu za lek, odnosno uputstvu za upotrebu medicinskog sredstva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "6. Sistematska kontrola lekova i medicinskih sredstava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija, u postupku sistematske kontrole kvaliteta leka odnosno medicinskog sredstva, može da zatraži referentne standarde od nosioca dozvole za lek, odnosno nosioca upisa medicinskog sredstva u Registar.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "6. Sistematska kontrola lekova i medicinskih sredstava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sertifikate analize sistematske kontrole Agencija dostavlja nadležnom ministarstvu, nosiocu dozvole za lek, odnosno nosiocu upisa medicinskog sredstva u Registar.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-28/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "7. Posebna kontrola lekova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podnosilac zahteva za posebnu kontrolu blagovremeno, a najmanje 21 dan ranije, najavljuje Agenciji dostavljanje uzoraka, radi organizacije prijema i kontrole kvaliteta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-29/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "7. Posebna kontrola lekova",
+   "pododeljak": "a) Sadržaj zahteva za posebnu kontrolu leka",
+   "stavovi": [
+    {
+     "tekst": "Uz zahtev za posebnu kontrolu podnosilac zahteva mora, pored podataka iz člana 7. ovog pravilnika* dostaviti i proizvodnu dokumentaciju proizvođača i podatke o kontroli kvaliteta – sumarni protokol.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-30/st-1"
+    },
+    {
+     "tekst": "Za lekove za humanu upotrebu, proizvedene van teritorije Republike Srbije podnosilac zahteva mora pored podataka iz stava 1. ovog člana da dostavi Agenciji i sertifikat o puštanju navedene serije leka u promet od strane stručnog tela za kontrolu kvaliteta zemlje Evropske unije ili druge zemlje koja ima iste ili slične zahteve za izdavanje dozvole za lek.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-30/st-2"
+    },
+    {
+     "tekst": "Agencija može, u postupku izdavanja sertifikata veterinarskog leka koji podleže posebnoj kontroli kvaliteta da prihvati dokaz nadležnog organa zemlje porekla da se za taj lek ne izdaje sertifikat o puštanju navedene serije leka u promet od ovlašćene laboratorije zemlje proizvođača ili Evropske unije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-30/st-3"
+    },
+    {
+     "tekst": "Agencija na svom sajtu objavljuje listu veterinarskih lekova za koje je, prilikom predavanja zahteva za posebnu kontrolu neophodno dostaviti sertifikat o puštanju navedene serije leka u promet od ovlašćene laboratorije zemlje proizvođača ili Evropske unije, prema spisku lekova, odnosno vakcina (short list) Evropskog direktorata za kvalitet (EDQM).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-30/st-4"
+    },
+    {
+     "tekst": "Za lekove proizvedene u Republici Srbiji podnosilac zahteva pored podataka iz stava 1. ovog člana dostavlja Agenciji i važeći sertifikat o usaglašenosti proizvodnje sa Smernicama Dobre proizvođačke prakse ili u slučaju proizvođača sa sedištem na teritoriji Republike Srbije koji ne poseduje navedeni sertifikat, izveštaj nadležne inspekcije o izvršenom inspekcijskom nadzoru koji ne sme da bude stariji od šest meseci.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-30/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "7. Posebna kontrola lekova",
+   "pododeljak": "a) Sadržaj zahteva za posebnu kontrolu leka",
+   "stavovi": [
+    {
+     "tekst": "Za lekove koji zahtevaju posebni temperaturni režim, podnosilac zahteva dostavlja zapis o temperaturnom monitoringu iz člana 18. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "7. Posebna kontrola lekova",
+   "pododeljak": "a) Sadržaj zahteva za posebnu kontrolu leka",
+   "stavovi": [
+    {
+     "tekst": "Agencija, u postupku posebne kontrole kvaliteta leka, može da zatraži od podnosioca zahteva dodatnu količinu uzoraka i referentnih standarda.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "7. Posebna kontrola lekova",
+   "pododeljak": "a) Sadržaj zahteva za posebnu kontrolu leka",
+   "stavovi": [
+    {
+     "tekst": "Agencija izdaje sertifikat analize o izvršenoj posebnoj kontroli kvaliteta leka (batch release sertifikat).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-33/st-1"
+    },
+    {
+     "tekst": "U postupku posebne kontrole leka radi izdavanja sertifikata o puštanju serije leka u promet Agencija može da vrši kontrolu i onih parametara kvaliteta, odnosno da vrši kontrolu i drugim analitičkim postupcima koji nisu navedeni u njihovim specifikacijama, ako za to postoje opravdani stručni razlozi.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-33/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "8. Vanredna kontrola kvaliteta leka, odnosno medicinskog sredstva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vanredna kontrola je kontrola kvaliteta koja se, na predlog inspektora za lekove i medicinska sredstva nadležnog ministarstva i Agencije, vrši u cilju rešavanja uočenih problema (prijava sumnje u kvalitet leka, odnosno medicinskog sredstva, odnosno uočeno odstupanje od standarda kvaliteta).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "8. Vanredna kontrola kvaliteta leka, odnosno medicinskog sredstva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev sa uzorkom za vršenje vanredne kontrole leka, odnosno medicinskog sredstva Agenciji dostavljaju inspektori za lekove i medicinska sredstva nadležnog ministarstva, sa obrazloženjem za njeno sprovođenje.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-35/st-1"
+    },
+    {
+     "tekst": "Količina leka, odnosno medicinskog sredstva koju je potrebno dostaviti je najmanja količina kojom se može izvršiti vanredna kontrola kvaliteta leka, odnosno medicinskog sredstva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-35/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "9. Prijavljivanje sumnje u kvalitet leka, odnosno medicinskog sredstva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pacijent, zdravstveni radnik, proizvođač leka, odnosno medicinskog sredstva, u prometu na malo, odnosno u prometu na veliko lekova, odnosno medicinskih sredstava, kao i nosilac dozvole za lek, odnosno nosilac upisa u Registar koji posumnja u kvalitet i bezbednost leka, odnosno medicinskog sredstva, prijavljuje sumnju nadležnom ministarstvu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-36/st-1"
+    },
+    {
+     "tekst": "Na osnovu prijave sumnje u kvalitet i bezbednost leka, odnosno medicinskog sredstva nadležni inspektori dostavljaju Agenciji uzorke serije leka, odnosno medicinskog sredstva u čiji kvalitet se sumnja, radi vanredne kontrole kvaliteta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-36/st-2"
+    },
+    {
+     "tekst": "Odstupanje od standarda kvaliteta može da bude prijavljeno nadležnom ministarstvu, odnosno Agenciji i putem međunarodnog sistema brzog obaveštavanja (RAN).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-36/st-3"
+    },
+    {
+     "tekst": "Obrazac prijave iz stava 1. ovog člana dat je u Prilogu 1. i Prilogu 2. koji su odštampani uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-36/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "10. Klasifikacija odstupanja od standarda kvaliteta leka, odnosno medicinskog sredstva",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U zavisnosti od stepena rizika po pacijenta, odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva može biti sledeće:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-1/t-1",
+       "tekst": "1) Klase I, odnosno takvo odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva koje može da ugrozi život i zdravlje pacijenata."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-1"
+    },
+    {
+     "tekst": "Odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva klase I nastaje u slučaju:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-2"
+    },
+    {
+     "tekst": "– kada je pogrešno upakovan lek, odnosno medicinsko sredstvo (neusaglašeni proizvod i etiketa u pogledu sadržaja);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-3"
+    },
+    {
+     "tekst": "– kada je pogrešno obeležena jačina leka, odnosno medicinskog sredstva koja može da dovede do ozbiljnih medicinskih posledica;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-4"
+    },
+    {
+     "tekst": "– mikrobiološke kontaminacije sterilnih, parenteralnih ili oftalmoloških lekova, odnosno medicinskih sredstava ;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-5"
+    },
+    {
+     "tekst": "– hemijske kontaminacije, koja može da dovede do ozbiljnih medicinskih posledica;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-6"
+    },
+    {
+     "tekst": "– zamene leka, odnosno medicinskog sredstva (više od jednog pakovanja);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-7"
+    },
+    {
+     "tekst": "– kada je pogrešna aktivna supstanca upotrebljena za izradu, koja može da dovede do ozbiljnih medicinskih posledica.",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-8/t-1",
+       "tekst": "2) Klase II, odnosno takvo odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva koje može da prouzrokuje oboljenje ili može da dovede do izostanka lečenja."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-8"
+    },
+    {
+     "tekst": "Odstupanje od standarda kvaliteta leka, odnosno medicinskog sredstva klase II nastaje u slučaju:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-9"
+    },
+    {
+     "tekst": "– kada je pogrešno obeležen lek, odnosno medicinsko sredstvo (pogrešan ili nedostaju reči ili cifre);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-10"
+    },
+    {
+     "tekst": "– kada nedostaju ili su pogrešni podaci u uputstvu za lek, odnosno medicinsko sredstvo;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-11"
+    },
+    {
+     "tekst": "– mikrobiološke kontaminacije leka, odnosno medicinskog sredstva koje ne pripada grupi parenteralnih ili oftalmoloških sterilnih lekova, sa medicinskim posledicama;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-12"
+    },
+    {
+     "tekst": "– hemijske ili fizičke kontaminacije (prisustvo nečistoća, unakrsna kontaminacija, čestična kontaminacija);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-13"
+    },
+    {
+     "tekst": "– zamene leka, odnosno medicinskog sredstva (pogrešno upakovan lek, odnosno medicinsko sredstvo);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-14"
+    },
+    {
+     "tekst": "– neusaglašenosti kvaliteta leka, odnosno medicinskog sredstva sa specifikacijom (sadržaj, stabilnost, volumen punjenja);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-15"
+    },
+    {
+     "tekst": "– nesigurnog zatvaranja, koja može da dovede do ozbiljnih medicinskih posledica (citotoksični lekovi, grupa lekova sa jakim dejstvom).",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-16/t-1",
+       "tekst": "3) Klase III, odnosno odstupanje od standarda kvaliteta koje ne pripada klasi I ili II, ali je potrebno povlačenje leka iz drugih razloga."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-16"
+    },
+    {
+     "tekst": "Odstupanje od standarda kvaliteta leka klase III nastaje u slučaju:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-17"
+    },
+    {
+     "tekst": "– kada je pogrešno obeležen lek, odnosno medicinsko sredstvo (pogrešan ili nedostaje broj serije ili rok trajanja);",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-18"
+    },
+    {
+     "tekst": "– kada je neispravno zatvaranje;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-19"
+    },
+    {
+     "tekst": "– kontaminacije (mikrobiološka neispravnost ili kontaminacija, čestična kontaminacija).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37/st-20"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. KONTROLA KVALITETA LEKOVA I MEDICINSKIH SREDSTAVA",
+   "odeljak": "11. Prijavljivanje sumnje u pojavu lažnog leka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na prijavi iz člana 36. stav 4. ovog pravilnika, nadležnom ministarstvu prijavljuje se bez odlaganja sumnja u pojavu lažnog leka",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija, u skladu sa Zakonom, izdaje sertifikat analize leka odnosno medicinskog sredstva o izvršenoj laboratorijskoj, odnosno dokumentacionoj kontroli kvaliteta leka, odnosno medicinskog sredstva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-1"
+    },
+    {
+     "tekst": "Sertifikat analize iz stava 1. ovog člana sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-1",
+       "tekst": "1) naziv dokumenta (npr. sertifikat analize);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-2",
+       "tekst": "2) jednoznačnu identifikaciju sertifikata analize (broj sertifikata) i identifikaciju svake strane kojom će se osigurati prepoznavanje da je ona deo sertifikata analize;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-3",
+       "tekst": "3) kontrolni broj uzorka;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-4",
+       "tekst": "4) naziv nosioca dozvole za lek, odnosno nosioca upisa medicinskog sredstva u Registar;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-5",
+       "tekst": "5) naziv podnosioca zahteva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-6",
+       "tekst": "6) naziv proizvođača;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-7",
+       "tekst": "7) vrstu kontrole kvaliteta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-8",
+       "tekst": "8) ime leka i internacionalni nezaštićeni naziv aktivne supstance ako postoji, odnosno generičko ili hemijsko ime, farmaceutski oblik, jačinu i veličinu pakovanja, odnosno vrstu i generički naziv medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-9",
+       "tekst": "9) broj serije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-10",
+       "tekst": "10) veličinu serije;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-11",
+       "tekst": "11) rok upotrebe;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-12",
+       "tekst": "12) datum dostavljanja uzorka"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-13",
+       "tekst": "13) datum dostavljanja dokumentacije"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-14",
+       "tekst": "14) datum izdavanja sertifikata;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2/t-15",
+       "tekst": "15) potpis odgovornih lica o izvršenoj laboratorijskoj, odnosno dokumentacionoj kontroli kvaliteta leka, odnosno medicinskog sredstva i potpis direktora Agencije."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39"
+  },
+  {
+   "broj": "39a",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju iz čl. 16a i 16b ovog pravilnika, podaci iz člana 39. stav 2. tač. 3) i 12) ovog pravilnika odnose se na broj zahteva i datum podnošenja zahteva za kontrolu kvaliteta leka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39a/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-39a"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "1. Dodatni podaci na sertifikatu",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dodatni podaci na sertifikatu analize odnose se na:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40/st-1/t-1",
+       "tekst": "1) rezultate ocene usaglašenosti pakovanja leka, odnosno medicinskog sredstva i uputstva za lek, odnosno uputstva za upotrebu medicinskog sredstva;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40/st-1/t-2",
+       "tekst": "2) ocenu dodatne opreme (npr. medicinska sredstva koja su sastavni deo leka);"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40/st-1/t-3",
+       "tekst": "3) naziv laboratorije sa kojom je podugovorena analiza;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40/st-1/t-4",
+       "tekst": "4) razloge za izbor drugih parametara ispitivanja, odnosno upotrebu drugih analitičkih postupaka u postupku posebne kontrole, a u odnosu na parametre ili postupke odobrene u postupku izdavanja dozvole za lek;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40/st-1/t-5",
+       "tekst": "5) druge podatke za koje je Agencija ocenila da treba da se nalaze na sertifikatu."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "1. Dodatni podaci na sertifikatu",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sertifikat analize za laboratorijsku kontrolu kvaliteta leka, odnosno medicinskog sredstva, pored podataka iz člana 39.* ovog pravilnika, sadrži rezultate o sprovedenom analitičkom ispitivanju (ispitivani parametri, upotrebljene metode, specifikacijske granice i rezultati ispitivanja), sa zaključkom da lek, odnosno medicinsko sredstvo odgovara, odnosno ne odgovara standardu kvaliteta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-41/st-1"
+    },
+    {
+     "tekst": "Za izvršenu posebnu laboratorijsku kontrolu kvaliteta lekova Agencija izdaje sertifikat o puštanju serije leka u promet.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-41/st-2"
+    },
+    {
+     "tekst": "Sertifikat analize dokumentacione kontrole kvaliteta leka odnosno medicinskog sredstva pored podataka iz člana 39.* ovog pravilnika, sadrži zaključak da lek odnosno medicinsko sredstvo odgovara, odnosno ne odgovara standardu kvaliteta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-41/st-3"
+    },
+    {
+     "tekst": "Sertifikat analize iz st. 1. i 2. ovog člana, može da sadrži i podatke iz člana 40.* ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-41/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "1. Dodatni podaci na sertifikatu",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sertifikat analize Agencija izdaje nosiocu dozvole za lek, odnosno nosiocu upisa medicinskog stredstva u Registar, kao i podnosiocu zahteva koji ima ovlašćenje nosioca dozvole za lek, odnosno nosioca upisa medicinskog stredstva u Registar za preuzimanje sertifikata od Agencije.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-42/st-1"
+    },
+    {
+     "tekst": "Agencija na svom sajtu objavljuje spisak izdatih sertifikata analize za dokumentacionu i posebnu kontrolu.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-42/st-2"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "2. Sertifikat analize vanredne kontrole",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za lekove, odnosno medicinska sredstva za koje je, u postupku vanredne kontrole kvaliteta, utvrđeno da odstupaju od standarda kvaliteta Agencija dostavlja sertifikat analize nadležnom ministarstvu sa predlozima da obustavi, zabrani promet ili povuče seriju tog leka, odnosno seriju medicinskog sredstva iz prometa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-43/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "2. Sertifikat analize vanredne kontrole",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za lekove, odnosno medicinska sredstva za koje je, u postupku bilo koje vrste kontrole kvaliteta, utvrđeno da odstupaju od standarda kvaliteta Agencija izdaje sertifikat analize, koji obeležava crvenom ili žutom linijom u zavisnosti od odstupanja od standarda kvaliteta i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-1/t-1",
+       "tekst": "1) crvena linija na sertifikatu analize leka, odnosno medicinskog sredstva znači da lek, odnosno medicinsko sredstvo ne odgovara standardu kvaliteta;"
+      },
+      {
+       "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-1/t-2",
+       "tekst": "2) žuta linija na sertifikatu analize leka, odnosno medicinskog sredstva znači da lek, odnosno medicinsko sredstvo odgovara standardu kvaliteta ali da podaci na pakovanju i uputstvu za lek, odnosno uputstvu za upotrebu medicinskog sredstva nisu usaglašeni sa Zakonom o lekovima i medicinskim sredstvima i propisima donetim za sprovođenje tog zakona i da mogu da dovedu do nedoumica, zabluda ili nepravilnosti pri upotrebi leka, odnosno primeni medicinskog sredstva."
+      }
+     ],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-1"
+    },
+    {
+     "tekst": "O sertifikatu analize sa crvenom linijom Agencija obaveštava nadležno ministarstvo sa predlogom da obustavi, zabrani promet ili povuče seriju tog leka, odnosno seriju medicinskog sredstva iz prometa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-2"
+    },
+    {
+     "tekst": "O sertifikatu analize sa žutom linijom Agencija obaveštava nadležno ministarstvo.*",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-3"
+    },
+    {
+     "tekst": "Agencija može da predloži nadležnom ministarstvu sprovođenje vanredne kontrole i drugih serija istog leka, odnosno medicinskog sredstva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-4"
+    },
+    {
+     "tekst": "Ukoliko Agencija za tri serije leka*, odnosno medicinskog sredstva utvrdi isto odstupanje od standarda kvaliteta navedenog u sertifikatu iz stava 2. ovog člana, Agencija predlaže nadležnom ministarstvu da obustavi, zabrani promet ili povuče taj lek, odnosno medicinsko sredstvo iz prometa.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-5"
+    },
+    {
+     "tekst": "Ukoliko Agencija za tri serije leka*, odnosno medicinskog sredstva utvrdi iste nedostatke navedene u sertifikatu iz stava 3. ovog člana Agencija predlaže nadležnom ministarstvu da obustavi promet tog leka odnosno medicinskog sredstva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44/st-6"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "3. Rok za izdavanje sertifikata analize",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija je dužna da od dana dostavljanja potpunog zahteva, u skladu sa zakonom, izda sertifikat analize najkasnije:",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-45/st-1"
+    },
+    {
+     "tekst": "– u roku od 30 dana za laboratorijsku kontrolu kvaliteta;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-45/st-2"
+    },
+    {
+     "tekst": "– u roku od osam dana za dokumentacionu kontrolu kvaliteta leka;",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-45/st-3"
+    },
+    {
+     "tekst": "– u roku od 45 dana u slučaju da Agencija dostavlja uzorke leka ili medicinskog sredstva drugom pravnom licu koje će izvršiti laboratorijsku kontrolu kvaliteta.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-45/st-4"
+    },
+    {
+     "tekst": "– u roku od 60 dana u slučaju obavezne kontrole kvaliteta svake serije leka (za vakcine, serume, toksine, alergene, lekove iz krvi i krvne plazme).",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-45/st-5"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. SERTIFIKAT ANALIZE AGENCIJE",
+   "odeljak": "3. Rok za izdavanje sertifikata analize",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija vrši kontrolu kvaliteta samo na osnovu potpunog zahteva, koji sadrži propisanu dokumentaciju, uzorke za analitičko ispitivanje, referentne standarde, kao i dokaz o plaćenim tarifama.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46/st-1"
+    },
+    {
+     "tekst": "Ukoliko zahtev nije potpun, odnosno ne sadrži podatke iz čl. 7, 8, 16 i 18. Agencija pismeno obaveštava predlagača da zahtev dopuni traženim podacima u roku od 15 dana od dana prijema obaveštenja.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46/st-2"
+    },
+    {
+     "tekst": "Rok iz člana 45.* ovog pravilnika ne teče od dana kada Agencija od podnosioca zahteva zatraži dodatne podatke i nastavlja da teče od dana dostavljanja traženih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46/st-3"
+    },
+    {
+     "tekst": "Ukoliko podnosilac zahteva ne dostavi traženu dokumentaciju u roku iz stava 2. ovog člana Agencija ne sprovodi kontrolu kvaliteta iz stava 1. ovog člana o čemu obaveštava podnosioca zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46/st-4"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. STUPANJE NA SNAGU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-47"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmeni Pravilnika o načinu kontrole kvaliteta lekova i medicinskih sredstava",
+    "sluzbeni_glasnik": [
+     "102/2022"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/izm-102-2022/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/izm-102-2022/cl-2"
+  },
+  {
+   "broj": "4",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o dopunama Pravilnika o načinu kontrole kvaliteta lekova i medicinskih sredstava",
+    "sluzbeni_glasnik": [
+     "87/2023"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/izm-87-2023/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/izm-87-2023/cl-4"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": null,
+   "tekst": "NAPOMENA IZDAVAČA: Pravilnik je prestao da važi u delu koji se odnosi na medicinska sredstva za humanu upotrebu danom početka primene Pravilnika o obustavljanju i povlačenju, kao i o tehničkoj proceni medicinskog sredstva na tržištu (\"Službeni glasnik RS\", broj 99/2018) odnosno 18. decembra 2018. godine (vidi član 28. Pravilnika - 99/2018-94)."
+  },
+  {
+   "posle_clana": "4",
+   "tekst": "**Službeni glasnik RS, broj 93/2022"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "47",
+   "tekst": [
+    "Broj 110-00-00225/2010-03",
+    "U Beogradu, 11. aprila 2011. godine",
+    "Ministar,",
+    "prof. dr Zoran Stanković, s.r."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-i-nacinu-sprovodjenja-programa-ukrstene-donacije-bubrega-izmed",
+  "naziv": "Pravilnik o bližim uslovima i načinu sprovođenja programa ukrštene donacije bubrega između dva ili više parova",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-presadjivanju-ljudskih-organa",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-19"
+    },
+    {
+      "broj": "67/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d971310-ed5c-4607-a13e-3ea9f1b71cfa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d971310-ed5c-4607-a13e-3ea9f1b71cfa?lawActId=440394",
+    "pis_guid": "9d971310-ed5c-4607-a13e-3ea9f1b71cfa",
+    "pis_id": 440394,
+    "verzija_guid": "a267b5d6-3fec-41a9-8e03-58d6c06d5462",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/109/7",
+    "glasnici_u_pis": [
+      "109/2021",
+      "67/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c0fc858eb9db16dd0edd8dd536f04e1a2cc7278ac59096ab40df6ecc654f04a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

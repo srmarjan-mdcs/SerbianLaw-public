@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-alternativnim-investicionim-fondovima",
+  "naziv": "Pravilnik o alternativnim investicionim fondovima",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-alternativnim-investicionim-fondovima",
+      "clanovi": [
+        "265"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-27"
+    },
+    {
+      "broj": "63/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-07-26"
+    },
+    {
+      "broj": "77/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-09-05"
+    },
+    {
+      "broj": "40/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a4454a8-dbb1-49e7-b0ae-be19872e45de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a4454a8-dbb1-49e7-b0ae-be19872e45de?lawActId=440070",
+    "pis_guid": "6a4454a8-dbb1-49e7-b0ae-be19872e45de",
+    "pis_id": 440070,
+    "verzija_guid": "fa06d35c-49a2-4a71-a3c3-afee5279ed2d",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/61/6",
+    "glasnici_u_pis": [
+      "61/2020",
+      "63/2024",
+      "77/2025",
+      "40/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "edff7285f802b2e16aad4ac5af4fff12a6f2793bbc34b74e4c4077566a10ba91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-i-dokumentacija-za-izdavanje-i-oduzimanje-licence-za-rad-neprofitnih",
+  "naziv": "Pravilnik o uslovima i dokumentacija za izdavanje i oduzimanje licence za rad neprofitnih stambenih organizacija i načinu vođenja i sadržini Registra neprofitnih stambenih organizacija",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-stanovanju-i-odrzavanju-zgrada",
+      "clanovi": [
+        "110"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/133ed68a-150f-42b3-a0bf-3af2f90f1cf4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/133ed68a-150f-42b3-a0bf-3af2f90f1cf4?lawActId=424364",
+    "pis_guid": "133ed68a-150f-42b3-a0bf-3af2f90f1cf4",
+    "pis_id": 424364,
+    "verzija_guid": "E0C7D9FA-ABD4-48F0-A2F3-F28528779A33",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/104/1",
+    "glasnici_u_pis": [
+      "104/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0f2a9433c31aff9f2c6c6897d740f8fd9ac473fcbcd1ea65186756306ac0e0b7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

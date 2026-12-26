@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-fitosanitarnoj-kontroli-bilja-biljnih-proizvoda-i-propisanih-objekata-u-medjun",
+  "naziv": "Pravilnik o fitosanitarnoj kontroli bilja, biljnih proizvoda i propisanih objekata u međunarodnom prometu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "79",
+        "80"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-14"
+    },
+    {
+      "broj": "32/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-13"
+    },
+    {
+      "broj": "57/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eced5312-ed65-4366-ae4d-2dd723a2e7c7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eced5312-ed65-4366-ae4d-2dd723a2e7c7?lawActId=422866",
+    "pis_guid": "eced5312-ed65-4366-ae4d-2dd723a2e7c7",
+    "pis_id": 422866,
+    "verzija_guid": "80866D88-C109-43F4-80F9-FF16C3D569AB",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/32/3",
+    "glasnici_u_pis": [
+      "32/2010",
+      "32/2011",
+      "57/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6f8e5ffb9a6ece28f376f4a393e0a8c0c058a6ad5f78cb744db51f11eb3c93ea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

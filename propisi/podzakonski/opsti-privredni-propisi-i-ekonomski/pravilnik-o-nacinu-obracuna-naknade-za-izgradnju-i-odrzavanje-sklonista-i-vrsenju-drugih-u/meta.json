@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-nacinu-obracuna-naknade-za-izgradnju-i-odrzavanje-sklonista-i-vrsenju-drugih-u",
+  "naziv": "Pravilnik o načinu obračuna naknade za izgradnju i održavanje skloništa i vršenju drugih usluga",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Javnog preduzeća za skloništa, 5. septembra 2002. godine",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 39. stav 1. tačka 10. Statuta Javnog preduzeća za skloništa, i člana 8. Odluke o osnivanju Javnog preduzeća za skloništa („Službeni glasnik RS”, br. 3/92, 18/92 i 63/01)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-10-08"
+    },
+    {
+      "broj": "87/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-12-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7079cf58-df46-4630-95d8-0b88b6444ef5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7079cf58-df46-4630-95d8-0b88b6444ef5?lawActId=409605",
+    "pis_guid": "7079cf58-df46-4630-95d8-0b88b6444ef5",
+    "pis_id": 409605,
+    "verzija_guid": "40483D88-A4CB-424D-A54C-E975CE35FFD6",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2002/65/1",
+    "glasnici_u_pis": [
+      "65/2002",
+      "87/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ccfc011d1cf9f8d5b64a19cc2e0a2d05fbebbf23d729b1c78c80f1b379a27964",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

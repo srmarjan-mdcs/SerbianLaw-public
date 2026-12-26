@@ -1,0 +1,70 @@
+{
+  "id": "uredba-o-uslovima-i-postupku-prijema-na-sluzbu-u-vojsci-srbije-i-ministarstvo-odbrane-prof",
+  "naziv": "Uredba o uslovima i postupku prijema na službu u Vojsci Srbije i Ministarstvo odbrane profesionalnih pripadnika Vojske Srbije, kadeta i državnih službenika i nameštenika",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vojsci-srbije",
+      "clanovi": [
+        "45"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d005a305-7588-4e7e-a0d7-0c0644207505",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d005a305-7588-4e7e-a0d7-0c0644207505?lawActId=427555",
+    "pis_guid": "d005a305-7588-4e7e-a0d7-0c0644207505",
+    "pis_id": 427555,
+    "verzija_guid": "52BB5DB7-A675-4043-B4B7-990B4F430E56",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2018/104/6",
+    "glasnici_u_pis": [
+      "104/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "22adef79291463d173e9c041558e906983a110157d08000332e6c80ba954120e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-uslovima-u-pogledu-tehnicke-opremljenosti-za-obavljanje-poslova-toplotnog-tret",
+  "naziv": "Pravilnik o uslovima u pogledu tehničke opremljenosti za obavljanje poslova toplotnog tretiranja i o načinu toplotnog tretiranja drvenog materijala za pakovanje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "uredba-o-uslovima-za-tretiranje-i-obelezavanje-drvenog-materijala-za-pakovanje",
+      "clanovi": [
+        "4",
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0490eafe-fc52-4a21-a587-37a00894b5aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0490eafe-fc52-4a21-a587-37a00894b5aa?lawActId=425702",
+    "pis_guid": "0490eafe-fc52-4a21-a587-37a00894b5aa",
+    "pis_id": 425702,
+    "verzija_guid": "8E57B4A7-2866-437E-AE89-0748DAF23DB0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/66/3",
+    "glasnici_u_pis": [
+      "66/2006"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dfa0bdb0ef84595f35350b1e7d0b856fa0f5b277d6dea4ada5c4170a58a078d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[66/2006].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 66/2006"
+    }
+  ]
+}

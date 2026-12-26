@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-strucnom-osposobljavanju-i-usavrsavanju-izvrsnih-radnika-zicare-za-transport-l",
+  "naziv": "Pravilnik o stručnom osposobljavanju i usavršavanju izvršnih radnika žičare za transport lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zicarama-za-transport-lica",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "7. Skijališta i žičare"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-15"
+    },
+    {
+      "broj": "36/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2fdf924a-9d62-477d-a8a5-aefd0e050973",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2fdf924a-9d62-477d-a8a5-aefd0e050973?lawActId=432014",
+    "pis_guid": "2fdf924a-9d62-477d-a8a5-aefd0e050973",
+    "pis_id": 432014,
+    "verzija_guid": "24CFAE8A-DB0D-4776-9923-40885077A0E1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/83/3",
+    "glasnici_u_pis": [
+      "83/2017",
+      "36/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d8589cec1fdaf405f4f8afdad4512ad89abd80148c6ced2c27f5144155f7620",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-koje-moraju-da-ispunjavaju-mesta-za-utovar-pretovar-i-istovar",
+  "naziv": "Pravilnik o bližim uslovima koje moraju da ispunjavaju mesta za utovar, pretovar i istovar životinja, mesta za odmor i kontrolne stanice",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dobrobiti-zivotinja",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "1. Stočarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a4c33b11-fe59-4671-9bda-878914fc3187",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a4c33b11-fe59-4671-9bda-878914fc3187?lawActId=425624",
+    "pis_guid": "a4c33b11-fe59-4671-9bda-878914fc3187",
+    "pis_id": 425624,
+    "verzija_guid": "B16CA63B-9640-4BC1-96FE-F39B1553EFC0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/92/3",
+    "glasnici_u_pis": [
+      "92/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6260e681bb6a2a2480d67d27c88d6cef9d52f278193e59886e266de11a750a95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

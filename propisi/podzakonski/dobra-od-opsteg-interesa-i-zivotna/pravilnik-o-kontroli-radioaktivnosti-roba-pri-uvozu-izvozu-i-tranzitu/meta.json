@@ -1,0 +1,83 @@
+{
+  "id": "pravilnik-o-kontroli-radioaktivnosti-roba-pri-uvozu-izvozu-i-tranzitu",
+  "naziv": "Pravilnik o kontroli radioaktivnosti roba pri uvozu, izvozu i tranzitu",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Agencije za zaštitu od jonizujućih zračenja i nuklearnu sigurnost Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 70. stav 1. i člana 71. stav 2. Zakona o zaštiti od jonizujućih zračenja i o nuklearnoj sigurnosti („Službeni glasnik RS”, broj 36/09) i tačke 8. stav 5. podtačka 5) Odluke o osnivanju Agencije za zaštitu od jonizujućih zračenja i nuklearnu sigurnost Srbije („Službeni glasnik RS”, broj 76/09)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "14. Zaštita od zračenja i nuklearna sigurnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-06-17"
+    },
+    {
+      "broj": "86/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-06"
+    },
+    {
+      "broj": "90/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71b2ddd9-0afb-4ab5-8957-90e12c7365a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71b2ddd9-0afb-4ab5-8957-90e12c7365a1?lawActId=429453",
+    "pis_guid": "71b2ddd9-0afb-4ab5-8957-90e12c7365a1",
+    "pis_id": 429453,
+    "verzija_guid": "41F67BF7-08DC-4C7E-833D-835BA1752CEB",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/44/1",
+    "glasnici_u_pis": [
+      "44/2011",
+      "86/2019",
+      "90/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b1f677c23086003de9b11562f1682d0b233d3d67db56247031f33de6b0105ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 11 brojeva članova: 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 …"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

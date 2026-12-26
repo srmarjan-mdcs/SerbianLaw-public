@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-programu-pravosudnog-ispita",
+  "naziv": "Pravilnik o programu pravosudnog ispita",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-pravosudnom-ispitu",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "6. Pravosudna akademija i pravosudni ispit"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a0ee8d75-4586-409f-b298-a084fa984c84",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a0ee8d75-4586-409f-b298-a084fa984c84?lawActId=382421",
+    "pis_guid": "a0ee8d75-4586-409f-b298-a084fa984c84",
+    "pis_id": 382421,
+    "verzija_guid": "D813B6F8-C9A9-4C4D-828D-24AFB38BBB88",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1997/51/1",
+    "glasnici_u_pis": [
+      "51/1997"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73d2b468b1da41a2c5c633659f524304fdcdd5b24d0e83de26d57b516e9504f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

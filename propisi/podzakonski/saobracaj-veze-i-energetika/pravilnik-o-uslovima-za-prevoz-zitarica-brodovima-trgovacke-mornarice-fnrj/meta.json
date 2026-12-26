@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-uslovima-za-prevoz-zitarica-brodovima-trgovacke-mornarice-fnrj",
+  "naziv": "Pravilnik o uslovima za prevoz žitarica brodovima trgovačke mornarice FNRJ",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 11 odeljak III tačka 4 Uredbe o prenošenju poslova u nadležnost saveznih i republičkih organa uprave („Službeni list FNRJ“, br 18/58, 18/59 i 6/91), Sekretarijat Saveznog izvršnog veća za saobraćaj i veze propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1963",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1963-04-10"
+    },
+    {
+      "broj": "15/1963",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1963-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/1963",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ef7d117-3966-4941-9415-fdb164c78377",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ef7d117-3966-4941-9415-fdb164c78377?lawActId=416386",
+    "pis_guid": "6ef7d117-3966-4941-9415-fdb164c78377",
+    "pis_id": 416386,
+    "verzija_guid": "CB558F93-87F4-43D1-B878-F7E9C09E6334",
+    "eli": "/eli/rep/slsfrj/ministarstva/pravilnik/1963/14/1",
+    "glasnici_u_pis": [
+      "14/1963",
+      "15/1963"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "284ffb4f66dc872eae7438ef87aa3b8549eb6eb8e9faf4c5f4b31378d0732322",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-normama-kvaliteta-pakovanju-plombiranju-i-deklarisanju-sadnog-materijala-poljo",
+  "naziv": "Pravilnik o normama kvaliteta, pakovanju, plombiranju i deklarisanju sadnog materijala poljoprivrednog bilja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 1, člana 55 stav 2 i člana 56. Zakona o jugoslovenskim standardima i normama kvaliteta proizvoda („Službeni list SFRJ“, br. 2/74), u saglasnosti sa direktorom Jugoslovenskog zavoda za standardizaciju, predsednik Saveznog komiteta za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/1975",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1975-09-12"
+    },
+    {
+      "broj": "26/1979",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1979-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1979",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5372d365-39ee-460a-9aec-5f6ce7931fc4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5372d365-39ee-460a-9aec-5f6ce7931fc4?lawActId=419028",
+    "pis_guid": "5372d365-39ee-460a-9aec-5f6ce7931fc4",
+    "pis_id": 419028,
+    "verzija_guid": "E8159495-B12B-4151-998A-244942B414FA",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1975/45/1",
+    "glasnici_u_pis": [
+      "45/1975",
+      "26/1979"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6d862a5dbb15fa3dc797f54af22df1677e2c0c49da6237d810f24c7e9abf284f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

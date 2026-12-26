@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-upisa-sadrzaju-prijave-i-troskovima-upisa-u-registar-proizvo",
+  "naziv": "Pravilnik o načinu i postupku upisa, sadržaju prijave i troškovima upisa u registar proizvođača aktivnih supstanci",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+      "clanovi": [
+        "97"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-01-28"
+    },
+    {
+      "broj": "144/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "144/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5e209abc-7d2d-4685-8cc5-3ab7dd7d0f51",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5e209abc-7d2d-4685-8cc5-3ab7dd7d0f51?lawActId=431175",
+    "pis_guid": "5e209abc-7d2d-4685-8cc5-3ab7dd7d0f51",
+    "pis_id": 431175,
+    "verzija_guid": "2EBD7FBC-3C93-47A6-ADAB-1BB0B5F9722D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/4/3",
+    "glasnici_u_pis": [
+      "4/2011",
+      "144/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6822c791ad3b77b4b71814be8ac691a2a5a7cac7079a506b590abd84a86260eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

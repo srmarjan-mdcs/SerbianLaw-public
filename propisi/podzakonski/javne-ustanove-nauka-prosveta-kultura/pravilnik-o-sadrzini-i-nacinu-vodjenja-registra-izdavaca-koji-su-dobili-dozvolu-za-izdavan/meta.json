@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registra-izdavaca-koji-su-dobili-dozvolu-za-izdavan",
+  "naziv": "Pravilnik o sadržini i načinu vođenja Registra izdavača koji su dobili dozvolu za izdavanje udžbenika i drugih nastavnih sredstava",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-udzbenicima",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-04-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3a286a20-8f0d-4d56-9ebe-37081718373a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3a286a20-8f0d-4d56-9ebe-37081718373a?lawActId=407807",
+    "pis_guid": "3a286a20-8f0d-4d56-9ebe-37081718373a",
+    "pis_id": 407807,
+    "verzija_guid": "E8C05EB4-C3E3-4553-A4D6-A8BFE1D34475",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/21/2",
+    "glasnici_u_pis": [
+      "21/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe40f2b23b7bb9266f88e4ecc58f316dfab29f2c3e9630c0d3f41c9ebc1fdbe5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

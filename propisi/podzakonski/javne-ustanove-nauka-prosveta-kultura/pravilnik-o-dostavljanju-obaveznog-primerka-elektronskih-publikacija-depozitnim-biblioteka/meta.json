@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-dostavljanju-obaveznog-primerka-elektronskih-publikacija-depozitnim-biblioteka",
+  "naziv": "Pravilnik o dostavljanju obaveznog primerka elektronskih publikacija depozitnim bibliotekama i njihovom korišćenju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture, informisanja i informacionog društva",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obaveznom-primerku-publikacija",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c2199c3f-9b6c-40e8-a20e-e5e967389a80",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c2199c3f-9b6c-40e8-a20e-e5e967389a80?lawActId=425367",
+    "pis_guid": "c2199c3f-9b6c-40e8-a20e-e5e967389a80",
+    "pis_id": 425367,
+    "verzija_guid": "E0CEE9C9-D1F5-4F1A-A3BC-67A2C512D556",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/98/1",
+    "glasnici_u_pis": [
+      "98/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e0b8990a37b967e52ef60f41b9118d2ad74152c67492290d4b0add06f8c387f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

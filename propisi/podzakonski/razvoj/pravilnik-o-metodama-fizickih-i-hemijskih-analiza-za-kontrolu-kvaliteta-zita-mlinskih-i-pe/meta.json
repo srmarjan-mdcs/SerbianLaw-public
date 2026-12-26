@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-metodama-fizickih-i-hemijskih-analiza-za-kontrolu-kvaliteta-zita-mlinskih-i-pe",
+  "naziv": "Pravilnik o metodama fizičkih i hemijskih analiza za kontrolu kvaliteta žita, mlinskih i pekarskih proizvoda, testenina i brzo smrznutih testa",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61a9708f-e3e4-4748-97ca-933ccf47e476",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61a9708f-e3e4-4748-97ca-933ccf47e476?lawActId=421406",
+    "pis_guid": "61a9708f-e3e4-4748-97ca-933ccf47e476",
+    "pis_id": 421406,
+    "verzija_guid": "76BF2847-64B4-484A-8B4C-D144068DEBAC",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/74/1",
+    "glasnici_u_pis": [
+      "74/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9298759b4202ea7f1677d25c7bdddf8f66bee61484e4c16ce04aac357cf56675",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

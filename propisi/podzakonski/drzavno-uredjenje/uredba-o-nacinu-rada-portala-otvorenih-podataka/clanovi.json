@@ -1,0 +1,241 @@
+{
+ "akt": "uredba-o-nacinu-rada-portala-otvorenih-podataka",
+ "verzija": "104/2018",
+ "uvod": [
+  "Na osnovu člana 27. stav 5. Zakona o elektronskoj upravi („Službeni glasnik RS”, broj 27/18) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o načinu rada Portala otvorenih podataka",
+  "\"Službeni glasnik RS\", broj 104 od 28. decembra 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "104/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom uređuju se bliži uslovi o uspostavljanju i načinu rada Portala otvorenih podataka (u daljem tekstu: Portal), uključujući organizacione i tehničke standarde, kao i druga pitanja od značaja za funkcionisanje Portala – na kome informacije o skupovima otvorenih podataka objavljuju državni organi i organizacije, organi i organizacije pokrajinske autonomije, organi i organizacije jedinica lokalne samouprave, ustanove, javna preduzeća, posebni organi preko kojih se ostvaruje regulatorna funkcija i pravna i fizička lica kojima su poverena javna ovlašćenja (u daljem tekstu: organ).",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Upravljanje Portalom",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Služba Vlade nadležna za projektovanje, usklađivanje, razvoj i funkcionisanje sistema elektronske uprave (u daljem tekstu: nadležni organ) dužna je da obezbedi nesmetan i kontinuiran rad Portala i tehničku podršku organima.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-2/st-1"
+    },
+    {
+     "tekst": "Nadležni organ dužan je da omogući kreiranje, obradu i ažuriranje sadržaja od strane organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-2/st-2"
+    },
+    {
+     "tekst": "Nadležni organ dužan je da imenuje najmanje jednog administratora Portala.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-2/st-3"
+    },
+    {
+     "tekst": "Organ je dužan da imenuje administratora organa, koji uređuje sadržaj organa na Portalu, a kojem administrator Portala dodeljuje odgovarajući nivo pristupa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-2/st-4"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Podnošenje zahteva za dodelu korisničkih prava",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ koji se nalazi na Jedinstvenoj informaciono-komunikacionoj mreži elektronske uprave podnosi nadležnom organu elektronskim putem zahtev za dodelu korisničkih prava, koji sadrži:",
+     "tacke": [
+      {
+       "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1/t-1",
+       "tekst": "1) naziv organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1/t-2",
+       "tekst": "2) skraćeni naziv organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1/t-3",
+       "tekst": "3) nadležnost organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1/t-4",
+       "tekst": "4) grafičko obeležje organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1/t-5",
+       "tekst": "5) adresu veb prezentacije organa;"
+      },
+      {
+       "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1/t-6",
+       "tekst": "6) lično ime, kontakt telefon i adresu elektronske pošte administratora organa."
+      }
+     ],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-1"
+    },
+    {
+     "tekst": "Organ koji se ne nalazi na Jedinstvenoj informaciono-komunikacionoj mreži elektronske uprave dužan je da prethodno podnese zahtev nadležnom organu za omogućavanje pristupa Portalu van ove mreže, pritom navodeći opseg javnih IP adresa sa kojih će pristupati Portalu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-2"
+    },
+    {
+     "tekst": "Administrator organa registruje se na Portalu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-3"
+    },
+    {
+     "tekst": "Administrator Portala dodeljuje odgovarajući nivo pristupa, odnosno ulogu administratoru organa koji uređuje sadržaj organa – o čemu ga obaveštava.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3/st-4"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Obaveze organa na Portalu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ je dužan da skup podataka objavljuje u mašinski čitljivim formatima.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-4/st-1"
+    },
+    {
+     "tekst": "Organ je dužan da u roku od tri radna dana obavesti administratora Portala o svakoj promeni u vezi urednika Portala.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-4/st-2"
+    },
+    {
+     "tekst": "Organ je dužan da vrši blagovremenu i tačnu obradu postavljenog skupa podataka na Portalu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-4/st-3"
+    },
+    {
+     "tekst": "Organ je dužan da redovno vrši kontrolu ažurnosti svih podataka i bez odlaganja izvrši potrebne izmene, a najmanje jednom godišnje, i o tome obavesti nadležni organ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-4/st-4"
+    },
+    {
+     "tekst": "Organ je dužan da svaku nepravilnost u radu Portala bez odlaganja prijavi nadležnom organu.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-4/st-5"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Način korišćenja skupa podataka objavljenih na Portalu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skup podataka objavljenih na Portalu može koristiti svako fizičko ili pravno lice, u komercijalne ili nekomercijalne svrhe, uključujući umnožavanje, distribuciju, stavljanje na raspolaganje trećim licima, prilagođavanje i povezivanje sa drugim podacima, integrisanje u poslovne procese, proizvode i servise, izmene, kao i druge ponovne upotrebe, drugačije od svrhe za koju su podaci inicijalno prikupljeni i obrađeni u radu organa.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-5/st-1"
+    },
+    {
+     "tekst": "Pravo ponovne upotrebe nije prostorno ili vremenski ograničeno i odnosi se kako na sadržaj i strukturu objavljenog skupa podataka, tako i na pridružene metapodatke.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-5/st-2"
+    },
+    {
+     "tekst": "Podaci se objavljuju u izvornom obliku, bez garancija u pogledu podobnosti za određenu svrhu, osim kada je to izričito naglašeno.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-5/st-3"
+    },
+    {
+     "tekst": "Preuzimanjem podataka korisnici su dužni da prilikom svake ponovne upotrebe navedu izvor podataka, odnosno naziv organa koji je podatke učinio dostupnim, datum preuzimanja i adresu sa koje se podaci mogu preuzeti i obeleže sve eventualno učinjene izmene preuzetih podataka.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-5/st-4"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Tehnički standardi skupa podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skup podataka mora da ispunjava minimalne uslove u pogledu kvaliteta i doslednosti, kao i da bude objavljen u otvorenom obliku, odnosno formatu određenom Listom standarda interoperabilnosti, koju propisuje ministarstvo nadležno za razvoj elektronske uprave.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-6/st-1"
+    },
+    {
+     "tekst": "Organ koji koristi drugu platformu za otvorene podatke, za povezivanje sa Portalom dužan je da koristi Aplikacioni programski interfejs, odnosno program koji koristi ReST (Representational state transfer) servise.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-6/st-2"
+    },
+    {
+     "tekst": "Dodatne tehničke standarde za objavljivanje skupa podataka i uputstva za Aplikacioni programski interfejs propisuje ministarstvo nadležno za razvoj elektronske uprave, a nadležni organ čini dostupnim i na posebnoj strani Portala.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-6/st-3"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-7/st-1"
+    }
+   ],
+   "id": "uredba-o-nacinu-rada-portala-otvorenih-podataka/cl-7"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "7",
+   "tekst": [
+    "05 broj 110-11814/2018",
+    "U Beogradu, 27. decembra 2018. godine",
+    "Vlada",
+    "Predsednik,",
+    "Ana Brnabić, s.r."
+   ]
+  }
+ ]
+}

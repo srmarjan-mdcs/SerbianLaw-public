@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-evidenciji-nekategorisanih-ugostiteljskih-objekata-za-smestaj",
+  "naziv": "Pravilnik o evidenciji nekategorisanih ugostiteljskih objekata za smeštaj",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar turizma i omladine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-ugostiteljstvu",
+      "clanovi": [
+        "16"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-01-10"
+    },
+    {
+      "broj": "15/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b39e7e3e-ae17-4949-9aa2-ebc68c0af20d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b39e7e3e-ae17-4949-9aa2-ebc68c0af20d?lawActId=438234",
+    "pis_guid": "b39e7e3e-ae17-4949-9aa2-ebc68c0af20d",
+    "pis_id": 438234,
+    "verzija_guid": "8f1d1dbc-0c40-4ade-b321-82256cc4f526",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/3/2",
+    "glasnici_u_pis": [
+      "3/2025",
+      "15/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "208244fc892c7b766fd147ef4fa50c892fedeb5bef2fb62e2904e874c37816a0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

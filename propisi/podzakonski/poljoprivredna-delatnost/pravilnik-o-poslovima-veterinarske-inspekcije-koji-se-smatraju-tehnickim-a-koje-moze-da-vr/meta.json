@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-poslovima-veterinarske-inspekcije-koji-se-smatraju-tehnickim-a-koje-moze-da-vr",
+  "naziv": "Pravilnik o poslovima veterinarske inspekcije koji se smatraju tehničkim a koje može da vrši veterinarski tehničar",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički komitet za poljoprivredu, šumarstvo i vodoprivredu",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 6. stav 3. Zakona o veterinarskoj inspekciji („Službeni glasnik SRS”, br. 16/76 i 55/82)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/1984",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1984-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/1984",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4cf28814-fae5-413e-98c3-45fb90100a83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4cf28814-fae5-413e-98c3-45fb90100a83?lawActId=425794",
+    "pis_guid": "4cf28814-fae5-413e-98c3-45fb90100a83",
+    "pis_id": 425794,
+    "verzija_guid": "A9AD9433-AAF8-4F36-962C-1E8F1DFE67DB",
+    "eli": "/eli/rep/sgsrs/drugidrzavniorganiorganizacije/pravilnik/1984/17/1",
+    "glasnici_u_pis": [
+      "17/1984"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cf197f4ced7bdd9f01b07ef9ef0ffaf7e939a9b396e707ac9b618cf39d9ac6be",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

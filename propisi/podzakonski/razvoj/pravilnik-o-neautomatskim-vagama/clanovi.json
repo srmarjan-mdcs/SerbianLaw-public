@@ -1,0 +1,871 @@
+{
+ "akt": "pravilnik-o-neautomatskim-vagama",
+ "verzija": "90/2023",
+ "uvod": [
+  "Na osnovu člana 20. stav 2. i člana 21. stav 1. Zakona o metrologiji („Službeni glasnik RS”, broj 15/16),",
+  "Ministar privrede donosi",
+  "PRAVILNIK",
+  "o neautomatskim vagama",
+  "\"Službeni glasnik RS\", broj 29 od 13. aprila 2018, 90 od 24. oktobra 2023 - dr. pravilnik"
+ ],
+ "sluzbeni_glasnik": [
+  "29/2018",
+  "90/2023"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom bliže se propisuju zahtevi za neautomatske vage koji moraju da budu ispunjeni za njihovo stavljanje na tržište i/ili upotrebu, postupci ocenjivanja usaglašenosti, označavanje, isprave o usaglašenosti i druga dokumentacija koja prati ove vage, kao i uslovi koje mora da ispuni imenovano telo koje sprovodi postupak ocenjivanja usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-1",
+       "tekst": "1) vaga je merilo koje služi za određivanje mase tela pod uticajem sile gravitacije na to telo i koja može služiti i za određivanje drugih fizičkih veličina, količina, parametara ili karakteristika koje su povezane sa masom;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-2",
+       "tekst": "2) neautomatska vaga (u daljem tekstu: vaga) je vaga koja zahteva učešće rukovaoca tokom merenje mase;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-3",
+       "tekst": "3) stavljanje na raspolaganje je svaka isporuka vage radi distribucije ili upotrebe na tržištu Republike Srbije u okviru obavljanja komercijalne delatnosti, uz naknadu ili bez nje;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-4",
+       "tekst": "4) stavljanje na tržište je prva isporuka vage na tržište Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-5",
+       "tekst": "5) stavljanje u upotrebu je prva upotreba vage od strane krajnjeg korisnika za svrhe za koje je ta vaga namenjena;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-6",
+       "tekst": "6) proizvođač je svako fizičko ili pravno lice koje proizvodi vagu ili za koje se vaga projektuje ili proizvodi i koji stavlja na tržište tu vagu pod svojim imenom ili zaštitnim znakom. Smatra se proizvođačem u smislu ovog pravilnika privredni subjekat koji stavi vagu na tržište pod svojim imenom ili zaštitnim znakom ili ako modifikuje vagu koja je već stavljena na tržište tako da to može uticati na usaglašenost sa ovim pravilnikom;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-7",
+       "tekst": "7) ovlašćeni zastupnik je svako fizičko ili pravno lice registrovano u Republici Srbiji, koje je proizvođač pismeno ovlastio da u njegovo ime preduzima radnje iz ovlašćenja;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-8",
+       "tekst": "8) uvoznik je svako fizičko ili pravno lice registrovano u Republici Srbiji, koje stavlja vagu iz drugih zemalja na tržište Republike Srbije;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-9",
+       "tekst": "9) distributer je svako fizičko ili pravno lice u lancu snabdevanja, koje nije proizvođač ili uvoznik, a koje čini dostupnom vagu na tržištu;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-10",
+       "tekst": "10) privredni subjekti su proizvođač, ovlašćeni zastupnik, uvoznik i distributer;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-11",
+       "tekst": "11) tehnička specifikacija je dokument u kome se propisuju tehnički zahtevi koje vaga treba da ispuni;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-12",
+       "tekst": "12) harmonizovani standard je evropski standard koji je donet na osnovu zahteva Evropske komisije za primenu u harmonizovanom zakonodavstvu Evropske unije;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-13",
+       "tekst": "13) akreditacija je utvrđivanje od strane nacionalnog tela za akreditaciju da li telo za ocenjivanje usaglašenosti ispunjava zahteve odgovarajućih srpskih, odnosno međunarodnih i evropskih standarda, i kada je primenljivo, sve dodatne zahteve za pojedine oblasti, kako bi se vršili određeni poslovi ocenjivanja usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-14",
+       "tekst": "14) nacionalno akreditaciono telo je nacionalno telo koje obavlja poslove akreditacije u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-15",
+       "tekst": "15) ocenjivanje usaglašenosti je proces kojim se dokazuje da li su ispunjeni bitni zahtevi ovog pravilnika koji se odnose na vagu;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-16",
+       "tekst": "16) telo za ocenjivanje usaglašenosti je telo koje obavlja aktivnosti ocenjivanja usaglašenosti uključujući etaloniranje, ispitivanje, sertifikaciju i kontrolisanje;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-17",
+       "tekst": "17) opoziv je svaka mera koja ima za cilj da se postigne vraćanje vage koja je već stavljena na raspolaganje krajnjem korisniku;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-18",
+       "tekst": "18) povlačenje je svaka mera koja ima za cilj da spreči da se vaga u lancu snabdevanja stavi na raspolaganje na tržištu;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-19",
+       "tekst": "19) harmonizovano zakonodavstvo Evropske unije je zakonodavstvo Evropske unije kojim se usaglašavaju uslovi za stavljanje proizvoda na tržište;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1/t-20",
+       "tekst": "20) znak usaglašenosti je oznaka kojom proizvođač potvrđuje da je vaga usaglašena sa primenjivim zahtevima svih propisa kojima je utvrđena obaveza stavljanja tog znaka."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-1"
+    },
+    {
+     "tekst": "Drugi izrazi koji se upotrebljavaju u ovom pravilniku, a nisu definisani u stavu 1. ovog člana, imaju značenje definisano zakonima kojima se uređuju metrologija, tržišni nadzor i standardizacija.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-2/st-2"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Oblast primene",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik se primenjuje na sve vage koje se koriste za određivanje mase:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1/t-1",
+       "tekst": "1) za potrebe komercijalnog poslovanja;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1/t-2",
+       "tekst": "2) radi izračunavanja putarine, tarife, poreza, premije, kazne, naknade, odštete ili sličnih vrsta plaćanja;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1/t-3",
+       "tekst": "3) radi primene zakona ili propisa ili davanja stručnog mišljenja u sudskom postupku;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1/t-4",
+       "tekst": "4) u medicinskoj praksi kod merenja pacijenata za svrhe praćenja, dijagnostifikovanja i lečenja;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1/t-5",
+       "tekst": "5) radi spravljanja lekova na recept u apotekama, kao i u analizama koje vrše medicinske i farmaceutske laboratorije;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1/t-6",
+       "tekst": "6) na osnovu koje se određuje cena u direktnom obračunu i pripremi prethodno upakovanih proizvoda."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-1"
+    },
+    {
+     "tekst": "Ovaj pravilnik se primenjuje i na sve druge vage koje se ne koriste za namene iz stava 1. ovog člana, a za koje su zahtevi propisani u članu 9. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Bitni zahtevi",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vage koje se koriste ili su namenjene da se koriste za namene iz člana 3. stav 1. ovog pravilnika moraju da ispunjavaju bitne zahteve utvrđene u Prilogu 1 – Bitni zahtevi, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-4/st-1"
+    },
+    {
+     "tekst": "Ako vaga sadrži ili je priključena na uređaje koji se ne koriste za određivanje mase za namene iz člana 3. stav 1. ovog pravilnika, ti uređaji ne moraju ispunjavati bitne zahteve iz Priloga 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-4/st-2"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. STAVLJANJE U UPOTREBU I NA RASPOLAGANJE VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vage se stavljaju na raspolaganje samo ako su usaglašene sa zahtevima ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-5/st-1"
+    },
+    {
+     "tekst": "Vage se ne mogu staviti u upotrebu za namene iz člana 3. stav 1. ovog pravilnika ako ne ispunjavaju zahteve iz ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-5/st-2"
+    },
+    {
+     "tekst": "Vage koje su stavljene u upotrebu za namene iz člana 3. stav 1. ovog pravilnika moraju da nastave da budu u skladu sa primenjivim zahtevima ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-5/st-3"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. STAVLJANJE U UPOTREBU I NA RASPOLAGANJE VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vage koje ispunjavaju zahteve ovog pravilnika stavljaju se na raspolaganje i u upotrebu slobodno, bez ikakvih ograničenja.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. STAVLJANJE U UPOTREBU I NA RASPOLAGANJE VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kada se stavljaju na tržište i/ili u upotrebu, vage koje se koriste za namene iz člana 3. stav 1. ovog pravilnika, projektuju se i proizvode u skladu sa bitnim zahtevima utvrđenim u Prilogu 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-1"
+    },
+    {
+     "tekst": "Tehnička dokumentacija za vage koje se koriste za namene iz člana 3. stav 1. ovog pravilnika izrađuje se u skladu sa Prilogom 2 – Postupci ocenjivanja usaglašenosti, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo, a odgovarajući postupak ocenjivanja usaglašenosti se sprovodi u skladu sa članom 12. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-2"
+    },
+    {
+     "tekst": "Ako se tim postupkom ocenjivanja usaglašenosti dokaže usaglašenost vage sa primenjivim zahtevima ovog pravilnika, nakon sačinjavanja deklaracije o usaglašenosti od strane proizvođača, na vagu se stavlja znak usaglašenosti i dopunska metrološka oznaka.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-3"
+    },
+    {
+     "tekst": "Tehnička dokumentacija i deklaracija o usaglašenosti za vage koje se koriste za namene iz člana 3. stav 1. ovog pravilnika dostupne su kod proizvođača u periodu od deset godina nakon što je vaga stavljena na tržište.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-4"
+    },
+    {
+     "tekst": "U slučaju serijske proizvodnje, obezbeđuju se odgovarajući postupci kojima se ostvaruje kontinuirana usaglašenost vaga sa zahtevima ovog pravilnika, pri čemu se na odgovarajući način uzimaju u obzir izmene nastale u projektu ili karakteristikama vage, kao i izmene u harmonizovanim standardima, normativnim dokumentima ili drugim tehničkim specifikacijama na osnovu kojih je deklarisana usaglašenost vage.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-5"
+    },
+    {
+     "tekst": "Kada je to odgovarajuće s obzirom na svojstva vage koja se koristi za namene iz člana 3. stav 1. ovog pravilnika, obezbeđuju se ispitivanja uzoraka tih vaga stavljenih na raspolaganje na tržištu i, po potrebi, vodi se evidencija reklamacija, kao i neusaglašenih i opozvanih vaga, o čemu se obaveštavaju distributeri.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-6"
+    },
+    {
+     "tekst": "Vage koje se stavljaju na tržište nose oznaku tipa, serije ili serijski broj, ili neki drugi element koji omogućava njihovu identifikaciju u skladu sa Prilogom 3 – Natpisi, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-7"
+    },
+    {
+     "tekst": "Na vage koje se koriste za namene iz člana 3. stav 1. ovog pravilnika stavljaju se natpisi iz Priloga 3 odeljak 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-8"
+    },
+    {
+     "tekst": "Na vage koje se ne koriste za namene iz člana 3. stav 1. ovog pravilnika stavljaju se natpisi iz Priloga 3 odeljak 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-9"
+    },
+    {
+     "tekst": "Ako vaga koja se koristi za namene iz člana 3. stav 1. ovog pravilnika sadrži ili je priključena na uređaje koji se ne koriste ili nisu namenjeni da se koriste za namene iz člana 3. stav 1. ovog pravilnika, na svaki navedeni uređaj stavlja se oznaka ograničene upotrebe u skladu sa članom 17. ovog pravilnika i Prilogom 3 odeljak 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-10"
+    },
+    {
+     "tekst": "Na vagi se navodi poslovno ime, registrovani trgovački naziv ili registrovani trgovački znak i poštanska adresa proizvođača i/ili uvoznika na kojoj se oni mogu kontaktirati. Adresa mora označavati mesto na kojem se proizvođač može kontaktirati. U slučaju da je potrebno otvaranje pakovanja, ti podaci se mogu navesti na pakovanju i u dokumentu koji se prilaže uz vagu. Podaci za kontakt moraju biti na jeziku koji je u službenoj upotrebi u Republici Srbiji.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-11"
+    },
+    {
+     "tekst": "Vagu koja se koristi za namene iz člana 3. stav 1. ovog pravilnika prate uputstva i informacije na srpskom jeziku. Uputstva i informacije, kao i obeležavanje, moraju biti jasni, razumljivi i shvatljivi.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-12"
+    },
+    {
+     "tekst": "Na primenu korektivnih radnji neophodnih za usaglašavanje neusaglašenih vaga i, po potrebi, njihovo povlačenje ili opoziv, kao i na dostavljanje propisanih informacija i dokumentacije nadležnom organu tržišnog nadzora primenjuju se odredbe zakona kojim se uređuju tehnički zahtevi za proizvode i ocenjivanju usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-7/st-13"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. STAVLJANJE U UPOTREBU I NA RASPOLAGANJE VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za vage iz uvoza koje se koriste za namene iz člana 3. stav 1. ovog pravilnika čuva se kopija deklaracije o usaglašenosti kod uvoznika tako da bude dostupna u periodu od deset godina nakon što je vaga stavljena na tržište i obezbeđuje se da, na zahtev, tehnička dokumentacija bude dostupna na uvid.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. STAVLJANJE U UPOTREBU I NA RASPOLAGANJE VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vage iz člana 3. stav 2. ovog pravilnika, koje ispunjavaju zahteve iz člana 7. st. 7, 9. i 11. ovog pravilnika stavljaju se na raspolaganje slobodno, bez ikakvih ograničenja.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Sprovođenje ocenjivanja usaglašenosti vaga",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Imenovano telo sprovodi ocenjivanje usaglašenosti vaga u skladu sa postupcima ocenjivanja usaglašenosti iz Priloga 2 ovog pravilnika, tako da ono bude srazmerno, da bi se izbeglo nepotrebno opterećivanje privrednih subjekata, uzimajući u obzir veličinu preduzeća, sektor u kome ono posluje, njegovu strukturu, stepen složenosti tehnologije vage i masovnu ili serijsku prirodu procesa proizvodnje, kao i poštovanje stepena strogosti i nivoa zaštite koji se zahtevaju za usaglašenost vage sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-10/st-1"
+    },
+    {
+     "tekst": "Ako se prilikom ocenjivanja usaglašenosti iz stava 1. ovog člana utvrdi da proizvođač nije ispunio bitne zahteve iz Priloga 1 ovog pravilnika, ili odgovarajućih srpskih standarda ili drugih tehničkih specifikacija zahteva se od proizvođača da preduzme odgovarajuće korektivne radnje i ne izdaje se sertifikat o usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Pretpostavka o usaglašenosti vaga",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za vage koje su usaglašene sa srpskim standardima kojima su preuzeti harmonizovani standardi ili njihovim delovima, a čiji se spisak (u daljem tekstu: spisak standarda) sastavlja i objavljuje u skladu sa zakonom kojim se uređuju poslovi metrologije, smatra se da su usaglašene sa bitnim zahtevima iz Priloga 1 ovog pravilnika koji su obuhvaćeni tim standardima ili njihovim delovima.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Postupci ocenjivanja usaglašenosti",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usaglašenost vaga sa bitnim zahtevima iz Priloga 1 ovog pravilnika ocenjuje se jednim od sledećih postupaka ocenjivanja usaglašenosti iz Priloga 2 po izboru proizvođača:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-12/st-1/t-1",
+       "tekst": "1) Modul B iz Priloga 2 odeljak 1. ovog pravilnika, koji se kombinuje sa Modulom D iz Priloga 2 odeljak 2. ovog pravilnika ili Modulom F iz Priloga 2 odeljak 4. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-12/st-1"
+    },
+    {
+     "tekst": "Modul B nije obavezan za vage koje ne koriste elektronske uređaje i imaju uređaj za merenje opterećenja koji ne koristi oprugu za uspostavljanje ravnoteže opterećenja. Ako z a ocenjivanje usaglašenosti takvih vaga nije primenjen Modul B, primenjuje se Modul D1 iz Priloga 2 odeljak 3. ovog pravilnika ili Modul F1 iz Priloga 2 odeljak 5. ovog pravilnika;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-12/st-2/t-1",
+       "tekst": "2) Modul G iz Priloga 2 odeljak 6. ovog pravilnika."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-12/st-2"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Deklaracija o usaglašenosti",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U deklaraciji o usaglašenosti navodi se da su ispunjeni bitni zahtevi iz Priloga 1 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-13/st-1"
+    },
+    {
+     "tekst": "Deklaracija o usaglašenosti ima oblik utvrđen u Prilogu 4 – Oblik deklaracije o usaglašenosti, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo, sadrži elemente navedene u odgovarajućim modulima utvrđenim u Prilogu 2 ovog pravilnika i redovno se ažurira. Deklaracija o usaglašenosti se izdaje ili prevodi na srpski jezik kada se vaga stavlja na tržište ili stavlja na raspolaganje na tržištu Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-13/st-2"
+    },
+    {
+     "tekst": "U slučaju da je vaga predmet više propisa kojima se zahteva deklaracija o usaglašenosti, sastavlja se jedinstvena deklaracija o usaglašenosti za sve te propise. Ova deklaracija mora da sadrži identifikaciju tih propisa, uključujući i upućivanja na njihova objavljivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-13/st-3"
+    },
+    {
+     "tekst": "Sastavljanjem deklaracije o usaglašenosti, proizvođač potvrđuje usaglašenost vage sa zahtevima ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-13/st-4"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Označavanje usaglašenosti",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usaglašenost vage sa zahtevima iz ovog pravilnika označava se znakom usaglašenosti i dopunskom metrološkom oznakom u skladu sa članom 15. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Znak usaglašenosti i dopunska metrološka oznaka",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na znak usaglašenosti primenjuju se odredbe zakona kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti i posebnih propisa donetih na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-15/st-1"
+    },
+    {
+     "tekst": "Dopunska metrološka oznaka se sastoji od velikog slova „M” i poslednje dve cifre godine njenog stavljanja, uokvirene pravougaonikom. Visina pravougaonika je jednaka visini znaka usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-15/st-2"
+    },
+    {
+     "tekst": "Odredbe propisa iz stava 1. ovog člana shodno se primenjuju i na dopunsku metrološku oznaku.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Označavanje",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Znak usaglašenosti i dopunska metrološka oznaka se stavljaju na vagu ili na njenu natpisnu pločicu i moraju biti vidljivi, čitljivi i neizbrisivi.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-1"
+    },
+    {
+     "tekst": "Znak usaglašenosti i dopunska metrološka oznaka se stavljaju pre nego što se vaga stavi na tržište.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-2"
+    },
+    {
+     "tekst": "Dopunska metrološka oznaka stavlja se odmah iza znaka usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-3"
+    },
+    {
+     "tekst": "Iza znaka usaglašenosti i dopunske metrološke oznake stavlja se identifikacioni broj(evi) imenovanog tela ili više imenovanih tela koja su uključena u fazu kontrole proizvodnje kako je utvrđeno u Prilogu 2 ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-4"
+    },
+    {
+     "tekst": "Identifikacioni broj imenovanog tela stavlja samo to telo ili, po njegovim uputstvima, proizvođač ili njegov ovlašćeni zastupnik. Identifikacioni broj imenovanog tela mora biti neizbrisiv ili samouništavajući ako se ukloni.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-5"
+    },
+    {
+     "tekst": "Iza znaka usaglašenosti, dopunske metrološke oznake i identifikacionog broja imenovanog tela može se staviti bilo koja druga oznaka koja ukazuje na poseban rizik ili upotrebu.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-6"
+    },
+    {
+     "tekst": "Pravilna primena znaka usaglašenosti i preduzimanje odgovarajućih mera u slučaju nepravilne upotrebe te oznake obezbeđuje se u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-16/st-7"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Oznaka ograničene upotrebe",
+   "deo": null,
+   "glava": "III. USAGLAŠENOST VAGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Oznaka ograničene upotrebe navedena u članu 7. stav 10. ovog pravilnika i određena u Prilogu 3 odeljak 3. ovog pravilnika stavlja se na uređaje na jasno vidljiv i neizbrisiv način.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. USLOVI ZA IMENOVANA TELA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenjivanje usaglašenosti može da obavlja poslove ocenjivanja usaglašenosti iz Priloga 2 ovog pravilnika ako ispunjava uslove iz člana 19. ovog pravilnika i ako je imenovano za obavljanje tih poslova u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti i propisom donetim na osnovu tog zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Uslovi koje mora da ispuni imenovano telo",
+   "deo": null,
+   "glava": "IV. USLOVI ZA IMENOVANA TELA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Telo za ocenjivanje usaglašenosti može da obavlja poslove ocenjivanja usaglašenosti ako ispunjava sledeće uslove:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-1/t-1",
+       "tekst": "1) telo za ocenjivanje usaglašenosti mora da ima status pravnog lica registrovanog u Republici Srbiji;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-1/t-2",
+       "tekst": "2) telo za ocenjivanje usaglašenosti mora da bude nezavisno od organizacije ili proizvoda koji ocenjuje. Telo koje pripada poslovnom ili stručnom udruženju koje zastupa preduzeća uključena u projektovanje, proizvodnju, nabavku, sklapanje, upotrebu ili održavanje vaga koje ono ocenjuje, može se smatrati takvim telom, pod uslovom da dokaže svoju nezavisnost i nepostojanje sukoba interesa;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-1/t-3",
+       "tekst": "3) telo za ocenjivanje usaglašenosti, njegovo rukovodstvo i zaposlena, odnosno angažovana lica koja obavljaju poslove ocenjivanja usaglašenosti ne mogu da budu projektanti, proizvođači, isporučioci, montažeri, kupci, vlasnici, korisnici ili serviseri vaga čiju usaglašenost ocenjuju, niti smeju da budu zastupnici bilo koje od tih strana . Ovim se ne isključuje mogućnost upotrebe ocenjenih vaga neophodnih za rad tela za ocenjivanje usaglašenosti ili za lične potrebe."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-1"
+    },
+    {
+     "tekst": "Telo za ocenjivanje usaglašenosti, njegovo rukovodstvo i zaposlena i angažovana lica koja obavljaju poslove ocenjivanja usaglašenosti ne smeju da budu direktno uključeni u aktivnosti projektovanja, proizvodnje, isporuke, montiranja, korišćenja ili održavanja tih vaga niti da budu zastupnici bilo koje strane uključene u te aktivnosti. Oni ne smeju učestvovati ni u kakvoj aktivnosti koja može da utiče na njihovo nezavisno odlučivanje ili integritet u vezi sa aktivnostima ocenjivanja usaglašenosti za koje su imenovani, što se odnosi i na pružanje konsultantskih usluga;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-1",
+       "tekst": "4) telo za ocenjivanje usaglašenosti dužno je da obezbedi da aktivnosti njegovih povezanih pravnih lica ili podizvođača ne utiču na poverljivost, objektivnost ili nepristrasnost njegovih aktivnosti ocenjivanja usaglašenosti;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-2",
+       "tekst": "5) telo za ocenjivanje usaglašenosti i njegova zaposlena, odnosno angažovana lica obavljaju aktivnosti ocenjivanja usaglašenosti sa najvišim stepenom profesionalnog integriteta i neophodnom tehničkom kompetentnošću u određenoj oblasti i ne smeju biti izloženi bilo kakvim pritiscima i podsticajima, naročito finansijskim, koji bi mogli uticati na njihovo odlučivanje ili na rezultate njihovih aktivnosti ocenjivanja usaglašenosti, posebno od strane lica ili grupa lica zainteresovanih za rezultate tih aktivnosti;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-3",
+       "tekst": "6) telo za ocenjivanje usaglašenosti mora biti sposobno da izvrši sve poslove ocenjivanja usaglašenosti iz Priloga 2 ovog pravilnika i za koje je imenovano, bez obzira na to da li te poslove obavlja ono samo ili drugo lice u njegovo ime i na njegovu odgovornost;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-4",
+       "tekst": "7) za svaki postupak ocenjivanja usaglašenosti i svaku vrstu ili kategoriju vaga za koju je imenovano, telo za ocenjivanje usaglašenosti mora da ima na raspolaganju:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-4/pt-1",
+         "tekst": "(1) zaposlena, odnosno angažovana lica sa tehničkim znanjem i dovoljnim i odgovarajućim iskustvom za obavljanje poslova ocenjivanja usaglašenosti;"
+        },
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-4/pt-2",
+         "tekst": "(2) opise postupaka po kojima se ocenjivanje usaglašenosti obavlja, obezbeđujući transparentnost i istovetnu primenu tih postupaka. Ono mora imati uspostavljena odgovarajuća pravila i postupke kojima se pravi razlika između poslova koje obavlja kao imenovano telo i drugih aktivnosti;"
+        },
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-4/pt-3",
+         "tekst": "(3) postupke za obavljanje aktivnosti koji uzimaju u obzir veličinu preduzeća, sektor u kome ono posluje, njegovu strukturu, stepen složenosti tehnologije vage i masovnu ili serijsku prirodu procesa proizvodnje;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-5",
+       "tekst": "8) telo za ocenjivanje usaglašenosti mora da raspolaže sredstvima neophodnim za obavljanje tehničkih i administrativnih poslova povezanih sa aktivnostima ocenjivanja usaglašenosti na odgovarajući način i mora da ima pristup svoj neophodnoj opremi ili objektima;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-6",
+       "tekst": "9) zaposlena, odnosno angažovana lica odgovorna za obavljanje poslova ocenjivanja usaglašenosti moraju imati sledeće:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-6/pt-1",
+         "tekst": "(1) dobru tehničku i stručnu obučenost za sve aktivnosti ocenjivanja usaglašenosti za koje je telo za ocenjivanje usaglašenosti imenovano;"
+        },
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-6/pt-2",
+         "tekst": "(2) zadovoljavajuće znanje o zahtevima u vezi sa ocenjivanjima koje obavljaju i odgovarajuće ovlašćenje za obavljanje tih ocenjivanja;"
+        },
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-6/pt-3",
+         "tekst": "(3) odgovarajuće znanje i razumevanje bitnih zahteva utvrđenih u Prilogu 1 ovog pravilnika i važećih relevantnih srpskih standarda;"
+        },
+        {
+         "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-6/pt-4",
+         "tekst": "(4) sposobnost sastavljanja sertifikata, zapisa i izveštaja kojima se dokazuje da su ocenjivanja izvršena;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2/t-7",
+       "tekst": "10) nepristrasnost tela za ocenjivanje usaglašenosti, njegovog rukovodstva i zaposlenih, odnosno angažovanih lica odgovornih za obavljanje poslova ocenjivanja usaglašenosti mora biti garantovana."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-2"
+    },
+    {
+     "tekst": "Naknada koja se isplaćuje rukovodstvu i zaposlenim, odnosno angažovanim licima odgovornim za obavljanje poslova ocenjivanja usaglašenosti tela za ocenjivanje usaglašenosti ne sme da zavisi od broja izvršenih ocenjivanja ili od rezultata tih ocenjivanja;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-3/t-1",
+       "tekst": "11) telo za ocenjivanje usaglašenosti mora da ima zaključen ugovor o osiguranju od odgovornosti za štetu od profesionalne delatnosti;"
+      },
+      {
+       "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-3/t-2",
+       "tekst": "12) zaposlena, odnosno angažovana lica tela za ocenjivanje usaglašenosti poštuje poslovnu tajnu u vezi sa svim informacijama dobijenim tokom obavljanja svojih zadataka iz Priloga 2 ovog pravilnika, u skladu sa zakonom, ne dovodeći u pitanje obaveze koje imenovano telo ima prema nadležnim organima, dok se prava svojine štite u skladu sa zakonom."
+      }
+     ],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Pretpostavka o ispunjenosti uslova za imenovana tela",
+   "deo": null,
+   "glava": "IV. USLOVI ZA IMENOVANA TELA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako telo za ocenjivanje usaglašenosti dokaže svoju usaglašenost sa kriterijumima utvrđenim u odgovarajućim srpskim standardima kojima su preuzeti harmonizovani standardi koji sadrže zahteve za tela za ocenjivanje usaglašenosti ili njegovim delovima, pretpostavlja se da ono zadovoljava uslove utvrđene u članu 19. ovog pravilnika, u meri u kojoj su ti uslovi obuhvaćeni tim standardima, odnosno njihovim delovima.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-20/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Uslovi za imenovana tela u pogledu angažovanja podizvođača",
+   "deo": null,
+   "glava": "IV. USLOVI ZA IMENOVANA TELA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Imenovano telo može podugovoriti određene zadatke u vezi s ocenjivanjem usaglašenosti podizvođaču ili povezanom pravnom licu u smislu odredaba zakona kojim se uređuju privredna društva, ukoliko podizvođač ili povezano pravno lice ispunjava uslove utvrđene u članu 19. ovog pravilnika. Dokaze o ispunjenosti zahteva imenovano telo čuva i stavlja na raspolaganje organu nadležnom za imenovanje u skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-21/st-1"
+    },
+    {
+     "tekst": "Imenovana tela preuzimaju punu odgovornost za poslove koje obavljaju podizvođači ili povezana pravna lica imenovanog tela.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-21/st-2"
+    },
+    {
+     "tekst": "Aktivnosti se mogu podugovoriti ili ih povezana pravna lica imenovanog tela mogu obaviti samo uz saglasnost klijenta.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-21/st-3"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. ZAŠTITNA KLAUZULA U VEZI SA USAGLAŠENIM VAGAMA KOJE PREDSTAVLJAJU RIZIK",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stavljanje na raspolaganje na tržištu i upotreba vaga koje su usaglašene sa ovim pravilnikom, a za koje se utvrdi da predstavljaju rizik sa aspekta zaštite javnog interesa, može se ograničiti ili zabraniti u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-22/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. ZAŠTITNA KLAUZULA U VEZI SA USAGLAŠENIM VAGAMA KOJE PREDSTAVLJAJU RIZIK",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik je usklađen sa svim načelima i bitnim zahtevima iz Direktive 2014/31/EU Evropskog parlamenta i Saveta od 26. februara 2014. godine o neautomatskim vagama.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-23/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Od dana stupanja na snagu ovog pravilnika do dana stupanja na snagu sporazuma o ocenjivanju usaglašenosti i prihvatanju industrijskih proizvoda između Evropske unije i Republike Srbije ili do dana pristupanja Republike Srbije Evropskoj uniji označavanje usaglašenosti vaga na koje se primenjuje ovaj pravilnik obavlja se stavljanjem srpskog znaka usaglašenosti čiji je oblik, izgled i sadržaj uređen posebnim propisom donetim na osnovu zakona kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-24/st-1"
+    },
+    {
+     "tekst": "Od dana stupanja na snagu sporazuma o ocenjivanju usaglašenosti i prihvatanju industrijskih proizvoda između Evropske unije i Republike Srbije ili od dana pristupanja Republike Srbije Evropskoj uniji označavanje usaglašenosti vaga na koje se primenjuje ovaj pravilnik obavlja se stavljanjem „SE” znaka usaglašenosti.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-24/st-2"
+    },
+    {
+     "tekst": "Od dana stupanja na snagu sporazuma o ocenjivanju usaglašenosti i prihvatanju industrijskih proizvoda između Evropske unije i Republike Srbije ili od dana pristupanja Republike Srbije Evropskoj uniji, reči: „deklaracija o usaglašenosti”, u ovom pravilniku imaće značenje: „EU deklaracija o usaglašenosti”, reči: „pregled tipa”, imaće značenje: „EU pregled tipa”, reči: „sertifikat o pregledu tipa”, imaće značenje: „EU sertifikat o pregledu tipa”, reči: „sertifikat o pregledu projekta” imaće značenje: „EU sertifikat o pregledu projekta”.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-24/st-3"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uverenja o odobrenju tipa koja su, do dana stupanja na snagu ovog pravilnika, izdala tela za ocenjivanje usaglašenosti imenovana u skladu sa Pravilnikom o vagama sa neautomatskim funkcionisanjem („Službeni glasnik RS”, broj 17/13), važe do isteka roka na koji su izdata.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-25/st-1"
+    },
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti iz stava 1. ovog člana, mogu da organu nadležnom za imenovanje podnesu zahtev za imenovanje u skladu sa ovim pravilnikom najkasnije šest meseci od dana njegovog stupanja na snagu.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-25/st-2"
+    },
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti iz stava 1. ovog člana, od dana stupanja na snagu ovog pravilnika do okončanja postupka imenovanja u skladu sa ovim pravilnikom, mogu da obavljaju poslove ocenjivanja usaglašenosti iz člana 12. i Priloga 2 ovog pravilnika, na osnovu važećeg rešenja o imenovanju.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-25/st-3"
+    },
+    {
+     "tekst": "Tela za ocenjivanje usaglašenosti iz stava 1. ovog člana koja ne podnesu zahtev za imenovanje u roku iz stava 2. ovog člana, odnosno tela za ocenjivanje usaglašenosti za koja organ nadležan za imenovanje, po podnetom zahtevu, utvrdi da ne ispunjavaju zahteve iz ovog pravilnika, neće moći da obavljaju poslove ocenjivanja usaglašenosti kao imenovana tela u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-25/st-4"
+    },
+    {
+     "tekst": "Vage koje su do dana stupanja na snagu ovog pravilnika stavljene u upotrebu mogu se podnositi na periodično ili vanredno overavanje sve dok zadovoljavaju metrološke zahteve ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-25/st-5"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaje da važi Pravilnik o vagama sa neautomatskim funkcionisanjem („Službeni glasnik RS”, broj 17/13).",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-26/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "VI. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-neautomatskim-vagama/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-neautomatskim-vagama/cl-27"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "5",
+   "tekst": "Prestao je da važi (vidi član 7. Pravilnika - 90/2023-3)"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "27",
+   "tekst": [
+    "Broj 110-00-167/2017-07",
+    "U Beogradu, 30. marta 2018. godine",
+    "Ministar,",
+    "Goran Knežević, s.r.",
+    "Prilozi",
+    "Prilog 1 - Bitni zahtevi",
+    "Prilog 2 - Postupci ocenjivanja usaglašenosti",
+    "Prilog 3 - Natpisi",
+    "Prilog 4 - Oblik deklaracije o usaglašenosti",
+    "Prilog 5 - Prestao je da važi (vidi član 7. Pravilnika - 90/2023-3)"
+   ]
+  }
+ ]
+}

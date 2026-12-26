@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-sprovodjenja-zastitnih-preventivnih-cepljenja-zivotinja-dijagnostickih",
+  "naziv": "Pravilnik o načinu sprovođenja zaštitnih (preventivnih) cepljenja životinja, dijagnostičkih i drugih ispitivanja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti-zivotinja",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/57213e9e-fcbe-4cc1-80e6-70dc2ec3dbb8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/57213e9e-fcbe-4cc1-80e6-70dc2ec3dbb8?lawActId=425795",
+    "pis_guid": "57213e9e-fcbe-4cc1-80e6-70dc2ec3dbb8",
+    "pis_id": 425795,
+    "verzija_guid": "FADB7E71-BBF8-4728-8EC9-4BD8E47750A1",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1980/15/1",
+    "glasnici_u_pis": [
+      "15/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d810e1fc8c8c47f037d140bb9db9ec77270d00e39a4b8da9799601d8c23a26e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

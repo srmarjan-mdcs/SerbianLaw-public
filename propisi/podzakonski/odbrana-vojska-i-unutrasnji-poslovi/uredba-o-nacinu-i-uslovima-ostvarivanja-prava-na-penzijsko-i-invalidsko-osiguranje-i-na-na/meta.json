@@ -1,0 +1,75 @@
+{
+  "id": "uredba-o-nacinu-i-uslovima-ostvarivanja-prava-na-penzijsko-i-invalidsko-osiguranje-i-na-na",
+  "naziv": "Uredba o načinu i uslovima ostvarivanja prava na penzijsko i invalidsko osiguranje i na naknadu zbog prestanka zaposlenja supružnika oficira, odnosno podoficira",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vojsci-srbije",
+      "clanovi": [
+        "72b"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-02"
+    },
+    {
+      "broj": "54/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3618d4c8-6ab1-4e5a-999e-0430ddb3ad52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3618d4c8-6ab1-4e5a-999e-0430ddb3ad52?lawActId=426297",
+    "pis_guid": "3618d4c8-6ab1-4e5a-999e-0430ddb3ad52",
+    "pis_id": 426297,
+    "verzija_guid": "EF7A7970-4053-4ADD-843D-D7C81521E79E",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2015/99/1",
+    "glasnici_u_pis": [
+      "99/2015",
+      "54/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d40381398680421ac2710b263af4d389b0a8b95a90a3e38a6236c720c4e5b628",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-nacionalnog-parka-djerdap",
+  "naziv": "Pravilnik o unutrašnjem redu i čuvarskoj službi Nacionalnog parka Đerdap",
+  "vrsta": "pravilnik",
+  "donosilac": "Nadzorni odbor Javnog preduzeća „Nacionalni park Đerdap” iz Donjeg Milanovca",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-nacionalnim-parkovima",
+      "clanovi": [
+        "13"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "56"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a258522-da8f-4e3b-9048-827003216f6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a258522-da8f-4e3b-9048-827003216f6d?lawActId=439903",
+    "pis_guid": "5a258522-da8f-4e3b-9048-827003216f6d",
+    "pis_id": 439903,
+    "verzija_guid": "ba1813fd-1a41-4184-80c3-6af340bba9fa",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2026/29/1",
+    "glasnici_u_pis": [
+      "29/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "058ce3ba276d504578eb98aee821f2308aae8f6d27eba40b25e6d4d1db94255b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

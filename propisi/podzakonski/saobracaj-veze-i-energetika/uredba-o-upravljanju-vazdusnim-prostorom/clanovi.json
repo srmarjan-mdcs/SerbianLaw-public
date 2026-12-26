@@ -1,0 +1,716 @@
+{
+ "akt": "uredba-o-upravljanju-vazdusnim-prostorom",
+ "verzija": "48/2026",
+ "uvod": [
+  "Na osnovu člana 30. stav 3. i člana 31. stav 4. Zakona o vazdušnom saobraćaju („Službeni glasnik RS”, br. 73/10, 57/11, 93/12, 45/15, 66/15 – dr. zakon, 83/18, 9/20, 62/23 i 19/25) i člana 42. stav 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 –ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Vlada donosi",
+  "UREDBU",
+  "o upravljanju vazdušnim prostorom",
+  "\"Službeni glasnik RS\", broj 48 od 22. maja 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "48/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se propisuje upravljanje vazdušnim prostorom, kao i koncept fleksibilnog korišćenja vazdušnog prostora Republike Srbije.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-1/st-1"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi i skraćenice upotrebljeni u ovoj uredbi imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-1",
+       "tekst": "1) ad hoc zona je deo vazdušnog prostora koji se uspostavlja i alocira u cilju ispunjavanja operativnih potreba korisnika vazdušnog prostora, a koji nije prethodno određen i publikovan;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-2",
+       "tekst": "2) ažurirani plan korišćenja vazdušnog prostora (Updated Airspace Usage Plan, UUP) je poruka standardnog formata kojom jedinica za upravljanje vazdušnim prostorom obaveštava zainteresovane strane o promeni alokacije vazdušnog prostora u određenom vremenskom periodu, prethodno objavljenoj u planu korišćenja vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-3",
+       "tekst": "3) bespilotni vazduhoplov je svaki vazduhoplov koji se koristi autonomno ili je projektovan da se koristi autonomno ili da se njime upravlja daljinski, bez pilota u vazduhoplovu;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-4",
+       "tekst": "4) vazdušni prostor upravljiv od strane jedinice za upravljanje vazdušnim prostorom (AMC Manageable Area, AMA) je deo vazdušnog prostora, čije korišćenje može da bude predmet pregovaranja sa korisnicima pre donošenja odluke o alokaciji vazdušnog prostora na pretaktičkom nivou;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-5",
+       "tekst": "5) zaštitna zona je deo vazdušnog prostora koji se uspostavlja oko prostora koji korisnik zahteva za obavljanje određenih aktivnosti i koji služi za zaštitu vazdušnog saobraćaja;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-6",
+       "tekst": "6) jedinica pružaoca usluga u vazdušnom saobraćaju (Air Traffic Services Unit, ATS unit) je opšti pojam koji može da označava jedinicu kontrole letenja, centar za informisanje vazduhoplova u letu, aerodromsku jedinicu za uslugu informisanja vazduhoplova u letu ili ATS prijavni biro;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-7",
+       "tekst": "7) jedinica za upravljanje vazdušnim prostorom (Airspace Management Cell, AMC) je jedinica odgovorna za svakodnevno upravljanje vazdušnim prostorom u nadležnosti jedne ili više država;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-8",
+       "tekst": "8) korisnik vazdušnog prostora je civilni ili državni vazduhoplov koji leti u vazdušnom prostoru, kao i drugi korisnik koji zahteva upotrebu vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-9",
+       "tekst": "9) Menadžer mreže (Network Manager) je telo uspostavljeno sa zadatkom da kroz dodeljene funkcije unapređuje performanse Evropske mreže za upravljanje vazdušnim saobraćajem. Odlukom Evropske komisije za Menadžera mreže do 31. decembra 2029. godine je određen Evrokontrol;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-10",
+       "tekst": "10) mobilna aplikacija za prijavu leta bespilotnih vazduhoplova (u daljem tekstu: mobilna aplikacija) je softverska aplikacija koja se koristi za potrebe automatizacije procesa prijave leta bespilotnih vazduhoplova, za uvid u podatke o operaterima sistema bespilotnog vazduhoplova, daljinskim pilotima i sistemima bespilotnog vazduhoplova, kao i za uvid u aktuelna ograničenja u vazdušnom prostoru i aktivne letove bespilotnih vazduhoplova;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-11",
+       "tekst": "11) nacionalni plan korišćenja vazdušnog prostora (National Airspace Usage Plan, NUP) je skup informacija sadržanih u AUP-u i NOTAM-u, putem kojih jedinica za upravljanje vazdušnim prostorom obaveštava zainteresovane strane o svim alokacijama vazdušnog prostora u određenom vremenskom periodu;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-12",
+       "tekst": "12) NOTAM je poruka koja se distribuira putem telekomunikacija, a koja sadrži informacije o uspostavljanju, stanju ili izmeni bilo kog vazduhoplovnog uređaja, službe, postupka ili opasnosti, čije je blagovremeno poznavanje značajno za osoblje koje učestvuje u pripremi i realizaciji leta;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-13",
+       "tekst": "13) oblast informisanja vazduhoplova u letu (Flight Information Region, FIR) je vazdušni prostor određenih dimenzija u kojem se pružaju usluge informisanja vazduhoplova u letu i uzbunjivanja;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-14",
+       "tekst": "14) operater sistema bespilotnog vazduhoplova je svako pravno ili fizičko lice koje koristi ili namerava da koristi jedan ili više sistema bespilotnih vazduhoplova;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-15",
+       "tekst": "15) operativni vazdušni saobraćaj (Operational Air Traffic, OAT) su svi letovi koji se ne obavljaju u skladu sa pravilima za opšti vazdušni saobraćaj, već prema pravilima i procedurama koje su propisali nadležni državni organi;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-16",
+       "tekst": "16) plan korišćenja vazdušnog prostora (Airspace Use Plan, AUP) je poruka standardnog formata kojom jedinica za upravljanje vazdušnim prostorom obaveštava zainteresovane strane o privremenoj alokaciji vazdušnog prostora u određenom vremenskom periodu;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-17",
+       "tekst": "17) pokazatelji učinka su pokazatelji koji se koriste za praćenje, merenje i procenu učinka u određenoj oblasti;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-18",
+       "tekst": "18) privremeno izdvojeni deo vazdušnog prostora (Temporary Segregated Area, TSA) je deo vazdušnog prostora koji je izdvojen na određeno vreme na zahtev određenog korisnika radi njegovog korišćenja isključivo od strane tog korisnika;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-19",
+       "tekst": "19) privremeno rezervisani deo vazdušnog prostora (Temporary Reserved Area, TRA) je deo vazdušnog prostora privremeno rezervisan za određenog korisnika, ali može biti dostupan i drugim korisnicima, po odobrenju jedinice kontrole letenja;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-20",
+       "tekst": "20) statusni indikatori (STS indikatori) su indikatori kojima se obezbeđuje izuzimanje leta od mera upravljanja protokom saobraćaja, i to:",
+       "podtacke": [
+        {
+         "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-20/pt-1",
+         "tekst": "(1) STS/FFR – za letove koji se odvijaju u svrhu gašenja požara,"
+        },
+        {
+         "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-20/pt-2",
+         "tekst": "(2) STS/MEDEVAC – za letove kojima se obavlja hitan medicinski prevoz,"
+        },
+        {
+         "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-20/pt-3",
+         "tekst": "(3) STS/SAR – za letove koji se obavljaju u svrhu traganja za vazduhoplovom i spasavanja lica,"
+        },
+        {
+         "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-20/pt-4",
+         "tekst": "(4) STS/HEAD – za letove kojima se prevoze šefovi država ili vlada;"
+        }
+       ]
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-21",
+       "tekst": "21) struktura vazdušnog prostora je deo vazdušnog prostora posebno oblikovanog da omogući bezbedne i optimalne operacije vazduhoplova;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1/t-22",
+       "tekst": "22) fleksibilno korišćenje vazdušnog prostora (Flexible Use of Airspace, FUA) je koncept kojim se vazdušni prostor posmatra kao nedeljiva celina i svakodnevno prilagođava potrebama korisnika vazdušnog prostora."
+      }
+     ],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravljanje vazdušnim prostorom u Republici Srbiji se temelji na primeni koncepta fleksibilnog korišćenja vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-3/st-1"
+    },
+    {
+     "tekst": "Koncept fleksibilnog korišćenja vazdušnog prostora zasniva se na tri nivoa upravljanja vazdušnim prostorom (ASM Level): na strateškom nivou (ASM nivo 1), pre-taktičkom nivou (ASM nivo 2) i taktičkom nivou (ASM nivo 3).",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-3/st-2"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Strateški nivo upravljanja vazdušnim prostorom je združeni civilno-vojni proces kojim se određuje nacionalna politika upravljanja vazdušnim prostorom i obavlja neophodno strateško planiranje, pri čemu se uzimaju u obzir zahtevi domaćih i stranih korisnika vazdušnog prostora i pružalaca usluga u vazdušnoj plovidbi.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-4/st-1"
+    },
+    {
+     "tekst": "Poslove upravljanja vazdušnim prostorom na strateškom nivou vrši Nacionalni vazduhoplovni komitet (daljem tekstu: Komitet), osnovan Odlukom o obrazovanju Nacionalnog vazduhoplovnog komiteta („Službeni glasnik RSˮ, broj 106/13).",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-4/st-2"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre-taktički nivo upravljanja vazdušnim prostorom obuhvata:",
+     "tacke": [
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5/st-1/t-1",
+       "tekst": "1) obradu zahteva korisnika za alokaciju vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5/st-1/t-2",
+       "tekst": "2) alokaciju vazdušnog prostora na korišćenje;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5/st-1/t-3",
+       "tekst": "3) prosleđivanje podataka svim zainteresovanim korisnicima objavljivanjem plana korišćenja vazdušnog prostora."
+      }
+     ],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5/st-1"
+    },
+    {
+     "tekst": "Poslovi na pre-taktičkom nivou upravljanja vazdušnim prostorom obavljaju se u okviru jedinice za upravljanje vazdušnim prostorom (u daljem tekstu: AMS) i moraju se okončati najkasnije jedan radni dan pre otpočinjanja aktivnosti koje zahtevaju alokaciju vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5/st-2"
+    },
+    {
+     "tekst": "AMC upravlja samo onim delom vazdušnog prostora (AMC Manageable Area, AMA) čije je korišćenje predmet pregovaranja i odlučivanja od strane te jedinice na pre-taktičkom nivou upravljanja vazdušnim prostorom.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5/st-3"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AMS je združena civilno-vojna jedinica u sastavu ovlašćenog pružaoca usluga u vazdušnoj plovidbi, formirana ugovorom o civilno-vojnoj koordinaciji, zaključenim između ministarstva nadležnog za poslove odbrane i ovlašćenog pružaoca usluga u vazdušnoj plovidbi.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-6/st-1"
+    },
+    {
+     "tekst": "Članove civilnog dela AMS-a određuje ovlašćeni pružalac usluga u vazdušnoj plovidbi, a članove vojnog dela AMS-a određuje ministarstvo nadležno za poslove odbrane.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-6/st-2"
+    },
+    {
+     "tekst": "U radu AMS-a po potrebi mogu da učestvuju i predstavnici drugih država koje su AMS-u poverile, u skladu sa odgovarajućim ugovorima, alociranje svog vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-6/st-3"
+    },
+    {
+     "tekst": "Ovlašćeni pružalac usluga u vazdušnoj plovidbi obezbeđuje članovima AMS-a odgovarajuću obuku, uslove za rad i neophodne tehničke sisteme i uređaje za podršku za potrebe obavljanja poslova iz člana 7. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-6/st-4"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AMS obavlja sledeće poslove:",
+     "tacke": [
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-1",
+       "tekst": "1) prima i obrađuje podnete zahteve za alokaciju vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-2",
+       "tekst": "2) donosi odluke o alokaciji vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-3",
+       "tekst": "3) obaveštava podnosioce zahteva u slučaju da alokaciju vazdušnog prostora nije moguće izvršiti;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-4",
+       "tekst": "4) objavljuje odluke o alokaciji vazdušnog prostora kroz plan korišćenja vazdušnog prostora (AUP) i nacionalni plan korišćenja vazdušnog prostora (NUP);"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-5",
+       "tekst": "5) na pre-taktičkom nivou upravljanja vazdušnim prostorom, po potrebi objavljuje ažurirani plan korišćenja vazdušnog prostora (UUP), odnosno objavljuje posredstvom NOTAM-a sve ostale izmene planiranog korišćenja vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-6",
+       "tekst": "6) na taktičkom nivou, odnosno na dan izvođenja operacija (u daljem tekstu: „D” dan), prima i analizira obaveštenja u vezi sa izmenom ili poništenjem planiranog aktiviranja odgovarajućih struktura vazdušnog prostora čija je alokacija objavljena i, po potrebi, asistira nadležnim jedinicama pružaoca usluga u vazdušnom saobraćaju u objavljivanju ažuriranog plana korišćenja vazdušnog prostora (UUP) ili NOTAM-a;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-7",
+       "tekst": "7) vodi i najmanje pet godina čuva evidenciju o podnetim zahtevima za alokaciju, donetim odlukama o alokaciji, stvarnom korišćenju alociranog vazdušnog prostora, realokaciji i izmenama i poništenju planiranih aktivnosti objavljenih u nacionalnom planu korišćenja vazdušnog prostora (NUP);"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-8",
+       "tekst": "8) analizira pokazatelje učinka fleksibilnog korišćenja vazdušnog prostora i, po potrebi, učestvuje u analizi procesa alokacije vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-9",
+       "tekst": "9) najkasnije do 1. marta tekuće godine dostavlja Komitetu godišnji izveštaj za prethodnu godinu, koji sadrži analizu pokazatelja učinka fleksibilnog korišćenja vazdušnog prostora, kao i pregled odstupanja od propisanih rokova za podnošenje zahteva za alokaciju vazdušnog prostora;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1/t-10",
+       "tekst": "10) koordinira aktivnosti sa jedinicama za upravljanje vazdušnim prostorom susednih oblasti informisanja vazduhoplova u letu u cilju usaglašavanja korišćenja vazdušnog prostora koji se proteže preko državnih granica i/ili granica susednih oblasti informisanja vazduhoplova u letu."
+      }
+     ],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7/st-1"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Alocirani vazdušni prostor obuhvata deo vazdušnog prostora koji je privremeno dodeljen korisniku vazdušnog prostora za obavljanje određenih aktivnosti i zaštitnu zonu oko tog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-8/st-1"
+    },
+    {
+     "tekst": "Vazdušni prostor može da bude alociran u vidu ad hoc zone ili u vidu privremeno izdvojenog ili privremeno rezervisanog dela vazdušnog prostora, koji je utvrđen propisom o privremeno izdvojenim ili privremeno rezervisanim delovima vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-8/st-2"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Subjekti koji su ovlašćeni da podnesu zahtev za alokaciju vazdušnog prostora jedinici za upravljanje vazdušnim prostorom (u daljem tekstu: ovlašćeni subjekti) su:",
+     "tacke": [
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9/st-1/t-1",
+       "tekst": "1) ministarstvo nadležno za poslove odbrane;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9/st-1/t-2",
+       "tekst": "2) ministarstvo nadležno za unutrašnje poslove;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9/st-1/t-3",
+       "tekst": "3) Direktorat civilnog vazduhoplovstva Republike Srbije (u daljem tekstu: Direktorat);"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9/st-1/t-4",
+       "tekst": "4) operater sistema bespilotnog vazduhoplova (u daljem tekstu: operater UAS-a) koji obavlja operacije u posebnoj ili sertifikovanoj kategoriji, uz prethodno odobrenje Direktorata;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9/st-1/t-5",
+       "tekst": "5) drugo fizičko ili pravno lice, uz prethodno odobrenje Direktorata, u slučajevima koji su propisani zakonom kojim se uređuje vazdušni saobraćaj i propisima donetim na osnovu tog zakona."
+      }
+     ],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9/st-1"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za alokaciju vazdušnog prostora se podnosi AMS-u putem elektronske pošte i dat je u Prilogu 1, koji je odštampan uz ovu uredbu i čini njen sastavni deo.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, operater UAS-a može da podnese zahtev za alokaciju vazdušnog prostora putem mobilne aplikacije.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10/st-2"
+    },
+    {
+     "tekst": "Rokovi za podnošenje zahteva za alokaciju vazdušnog prostora koji predstavlja ad-hoc zonu zavise od vrste planirane aktivnosti i dati su u Prilogu 2 (u daljem tekstu: Prilog 2), koji je odštampan uz ovu uredbu i čini njen sastavni deo.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 3. ovog člana, ako to zahteva javni interes, ministarstvo nadležno za poslove odbrane, ministarstvo nadležno za unutrašnje poslove i Direktorat mogu da podnesu zahtev za alokaciju vazdušnog prostora nakon isteka rokova navedenih u Prilogu 2. ove uredbe, uz obrazloženje za prekoračenje rokova.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10/st-4"
+    },
+    {
+     "tekst": "U slučaju iz stava 4. ovog člana, ako alokaciju vazdušnog prostora nije moguće izvršiti tako da to ne utiče na bezbednost vazdušnog saobraćaja, AMS može odbiti zahtev za alokaciju vazdušnog prostora koji je podnet nakon isteka roka.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10/st-5"
+    },
+    {
+     "tekst": "Rok za podnošenje zahteva za alokaciju privremeno rezervisanih i privremeno izdvojenih delova vazdušnog prostora određen je posebnim propisom o privremeno rezervisanim i privremeno izdvojenim delovima vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10/st-6"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nakon prijema zahteva za alokaciju vazdušnog prostora, AMS vrši njegovu analizu.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-11/st-1"
+    },
+    {
+     "tekst": "Ako utvrdi da je zahtev podneo ovlašćeni subjekat i da je alokaciju moguće izvršiti, AMS donosi odluku o alokaciji vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-11/st-2"
+    },
+    {
+     "tekst": "Odlukom o alokaciji određuje se prostor i vreme aktiviranja ad-hoc zone ili privremeno izdvojenog ili privremeno rezervisanog dela vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-11/st-3"
+    },
+    {
+     "tekst": "Ad-hoc zona može biti namenjena za isključivo korišćenje od strane određenog korisnika vazdušnog prostora (ad hoc TSA) ili može, po odobrenju jedinice kontrole letenja, biti dostupna i drugim korisnicima vazdušnog prostora (ad hoc TRA).",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-11/st-4"
+    },
+    {
+     "tekst": "U zavisnosti od kategorije prioriteta u koju je svrstana aktivnost zbog koje se alocira vazdušni prostor, u odluci o alokaciji vazdušnog prostora AMS određuje horizontalnu zaštitnu zonu (izraženu u nautičkim miljama) i vertikalnu zaštitnu zonu (izraženu u stopama), u skladu sa Prilogom 2. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-11/st-5"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se zahtevi ovlašćenih subjekata za alokaciju određenog dela vazdušnog prostora preklapaju vremenski ili prostorno, AMS nastoji da podnete zahteve usaglasi, a ako to nije moguće, odluka se donosi u skladu sa pravilima prioriteta iz Priloga 2. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-12/st-1"
+    },
+    {
+     "tekst": "Pravila prioriteta iz Priloga 2. ove uredbe primenjuju se tako što se aktivnosti razvrstavaju u kategorije od K1 do K15, pri čemu kategorija K1 ima najviši stepen prioriteta, a kategorija K15 najniži stepen prioriteta.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-12/st-2"
+    },
+    {
+     "tekst": "Kategorije prioriteta iz Priloga 2. ove uredbe primenjuju se na aktivnosti koje se obavljaju u alociranom vazdušnom prostoru iz člana 8. stav 2. ove uredbe.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-12/st-3"
+    },
+    {
+     "tekst": "Ako oba podneta zahteva imaju istu kategoriju prioriteta, AMS pregovara sa podnosiocima zahteva kako bi se došlo do rešenja koje omogućava zadovoljenje operativnih potreba oba korisnika za vazdušnim prostorom, a ako to nije moguće postići, prednost se daje zahtevu koji je ranije podnet.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-12/st-4"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AMC obaveštava korisnike vazdušnog prostora o odluci o alokaciji vazdušnog prostora putem nacionalnog plana korišćenja vazdušnog prostora (NUP), plana korišćenja vazdušnog prostora (AUP) ili objavljenih NOTAM-a.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-13/st-1"
+    },
+    {
+     "tekst": "U slučaju otkazivanja planiranih aktivnosti pre „D” dana, ovlašćeni subjekat o tome odmah obaveštava AMS, koji u tom slučaju poništava predmetnu odluku o alokaciji vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-13/st-2"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Posredstvom sistema koga je uspostavio Menadžer mreže, AMS dostavlja AUP Menadžeru mreže, koji ga objavljuje kroz evropski plan korišćenja vazdušnog prostora i čini ga dostupnim svim zainteresovanim stranama.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-1"
+    },
+    {
+     "tekst": "AUP i NOTAM se objavljuju do 14.00 časova po univerzalnom koordiniranom vremenu tokom letnjeg perioda računanja vremena, odnosno do 15.00 časova po univerzalnom koordiniranom vremenu tokom zimskog perioda računanja vremena, kako bi se obuhvatio period od 24 časa, počev od 6.00 časova narednog dana.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-2"
+    },
+    {
+     "tekst": "Za period od 24 časa može se izdati samo jedan AUP.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-3"
+    },
+    {
+     "tekst": "Izmene AUP-a objavljuju se putem ažuriranog plana korišćenja vazdušnog prostora (UUP), u istom formatu, za isti period važenja i na isti način kao i za AUP.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-4"
+    },
+    {
+     "tekst": "AMC objavljuje NUP na internet stranici pružaoca usluga u vazdušnoj plovidbi i čini ga dostupnim za upotrebu u mobilnoj aplikaciji.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-5"
+    },
+    {
+     "tekst": "Ako proceni da je potrebno, AMS može da objavi i informacije o upotrebi onog dela vazdušnog prostora čije korišćenje nije predmet pregovaranja i odlučivanja od strane AMS-a (Non AMC Manageable Area, NAM), na pre-taktičkom nivou upravljanja vazdušnim prostorom.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-6"
+    },
+    {
+     "tekst": "Informacije iz stava 6. ovog člana AMS objavljuje putem AUP-a, UUP-a ili u NUP-u, u skladu sa uslovima objavljenim u vazduhoplovnim informativnim proizvodima.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14/st-7"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Taktički nivo upravljanja vazdušnim prostorom sastoji se od aktiviranja, deaktiviranja ili realokacije dela vazdušnog prostora na „D” dan, koji je AMS prethodno alocirao i objavio.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-1"
+    },
+    {
+     "tekst": "Ako je na „D” dan došlo do otkazivanja planirane aktivnosti, skraćenja planiranog vremena upotrebe ili smanjenja granica prethodno alociranog prostora, lice koje je ovlašćeni subjekat zadužio za hitnu obustavu aktivnosti, mora odmah o tome da obavesti AMS i nadležnu jedinicu kontrole letenja.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-2"
+    },
+    {
+     "tekst": "Nakon prijema obaveštenja iz stava 2. ovog člana, AMC i nadležna jedinica kontrole letenja, u najkraćem mogućem roku, alocirani vazdušni prostor čine dostupnim ostalim korisnicima vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-3"
+    },
+    {
+     "tekst": "Nadležna jedinica kontrole letenja može privremeno ili trajno prekinuti aktivnosti u alociranom vazdušnom prostoru iz sledećih razloga:",
+     "tacke": [
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-4/t-1",
+       "tekst": "1) zbog vazduhoplova koji se nalazi u stanju nužde;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-4/t-2",
+       "tekst": "2) zbog vazduhoplova koji obavlja hitne poslove u operativnom vazdušnom saobraćaju (OAT);"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-4/t-3",
+       "tekst": "3) zbog vazduhoplova koji izbegava meteorološku pojavu opasnu za letenje;"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-4/t-4",
+       "tekst": "4) zbog leta vazduhoplova sa nekim od sledećih STS indikatora: MEDEVAC, SAR, FFR ili HEAD."
+      }
+     ],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15/st-4"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Subjekat na čiji zahtev je alociran vazdušni prostor je dužan da taj prostor koristi u skladu sa odlukom AMS-a o alokaciji vazdušnog prostora i da ne narušava unutrašnje granice zaštitne zone tog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-16/st-1"
+    },
+    {
+     "tekst": "Nadležna jedinica kontrole letenja je u obavezi da izdaje instrukcije kojima se sprečava ulazak u zaštitnu zonu vazduhoplova koji lete po pravilima za instrumentalno letenje.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-16/st-2"
+    },
+    {
+     "tekst": "Pilot vazduhoplova koji leti po pravilima za vizuelno letenje i operater UAS-a su dužni da poštuju objavljene spoljašnje granice zaštitne zone alociranog vazdušnog prostora.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-16/st-3"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 100.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice ako:",
+     "tacke": [
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17/st-1/t-1",
+       "tekst": "1) ne koristi alocirani vazdušni prostor u skladu sa odlukom AMS-a o alokaciji vazdušnog prostora ili ako narušava unutrašnje granice zaštitne zone tog prostora (član 16. stav 1);"
+      },
+      {
+       "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17/st-1/t-2",
+       "tekst": "2) ne poštuje objavljene spoljašnje granice zaštitne zone alociranog vazdušnog prostora (član 16. stav 3)."
+      }
+     ],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 50.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i preduzetnik novčanom kaznom od 100.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17/st-3"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i fizičko lice novčanom kaznom od 50.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17/st-4"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ove uredbe prestaje da važi Uredba o upravljanju vazdušnim prostorom („Službeni glasnik RSˮ, br. 86/19 i 120/20).",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-18/st-1"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 29. oktobra 2026. godine.",
+     "tacke": [],
+     "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-19/st-1"
+    }
+   ],
+   "id": "uredba-o-upravljanju-vazdusnim-prostorom/cl-19"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "19",
+   "tekst": [
+    "05 broj 110-4161/2026-1",
+    "U Beogradu, 21. maja 2026. godine",
+    "Vlada",
+    "Predsednik,",
+    "prof. dr Đuro Macut, s.r."
+   ]
+  }
+ ]
+}

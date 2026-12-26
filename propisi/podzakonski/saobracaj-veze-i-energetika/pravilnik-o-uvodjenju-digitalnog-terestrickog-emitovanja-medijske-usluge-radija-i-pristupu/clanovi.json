@@ -1,0 +1,777 @@
+{
+ "akt": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu",
+ "verzija": "31/2025",
+ "uvod": [
+  "Na osnovu člana 124. stav 1. Zakona o elektronskim komunikacijama („Službeni glasnik RSˮ, broj 35/23) i člana 17. stav 4. i člana 24. stav 2. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07, 65/08, 16/11, 68/12 – US, 72/12, 7/14 – US, 44/14 i 30/18 – dr. zakon),",
+  "Ministar informisanja i telekomunikacija donosi",
+  "PRAVILNIK",
+  "o uvođenju digitalnog terestričkog emitovanja medijske usluge radija i pristupu multipleksu",
+  "\"Službeni glasnik RS\", broj 31 od 11. aprila 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "31/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet Pravilnika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuje se način i vremenski raspored uvođenja digitalnog terestičkog emitovanja medijske usluge radija i pristupa multipleksu, zahtevi i dinamika u pogledu uspostavljanja mreža za distribuciju digitalnog radijskog programa na teritoriji Republike Srbije, zahtevi za formiranje multipleksa, obim korišćenja radio-frekvencija, u meri neophodnoj za uspešno uvođenje digitalnog emitovanja radijskog programa, kao i način popunjavanja multipleksa radijskim programima.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih pojmova",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-1",
+       "tekst": "1) dobitak antene u odnosu na polutalasni dipol je odnos potrebne snage na ulazu u polutalasni dipol bez gubitaka i snage dovedene na ulaz date antene, obično izražen u decibelima, da bi obe antene proizvele, u posmatranom smeru, istu jačinu polja ili gustinu fluksa snage na istom rastojanju;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-2",
+       "tekst": "2) dodeljena radio-frekvencija je centar radiofrekvencijskog opsega dodeljenog radio-stanici;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-3",
+       "tekst": "3) dodeljeni radio-frekvencijski blok je deo dodeljenog radiofrekvencijskog kanala namenjen da se koristi za emisiju, a koji može biti definisan pomoću dve određene granice ili svojom centralnom radio-frekvencijom i pridruženom širinom radiofrekvencijskog opsega, ili pomoću bilo kojeg ekvivalentnog pokazatelja;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-4",
+       "tekst": "4) dodeljeni radio-frekvencijski opseg je radiofrekvencijski opseg unutar kojeg je emisija stanice dozvoljena, čija je širina jednaka širini potrebnog radiofrekvencijskog opsega uvećanog za dvostruku apsolutnu vrednost tolerancije radio-frekvencije. Za neke službe koristi se izraz „dodeljeni kanalˮ;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-5",
+       "tekst": "5) efektivna visina predajne antene je visina antene iznad prosečne visine terena, između 3 i 15 km od predajne antene u smeru prijemnika. Pretpostavka je da je visina prijemne antene 10 m iznad nivoa zemlje;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-6",
+       "tekst": "6) efektivna izračena snaga (ERP) u posmatranom smeru je proizvod snage koja se dovodi anteni i dobitka antene u posmatranom smeru u odnosu na polutalasni dipol;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-7",
+       "tekst": "7) zona pokrivanja radio-difuzne stanice (predajnika) ili grupe radio-difuznih stanica (u slučaju mreže koja radi na jednoj frekvenciji) je oblast unutar koje je željeni nivo elektromagnetskog (EM) polja jednak ili prevazilazi upotrebljivi nivo elektromagnetskog (EM) polja definisan za specificirane prijemne uslove i za zahevani procenat pokrivanja prijemnih lokacija;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-8",
+       "tekst": "8) zona servisa je oblast unutar koje administracija/korisnik ima pravo da zahteva da dogovoreni uslovi zaštite budu obezbeđeni;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-9",
+       "tekst": "9) jačina upotrebljivog polja je minimalna vrednost jačine polja potrebna da se omogući željeni kvalitet prijema, pod specificiranim prijemnim uslovima, u prisustvu prirodnog i industrijskog šuma, kao i u prisustvu smetnji;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-10",
+       "tekst": "10) koordinacija je proces dogovaranja oko korišćenja radio-frekvencija i/ili radiofrekvencijskih kanala radi efikasnijeg i racionalnijeg korišćenja radio-frekcencija i u cilju eliminisanja štetnih smetnji. U procesu modifikovanja postojećih planova ili uvođenjem novih radiodifuznih stanica koordinacija je sastavni, često obavezujući, deo tog procesa;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-11",
+       "tekst": "11) minimalna jačina upotrebljivog polja je minimalna vrednost jačine polja potrebna da se omogući željeni kvalitet prijema, pod specificiranim prijemnim uslovima, u prisustvu prirodnog i industrijskog šuma;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-12",
+       "tekst": "12) minimalna medijanska vrednost jačine polja je odgovarajuća vrednost minimalne upotrebljive jačine polja koja se koristi za pokrivanje samo jednim predajnikom, a odnosi se na 50% lokacija, 50% vremena i na 10 m iznad tla;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-13",
+       "tekst": "13) mobilni prijem je prijem za prijemnik u pokretu, sa antenom na visini ne manjoj od 1.5 m iznad tla;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-14",
+       "tekst": "14) oblast (zona raspodele, alotment) je geografsko područje određeno test tačkama, sa pridruženim frekvencijskim blokom;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-15",
+       "tekst": "15) plan raspodele obuhvata skup radio-frekvencija i/ili radiofrekvencijskih kanala, usvojen na utvrđen način i pod određenim uslovima, u cilju njegovog korišćenja za radio-difuziju u VHF opsegu;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-16",
+       "tekst": "16) podaci povezani sa programom (Program Associated Data – PAD) su podaci koji imaju direktnu vezu sa audio programom, vezani su za određen radijski program i sadrže tipične aplikacije: elektronski programski vodiči (Electronic Program Guides – EPG), oznake radijskih kanala, slike koje se menjaju u toku programa itd.);"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-17",
+       "tekst": "17) podaci koji nisu povezani sa programom (Non Program Associated Data – NPAD) su podaci koji ne prate program i prenose se u posebnom podkanalu, a mogu se prikazati na displejima prijemne opreme, npr. informacije o saobraćaju, informativne usluge, reklamni umetci i slično;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-18",
+       "tekst": "18) portabl prijem (unutrašnji) je prijem gde je prijemnik povezan sa antenom ili sa ugrađenom antenom u zatvorenom prostoru na visini ne manjoj od 1.5 m iznad nivoa poda u prostoriji sa sledećim karakteristikama:",
+       "podtacke": [
+        {
+         "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-18/pt-1",
+         "tekst": "a) na nivou tla,"
+        },
+        {
+         "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-18/pt-2",
+         "tekst": "b) sa prozorom na spoljašnjem zidu;"
+        }
+       ]
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-19",
+       "tekst": "19) radio-frekvencijska dodela je ovlašćenje dato od administracije (nadležnog organa) za radio-stanicu da koristi radio-frekvenciju, radio frekvencijski kanal ili radiofrekvencijski blok, pod specificiranim uslovima (geografske koordinate, nadmorska i efektivna visina lokacije, visina emisione antene iznad tla, dodeljena frekvencija, snaga predajnika, vrsta emisije, dobitak i dijagram zračenja antenskog sistema, polarizacija izračenog elektromagnetskog signala i slično);"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-20",
+       "tekst": "20) radio-difuzna služba je radiokomunikacijska služba čije emisije su namenjene za neposredan prijem od strane najšire javnosti. Ove emisije mogu uključiti prenos signala zvuka, televizijskog signala ili signala druge vrste;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-21",
+       "tekst": "21) radio-difuzna stanica je svaki predajnik sa pripadajućim antenskim sistemom, postavljen na jednoznačno određenom mestu koji emituje signal zvuka, slike i ostale relevantne signale u frekvencijskim opsezima namenjenim za terestričku radiodifuziju;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-22",
+       "tekst": "22) radio-difuzija je oblik jednosmerne telekomunikacije namenjene velikom broju korisnika koji imaju odgovarajuće prijemne kapacitete, a ostvaruje se pomoću radio ili kablovskih mreža;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-23",
+       "tekst": "23) radio-frekvencija je osnovni fizički parametar elektromagnetskog (EM) talasa ili radio-talasa koji se slobodno prostiru kroz prostor i čije se vrednosti nalaze u opsegu od 0 do 3000 GHz;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-24",
+       "tekst": "24) radio-frekvencijski kanal je deo radiofrekvencijskog spektra namenjen da se koristi za emisiju, a koji može biti definisan pomoću dve određene granice, ili svojom centralnom frekvencijom i pridruženom širinom opsega, ili pomoću bilo kojeg ekvivalentnog pokazatelja;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-25",
+       "tekst": "25) radio-frekvencijski opseg je deo radiofrekvencijskog spektra sa određen graničnim radio-frekvencijama;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-26",
+       "tekst": "26) radio-frekvencijski spektar je deo elektromagnetskog spektra koji se odnosi na radio-frekvencije ispod 3000 GHz;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-27",
+       "tekst": "27) RF odnos zaštite je minimalna vrednost odnosa željenog i neželjenog signala, obično izražena u decibelima, na ulazu u prijemnik, određena pod utvrđenim uslovima tako da se na izlazu prijemnika postigne specificirani kvalitet prijema željenog signala;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-28",
+       "tekst": "28) SFN je jednofrekvencijska (istokanalna) mreža sinhronizovanih predajnika koji emituju identičan signal za pokrivanje jedne oblasti;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-29",
+       "tekst": "29) smetnja (interferencija) je prisustvo neželjenih signala na ulazu u prijemnik datog radiokomunikacijskog sistema, kao posledica emisije, zračenja, indukcije ili njihovih kombinacija od strane drugih radiokomunikaciojskih sistema. Prisustvo smetnje manifestuje se degradacijom kaliteta prenosa signala;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-30",
+       "tekst": "30) T-DAB (Terrestrial-Digital Audio Broadcasting) je digitalna terestrička zvučna radio-difuzija;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-31",
+       "tekst": "31) T-DAB standard je standard za digitalno terestričko emitovanje signala zvuka;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-32",
+       "tekst": "32) T-DAB+ standard je unapređena verzija T-DAB standarda;"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1/t-33",
+       "tekst": "33) štetna smetnja je smetnja koja ugrožava rad radionavigacijske službe ili drugih službi bezbednosti, ili na drugi način ozbiljno degradira, ometa ili u više navrata prekida radiokomunikacijsku službu koja radi u skladu sa važećim međunarodnim i nacionalnim propisima."
+      }
+     ],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Obim korišćenja radio-frekvencija/radio-frekvencijskih blokova za uvođenje digitalnog emitovanja radijskog programa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mreža za distribuciju digitalnog terestričkog radijskog programa, kao i upravljanje mrežom i multipleksom za potrebe uvođenja digitalnog terestričkog emitovanja medijske usluge radija, uspostavlja se u okviru zona raspodele u delu VHF opsega (209‒230 MHz), i to u okviru određenih zona raspodele, koje se razlikuju u zavisnosti od kanala, a na osnovu Pravilnika o utvrđivanju Plana raspodele radio-frekvencija/lokacija/oblasti za terestričke digitalne zvučne radiodifuzne stanice u delu VHF opsega (209‒230 MHz) za teritoriju Republike Srbije („Službeni glasnik RSˮ, broj 1/24, u daljem tekstu: Plan raspodele). Teritorija Republike Srbije je podeljena na devet oblasti (zona raspodele) u 10. kanalu, osam oblasti u 11. kanalu uz dodatnu oblast za grad Beograd i šest oblasti u 12. kanalu za T-DAB, odnosno za emitovanje radio-signala, čiji je geografski prikaz dat na Slikama 1‒3.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-1"
+    },
+    {
+     "tekst": "Slika 1. Zone raspodele za T-DAB za 10. kanal",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-2"
+    },
+    {
+     "tekst": "Slika 2. Zone raspodele za T-DAB za 11. kanal",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-3"
+    },
+    {
+     "tekst": "Slika 3. Zone raspodele za T-DAB za 12. kanal",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-4"
+    },
+    {
+     "tekst": "U Tabeli 1. prikazan je raspored kanala/radiofrekvencijskih blokova za prvi, drugi i treći multipleks u okviru mreže iz stava 1. ovog člana u Republici Srbiji:",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-5"
+    },
+    {
+     "tekst": "Tabela 1",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-6"
+    },
+    {
+     "tekst": "NAZIV ZONE RASPODELE",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-7"
+    },
+    {
+     "tekst": "DODELJENI KANAL I",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-8"
+    },
+    {
+     "tekst": "RADIOFREKVENCIJSKI BLOK PO MULTIPLEKSIMA",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-9"
+    },
+    {
+     "tekst": "Mreža MUX1",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-10"
+    },
+    {
+     "tekst": "Mreža MUX2",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-11"
+    },
+    {
+     "tekst": "Mreža MUX3",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-12"
+    },
+    {
+     "tekst": "1",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-13"
+    },
+    {
+     "tekst": "AV-VR-CER-MALJ",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-14"
+    },
+    {
+     "tekst": "12C",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-15"
+    },
+    {
+     "tekst": "2",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-16"
+    },
+    {
+     "tekst": "AV-VR",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-17"
+    },
+    {
+     "tekst": "10B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-18"
+    },
+    {
+     "tekst": "3",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-19"
+    },
+    {
+     "tekst": "AVALA-VRSAC",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-20"
+    },
+    {
+     "tekst": "11A",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-21"
+    },
+    {
+     "tekst": "4",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-22"
+    },
+    {
+     "tekst": "BGD",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-23"
+    },
+    {
+     "tekst": "11D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-24"
+    },
+    {
+     "tekst": "5",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-25"
+    },
+    {
+     "tekst": "CER-AVALA",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-26"
+    },
+    {
+     "tekst": "11A",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-27"
+    },
+    {
+     "tekst": "6",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-28"
+    },
+    {
+     "tekst": "CER-MALJEN",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-29"
+    },
+    {
+     "tekst": "10B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-30"
+    },
+    {
+     "tekst": "7",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-31"
+    },
+    {
+     "tekst": "COT-VENAC-ZRENJANIN",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-32"
+    },
+    {
+     "tekst": "10A",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-33"
+    },
+    {
+     "tekst": "8",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-34"
+    },
+    {
+     "tekst": "CVILJEN",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-35"
+    },
+    {
+     "tekst": "11B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-36"
+    },
+    {
+     "tekst": "12D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-37"
+    },
+    {
+     "tekst": "9",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-38"
+    },
+    {
+     "tekst": "CVJ-DELI JOVAN-TUPIZNICA",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-39"
+    },
+    {
+     "tekst": "11B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-40"
+    },
+    {
+     "tekst": "10",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-41"
+    },
+    {
+     "tekst": "CVP-BK",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-42"
+    },
+    {
+     "tekst": "10B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-43"
+    },
+    {
+     "tekst": "11",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-44"
+    },
+    {
+     "tekst": "CVP-BK-JAS-KOP",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-45"
+    },
+    {
+     "tekst": "12B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-46"
+    },
+    {
+     "tekst": "12",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-47"
+    },
+    {
+     "tekst": "DJV-TUP",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-48"
+    },
+    {
+     "tekst": "10C",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-49"
+    },
+    {
+     "tekst": "13",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-50"
+    },
+    {
+     "tekst": "DELI JOVAN-TUPIZNICA",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-51"
+    },
+    {
+     "tekst": "12A",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-52"
+    },
+    {
+     "tekst": "14",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-53"
+    },
+    {
+     "tekst": "JAS-CVP-BK",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-54"
+    },
+    {
+     "tekst": "11D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-55"
+    },
+    {
+     "tekst": "15",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-56"
+    },
+    {
+     "tekst": "KOP-CVJ-JAS",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-57"
+    },
+    {
+     "tekst": "11C",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-58"
+    },
+    {
+     "tekst": "16",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-59"
+    },
+    {
+     "tekst": "KOP-JAS",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-60"
+    },
+    {
+     "tekst": "10A",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-61"
+    },
+    {
+     "tekst": "17",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-62"
+    },
+    {
+     "tekst": "KOSOVO I METOHIJA",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-63"
+    },
+    {
+     "tekst": "10D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-64"
+    },
+    {
+     "tekst": "18",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-65"
+    },
+    {
+     "tekst": "OVC-TOR-MALJ-RUD-CVJ",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-66"
+    },
+    {
+     "tekst": "11B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-67"
+    },
+    {
+     "tekst": "19",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-68"
+    },
+    {
+     "tekst": "OVCAR-TORNIK",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-69"
+    },
+    {
+     "tekst": "12D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-70"
+    },
+    {
+     "tekst": "20",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-71"
+    },
+    {
+     "tekst": "SO-SU-KI-COT-VEN",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-72"
+    },
+    {
+     "tekst": "11B",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-73"
+    },
+    {
+     "tekst": "12D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-74"
+    },
+    {
+     "tekst": "21",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-75"
+    },
+    {
+     "tekst": "SOMBOR-SUBOTICA-KIKINDA",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-76"
+    },
+    {
+     "tekst": "10A",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-77"
+    },
+    {
+     "tekst": "22",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-78"
+    },
+    {
+     "tekst": "TORNIK – OVCAR – RUDNIK – CVJ",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-79"
+    },
+    {
+     "tekst": "10D",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-80"
+    },
+    {
+     "tekst": "Na osnovu raspodele radiofrekvencijskih blokova po oblastima koja je prikazana u Tabeli 1. mogu se realizovati mreže za distribuciju digitalnog terestričkog radijskog programa jedne ili više oblasti.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-81"
+    },
+    {
+     "tekst": "Za realizaciju svake od ovih mreža mogu se koristiti samo radiofrekvencijski blokovi dati uz odgovarajuću oblast.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-82"
+    },
+    {
+     "tekst": "Pokrivanje digitalnim terestričkim radijskim signalom dela teritorije Republike Srbije moguće je realizovati i korišćenjem određenog broja oblasti iz iste mreže (MUX-a).",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3/st-83"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Način i vremenski raspored uvođenja digitalnog terestričkog emitovanja medijske usluge radija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postojeći operator elektronske komunikacione mreže za distribuciju medijskih sadržaja terestričkim putem, nakon dobijanja privremene pojedinačne dozvole za korišćenje radiofrekvencijskog spektra, sprovodi testiranje mreže na radio-frekvencijama određenim za potrebe formiranja multipleksa, u skladu sa Planom raspodele.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-4/st-1"
+    },
+    {
+     "tekst": "Operator iz stava 1. ovog člana, za vreme trajanja privremene pojedinačne dozvole, pružaocima medijske usluge radija naplaćuje naknadu u skladu sa svojim cenovnikom usluga.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-4/st-2"
+    },
+    {
+     "tekst": "Za uspostavljanje mreže za testiranje se koristi MUX2.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-4/st-3"
+    },
+    {
+     "tekst": "Uspostavljanje mreže za distribuciju digitalnog terestričkog radijskog programa, iz Tabele 1. člana 3. biće realizovano nakon sprovedenog postupka javnog nadmetanja od strane Regulatornog tela za elektronske komunikacije i poštanske usluge i izdavanja pojedinačnih dozvola za korišćenje radiofrekvencijskog spektra operatoru elektronske komunikacione mreže za distribuciju medijskih sadržaja terestričkim putem, a u skladu sa članom 105. Zakona o elektronskim komunikacijama.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-4/st-4"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Uspostavljanje mreže za distribuciju digitalnog radijskog programa na teritoriji Republike Srbije",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mreža za distribuciju digitalnog terestričkog radijskog programa, kao i upravljanje mrežom i multipleksom za potrebe uvođenja digitalnog radijskog programa se projektuje na osnovu jednofrekvencijskog tipa mreže (SFN) unutar svake od zona raspodele iz člana 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-1"
+    },
+    {
+     "tekst": "Tehničke osnove za planiranje mreže T-DAB i kompatibilnost sa postojećim radio-službama zasnivaju se na EVU Izveštaju TR021, kao i Preporuci ITU-R BS.1660-9.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-2"
+    },
+    {
+     "tekst": "Parametri planiranja mreže u vezi sa T-DAB+ standardom zasnivaju se na EVU Izveštaju TR025, kao i Izveštaju ITU-R BS.2214-6.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-3"
+    },
+    {
+     "tekst": "Planiranje SFN mreža i implementacija mreže u pogledu T-DAB i DVB-T zasnivaju se na EVU Izveštaju TR24.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-4"
+    },
+    {
+     "tekst": "Modeli propagacije i predikcije terestričkih servisa zasnivaju se na Preporuci ITU-R P.1546-6 i Preporuci ITU-R P.1812-7.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-5"
+    },
+    {
+     "tekst": "T-DAB + mreža se projektuje za mobilni i portabl (unutrašnji) prijem.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-6"
+    },
+    {
+     "tekst": "Emitovanje digitalnog terestričkog radijskog signala zasniva se na SRPS EN 300 401 i ITU-R BS.1660-9.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-7"
+    },
+    {
+     "tekst": "Parametri za multipleks i elektronsku komunikacionu mrežu za distribuciju medijskih sadržaja su:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-8/t-1",
+       "tekst": "1) tehnički standard za kompresiju podataka je MPEG – High Efficinency AAC v2 (HE-AAC v2) i"
+      },
+      {
+       "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-8/t-2",
+       "tekst": "2) tehnički standard za digitalno terestričko emitovanje signala zvuka je T-DAB+ standard."
+      }
+     ],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-8"
+    },
+    {
+     "tekst": "Protok podataka unutar mreže za multipleksiranje iznosi najmanje 64 kb/s po pojedinačnom radijskom programu, pri čemu se prenosi najmanje 12 programa u sastavu jednog multipleksa.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5/st-9"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Način formiranja i popunjavanje multipleksa",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Multipleksi, odnosno mreže, se formiraju isključivo na način određen u Tabeli 1. člana 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-6/st-1"
+    },
+    {
+     "tekst": "Operator multipleksa popunjava multipleks programima javnog medijskog servisa i programima komercijalnih pružalaca medijskih usluga radija koji poseduju odgovarajuću dozvolu za pružanje medijske usluge radija tela nadležnog za elektronske medije.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-6/st-2"
+    },
+    {
+     "tekst": "Osnovni programi javnih medijskih servisa obavezno ulaze u sastav multipleksa koji obezbeđuje najbolju pokrivenost stanovništva.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-6/st-3"
+    },
+    {
+     "tekst": "Kapacitet multipleksa se može popunjavati i drugim servisima (PAD i NPAD).",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-6/st-4"
+    },
+    {
+     "tekst": "Mogućnost prebacivanja pojedinih radijskih programa iz jednog u drugi multipleks je dozvoljen, poštujući logičku numeraciju kanala, u izuzetnim slučajevima kada to tehnički razlozi nalažu (popunjenost kapaciteta multipleksa i nemogućnost pružanja usluge emitovanja radijskog programa zadovoljavajućeg kvaliteta), u skladu sa odlukom tela nadležnog za oblast elektronskih medija.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-7/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uvodjenju-digitalnog-terestrickog-emitovanja-medijske-usluge-radija-i-pristupu/cl-7"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "7",
+   "tekst": [
+    "Broj 003178918 2024 13460 004 001 012 001",
+    "U Beogradu, 7. aprila 2025. godine",
+    "Ministar,",
+    "Dejan Ristić, s.r."
+   ]
+  }
+ ]
+}

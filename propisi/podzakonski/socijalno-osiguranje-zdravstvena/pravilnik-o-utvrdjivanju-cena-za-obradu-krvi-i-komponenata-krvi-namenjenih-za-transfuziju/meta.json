@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-cena-za-obradu-krvi-i-komponenata-krvi-namenjenih-za-transfuziju",
+  "naziv": "Pravilnik o utvrđivanju cena za obradu krvi i komponenata krvi namenjenih za transfuziju",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "55",
+        "221"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o zdravstvenom osiguranju",
+      "pis_id": 407810,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d45b9b54-9f85-4693-9ac3-3676eac1404e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d45b9b54-9f85-4693-9ac3-3676eac1404e?lawActId=428013",
+    "pis_guid": "d45b9b54-9f85-4693-9ac3-3676eac1404e",
+    "pis_id": 428013,
+    "verzija_guid": "8EAFD7D0-3D42-4910-849A-F759FD8018F8",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/18/1",
+    "glasnici_u_pis": [
+      "18/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c857424733f51a957ec9f499dea90f99f60f26eac92fd29f13e4f3e469a8244b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

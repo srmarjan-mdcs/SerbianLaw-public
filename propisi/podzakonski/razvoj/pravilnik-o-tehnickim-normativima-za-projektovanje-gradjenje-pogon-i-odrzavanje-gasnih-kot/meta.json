@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-tehnickim-normativima-za-projektovanje-gradjenje-pogon-i-odrzavanje-gasnih-kot",
+  "naziv": "Pravilnik o tehničkim normativima za projektovanje, građenje, pogon i održavanje gasnih kotlarnica",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-standardizaciji",
+      "clanovi": [
+        "81"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-02-23"
+    },
+    {
+      "broj": "52/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/1990",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ec809a57-393e-4494-b92d-923887b5dea3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ec809a57-393e-4494-b92d-923887b5dea3?lawActId=421394",
+    "pis_guid": "ec809a57-393e-4494-b92d-923887b5dea3",
+    "pis_id": 421394,
+    "verzija_guid": "FAE9A71C-441B-48C1-A1E7-99C372852372",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1990/10/1",
+    "glasnici_u_pis": [
+      "10/1990",
+      "52/1990"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "328720d3e967c495f5bec97cc5c767db7995ba4279bf0382674e46c43a08ecf0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

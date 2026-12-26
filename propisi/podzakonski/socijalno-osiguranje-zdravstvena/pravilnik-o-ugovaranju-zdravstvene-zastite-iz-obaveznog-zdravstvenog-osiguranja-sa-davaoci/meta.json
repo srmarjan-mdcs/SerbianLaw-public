@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-ugovaranju-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja-sa-davaoci",
+  "naziv": "Pravilnik o ugovaranju zdravstvene zaštite iz obaveznog zdravstvenog osiguranja sa davaocima zdravstvenih usluga za 2026. godinu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "201"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-03-06"
+    },
+    {
+      "broj": "43/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8013100b-0d7f-4e22-a61e-feb31c8a62ad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8013100b-0d7f-4e22-a61e-feb31c8a62ad?lawActId=440090",
+    "pis_guid": "8013100b-0d7f-4e22-a61e-feb31c8a62ad",
+    "pis_id": 440090,
+    "verzija_guid": "63598a80-0ad9-4d17-a58f-c241e9dd5da3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/21/5",
+    "glasnici_u_pis": [
+      "21/2026",
+      "43/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2187425c2cfbc5232807e1b1ea28ed863c39647d5e6ab48f2c9c73769622ba53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

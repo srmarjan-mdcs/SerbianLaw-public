@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-registra-biblioteka",
+  "naziv": "Pravilnik o sadržini i načinu vođenja registra biblioteka",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar kulture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 26. stav 3. Zakona o bibliotečkoj delatnosti („Službeni glasnik RS”, broj 34/94)",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9685e179-ebd7-4ffa-b361-4e50c01b3e4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9685e179-ebd7-4ffa-b361-4e50c01b3e4a?lawActId=424326",
+    "pis_guid": "9685e179-ebd7-4ffa-b361-4e50c01b3e4a",
+    "pis_id": 424326,
+    "verzija_guid": "0E947C3E-9247-4690-89B3-151981DC35FD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/1994/63/5",
+    "glasnici_u_pis": [
+      "63/1994"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ac6abaa882b72a56debe1543875c72a19997ef56c4ebe5df3d59b735acac7da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-sadrzini-registra-finansijskog-lizinga-i-dokumentaciji-potrebnoj-za-registraci",
+  "naziv": "Pravilnik o sadržini Registra finansijskog lizinga i dokumentaciji potrebnoj za registraciju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-postupku-registracije-u-agenciji-za-privredne-registre",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-05"
+    },
+    {
+      "broj": "86/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c34a7b45-4d00-4438-b46c-f72409a5bc66",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c34a7b45-4d00-4438-b46c-f72409a5bc66?lawActId=429399",
+    "pis_guid": "c34a7b45-4d00-4438-b46c-f72409a5bc66",
+    "pis_id": 429399,
+    "verzija_guid": "A802FCB7-3528-4992-B2D3-619A2BDCAB33",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/31/4",
+    "glasnici_u_pis": [
+      "31/2013",
+      "86/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4584f84ac559047ac3e8cc06c20edae0074f94e004edeac7d76af2604f96b2f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

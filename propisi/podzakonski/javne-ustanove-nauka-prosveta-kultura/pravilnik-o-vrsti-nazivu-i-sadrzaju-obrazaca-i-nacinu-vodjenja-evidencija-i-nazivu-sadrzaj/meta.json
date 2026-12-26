@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-vrsti-nazivu-i-sadrzaju-obrazaca-i-nacinu-vodjenja-evidencija-i-nazivu-sadrzaj",
+  "naziv": "Pravilnik o vrsti, nazivu i sadržaju obrazaca i načinu vođenja evidencija i nazivu, sadržaju i izgledu obrazaca javnih isprava i uverenja u obrazovanju odraslih",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar prosvete, nauke i tehnološkog razvoja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-obrazovanju-odraslih",
+      "clanovi": [
+        "35",
+        "38",
+        "39"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-27"
+    },
+    {
+      "broj": "102/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-11"
+    },
+    {
+      "broj": "102/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd037e72-0716-4172-b267-1c3a58cb4357",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd037e72-0716-4172-b267-1c3a58cb4357?lawActId=434393",
+    "pis_guid": "bd037e72-0716-4172-b267-1c3a58cb4357",
+    "pis_id": 434393,
+    "verzija_guid": "6F7B8EE1-98A2-4A10-9FDE-2DDCD7C0A787",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/89/2",
+    "glasnici_u_pis": [
+      "89/2015",
+      "102/2015",
+      "102/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e98c2e4c1d8a1bbcc6ebc6b9d28eaafcec045e57949391c26305046bde3c0b92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

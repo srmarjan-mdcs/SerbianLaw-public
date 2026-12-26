@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-laboratorijskim-testovima-i-metodama-i-o-uslovima-koje-moraju-da-ispunjavaju-v",
+  "naziv": "Pravilnik o laboratorijskim testovima i metodama i o uslovima koje moraju da ispunjavaju veterinarske organizacije udruženog rada koje proveravaju rezultate laboratorijskih ispitivanja u oblastima dijagnostike zaraznih bolesti životinja i veterinarsko-sanitarne ispravnosti sirovina i proizvoda životinjskog porekla",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 17. stav 7. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ ”, br. 43/86), Savezni komitet za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eabd24b9-4ead-4331-8fd3-6d6a0ba28687",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eabd24b9-4ead-4331-8fd3-6d6a0ba28687?lawActId=419129",
+    "pis_guid": "eabd24b9-4ead-4331-8fd3-6d6a0ba28687",
+    "pis_id": 419129,
+    "verzija_guid": "6D8D3046-0569-489F-9BC6-630E7B7D1AB6",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/37/3",
+    "glasnici_u_pis": [
+      "37/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6279f49b80d1bf0eb5785d5cdca89fc238452a9377eff4300e9942211fc2e705",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "pravilnik-o-visini-stipendije-profesionalnom-pripadniku-vojske-srbije-za-vreme-skolovanja",
+  "naziv": "Pravilnik o visini stipendije profesionalnom pripadniku Vojske Srbije za vreme školovanja u inostranstvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar odbrane",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vojsci-srbije",
+      "clanovi": [
+        "95"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-04"
+    },
+    {
+      "broj": "47/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-06-29"
+    },
+    {
+      "broj": "61/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-08-19"
+    },
+    {
+      "broj": "102/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-22"
+    },
+    {
+      "broj": "24/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-03-17"
+    },
+    {
+      "broj": "55/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-16"
+    },
+    {
+      "broj": "20/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/910015a5-61ed-4cd7-b5b1-a553d28da5ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/910015a5-61ed-4cd7-b5b1-a553d28da5ed?lawActId=428072",
+    "pis_guid": "910015a5-61ed-4cd7-b5b1-a553d28da5ed",
+    "pis_id": 428072,
+    "verzija_guid": "11E3D2CB-ECAC-4E23-9283-B356DAFBEE2D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/101/1",
+    "glasnici_u_pis": [
+      "101/2009",
+      "47/2011",
+      "61/2011",
+      "102/2013",
+      "24/2017",
+      "55/2018",
+      "20/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12512ce075952b0e93a9bdff15e4cf1ef16456e96737d7b6f0fc9a63ef7ffa2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

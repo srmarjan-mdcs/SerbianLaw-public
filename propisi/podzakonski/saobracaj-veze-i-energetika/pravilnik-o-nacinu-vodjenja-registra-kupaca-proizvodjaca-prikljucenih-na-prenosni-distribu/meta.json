@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-registra-kupaca-proizvodjaca-prikljucenih-na-prenosni-distribu",
+  "naziv": "Pravilnik o načinu vođenja Registra kupaca – proizvođača priključenih na prenosni, distributivni, odnosno zatvoreni distributivni sistem i metodologiji za procenu proizvedene električne energije u proizvodnom objektu kupca – proizvođača",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministarstvo rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-koriscenju-obnovljivih-izvora-energije",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/541187ff-ed4d-46fe-825d-f97cd65820f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/541187ff-ed4d-46fe-825d-f97cd65820f5?lawActId=433759",
+    "pis_guid": "541187ff-ed4d-46fe-825d-f97cd65820f5",
+    "pis_id": 433759,
+    "verzija_guid": "20AB6240-C415-435C-9B04-14DF79063A9D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/33/3",
+    "glasnici_u_pis": [
+      "33/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a313421d1e6eb7fa64441412f79c3b16360646ac5a00175ddd6b86c335cdfbf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[33/2022].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

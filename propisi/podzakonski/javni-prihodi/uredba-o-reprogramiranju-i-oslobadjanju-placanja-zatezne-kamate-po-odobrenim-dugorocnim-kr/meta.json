@@ -1,0 +1,90 @@
+{
+  "id": "uredba-o-reprogramiranju-i-oslobadjanju-placanja-zatezne-kamate-po-odobrenim-dugorocnim-kr",
+  "naziv": "Uredba o reprogramiranju i oslobađanju plaćanja zatezne kamate po odobrenim dugoročnim kreditima datim za finansiranje registrovanih poljoprivrednih gazdinstava fizičkim i pravnim licima u cilju podsticanja razvoja poljoprivredne proizvodnje",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "123"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-30"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    },
+    {
+      "broj": "56/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-07-29"
+    },
+    {
+      "broj": "100/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/140b7512-9e83-42dc-8194-02fe44f14012",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/140b7512-9e83-42dc-8194-02fe44f14012?lawActId=423279",
+    "pis_guid": "140b7512-9e83-42dc-8194-02fe44f14012",
+    "pis_id": 423279,
+    "verzija_guid": "7A34EECE-C9EA-4AAC-A3BC-A07A5BDACFD9",
+    "eli": null,
+    "glasnici_u_pis": [
+      "44/2010",
+      "101/2010",
+      "56/2011",
+      "100/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35fb296b01785c0fdccd24fc492bfd80deb3b253f83722408553cde3b011b978",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

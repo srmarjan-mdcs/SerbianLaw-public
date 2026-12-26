@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-koje-moraju-da-ispunjavaju-obalne-i-brodske-radio-stanice",
+  "naziv": "Pravilnik o uslovima koje moraju da ispunjavaju obalne i brodske radio-stanice",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 20. stav 4. Zakona o pomorskoj i unutrašnjoj plovidbi (“Službeni list SRJ”, br. 12/98 i 44/99), a radi izvršavanja Ustava Međunarodnog saveza za telekomunikacije (“Službeni list SRJ” – Međunarodni ugovori, br. 2/95 i 1/98), savezni ministar za saobraćaj propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a5212b6-c098-4b4c-b26f-18d367dbc4b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a5212b6-c098-4b4c-b26f-18d367dbc4b2?lawActId=416370",
+    "pis_guid": "6a5212b6-c098-4b4c-b26f-18d367dbc4b2",
+    "pis_id": 416370,
+    "verzija_guid": "ADC586CF-E50A-48CE-B379-C21FD19FBD25",
+    "eli": "/eli/rep/slsrj/ministarstva/pravilnik/1999/72/2",
+    "glasnici_u_pis": [
+      "72/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d387910343c2e001afc4a20a79394910b4d8cfa8a6343c43fd7a806166b25d34",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

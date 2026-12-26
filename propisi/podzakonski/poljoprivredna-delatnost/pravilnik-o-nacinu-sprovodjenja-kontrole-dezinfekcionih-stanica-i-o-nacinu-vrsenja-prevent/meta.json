@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-sprovodjenja-kontrole-dezinfekcionih-stanica-i-o-nacinu-vrsenja-prevent",
+  "naziv": "Pravilnik o načinu sprovođenja kontrole dezinfekcionih stanica i o načinu vršenja preventivne dezinfekcije, dezinsekcije i deratizacije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravstvenoj-zastiti-zivotinja",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/1980",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fed66cf6-3796-43a0-b30f-79ce51b7c8fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fed66cf6-3796-43a0-b30f-79ce51b7c8fb?lawActId=425796",
+    "pis_guid": "fed66cf6-3796-43a0-b30f-79ce51b7c8fb",
+    "pis_id": 425796,
+    "verzija_guid": "46277F8F-4D1D-4799-BE69-548A4201E490",
+    "eli": "/eli/rep/sgsrs/ministarstva/pravilnik/1980/14/2",
+    "glasnici_u_pis": [
+      "14/1980"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9bf2cae8d5a05c0cb48f4ca17adf6527fb5c48a25376ef900a3ba2ffbe896cd8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

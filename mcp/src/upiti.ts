@@ -212,10 +212,20 @@ function glasnikOznaka(gl: GlasnikRed[]): string {
   return `„Sl. glasnik RS“, br. ${lista}`;
 }
 
-function oznakaOdredbe(akt: AktRed, o: Pick<OdredbaRed, "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
+/** Osnovna jedinica odredbe: „član 5.“, a kod akata bez članova „tačka 5.“, „odeljak II, tačka 1.“ ili „tekst akta“. */
+export function jedinicaOdredbe(o: Pick<OdredbaRed, "id" | "clan">): string {
+  const deo = o.id.split("/")[1] ?? "";
+  if (deo === "tekst") return "tekst akta";
+  if (deo.startsWith("odl-")) return `odeljak ${o.clan}.`;
+  if (!deo.startsWith("tac-")) return `član ${o.clan}.`;
+  const crta = o.clan.lastIndexOf("-");
+  return crta < 0 ? `tačka ${o.clan}.` : `odeljak ${o.clan.slice(0, crta)}, tačka ${o.clan.slice(crta + 1)}.`;
+}
+
+function oznakaOdredbe(akt: AktRed, o: Pick<OdredbaRed, "id" | "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
   let s = o.samostalni_glasnik
     ? `${akt.naziv}, samostalni član ${o.clan}. zakona o izmenama („Sl. glasnik RS“, br. ${o.samostalni_glasnik})`
-    : `${akt.naziv}, član ${o.clan}.`;
+    : `${akt.naziv}, ${jedinicaOdredbe(o)}`;
   if (o.stav) s += ` stav ${o.stav}.`;
   if (o.tacka) s += ` tačka ${o.tacka})`;
   return s;
@@ -273,7 +283,11 @@ export async function odrediId(db: D1Database, a: AdresaOdredbe): Promise<string
   if (a.id) return a.id.trim();
   if (!a.akt || !a.clan) throw new GreskaUpita("neispravan_unos", "Navedite `id` (npr. zinp/cl-60/st-2) ili `akt` i `clan`.");
   const akt = await nadjiAkt(db, a.akt);
-  let id = `${akt.id}/cl-${a.clan.replace(/\.$/, "").trim()}`;
+  const broj = a.clan.replace(/\.$/, "").trim();
+  // akt bez članova: broj je tačka ili rimski odeljak (tac-3, odl-II)
+  const r = await sPonavljanjem(() => db.prepare("SELECT id FROM odredbe WHERE id IN (?1, ?2, ?3, ?4) LIMIT 1")
+    .bind(`${akt.id}/cl-${broj}`, `${akt.id}/tac-${broj}`, `${akt.id}/odl-${broj}`, `${akt.id}/${broj}`).first<{ id: string }>());
+  let id = r?.id ?? `${akt.id}/cl-${broj}`;
   if (a.stav) id += `/st-${a.stav}`;
   if (a.stav && a.tacka) id += `/t-${a.tacka}`;
   return id;
@@ -1007,8 +1021,8 @@ export interface IzvodiUlaz extends AdresaOdredbe {
   limit?: number;
 }
 
-function kratkaOznaka(o: Pick<OdredbaRed, "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
-  let s = o.samostalni_glasnik ? `sam. čl. ${o.clan} (izm. ${o.samostalni_glasnik})` : `čl. ${o.clan}`;
+function kratkaOznaka(o: Pick<OdredbaRed, "id" | "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
+  let s = o.samostalni_glasnik ? `sam. čl. ${o.clan} (izm. ${o.samostalni_glasnik})` : jedinicaOdredbe(o).replace("član ", "čl. ").replace(/\.$/, "");
   if (o.stav) s += ` st. ${o.stav}`;
   if (o.tacka) s += ` tač. ${o.tacka}`;
   return s;

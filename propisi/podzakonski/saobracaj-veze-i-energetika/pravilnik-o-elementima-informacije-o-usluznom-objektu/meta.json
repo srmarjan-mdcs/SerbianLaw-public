@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-elementima-informacije-o-usluznom-objektu",
+  "naziv": "Pravilnik o elementima informacije o uslužnom objektu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zeleznici",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf62ef3e-b8ce-4bf3-a663-12bced52150b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf62ef3e-b8ce-4bf3-a663-12bced52150b?lawActId=429054",
+    "pis_guid": "cf62ef3e-b8ce-4bf3-a663-12bced52150b",
+    "pis_id": 429054,
+    "verzija_guid": "24CD1165-BF5D-48E5-8762-ECB5D270961A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/66/1",
+    "glasnici_u_pis": [
+      "66/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6436dafef73655e5eca8307468d295d84070988006937bd67399f5198caca9be",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-higijensko-tehnickim-radnim-i-drugim-uslovima-koje-moraju-da-ispunjavaju-grani",
+  "naziv": "Pravilnik o higijensko-tehničkim, radnim i drugim uslovima koje moraju da ispunjavaju granični prelazi na kojima postoji organizovana fitosanitarna inspekcija",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zdravlju-bilja",
+      "clanovi": [
+        "66"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sredstvima-za-zastitu-bilja",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "37/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac41382b-d330-46cc-b00d-064b62710966",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac41382b-d330-46cc-b00d-064b62710966?lawActId=422865",
+    "pis_guid": "ac41382b-d330-46cc-b00d-064b62710966",
+    "pis_id": 422865,
+    "verzija_guid": "5673B86D-1033-479B-BC16-920D524C4426",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/37/6",
+    "glasnici_u_pis": [
+      "37/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1123afb7c49248a9346130415f13427e48252b6c0829a46f348c8411ba9839ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

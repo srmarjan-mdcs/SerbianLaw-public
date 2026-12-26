@@ -1,0 +1,68 @@
+{
+  "id": "uredba-o-proglasenju-strogog-rezervata-prirode-tesne-jaruge",
+  "naziv": "Uredba o proglašenju Strogog rezervata prirode „Tesne Jaruge”",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "41a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b1b6ea29-6be8-4b2f-b717-565bf7c94060",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b1b6ea29-6be8-4b2f-b717-565bf7c94060?lawActId=424039",
+    "pis_guid": "b1b6ea29-6be8-4b2f-b717-565bf7c94060",
+    "pis_id": 424039,
+    "verzija_guid": "AFA02C47-F654-4F42-9119-E753495066FC",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2015/72/3",
+    "glasnici_u_pis": [
+      "72/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a224bc5e89e7a1f1c86df09b9e6007e956a0241a91eb3ecbd19217b2601203c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

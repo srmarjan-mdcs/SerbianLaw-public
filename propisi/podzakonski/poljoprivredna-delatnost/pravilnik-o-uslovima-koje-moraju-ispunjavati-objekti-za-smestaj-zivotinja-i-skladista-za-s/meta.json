@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-uslovima-koje-moraju-ispunjavati-objekti-za-smestaj-zivotinja-i-skladista-za-s",
+  "naziv": "Pravilnik o uslovima koje moraju ispunjavati objekti za smeštaj životinja i skladišta za smeštaj proizvoda, sirovina i otpadaka životinjskog porekla na graničnim prelazima",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": null,
+      "naziv": "Na osnovu člana 27. stav 4. Zakona o zaštiti životinja od zaraznih bolesti koje ugrožavaju celu zemlju (“Službeni list SFRJ ”, br. 43/86), Savezni komitet za poljoprivredu propisuje",
+      "pis_id": null,
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6d7fc967-5772-497f-adcc-3b86736cdff9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6d7fc967-5772-497f-adcc-3b86736cdff9?lawActId=419134",
+    "pis_guid": "6d7fc967-5772-497f-adcc-3b86736cdff9",
+    "pis_id": 419134,
+    "verzija_guid": "AE479FA2-B4A2-459B-B6AC-A4E9CAF1BA21",
+    "eli": "/eli/rep/slsfrj/drugidrzavniorganiorganizacije/pravilnik/1988/6/3",
+    "glasnici_u_pis": [
+      "6/1988"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "10904567daf98fdffb0e115f0e58a41f0a62ac80e03b1b42f91e56125ade6061",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-izgledu-sadrzini-i-nacinu-isticanja-evidencione-markice-za-vino-sa-geografskim",
+  "naziv": "Pravilnik o izgledu, sadržini i načinu isticanja evidencione markice za vino sa geografskim poreklom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-vinu",
+      "clanovi": [
+        "31"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-09-17"
+    },
+    {
+      "broj": "42/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-04-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e9c19c2-393e-4bd1-8241-963b9a6d7ba2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e9c19c2-393e-4bd1-8241-963b9a6d7ba2?lawActId=433823",
+    "pis_guid": "2e9c19c2-393e-4bd1-8241-963b9a6d7ba2",
+    "pis_id": 433823,
+    "verzija_guid": "89F74901-5DBA-4B7F-9600-426164EBD7A8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/67/1",
+    "glasnici_u_pis": [
+      "67/2010",
+      "42/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce0789b4732c1203551a1ee4dcdc286d7a2f860c1c40a872ac9680cb40c4c75b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

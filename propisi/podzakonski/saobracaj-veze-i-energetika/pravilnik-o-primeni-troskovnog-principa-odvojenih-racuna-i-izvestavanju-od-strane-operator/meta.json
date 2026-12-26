@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-primeni-troskovnog-principa-odvojenih-racuna-i-izvestavanju-od-strane-operator",
+  "naziv": "Pravilnik o primeni troškovnog principa, odvojenih računa i izveštavanju od strane operatora sa značajnom tržišnom snagom u oblasti elektronskih komunikacija",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičke agencije za elektronske komunikacije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama-2010",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "23"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Regulatorne agencije za elektronske komunikacije i poštanske usluge",
+      "pis_id": 419455,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-15"
+    },
+    {
+      "broj": "53/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6a76ad9c-252c-4a68-a321-d84a4f99ef59",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6a76ad9c-252c-4a68-a321-d84a4f99ef59?lawActId=432285",
+    "pis_guid": "6a76ad9c-252c-4a68-a321-d84a4f99ef59",
+    "pis_id": 432285,
+    "verzija_guid": "935F2EF2-DA0C-4EA2-B06A-2C63CD6B78D1",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2011/52/5",
+    "glasnici_u_pis": [
+      "52/2011",
+      "53/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e4a2cec546b7b962ba26cee78527a6800ec2ba5d3ddf560a6a864aa5f370e7a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

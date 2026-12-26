@@ -1,0 +1,68 @@
+{
+  "id": "uredba-komisije-eez-broj-28-90-od-4-januara-1990-godine-u-vezi-sa-svrstavanjem-odredjene-r",
+  "naziv": "Uredba Komisije (EEZ) broj 28/90 od 4. januara 1990. godine u vezi sa svrstavanjem određene robe u oznake 1108 11 00, 1108 12 00, 1108 13 00 i 1108 14 00 Kombinovane nomenklature i prestanku važenja Uredbe (EEZ) broj 1463/87 ",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-tarifi",
+      "clanovi": [
+        "3a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "8. Propisi Evropske unije",
+    "8.14 Propisi objavljeni u 2013. godini"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a938220-8e4e-422c-b5cd-50849cd55263",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a938220-8e4e-422c-b5cd-50849cd55263?lawActId=417274",
+    "pis_guid": "5a938220-8e4e-422c-b5cd-50849cd55263",
+    "pis_id": 417274,
+    "verzija_guid": "ABCB5E9D-178E-4F44-B4FF-AF72D84646FB",
+    "eli": "/eli/rep/sgrs/ministarstva/uredba/2013/112/1",
+    "glasnici_u_pis": [
+      "112/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "009d2a08a5aaa2328e0c9d71d7563e9da18d7e9c0fad314c74d07012e53f3890",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

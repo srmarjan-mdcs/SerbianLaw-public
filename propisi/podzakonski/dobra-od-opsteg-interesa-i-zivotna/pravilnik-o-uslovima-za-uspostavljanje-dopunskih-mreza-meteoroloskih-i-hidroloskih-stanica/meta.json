@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-uslovima-za-uspostavljanje-dopunskih-mreza-meteoroloskih-i-hidroloskih-stanica",
+  "naziv": "Pravilnik o uslovima za uspostavljanje dopunskih mreža meteoroloških i hidroloških stanica",
+  "vrsta": "pravilnik",
+  "donosilac": "Direktor Republičkog hidrometeorološkog zavoda",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-meteoroloskoj-i-hidroloskoj-delatnosti",
+      "clanovi": [
+        "22"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "16. Hidrometeorološki poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/47958660-cc6c-4c14-b730-67b74e59f748",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/47958660-cc6c-4c14-b730-67b74e59f748?lawActId=347473",
+    "pis_guid": "47958660-cc6c-4c14-b730-67b74e59f748",
+    "pis_id": 347473,
+    "verzija_guid": "D8135A36-6B5A-4BC5-AA09-02D524DAB5CB",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2014/30/3",
+    "glasnici_u_pis": [
+      "30/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "977b68d82e4879967568d5c625c05353c7da93438a5ee177609eb0a7222bbefc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,1772 @@
+{
+ "akt": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn",
+ "verzija": "6/1983",
+ "uvod": [
+  "Na osnovu člana 136. tačka 1a. Zakona o osnovama sistema veza (“Službeni list SFRJ”, br. 24/74 i 29/77), u sporazumu sa predsednikom Saveznog komiteta za energetiku i industriju, presednik Saveznog komiteta za saobraćaj i veze propisuje",
+  "PRAVILNIK",
+  "o tehničkim i eksploatacionim uslovima pod kojima se mogu koristiti radio-difuzne stanice u opsegu hektometarskih talasa",
+  "\"Službeni list SFRJ\", broj 6 od 4. februara 1983."
+ ],
+ "sluzbeni_glasnik": [
+  "6/1983"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuje se tehnički i eksploatacioni uslovi pod kojima se mogu koristiti radio-difuzne stanice (u daljem tekstu: stanice) u opsegu hektometarskih talasa (srednjih talasa) radi obezbeđivanja rada stanica u skladu sa međunarodnim standardima za radio-difuziju zvuka, efikasnog korišćenja frekvencija i smanjenja smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Niže navedeni izrazi, u smislu ovog pravilnika, imaju sledeća značenja:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-1",
+       "tekst": "1) antena je deo antenskog sistema koji se koristi za zračenje radio-talasa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-2",
+       "tekst": "2) antenski delitelj snage je deo antenskog sistema koji omogućava raspodelu, u određenoj proporciji, snage predajnika na nekoliko antena ili antenskih elemenata;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-3",
+       "tekst": "3) antenski prilagodni uređaj je deo antenskog sistema koji se koristi za prilagođavanje ulazne impedanse antene i karakteristične impedanse antenskog voda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-4",
+       "tekst": "4) antenski regulator faze je deo antenskog sistema koji se koristi za podešavanje faze signala radi ostvarivanja određenog dijagrama zračenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-5",
+       "tekst": "5) antenski vod je deo antenskog sistema pomoću kog se radio-frekvencijska energija prenosi od predajnika do antene;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-6",
+       "tekst": "6) dijagram zračenja antene je dijagram koji prikazuje zavisnost između jačine polja i smera u odnosu na antenu, na konstantnom rastojanju od antene;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-7",
+       "tekst": "7) dnevni režim rada (NJ) je vreme emitovanja stanice unutar granica prikazanih na crtežu br. 1, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-8",
+       "tekst": "8) efikasnost zračenja antene je odnos zračene snage i ukupne snage koja napaja antenu, izražen u dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-9",
+       "tekst": "9) faktor audiofrekvencijskog harmoničkog izobličenja predajnika je odnos, izražen u procentima, efektivne vrednosti signala koji se sastoji od drugog i viših harmonika na izlazu demodulatora i efektivne vrednosti signala svih harmonika – za sinusoidalan signal date frekvencije i amplitude doveden na ulaz predajnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1/t-10",
+       "tekst": "10) faktor audiofrekvencijskog intermodulacionog izobličenja drugog reda predajnika je faktor određen izrazom:"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-1"
+    },
+    {
+     "tekst": "D2= 100",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-2"
+    },
+    {
+     "tekst": "A(f1–f2)",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-3"
+    },
+    {
+     "tekst": "%",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-4"
+    },
+    {
+     "tekst": "Af1–Af2",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-5"
+    },
+    {
+     "tekst": "gde je A (f1 – f2) – amplituda intermodulacione komponente drugog reda (u demodulisanom signalu) na frekvenciji f1 – f2;",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-6"
+    },
+    {
+     "tekst": "Af1 i Af2 – amplitude osnovnih komponenata jednakih nivoa na modulišućim frekvencijama f1 i f2;",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-1",
+       "tekst": "11) frekvencijski kanal je deo frekvencijskog spektra čija je širina jednaka širini potrebnog opsega za radio-difuznu emisiju, a koji je okarakterisan nazivnom vrednošću frekvencije nosioca;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-2",
+       "tekst": "12) frekvencijski kanal za male snage je frekvencijski kanal koji koristi stanica čija maksimalna ekvivalentna zračena snaga preko kratke vertikalne antene iznosi 1 kW;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-3",
+       "tekst": "13) frekvencijski opseg predajnika je opseg frekvencija u okviru kod predajnika može biti podešen za rad;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-4",
+       "tekst": "14) izlazno opterećenje predajnika su antena i antenski vod ili, za svrhu ispitivanja, veštačko opterećenje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-5",
+       "tekst": "15) karakteristika amlituda/modulišuća frekvencija predajnika je zavisnost između faktora modulacije i frekvencije sinusoidalnog modulišućeg signala konstantnog nivoa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-6",
+       "tekst": "16) karakteristika faktora iskorišćenja (modulacije)/ulazni napon predajnika je kriva koju predstavlja faktor iskorišćenja u funkciji napona određenog mudulišućeg signala dovedenog na ulaz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-7",
+       "tekst": "17) karakteristična impedansa antenskog voda je imedansa kojom jedan kraj antenskog voda mora biti završen da bi imepdansa na drugom kraju voda imala istu vrednost kao i završna impedansa;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-8",
+       "tekst": "18) maksimalan dugotrajni faktor modulacije predajnika je faktor modulacije koji predajnik može podneti kad se dovodi određen modulišući signal u toku kontinuiranog perioda koji traje određen broj časova;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-9",
+       "tekst": "19) maksimalan kratkotrajni stepen modulišućeg ulaznog napona predajnika je stepen modulišućeg ulaznog napona veći od 100% (ili 0 dB) koji predajnik može podneti kad se određeni modulišući signal dovodi u toku određenog kratkotrajnog perioda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-10",
+       "tekst": "20) maksimalni upotrebljivi faktor modulacije predajnika je odnos maksimalne upotrebljive devijacije amplitude i amplitude nosioca, izražen u procentima."
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-11",
+       "tekst": "21) minimalno upotrebljena jačina polja je minimalna prednost jačine polja koja je potrebna da omogući željeni kvalitet prijema, pod određenim uslovima prijema, u prisustvu prirodnog i industrijskog šuma, a u odsustvu smetnji od drugih stanica;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-12",
+       "tekst": "22) nivo intermodulacionog brujanja predajnika je odnos, izražen u dB ili procentima, efektivne vrednosti signala koji se sastoji od komponenata intermodulacionog brujanja u određenoj širini audiofrekvencijskog opsega na izlazu demodulatora i efektivne vrednosti kompletnog signala u istoj širini opsega, za dati sinusoidalni signal doveden na ulaz predajnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-13",
+       "tekst": "23) nivo šuma i brujanja predajnika je efektivni napon naizmenične komponente na izlazu linearnog detektora obvojnice, koja je prouzrokovana neželjenom asinhronom amplitudskom modulacijom u odsustvu ma kog spoljnog modulišućeg signala, izražen u dB u odnosu na određeni referentni nivo;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-14",
+       "tekst": "24) odnos zaštite (na RF) je minimalna vrednost, obično izražena u dB, odnosa željenog signala i neželjenih signala na ulazu prijemnika, koja je određena pod posebnim uslovima tako da se na izlazu prijemnika postigne određeni kvalitet prijema željenog signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-15",
+       "tekst": "25) ponderisani nivo šuma i brujanja predajnika ne nivo šuma i brujanje predajnika određen indikatorskim instrumentom, specificiranih karakteristika, kome prethodi odgovarajuća mreža za ponderaciju;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-16",
+       "tekst": "26) predajnik je uređaj koji se koristi u radio-difuznoj službi za pretvaranje audiofrekvencijskih signala namenjenih za prenos zvuka (govora i muzike) u zahtevane amplitudski modulisane radio-frekvencijske signale;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-17",
+       "tekst": "27) promena amplitude nosioca predajnika je odnos izražen u procentima (a) razlike između amplitude nosioca u prisustvu modulacije i amplitude nosioca u odsustvu modulacije, i (b) amplituda nosioca u odsustvu modulacije;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-18",
+       "tekst": "28) sinhronizovana mreža je radio-difuzna mreža u kojoj više stanica ispovremeno emituju isti program na istoj frekvenciji koja može biti upravljana ili kontrolisana sa jednog mesta;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-19",
+       "tekst": "29) slabljenje nesimetrije na ulazu predajnika sa simetričnim priključkom je odnos, izražen u dB, napona na simetričnom namotaju ulaznog transformatora predajnika i razlike između napona na njegovim dvema polovinama;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-20",
+       "tekst": "30) slabljenje refleksije je modul recipročne vrednosti koeficijenta refleksije, izražen u dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-21",
+       "tekst": "31) snaga nosioca predajnika je srednja snaga kojom predajnik, bez modulacije, napaja antenski vod u toku jednog radio-frekvencijskog perioda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-22",
+       "tekst": "32) spektar van opsega emisije je deo gustine snage spektra emisije koji je van širine potrebnog opsega, osim sporednih emisija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-23",
+       "tekst": "33) sporedna komponenta je komponenta signala na izlazu predajnika ili na zajedničkom izlazu nekoliko predajnika, na frekvenciji ili u uzanom opsegu frekvencija van potrebnog opsega, čiji nivo može da se smanji bez uticaja na odgovarajući prenos informacije. Sporedne komponente uključuju harmonične i neharmonične sporedne komponente, narazitne komponente i spoljne intermodulacione komponente, a ne uključuju komponente u neposrednoj blizini potrebnog opsega, koje se nastale u procesu modulacije za prenos informacija;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-24",
+       "tekst": "34) stabilnost frekvencije predajnika je sposobnost predajnika da održava frekvenciju nosioca nepromenjenom, pri dejstvu destabilizirajućih faktora, u toku određenog perioda;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-25",
+       "tekst": "35) stepen kompresije je odnos promene srednjeg nivoa signala pre i posle kompresije, izražen u dB;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-26",
+       "tekst": "36) širina opsega antenskog sistema je kontinuiran frekvencijski opseg u kome karakteristike antenskog sistema zadovoljavaju određene vrednosti;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-27",
+       "tekst": "37) širina potrebnog opsega je širina frekvencijskog opsega dovoljna da za datu vrstu emisije obezbedi prenos informacija kvalitetom koji je zahtevan pod određenim uslovima;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-28",
+       "tekst": "38) tolerancija frekvencije predajnika je maksimalno dozvoljeno odstupanje frekvnecije nosioca predajnika od dodeljene frekvencije, izražene u Hz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-29",
+       "tekst": "39) ulazna impedansa predajnika je kompleksni odnos napona i struje sinusoidalnog signala dovedenog na modulacione ulazne priključke predajnika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-30",
+       "tekst": "40) ulazni napon za nazivnu modulaciju predajnika je efektivni napon sinusoidalnog modulišućeg signala sa standardnom referentnom frekvencijom od 1000 Hz koji se zahteva na ulazu da bi proizveo maksimalan upotrebljiv faktor modulacije radio-frekvencijskog signala na izlazu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-31",
+       "tekst": "41) zona opsluživanja stanice je zona unutar koje je jačina polja stanice jednaka ili veća od upotrebljive jačine polja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7/t-32",
+       "tekst": "42) zračenje kućišta je bilo koje zrčenje predajnog sistema, na ma kojoj frekvenciji, koje potiče od izvora drugačijih od antene ili antenskog sistema."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-7"
+    },
+    {
+     "tekst": "Ostali izrazi korišeni u ovom pravilniku imaju značenja koja su određena u jugoslovenskom standardu JUS N.A0.716.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2/st-8"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanica mora da radi u dodeljenom frekvencijskom kanalu unutar frekvencijskog opsega od 526,5 do 1606,5 kNz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-3/st-1"
+    },
+    {
+     "tekst": "Frekvencijski opseg iz stava 1. ovog člana sadrži 120. frekvencijskih kanala čije su nazivne frekvencije nosioca (u kNz) određene izrazom:",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-3/st-2"
+    },
+    {
+     "tekst": "fn = 531 + (n – 1) 9.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-3/st-3"
+    },
+    {
+     "tekst": "gde je n = 1, 2, 3, .... 120 (redni broj frekvencijskog kanala).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-3/st-4"
+    },
+    {
+     "tekst": "Frekvencijski kanali sa rednim brojem 107, 118 i 120, kojima pripadaju nazivne frekvencije nosioca od 1485, 1584 i 1602 kHz, respektivno, jesu frekvencijski kanali za male snage.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-3/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Emisija stanice mora biti amplitudski modulisana sa oba bočna opsega i sa potpunim nosiocem (AZE).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Širina potrebnog opsega za emisiju stanice iznosi 9 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predajnik stanice sa snagom nosioca do 100 kW treba da ima jednu od sledećih nazivnih snaga: 0,05 kW, 0,1 kW, 0,5 kW, 1 kW, 2 kW, 5 kW, 10 kW, 20 kW, 50 kW ili 100 kW.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-6/st-1"
+    },
+    {
+     "tekst": "Za predajnik stanice sa snagom nosioca preko 100 kW, nazivna snaga se posebno utvrđuje.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-6/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obezbeđenja odnosa zaštite (na RF) unutar zona opsluživanja stanice, stepen kompresije dinamike amplituda modulišućeg signala ne sme biti manji od 14 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-7/st-1"
+    },
+    {
+     "tekst": "Izuzetno od odredbe stava 1. ovog člana, stanica koja je predviđena samo za dnevni režim rada može da koristi stepen kompresije dinamike amplitude modulišućeg signala manji od vrednosti predviđene u tom stavu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Širina audiofrekvencijskog opsega stanice iznosi oko 4,5 kHz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalno upotrebljiv faktor modulacije stanice iznosi 100%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-9/st-1"
+    },
+    {
+     "tekst": "Izuzetno od odredbe stava 1. ovog člana, radi obezbeđivanja da nelinaerna (harmonična i intermodulaciona) izobličenja i spektar van opsega emisije ostanu u prihvatljivim granicama, maksimalno upotrebljiv faktor modulacije stanice može biti manji od 100%, ili ne manji od 85%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-9/st-2"
+    },
+    {
+     "tekst": "Pri normalnim uslovima rada stanice, faktor modulacije ne sme prelaziti maksimalni upotrebljiv faktor modulacije za više od 5% do 10% vremena emitovanja programa.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Emisija stanice mora biti vertikalno polarizovana na izvoru.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanica treba da radi, kad gog je to moguće, u sinhronizovanoj mreži, radi efikasnijeg korišćenja frekvencije i smanjenja smetnji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-11/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Minimalno upotrebljiva jačina polja unutar zone opsluživanja stanice, u prisustvu prirodnog šuma, jednaka je vrednost koja je određena krivom prikaznom na crtežu br. 2, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odnos zaštite (na RF) za isti frekvencijski kanal unutar zone opsluživanja stanice iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-1/t-1",
+       "tekst": "1) 30 dB – za stalan željeni signal u prisustvu stalnog ili promenljivog neželjenog signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-1/t-2",
+       "tekst": "2) 27 dB – za promenljiv željeni signal u prisustvu stalnog ili promenljivog neželjenog signala;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-1/t-3",
+       "tekst": "3) 8 dB – za željeni signal u prisustvu neželjenog signala koji potiče od stanice u istoj sinhronizovanoj mreži."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-1"
+    },
+    {
+     "tekst": "Odnos zaštite (na RF) za susedni frekvencijski kanal (gornji ili donji) unutar zone opsluživanja stanice, za stalan željeni signal iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-2/t-1",
+       "tekst": "1) 9 dB – ako se koristi nizak stepen kompresije dinamike i ako je širina audiofrekvencijskog opsega oko 10 kHz (slučaj A);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-2/t-2",
+       "tekst": "2) 7 dB – ako se koristi visok stepen kompresije dinamike i ako je širina audiofrekvencijskog opsega oko 10 kHz (slučaj B);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-2/t-3",
+       "tekst": "3) 5 dB – ako se koristi nizak stepen kompresije dinamike i ako je širina audiofrekvencijskog opsega oko 4,5 kHz (slučaj C);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-2/t-4",
+       "tekst": "4) 0 dB – ako se koristi visok stepen kompresije dinamike i ako je širina audiofrekvencijskog opsega oko 4,5 kHz (slučaj D)."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-2"
+    },
+    {
+     "tekst": "Vrednosti odnosa zaštite (na RF) iz stava 2. ovog člana važe samo ako je primenjen ili stepen kompresije dinamike pri željenoj i neželjenoj emisiji. Ako dve stanice (domaće ili domaća i inostrana), koje rade u susednim frekvencijskim kanalima, koriste različite širine audiofrekvencijskog opsega ili različite stepene kompresije dinamike, primenjuje se veći od dva odgovarajuća odnosa zaštite.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-3"
+    },
+    {
+     "tekst": "U slučaju promenljviog željenog signala, vrednosti odnosa zaštite iz stava 2. ovog člana treba smanjiti za 3 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-4"
+    },
+    {
+     "tekst": "Ako je željeni ili neželjeni signal promenljiv, primenjuju se one vrednosti odnosa zaštite (na RF) iz st. 1. i 2. ovog člana koje su određene u ponoć – za najmanje 50% noći u jednoj godini.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13/st-5"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. OPŠTI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanica koja koristi predajnik sa dve ili više izlazne jedinice mora da ispunjava uslove propisane ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tolerancija frekvencije predajnika iznosi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-15/st-1/t-1",
+       "tekst": "1) ± 10 Hz – za stanicu koja se ne koristi u sinhronizovanoj mreži;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-15/st-1/t-2",
+       "tekst": "2) ± 0,02 Hz – za stanicu koja se koristi u sinhronizovanoj mreži."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stabilnost frekvencije predajnika, u svakom periodu od tri meseca, mora biti bolja od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-16/st-1/t-1",
+       "tekst": "1) ± 5 Hz – za stanicu koja se ne koristi u sinhronizovanoj mreži;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-16/st-1/t-2",
+       "tekst": "2) ± 0,02 Hz – za stanicu koja se koristi u sinhronizovanoj mreži."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Snaga nosioca predajnika može da odstupa od svoje nazivne vrednosti najviše za + 15% i – 30%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukupan stepen iskorišćenja predajnika, pri nazivnoj snazi nosioca, uključenim uređajima za hlađenje i modulaciji nastalnoj usled sinusoidalnog ulaznog signala sa frekvencijom od 1000 Hz i sa nivoom koji daje faktor modulacije od 0%, 35%, 60% i 100%, ne sme biti manji od vrednosti date u proizvođačkoj specifikaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Spektar van opsega emisije predajnika, pri modulaciji nastaloj usled ponderisanog šuma sa nivoom koji daje faktor modulacije od 35% (efektivna vrednost), mora biti unutar granične krive prikazane na crtežu br. 3, koji se odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-19/st-1"
+    },
+    {
+     "tekst": "Ponderisani šum iz stava 1. ovog člana, koji simulira modulišući signal u stvarnom programu, dobija se dovođenjem belog šuma na filtar čija je električna šema i karakteristika amplituda/frekvencija, prikazana na crtežu br. 4, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-19/st-2"
+    },
+    {
+     "tekst": "Za određivanje gustine snage spektra van opsega emisije predajnika koristi se analizator spektra čija je širina propusnog opsega jednaka 100 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-19/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Snaga bilo koje sporedne komponente kojom predajnik, pri nazivnoj snazi nosioca, u odsustvu modulacije, napaja antenski vod ili veštačko opterećenje, mora biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-20/st-1/t-1",
+       "tekst": "1) najmanje 40 dB ispod snage nosioca – za snagu nosioca do 0,5 kW;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-20/st-1/t-2",
+       "tekst": "2) manja od 50 mW ili jednaka 50 mW – za snagu nosioca veću od 0,5 kW."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-20/st-1"
+    },
+    {
+     "tekst": "Granične vrednosti iz stava 1. ovog člana primenjuju se i na snagu bilo koje parazitne komponente kojom predajnik napaja antenski vod ili veštačko opterećenje, pri nazivnoj snazi nosioca i pri modulaciji nastaloj usled sinusoidalnog ulaznog signala sa ma kojom frekvencijom unutar nazivnog audiofrekvencijskog opsega i sa nivoom koji daje faktor modulacije od 100%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-20/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je predajnik priključen na veštačko opterećenje, jačina polja bilo koje sporedne emisije usled zračenja kućišta, na rastojanju od 5 km u ma kom smeru od stanice, ne sme biti veća od 60 µV/m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-21/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ulazna impedansa predajnika sa simetričnim ili nesimetričnim priključkom (po izvoru), unutar nazivnog audiofrekvencijskog opsega, ne sme biti manja od 600 oma.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-22/st-1"
+    },
+    {
+     "tekst": "Slabljenje nesimetrije na ulazu predajnika sa simetričnim priključkom, unutar nazivnog audiofrekvencijskog opsega, ne sme biti manje od 60 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-22/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ulazni napon za nazivnu modulaciju predajnika ne sme biti:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-23/st-1/t-1",
+       "tekst": "1) veći od 0,49 V (ili – 4 dB u odnosu na 0,775 V) – ako je modulacioni ulazni oslabljivač postavljen u položaj minimalnog slabljenja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-23/st-1/t-2",
+       "tekst": "2) manji od 2,45 V (ili + 10 dB u odnosu na 0,775 V) – ako je modulacioni ulazni oslabljivač postavljen u položaj maksimalnog slabljenja."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-23/st-1"
+    },
+    {
+     "tekst": "Modulacioni ulazni oslabljivač predajnika mora da omogućava skokovito podešavanje maksimalno upotrebljivog faktora modulacije od 100%, pri modulišućoj frekvenciji od 100 Hz i pri ulaznom naponu između granica određenih u stavu 1. ovog člana, sa najmanjom tačnošću od 0,5 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-23/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristika faktora iskorišćenja (modulacije)/ulazni napon predajnika, pri bilo kojoj modulišućoj frekvenciji u opsegu od 60 do 4500 Hz, mora biti linearna (sa dozvoljenim odstupanjem od + 2,5 dB do – 3,5 dB) do vrednosti ulaznog napona kojoj odgovara maksimalno dostižni faktor modulacije prikazan na crtežu br. 5, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalan dugotrajni faktor modulacije predajnika, ako se na njegov ulaz dovodi sinusoidalan signal sa frekvencijom od 100 Hz u kontinuiranom periodu od jednog časa, iznosi 100%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-25/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Maksimalan kratkotrajan stepen modulišućeg ulaznog napona predajnika iznosi 200% (ili + 6 dB).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-26/st-1"
+    },
+    {
+     "tekst": "Ispitivanje u vezi sa maksimalnim kratkotrajnim stepenom modulišućeg ulaznog napona vrši se tako što se na ulaz predajnika, deset puta uzastopno, dovede sinusoidalan modulišući signal sa frekvencijom od 1000 Hz i sa početnim nivoom koji odgovara stepenu modulišućeg ulaznog napona od 30% (ili oko – 10 dB). Za vreme od približno 100 ms, amplituda signala se periodično povećava do maksimalnog kratkotrajnog stepena modulišućeg ulaznog napona određenog u stavu 1. ovog člana, pri čemu je frekvencija ponavljanja tih impulsa oko 1 Hz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-26/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Promena amplitude nosioca predajnika, pri konstantnom naponu mreže i pri modulaciji nastaloj usled sinusoidnog ulaznog signala sa frekvencijom od 1000 Hz i sa nivoom koji daje faktor modulacije od 90%, ne sme biti veća od 4%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-27/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nivo šuma i brujanja predajnika, meren u odnosu na referentni nivo koji se javlja na izlazu demodulatora pri modulaciji nastaloj usled sinusoidalnog ulaznog signala sa frekvencijom od 1000 Hz i sa nivoom koji daje faktor modulacije od 100%, ne sme biti veći od – 50 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-28/st-1"
+    },
+    {
+     "tekst": "Ponderisani nivo šuma i brujanja predajnika, meren prema uslovima iz stava 1. ovog člana i preko psofometrijskog filtra, ne sme biti veći od – 60 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-28/st-2"
+    },
+    {
+     "tekst": "Za određivanje neponderisanog i ponderisanog nivoa šuma i brujanja iz st 1. i 2. ovog člana koristi se instrument čije su karakteristike slične karakteristikama instrumenta koji se upotrebljava za kontrolu vrhova programske modulacije (pikmetar).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-28/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristika amplituda/modulišuća frekvencija predajnika, merena pri isključenom filtru za ograničavanje audiofrekvencijskog opsega i pri konstantnom nivou ulaznog signala koji, na referentnoj frekvenciji od 1000 Hz, daje faktor modulacije od 50%, mora biti unutar granica prikazanih na crtežu br. 6, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-29/st-1"
+    },
+    {
+     "tekst": "Za bilo koji ulazni nivo kome odgovara faktor modulacije do 80%, karakteristika amplituda/modulišuća frekvencija predajnika može da odstupa od karakteristike merene prema stavu 1. ovog člana, pri ma kojoj frekvenciji, najviše za 0,5 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predajnik mora da ima filtar za ograničavanje audiofrekvencijskog opsega (niskopropusni filtar za 4,5 kNz) koji se u merne svrhe može isključiti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-30/st-1"
+    },
+    {
+     "tekst": "Karakteristika amplituda/frekvencija filtra iz stava 1. ovog člana mora biti unutar granica prikazanih na crtežu br. 7, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-30/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Faktor audiofrekvencijskog harmoničnog izobličenja predajnika, pri modulaciji nastaloj usled sinusoidalnog ulaznog signala sa nivoom koji daje faktor modulacije do 80%, ne sme biti veći od maksimalno dozvoljenih vrednosti prikazanih na crtežu br. 8, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-31/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Faktor audiofrekvencijskog intermodulacionog izobličenja drugog reda predajnika, pri modulaciji nastaloj usled dva sinusoidalna ulazna signala sa konstantnom razlikom frekvencija između 71 i 40 Hz, sa aritmetičkom sredinom tih frekvencija u opsegu od oko 700 Hz do oko 4300 Hz i sa jednakim nivoima koji daju faktor modulacije do 80%, ne sme biti veći od 2%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-32/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nivo intermodulacionog brujanja predajnika, pri modulaciji nastaloj usled sinusoidalnog ulaznog signala sa frekvencijom od 1000 Hz i sa nivoom koji daje faktor modulacije do 80%, ne sme biti veći od – 45 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-33/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predajnik mora biti izgrađen tako da ima karakteristike propisane ovim pravilnikom pri bilo kojoj kombinaciji radnih uslova u sledećim granicama:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34/st-1/t-1",
+       "tekst": "1) napon izvora napajanja: nazivna vrednost + 5%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34/st-1/t-2",
+       "tekst": "2) frekvencija izvora napajanja: nazivna vrednost (50 Hz) + 2%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34/st-1/t-3",
+       "tekst": "3) temperatura okoline: + 50S do + 450S;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34/st-1/t-4",
+       "tekst": "4) relativna vlažnost:  93%;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34/st-1/t-5",
+       "tekst": "5) nadmorska visina:  2000 m."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Frekvencijski opseg predajnika treba da je u saglasnosti sa frekvencijskim opsegom određenim u članu 3. stav 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-35/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nazivna izlazna impedansa predajnika ne sme biti manja od 50 oma (nesimetrično).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slabljenje refleksije na ulazu izlaznog opterećenja predajnika ne sme biti manje od 14 dB (srednja vrednost unutar potrebnog opsega čija je širina određena u članu 5. ovog pravilnika).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-37/st-1"
+    },
+    {
+     "tekst": "Pri slabljenju refleksije na ulazu izlaznog opterećenja manjem od vrednosti iz stava 1. ovog člana, predajnik se ne sme oštetiti.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-37/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Da bi se izbegle smetnje prilikom ispitivanja, merenja ili podešavanja, predajnik sa snagom nosioca jednakom ili većom od 1 kW priključuje se na veštačko opterećenje koje ne zrači.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-38/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na izlazu predstepena, pobudnog stepena i izlaznog stepena predajnika sa nazivnom snagom nosioca jednakom ili većom od 1 kW moraju biti predviđeni merni priključci koji su dostupni za vreme rada na predajniku, s tim da taj rad ne utiče na uređaje za bezbednost. Priključivanje mernih uređaja sa ulaznim impedansom od 50 oma za radio-frekvencijski nivo ili od 600 oma za audiofrekvencijski nivo, ne sme imati primetno dejstvo na emitovani signal.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-39/st-1"
+    },
+    {
+     "tekst": "Naponi na mernim priključcima iz stava 1. ovog člana, pri nazivnoj snazi nosioca, treba da iznose, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-39/st-2/t-1",
+       "tekst": "1) 1 V ± 0,1 V – na radio-frekvencijskom priključku opterećenom nesimetričnom impedansom od 50 oma;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-39/st-2/t-2",
+       "tekst": "2) 1,55 V ± 0,1 V (ili + 6 dVm ± 0,5 dB) – na audiofrekvencijskom priključku opterećenom simetričnom impedansom od 600 oma, pri faktoru modulacije od 100%."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-39/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na izlazu predajnika sa nazivnom snagom nosioca jednakom ili većom od 1 kW mora se, pored priključka iz člana 39. ovog pravilnika, dodatno predvideti i jedan merni priključak koji, na impedansi od 50 oma i pri nemodulisanom nosiocu, daje napon čija je vrednost podešena između 1 i 5 V, prema dogovoru proizvođača i kupca.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-40/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na izlazu predajnika sa nazivnom snagom nosioca jednakom ili većom od 1 kW mora se predvideti demodulator koji se koristi za merenje karakteristika kvaliteta. Taj demodulator treba da daje na svom simetričnom izlazu, pri faktoru modulacije od 70% do 100% i pri nazivnoj snazi nosioca, napon na impedansi od 600 oma čija se vrednost može podesiti na 1,55 V (ili + 6 dVm).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-41/st-1"
+    },
+    {
+     "tekst": "Demodulator iz stava 1. ovog člana može biti sastavni deo uređaja za kontrolu modulacije predajnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-41/st-2"
+    },
+    {
+     "tekst": "Za merenje ponderisanog nivoa šuma i brujanja predajnika, u demodulatoru iz stava 1. ovog člana primenjuje se niskopropusni filtar za 4,5 kNz koji se, po potrebi, može isključiti. Karakteristika amplituda/frekvencija tog filtra mora biti u skladu sa članom 30. stav 2. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-41/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U izlaz predajnika sa nazivnom snagom nosioca jednakom ili većom od 10 kW mora se umetnuti refletometar koji treba da ima merni vod za direktni i refeltkovani talas. Karakteristična impedansa tog voda treba da je jednaka nazivnoj izlaznoj impedansi predajnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-42/st-1"
+    },
+    {
+     "tekst": "U frekvencijskom opsegu predajnika i pri nazivnoj snazi nosioca, napon na mernom priključku za direktni talas reflektometra iz stava 1. ovog člana može da iznosi od 1 V do 10 V. Razlika u pokazivanju za direktni i reflektovani talas, pri tačnom prilagođenju antene i unutar frekvencijskog opsega predajnika, treba da iznosi najmanje 40 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-42/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na radio-frekvencijskom ulazu predajnika mora se predvideti poseban preklopnik koji se koristi za priključivanje ugrađenog ili spoljnjeg generatora frekvencije.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-43/st-1"
+    },
+    {
+     "tekst": "Nazivna radio-frekvencijska ulazna impedansa predajnika treba da iznosi 50 oma (nesimetrično).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-43/st-2"
+    },
+    {
+     "tekst": "Za potpuno pobuđivanje predajnika, napon na radio-frekvencijskom ulazu treba da iznosi najviše 1 V.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-43/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predajnik mora imati kompletnu tehničku dokumentaciju, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-1",
+       "tekst": "1) primopredajni merni protokol;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-2",
+       "tekst": "2) opis uređaja;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-3",
+       "tekst": "3) specifikaciju električnih i mehaničkih karakteristika;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-4",
+       "tekst": "4) uputstvo za rukovanje i održavanje;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-5",
+       "tekst": "5) potpunu električnu šemu;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-6",
+       "tekst": "6) komplet montažnih šema;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1/t-7",
+       "tekst": "7) specifikaciju ugrađenih delova."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predajnik mora biti izgrađen, postavljen i eksploatisan tako da budu ispunjeni zahtevi za bezbednost prema jugoslovenskim standardima JUS N.N0.203 i JUS N:N0.204, kao i prema propisima o zaštiti na radu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-45/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "1. Uslovi za predajnik",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Merenje karakteristika predajnika vršise prema sledećim jugoslovenskim standardima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-1",
+       "tekst": "1) JUS N.N 6.321 – u pogledu uslova za toleranciju frekvencije (član 15) i stabilnost frekvencije (član 16);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-2",
+       "tekst": "2) JUS N.N 6.322 – u pogledu uslova za snagu nosioca (član 17);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-3",
+       "tekst": "3) JUS N.N 6.323 – u pogledu uslova za ukupni stepen iskorišćenja (član 18);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-4",
+       "tekst": "4) JUS N.N6.347 – u pogledu uslova za: ulazni napon za nazivnu modulaciju (član 23), karakteristiku faktor iskorišćenja (modulacije)/ulazni napon (član 24), maksimalni dugotrajni faktor modulacije (član 25) i maksimalni kratkotrajni stepen modulišućeg ulaznog napona (član 26);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-5",
+       "tekst": "5) JUS N.N 6.349 – u pogledu uslova za neponderisani i ponderisani nivo šuma i brujanje (član 28);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-6",
+       "tekst": "6) JUS N.N 6.354 – u pogledu uslova za ulaznu impedansu predajnika (član 22. stav 1) i karakteristiku amplituda/modulišuća frekvencija (član 20);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-7",
+       "tekst": "7) JUS N.N 6.355 – u pogledu uslova za: faktor audiofrekvencijskog harmoničnog izobličenja (član 31), faktor audiofrekvencijskog intermodulacionog izobličenja drugog reda (član 32) i nivo intermodulacionog brujanja (član 33);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-8",
+       "tekst": "8) JUS N.A5.705 i JUS N.A5.710 – u pogledu uslova za donju i gornju granicu opsega temperatura okoline (član 34. tačka 3);"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1/t-9",
+       "tekst": "9) JUS N.A5.715 – u pogledu uslova za relativnu vlažnost okoline (član 34. tačka 4)."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Zajednički uslovi",
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Antena, antensko uzemljenje, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze (u daljem tekstu: antenski sistem) moraju da omogućavaju neprekidni rad u toku jednog časa sa vršnom snagom (obvojnice) pripadajućeg predajnika, pri faktoru modulacije od 100%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-47/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slabljenje refleksije na ulazu antenskog sistema ne sme biti manje od vrednosti određene u članu 37. stav 1. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-48/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Širina opsega antenskog sistema, za slabljenje refleksije od 10 dB, ne sme biti manja od širine potrebnog opsega određene u članu 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-49/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Antenski sistem mora, pri promeni temperature okoline od –25°S do +55°S, ispunjavati uslove propisane ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-50/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": "Uslovi za antenu",
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Efikasnost zračenja neusmerene antene ne sme biti manja od –0,5 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-51/st-1"
+    },
+    {
+     "tekst": "Izuzetno od odredbe stava 1. ovog člana, efikasnost zračenja kratke neusmerene antene, koja se koristi u stanici sa nazivnom snagom nosioca predajnika do 3 kW, ne sme biti manja od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-51/st-2/t-1",
+       "tekst": "1) –5 dB – ako je visina antene manja od 0,1 λ;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-51/st-2/t-2",
+       "tekst": "2) –2 dB – ako je visina antene između 0,1 λ i 0,2 λ."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-51/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dijagram zračenja neusmerene antene u horizontalnoj ravni mora biti kružan ili priblično kružan (sa dozvoljenim odstupanjem od 1,5 dB).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-52/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Antena mora biti izrađena i postavljena tako da, bez naslaga leda, može odoleti opterećenju vetra čija je brzina do 150 km/čas.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-53/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": "Uslovi za antenski vod",
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Karakteristična impendansa antenskog voda ne sme biti manja od 50 oma (nesimetrično).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-54/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je antenski vod završen opterećenjem čija je impedansa jednaka njegovoj karakterističnoj impedansi, nazivno slabljenje refleksije na ulazu antenskog voda ne sme biti manje od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-55/st-1/t-1",
+       "tekst": "1) 26 dB – za koaksijalni vod;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-55/st-1/t-2",
+       "tekst": "2) 20 dB – za koaksijalni vazdušni vod."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-55/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slabljenje antenskog voda ne sme biti veće od 0,2 dB/100 m.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-56/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": "Uslovi za antenki prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slabljenje refleksije na ulazu antenskog prilagodnog uređaja, antenskog delitelja snage ili antenskog regulatora faze, posle priključivanja i podešavanja na bilo kojoj frekvenciji u nazivnom frekvencijskom opsegu, ne sme biti manje od 26 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-57/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Slabljenje antenskog prilagodnog uređaja, antenskog delitelja snage ili antenskog regulatora faze, uključujući i njihove spojne vodove, iznosi oko 0,1 dB.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-58/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na ulazu antenskog prilagodnog uređaja mora se ugraditi priključak za merenje snage i odnosa stojećih talasa.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-59/st-1"
+    },
+    {
+     "tekst": "Uz antenski regulator faze treba da bude ugrađen uređaj za merenje faze, koji se može isključiti. Tačnost očitavanja faze na tom uređaju mora biti veća od 10.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-59/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Između antenskog voda i antenskog prilagodnog uređaja, između antenskog voda i antenskog regulatora faze, kao i između antenskog voda i antenskog delitelja snage moraju se predvideti rastavna mesta. Svako rastavno mesto mora omogućavati uzemljavanje pripadajućeg voda.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-60/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Između antene i antenskog prilagodnog uređaja mora se ugraditi preklopnik za uzemljenje antene, koji se može preklapati ručno ili automatski (električno).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-61/st-1"
+    },
+    {
+     "tekst": "Preklopnik iz stava 1. ovog člana mora biti tako izveden da, kad je antena uzemljena, antenski prilagodni uređaj bude odvojen od antene.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-61/st-2"
+    },
+    {
+     "tekst": "Pored preklopnika iz stava 1. ovog člana, može se, prema dogovoru proizvođača i kupca, predvideti još jedan preklopnik da bi se antena u nekim slučajevima mogla uzemljiti i preko otpornika.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-61/st-3"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "2. Uslovi za antenu, antenski vod, antenski prilagodni uređaj, antenski delitelj snage i antenski regulator faze",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Između preklopnika za uzemljenje antene napajane u osnovi i antene mora se predvideti galvanski odvod prema zemlji, radi smanjenja atmosferskog elektriciteta. Taj odvod može biti i prigušnica koja, u nazivnom frekvencijskom opsegu, ne sme da ima neželjene rezonanse.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-62/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "3. Uslovi za veštačko opterećenje predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Veštačko opterećenje predajnika mora izdržati u neprekidnom periodu od jednog časa vršnu snagu (obvojnice) pripadajućeg predajnika, pri faktoru modulacije od 100%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-63/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "3. Uslovi za veštačko opterećenje predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nazivna ulazna impedansa veštačkog opterećenja treba da je jednaka nazivnoj izlaznoj impedansi predajnika (član 36).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-64/st-1"
+    },
+    {
+     "tekst": "Slabljenje refleksije na ulazu veštačkog opterećenja ne sme biti manje od:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-64/st-2/t-1",
+       "tekst": "1) 25 dB – u frekvencijskom opsegu od 526,5 do 1606,5 kNz;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-64/st-2/t-2",
+       "tekst": "2) 14 dB – u frekvencijskom opsegu od 1606,5 do najmanje 4819,5 kNz."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-64/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "3. Uslovi za veštačko opterećenje predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U sklopu veštačkog opterećenja, koje se koristi za predajnik sa snagom nosioca preko 10 kW, mora biti predviđen merni uređaj pomoću kog se može meriti snaga nosioca predajnika sa najmanjom tačnošću od ± 5%.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-65/st-1"
+    },
+    {
+     "tekst": "Veštačko opterećenje hlađeno vodom ili nekom drugom tečnošću mora omogućavati merenje snage nosioca predajnika prema kalorimetrijskoj metodi.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-65/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSEBNI TEHNIČKI I EKSPLOATACIONI USLOVI ZA STANICE",
+   "odeljak": "3. Uslovi za veštačko opterećenje predajnika",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na veštačkom opterećenju mora biti predviđen merni priključak, koji se koristi za određivanje snaga sporednih komponenata predajnika (član 20).",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-66/st-1"
+    },
+    {
+     "tekst": "Izlazni napon na mernom priključku iz stava 1. ovog člana, pri opterećenju impedansom od 50 oma (nesimetrično) i pri nazivnoj snazi nosioca pripadajućeg predajnika, mora biti između 1 V i 5 V ili između 1 V i 10 V – na mernom priključku čiji napon linearno raste sa frekvencijom. Zavisnost tog napona od frekvencije mora biti data za frekvencijski opseg od 526,4 do najmanje 4819,5 kNz.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-66/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stanice koje su puštene u rad pre dana stupanja na snagu ovog pravilnika, a čije karakteristike ne odgovaraju tehničkim i eksploatacionim uslovima propisanim ovim pravilnikom, mogu nastaviti rad najdocnije do svoje amortizacije, pod uslovom da ne stvaraju smetnje u prijemu emisija drugih stanica.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-67/st-1"
+    },
+    {
+     "tekst": "Izuzetno od odredbe stava 1. ovog člana, ako stanice koje su puštene u rad pre dana stupanja na snagu ovog pravilnika stvaraju smetnje u prijemu emisija drugih stanica, njihove karakteristike u pogledu smetnji moraju se uskladiti sa odredbama ovog pravilnika u roku od šest meseci od dana kada se utvrdi da stanica stvara smetnje, ili moraju prestati da rade.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-67/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredba člana 7. ovog pravilnika primenjivaće se po isteku 18 meseci od dana stupanja na snagu ovog pravilnika na sve stanice koje su puštene u rad pre njegovog stupanja na snagu, osim na stanice koje su predviđene da rade u dnevnom režimu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-68/st-1"
+    },
+    {
+     "tekst": "Odredba člana 30. stav 1. ovog pravilnika primenjivaće se po isteku 18 meseci od dana stupanja na snagu ovog pravilnika na sve stanice koje su puštene u rad pre njegovog stupanja na snagu.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-68/st-2"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-68"
+  },
+  {
+   "broj": "69",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-69/st-1/t-1",
+       "tekst": "1) Pravilnik o tehničko-eksploatacionim uslovima radio-difuznih stanica za amplitudno-modulisane emisije („Službeni list SFRJ”, br. 57/75), osim odredaba koje se odnose na radio-difuzne stanice koje rade u opsegu dugih i kratkih talasa, a koje ostaju na snazi do donošenja propisa kojima će se ta pitanja regulisati u skladu sa Zakonom o osnovama sistema veza;"
+      },
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-69/st-1/t-2",
+       "tekst": "2) Pravilnik o otklanjanju smetnji kod amplitudnomodulisanih radio-difuznih emisija („Službeni list SFRJ”, br. 12/73), osim odredaba koje se odnose na minimalne tehničke karakteristike radio-difuznih prijemnika za amplitudno-modulisane emisije, a koje ostaju na snazi do donošenja propisa kojim će se ta pitanja regulisati u skladu sa Zakonom o osnovama sistema veza."
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-69/st-1"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-69"
+  },
+  {
+   "broj": "70",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SFRJ”.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-1"
+    },
+    {
+     "tekst": "Br. 4411/2",
+     "tacke": [
+      {
+       "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-2/t-1",
+       "tekst": "19. novembra 1982. godine"
+      }
+     ],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-2"
+    },
+    {
+     "tekst": "Beograd",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-3"
+    },
+    {
+     "tekst": "Predsednik",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-4"
+    },
+    {
+     "tekst": "Saveznog komiteta za",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-5"
+    },
+    {
+     "tekst": "saobraćaj i veze,",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-6"
+    },
+    {
+     "tekst": "mr Nazimi Mustafa, s.r.",
+     "tacke": [],
+     "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70/st-7"
+    }
+   ],
+   "id": "pravilnik-o-tehnickim-i-eksploatacionim-uslovima-pod-kojima-se-mogu-koristiti-radio-difuzn/cl-70"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "70",
+   "tekst": [
+    "Prilozi"
+   ]
+  }
+ ]
+}
