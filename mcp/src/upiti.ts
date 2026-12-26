@@ -285,8 +285,8 @@ export async function odrediId(db: D1Database, a: AdresaOdredbe): Promise<string
   const akt = await nadjiAkt(db, a.akt);
   const broj = a.clan.replace(/\.$/, "").trim();
   // akt bez članova: broj je tačka ili rimski odeljak (tac-3, odl-II)
-  const r = await db.prepare("SELECT id FROM odredbe WHERE id IN (?1, ?2, ?3, ?4) LIMIT 1")
-    .bind(`${akt.id}/cl-${broj}`, `${akt.id}/tac-${broj}`, `${akt.id}/odl-${broj}`, `${akt.id}/${broj}`).first<{ id: string }>();
+  const r = await sPonavljanjem(() => db.prepare("SELECT id FROM odredbe WHERE id IN (?1, ?2, ?3, ?4) LIMIT 1")
+    .bind(`${akt.id}/cl-${broj}`, `${akt.id}/tac-${broj}`, `${akt.id}/odl-${broj}`, `${akt.id}/${broj}`).first<{ id: string }>());
   let id = r?.id ?? `${akt.id}/cl-${broj}`;
   if (a.stav) id += `/st-${a.stav}`;
   if (a.stav && a.tacka) id += `/t-${a.tacka}`;

@@ -234,6 +234,7 @@ def main() -> int:
     (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(stat, indent=1))
     if args.lazni:
+        V._mmap.close()  # Windows ne briše fajl dok je mapiran, a generatori iznad još drže V
         del V
         f32.unlink()
     return 0
