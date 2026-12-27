@@ -2,9 +2,12 @@
 from __future__ import annotations
 
 import copy
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "alati"))
 
@@ -50,6 +53,30 @@ class Popis(unittest.TestCase):
         self.assertEqual([a["guid"] for a in r["izmenjeni"]], ["a"])
         self.assertEqual([a["guid"] for a in r["novi"]], ["d"])
         self.assertEqual(r["uklonjeni"], [])
+
+
+class NovPodzakonskiAkt(unittest.TestCase):
+    def test_ulazi_u_korpus_i_bez_osnova_u_zakonu(self):
+        detalj = {"id": "pravilnik-o-necemu", "naziv_lat": "Pravilnik o nečemu", "vrsta": "Pravilnik", "eli": None,
+                  "oblast_id": 1, "pokrivenost": "tekst", "veze": [], "glasnik": [{"broj": "130/2026", "uloga": "osnovni"}],
+                  "izvori": {"pis": {"guid": "g1", "id": 1, "verzija_guid": "v1"}}}
+        with tempfile.TemporaryDirectory() as t:
+            t = Path(t)
+            (t / "pis" / "tekstovi").mkdir(parents=True)
+            (t / "pis" / "tekstovi" / "g1.html").write_text("<p>Pravilnik</p>", encoding="utf-8")
+            (t / "osnovi.json").write_text('{"akti": {}}', encoding="utf-8")
+            (t / "uvoz.json").write_text("{}", encoding="utf-8")
+            p = pg.Primena.__new__(pg.Primena)
+            p.kes, p.podzakonski, p.akti, p.detalji = t, [], [], {"g1": detalj}
+            p.cekaju, p.dogadjaji, p.promena_pis_id = {}, [], {}
+            p.obradi = lambda r, d, zakon, dopuna: {"ishod": "nov", "id": r["id"], "dir": f"propisi/{r['id']}"}
+            with mock.patch.multiple(pg.podz, REGISTAR=t / "registar.jsonl", OSNOVI=t / "osnovi.json",
+                                     UVOZ=t / "uvoz.json", korpus=dict):
+                p._podzakonski([detalj])
+            uvoz = json.loads((t / "uvoz.json").read_text(encoding="utf-8"))
+        self.assertEqual([d["ishod"] for d in p.dogadjaji], ["nov"])
+        self.assertEqual(uvoz["pravilnik-o-necemu"]["ishod"], "uvezen")
+        self.assertEqual(uvoz["pravilnik-o-necemu"]["osnov"], [])
 
 
 class VremenskaLinija(unittest.TestCase):

@@ -15,7 +15,7 @@ propisa** uz svaki akt navodi sve brojeve u kojima je objavljen. Zato se svež p
 |---|---|
 | akt ima nov broj glasnika | nova verzija: tekst se preuzima, raniji tekst izmenjenih članova ide u `istorija.json` |
 | nov zakon | ulazi u korpus (ili u `registar/izostavljeni-akti.json`, sa razlogom) |
-| nov podzakonski akt | ulazi ako je donet na osnovu zakona iz `registar/pracenje.json`; inače samo u registar |
+| nov podzakonski akt | ulazi u korpus; samo u registar ide akt čiji tekst ne može da se razloži (npr. samo PDF) |
 | akt je nestao iz registra | `status` postaje „nije u registru važećih propisa“; tekst ostaje |
 | akt samo u PDF-u | navodi se u izveštaju |
 
