@@ -203,8 +203,9 @@ def main() -> int:
             rang1.append(int((h < h[m]).sum()) + 1)
         else:
             h[nas[q - len(QV)]] = 9999
-        svi = np.argpartition(h, 20000)[:20001]
-        svi = svi[np.argsort(h[svi], kind="stable")][:20000]
+        n = min(20000, len(h))
+        svi = np.argpartition(h, n - 1)[:n]
+        svi = svi[np.argsort(h[svi], kind="stable")]
         Vk = np.asarray(V[np.sort(svi)])
         red = np.argsort(np.argsort(svi))  # mesto kandidata u Vk
         h2 = _POP[binarno(Vk) ^ binarno(Q[q:q + 1])[0]].sum(axis=1, dtype=np.int32)
