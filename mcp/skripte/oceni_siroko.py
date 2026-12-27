@@ -9,7 +9,9 @@ Za svako pitanje iz test/siri_upiti.json razdvaja tri moguća gubitka:
 Čita proizvode izgradnje (build/): stavovi.jsonl, vektori_f32.npy, vektori_indeks.bin, korpus.sqlite.
 Vektori se čitaju deo po deo, pa je dovoljno oko 2 GB memorije.
 
-  python skripte/oceni_siroko.py [--bez-tacaka] [--izlaz rezultat.json]
+Sa --redjanje MODEL meri i drugi korak: model koji čita pitanje i stav zajedno i ponovo ređa prve kandidate.
+
+  python skripte/oceni_siroko.py [--bez-tacaka] [--redjanje BAAI/bge-reranker-base] [--izlaz rezultat.json]
 """
 from __future__ import annotations
 
@@ -59,11 +61,70 @@ def mera(rangovi: list[int]) -> str:
     return f"prvi {ima(1):>3}  u 3 {ima(3):>3}  u 10 {ima(10):>3}  u 50 {ima(50):>3}  od {n}  MRR {sum(1 / r for r in rangovi if r) / n:.3f}"
 
 
+def delovi_teksta(tekst: str, duzina: int = 1200) -> list[str]:
+    """Dug stav na delove; svaki nosi naziv akta, član i uvodnu rečenicu, da model zna o čemu je reč."""
+    if len(tekst) <= duzina:
+        return [tekst]
+    redovi = tekst.split("\n")
+    uvod, deo, izlaz = redovi[0][:400], "", []
+    for r in redovi[1:] or [tekst[400:]]:
+        for i in range(0, len(r), duzina - 400):
+            k = r[i:i + duzina - 400]
+            if deo and len(deo) + len(k) > duzina - 400:
+                izlaz.append(f"{uvod}\n{deo}"); deo = ""
+            deo += ("\n" if deo else "") + k
+    return (izlaz + [f"{uvod}\n{deo}"])[:8]
+
+
+def redjanje(a, upiti, prosireno, zakon, tekst_od, ispis, rang) -> None:
+    import time
+    from sentence_transformers import CrossEncoder
+    m = CrossEncoder(a.redjanje, max_length=512, device=a.uredjaj)
+    print(f"\n5. PONOVNO REĐANJE: {a.redjanje}", flush=True)
+    osnova = []
+    for i, s in prosireno:
+        s = s + 0.02 * zakon[i]
+        r = np.argsort(-s, kind="stable")[:50]
+        osnova.append((i[r], s[r]))
+    ispis("  polazni redosled (5000 → 300, prednost zakona +0.02)", [rang(i, u) for (i, _), u in zip(osnova, upiti)])
+    pocetak, celo = [], []
+    t0, parova = time.time(), 0
+    with (BUILD / "stavovi.jsonl").open("rb") as f:
+        for (i, _), u in zip(osnova, upiti):
+            parovi, cije = [], []
+            for j, x in enumerate(i):
+                f.seek(tekst_od[int(x)])
+                for d in delovi_teksta(json.loads(f.readline())["tekst"]):
+                    parovi.append((u["upit"], d)); cije.append(j)
+            o = np.asarray(m.predict(parovi, batch_size=16, show_progress_bar=False), np.float32).reshape(-1)  # sigmoid
+            parova += len(parovi)
+            cije = np.array(cije)
+            pocetak.append(np.array([o[cije == j][0] for j in range(len(i))]))
+            celo.append(np.array([o[cije == j].max() for j in range(len(i))]))
+    print(f"  parova {parova}, {parova / len(upiti):.0f} po pitanju, {time.time() - t0:.0f} s", flush=True)
+    for ime, ocene in (("prvi deo stava", pocetak), ("najbolji deo stava", celo)):
+        for n in (20, 50):
+            def novi(skor) -> list[int]:
+                izl = []
+                for (i, s), o, u in zip(osnova, ocene, upiti):
+                    k = skor(s[:n], o[:n])
+                    izl.append(rang(np.concatenate([i[:n][np.argsort(-k, kind="stable")], i[n:]]), u))
+                return izl
+            mesta = lambda x: np.argsort(np.argsort(-x, kind="stable"))  # noqa: E731
+            ispis(f"  {ime}, prvih {n}: samo model za ređanje", novi(lambda s, o: o))
+            for t in (0.5, 1.0, 2.0):
+                ispis(f"  {ime}, prvih {n}: spoj rangova, težina ređanja {t:g}",
+                      novi(lambda s, o: 1 / (10 + mesta(s)) + t / (10 + mesta(o))), po_grupi=t == 1.0)
+            for t in (0.05, 0.1, 0.2):
+                ispis(f"  {ime}, prvih {n}: kosinus + {t:g} × ocena", novi(lambda s, o: s + t * o), po_grupi=t == 0.1)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--uredjaj", default=None)
     ap.add_argument("--nasumicnih", type=int, default=100, help="nasumični stavovi kao upiti, za odziv prvog koraka")
     ap.add_argument("--bez-tacaka", action="store_true")
+    ap.add_argument("--redjanje", help="model koji ponovo ređa kandidate, npr. BAAI/bge-reranker-base")
     ap.add_argument("--izlaz", type=Path, default=BUILD / "ocena_siroko.json")
     a = ap.parse_args()
 
@@ -133,6 +194,7 @@ def main() -> int:
     odziv = {v: [] for v in varijante}
     lista10 = {v: [] for v in varijante}
     rang1 = []
+    prosireno: list[tuple[np.ndarray, np.ndarray]] = []  # po pitanju: 300 kandidata iz 5.000 i njihov int8 skor
     for q in range(len(Q)):
         h = np.bitwise_count(B64 ^ qb[q]).sum(axis=1).astype(np.int32) if hasattr(np, "bitwise_count") \
             else _POP[B ^ binarno_proj(Q[q:q + 1], mu, W)[0]].sum(axis=1, dtype=np.int32)
@@ -153,6 +215,8 @@ def main() -> int:
             k2 = k1[np.argsort(h2[k1], kind="stable")[:n2]]
             k3 = k2[np.argsort(-s[k2])[:50]]
             rez = np.sort(svi)[k3].tolist()
+            if (n1, n2) == (5000, 300) and q < len(QV):
+                prosireno.append((np.sort(svi)[k2], s[k2]))
             odziv[(n1, n2)].append(len(set(rez[:10]) & set(top_i[q][:10].tolist())) / 10)
             lista10[(n1, n2)].append(rez)
     print("\n2. PRVI KORAK: koliko od tačnih prvih 10 ostaje posle sužavanja (pitanja / nasumični stavovi)")
@@ -206,6 +270,9 @@ def main() -> int:
                         s[j] = max(s[j], m.max())
                 rangovi.append(rang(k[np.argsort(-(s + d * zakon[k]), kind="stable")], u))
             ispis(f"  najbolji od vektora stava i tačaka, prednost zakona +{d:g}", rangovi)
+
+    if a.redjanje:
+        redjanje(a, upiti, prosireno, zakon, tekst_od, ispis, rang)
 
     a.izlaz.write_text(json.dumps([{**{k: v for k, v in u.items() if k != "mesta"}, "tacno": tacno[q], "rang_projekcije": rang1[q],
                                     "prvih": [[ids[x], round(float(s), 4)] for x, s in zip(top_i[q][:50], top_s[q][:50])]}
