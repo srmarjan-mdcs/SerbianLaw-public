@@ -1,0 +1,558 @@
+{
+ "opis": "Širi skup za ocenu cele pretrage (skripte/oceni_siroko.py). Odredbe su izabrane nasumično iz korpusa, a pitanja napisana svakodnevnim jezikom pre merenja, bez uvida u rezultate pretrage. Grupe: ZK/ZL = zakon, stav bez tačaka / sa četiri i više tačaka; PK/PL = isto za podzakonske akte.",
+ "upiti": [
+  {
+   "grupa": "ZK",
+   "upit": "kolika je pauza ako radim pet sati dnevno",
+   "ocekivano": [
+    "zakon-o-radu/cl-64/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "ko određuje veštačenje u krivičnom postupku",
+   "ocekivano": [
+    "zakonik-o-krivicnom-postupku/cl-117/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "mogu li da tužim zajedno dužnika i jemca",
+   "ocekivano": [
+    "zakon-o-parnicnom-postupku/cl-208/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "šta sve mogu da vozim sa dozvolom za traktor ili V1 kategorijom",
+   "ocekivano": [
+    "zakon-o-bezbednosti-saobracaja-na-putevima/cl-195/st-6"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "kupio sam stvar a neko treći tvrdi da je njegova, šta moram da uradim prema prodavcu",
+   "ocekivano": [
+    "zakon-o-obligacionim-odnosima/cl-509/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "da li dete starije od 14 godina mora da se saglasi sa prestankom državljanstva",
+   "ocekivano": [
+    "zakon-o-drzavljanstvu-republike-srbije/cl-13/st-4"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "pravo poljoprivrednika na PDV nadoknadu",
+   "ocekivano": [
+    "zakon-o-porezu-na-dodatu-vrednost/cl-34/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "kako se donosi rešenje kad je potrebna saglasnost drugog organa",
+   "ocekivano": [
+    "zakon-o-opstem-upravnom-postupku/cl-138/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "može li stranac da traži vizu sa pasošem koji ne ispunjava uslove iz humanitarnih razloga",
+   "ocekivano": [
+    "zakon-o-strancima/cl-24/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "policija mi je uzela auto za poteru, ko plaća štetu",
+   "ocekivano": [
+    "zakon-o-policiji/cl-100/st-3"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "dozvola za prevoz oružja i municije unutar zemlje",
+   "ocekivano": [
+    "zakon-o-oruzju-i-municiji/cl-88/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "na licitaciji se pojavio samo jedan kupac, može li da se odloži",
+   "ocekivano": [
+    "zakon-o-izvrsenju-i-obezbedjenju/cl-176/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "rok za obaveštavanje zakupodavca o smrti zakupca stana",
+   "ocekivano": [
+    "zakon-o-stanovanju/cl-34/st-4"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "u kom roku se sud obaveštava o prinudnoj naplati kazne sa računa kažnjenog",
+   "ocekivano": [
+    "zakon-o-prekrsajima/cl-319/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "ko predlaže članove školskog odbora iz reda zaposlenih i roditelja",
+   "ocekivano": [
+    "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-116/st-6"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "može li student da bude izbačen sa fakulteta zbog disciplinskog prekršaja",
+   "ocekivano": [
+    "zakon-o-visokom-obrazovanju/cl-108/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "ne želim da mi šalju reklame, da li smeju i dalje da koriste moje podatke",
+   "ocekivano": [
+    "zakon-o-zastiti-podataka-o-licnosti/cl-37/st-3"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "šta radi organ kad tvrdi da objavljena informacija nije tačna",
+   "ocekivano": [
+    "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja/cl-11/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "lična karta bez roka važenja za starije od 65 godina",
+   "ocekivano": [
+    "zakon-o-licnoj-karti/cl-5/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "kazna za preduzetnika proizvođača duvanskih proizvoda",
+   "ocekivano": [
+    "zakon-o-duvanu/cl-88/st-3"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "partnerski odnos pacijenta i lekara",
+   "ocekivano": [
+    "zakon-o-pravima-pacijenata/cl-3/st-3"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "šta biva sa punomoćjima kad firma ode u stečaj",
+   "ocekivano": [
+    "zakon-o-stecaju/cl-74/st-3"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "odgovornost za štetu kad se društvo pripaja svom jedinom članu",
+   "ocekivano": [
+    "zakon-o-privrednim-drustvima/cl-514/st-3"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "važi li međunarodni testament napravljen u inostranstvu",
+   "ocekivano": [
+    "zakon-o-nasledjivanju/cl-92/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "šta državni službenik radi ako dobije nezakonit nalog od šefa",
+   "ocekivano": [
+    "zakon-o-radnim-odnosima-u-drzavnim-organima/cl-22/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "ko ide u zatvor otvorenog tipa",
+   "ocekivano": [
+    "zakon-o-izvrsenju-krivicnih-sankcija/cl-51/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "ko daje pravo na korišćenje termalne vode u banji",
+   "ocekivano": [
+    "zakon-o-banjama/cl-10/st-1"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "da li banka mora da me obavesti o bezbednosnom incidentu",
+   "ocekivano": [
+    "zakon-o-platnim-uslugama/cl-75b/st-2"
+   ]
+  },
+  {
+   "grupa": "ZK",
+   "upit": "ko ima prednost pri preseljenju zakupaca, stariji ili mlađi",
+   "ocekivano": [
+    "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-146/st-2"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "šta sve lekar mora da kaže pacijentu o bolesti i lečenju",
+   "ocekivano": [
+    "zakon-o-pravima-pacijenata/cl-11/st-2"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "koje vrste visokoškolskih ustanova postoje",
+   "ocekivano": [
+    "zakon-o-visokom-obrazovanju/cl-43/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kako stranac stiče srpsko državljanstvo prijemom",
+   "ocekivano": [
+    "zakon-o-drzavljanstvu-republike-srbije/cl-14/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "ko ne može da bude paušalac",
+   "ocekivano": [
+    "zakon-o-porezu-na-dohodak-gradjana/cl-40/st-2"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "između kojih lica zastarelost ne teče",
+   "ocekivano": [
+    "zakon-o-obligacionim-odnosima/cl-381/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "šta mogu da uradim ako ne prihvatam prekršajni nalog",
+   "ocekivano": [
+    "zakon-o-prekrsajima/cl-171/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kada mogu da mi odbiju izdavanje pasoša",
+   "ocekivano": [
+    "zakon-o-putnim-ispravama/cl-35/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "koje kazne postoje za krivična dela",
+   "ocekivano": [
+    "krivicni-zakonik/cl-43/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "ko se smatra organom javne vlasti kod traženja informacija",
+   "ocekivano": [
+    "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja/cl-3/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "koja dokumenta se prilažu uz zahtev za vizu za kraći boravak",
+   "ocekivano": [
+    "zakon-o-strancima/cl-26/st-2"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kada službenik mora da bude izuzet iz predmeta",
+   "ocekivano": [
+    "zakon-o-opstem-upravnom-postupku/cl-40/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kada okrivljeni mora da ima advokata",
+   "ocekivano": [
+    "zakonik-o-krivicnom-postupku/cl-74/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "koje podatke dajem kad podnosim zahtev za ličnu kartu",
+   "ocekivano": [
+    "zakon-o-licnoj-karti/cl-13/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "uslovi za trgovinu na veliko cigaretama",
+   "ocekivano": [
+    "zakon-o-duvanu/cl-38/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "može li ubica da nasledi žrtvu",
+   "ocekivano": [
+    "zakon-o-nasledjivanju/cl-4/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "šta piše u rešenju o otvaranju stečaja",
+   "ocekivano": [
+    "zakon-o-stecaju/cl-70/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "da li poreski dug može da se pretvori u udeo države u firmi",
+   "ocekivano": [
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-67/st-4"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kazna za preduzetnika koji pusti vozača bez lekarskog pregleda",
+   "ocekivano": [
+    "zakon-o-bezbednosti-saobracaja-na-putevima/cl-328/st-2"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "uslovi da firma nabavi oružje kategorije B",
+   "ocekivano": [
+    "zakon-o-oruzju-i-municiji/cl-19/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kome se postavlja privremeni staratelj",
+   "ocekivano": [
+    "porodicni-zakon/cl-132/st-2"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "kada sud donosi presudu zbog izostanka",
+   "ocekivano": [
+    "zakon-o-parnicnom-postupku/cl-351/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "šta opština plaća školama iz svog budžeta",
+   "ocekivano": [
+    "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-189/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "uslovi za penziju 2018. za radna mesta sa beneficiranim stažom",
+   "ocekivano": [
+    "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-43a/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "šta su preferencijalne akcije",
+   "ocekivano": [
+    "zakon-o-privrednim-drustvima/cl-253/st-1"
+   ]
+  },
+  {
+   "grupa": "ZL",
+   "upit": "šta moraju da mi kažu ako su moje podatke dobili od nekog drugog",
+   "ocekivano": [
+    "zakon-o-zastiti-podataka-o-licnosti/cl-24/st-2"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "kome sportski inspektor vraća legitimaciju kad prestane da radi",
+   "ocekivano": [
+    "pravilnik-o-obrascu-i-nacinu-izdavanja-legitimacije-sportskog-inspektora/cl-4/st-2"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "izveštaj o naplaćenim naknadama za park prirode Veliki Jastrebac",
+   "ocekivano": [
+    "odluka-o-naknadama-za-koriscenje-zasticenog-podrucja-park-prirode-veliki-jastrebac/cl-17/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "kako treba da bude okrenuto slovo H na helidromu",
+   "ocekivano": [
+    "pravilnik-o-uslovima-i-postupku-za-izdavanje-dozvole-za-koriscenje-helidroma/cl-58/st-5"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "ko imenuje upravni odbor Centra za zaštitu žrtava trgovine ljudima",
+   "ocekivano": [
+    "odluka-o-osnivanju-centra-za-zastitu-zrtava-trgovine-ljudima/cl-7/st-5"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "po kom standardu se postavlja suženje kolovoza",
+   "ocekivano": [
+    "pravilnik-o-tehnickim-sredstvima-za-usporavanje-saobracaja-na-putu/cl-6/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "da li garaža ili pomoćni objekat dobija kućni broj",
+   "ocekivano": [
+    "pravilnik-o-adresnom-registru/cl-5/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "može li stranac da plati putarinu u evrima",
+   "ocekivano": [
+    "odluka-o-visini-posebne-naknade-za-upotrebu-javnog-puta-njegovog-dela-i-putnog-objekta-put/tekst/st-3"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "standard kvalifikacije policajac",
+   "ocekivano": [
+    "resenje-o-usvajanju-standarda-kvalifikacije-policajac/cl-1/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "mogu li Makedonci da uđu u Srbiju sa ličnom kartom",
+   "ocekivano": [
+    "odluka-o-ulasku-drzavljana-republike-makedonije-u-republiku-srbiju-sa-vazecom-licnom-karto/cl-1/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "ko se stara o slapovima Sopotnice",
+   "ocekivano": [
+    "uredba-o-zastiti-spomenika-prirode-slapovi-sopotnice/cl-5/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "može li komisija za žalbe akreditacionog tela da traži dodatne dokaze",
+   "ocekivano": [
+    "pravilnik-o-nacinu-obrazovanja-i-rada-komisije-za-zalbe-akreditacionog-tela-srbije/cl-12/st-1"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "može li Univerzitet odbrane da ima naučne institute",
+   "ocekivano": [
+    "odluka-o-osnivanju-univerziteta-odbrane-u-beogradu/cl-3/st-5"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "kako se vodi evidencija polazaka autobusa na stanici",
+   "ocekivano": [
+    "pravilnik-o-izgledu-i-sadrzini-obrasca-i-nacinu-vodjenja-evidencije-polazaka-i-dolazaka-au/cl-4/st-3"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "raspored hidranata kad jedan hidrant nije dovoljan za objekat",
+   "ocekivano": [
+    "pravilnik-o-tehnickim-normativima-za-bezbednost-od-pozara-i-eksplozija-pri-skladistenju-i/cl-28/st-2"
+   ]
+  },
+  {
+   "grupa": "PK",
+   "upit": "kome se prijavljuju kvarovi na električnoj vuči",
+   "ocekivano": [
+    "pravilnik-o-odrzavanju-podsistema-energija/cl-6/st-6"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "mere bezbednosti u zoni ograničenog pristupa nuklearnog objekta",
+   "ocekivano": [
+    "uredba-o-merama-bezbednosti-nuklearnih-objekata-i-nuklearnih-materijala/cl-11/st-2"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "šta sadrži sertifikat za poljoprivrednog savetodavca",
+   "ocekivano": [
+    "pravilnik-o-blizim-uslovima-za-izdavanje-licence-za-obavljanje-savetodavnih-poslova-u-polj/cl-3/st-1"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "ko čini stručni tim na nacionalnom nivou koji predlaže epidemiološka služba",
+   "ocekivano": [
+    "pravilnik-o-prijavljivanju-zaraznih-bolesti-i-posebnih-zdravstvenih-pitanja/cl-24b/st-11"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "poslovi Zavoda za izradu novčanica i kovanog novca",
+   "ocekivano": [
+    "statut-narodne-banke-srbije/cl-16/st-3"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "mere zaštite vojnograničarskih zgrada kod Žablja",
+   "ocekivano": [
+    "odluka-o-utvrdjivanju-dve-vojnogranicarske-zgrade-kod-zablja-za-spomenik-kulture/tekst/st-9"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "šta je dozvoljeno raditi kod Dubočke pećine",
+   "ocekivano": [
+    "uredba-o-proglasenju-spomenika-prirode-dubocka-pecina-gaura-mare/cl-5/st-3"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "dokumentacija za upis proizvođača medijskih sadržaja u evidenciju",
+   "ocekivano": [
+    "pravilnik-o-dokumentaciji-koja-se-prilaze-u-postupku-evidencije-proizvodjaca-medijskih-sad/cl-2/st-1"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "uslovi za dodelu dozvole za vanlinijski prevoz u inostranstvo",
+   "ocekivano": [
+    "pravilnik-o-uslovima-dodeljivanja-i-nacinu-koriscenja-i-razduzivanja-dozvola-za-vanlinijsk/cl-2/st-1"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "kako se meri visina sirka metlaša",
+   "ocekivano": [
+    "pravilnik-o-metodama-ispitivanja-sorti-sirka-za-zrno-i-sirka-metlasa-sorghum-bicolor-l-moe/cl-10/st-1"
+   ]
+  },
+  {
+   "grupa": "PL",
+   "upit": "šta mora da ima auto škola za obuku kandidata za vozače",
+   "ocekivano": [
+    "pravilnik-o-uslovima-koje-mora-da-ispunjava-privredno-drustvo-odnosno-ogranak-privrednog-d/cl-2/st-1"
+   ]
+  }
+ ]
+}
