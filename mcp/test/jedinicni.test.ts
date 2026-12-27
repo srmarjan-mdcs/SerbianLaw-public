@@ -117,7 +117,7 @@ describe("razlika po rečima", () => {
   });
 });
 
-import { hammingKandidati, lazniVektor, uBinarno, uBinarnoProj, type VektorskiIndeks } from "../src/vektori";
+import { DIM, hammingKandidati, lazniVektor, pretraziVektore, uBinarno, uBinarnoProj, type VektorskiIndeks } from "../src/vektori";
 
 describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
   const primeri: { tekst: string; prvih8: number[]; binarno16: number[] }[] = JSON.parse(
@@ -198,6 +198,31 @@ describe("vektori.ord iz mesta u indeksu", () => {
   it("format 3: ord je mesto u indeksu", async () => {
     const { ordoviMesta } = await import("../src/vektori");
     expect(ordoviMesta({ akti, aktiBaze: null }, [5, 0])).toEqual([5, 0]);
+  });
+});
+
+describe("prednost zakona u semantičkoj pretrazi", () => {
+  // tri stava sa skoro istim kosinusom; pun binarni indeks, bez projekcije
+  const upit = lazniVektor("upit");
+  const red = (id: string, ord: number, skala: number) => ({
+    ord, odredba_id: id, skala, int8: Array.from(upit, (x) => Math.round(x * 1000) & 0xff),
+  });
+  const redovi = [red("pravilnik/cl-1/st-1", 0, 0.00100), red("zakon/cl-1/st-1", 1, 0.00099), red("zakon/cl-2/st-1", 2, 0.0005)];
+  const db = { prepare: () => ({ bind: () => ({ all: async () => ({ results: redovi }) }) }) } as unknown as D1Database;
+  const ix = {
+    broj: 3, reci: DIM / 32, bitovi: new Uint32Array(3 * DIM / 32), proj: null, akti: Uint16Array.of(0, 1, 1),
+    aktiImena: ["pravilnik", "zakon"], aktiBaze: [0, 1], izgradjeno: "", model: null, izvor: "d1" as const,
+  };
+  const dodatak = (akt: string) => (akt === "zakon" ? 0.02 : 0);
+
+  it("podiže zakon sa skoro istim skorom, a ne i slab pogodak iz zakona", async () => {
+    expect((await pretraziVektore(db, ix, upit, 3)).map((r) => r.id)[0]).toBe("pravilnik/cl-1/st-1");
+    expect((await pretraziVektore(db, ix, upit, 3, undefined, dodatak)).map((r) => r.id))
+      .toEqual(["zakon/cl-1/st-1", "pravilnik/cl-1/st-1", "zakon/cl-2/st-1"]);
+  });
+
+  it("dodatak važi pre sečenja na k", async () => {
+    expect((await pretraziVektore(db, ix, upit, 1, undefined, dodatak)).map((r) => r.id)).toEqual(["zakon/cl-1/st-1"]);
   });
 });
 

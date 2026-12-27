@@ -127,14 +127,16 @@ Vektori stavova se prave lokalno istim modelom koji Worker koristi za upit
 (BAAI/bge-m3 = `@cf/baai/bge-m3`), kvantizuju se i upisuju u D1:
 
 * `vektori_blokovi`: PCA projekcija vektora na 256 bitova (32 B po stavu);
-  Worker ih jednom učita u memoriju i Hamming rastojanjem bira 2.000 kandidata;
+  Worker ih jednom učita u memoriju i Hamming rastojanjem bira 5.000 kandidata;
 * `vektori_projekcija`: srednja vrednost i 256 PCA komponenti (za upit);
 * `vektori`: pun binarni vektor (128 B, sužava kandidate na 300) i int8 vektor
   (1 KB) iz kog se računa konačni skor.
 
 Za sve zakone (~650.000 stavova) indeks u memoriji je ~21 MB umesto ~83 MB sa
 punim binarnim vektorom; odziv@10 naspram tačne pretrage 0,955 (puni binarni
-0,959), meri `skripte/oceni_projekciju.py`. `--proj-bitova 0` pravi stari
+0,959), meri `skripte/oceni_projekciju.py`. Za ceo korpus (1,7 miliona stavova)
+indeks ima ~58 MB, a broj kandidata i prednost zakona (+0,02 na kosinus) izabrani
+su na 91 pitanju iz raznih oblasti (`skripte/oceni_siroko.py`). `--proj-bitova 0` pravi stari
 format bez projekcije. Stavovi se ugrađuju do 1.024 tokena (`MAX_TOKENA`).
 
 ```bash
@@ -143,6 +145,7 @@ pip install -r skripte/requirements-vektori.txt   # jednom (torch + sentence-tra
 python3 skripte/izgradi_indeks.py
 python3 skripte/vektori_lokalno.py                # keš po tekstu: sledeći put računa samo izmenjene stavove
 python3 skripte/oceni_lokalno.py                  # kvalitet na srpskom: tekst / tačno / kvantizovano / hibrid
+python3 skripte/oceni_siroko.py --bez-tacaka      # ceo korpus: da li odredbu gubi model, prvi korak ili redosled
 python3 skripte/pun_d1.py serbianlaw-korpus build/vektori.sql --remote --vrati-na-gresku   # punjenje produkcije
 ```
 

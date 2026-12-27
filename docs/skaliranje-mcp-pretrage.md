@@ -25,6 +25,10 @@ u kanonskom korpusu (`propisi/`).
 > indeksa (256 b = 32 B po stavu, format vektora 3): Hamming nad projekcijom →
 > 2.000 kandidata → pun binarni iz D1 → 300 → int8. Za ~650.000 stavova ~21 MB
 > u memoriji, odziv@10 0,955 naspram 0,959. Opcije ispod ostaju za ceo registar.
+>
+> **Dopuna (27. 12. 2026):** za ceo korpus (1,7 miliona stavova, ~58 MB) ostaje ista
+> projekcija, a prvi korak bira 5.000 kandidata: od tačnih prvih 10 zadrži 96,9%
+> (sa 2.000 zadrži 94,5%; `mcp/skripte/oceni_siroko.py`).
 
 ### Problem na velikom korpusu
 Trenutni podrazumevani režim (`SEMANTIKA = "d1"`) čuva binarne vektore

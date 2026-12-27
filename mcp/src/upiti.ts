@@ -560,6 +560,10 @@ const BOOST_SINONIMA = 1.2;
  * (1,1 do 1,5 daje isto), a odgovor koji je samo u podzakonskom aktu i dalje pobeđuje. */
 const BOOST_ZAKONA = 1.2;
 const POLOZAJ_ZAKONA = 3;
+/** Isto za semantičku pretragu, kao dodatak na kosinus: među 87 pitanja (test/siri_upiti.json i
+ * test/zlatni_upiti.json) tačna odredba je u prvih 10 kod 77 umesto 73; veći dodatak kvari pitanja o
+ * podzakonskim aktima (skripte/oceni_siroko.py). */
+const DODATAK_ZAKONA = 0.02;
 
 async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefined, limit: number): Promise<OdredbaRed[]> {
   // Grupa sinonima vezana za akte (npr. „potpis“ → „izjave birača“ u izbornim zakonima): pogodak iz tih
@@ -625,7 +629,9 @@ async function vektorskaPretraga(
     const modelUpita = env.AI ? env.EMBEDDING_MODEL || EMBEDDING_MODEL : env.LAZNI_EMBEDDING === "1" ? null : undefined;
     if (modelUpita !== undefined && ix.model !== modelUpita)
       throw new Error(`vektori u bazi su iz modela ${ix.model ?? "test (--lazni)"}, a upit iz ${modelUpita ?? "test (--lazni)"}`);
-    ids = (await pretraziVektore(env.KORPUS, ix, await vektorUpita(env, upit), Math.min(limit, 50), aktId)).map((r) => r.id);
+    const { akti } = await aktiIGlasnici(env.KORPUS);
+    const dodatak = (id: string) => ((akti.get(id)?.polozaj ?? 9) <= POLOZAJ_ZAKONA ? DODATAK_ZAKONA : 0);
+    ids = (await pretraziVektore(env.KORPUS, ix, await vektorUpita(env, upit), Math.min(limit, 50), aktId, aktId ? undefined : dodatak)).map((r) => r.id);
     if (ids.length === 0) return { redovi: [], semantika, indeks: ix.izvor };
     const redovi = (await sPonavljanjem(() => env.KORPUS.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(ids)).all<OdredbaRed>())).results;
     const po = new Map(redovi.map((r) => [r.id, r]));

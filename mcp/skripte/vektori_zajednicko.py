@@ -20,9 +20,9 @@ BLOK = 256                     # vektora po redu u vektori_blokovi (32 KB, ispod
 MAX_TOKENA = 1024
 # Binarni indeks u memoriji Workera: PCA projekcija na PROJ_BITOVA bitova (32 B po stavu
 # umesto 128 B), Hamming → KANDIDATA1, pa pun binarni (1.024 b iz D1) → KANDIDATA, pa int8.
-# Meri se sa skripte/oceni_projekciju.py.
+# Meri se sa skripte/oceni_projekciju.py i skripte/oceni_siroko.py.
 PROJ_BITOVA = 256
-KANDIDATA1 = 2000
+KANDIDATA1 = 5000
 KANDIDATA = 300                # koliko kandidata iz binarne pretrage ide na int8 preračunavanje
 
 
