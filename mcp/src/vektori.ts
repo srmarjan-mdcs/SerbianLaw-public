@@ -10,7 +10,7 @@ import { sPonavljanjem } from "./d1";
 export const DIM = 1024;
 const RECI = DIM / 32;               // uint32 reči po punom binarnom vektoru
 export const KANDIDATA = 300;
-/** Iz projekcije. Sa 2.000 se nad 1,7 miliona stavova od tačnih prvih 10 zadrži 94,5%, sa 5.000 96,9%
+/** Iz projekcije. Sa 2.000 se nad 1,7 miliona stavova od tačnih prvih 10 zadrži 94,4%, sa 5.000 96,7%
  *  (skripte/oceni_siroko.py). */
 export const KANDIDATA1 = 5000;
 /** Verzije formata tabela (skripte/vektori_lokalno.py) koje Worker čita. U formatu 3 je vektori.ord mesto

@@ -560,8 +560,8 @@ const BOOST_SINONIMA = 1.2;
  * (1,1 do 1,5 daje isto), a odgovor koji je samo u podzakonskom aktu i dalje pobeđuje. */
 const BOOST_ZAKONA = 1.2;
 const POLOZAJ_ZAKONA = 3;
-/** Isto za semantičku pretragu, kao dodatak na kosinus: među 87 pitanja (test/siri_upiti.json i
- * test/zlatni_upiti.json) tačna odredba je u prvih 10 kod 77 umesto 73; veći dodatak kvari pitanja o
+/** Isto za semantičku pretragu, kao dodatak na kosinus: na 91 pitanju (test/siri_upiti.json i
+ * test/zlatni_upiti.json) tačna odredba je u prvih 10 kod 80 umesto 78; veći dodatak kvari pitanja o
  * podzakonskim aktima (skripte/oceni_siroko.py). */
 const DODATAK_ZAKONA = 0.02;
 

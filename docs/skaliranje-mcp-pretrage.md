@@ -27,8 +27,15 @@ u kanonskom korpusu (`propisi/`).
 > u memoriji, odziv@10 0,955 naspram 0,959. Opcije ispod ostaju za ceo registar.
 >
 > **Dopuna (27. 12. 2026):** za ceo korpus (1,7 miliona stavova, ~58 MB) ostaje ista
-> projekcija, a prvi korak bira 5.000 kandidata: od tačnih prvih 10 zadrži 96,9%
-> (sa 2.000 zadrži 94,5%; `mcp/skripte/oceni_siroko.py`).
+> projekcija, a prvi korak bira 5.000 kandidata: od tačnih prvih 10 zadrži 96,7%
+> (sa 2.000 zadrži 94,4%; `mcp/skripte/oceni_siroko.py`).
+>
+> **Mereno i odbačeno (27. 12. 2026), na 91 pitanju:**
+> - ponovno ređanje modelom `bge-reranker-base` (rerank model sa Workers AI):
+>   samo po njegovoj oceni tačna odredba je u prva 3 kod 59 umesto 67 pitanja; spojen sa
+>   kosinusom daje 67–70, uz još jedan poziv modela po upitu;
+> - poseban vektor za svaku tačku stava: u prvih 10 kod 74 umesto 73 (na 87 pitanja), a traži
+>   višestruko više vektora.
 
 ### Problem na velikom korpusu
 Trenutni podrazumevani režim (`SEMANTIKA = "d1"`) čuva binarne vektore
