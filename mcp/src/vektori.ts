@@ -10,7 +10,9 @@ import { sPonavljanjem } from "./d1";
 export const DIM = 1024;
 const RECI = DIM / 32;               // uint32 reči po punom binarnom vektoru
 export const KANDIDATA = 300;
-export const KANDIDATA1 = 2000;      // iz projekcije (skripte/oceni_projekciju.py)
+/** Iz projekcije. Sa 2.000 se nad 1,7 miliona stavova od tačnih prvih 10 zadrži 94,4%, sa 5.000 96,7%
+ *  (skripte/oceni_siroko.py). */
+export const KANDIDATA1 = 5000;
 /** Verzije formata tabela (skripte/vektori_lokalno.py) koje Worker čita. U formatu 3 je vektori.ord mesto
  *  u indeksu, a od formata 4 je stabilan po aktu (akti_baze). Format 3 ostaje da nov Worker radi i pre
  *  prve objave korpusa u formatu 4. */
@@ -338,8 +340,9 @@ async function suziPunimBinarnim(db: D1Database, upit: ArrayLike<number>, kand: 
   return najblizi(rast, DIM, n).map((i) => ord[i]);
 }
 
-/** Pun postupak: Hamming kandidati (uz projekciju u dva koraka), pa int8 preračunavanje iz D1. Vraća ID-jeve odredbi. */
-export async function pretraziVektore(db: D1Database, ix: VektorskiIndeks, upit: ArrayLike<number>, k: number, aktId?: string): Promise<{ id: string; skor: number }[]> {
+/** Pun postupak: Hamming kandidati (uz projekciju u dva koraka), pa int8 preračunavanje iz D1. Vraća ID-jeve odredbi.
+ *  `dodatak` se sabira sa kosinusom svih KANDIDATA (npr. prednost zakona), pre sečenja na k. */
+export async function pretraziVektore(db: D1Database, ix: VektorskiIndeks, upit: ArrayLike<number>, k: number, aktId?: string, dodatak?: (aktId: string) => number): Promise<{ id: string; skor: number }[]> {
   let akt: number | undefined;
   if (aktId !== undefined) {
     akt = ix.aktiImena.indexOf(aktId);
@@ -360,7 +363,7 @@ export async function pretraziVektore(db: D1Database, ix: VektorskiIndeks, upit:
       const q8 = new Int8Array(b.buffer, b.byteOffset, b.byteLength);
       let s = 0;
       for (let i = 0; i < DIM; i++) s += q8[i] * upit[i];
-      return { id: r.odredba_id, skor: s * r.skala };
+      return { id: r.odredba_id, skor: s * r.skala + (dodatak?.(r.odredba_id.split("/", 1)[0]) ?? 0) };
     })
     .sort((a, b) => b.skor - a.skor)
     .slice(0, k);
