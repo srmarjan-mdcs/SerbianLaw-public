@@ -15,8 +15,8 @@ obrađen). Tok (svaki korak može posebno, prekid je bezbedan jer se nastavlja i
 Pravila:
   * Akt čiji prečišćeni tekst još nije ažuriran, ili nova verzija ne može da se razloži, ostaje kakav je
     bio; njegov red u `popis.jsonl` se ne pomera, pa ga sledeće praćenje ponovo uzima („čeka“).
-  * Zakon koji je nov u registru ulazi u korpus. Nov podzakonski akt ulazi kad je donet na osnovu zakona
-    čiji su podzakonski akti već pokriveni (`registar/pracenje.json`); ostali samo u registar.
+  * Zakon ili podzakonski akt koji je nov u registru ulazi u korpus. Samo u registru ostaje akt čiji se
+    tekst ne može razložiti (npr. objavljen je samo PDF).
   * Akt koji je nestao iz registra ne briše se: `status` u meta.json postaje „nije u registru važećih
     propisa“, a izveštaj ga navodi za proveru.
   * Akti koje PIS daje samo kao PDF se navode u izveštaju; ne preuzimaju se ovde.
@@ -53,7 +53,6 @@ REGISTAR = ROOT / "registar"
 POPIS = REGISTAR / "pis" / "popis.jsonl"
 AKTI = REGISTAR / "akti.jsonl"
 IZOSTAVLJENI = REGISTAR / "izostavljeni-akti.json"
-PODESAVANJA = REGISTAR / "pracenje.json"
 IZVESTAJI = REGISTAR / "pracenje"
 NIJE_U_REGISTRU = "nije u registru važećih propisa"
 BROJ_RE = re.compile(r"(\d{1,3})/(\d{4,5})(?!\d)")
@@ -422,17 +421,12 @@ class Primena:
             if o:
                 uvodi[r["id"]] = [[x["akt"], x["clanovi"]] for x in o]
 
-        pokriveni = set(json.loads(PODESAVANJA.read_text(encoding="utf-8"))["podzakonski_uz_zakone"])
         uvoz = json.loads(podz.UVOZ.read_text(encoding="utf-8"))
         dopuna = podz.dopuna_meta(korpus, nazivi)
         for g, red in novi_redovi.items():
             d = self.detalji[g]
             r = podz.raspakuj(red)
             osnov = podz.osnov_u_korpusu(r, korpus, uvodi)
-            if red["id"] not in uvoz and not set(osnov) & pokriveni:
-                self.dogadjaji.append({"guid": g, "id": red["id"], "naziv": d["naziv_lat"].strip(), "vrsta": d["vrsta"],
-                                       "verzija": d["glasnik"][-1]["broj"], "ishod": "samo-registar"})
-                continue
             dog = self.obradi(r, d, False, dopuna)
             self.dogadjaji.append(dog)
             if dog["ishod"] == "ceka":
@@ -488,7 +482,7 @@ NASLOVI = [("nova-verzija", "Nove verzije akata u korpusu"), ("nov", "Novi akti 
            ("ceka", "Čekaju sledeće praćenje"), ("uklonjen", "Nestali iz registra važećih propisa (proveriti)"),
            ("izostavljen", "Akti bez podele na članove (samo u registru)"),
            ("ispravljen-tekst", "Ispravljen tekst iste verzije"), ("vec-u-korpusu", "Već obrađeni"),
-           ("samo-pdf", "Samo u PDF-u (nisu preuzeti)"), ("samo-registar", "Upisani samo u registar")]
+           ("samo-pdf", "Samo u PDF-u (nisu preuzeti)")]
 
 
 def izvestaj_md(iz: dict) -> str:
