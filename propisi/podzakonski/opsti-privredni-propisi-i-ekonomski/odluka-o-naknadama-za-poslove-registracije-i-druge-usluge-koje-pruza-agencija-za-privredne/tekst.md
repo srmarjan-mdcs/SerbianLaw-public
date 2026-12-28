@@ -6,7 +6,7 @@ ODLUKU
 
 o naknadama za poslove registracije i druge usluge koje pruža Agencija za privredne registre
 
-"Službeni glasnik RS", broj 95 od 31. oktobra 2025.
+"Službeni glasnik RS", br. 95 od 31. oktobra 2025, 130 od 22. decembra 2026.
 
 ###### Član 1
 
@@ -218,7 +218,7 @@ o naknadama za poslove registracije i druge usluge koje pruža Agencija za privr
 
 <a id="cl21-st1"></a>Dodatna naknada za neblagovremeno podnetu prijavu iznosi 3.130,00 dinara.
 
-### III. NAKNADA ZA USLUGE CENTRALNE EVIDENCIJE OBJEDINJENIH PROCEDURA
+### III. NAKNADE ZA USLUGE CENTRALNE EVIDENCIJE OBJEDINJENIH PROCEDURA I EVIDENCIJE PROIZVOĐAČA MEDIJSKIH SADRŽAJA
 
 #### PODNOŠENJE ZAHTEVA I OBJAVLJIVANJE PODATAKA I DOKUMENATA
 
@@ -235,6 +235,24 @@ o naknadama za poslove registracije i druge usluge koje pruža Agencija za privr
 - 7) za izdavanje upotrebne dozvole za klase objekata iz kategorije „A” i „B” 1.500,00 dinara;
 - 8) za izdavanje upotrebne dozvole za klase objekata iz kategorije „V” i „G” 2.500,00 dinara;
 - 9) za prijavu radova, prijavu završetka izrade temelja, prijavu završetka objekta u konstruktivnom smislu i druge zahteve kojima se pokreće postupak u okviru objedinjene procedure 1.000,00 dinara.
+
+###### Član 22a
+
+<a id="cl22a-st1"></a>Naknada za evidentiranje proizvođača medijskih sadržaja iznosi 4.000,00 dinara.
+
+<a id="cl22a-st2"></a>Naknada za evidentiranje promene podataka o proizvođaču medijskih sadržaja iznosi 2.500,00 dinara.
+
+<a id="cl22a-st3"></a>Naknada za evidentiranje podataka o dodeljenim novčanim sredstvima iznosi 2.500,00 dinara po davaocu novčanih sredstava.
+
+<a id="cl22a-st4"></a>Naknada za objavu ili uklanjanje objavljenog dokumenta koji sadrži podatke o pravnim i fizičkim licima koja neposredno ili posredno imaju više od 5% udela u osnivačkom kapitalu proizvođača medijskog sadržaja, podatke o njihovim povezanim licima u smislu zakona kojim se uređuje pravni položaj privrednih društava i podatke o izdavačima ili drugim proizvođačima medijskog sadržaja u kojima ta lica imaju više od 5% udela u osnivačkom kapitalu iznosi 1.000,00 dinara po dokumentu.
+
+<a id="cl22a-st5"></a>Naknada za brisanje proizvođača medijskih sadržaja iznosi 2.500,00 dinara.
+
+<a id="cl22a-st6"></a>Naknada za izdavanje prepisa odluke registratora o evidentiranim podacima o proizvođaču medijskih sadržaja iznosi 1.500,00 dinara.
+
+<a id="cl22a-st7"></a>Naknada za izdavanje izvoda o evidentiranim podacima o proizvođaču medijskih sadržaja iznosi 1.500,00 dinara.
+
+<a id="cl22a-st8"></a>Naknada za izdavanje potvrde da pravno lice ili preduzetnik nije evidentiran ili da evidencija ne sadrži traženi podatak ili dokument koji je, u skladu sa zakonom, predmet evidentiranja, iznosi 1.500,00 dinara.
 
 ### IV. NAKNADE ZA DAVANJE REGISTROVANIH ILI EVIDENTIRANIH PODATAKA, IZVEŠTAJA I PRUŽANJE DRUGIH USLUGA PO ZAHTEVU KORISNIKA
 

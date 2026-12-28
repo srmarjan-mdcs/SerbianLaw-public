@@ -6,7 +6,7 @@ PRAVILNIK
 
 o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja
 
-"Službeni glasnik RS", br. 83 od 18. oktobra 2024, 49 od 13. juna 2025, 112 od 12. decembra 2025, 53 od 12. juna 2026.
+"Službeni glasnik RS", br. 83 od 18. oktobra 2024, 49 od 13. juna 2025, 112 od 12. decembra 2025, 53 od 12. juna 2026, 130 od 22. decembra 2026.
 
 ###### Član 1 – Predmet pravilnika
 
@@ -105,19 +105,19 @@ o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehni�
 
 <a id="cl6-st5"></a>Vazduhoplovno-tehničkoj organizaciji koja ima važeću dozvolu za obavljanje delatnosti izdatu u skladu sa Odeljkom F ili Odeljkom G Aneksa I (Deo-M) ili Aneksom II (Deo-145) može se, na njen zahtev, izdati dozvola za obavljanje delatnosti u skladu sa ovim pravilnikom na obrascu 3-SAO, pod uslovom da do 1. septembra 2026. godine dostavi Direktoratu na odobrenje priručnik organizacije koji je usaglašen sa ovim pravilnikom, kao i plan usaglašavanja sa odredbama ovog pravilnika.
 
-<a id="cl6-st6"></a>Izuzetno od člana 4. stav 2. Priloga 1. ovog pravilnika, Direktorat može organizaciji, na njen zahtev, do 1. septembra 2026. godine da izda odobrenje u skladu sa Odeljkom F i Odeljkom G Aneksa I (Deo-M), sa rokom važenja do 31. decembra 2026. godine.
+<a id="cl6-st6"></a>Izuzetno od člana 4. stav 2. Priloga 1. ovog pravilnika, na zahtev organizacije, Direktorat može da produži rok važenja dozvole iz Priloga 17. ovog pravilnika do 31. decembra 2027. godine.
 
-<a id="cl6-st7"></a>Izuzetno od člana 4. stav 4. podst. 2. i 3. Priloga 1. ovog pravilnika, organizacija može do 1. novembra 2026. godine da otkloni sve nalaze koji proizilaze iz neusaglašenosti sa Aneksom Vd (Deo-CAO) koje nisu obuhvaćene Odeljkom F ili Odeljkom G Aneksa I (Deo-M) ili Aneksom II (Deo-145). Ako u ovom roku organizacija ne otkloni neusaglašenosti, dozvola se stavlja van snage, ograničava ili suspenduje u celini ili delimično.
+<a id="cl6-st7"></a>Izuzetno od člana 4. stav 4. podst. 2. i 3. Priloga 1. ovog pravilnika, organizacija može do 1. juna 2027. godine da otkloni sve nalaze koji proizilaze iz neusaglašenosti sa Aneksom Vd (Deo-CAO) koje nisu obuhvaćene Odeljkom F ili Odeljkom G Aneksa I (Deo-M) ili Aneksom II (Deo-145). Ako u ovom roku organizacija ne otkloni neusaglašenosti, dozvola se stavlja van snage, ograničava ili suspenduje u celini ili delimično.
 
-<a id="cl6-st8"></a>Vazduhoplovno-tehničkoj organizaciji koja ima važeću dozvolu za obavljanje delatnosti izdatu u skladu sa Odeljkom G Aneksa I (Deo-M) može se, na njen zahtev, izdati dozvola za obavljanje delatnosti u skladu sa ovim pravilnikom na obrascu 14, pod uslovom da do 1. septembra 2026. godine dostavi Direktoratu na odobrenje priručnik organizacije koji je usaglašen sa ovim pravilnikom, kao i plan usaglašavanja sa odredbama ovog pravilnika
+<a id="cl6-st8"></a>Vazduhoplovno-tehničkoj organizaciji koja ima važeću dozvolu za obavljanje delatnosti izdatu u skladu sa Odeljkom G Aneksa I (Deo-M) može se, na njen zahtev, izdati dozvola za obavljanje delatnosti u skladu sa ovim pravilnikom na obrascu 14, pod uslovom da do 1. marta 2027. godine dostavi Direktoratu na odobrenje priručnik organizacije koji je usaglašen sa ovim pravilnikom, kao i plan usaglašavanja sa odredbama ovog pravilnika
 
-<a id="cl6-st9"></a>Izuzetno od člana 4. stav 5. podst. 1. i 2. Priloga 1. ovog pravilnika, organizacija može do 1. novembra 2026. godine da otkloni sve nalaze koji proizilaze iz neusaglašenosti sa Aneksom Vc (Deo-SAMO) koje nisu obuhvaćene Odeljkom G Aneksa I (Deo-M). Ako u ovom roku organizacija ne otkloni neusaglašenosti, dozvola se stavlja van snage, ograničava ili suspenduje u celini ili delimično.
+<a id="cl6-st9"></a>Izuzetno od člana 4. stav 5. podst. 1. i 2. Priloga 1. ovog pravilnika, organizacija može do 1. juna 2027. godine da otkloni sve nalaze koji proizilaze iz neusaglašenosti sa Aneksom Vc (Deo-SAMO) koje nisu obuhvaćene Odeljkom G Aneksa I (Deo-M). Ako u ovom roku organizacija ne otkloni neusaglašenosti, dozvola se stavlja van snage, ograničava ili suspenduje u celini ili delimično.
 
 <a id="cl6-st10"></a>Programi održavanja vazduhoplova iz člana 3. stav 5. Priloga 1. ovog pravilnika, koji su u skladu sa zahtevima iz M.A.302 Aneksa I (Deo-M), a koji su se primenjivali do dana stupanja na snagu ovog pravilnika, smatraće se da su u skladu sa M.A.302 Aneksa I (Deo-M) ili ML.A.302 Aneksa Vb (Deo-ML), u zavisnosti od slučaja, u skladu sa članom 3. st. 1. i 2. Priloga 1. ovog pravilnika.
 
 <a id="cl6-st11"></a>Programi održavanja koji su odobreni do dana stupanja na snagu ovog pravilnika smatraju se usklađenim sa odredbama ovog pravilnika.
 
-<a id="cl6-st12"></a>Vazduhoplovno-tehnička organizacija, koja ima važeću dozvolu za obavljanje delatnosti, a koja je izdata u skladu sa Aneksom II (Deo-145), kako bi joj se na njen zahtev, izdala dozvola za obavljanje delatnosti u skladu sa ovim pravilnikom na obrascu 3-145, dužna je da do 31. decembra 2027. godine dostavi Direktoratu na odobrenje priručnik organizacije koji je usaglašen sa ovim pravilnikom, kao i plan usaglašavanja sa odredbama ovog pravilnika.
+<a id="cl6-st12"></a>Vazduhoplovno-tehnička organizacija, koja ima važeću dozvolu za obavljanje delatnosti, a koja je izdata u skladu sa Aneksom II (Deo-145), kako bi joj se na njen zahtev, izdala dozvola za obavljanje delatnosti u skladu sa ovim pravilnikom na obrascu 3-145, dužna je da do 1. septembra 2027. godine dostavi Direktoratu na odobrenje priručnik organizacije koji je usaglašen sa ovim pravilnikom, kao i plan usaglašavanja sa odredbama ovog pravilnika.
 
 <a id="cl6-st13"></a>Izuzetno od člana 4. stav 7. Priloga 1. ovog pravilnika, organizacija može do 1. novembra 2027. godine da otkloni sve nalaze koji proizilaze iz neusaglašenosti sa Aneksom II (Deo-145) koje nisu obuhvaćene zahtevima iz ovog pravilnika. Ako po isticanju ovog roka organizacija ne otkloni nalaze, dozvola se stavlja van snage, ograničava ili suspenduje u celini ili delimično.
 
@@ -143,61 +143,67 @@ o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehni�
 
 <a id="izm-53-2026-cl10-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="izm-53-2026-cl10-st2"></a>Pravilnikom o izmenama i dopunama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja („Službeni glasnik RS”, broj 49/2025) prilozi 7, 8, 9, 18 i 19 zamenjeni su novim prilozima i dodati su prilozi 21, 22, 23 i 24 (vidi čl. 2. i 4. Pravilnika – 49/2025-181).
+## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja ("Sl. glasnik RS", br. 130/2026)
 
-<a id="izm-53-2026-cl10-st3"></a>Pravilnikom o izmenama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja („Službeni glasnik RS”, broj 112/2025) Prilog 17 zamenjen je novim prilogom 17 (vidi član 2. Pravilnika – 112/2025-52).
+###### Član 2
 
-<a id="izm-53-2026-cl10-st4"></a>Pravilnikom o izmenama i dopunama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja („Službeni glasnik RS”, broj 53/2026) brisani su prilozi 2, 10, 12. i 13, izmenjeni su prilozi 7. i 8, a prilozi 16. i 17. zamenjeni su novim prilozima 16. i 17. (vidi čl. 5, 6, 7, 8. i 9. Pravilnika – 53/2026-77).
+<a id="izm-130-2026-cl2-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="izm-53-2026-cl10-st5"></a>Prilozi
+<a id="izm-130-2026-cl2-st2"></a>Pravilnikom o izmenama i dopunama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja („Službeni glasnik RS”, broj 49/2025) prilozi 7, 8, 9, 18 i 19 zamenjeni su novim prilozima i dodati su prilozi 21, 22, 23 i 24 (vidi čl. 2. i 4. Pravilnika – 49/2025-181).
 
-<a id="izm-53-2026-cl10-st6"></a>Prilog 1 – Uredba Komisije (EU) br. 1321/2014 od 26. novembra 2014. godine o kontinuiranoj plovidbenosti vazduhoplova i vazduhoplovnih proizvoda, delova i uređaja i o odobravanju organizacija i osoblja koji se bave ovim poslovima
+<a id="izm-130-2026-cl2-st3"></a>Pravilnikom o izmenama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja („Službeni glasnik RS”, broj 112/2025) Prilog 17 zamenjen je novim prilogom 17 (vidi član 2. Pravilnika – 112/2025-52).
 
-<a id="izm-53-2026-cl10-st7"></a>Prilog 2 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
+<a id="izm-130-2026-cl2-st4"></a>Pravilnikom o izmenama i dopunama Pravilnika o obezbeđivanju kontinuirane plovidbenosti i o odobravanju vazduhoplovno-tehničkih organizacija i osoblja („Službeni glasnik RS”, broj 53/2026) brisani su prilozi 2, 10, 12. i 13, izmenjeni su prilozi 7. i 8, a prilozi 16. i 17. zamenjeni su novim prilozima 16. i 17. (vidi čl. 5, 6, 7, 8. i 9. Pravilnika – 53/2026-77).
 
-<a id="izm-53-2026-cl10-st8"></a>Prilog 3 – Skraćenice koje se koriste za ovlašćenja za vazduhoplove i ograničenja koja se upisuju u Deo-66 dozvolu
+<a id="izm-130-2026-cl2-st5"></a>Prilozi
 
-<a id="izm-53-2026-cl10-st9"></a>Prilog 4 – Uslovi za odobrenje obuke koja nije EASA Deo-147 obuka
+<a id="izm-130-2026-cl2-st6"></a>Prilog 1 – Uredba Komisije (EU) br. 1321/2014 od 26. novembra 2014. godine o kontinuiranoj plovidbenosti vazduhoplova i vazduhoplovnih proizvoda, delova i uređaja i o odobravanju organizacija i osoblja koji se bave ovim poslovima
 
-<a id="izm-53-2026-cl10-st10"></a>Prilog 5 – Overa radova na vazduhoplovima koji nemaju dokument o tipu koji je izdala ili priznala EASA i upis ovlašćenja u dozvolu
+<a id="izm-130-2026-cl2-st7"></a>Prilog 2 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
 
-<a id="izm-53-2026-cl10-st11"></a>Prilog 6 – Uslovi koji se odnose na imenovana lica iz Dela-M
+<a id="izm-130-2026-cl2-st8"></a>Prilog 3 – Skraćenice koje se koriste za ovlašćenja za vazduhoplove i ograničenja koja se upisuju u Deo-66 dozvolu
 
-<a id="izm-53-2026-cl10-st12"></a>Prilog 7 – Uslovi koji se odnose na imenovana lica koja se odobravaju u skladu sa Delom-145
+<a id="izm-130-2026-cl2-st9"></a>Prilog 4 – Uslovi za odobrenje obuke koja nije EASA Deo-147 obuka
 
-<a id="izm-53-2026-cl10-st13"></a>Prilog 8 – Uslovi koji se odnose na imenovana lica iz Dela-CAMO
+<a id="izm-130-2026-cl2-st10"></a>Prilog 5 – Overa radova na vazduhoplovima koji nemaju dokument o tipu koji je izdala ili priznala EASA i upis ovlašćenja u dozvolu
 
-<a id="izm-53-2026-cl10-st14"></a>Prilog 9 – Uslovi koji se odnose na imenovana lica iz Dela-CAO
+<a id="izm-130-2026-cl2-st11"></a>Prilog 6 – Uslovi koji se odnose na imenovana lica iz Dela-M
 
-<a id="izm-53-2026-cl10-st15"></a>Prilog 10 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
+<a id="izm-130-2026-cl2-st12"></a>Prilog 7 – Uslovi koji se odnose na imenovana lica koja se odobravaju u skladu sa Delom-145
 
-<a id="izm-53-2026-cl10-st16"></a>Prilog 11 – Uslovi koji se odnose na primenu Dela-145 u pogledu održavanja vazduhoplova koji nemaju potvrdu o tipu koju je izdala ili priznala EASA
+<a id="izm-130-2026-cl2-st13"></a>Prilog 8 – Uslovi koji se odnose na imenovana lica iz Dela-CAMO
 
-<a id="izm-53-2026-cl10-st17"></a>Prilog 12 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
+<a id="izm-130-2026-cl2-st14"></a>Prilog 9 – Uslovi koji se odnose na imenovana lica iz Dela-CAO
 
-<a id="izm-53-2026-cl10-st18"></a>Prilog 13 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
+<a id="izm-130-2026-cl2-st15"></a>Prilog 10 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
 
-<a id="izm-53-2026-cl10-st19"></a>Prilog 14 – Uslovi koji se odnose na sistem za planiranje raspoloživosti osoblja u organizacijama za obezbeđivanje kontinuirane plovidbenosti i organizacijama za održavanje
+<a id="izm-130-2026-cl2-st16"></a>Prilog 11 – Uslovi koji se odnose na primenu Dela-145 u pogledu održavanja vazduhoplova koji nemaju potvrdu o tipu koju je izdala ili priznala EASA
 
-<a id="izm-53-2026-cl10-st20"></a>Prilog 15 – Uslovi koji se odnose na elektronski sistem za vođenje evidencije zapisa o održavanju i kontinuiranoj plovidbenosti vazduhoplova
+<a id="izm-130-2026-cl2-st17"></a>Prilog 12 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
 
-<a id="izm-53-2026-cl10-st21"></a>Prilog 16 – Potvrda o proveri plovidbenosti (ARC)
+<a id="izm-130-2026-cl2-st18"></a>Prilog 13 – Brisan je (vidi član 5. Pravilnika – 53/2026-77)
 
-<a id="izm-53-2026-cl10-st22"></a>Prilog 17 – Dozvola organizacije za obezbeđivanje kontinuirane plovidbenosti
+<a id="izm-130-2026-cl2-st19"></a>Prilog 14 – Uslovi koji se odnose na sistem za planiranje raspoloživosti osoblja u organizacijama za obezbeđivanje kontinuirane plovidbenosti i organizacijama za održavanje
 
-<a id="izm-53-2026-cl10-st23"></a>Prilog 18 – Provera plovidbenosti od strane Direktorata civilnog vazduhoplovstva Republike Srbije
+<a id="izm-130-2026-cl2-st20"></a>Prilog 15 – Uslovi koji se odnose na elektronski sistem za vođenje evidencije zapisa o održavanju i kontinuiranoj plovidbenosti vazduhoplova
 
-<a id="izm-53-2026-cl10-st24"></a>Prilog 19 – Uslovi i rokovi za jednokratno prekoračenje odobrenih intervala u Programu održavanja vazduhoplova
+<a id="izm-130-2026-cl2-st21"></a>Prilog 16 – Potvrda o proveri plovidbenosti (ARC)
 
-<a id="izm-53-2026-cl10-st25"></a>Prilog 20 – Uredba komisije (EU) br. 2015/640 od 23. aprila 2015. godine o dodatnim specifikacijama plovidbenosti za određenu vrstu delatnosti i o izmeni Uredbe (EU) br. 965/2012
+<a id="izm-130-2026-cl2-st22"></a>Prilog 17 – Dozvola organizacije za obezbeđivanje kontinuirane plovidbenosti
 
-<a id="izm-53-2026-cl10-st26"></a>Prilog 21 - Praćenje naloga za plovidbenost
+<a id="izm-130-2026-cl2-st23"></a>Prilog 18 – Provera plovidbenosti od strane Direktorata civilnog vazduhoplovstva Republike Srbije
 
-<a id="izm-53-2026-cl10-st27"></a>Prilog 22 - Dopunski uslovi za primenu tačke ML.A.201 stav e)
+<a id="izm-130-2026-cl2-st24"></a>Prilog 19 – Uslovi i rokovi za jednokratno prekoračenje odobrenih intervala u Programu održavanja vazduhoplova
 
-<a id="izm-53-2026-cl10-st28"></a>Prilog 23 - Sadržaj izjave iz uverenja o spremnosti za upotrebu organizacije za održavanje koju je odobrila EASA ili država članica
+<a id="izm-130-2026-cl2-st25"></a>Prilog 20 – Uredba komisije (EU) br. 2015/640 od 23. aprila 2015. godine o dodatnim specifikacijama plovidbenosti za određenu vrstu delatnosti i o izmeni Uredbe (EU) br. 965/2012
 
-<a id="izm-53-2026-cl10-st29"></a>Prilog 24- Procena nezavisnog ovlašćenog osoblja
+<a id="izm-130-2026-cl2-st26"></a>Prilog 21 - Praćenje naloga za plovidbenost
+
+<a id="izm-130-2026-cl2-st27"></a>Prilog 22 - Dopunski uslovi za primenu tačke ML.A.201 stav e)
+
+<a id="izm-130-2026-cl2-st28"></a>Prilog 23 - Sadržaj izjave iz uverenja o spremnosti za upotrebu organizacije za održavanje koju je odobrila EASA ili država članica
+
+<a id="izm-130-2026-cl2-st29"></a>Prilog 24- Procena nezavisnog ovlašćenog osoblja
 
 ## Potpis i prilozi (posle člana 8)
 

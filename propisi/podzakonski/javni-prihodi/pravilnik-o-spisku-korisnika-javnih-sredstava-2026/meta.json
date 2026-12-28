@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-spisku-korisnika-javnih-sredstava-2026",
+  "naziv": "Pravilnik o Spisku korisnika javnih sredstava",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "133/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "133/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8c1b6e30-b4fc-462c-a8e5-99feacc83869",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8c1b6e30-b4fc-462c-a8e5-99feacc83869?lawActId=440968",
+    "pis_guid": "8c1b6e30-b4fc-462c-a8e5-99feacc83869",
+    "pis_id": 440968,
+    "verzija_guid": "983094c7-b9c4-477e-9be0-85f9520064e6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/133/1",
+    "glasnici_u_pis": [
+      "133/2026"
+    ],
+    "preuzeto": "2026-12-28",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0dc3535573ba427fd59d3a6fe8a34f1c43487be82d4472395dd7689850df3e20",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
