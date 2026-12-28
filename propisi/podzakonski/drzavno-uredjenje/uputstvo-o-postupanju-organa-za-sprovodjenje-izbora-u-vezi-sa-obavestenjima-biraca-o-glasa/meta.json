@@ -1,0 +1,66 @@
+{
+  "id": "uputstvo-o-postupanju-organa-za-sprovodjenje-izbora-u-vezi-sa-obavestenjima-biraca-o-glasa",
+  "naziv": "Uputstvo o postupanju organa za sprovođenje izbora u vezi sa obaveštenjima birača o glasanju van biračkog mesta i sprovođenjem glasanja van biračkog mesta",
+  "vrsta": "uputstvo",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zinp",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "132/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "132/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6408d17a-5eb3-4ad8-a8cb-f186bd46fc7e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6408d17a-5eb3-4ad8-a8cb-f186bd46fc7e?lawActId=440967",
+    "pis_guid": "6408d17a-5eb3-4ad8-a8cb-f186bd46fc7e",
+    "pis_id": 440967,
+    "verzija_guid": "c3676f08-d8c6-48fc-960f-b145a72da9e8",
+    "eli": "/eli/rep/sgrs/izbornakomisija/uputstvo/2026/132/1",
+    "glasnici_u_pis": [
+      "132/2026"
+    ],
+    "preuzeto": "2026-12-28",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b20d7b667d02ac278c17d872fa0401297c1b35e36d21f34bed6db55ec222232e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

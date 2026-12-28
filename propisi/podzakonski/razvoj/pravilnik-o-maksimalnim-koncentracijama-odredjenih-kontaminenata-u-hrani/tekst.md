@@ -6,7 +6,7 @@ PRAVILNIK
 
 o maksimalnim koncentracijama određenih kontaminenata u hrani
 
-"Službeni glasnik RS", br. 73 od 30. avgusta 2024, 90 od 15. novembra 2024, 47 od 30. maja 2025, 61 od 10. jula 2025, 103 od 21. novembra 2025, 120 od 27. novembra 2026.
+"Službeni glasnik RS", br. 73 od 30. avgusta 2024, 90 od 15. novembra 2024, 47 od 30. maja 2025, 61 od 10. jula 2025, 103 od 21. novembra 2025, 120 od 27. novembra 2026, 132 od 24. decembra 2026.
 
 ### I. OSNOVNE ODREDBE
 
@@ -181,29 +181,37 @@ o maksimalnim koncentracijama određenih kontaminenata u hrani
 
 <a id="izm-120-2026-cl2-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="izm-120-2026-cl2-st2"></a>Prilozi
+## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Sl. glasnik RS", br. 132/2026)
 
-<a id="izm-120-2026-cl2-st3"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 90/2024) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 90/2024/95).
+###### Član 2
 
-<a id="izm-120-2026-cl2-st4"></a>Pravilnikom o izmenama i dopunama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 47/2025) izvršene su izmene i dopune u Prilogu 1. (vidi član 1. Pravilnika - 47/2025-37).
+<a id="izm-132-2026-cl2-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="izm-120-2026-cl2-st5"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 61/2025) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 61/2025-6).
+<a id="izm-132-2026-cl2-st2"></a>Prilozi
 
-<a id="izm-120-2026-cl2-st6"></a>Pravilnikom o izmeni Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 103/2025) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 103/2025-78).
+<a id="izm-132-2026-cl2-st3"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 90/2024) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 90/2024/95).
 
-<a id="izm-120-2026-cl2-st7"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 120/2026) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 120/2026-47).
+<a id="izm-132-2026-cl2-st4"></a>Pravilnikom o izmenama i dopunama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 47/2025) izvršene su izmene i dopune u Prilogu 1. (vidi član 1. Pravilnika - 47/2025-37).
 
-<a id="izm-120-2026-cl2-st8"></a>Prilog 1 – Maksimalne koncentracije određenih kontaminenata u hrani
+<a id="izm-132-2026-cl2-st5"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 61/2025) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 61/2025-6).
 
-<a id="izm-120-2026-cl2-st9"></a>Prilog 2 – Nivoi referentnih vrednosti prisustva akrilamida u hrani
+<a id="izm-132-2026-cl2-st6"></a>Pravilnikom o izmeni Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 103/2025) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 103/2025-78).
 
-<a id="izm-120-2026-cl2-st10"></a>Prilog 3 – Mere za ublažavanje efekata koje primenjuju subjekti u poslovanju hranom koji proizvode i stavljaju na tržište hranu rizičnu za stvaranje akrilamida
+<a id="izm-132-2026-cl2-st7"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 120/2026) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 120/2026-47).
 
-<a id="izm-120-2026-cl2-st11"></a>Prilog 4 – Deo A - Mere za ublažavanje efekata koje primenjuju mali subjekti u poslovanju hranom i Deo B - Mere za ublažavanje efekata koje primenjuju ostali subjekti u poslovanju hranom zajedno sa merama za ublažavanje efekata iz dela a
+<a id="izm-132-2026-cl2-st8"></a>Pravilnikom o izmenama Pravilnika o maksimalnim koncentracijama određenih kontaminenata u hrani ("Službeni glasnik RS", broj 132/2026) izvršene su izmene u Prilogu 1. (vidi član 1. Pravilnika - 132/2026-3.
 
-<a id="izm-120-2026-cl2-st12"></a>Prilog 5 – Zahtevi u pogledu uzorkovanja i ispitivanja radi praćenja nivoa akrilamida u hrani
+<a id="izm-132-2026-cl2-st9"></a>Prilog 1 – Maksimalne koncentracije određenih kontaminenata u hrani
 
-<a id="izm-120-2026-cl2-st13"></a>Prilog 6 – Mere radi sprečavanja i smanjenja kontaminacije patulinom soka od jabuke i sastojaka soka od jabuke u drugim pićima
+<a id="izm-132-2026-cl2-st10"></a>Prilog 2 – Nivoi referentnih vrednosti prisustva akrilamida u hrani
+
+<a id="izm-132-2026-cl2-st11"></a>Prilog 3 – Mere za ublažavanje efekata koje primenjuju subjekti u poslovanju hranom koji proizvode i stavljaju na tržište hranu rizičnu za stvaranje akrilamida
+
+<a id="izm-132-2026-cl2-st12"></a>Prilog 4 – Deo A - Mere za ublažavanje efekata koje primenjuju mali subjekti u poslovanju hranom i Deo B - Mere za ublažavanje efekata koje primenjuju ostali subjekti u poslovanju hranom zajedno sa merama za ublažavanje efekata iz dela a
+
+<a id="izm-132-2026-cl2-st13"></a>Prilog 5 – Zahtevi u pogledu uzorkovanja i ispitivanja radi praćenja nivoa akrilamida u hrani
+
+<a id="izm-132-2026-cl2-st14"></a>Prilog 6 – Mere radi sprečavanja i smanjenja kontaminacije patulinom soka od jabuke i sastojaka soka od jabuke u drugim pićima
 
 ## Potpis i prilozi (posle člana 13)
 

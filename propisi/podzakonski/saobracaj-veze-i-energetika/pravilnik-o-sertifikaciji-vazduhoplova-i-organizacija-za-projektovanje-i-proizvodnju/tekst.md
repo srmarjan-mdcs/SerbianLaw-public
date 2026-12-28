@@ -6,7 +6,7 @@ PRAVILNIK
 
 o sertifikaciji vazduhoplova i organizacija za projektovanje i proizvodnju
 
-"Službeni glasnik RS", br. 49 od 13. juna 2025, 95 od 31. oktobra 2025.
+"Službeni glasnik RS", br. 49 od 13. juna 2025, 95 od 31. oktobra 2025, 130 od 22. decembra 2026.
 
 ###### Član 1 – Predmet Pravilnika
 
@@ -74,7 +74,7 @@ o sertifikaciji vazduhoplova i organizacija za projektovanje i proizvodnju
 
 <a id="cl4-st3"></a>Uverenja, dozvole, potvrde i odobrenja sa neograničenim rokom važenja koje je Direktorat civilnog vazduhoplovstva Republike Srbije izdao ili priznao na osnovu Pravilnika o sertifikaciji vazduhoplova i drugih vazduhoplovnih proizvoda, delova i uređaja i o izdavanju dozvola za obavljanje vazduhoplovno-tehničke delatnosti organizacijama za proizvodnju i projektovanje („Službeni glasnik RS”, br. 5/18 i 1/19), ostaju na snazi i nakon stupanja na snagu ovog pravilnika, dok uverenja, dozvole, potvrde i odobrenja koji su izdati sa ograničenim rokom važenja važe do isteka roka koji je u njima naveden.
 
-<a id="cl4-st4"></a>Vazduhoplovno-tehničke organizacije koje na dan stupanja na snagu ovog pravilnika imaju važeću dozvolu za obavljanje vazduhoplovno-tehničke delatnosti projektovanja ili proizvodnje su dužne da se usklade sa odredbama ovog pravilnika najkasnije do 1. januara 2027. godine.
+<a id="cl4-st4"></a>Vazduhoplovno-tehničke organizacije koje na dan stupanja na snagu ovog pravilnika imaju važeću dozvolu za obavljanje vazduhoplovno-tehničke delatnosti projektovanja ili proizvodnje su dužne da se usklade sa odredbama ovog pravilnika najkasnije do 31. decembra 2027. godine.
 
 <a id="cl4-st5"></a>U slučaju da se vazduhoplovno-tehnička organizacija za projektovanje ili proizvodnju ne uskladi sa odredbama ovog pravilnika do isteka roka iz stava 4. ovog člana, Direktorat civilnog vazduhoplovstva Republike Srbije će suspendovati, u celini ili delimično, ili staviti van snage dozvolu za obavljanje vazduhoplovno-tehničke delatnosti te organizacije.
 
@@ -88,6 +88,18 @@ o sertifikaciji vazduhoplova i organizacija za projektovanje i proizvodnju
 
 <a id="cl6-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba Odeljka F Sekcije A, Odeljka F Sekcije B i Dodatka XI Aneksa I, kao i odredaba Aneksa Ib iz Priloga 1. ovog pravilnika, koje se primenjuju od 1. januara 2027. godine.
 
+## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmeni Pravilnika o sertifikaciji vazduhoplova i organizacija za projektovanje i proizvodnju ("Sl. glasnik RS", br. 130/2026)
+
+###### Član 2
+
+<a id="izm-130-2026-cl2-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+<a id="izm-130-2026-cl2-st2"></a>Prilozi
+
+<a id="izm-130-2026-cl2-st3"></a>Prilog 1 – Uredba Komisije (EU) br. 748/2012 od 3. avgusta 2012. godine kojom se utvrđuju sprovedbena pravila za sertifikaciju u oblasti plovidbenosti i zaštite životne sredine ili za izjavu o usaglašenosti vazduhoplova i sa njima povezanih proizvoda, delova, uređaja, jedinica za upravljanje i praćenje i komponenti jedinice za upravljanje i praćenje, kao i za zahteve u pogledu osposobljenosti organizacija za projektovanje i proizvodnju (izmenjena)
+
+<a id="izm-130-2026-cl2-st4"></a>Prilog 2 – Dopunski uslovi za primenu Uredbe Komisije (EU) br. 748/2012 u Republici Srbiji
+
 ## Potpis i prilozi (posle člana 6)
 
 Broj 5/1-01-0006/2025-0001
@@ -97,9 +109,3 @@ U Beogradu, 2. juna 2025. godine
 Direktorka,
 
 Mirjana Čizmarov, s.r.
-
-Prilozi
-
-Prilog 1 – Uredba Komisije (EU) br. 748/2012 od 3. avgusta 2012. godine kojom se utvrđuju sprovedbena pravila za sertifikaciju u oblasti plovidbenosti i zaštite životne sredine ili za izjavu o usaglašenosti vazduhoplova i sa njima povezanih proizvoda, delova, uređaja, jedinica za upravljanje i praćenje i komponenti jedinice za upravljanje i praćenje, kao i za zahteve u pogledu osposobljenosti organizacija za projektovanje i proizvodnju (izmenjena)
-
-Prilog 2 – Dopunski uslovi za primenu Uredbe Komisije (EU) br. 748/2012 u Republici Srbiji
