@@ -1,0 +1,74 @@
+{
+  "id": "dinarski-iznosi-mesecnih-zarada-iz-clana-15v-st-5-i-6-zakona-o-porezu-na-dohodak-gradjana-2026",
+  "naziv": "Dinarski iznosi mesečnih zarada iz člana 15v st. 5. i 6. Zakona o porezu na dohodak građana, za 2027. godinu",
+  "vrsta": "dinarski",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "12a",
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/333ff66c-1f12-406f-83ee-62760d0df330",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/333ff66c-1f12-406f-83ee-62760d0df330?lawActId=440957",
+    "pis_guid": "333ff66c-1f12-406f-83ee-62760d0df330",
+    "pis_id": 440957,
+    "verzija_guid": "0b1f0b5d-16bf-46e2-96c3-a4278435a9b7",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2026/129/1",
+    "glasnici_u_pis": [
+      "129/2026"
+    ],
+    "preuzeto": "2026-12-28",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "382534312a790664ef2001a19c25f97e0dba9ba2d3e60035e610ed0267e832f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}
