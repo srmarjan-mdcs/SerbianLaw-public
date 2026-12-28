@@ -1,0 +1,77 @@
+{
+  "id": "iznos-najnize-mesecne-osnovice-doprinosa-za-obavezno-socijalno-osiguranje-za-2027-godinu",
+  "naziv": "Iznos najniže mesečne osnovice doprinosa za obavezno socijalno osiguranje za 2027. godinu",
+  "vrsta": "iznos",
+  "donosilac": "Ministar finansija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "37"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc9ff46f-4fd6-4313-8615-bc3b74001927",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc9ff46f-4fd6-4313-8615-bc3b74001927?lawActId=440930",
+    "pis_guid": "dc9ff46f-4fd6-4313-8615-bc3b74001927",
+    "pis_id": 440930,
+    "verzija_guid": "f139754e-79aa-40fd-b8cf-bf7a6f2ce62f",
+    "eli": "/eli/rep/sgrs/ministarstva/iznos/2026/123/1",
+    "glasnici_u_pis": [
+      "123/2026"
+    ],
+    "preuzeto": "2026-12-25",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15dc7790d72f44ea1e52915b66acee5523ac522497c7fa2fa891c77806351aed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}
