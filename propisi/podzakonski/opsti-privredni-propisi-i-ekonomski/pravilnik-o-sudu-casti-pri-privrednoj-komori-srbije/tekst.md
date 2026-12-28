@@ -6,7 +6,7 @@ PRAVILNIK
 
 o Sudu časti pri Privrednoj komori Srbije
 
-"Službeni glasnik RS", broj 114 od 20. decembra 2017.
+"Službeni glasnik RS", br. 114 od 20. decembra 2017, 130 od 22. decembra 2026.
 
 ### I. OPŠTE ODREDBE
 
@@ -97,6 +97,10 @@ o Sudu časti pri Privrednoj komori Srbije
 <a id="cl14-st1"></a>Tužilac prima prijave o učinjenim povredama, podnosi zahtev za utvrđivanje povrede dobrih poslovnih običaja i poslovnog morala (u daljem tekstu: zahtev), zastupa zahtev pred Sudom časti, izjavljuje prigovor na prvostepenu odluku Suda časti i vrši druge radnje predviđene ovim pravilnikom.
 
 <a id="cl14-st2"></a>Tužilac je nezavisan i samostalan u pokretanju postupka.
+
+<a id="cl14-st3"></a>Tužilac nije nadležan da postupa po prijavama potrošača i vlasnika posebnih delova zgrade.
+
+<a id="cl14-st4"></a>Iz oblasti stanovanja, Tužilac postupa po prijavama koje podnose stambene zajednice, privredni subjekti, državni i inspekcijski organi i drugi organi javne vlasti.
 
 ###### Član 15
 
@@ -524,6 +528,8 @@ o Sudu časti pri Privrednoj komori Srbije
 
 <a id="cl69-st2"></a>Ako je zahtev odbačen, ili je postupak obustavljen, ili je utvrđeno da privredni subjekat nije učinio povredu dobrih poslovnih običaja i poslovnog morala, troškove postupka snosi Komora.
 
+<a id="cl69-st3"></a>Privredni subjekat i podnosilac prijave snose svoje troškove zastupanja, bez obzira na ishod postupka.
+
 ### XII. IZVRŠENJE MERA
 
 ###### Član 70
@@ -559,6 +565,16 @@ o Sudu časti pri Privrednoj komori Srbije
 <a id="cl74-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije.”
 
 <a id="cl74-st2"></a>02.01 broj 18/5
+
+## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o dopunama Pravilnika o Sudu časti pri Privrednoj komori Srbije ("Sl. glasnik RS", br. 130/2026)
+
+###### Član 3
+
+<a id="izm-130-2026-cl3-st1"></a>Na sve podnete prijave po kojima još nije pokrenut postupak, kao i na postupke koji su već pokrenuti do dana stupanja na snagu ovog pravilnika, primenjivaće se odredbe Pravilnika koji je važio u vreme podnošenja prijave, odnosno pokretanja postupka.
+
+###### Član 4
+
+<a id="izm-130-2026-cl4-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
 ## Potpis i prilozi (posle člana 74)
 

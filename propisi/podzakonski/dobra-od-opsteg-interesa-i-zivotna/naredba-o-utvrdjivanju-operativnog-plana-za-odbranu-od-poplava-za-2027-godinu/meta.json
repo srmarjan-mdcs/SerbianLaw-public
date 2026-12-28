@@ -1,0 +1,71 @@
+{
+  "id": "naredba-o-utvrdjivanju-operativnog-plana-za-odbranu-od-poplava-za-2027-godinu",
+  "naziv": "Naredba o utvrđivanju Operativnog plana za odbranu od poplava za 2027. godinu",
+  "vrsta": "naredba",
+  "donosilac": "Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vodama",
+      "clanovi": [
+        "55"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "133/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "133/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0c690cb-7431-4c7d-b1a0-e8204a493488",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0c690cb-7431-4c7d-b1a0-e8204a493488?lawActId=440969",
+    "pis_guid": "e0c690cb-7431-4c7d-b1a0-e8204a493488",
+    "pis_id": 440969,
+    "verzija_guid": "05d746d5-ce4a-41c5-b26c-6cf530874c5a",
+    "eli": "/eli/rep/sgrs/ministarstva/naredba/2026/133/1",
+    "glasnici_u_pis": [
+      "133/2026"
+    ],
+    "preuzeto": "2026-12-28",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bb952a23cf93e9f640d315f02953b3c96991e283f99e905aaa4051687a28a1a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
