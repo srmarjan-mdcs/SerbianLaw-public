@@ -24,6 +24,7 @@ red u popisu ostaje star, pa ga sledeće praćenje ponovo nalazi. Pojedinačni a
 važećih propisa (npr. rešenja o imenovanju) se ne prate.
 
 `GET REG latestActs` (akti poslednjeg broja, 1 zahtev) služi samo za proveru da li ima novog broja.
+Prazna lista (viđena posle prekida rada PIS-a) znači da odgovor nije poznat, pa odlučuje pun popis.
 
 Izveštaj svakog praćenja je u `registar/pracenje/<datum>.md` i `.json`.
 
