@@ -35,6 +35,17 @@ class Popis(unittest.TestCase):
         self.assertEqual(pg.brojevi(["66/23020-10", "124/20026-6", "82/20269-11", "75/20232-3"]),
                          ["66/2020", "124/2026", "82/2026", "75/2023"])
 
+    def test_provera_novog_broja(self):
+        def izlaz(akti):
+            klijent = mock.Mock()
+            klijent.zahtev.return_value = mock.Mock(status=200, json=lambda: akti)
+            with mock.patch.object(pg, "_klijent", return_value=klijent), mock.patch("builtins.print"), \
+                    mock.patch.object(pg.pis, "ucitaj_jsonl", return_value=[red("a", ["129/2026-5"])]):
+                return pg.provera(Path("kes"))
+        self.assertEqual(izlaz([{"name": "Уредба: 129/2026-5"}]), 0)
+        self.assertEqual(izlaz([{"name": "Уредба: 129/2026-5"}, {"name": "Одлука: 130/2026-1"}]), 10)
+        self.assertEqual(izlaz([]), 3)  # prazna lista ne znači da nema novog broja
+
     def test_poredjenje(self):
         stari = [red("a", ["1/2020-3"]), red("a", ["1/2020-3"], oblast=2), red("b", ["2/2020-3"]), red("c", ["3/2020-1"])]
         novi = [red("a", ["1/2020-3", "129/2026-5"]), red("a", ["1/2020-3", "129/2026-5"], oblast=2),

@@ -8,7 +8,8 @@ Osveži korpus novim brojevima „Službenog glasnika RS“ i otvori PR. Uputstv
 1. Kreni od najnovijeg `main`-a, na novoj grani. Ako već postoji otvoren PR „[claude] Sl. glasnik RS …“,
    ne otvaraj drugi: javi da prethodni čeka spajanje i stani.
 2. `python3 alati/prati_glasnik.py provera`: izlaz 0 znači da nema novog broja (javi u jednoj rečenici i
-   stani), izlaz 10 da ima.
+   stani), izlaz 10 da ima. Izlaz 3 znači da nije poznato (PIS vraća praznu listu): nastavi korakom 3, a ako popis
+   ne nađe nijednu izmenu, javi da nema novog broja i stani.
 3. `python3 alati/prati_glasnik.py sve` (oko sat vremena, 1 zahtev na 5 s; pokreni u pozadini). Posle prekida
    ista komanda sa `--datum` prvog pokretanja nastavlja iz keša.
 4. Pročitaj `registar/pracenje/<datum>.md`. Za svaki akt sa neobično mnogo izmenjenih članova uporedi

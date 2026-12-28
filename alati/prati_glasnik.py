@@ -5,7 +5,8 @@ Izvor je besplatni registar PIS-a (isti kao za korpus). Registar uz svaki akt na
 se novi brojevi nalaze poređenjem svežeg popisa sa `registar/pis/popis.jsonl` (stanje do kog je korpus
 obrađen). Tok (svaki korak može posebno, prekid je bezbedan jer se nastavlja iz keša):
 
-  provera    1 zahtev: najnoviji akti registra; kaže ima li novog broja (izlaz 0 = nema, 10 = ima)
+  provera    1 zahtev: najnoviji akti registra; kaže ima li novog broja (izlaz 0 = nema, 10 = ima,
+             3 = nije poznato jer je PIS vratio praznu listu: tada odlučuje `popis`)
   popis      svež popis registra u kešu (412 zahteva, oko 45 min) i poređenje → izmene.json
   preuzmi    metapodaci, istorija verzija i tekst izmenjenih i novih akata (5 zahteva po aktu)
   primeni    bez mreže: registar, novi tekst u `propisi/`, raniji tekst izmenjenih članova u
@@ -136,8 +137,13 @@ def provera(kes: Path) -> int:
     o = k.zahtev("GET", pis.REG + "latestActs", kes=False)
     if o.status != 200:
         raise pis.NeocekivanOdgovor(f"latestActs: HTTP {o.status}")
-    najnoviji = max((b for a in o.json() for b in brojevi(a["name"].rsplit(":", 1)[-1].split(","))), key=kljuc_broja)
     obradjen = najnoviji_broj(pis.ucitaj_jsonl(POPIS))
+    svi = [b for a in o.json() for b in brojevi(a["name"].rsplit(":", 1)[-1].split(","))]
+    if not svi:  # viđeno posle prekida rada PIS-a (28. 12. 2026); prazna lista ne znači da nema novog broja
+        print(f"PIS je vratio praznu listu poslednjih akata, pa nije poznato ima li novog broja; korpus je obrađen "
+              f"zaključno sa {obradjen}. Pokreni `popis`: poredi ceo registar.")
+        return 3
+    najnoviji = max(svi, key=kljuc_broja)
     print(f"najnoviji broj u registru PIS-a: {najnoviji}; korpus je obrađen zaključno sa {obradjen}")
     return 10 if kljuc_broja(najnoviji) > kljuc_broja(obradjen) else 0
 
