@@ -6,7 +6,7 @@ ODLUKU
 
 o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. tač. 1), 2) i 3) Zakona o akcizama
 
-"Službeni glasnik RS", br. 87 od 11. septembra 2026, 90 od 18. septembra 2026, 92 od 25. septembra 2026, 95 od 2. oktobra 2026, 96 od 9. oktobra 2026, 98 od 16. oktobra 2026, 101 od 23. oktobra 2026, 30. oktobra 2026, 109 od 6. novembra 2026, 112 od 13. novembra 2026, 115 od 20. novembra 2026, 120 od 27. novembra 2026, 121 od 4. decembra 2026.
+"Službeni glasnik RS", br. 87 od 11. septembra 2026, 90 od 18. septembra 2026, 92 od 25. septembra 2026, 95 od 2. oktobra 2026, 96 od 9. oktobra 2026, 98 od 16. oktobra 2026, 101 od 23. oktobra 2026, 30. oktobra 2026, 109 od 6. novembra 2026, 112 od 13. novembra 2026, 115 od 20. novembra 2026, 120 od 27. novembra 2026, 121 od 4. decembra 2026, 123 od 11. decembra 2026, 129 od 18. decembra 2026, 134 od 25. decembra 2026.
 
 ###### Tačka 1
 
@@ -30,7 +30,7 @@ o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. ta�
 
 ###### Tačka 2
 
-<a id="tac-2-st1"></a>Ova odluka primenjuje se počev od 14. septembra 2026. godine zaključno sa 13. decembrom 2026. godine.
+<a id="tac-2-st1"></a>Ova odluka primenjuje se počev od 14. septembra 2026. godine zaključno sa 3. januarom 2027. godine.
 
 ###### Tačka 3
 
@@ -95,5 +95,17 @@ Odluka o izmeni Odluke o privremenom smanjenju iznosa akciza na derivate nafte i
 2. Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
 
 Odluka o izmeni Odluke o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. tač. 1), 2) i 3) Zakona o akcizama: „Službeni glasnik RS”, broj 121/2026-3
+
+2. Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
+
+Odluka o izmeni Odluke o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. tač. 1), 2) i 3) Zakona o akcizama: „Službeni glasnik RS”, broj 123/2026-3
+
+2. Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
+
+Odluka o izmeni Odluke o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. tač. 1), 2) i 3) Zakona o akcizama: „Službeni glasnik RS”, broj 129/2026-9
+
+2. Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
+
+Odluka o izmeni Odluke o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. tač. 1), 2) i 3) Zakona o akcizama: „Službeni glasnik RS”, broj 134/2026-11
 
 2. Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.

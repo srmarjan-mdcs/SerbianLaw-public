@@ -6,7 +6,7 @@ ODLUKU
 
 o sezonskim stopama carine na uvoz određenih poljoprivrednih proizvoda
 
-„Službeni glasnik RS”, br. 27 od 12. aprila 2019, 29 od 19. aprila 2019, 132 od 30. decembra 2021, 141 od 23. decembra 2022, 112 od 15. decembra 2023, 104 od 25. decembra 2024.
+„Službeni glasnik RS”, br. 27 od 12. aprila 2019, 29 od 19. aprila 2019, 132 od 30. decembra 2021, 141 od 23. decembra 2022, 112 od 15. decembra 2023, 104 od 25. decembra 2024, 134 od 25. decembra 2026.
 
 ###### Tačka 1
 
@@ -682,7 +682,7 @@ o sezonskim stopama carine na uvoz određenih poljoprivrednih proizvoda
 
 <a id="tac-2-st334"></a>0809
 
-<a id="tac-2-st335"></a>Kajsije, trešnje i višnje, breskve (uključujući nektarine), šljive i divlje šljive, sveže:
+<a id="tac-2-st335"></a>Kajsije, trešnje i višnje, breskve (uključujući nektarine), šljive i trnjine, sveže
 
 <a id="tac-2-st336"></a>0809 10 00 00
 
@@ -754,41 +754,41 @@ o sezonskim stopama carine na uvoz određenih poljoprivrednih proizvoda
 
 <a id="tac-2-st370"></a>0809 40
 
-<a id="tac-2-st371"></a>- Šljive i divlje šljive:
+<a id="tac-2-st371"></a>- Šljive i trnjine:
 
-<a id="tac-2-st372"></a>0809 40 05 00
+<a id="tac-2-st372"></a>0809 40 05
 
-<a id="tac-2-st373"></a>- - šljive
+<a id="tac-2-st373"></a>- - šljive:
 
-<a id="tac-2-st374"></a>od 1. avgusta do 30. novembra
+<a id="tac-2-st374"></a>0809 40 05 10
 
-<a id="tac-2-st375"></a>20%
+<a id="tac-2-st375"></a>- - - šljive vrste Prunus Domestica
 
-<a id="tac-2-st376"></a>20%
+<a id="tac-2-st376"></a>od 1. avgusta do 30. novembra
 
-<a id="tac-2-st377"></a>0809 40 90 00
+<a id="tac-2-st377"></a>20%
 
-<a id="tac-2-st378"></a>- - divlje šljive
+<a id="tac-2-st378"></a>20%
 
-<a id="tac-2-st379"></a>od 1. avgusta do 30. novembra
+<a id="tac-2-st379"></a>0809 40 05 90
 
-<a id="tac-2-st380"></a>20%
+<a id="tac-2-st380"></a>- - - ostale
 
-<a id="tac-2-st381"></a>0%
+<a id="tac-2-st381"></a>od 1. avgusta do 30. novembra
 
-<a id="tac-2-st382"></a>0810
+<a id="tac-2-st382"></a>20%
 
-<a id="tac-2-st383"></a>Ostalo voće, sveže:
+<a id="tac-2-st383"></a>0%
 
-<a id="tac-2-st384"></a>0810 10 00 00
+<a id="tac-2-st384"></a>0809 40 90 00
 
-<a id="tac-2-st385"></a>- Jagode
+<a id="tac-2-st385"></a>- - trnjine
 
-<a id="tac-2-st386"></a>od 15. maja do 30. juna
+<a id="tac-2-st386"></a>od 1. avgusta do 30. novembra
 
 <a id="tac-2-st387"></a>20%
 
-<a id="tac-2-st388"></a>20%
+<a id="tac-2-st388"></a>0%
 
 ###### Tačka 3
 
@@ -835,3 +835,7 @@ Odluka o izmeni Odluke o sezonskim stopama carine na uvoz određenih poljoprivre
 Odluka o izmeni Odluke o sezonskim stopama carine na uvoz određenih poljoprivrednih proizvoda: "Službeni glasnik RS", broj 104/2024-3
 
 2. Ova odluka stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2025. godine.
+
+Odluka o izmenama Odluke o sezonskim stopama carine na uvoz određenih poljoprivrednih proizvoda: "Službeni glasnik RS", broj 134/2026-11
+
+2. Ova odluka stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2027. godine.

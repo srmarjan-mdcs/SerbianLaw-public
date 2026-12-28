@@ -4,7 +4,7 @@ Savet Agencije za energetiku Republike Srbije, na 195. sednici od 31. oktobra 20
 
 ODLUKU
 
-"Službeni glasnik RS", br. 105 od 2. novembra 2012, 84 od 24. septembra 2013, 87 od 4. oktobra 2013, 143 od 26. decembra 2014, 65 od 24. jula 2015, 109 od 25. decembra 2015, 98 od 8. decembra 2016, 99 od 18. decembra 2018, 158 od 29. decembra 2020, 71 od 15. jula 2021, 141 od 23. decembra 2022, 101 od 20. decembra 2024, 74 od 21. avgusta 2025.
+"Službeni glasnik RS", br. 105 od 2. novembra 2012, 84 od 24. septembra 2013, 87 od 4. oktobra 2013, 143 od 26. decembra 2014, 65 od 24. jula 2015, 109 od 25. decembra 2015, 98 od 8. decembra 2016, 99 od 18. decembra 2018, 158 od 29. decembra 2020, 71 od 15. jula 2021, 141 od 23. decembra 2022, 101 od 20. decembra 2024, 74 od 21. avgusta 2025, 134 od 25. decembra 2026.
 
 ###### Tačka 1
 
@@ -51,6 +51,10 @@ Odluka o izmenama Metodologije za određivanje cene pristupa sistemu za distribu
 Odluka o izmenama Metodologije za određivanje cene pristupa sistemu za distribuciju električne energije: "Službeni glasnik RS", broj 158/2020-237
 
 2. Ovu odluku objaviti u „Službenom glasniku Republike Srbije” i ona stupa na snagu i primenjuje se od 1. januara 2021. godine.
+
+Odluka o izmeni Metodologije za određivanje cene pristupa sistemu za distribuciju električne energije: "Službeni glasnik RS", broj 134/2026-220
+
+2. Ova odluka stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
 METODOLOGIJA ZA ODREĐIVANJE CENE PRISTUPA SISTEMU ZA DISTRIBUCIJU ELEKTRIČNE ENERGIJE
 
@@ -944,6 +948,6 @@ Ako operator sistema odbije zahtev korisnika sistema za povećanje odobrene snag
 
 Do 31. decembra 2024. godine, na zahtev korisnika sistema iz poglavlja V. tač.1) i 2) ove metodologije iz kategorije Potrošnja na srednjem naponu i Potrošnja na niskom naponu, obračunavaće se aktivna snaga koja je manja od odobrene snage utvrđene u skladu sa odeljkom VI.1. ove metodologije, pri čemu se svako prekoračenje tako zahtevane snage koja je manja od odobrene snage, obračunava po tarifi „prekomerna snaga”. Nova promena aktivne snage može se zahtevati posle isteka 12 meseci od prethodne promene, s tim da zahtevana snaga ne može biti veća od odobrene snage utvrđene u skladu sa odeljkom VI.1. ove metodologije. Od 1. januara 2025. godine ovim korisnicima će se po tarifi „odobrena snaga” obračunavati aktivna snaga koja je jednaka odobrenoj snazi utvrđenoj u skladu sa odeljkom VI.1 ove metodologije
 
-U periodu od dana stupanja na snagu ove metodologije do 31. decembra 2026. godine, korisnicima sistema iz kategorije Široka potrošnja – grupa kupaca Domaćinstvo, za objekte sa trofaznim priključkom za koje je odobrena snaga od 11,04 kW ali najviše 17,25 kW, aktivna snaga će se obračunavati za 11,04 kW, a ako je mesečna potrošnja aktivne energije u objektu do 350 kWh, aktivna snaga za taj kalendarski mesec obračunavaće se za 6,9 kW, s tim što se mesečna potrošnja aktivne energije određuje shodnom primenom metodologije kojom se uređuje obrazovanje cene električne energije za javno snabdevanje.
+U periodu od dana stupanja na snagu ove metodologije do 31. decembra 2028. godine, korisnicima sistema iz kategorije Široka potrošnja – grupa kupaca Domaćinstvo, za objekte sa trofaznim priključkom za koje je odobrena snaga od 11,04 kW ali najviše 17,25 kW, aktivna snaga će se obračunavati za 11,04 kW, a ako je mesečna potrošnja aktivne energije u objektu do 350 kWh, aktivna snaga za taj kalendarski mesec obračunavaće se za 6,9 kW, s tim što se mesečna potrošnja aktivne energije određuje shodnom primenom metodologije kojom se uređuje obrazovanje cene električne energije za javno snabdevanje.
 
 Izuzetno od odredbe stava 5. ovog poglavlja, korisnik sistema kome je do 31. decembra 2022. godine obračunavana aktivna snaga na način i pod uslovima utvrđen tim stavom, može do 28. februara 2023. godine zahtevati obračun aktivne snage u iznosu odobrene snage utvrđene u skladu sa odeljkom VI.1. ove metodologije, bez obzira da li je proteklo 12 meseci od prethodne promene.

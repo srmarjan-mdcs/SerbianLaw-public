@@ -110,19 +110,25 @@
       "opis": null,
       "uloga": "izmene",
       "datum_objave": "2026-11-27"
+    },
+    {
+      "broj": "134/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-25"
     }
   ],
   "verzija": {
-    "zakljucno_sa": "120/2026",
+    "zakljucno_sa": "134/2026",
     "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
   },
   "izvor": {
     "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
     "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7826b540-a2f0-4bad-a5f3-96dc5bc0903a",
-    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7826b540-a2f0-4bad-a5f3-96dc5bc0903a?lawActId=440895",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7826b540-a2f0-4bad-a5f3-96dc5bc0903a?lawActId=440979",
     "pis_guid": "7826b540-a2f0-4bad-a5f3-96dc5bc0903a",
-    "pis_id": 440895,
-    "verzija_guid": "79698039-5fd4-4747-9975-d203778c5149",
+    "pis_id": 440979,
+    "verzija_guid": "5097993b-b000-4aef-9f3c-b947b1a31447",
     "eli": null,
     "glasnici_u_pis": [
       "105/2025",
@@ -137,11 +143,12 @@
       "79/2026",
       "92/2026",
       "105/2026",
-      "120/2026"
+      "120/2026",
+      "134/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-28",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "dab7d434d3e9c209ddd906d4e5c3a9df6672a93acac85dfa10fd5fe8630b5a05",
+    "sha256_izvorni_txt": "cf9efe2846f5cfe3b6205029551006b3a74cfd4e2c90a4b5768ea9025ec9bac9",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -156,7 +163,7 @@
   "problem": [
     {
       "kod": "glasnik_razlika",
-      "opis": "zaglavlje teksta: 22/2026, 23/2026, 26/2026, 31/2026, 40/2026, 50/2026, 60/2026, 71/2026, 79/2026, 92/2026, 105/2026, 120/2026; registar: 105/2025, 22/2026, 23/2026, 26/2026, 31/2026, 40/2026, 50/2026, 60/2026, 71/2026, 79/2026, 92/2026, 105/2026, 120/2026"
+      "opis": "zaglavlje teksta: 22/2026, 23/2026, 26/2026, 31/2026, 40/2026, 50/2026, 60/2026, 71/2026, 79/2026, 92/2026, 105/2026, 120/2026, 134/2026; registar: 105/2025, 22/2026, 23/2026, 26/2026, 31/2026, 40/2026, 50/2026, 60/2026, 71/2026, 79/2026, 92/2026, 105/2026, 120/2026, 134/2026"
     }
   ]
 }

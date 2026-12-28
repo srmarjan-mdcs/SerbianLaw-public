@@ -1,0 +1,66 @@
+{
+  "id": "odluka-o-utvrdjivanju-konacnog-broja-biraca-u-republici-srbiji-za-izbore-za-predsednika-re",
+  "naziv": "Odluka o utvrđivanju konačnog broja birača u Republici Srbiji za izbore za predsednika Republike, raspisane za 27. decembar 2026. godine",
+  "vrsta": "odluka",
+  "donosilac": "Republička izborna komisija",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zjbs",
+      "clanovi": [
+        "20"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "134/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "134/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56f0ad35-aff3-416a-9c5a-14b18d1d2513",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56f0ad35-aff3-416a-9c5a-14b18d1d2513?lawActId=440976",
+    "pis_guid": "56f0ad35-aff3-416a-9c5a-14b18d1d2513",
+    "pis_id": 440976,
+    "verzija_guid": "7850101a-6faa-4a11-a316-5cf4713ce62e",
+    "eli": "/eli/rep/sgrs/izbornakomisija/odluka/2026/134/1",
+    "glasnici_u_pis": [
+      "134/2026"
+    ],
+    "preuzeto": "2026-12-28",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59f78f85bc353f879202cc7fb495624e9ef7f4bc46a48b4ddb6c9f5711d4def2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

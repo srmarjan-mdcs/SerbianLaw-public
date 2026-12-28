@@ -6,7 +6,7 @@ POSLOVNIK
 
 o radu Ustavnog suda
 
-"Službeni glasnik RS", broj 103 od 26. novembra 2013.
+"Službeni glasnik RS", br. 103 od 26. novembra 2013, 134 od 25. decembra 2026.
 
 ### I. OSNOVNE ODREDBE
 
@@ -446,7 +446,17 @@ o radu Ustavnog suda
 
 <a id="cl40-st4"></a>Podnesci i prilozi se predaju Ustavnom sudu u tri primerka.
 
-<a id="cl40-st5"></a>Elektronska pošta, pismena dostavljena telefaksom i telegrami upućeni Sudu ne smatraju se podnescima kojima se pokreće postupak, odnosno inicira pokretanje postupka pred Sudom.
+<a id="cl40-st5"></a>Prijem elektronskih podnesaka vrši se preko jedinstvene pristupne tačke uslugama elektronske uprave do uspostavljanja veb portala Suda.
+
+<a id="cl40-st6"></a>Elektronski podnesak podnosi se na propisanom elektronskom obrascu.
+
+<a id="cl40-st7"></a>Prilozi koji se dostavljaju uz elektronski podnesak podnose se u obliku digitalizovanog dokumenta koji nije izvorno elektronski ili u obliku elektronskog dokumenta koji je izvorno nastao u elektronskoj formi, u skladu sa tehničkim uslovima i korisničkim uputstvom.
+
+<a id="cl40-st8"></a>Elektronski podnesak smatra se podnetim u trenutku kada je evidentiran na prijemnom portalu iz stava 5. ovog člana (u daljem tekstu: Portal), o čemu podnosilac dobija automatsku poruku kojom se potvrđuje prijem na Portalu, a koja sadrži datum i vreme prijema i jedinstveni identifikacioni broj.
+
+<a id="cl40-st9"></a>Sud objavljuje na svojoj veb prezentaciji obaveštenje o mogućnosti podnošenja elektronskog podneska i o načinu na koji se to čini, obaveštenje o tehničkim uslovima za korišćenje Portala i korisničko uputstvo.
+
+<a id="cl40-st10"></a>Elektronski dokument koji nije podnet na način propisan u st. 5–9. ovog člana, kao i druga elektronska pošta, pismena dostavljena telefaksom i telegrami upućeni Sudu ne smatraju se podnescima kojima se pokreće postupak, odnosno inicira pokretanje postupka pred Sudom.
 
 ###### Član 41 – Raspoređivanje predmeta
 
@@ -493,6 +503,16 @@ o radu Ustavnog suda
 <a id="cl44-st1"></a>U prethodnom postupku se ispituje urednost i dopuštenost podnesaka kojima se pokreće ili inicira postupak pred Sudom, dostavljaju akti o pokretanju postupka, odnosno inicijative na odgovor i mišljenje, prikupljaju potrebni podaci, obaveštenja i dokazi u cilju provere navoda iz inicijative za pokretanje postupka za ocenu ustavnosti ili zakonitosti i preduzimaju druge procesne radnje od značaja za odlučivanje Suda.
 
 <a id="cl44-st2"></a>Prethodni postupak vodi sudija izvestilac, kome u vođenju postupka i preduzimanju radnji pomaže obrađivač predmeta.
+
+###### Član 44a – Elektronska komunikacija sa strankama
+
+<a id="cl44a-st1"></a>Ako je postupak pred Sudom pokrenut podnošenjem elektronskog podneska i ako je podnosilac u podnesku naznačio da je saglasan da sa Sudom dalje elektronski komunicira, dalja komunikacija sa podnosiocem obavlja se preko informaciono-komunikacione mreže na kojoj se nalazi Portal, na način propisan odredbama zakona kojim su uređeni elektronska uprava, elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.
+
+<a id="cl44a-st2"></a>Elektronski dokument koji povodom primljenog elektronskog podneska Sud dostavlja podnosiocu preko Portala potpisuje se kvalifikovanim elektronskim pečatom Suda, u skladu sa zakonom kojim se uređuje pečat državnih i drugih organa i aktom Suda o kancelarijskom poslovanju.
+
+<a id="cl44a-st3"></a>Ako elektronski dokument koji je poslat podnosiocu nije čitljiv, on može da zahteva da mu taj dokument bude upućen u drugom pogodnom obliku. Ako elektronski dokument koji je poslat Sudu nije čitljiv ili ima drugi nedostatak koji sprečava njegovu upotrebu u postupku, Sud će da zahteva da podnosilac taj dokument podnese u drugom pogodnom obliku u roku koji Sud odredi i obaveštava podnosioca da će se, ako ne postupi u datom roku, smatrati da dokument nije ni podnet.
+
+<a id="cl44a-st4"></a>Ako elektronska komunikacija iz stava 1. ovog člana nije moguća zbog toga što postoje prepreke tehničke prirode, Sud će nastaviti dalju komunikaciju sa podnosiocem u papirnom obliku, uz navođenje razloga zbog kojih nije mogla biti ostvarena elektronska komunikacija.
 
 ###### Član 45 – Prethodno ispitivanje podneska
 
@@ -905,7 +925,7 @@ o radu Ustavnog suda
 
 ###### Član 92 – Dostavljanje odluke
 
-<a id="cl92-st1"></a>Učesnicima u postupku dostavlja se pismeni otpravak odluke, rešenja i zaključka, koji overava obrađivač predmeta, odnosno ovlašćeni državni službenik, po pravilu, u roku od 30 dana od dana donošenja.
+<a id="cl92-st1"></a>Učesnicima u postupku dostavlja se pismeni, odnosno elektronski otpravak odluke, rešenja i zaključka, koji overava obrađivač predmeta, odnosno ovlašćeni državni službenik, po pravilu, u roku od 30 dana od dana donošenja.
 
 <a id="cl92-st2"></a>Odluka Suda kojom je utvrđeno pravo na naknadu nematerijalne ili materijalne štete dostavlja se i organu nadležnom za isplatu.
 
@@ -1036,6 +1056,338 @@ o radu Ustavnog suda
 <a id="cl112-st1"></a>Ovaj poslovnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
 <a id="cl112-st2"></a>Su. broj 696/1
+
+## Odredbe koje nisu unete u prečišćen tekst: Odluka o izmenama i dopunama Poslovnika o radu Ustavnog suda ("Sl. glasnik RS", br. 134/2026)
+
+###### Član 4
+
+<a id="izm-134-2026-cl4-st1"></a>Spoljna forma prikaza elektronskog obrasca ustavne žalbe priložena je uz ovu odluku i čini njen sastavni deo.
+
+###### Član 5
+
+<a id="izm-134-2026-cl5-st1"></a>Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se danom početka primene člana 1. Zakona o dopunama Zakona o Ustavnom sudu („Službeni glasnik RS”, broj 63/26).
+
+<a id="izm-134-2026-cl5-st2"></a>Podnesak Ustavnom sudu – ustavna žalba
+
+<a id="izm-134-2026-cl5-st3"></a>Zahtev broj:
+
+<a id="izm-134-2026-cl5-st4"></a>Datum podnošenja zahteva:
+
+<a id="izm-134-2026-cl5-st5"></a>Podaci o prijavljenom korisniku
+
+<a id="izm-134-2026-cl5-st6"></a>JMBG:
+
+<a id="izm-134-2026-cl5-st7"></a>Ime i prezime:
+
+<a id="izm-134-2026-cl5-st8"></a>Elektronska pošta:
+
+<a id="izm-134-2026-cl5-st9"></a>MB:
+
+<a id="izm-134-2026-cl5-st10"></a>PIB:
+
+<a id="izm-134-2026-cl5-st11"></a>Naziv:
+
+<a id="izm-134-2026-cl5-st12"></a>Zahtev podneo
+
+<a id="izm-134-2026-cl5-st13"></a>Ime i prezime:
+
+<a id="izm-134-2026-cl5-st14"></a>* Prikazana polja u sekciji Podaci o prijavljenom korisniku se dinamički prikazuju u odnosu na ulogu podnosioca odnosno prijavljenog korisnika.
+
+<a id="izm-134-2026-cl5-st15"></a>Svojstvo lica koje podnosi podnesak: Lično / Punomoćnik / Punomoćnik advokat/ Staratelj/zakonski zastupnik/ Za svoje pravno lice
+
+<a id="izm-134-2026-cl5-st16"></a>Tip organa koji podnosi ustavnu žalbu: Poverenik za zaštitu ravnopravnosti/ Organ javne uprave u svoje ime, Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti, Zaštitnik građana.
+
+<a id="izm-134-2026-cl5-st17"></a>* Prikazane vrednosti u sekciji Svojstvo lica koje podnosi podnesak/ Tip organa koji podnosi ustavnu žalbu se dinamički prikazuju u odnosu na izabrano svojstvo
+
+<a id="izm-134-2026-cl5-st18"></a>I. PODACI O PODNOSIOCU USTAVNE ŽALBE
+
+<a id="izm-134-2026-cl5-st19"></a>Podnosioci ustavne žalbe - ** u slučaju da ih ima više
+
+<a id="izm-134-2026-cl5-st20"></a>Podnosilac ustavne žalbe
+
+<a id="izm-134-2026-cl5-st21"></a>Tip podnosioca ustavne žalbe:
+
+<a id="izm-134-2026-cl5-st22"></a>Tip fizičkog lica:
+
+<a id="izm-134-2026-cl5-st23"></a>Jedinstveni matični broj građana (JMBG):
+
+<a id="izm-134-2026-cl5-st24"></a>EBS / privremeni broj / broj pasoša:
+
+<a id="izm-134-2026-cl5-st25"></a>JMBG / EBS:
+
+<a id="izm-134-2026-cl5-st26"></a>Ime:
+
+<a id="izm-134-2026-cl5-st27"></a>Prezime:
+
+<a id="izm-134-2026-cl5-st28"></a>Adresa prebivališta / boravišta
+
+<a id="izm-134-2026-cl5-st29"></a>Opština:
+
+<a id="izm-134-2026-cl5-st30"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st31"></a>Ulica:
+
+<a id="izm-134-2026-cl5-st32"></a>Kućni broj:
+
+<a id="izm-134-2026-cl5-st33"></a>Sprat:
+
+<a id="izm-134-2026-cl5-st34"></a>Broj stana:
+
+<a id="izm-134-2026-cl5-st35"></a>Adresa (slobodan unos):
+
+<a id="izm-134-2026-cl5-st36"></a>Poštanski fah:
+
+<a id="izm-134-2026-cl5-st37"></a>Broj telefona (primer kod pozivnog broja +381xx xxxx xxx):
+
+<a id="izm-134-2026-cl5-st38"></a>Elektronska pošta:
+
+<a id="izm-134-2026-cl5-st39"></a>Tip pravnog lica:
+
+<a id="izm-134-2026-cl5-st40"></a>Matični broj (MB):
+
+<a id="izm-134-2026-cl5-st41"></a>Poslovno ime:
+
+<a id="izm-134-2026-cl5-st42"></a>Poreski identifikacioni broj (PIB):
+
+<a id="izm-134-2026-cl5-st43"></a>Identifikacioni broj pravnog lica (registracioni broj firme / poreski broj):
+
+<a id="izm-134-2026-cl5-st44"></a>Sedište:
+
+<a id="izm-134-2026-cl5-st45"></a>Sedište / Grad:
+
+<a id="izm-134-2026-cl5-st46"></a>Status pravnog lica:
+
+<a id="izm-134-2026-cl5-st47"></a>Zakonski zastupnik:
+
+<a id="izm-134-2026-cl5-st48"></a>Izbor organa:
+
+<a id="izm-134-2026-cl5-st49"></a>Naziv organa:
+
+<a id="izm-134-2026-cl5-st50"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st51"></a>Naziv organa - ručni unos:
+
+<a id="izm-134-2026-cl5-st52"></a>PODACI O ZAKONSKOM ZASTUPNIKU
+
+<a id="izm-134-2026-cl5-st53"></a>Adresa prebivališta ili boravišta staratelja/zakonskog zastupnika
+
+<a id="izm-134-2026-cl5-st54"></a>Opština:
+
+<a id="izm-134-2026-cl5-st55"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st56"></a>Ulica:
+
+<a id="izm-134-2026-cl5-st57"></a>Kućni broj:
+
+<a id="izm-134-2026-cl5-st58"></a>Sprat:
+
+<a id="izm-134-2026-cl5-st59"></a>Broj stana:
+
+<a id="izm-134-2026-cl5-st60"></a>Adresa (slobodan unos):
+
+<a id="izm-134-2026-cl5-st61"></a>Poštanski fah:
+
+<a id="izm-134-2026-cl5-st62"></a>Broj telefona staratelja/zakonskog zastupnika (primer kod pozivnog broja +381xx xxxx xxx):
+
+<a id="izm-134-2026-cl5-st63"></a>Elektronska pošta staratelja/zakonskog zastupnika:
+
+<a id="izm-134-2026-cl5-st64"></a>PODACI O PRAVNOM LICU
+
+<a id="izm-134-2026-cl5-st65"></a>Adresa sedišta
+
+<a id="izm-134-2026-cl5-st66"></a>Opština:
+
+<a id="izm-134-2026-cl5-st67"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st68"></a>Ulica:
+
+<a id="izm-134-2026-cl5-st69"></a>Kućni broj:
+
+<a id="izm-134-2026-cl5-st70"></a>Sprat:
+
+<a id="izm-134-2026-cl5-st71"></a>Broj stana:
+
+<a id="izm-134-2026-cl5-st72"></a>Broj telefona (primer kod pozivnog broja +381xx xxxx xxx):
+
+<a id="izm-134-2026-cl5-st73"></a>PODACI ORGANA
+
+<a id="izm-134-2026-cl5-st74"></a>Adresa sedišta
+
+<a id="izm-134-2026-cl5-st75"></a>Opština:
+
+<a id="izm-134-2026-cl5-st76"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st77"></a>Ulica:
+
+<a id="izm-134-2026-cl5-st78"></a>Kućni broj:
+
+<a id="izm-134-2026-cl5-st79"></a>Sprat:
+
+<a id="izm-134-2026-cl5-st80"></a>Broj stana:
+
+<a id="izm-134-2026-cl5-st81"></a>Broj telefona (primer kod pozivnog broja +381xx xxxx xxx):
+
+<a id="izm-134-2026-cl5-st82"></a>Elektronska pošta:
+
+<a id="izm-134-2026-cl5-st83"></a>* Prikazana polja i vrednosti u sekciji I PODACI O PODNOSIOCU USTAVNE ŽALBE se dinamički prikazuju u odnosu na tip podnosioca
+
+<a id="izm-134-2026-cl5-st84"></a>PODACI O PUNOMOĆNIKU
+
+<a id="izm-134-2026-cl5-st85"></a>Legitimacija punomoćnika advokata:
+
+<a id="izm-134-2026-cl5-st86"></a>Adresa prebivališta/boravišta punomoćnika
+
+<a id="izm-134-2026-cl5-st87"></a>Opština:
+
+<a id="izm-134-2026-cl5-st88"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st89"></a>Ulica:
+
+<a id="izm-134-2026-cl5-st90"></a>Kućni broj:
+
+<a id="izm-134-2026-cl5-st91"></a>Sprat:
+
+<a id="izm-134-2026-cl5-st92"></a>Broj stana:
+
+<a id="izm-134-2026-cl5-st93"></a>Adresa (slobodan unos):
+
+<a id="izm-134-2026-cl5-st94"></a>Poštanski fah:
+
+<a id="izm-134-2026-cl5-st95"></a>Broj telefona punomoćnika (primer kod pozivnog broja +381xx xxxx xxx):
+
+<a id="izm-134-2026-cl5-st96"></a>Elektronska pošta punomoćnika:
+
+<a id="izm-134-2026-cl5-st97"></a>* Prikazana polja u sekciji PODACI O PUNOMOĆNIKU se dinamički prikazuju u odnosu na vrstu punomoćnika
+
+<a id="izm-134-2026-cl5-st98"></a>NEOPHODNE INFORMACIJE ZA PODNOSIOCA USTAVNE ŽALBE U POGLEDU ZAŠTITE PODATAKA O LIČNOSTI
+
+<a id="izm-134-2026-cl5-st99"></a>– kontakt podaci lica zaduženog za zaštitu podataka o ličnosti (e-mail i broj telefona) objavljeni su na zvaničnoj internet prezentaciji Ustavnog suda i u Informatoru o osnovnim podacima o radu Ustavnog suda koji je objavljen na zvaničnoj internet prezentaciji Ustavnog suda ( https://www.ustavni.sud.rs)
+
+<a id="izm-134-2026-cl5-st100"></a>– svrha nameravane obrade podataka određena je članom 45. stav 1. tačka 6) u vezi sa članom 89. stav 2. Zakona o Ustavnom sudu i članom 94. Poslovnika o radu Ustavnog suda;
+
+<a id="izm-134-2026-cl5-st101"></a>– pravni osnov obrade podataka je član 85. stav 1. Zakona o Ustavnom sudu i član 94. Poslovnika o radu Ustavnog suda;
+
+<a id="izm-134-2026-cl5-st102"></a>– predmeti Ustavnog suda se arhiviraju i čuvaju trajno;
+
+<a id="izm-134-2026-cl5-st103"></a>– lice na koje se podaci odnose ima pravo na zaštitu podataka o ličnosti u skladu sa odredbama Zakona o zaštiti podataka o ličnosti;
+
+<a id="izm-134-2026-cl5-st104"></a>– ukoliko Podnosilac ustavne žalbe u toku postupka povuče saglasnost za objavljivanje podataka, izvršiće se skraćivanje imena i naziva saglasno članu 94. Poslovnika o radu Ustavnog suda;
+
+<a id="izm-134-2026-cl5-st105"></a>– rukovalac je Ustavni sud;
+
+<a id="izm-134-2026-cl5-st106"></a>– lice na koje se podaci odnose ima pravo da podnese pritužbu Povereniku, saglasno članu 82. Zakona o zaštiti podataka o ličnosti.
+
+<a id="izm-134-2026-cl5-st107"></a>Da li ste saglasni da se sva komunikacija sa Ustavnim sudom uključujući i dostavljanje akata obavlja elektronskim putem?
+
+<a id="izm-134-2026-cl5-st108"></a>Da li ste saglasni da podaci o ličnosti podnosioca ustavne žalbe budu dostupni javnosti?
+
+<a id="izm-134-2026-cl5-st109"></a>II. PODACI O POJEDINAČNOM AKTU ILI RADNJI KOJA SE OSPORAVA
+
+<a id="izm-134-2026-cl5-st110"></a>Pojedinačni akt koji se osporava
+
+<a id="izm-134-2026-cl5-st111"></a>Radnja koja se osporava
+
+<a id="izm-134-2026-cl5-st112"></a>A) POJEDINAČNI AKT KOJI SE OSPORAVA
+
+<a id="izm-134-2026-cl5-st113"></a>Pojedinačni akt koji se osporava
+
+<a id="izm-134-2026-cl5-st114"></a>Tip organa:
+
+<a id="izm-134-2026-cl5-st115"></a>Sudovi
+
+<a id="izm-134-2026-cl5-st116"></a>Vrsta suda:
+
+<a id="izm-134-2026-cl5-st117"></a>Naziv suda:
+
+<a id="izm-134-2026-cl5-st118"></a>Vrsta akta:
+
+<a id="izm-134-2026-cl5-st119"></a>Upisnici:
+
+<a id="izm-134-2026-cl5-st120"></a>Broj akta suda:
+
+<a id="izm-134-2026-cl5-st121"></a>Datum akta suda:
+
+<a id="izm-134-2026-cl5-st122"></a>Datum prijema akta suda:
+
+<a id="izm-134-2026-cl5-st123"></a>Državni ili drugi organi
+
+<a id="izm-134-2026-cl5-st124"></a>Ostalo
+
+<a id="izm-134-2026-cl5-st125"></a>Naziv organa:
+
+<a id="izm-134-2026-cl5-st126"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st127"></a>Izbor organa koji je doneo akt:
+
+<a id="izm-134-2026-cl5-st128"></a>Naziv organa koji je doneo akt - ručni unos
+
+<a id="izm-134-2026-cl5-st129"></a>Broj akta / Godina:
+
+<a id="izm-134-2026-cl5-st130"></a>Datum akta:
+
+<a id="izm-134-2026-cl5-st131"></a>Datum prijema akta organa:
+
+<a id="izm-134-2026-cl5-st132"></a>Datum prijema akta:
+
+<a id="izm-134-2026-cl5-st133"></a>Da li su iscrpljena pravna sredstva ili nisu predviđena druga pravna sredstva za zaštitu prava i slobode zajemčene Ustavom za koje se tvrdi da je povređeno ili uskraćeno:
+
+<a id="izm-134-2026-cl5-st134"></a>Da li je izjavljeno još neko pravno sredstvo i da li je postupak po njemu okončan:
+
+<a id="izm-134-2026-cl5-st135"></a>B) RADNJA KOJA SE OSPORAVA
+
+<a id="izm-134-2026-cl5-st136"></a>Radnja koja se osporava
+
+<a id="izm-134-2026-cl5-st137"></a>Tip organa:
+
+<a id="izm-134-2026-cl5-st138"></a>Sudovi
+
+<a id="izm-134-2026-cl5-st139"></a>Vrsta suda:
+
+<a id="izm-134-2026-cl5-st140"></a>Naziv suda:
+
+<a id="izm-134-2026-cl5-st141"></a>Upisnici:
+
+<a id="izm-134-2026-cl5-st142"></a>Dan (ne)preduzimanja radnje
+
+<a id="izm-134-2026-cl5-st143"></a>Datum od:
+
+<a id="izm-134-2026-cl5-st144"></a>Datum do:
+
+<a id="izm-134-2026-cl5-st145"></a>Opis (Tekst je moguće kopirati u ovo polje, ali će postojeće formatiranje teksta biti izgubljeno):
+
+<a id="izm-134-2026-cl5-st146"></a>Dan kada je povređeno ili uskraćeno pravo ili sloboda zajemčena ustavom:
+
+<a id="izm-134-2026-cl5-st147"></a>Državni ili drugi organi
+
+<a id="izm-134-2026-cl5-st148"></a>Naziv organa:
+
+<a id="izm-134-2026-cl5-st149"></a>Naziv organa čija se radnja osporava – ručni unos
+
+<a id="izm-134-2026-cl5-st150"></a>Mesto:
+
+<a id="izm-134-2026-cl5-st151"></a>Izbor organa:
+
+<a id="izm-134-2026-cl5-st152"></a>Ostalo
+
+<a id="izm-134-2026-cl5-st153"></a>* Prikaz polja i vrednosti u sekciji II. PODACI O POJEDINAČNOM AKTU ILI RADNJI KOJA SE OSPORAVA se dinamički prikazuju
+
+<a id="izm-134-2026-cl5-st154"></a>III. PODACI O USTAVOM ZAJEMČENOM PRAVU I SLOBODI ZA KOJE SE TVRDI DA JE POVREĐENO ILI USKRAĆENO
+
+<a id="izm-134-2026-cl5-st155"></a>A) pravo i sloboda za koje se tvrdi da su povređena ili uskraćena:
+
+<a id="izm-134-2026-cl5-st156"></a>Povređeno pravo (član):
+
+<a id="izm-134-2026-cl5-st157"></a>Određenje:
+
+<a id="izm-134-2026-cl5-st158"></a>Bliže opredeljenje:
+
+<a id="izm-134-2026-cl5-st159"></a>B) odredba kojom se to pravo i sloboda jemči (izvor i odredbe):
+
+<a id="izm-134-2026-cl5-st160"></a>* Prikaz polja i vrednosti u sekciji III PODACI O USTAVOM ZAJEMČENOM PRAVU I SLOBODI ZA KOJE SE TVRDI DA JE POVREĐENO ILI USKRAĆENO se dinamički prikazuju
+
+<a id="izm-134-2026-cl5-st161"></a>IV. RAZLOZI USTAVNE ŽALBE I NAVODI U ČEMU SE SASTOJI POVREDA ILI USKRAĆIVANJE USTAVOM ZAJEMČENOG PRAVA I SLOBODE (Napomena: možete uneti kopiran tekst ali će formatiranje biti izgubljeno)
+
+<a id="izm-134-2026-cl5-st162"></a>V. OPREDELJEN ZAHTEV O KOME USTAVNI SUD TREBA DA ODLUČI (Napomena: možete uneti kopiran tekst ali će formatiranje biti izgubljeno)
 
 ## Potpis i prilozi (posle člana 112)
 

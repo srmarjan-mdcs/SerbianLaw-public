@@ -57,28 +57,35 @@
       "opis": null,
       "uloga": "izmene",
       "datum_objave": "2026-06-30"
+    },
+    {
+      "broj": "134/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-25"
     }
   ],
   "verzija": {
-    "zakljucno_sa": "58/2026",
+    "zakljucno_sa": "134/2026",
     "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
   },
   "izvor": {
     "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
     "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/08860cb9-c1e5-4e9f-bbf9-d469e434fb8c",
-    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/08860cb9-c1e5-4e9f-bbf9-d469e434fb8c?lawActId=440302",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/08860cb9-c1e5-4e9f-bbf9-d469e434fb8c?lawActId=440978",
     "pis_guid": "08860cb9-c1e5-4e9f-bbf9-d469e434fb8c",
-    "pis_id": 440302,
-    "verzija_guid": "d76180f3-e4d2-440c-b3a3-2f2d87c840eb",
+    "pis_id": 440978,
+    "verzija_guid": "dfa02393-667c-4bb5-b93b-4f6a53f3c3ec",
     "eli": "/eli/rep/sgrs/vlada/uredba/2025/120/1",
     "glasnici_u_pis": [
       "120/2025",
       "34/2026",
-      "58/2026"
+      "58/2026",
+      "134/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-28",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "fcf466bd78af5ad3028c24f60baf2f2bcc04027802c0badf259b14028d404133",
+    "sha256_izvorni_txt": "c017905684db20198c0bb06f0dad53823b4d98f96e58e02ef9eccf713df4be9c",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -87,11 +94,5 @@
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "rupe_u_numeraciji",
-      "opis": "nedostaje 1 brojeva članova: 2"
-    }
-  ]
+  }
 }
