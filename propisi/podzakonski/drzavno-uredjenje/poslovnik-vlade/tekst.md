@@ -20,7 +20,7 @@ Zoran M. Balinovac, s.r.
 
 POSLOVNIK VLADE
 
-“Službeni glasnik RS“, br. 61 od 18. jula 2006 - prečišćen tekst, 69 od 18. jula 2008, 88 od 28. oktobra 2009, 33 od 18. maja 2010, 69 od 24. septembra 2010, 20 od 25. marta 2011, 37 od 31. maja 2011, 30 od 2. aprila 2013, 76 od 22. jula 2014, 8 od 8. februara 2019 - dr. uredba, 106 od 28. novembra 2025.
+“Službeni glasnik RS“, br. 61 od 18. jula 2006 - prečišćen tekst, 69 od 18. jula 2008, 88 od 28. oktobra 2009, 33 od 18. maja 2010, 69 od 24. septembra 2010, 20 od 25. marta 2011, 37 od 31. maja 2011, 30 od 2. aprila 2013, 76 od 22. jula 2014, 8 od 8. februara 2019 - dr. uredba, 106 od 28. novembra 2025, 134 od 25. decembra 2026.
 
 ### I OSNOVNE ODREDBE
 
@@ -363,36 +363,15 @@ POSLOVNIK VLADE
 
 <a id="cl41-st2"></a>Predlagač je obavezan da u pripremi zakona kojim se bitno menja uređenje nekog pitanja ili uređuje pitanje koje posebno zanima javnost sprovede javnu raspravu. Javna rasprava se sprovodi i u postupku pripreme dokumenata javnih politika (strategija, programa, koncepta politike, akcionih planova).
 
-<a id="cl41-st3"></a>Javna rasprava se može sprovesti i u pripremi uredbe i odluke.
+<a id="cl41-st3"></a>Javna rasprava se sprovodi i u pripremi uredbe i odluke kojim se bliže razrađuju odredbe zakona kojim se bitno menja uređenje određenog pitanja ili uređuje pitanje koje posebno zanima javnost, a može se sprovesti i u drugim slučajevima.
 
 <a id="cl41-st4"></a>Odredbe ovog poslovnika primenjuju se i u postupku pripreme Plana razvoja i Investicionog plana, ako postupak javne rasprave prilikom njihove izrade nije drugačije uređen propisima kojima se uređuje priprema Plana razvoja i Investicionog plana.
 
-<a id="cl41-st5"></a>Smatra se da su kriterijumi iz stava 2. ovog člana koji se odnose na obavezu sprovođenja javne rasprave u odnosu na zakone ispunjeni u sledećim slučajevima:
-
-- 1) prilikom pripreme novog sistemskog zakona (zakon koji, po pravilu, uređuje celinu društvenih odnosa u jednoj oblasti);
-- 2) prilikom pripreme novog zakona, osim ako Vlada na obrazložen predlog predlagača ne odluči drukčije;
-- 3) prilikom pripreme zakona o izmenama i dopunama zakona ako se njime bitno menjaju rešenja iz postojećeg zakona, o čemu Vlada na obrazložen predlog predlagača, odlučuje u svakom konkretnom slučaju;
-- 4) prilikom pripreme zakona o potvrđivanju međunarodnog ugovora – samo ako Vlada odluči da se sprovede javna rasprava, i to na obrazložen predlog Ministarstva spoljnih poslova ili organa državne uprave iz čijeg su delokruga pitanja uređena međunarodnim ugovorom.
-
-<a id="cl41-st6"></a>Sprovođenje javne rasprave o dokumentima javnih politika je uvek obavezno, osim u slučaju:
-
-- 1) manjih izmena strategija i programa koje nemaju visok ili značajan uticaj na izmene već utvrđenih javnih politika;
-- 2) manjih izmena akcionog plana kojim se menjaju aktivnosti u cilju realizacije mera utvrđenih postojećom strategijom, odnosno programom;
-- 3) usvajanja akcionog plana u roku od 90 dana od dana usvajanja strategije, odnosno programa.
-
-<a id="cl41-st7"></a>Odluku da se sprovodi odnosno ne sprovodi javna rasprava u pogledu nacrta zakona na osnovu procene kriterijuma iz stava 5. ovog člana, odnosno dokumenta javnih politika iz stava 6. tač. 1) i 2) ovog člana, na predlog nadležnog predlagača, donosi Vlada.
-
-<a id="cl41-st8"></a>Odluku o sprovođenju javne rasprave, program javne rasprave i rok u kojem se ona sprovodi određuje Vlada, na predlog predlagača.
-
-###### Član 41a – Odnos javne rasprave prema prethodno uspešno sprovedenim konsultacijama
-
-<a id="cl41a-st1"></a>Vlada može, na predlog ovlašćenog predlagača i na osnovu izveštaja o sprovedenim konsultacijama usvojiti zaključak kojim konstatuje da nije potrebno sprovoditi javnu raspravu u pogledu nacrta zakona odnosno dokumenta javne politike jer su tokom sprovođenja konsultacija usaglašena otvorena pitanja odnosno ako je tekst usaglašen sa iznetim primedbama i sugestijama zainteresovane javnosti tokom konsultacija.
-
-<a id="cl41a-st2"></a>Smatra se da nije ostalo otvorenih pitanja nakon sprovedenih konsultacija ako nije ostalo koncepcijskih i sadržinskih pitanja od značaja za ostvarivanje društvenih odnosa na predloženi način odnosno ostvaravanja prava i izvršenja obaveza na predloženi način.
+<a id="cl41-st5"></a>Odluku o sprovođenju javne rasprave, program javne rasprave i rok u kojem se ona sprovodi određuje Vlada, na predlog predlagača.
 
 ###### Član 41b – Postupak javne rasprave
 
-<a id="cl41b-st1"></a>Postupak javne rasprave započinje objavljivanjem javnog poziva za učešće u javnoj raspravi sa programom javne rasprave na Portalu e-Konsultacije i internet stranici predlagača. Javni poziv sadrži i informacije o obrazovanju i sastavu radne grupe koja je pripremila nacrt odnosno predlog akta koji je predmet javne rasprave.
+<a id="cl41b-st1"></a>Postupak javne rasprave započinje objavljivanjem javnog poziva za učešće u javnoj raspravi sa programom javne rasprave na Portalu e-Konsultacije i internet stranici predlagača. Javni poziv sadrži i informacije o obrazovanju i sastavu radne grupe koja je pripremila nacrt odnosno predlog akta koji je predmet javne rasprave. Predlagači su u obavezi da na svojoj internet stranici jasno naznače internet link/poveznicu ka Portalu eKonsultacije i naznače potrebu korišćenja tog portala kao centralne elektronske baze za prijem komentara, sugestija i primedaba tokom javne rasprave.
 
 <a id="cl41b-st2"></a>Program javne rasprave obavezno sadrži: nacrt odnosno predlog akta koji je predmet javne rasprave sa obrazloženjem i prilozima utvrđenim ovim poslovnikom, rok za sprovođenje javne rasprave, važne informacije o aktivnostima koje se planiraju u okviru javne rasprave (održavanje okruglih stolova, tribina, adresu i vreme njihovog održavanja i dr.), način dostavljanja predloga, sugestija, inicijativa i komentara, kao i druge podatke značajne za njeno sprovođenje.
 
@@ -415,6 +394,8 @@ POSLOVNIK VLADE
 - 3) načinu na koji su sugestije ugrađene u nacrt zakona odnosno nacrt ili predlog dokumenta javne politike i ako nisu, iz kojih razloga to nije učinjeno.
 
 <a id="cl41v-st3"></a>Sastavni deo materijala za razmatranje na sednici Vlade u prilogu nacrta zakona, drugog propisa ili akta odnosno dokumenta javne politike koji Vlada razmatra nakon javne rasprave čini i objedinjeni izveštaj o konsultacijama i izveštaj o javnoj raspravi koji se za te potrebe preimenuje u izveštaj o učešću javnosti u pripremi određenog propisa odnosno dokumenta javne politike.
+
+<a id="cl41v-st4"></a>Na Izveštaj o javnoj raspravi mišljenje daju organi nadležni prema ovom poslovniku za davanje mišljenja na nacrt odnosno predlog akta povodom koga je organizovana javna rasprava. Prilikom davanja mišljenja posebno se vodi računa o tome da li je opravdano korišćenje određene argumentacije za prihvatanje odnosno odbijanje dostavljenih predloga i sugestija i da li je svim potencijalnim učesnicima bio omogućen ravnopravan tretman tokom trajanja javne rasprave.
 
 ###### Član 41g – Forma nacrta odnosno predloga, odlučivanje Vlade zaključkom i pribavljanje mišljenja
 

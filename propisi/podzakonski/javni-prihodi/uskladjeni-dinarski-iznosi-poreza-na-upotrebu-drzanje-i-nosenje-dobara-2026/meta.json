@@ -1,0 +1,84 @@
+{
+  "id": "uskladjeni-dinarski-iznosi-poreza-na-upotrebu-drzanje-i-nosenje-dobara-2026",
+  "naziv": "Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara",
+  "vrsta": "uskladjeni",
+  "donosilac": "Vlada",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara",
+      "clanovi": [
+        "27a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o porezima na upotrebu, držanje i nošenje dobara",
+      "pis_id": 440988,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "134/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "134/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/404b7261-c53a-4bbe-b937-be0cd60bf896",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/404b7261-c53a-4bbe-b937-be0cd60bf896?lawActId=440987",
+    "pis_guid": "404b7261-c53a-4bbe-b937-be0cd60bf896",
+    "pis_id": 440987,
+    "verzija_guid": "853702d6-d02a-412c-a3ef-d2d6cda37ac1",
+    "eli": "/eli/rep/sgrs/vlada/iznos/2026/134/1",
+    "glasnici_u_pis": [
+      "134/2026"
+    ],
+    "preuzeto": "2026-12-28",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f8134d0f5ceb31c4f616c8d55ad43d23ec2b21a52582b26034c8b040267cf0da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

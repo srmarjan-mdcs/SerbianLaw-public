@@ -115,26 +115,32 @@
       "broj": "123/2026",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2026-12-11"
     },
     {
       "broj": "129/2026",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2026-12-18"
+    },
+    {
+      "broj": "134/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-25"
     }
   ],
   "verzija": {
-    "zakljucno_sa": "129/2026",
+    "zakljucno_sa": "134/2026",
     "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
   },
   "izvor": {
     "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
     "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c65ddb3d-c555-4b05-a9ae-2c13e1d23e65",
-    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c65ddb3d-c555-4b05-a9ae-2c13e1d23e65?lawActId=440947",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c65ddb3d-c555-4b05-a9ae-2c13e1d23e65?lawActId=440989",
     "pis_guid": "c65ddb3d-c555-4b05-a9ae-2c13e1d23e65",
-    "pis_id": 440947,
-    "verzija_guid": "4cca264c-e4bb-4ac2-b3b7-2e0f3064a8ed",
+    "pis_id": 440989,
+    "verzija_guid": "e80441b7-dae9-4267-b6bd-a31735549e7d",
     "eli": "/eli/rep/sgrs/vlada/odluka/2026/87/1",
     "glasnici_u_pis": [
       "87/2026",
@@ -151,11 +157,12 @@
       "120/2026",
       "121/2026",
       "123/2026",
-      "129/2026"
+      "129/2026",
+      "134/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-28",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "3cecce2e77ca8b3c246e451d86b015bbe8f1dc4b830a7e7ea9cf029f43d62f0f",
+    "sha256_izvorni_txt": "93001bafa19dacc74fb53d78cac935727df1e9c1146d97b57834c994158f4ef0",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -163,16 +170,14 @@
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [
-      "sluzbeni_glasnik[105/2026].datum_objave",
-      "sluzbeni_glasnik[123/2026].datum_objave",
-      "sluzbeni_glasnik[129/2026].datum_objave"
+      "sluzbeni_glasnik[105/2026].datum_objave"
     ],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [
     {
       "kod": "glasnik_razlika",
-      "opis": "zaglavlje teksta: 87/2026, 90/2026, 92/2026, 95/2026, 96/2026, 98/2026, 101/2026, 109/2026, 112/2026, 115/2026, 120/2026, 121/2026; registar: 87/2026, 90/2026, 92/2026, 95/2026, 96/2026, 98/2026, 101/2026, 105/2026, 109/2026, 112/2026, 115/2026, 120/2026, 121/2026, 123/2026, 129/2026"
+      "opis": "zaglavlje teksta: 87/2026, 90/2026, 92/2026, 95/2026, 96/2026, 98/2026, 101/2026, 109/2026, 112/2026, 115/2026, 120/2026, 121/2026, 123/2026, 129/2026, 134/2026; registar: 87/2026, 90/2026, 92/2026, 95/2026, 96/2026, 98/2026, 101/2026, 105/2026, 109/2026, 112/2026, 115/2026, 120/2026, 121/2026, 123/2026, 129/2026, 134/2026"
     }
   ]
 }

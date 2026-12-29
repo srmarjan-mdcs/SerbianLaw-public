@@ -6,7 +6,7 @@ METODOLOGIJU
 
 za određivanje cene električne energije za garantovano snabdevanje
 
-"Službeni glasnik RS", br. 84 od 8. avgusta 2014, 109 od 25. decembra 2015, 105 od 26. decembra 2016, 79 od 25. avgusta 2017, 99 od 18. decembra 2018, 158 od 29. decembra 2020, 75 od 5. jula 2022, 141 od 23. decembra 2022, 101 od 20. decembra 2024, 28 od 28. marta 2025, 74 od 21. avgusta 2025, 40 od 30. aprila 2026.
+"Službeni glasnik RS", br. 84 od 8. avgusta 2014, 109 od 25. decembra 2015, 105 od 26. decembra 2016, 79 od 25. avgusta 2017, 99 od 18. decembra 2018, 158 od 29. decembra 2020, 75 od 5. jula 2022, 141 od 23. decembra 2022, 101 od 20. decembra 2024, 28 od 28. marta 2025, 74 od 21. avgusta 2025, 40 od 30. aprila 2026, 134 od 25. decembra 2026.
 
 ###### Odeljak I – PREDMET METODOLOGIJE
 
@@ -999,11 +999,11 @@ za određivanje cene električne energije za garantovano snabdevanje
 
 <a id="odl-XII-st1"></a>Do prvog obrazovanja cene električne energije za javno snabdevanje u skladu sa odredbama ove metodologije, primenjivaće se cene energetskog subjekta koje su bile primenjene po tarifama utvrđenim za tarifne elemente „aktivna snaga”, „aktivna energija”, „reaktivna energija” i „mesto isporuke”, na dan stupanja na snagu ove metodologije.
 
-<a id="odl-XII-st2"></a>U periodu od dana stupanja na snagu ove metodologije do 31. decembra 2026. godine, kupcima iz kategorije Široka potrošnja – grupa kupaca Domaćinstvo, za objekte sa trofaznim priključkom za koje je odobrena snaga od 11,04 kW ali najviše 17,25 kW, u smislu odeljka VI.1. i odeljka X.3. ove metodologije, odobrena aktivna snaga će se obračunavati za 11,04 kW, a ako je mesečna potrošnja aktivne energije u objektu do 350 kWh, odobrena snaga za taj kalendarski mesec će se obračunavati za 6,90 kW.
+<a id="odl-XII-st2"></a>U periodu od dana stupanja na snagu ove metodologije do 31. decembra 2028. godine, kupcima iz kategorije Široka potrošnja – grupa kupaca Domaćinstvo, za objekte sa trofaznim priključkom za koje je odobrena snaga od 11,04 kW ali najviše 17,25 kW, u smislu odeljka VI.1. i odeljka X.3. ove metodologije, odobrena aktivna snaga će se obračunavati za 11,04 kW, a ako je mesečna potrošnja aktivne energije u objektu do 350 kWh, odobrena snaga za taj kalendarski mesec će se obračunavati za 6,90 kW.
 
 <a id="odl-XII-st3"></a>Mesečna potrošnja aktivne energije do 350 kWh, u smislu stava 2. ovog poglavlja, utvrđuje se primenom stava 7. odeljka VII.2.2. ove metodologije.
 
-###### Odeljak XIII – **Službeni glasnik RS, broj 74/2025
+###### Odeljak XIII – **Službeni glasnik RS, broj 134/2026
 
 <a id="odl-XIII-st1"></a>ZAVRŠNE ODREDBE
 
@@ -1058,3 +1058,7 @@ Do prvog obrazovanja i primene cena električne energije za garantovano snabdeva
 Do prvog obrazovanja i primene cena električne energije za garantovano snabdevanje određenih u skladu sa ovom odlukom i Metodologijom garantovani snabdevač električnom energijom nastavlja da kupcima iz kategorije Široka potrošnja obračunava aktivnu energiju u obračunskom periodu u skladu sa pododeljkom VII. 2.2. Metodologije, tako što tarifu za plavu zonu primenjuje na mesečno preuzetu aktivnu energiju preko 350 kWh do 1600 kWh, a tarifu za crvenu zonu na mesečno preuzetu aktivnu energiju preko 1600 kWh.
 
 4. Ova odluka se objavljuje u „Službenom glasniku Republike Srbije” i stupa na snagu narednog dana od dana objavljivanja.
+
+Odluka o izmeni Metodologije za određivanje cene električne energije za javno snabdevanje: "Službeni glasnik RS", broj 134/2026-220
+
+2. Ova odluka stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

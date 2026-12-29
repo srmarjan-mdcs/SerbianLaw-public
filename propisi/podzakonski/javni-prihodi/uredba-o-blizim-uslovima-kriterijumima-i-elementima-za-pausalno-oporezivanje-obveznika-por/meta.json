@@ -6,11 +6,19 @@
   "polozaj": "uredba",
   "osnov_donosenja": [
     {
+      "akt": "zakon-o-vladi",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
       "akt": "zakon-o-porezu-na-dohodak-gradjana",
       "clanovi": [
         "41"
       ],
       "izvor": [
+        "pis",
         "uvod"
       ]
     }
@@ -57,19 +65,25 @@
       "opis": null,
       "uloga": "izmene",
       "datum_objave": "2025-12-19"
+    },
+    {
+      "broj": "134/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-25"
     }
   ],
   "verzija": {
-    "zakljucno_sa": "115/2025",
+    "zakljucno_sa": "134/2026",
     "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
   },
   "izvor": {
     "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
     "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/427d79d0-efa3-4b60-8258-c598a2181fb3",
-    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/427d79d0-efa3-4b60-8258-c598a2181fb3?lawActId=439454",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/427d79d0-efa3-4b60-8258-c598a2181fb3?lawActId=440975",
     "pis_guid": "427d79d0-efa3-4b60-8258-c598a2181fb3",
-    "pis_id": 439454,
-    "verzija_guid": "4f9c3bcd-4dac-405c-988a-f2cd5b50a19b",
+    "pis_id": 440975,
+    "verzija_guid": "9f04248c-71a3-42dd-b266-41d2ab45f1b6",
     "eli": "/eli/rep/sgrs/vlada/uredba/2019/94/3",
     "glasnici_u_pis": [
       "94/2019",
@@ -77,11 +91,12 @@
       "156/2020",
       "141/2022",
       "89/2023",
-      "115/2025"
+      "115/2025",
+      "134/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-28",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "96f253dfd40b89e7d413219f303c0a059bc321af21aeffcfcbc27eadb44772dc",
+    "sha256_izvorni_txt": "2abfde496c7ba2d53d27d8270e6e3555cfe039d590178f4a4eedbc93882e0392",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {

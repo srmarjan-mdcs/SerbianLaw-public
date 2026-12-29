@@ -6,7 +6,7 @@ ODLUKU
 
 o privremenoj zabrani izvoza nafte i naftnih derivata
 
-"Službeni glasnik RS", br. 22 od 9. marta 2026, 23 od 12. marta 2026, 26 od 19. marta 2026, 31 od 2. aprila 2026, 40 od 30. aprila 2026, 50 od 1. juna 2026, 60 od 2. jula 2026, 71 od 31. jula 2026, 79 od 28. avgusta 2026, 92 od 25. septembra 2026, 105 od 30. oktobra 2026, 120 od 27. novembra 2026.
+"Službeni glasnik RS", br. 22 od 9. marta 2026, 23 od 12. marta 2026, 26 od 19. marta 2026, 31 od 2. aprila 2026, 40 od 30. aprila 2026, 50 od 1. juna 2026, 60 od 2. jula 2026, 71 od 31. jula 2026, 79 od 28. avgusta 2026, 92 od 25. septembra 2026, 105 od 30. oktobra 2026, 120 od 27. novembra 2026, 134 od 25. decembra 2026.
 
 ###### Tačka 1
 
@@ -136,7 +136,7 @@ o privremenoj zabrani izvoza nafte i naftnih derivata
 
 ###### Tačka 3
 
-<a id="tac-3-st1"></a>Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se do 31. decembra 2026. godine.
+<a id="tac-3-st1"></a>Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se do 31. januara 2027. godine.
 
 ## Potpis i prilozi
 
@@ -193,5 +193,9 @@ Odluka o izmeni Odluke o privremenoj zabrani izvoza nafte i naftnih derivata: "S
 2. Ova odluka stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbije”.
 
 Odluka o izmeni Odluke o privremenoj zabrani izvoza nafte i naftnih derivata: "Službeni glasnik RS", broj 120/2026-3
+
+2. Ova odluka stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+Odluka o izmeni Odluke o privremenoj zabrani izvoza nafte i naftnih derivata: "Službeni glasnik RS", broj 134/2026-10
 
 2. Ova odluka stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

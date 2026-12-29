@@ -6,7 +6,7 @@ UREDBU
 
 o ograničenju visine cena derivata nafte
 
-"Službeni glasnik RS", br. 75 od 20. avgusta 2026, 98 od 16. oktobra 2026.
+"Službeni glasnik RS", br. 75 od 20. avgusta 2026, 98 od 16. oktobra 2026, 134 od 25. decembra 2026.
 
 ###### Član 1
 
@@ -83,13 +83,19 @@ o ograničenju visine cena derivata nafte
 
 ###### Član 10
 
-<a id="cl10-st1"></a>Ova uredba stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbijeˮ i važi do 31. decembra 2026. godine.
+<a id="cl10-st1"></a>Ova uredba stupa na snagu danom objavljivanja u „Službenom glasniku Republike Srbijeˮ i važi do 31. januara 2027. godine.
 
 ## Odredbe koje nisu unete u prečišćen tekst: Uredba o izmeni Uredbe o ograničenju visine cena derivata nafte ("Sl. glasnik RS", br. 98/2026)
 
 ###### Član 2
 
 <a id="izm-98-2026-cl2-st1"></a>Ova uredba stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.
+
+## Odredbe koje nisu unete u prečišćen tekst: Uredba o izmeni Uredbe o ograničenju visine cena derivata nafte ("Sl. glasnik RS", br. 134/2026)
+
+###### Član 2
+
+<a id="izm-134-2026-cl2-st1"></a>Ova uredba stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.
 
 ## Potpis i prilozi (posle člana 10)
 

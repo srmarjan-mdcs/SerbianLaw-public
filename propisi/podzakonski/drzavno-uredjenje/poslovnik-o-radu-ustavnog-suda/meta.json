@@ -11,6 +11,7 @@
         "10"
       ],
       "izvor": [
+        "pis",
         "uvod"
       ]
     }
@@ -27,26 +28,33 @@
       "opis": "osnovni tekst",
       "uloga": "osnovni",
       "datum_objave": "2013-11-26"
+    },
+    {
+      "broj": "134/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-25"
     }
   ],
   "verzija": {
-    "zakljucno_sa": "103/2013",
+    "zakljucno_sa": "134/2026",
     "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
   },
   "izvor": {
     "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
     "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4a9f2f1b-6fcb-426f-a874-3b2f156ffdc8",
-    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a9f2f1b-6fcb-426f-a874-3b2f156ffdc8?lawActId=423228",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4a9f2f1b-6fcb-426f-a874-3b2f156ffdc8?lawActId=440990",
     "pis_guid": "4a9f2f1b-6fcb-426f-a874-3b2f156ffdc8",
-    "pis_id": 423228,
-    "verzija_guid": "99042189-01C3-4F8B-9708-479593463EAB",
+    "pis_id": 440990,
+    "verzija_guid": "9f99c019-2fe1-44c8-bb5e-bcfde1fe163d",
     "eli": "/eli/rep/sgrs/ustavnisud/poslovnik/2013/103/1",
     "glasnici_u_pis": [
-      "103/2013"
+      "103/2013",
+      "134/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-28",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "fe9c0d3d30a04b71f8dd88856682b8f67fd9a2a0140f8bbbc314774e3fc6e3fa",
+    "sha256_izvorni_txt": "84a07c8c872dc498682d41cb49cd5a434ad92c56e2277201657e915b3b5a0c15",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
