@@ -203,7 +203,8 @@ def izdvoj() -> list[dict]:
             "kontekst": kk.fraza_konteksta(a["tekst"].lower(), jed, ctx),
             "prva": referenca(k["prva"]["id"], k["prva"]["verzija"], a["tekst"]) | {"vrednosti": va},
             "druga": referenca(k["druga"]["id"], k["druga"]["verzija"], b["tekst"]) | {"vrednosti": vb},
-            "dokaz": f"SerbianLaw.Kolizije.Brojcani.{lean_ime(k['id'])}.razlicito",
+            "dokaz": f"SerbianLaw.Kolizije.Brojcani.{lean_ime(k['id'])}."
+                     f"{'primer' if poredjenje else 'razlicito'}",
             "naziv_prve": akti[a["akt"]]["naziv"], "naziv_druge": akti[b["akt"]]["naziv"],
         } | ({"granice": {"prva": ga, "druga": gb, **({"uslov": r["uslov"]} if r.get("uslov") else {}), **poredjenje}}
              if poredjenje else {}))

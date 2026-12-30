@@ -736,7 +736,7 @@ def strana_nalazi(k: Korpus) -> str:
                      f'<a href="{e(n["dokaz_url"] or GITHUB)}">Izvor</a></div>')
         elif n["dokaz_url"]:
             dokaz = f'<p class="mali sivo">Pronađeno alatom: <a href="{e(n["dokaz_url"])}">{e(n["dokaz_url"].rsplit("/", 1)[-1])}</a></p>'
-        tema = f' · {e(n["tema"])}' if n["tema"] else ""
+        tema = f' · {e(n["tema"].replace("nadleznost", "nadležnost"))}' if n["tema"] else ""
         ocene = k.ocene.get(n["id"], [])
         nova = (f'{GITHUB}/issues/new?template=strucna-ocena.yml&nalaz={n["id"]}'
                 f'&title=Stru%C4%8Dna+ocena%3A+{n["id"]}')
