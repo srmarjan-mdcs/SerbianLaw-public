@@ -442,7 +442,7 @@ def strana_pretraga(k: Korpus, nedelje: list[dict]) -> str:
     for n in k.nalazi.values():
         broj[n["status"]] += 1
     plocice = "".join(
-        f'<a class="plocica {STATUSI.get(s, (s, "sivo"))[1]}" href="/nalazi/#{"oblasti" if s.startswith("llm") or s == "kandidat" else "lean"}">'
+        f'<a class="plocica {STATUSI.get(s, (s, "sivo"))[1]}" href="/nalazi/#{"kolizije" if s == "llmKolizija" else "oblasti" if s.startswith("llm") or s == "kandidat" else "lean"}">'
         f'<b>{c}</b><span>{e(oznaka_plocice(s))}</span></a>'
         for s, c in sorted(broj.items(), key=lambda x: list(STATUSI).index(x[0]) if x[0] in STATUSI else 99)
     )
@@ -765,6 +765,8 @@ def strana_nalazi(k: Korpus) -> str:
 
     lean = [n for n in k.nalazi.values() if n["izvor"] == "lean"]
     ostali = [n for n in k.nalazi.values() if n["izvor"] != "lean"]
+    kolizije = sorted((n for n in ostali if n["status"] == "llmKolizija"),
+                      key=lambda n: (naziv_oblasti(n["oblast"] or "ostalo"), n["id"]))
     po_oblasti: dict[str, list[dict]] = defaultdict(list)
     for n in ostali:
         po_oblasti[n["oblast"] or "ostalo"].append(n)
@@ -789,11 +791,11 @@ def strana_nalazi(k: Korpus) -> str:
                         f'do ocene su prikazani kao heuristički kandidati. {poslednja}</p></div>')
     else:
         stanje_ocene = f'<p class="mali sivo">{poslednja} Ocenjeni su svi kandidati ({ocenjeno}).</p>'
-    uvod = f"""<p class="sivo">Kolizije se traže među matičnim zakonima i Ustavom u korpusu, posle svake izmene korpusa:
-pretraga predlaže parove sličnih odredbi iz različitih zakona sa različitim rokom, pragom, iznosom ili modalnošću,
+    uvod = f"""<p class="sivo">Kolizije se traže među matičnim zakonima i Ustavom, i između podzakonskih akata i zakona na osnovu kojih su doneti,
+posle svake izmene korpusa: pretraga predlaže parove sličnih odredbi sa različitim rokom, pragom, iznosom ili modalnošću,
 jezički model ih ocenjuje, a Lean potvrđuje ili opovrgava gde je moguće.
 Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe;
-podzakonski akti su u korpusu, ali još nisu u pretrazi kolizija. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.
+podzakonski akti se još ne porede međusobno ni sa zakonima koji im nisu osnov. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.
 Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
 {stanje_ocene}
 <ul class="mali sivo">{''.join(f'<li><b>{e(naziv)}</b>: {e(IZVORI_NALAZA[izv])}</li>' for izv, naziv in
@@ -803,6 +805,11 @@ Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
         for o, lst in sorted(po_oblasti.items(), key=lambda x: naziv_oblasti(x[0])))
     telo = f"""<h1>Nalazi usklađenosti</h1>
 {uvod}
+<h2 id="kolizije">Verovatne kolizije ({len(kolizije)})</h2>
+<p class="sivo">Odredbe koje se ne mogu istovremeno primeniti na isti slučaj, po oceni jezičkog modela. Uz svaku su obe odredbe
+sa članom i stavom, verzija akta i pravilo koje koliziju rešava. Podzakonski akt mora biti saglasan zakonu (čl. 195 Ustava),
+pa prednost ima zakon.</p>
+{''.join(kartica(n) for n in kolizije) or '<p>Trenutno nema nijedne.</p>'}
 <h2 id="lean">Potvrđeno u Lean-u ({len(lean)})</h2>
 {''.join(kartica(n) for n in lean)}
 <h2 id="oblasti">Kandidati po oblastima ({len(ostali)})</h2>
@@ -819,11 +826,13 @@ Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
 
 
 def naziv_oblasti(slug: str) -> str:
-    """Naziv oblasti iz PIS klasifikacije (kolizije/kandidati-korpus.json), ne iz sluga direktorijuma."""
+    """Naziv oblasti iz PIS klasifikacije (kolizije/kandidati-*.json), ne iz sluga direktorijuma."""
     if not hasattr(naziv_oblasti, "nazivi"):
-        p = ROOT / "kolizije" / "kandidati-korpus.json"
-        naziv_oblasti.nazivi = ({"izbori": "Izbori", **json.loads(p.read_text(encoding="utf-8")).get("nazivi_oblasti", {})}
-                                if p.exists() else {"izbori": "Izbori"})
+        naziv_oblasti.nazivi = {"izbori": "Izbori"}
+        for ime in ("kandidati-podzakonski.json", "kandidati-korpus.json"):
+            p = ROOT / "kolizije" / ime
+            if p.exists():
+                naziv_oblasti.nazivi.update(json.loads(p.read_text(encoding="utf-8")).get("nazivi_oblasti", {}))
     return naziv_oblasti.nazivi.get(slug) or slug.replace("-", " ").capitalize()
 
 

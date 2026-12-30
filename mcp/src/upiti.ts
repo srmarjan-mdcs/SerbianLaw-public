@@ -1173,7 +1173,7 @@ export async function pojmovnik(env: KorpusEnv, ulaz: { pojam: string; akt?: str
   };
 }
 
-export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "lean" | "llm" | "heuristika" | "svi" }) {
+export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "osnovno" | "lean" | "llm" | "heuristika" | "svi" }) {
   const db = env.KORPUS;
   let filterId: string | undefined;
   let aktId: string | undefined;
@@ -1184,7 +1184,8 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
   if (filterId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id = ? OR (odredba_id >= ? AND odredba_id < ?))"); vez.push(filterId, ...opsegPrefiksa(filterId + "/")); }
   if (aktId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id >= ? AND odredba_id < ?)"); vez.push(...opsegPrefiksa(aktId + "/")); }
   if (ulaz.status) { uslovi.push("n.status = ?"); vez.push(ulaz.status); }
-  if (ulaz.izvor && ulaz.izvor !== "svi") { uslovi.push("n.izvor = ?"); vez.push(ulaz.izvor); }
+  if (ulaz.izvor === "osnovno") uslovi.push("(n.izvor = 'lean' OR n.status = 'llmKolizija')");
+  else if (ulaz.izvor && ulaz.izvor !== "svi") { uslovi.push("n.izvor = ?"); vez.push(ulaz.izvor); }
   // Jedan odlazak u D1 (batch od tri upita sa istim uslovima). Ranije je bilo 1 + N + 2M
   // upita (po nalazu i po odredbi): ceo korpus ~200 upita i ~11 s, a sa više nalaza
   // i preko limita upita po pozivu Workera.
@@ -1229,7 +1230,7 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
       kolizija: "potvrđena kolizija",
       anomalija: "formalno dokazana anomalija unutar propisa",
       pravnaPraznina: "formalno dokazana pravna praznina",
-      llmKolizija: "LLM ocena: verovatna kolizija (nije dokaz ni pravno mišljenje)",
+      llmKolizija: "LLM ocena: verovatna kolizija (nije dokaz ni pravno mišljenje); opis navodi pravilo koje je rešava",
       llmRazlika: "LLM ocena: razlika koju razrešava pravilo kolizije (lex superior / specialis / posterior, izuzetak)",
       llmZastarela: "tekst odredbe se promenio posle LLM ocene; ocena čeka obnovu",
       kandidat: "heuristički kandidat (korak 1), nije formalno proveren",

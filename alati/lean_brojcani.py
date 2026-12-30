@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Korak 3 detekcije kolizija: Lean za brojčane kandidate (bez LLM-a).
 
-Za svaki kandidat iz `kolizije/kandidati-korpus.json` koji ima važeću ocenu (`kolizije/ocene-llm.json`)
+Za svaki kandidat iz `kolizije/kandidati-korpus.json` i `kolizije/kandidati-podzakonski.json` koji ima važeću ocenu (`kolizije/ocene-llm.json`)
 sa `formalizabilno: true` i ocenom `razlika-dopustena` ili `kolizija`, i čiju razliku brojčani signal
 izdvaja iz teksta (ista veličina u istom kontekstu, različita vrednost), generiše se Lean modul sa:
 
@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "alati"))
 import kandidati_korpus as kk  # noqa: E402
-from oceni_kandidate import korpus_tekstovi, norm_hash, ucitaj_ocene  # noqa: E402
+from oceni_kandidate import FAJLOVI_KORPUSA, korpus_tekstovi, norm_hash, ucitaj_ocene  # noqa: E402
 
 LEAN = ROOT / "lean" / "SerbianLaw" / "Kolizije" / "Brojcani.lean"
 REGISTAR = ROOT / "kolizije" / "lean-brojcani.json"
@@ -68,7 +68,8 @@ def lean_ime(kid: str) -> str:
 
 
 def izdvoj() -> list[dict]:
-    kand = json.loads((ROOT / "kolizije" / "kandidati-korpus.json").read_text(encoding="utf-8"))["kandidati"]
+    kand = [k for ime in FAJLOVI_KORPUSA
+            for k in json.loads((ROOT / "kolizije" / ime).read_text(encoding="utf-8"))["kandidati"]]
     ocene = ucitaj_ocene()
     izbor = [k for k in kand if ocene.get(k["id"], {}).get("formalizabilno")
              and ocene[k["id"]]["ocena"] in OCENE_ZA_LEAN]

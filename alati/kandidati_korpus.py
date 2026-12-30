@@ -263,6 +263,24 @@ def oblast_akta(meta_path: Path) -> str:
 
 # --------------------------------------------------------------------------- korpus
 
+def odredbe_akta(clanovi: list[dict]) -> tuple[list[tuple[str, str]], int]:
+    """(oznaka, tekst sa tačkama) stavova koji ulaze u pretragu, i broj izostavljenih stavova priloga."""
+    out, prilog = [], 0
+    osnovni = [c for c in clanovi if "samostalni_clan" not in c]
+    for c in osnovni:
+        svi = c.get("stavovi", [])
+        if c is osnovni[-1] and (p := pocetak_priloga(svi)) is not None:
+            prilog += len(svi) - p
+            svi = svi[:p]
+        for st in svi:
+            tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
+            if (len(tekst) < MIN_DUZINA or kazneni(c, tekst) or _PRELAZNO.search(c.get("glava") or "")
+                    or _ZAVRSNO_STAV.search(tekst)):
+                continue
+            out.append((st["id"], tekst))
+    return out, prilog
+
+
 def ucitaj(ogranici: set[str] | None = None):
     akti, stavovi, izuzeto = {}, [], defaultdict(int)
     nazivi: dict[str, str] = {}
@@ -285,18 +303,9 @@ def ucitaj(ogranici: set[str] | None = None):
                             "oblast": oblast_akta(meta_path), "glasnik": poslednji, "datum": datum,
                             "verzija": meta["verzija"]["zakljucno_sa"]}
         cl = json.loads((meta_path.parent / "clanovi.json").read_text(encoding="utf-8"))
-        osnovni = [c for c in cl["clanovi"] if "samostalni_clan" not in c]
-        for c in osnovni:
-            svi = c.get("stavovi", [])
-            if c is osnovni[-1] and (p := pocetak_priloga(svi)) is not None:
-                prilog_stavova += len(svi) - p
-                svi = svi[:p]
-            for st in svi:
-                tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
-                if (len(tekst) < MIN_DUZINA or kazneni(c, tekst) or _PRELAZNO.search(c.get("glava") or "")
-                        or _ZAVRSNO_STAV.search(tekst)):
-                    continue
-                stavovi.append({"id": st["id"], "akt": meta["id"], "tekst": tekst})
+        odredbe, prilog = odredbe_akta(cl["clanovi"])
+        prilog_stavova += prilog
+        stavovi += [{"id": i, "akt": meta["id"], "tekst": t} for i, t in odredbe]
     return akti, stavovi, dict(izuzeto), nazivi, prilog_stavova
 
 

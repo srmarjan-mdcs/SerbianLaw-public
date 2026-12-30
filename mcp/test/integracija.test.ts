@@ -213,7 +213,7 @@ d("MCP", () => {
     expect(r.vazenje.status).toBe("na_snazi");
     expect(r.stavovi.map((s: any) => s.id)).toEqual([`${id}/st-1`]);
   });
-  it("kolizije: MCP podrazumevano vraća samo Lean nalaze, a izvor=svi i one koje Lean nije potvrdio", async () => {
+  it("kolizije: MCP podrazumevano vraća Lean nalaze, a izvor=svi i one koje Lean nije potvrdio", async () => {
     const lean = await alat("kolizije", { akt: "zinp" });
     expect(lean.nalazi.length).toBeGreaterThan(0);
     expect(lean.nalazi.every((n: any) => n.izvor === "lean")).toBe(true);
@@ -229,6 +229,17 @@ d("MCP", () => {
     expect(ids).toContain("H-138f6fdb"); // Ustav čl. 101 i ZINP čl. 60: razlika-dopustena
     expect(ids).not.toContain("H-e5259e6e"); // ZINP i ZIPR čl. 3: nije ista materija
     expect(svi.nalazi.map((n: any) => n.id)).not.toContain("H-e5259e6e");
+  });
+  it("kolizije: podzakonski akt ↔ zakon je u podrazumevanom odgovoru, sa citatima i pravilom", async () => {
+    const r = await alat("kolizije", { id: "zakon-o-javnom-tuzilastvu/cl-111/st-4" });
+    const k = r.nalazi.find((n: any) => n.id === "H-5070ad88");
+    expect(k.status).toBe("llmKolizija");
+    expect(k.opis).toContain("lex superior");
+    expect(k.odredbe.map((o: any) => o.uloga)).toEqual(["visa", "niza"]);
+    expect(k.odredbe[1].citat.oznaka).toContain("član 62. stav 1.");
+    const poStatusu = await alat("kolizije", { status: "llmKolizija" });
+    expect(poStatusu.nalazi.length).toBeGreaterThan(10);
+    expect(poStatusu.nalazi.every((n: any) => n.status === "llmKolizija")).toBe(true);
   });
   it("proveri_formalno: radi i na nivou celog akta", async () => {
     const r = await alat("proveri_formalno", { akt: "zinp" });

@@ -1,0 +1,6800 @@
+{
+"generisano_alatom": "alati/kandidati_podzakonski.py",
+"metoda": "tfidf",
+"prag_slicnosti": 0.35,
+"obuhvat": {
+"podzakonskih_akata": 9832,
+"podzakonskih_stavova": 418083,
+"izuzeto_akata": {
+"bez-osnova": 907,
+"medjunarodni": 1030,
+"referendum": 25
+},
+"odbaceno_parova": {
+"dalji-sused": 59,
+"iskustvo": 169,
+"osnivacki-akt": 12
+}
+},
+"po_oblasti": {
+"dobra-od-opsteg-interesa-i-zivotna": 12,
+"drzavno-uredjenje": 4,
+"gradjevinarstvo-gradjevinsko-zemljiste": 14,
+"javne-ustanove-nauka-prosveta-kultura": 12,
+"javni-prihodi": 18,
+"monetarni-sistem-finansijske": 45,
+"odbrana-vojska-i-unutrasnji-poslovi": 5,
+"opsti-privredni-propisi-i-ekonomski": 13,
+"poljoprivredna-delatnost": 15,
+"pravosudje-kazneno-zakonodavstvo": 9,
+"predskolsko-i-osnovno-obrazovanje": 1,
+"radni-odnosi-i-zaposljavanje": 51,
+"razvoj": 1,
+"saobracaj-veze-i-energetika": 9,
+"socijalno-osiguranje-zdravstvena": 37,
+"svojinski-i-obligacioni-porodicni": 7,
+"trgovina-turizam-i-ugostiteljstvo": 16
+},
+"nazivi_oblasti": {
+"dobra-od-opsteg-interesa-i-zivotna": "Dobra od opšteg interesa i životna sredina",
+"drzavno-uredjenje": "Državno uređenje",
+"gradjevinarstvo-gradjevinsko-zemljiste": "Građevinarstvo, građevinsko zemljište i komunalnostambene delatnosti",
+"javne-ustanove-nauka-prosveta-kultura": "Javne ustanove, nauka, prosveta, kultura, informisanje i sport",
+"javni-prihodi": "Javni prihodi",
+"monetarni-sistem-finansijske": "Monetarni sistem, finansijske organizacije i finansijsko poslovanje",
+"odbrana-vojska-i-unutrasnji-poslovi": "Odbrana, vojska i unutrašnji poslovi",
+"opsti-privredni-propisi-i-ekonomski": "Opšti privredni propisi i ekonomski odnosi sa inostranstvom",
+"poljoprivredna-delatnost": "Poljoprivredna delatnost",
+"pravosudje-kazneno-zakonodavstvo": "Pravosuđe, kazneno zakonodavstvo i postupci",
+"predskolsko-i-osnovno-obrazovanje": "Propisi iz oblasti prosvete",
+"radni-odnosi-i-zaposljavanje": "Radni odnosi i zapošljavanje",
+"razvoj": "Razvoj",
+"saobracaj-veze-i-energetika": "Saobraćaj, veze i energetika",
+"socijalno-osiguranje-zdravstvena": "Socijalno osiguranje, zdravstvena, socijalna i boračka zaštita",
+"svojinski-i-obligacioni-porodicni": "Svojinski i obligacioni, porodični i bračni odnosi",
+"trgovina-turizam-i-ugostiteljstvo": "Trgovina, turizam i ugostiteljstvo"
+},
+"napomena": "prva = viši akt iz osnova donošenja, druga = podzakonski akt; noviji = akt sa novijim brojem Sl. glasnika",
+"kandidati": [
+{
+"id": "H-c8768231",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-osnivanju-zavoda-za-zastitu-prirode-srbije",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7796,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-prirode/cl-102/st-1",
+"verzija": "71/2021",
+"tekst_hash": "0f42e31c27833832"
+},
+"druga": {
+"id": "odluka-o-osnivanju-zavoda-za-zastitu-prirode-srbije/tac-4/st-1",
+"verzija": "65/2022",
+"tekst_hash": "d5dd6fe058c43052"
+}
+},
+{
+"id": "H-e3ad6bd1",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zastiti-prirode",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.754,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-prirode/cl-90/st-2",
+"verzija": "71/2021",
+"tekst_hash": "2b3e0acbfd6c1cdd"
+},
+"druga": {
+"id": "pravilnik-o-prekogranicnom-prometu-i-trgovini-zasticenim-vrstama/cl-24/st-1",
+"verzija": "6/2014",
+"tekst_hash": "88466274988ee043"
+}
+},
+{
+"id": "H-9e70a5dd",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zastiti-prirode",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7504,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-prirode/cl-90/st-2",
+"verzija": "71/2021",
+"tekst_hash": "2b3e0acbfd6c1cdd"
+},
+"druga": {
+"id": "pravilnik-o-prekogranicnom-prometu-i-trgovini-zasticenim-vrstama/cl-23/st-1",
+"verzija": "6/2014",
+"tekst_hash": "d8f7493badf28218"
+}
+},
+{
+"id": "H-27aeb616",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-obliku-i-sadrzaju-znaka-zabrane-pusenja-i-znaka-da-je-pusenje-dozvoljeno-u-odr",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7028,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-stanovnistva-od-izlozenosti-duvanskom-dimu/cl-3/st-2",
+"verzija": "30/2010",
+"tekst_hash": "84a542260d73a1ec"
+},
+"druga": {
+"id": "pravilnik-o-obliku-i-sadrzaju-znaka-zabrane-pusenja-i-znaka-da-je-pusenje-dozvoljeno-u-odr/cl-7/st-2",
+"verzija": "89/2017",
+"tekst_hash": "59e4880fd910aa62"
+}
+},
+{
+"id": "H-78328366",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-nacionalnog-parka-djerdap",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6823,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-prirode/cl-35/st-6",
+"verzija": "71/2021",
+"tekst_hash": "5cce9f64b87fcf62"
+},
+"druga": {
+"id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-nacionalnog-parka-djerdap/cl-40/st-3",
+"verzija": "29/2026",
+"tekst_hash": "75fea3d650069fe2"
+}
+},
+{
+"id": "H-a0cb6b25",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-utvrdjivanju-pocetne-visine-zakupnine-po-kojoj-se-vodno-zemljiste-u-javnoj-svojin",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6629,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-vodama/cl-10v/st-2",
+"verzija": "95/2018",
+"tekst_hash": "a30d296d23e598dc"
+},
+"druga": {
+"id": "odluka-o-utvrdjivanju-pocetne-visine-zakupnine-po-kojoj-se-vodno-zemljiste-u-javnoj-svojin/tac-1/st-1",
+"verzija": "40/2019",
+"tekst_hash": "e0da2fc0b14ef445"
+}
+},
+{
+"id": "H-4a7b01cc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-postupku-javnog-uvida-javne-prezentacije-i-rasprave-i-izrade-izvestaja-o-sprov",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.646,
+"opis": "Različita vrednost (od dana prijema urednog zahteva za): 15 dana ↔ 10 dana",
+"prva": {
+"id": "zakon-o-proceni-uticaja-na-zivotnu-sredinu/cl-19/st-1",
+"verzija": "94/2024",
+"tekst_hash": "a143d15ebd0748ad"
+},
+"druga": {
+"id": "pravilnik-o-postupku-javnog-uvida-javne-prezentacije-i-rasprave-i-izrade-izvestaja-o-sprov/cl-3/st-1",
+"verzija": "26/2026",
+"tekst_hash": "fc2b77eff7abc744"
+}
+},
+{
+"id": "H-602e6e3e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zastiti-prirode",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6308,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-prirode/cl-86/st-5",
+"verzija": "71/2021",
+"tekst_hash": "6d450b1130b0e7fb"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-drzanja-nacinu-obelezavanja-i-evidentiranja-divljih-zivotinja-u-zatoc/cl-6/st-3",
+"verzija": "86/2010",
+"tekst_hash": "fb6fd93c0c44828d"
+}
+},
+{
+"id": "H-cec54fcc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zastiti-prirode",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6163,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-prirode/cl-110/st-1",
+"verzija": "71/2021",
+"tekst_hash": "399f49f5b2a65fc9"
+},
+"druga": {
+"id": "pravilnik-o-unutrasnjem-redu-i-cuvarskoj-sluzbi-predela-izuzetnih-odlika-vlasina/cl-60/st-9",
+"verzija": "76/2018",
+"tekst_hash": "a37d931062220bdd"
+}
+},
+{
+"id": "H-11399c19",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzini-projekta-zastite-i-sanacije-zivotne-sredine-tokom-i-posle-koriscenja",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.606,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-zivotne-sredine/cl-15/st-1",
+"verzija": "94/2024",
+"tekst_hash": "1dffa4282fa99714"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-projekta-zastite-i-sanacije-zivotne-sredine-tokom-i-posle-koriscenja/cl-4/st-1",
+"verzija": "35/2019",
+"tekst_hash": "eaa76635f461d2f7"
+}
+},
+{
+"id": "H-ab577978",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-izbora-i-rada-strucne-komisije-za-ocenu-izvestaja-o-strateskoj-proceni",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4301,
+"opis": "Različita vrednost (od dana prijema izveštaja od organa): 30 dana ↔ 10 dana",
+"prva": {
+"id": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu/cl-30/st-3",
+"verzija": "94/2024",
+"tekst_hash": "598231dcf94df7d9"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-izbora-i-rada-strucne-komisije-za-ocenu-izvestaja-o-strateskoj-proceni/cl-2/st-2",
+"verzija": "112/2025",
+"tekst_hash": "dd425631c6649ec8"
+}
+},
+{
+"id": "H-f0149616",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-poljoprivrednom-zemljistu",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3858,
+"opis": "Različita vrednost (od dana donošenja odluke): 15 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-poljoprivrednom-zemljistu/cl-72v/st-9",
+"verzija": "95/2018",
+"tekst_hash": "69e09d16eac7fe24"
+},
+"druga": {
+"id": "uredba-o-uslovima-nacinu-i-postupku-za-ostvarivanje-prava-prvenstva-zakupa-kriterijumima-z/cl-15/st-6",
+"verzija": "30/2018",
+"tekst_hash": "b89359317ce57b26"
+}
+},
+{
+"id": "H-052ca4d4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.79,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+"verzija": "80/2026",
+"tekst_hash": "378499e435c83994"
+},
+"druga": {
+"id": "pravilnik-o-popunjavanju-radnih-mesta-u-strucnoj-sluzbi-poverenika-za-zastitu-ravnopravnos/cl-4/st-4",
+"verzija": "61/2015",
+"tekst_hash": "38cabd5e68e5ae38"
+}
+},
+{
+"id": "H-68d6a2f7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uputstvo-o-nacinu-podnosenja-i-postupanja-u-republickoj-izbornoj-komisiji-po-prigovorima-i",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje",
+"izbori"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6078,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zipr/cl-17/st-10",
+"verzija": "47/2026",
+"tekst_hash": "ae228c1755f17b24"
+},
+"druga": {
+"id": "uputstvo-o-nacinu-podnosenja-i-postupanja-u-republickoj-izbornoj-komisiji-po-prigovorima-i/cl-4/st-11",
+"verzija": "91/2023",
+"tekst_hash": "e9fc4d620d51c5d0"
+}
+},
+{
+"id": "H-2fd57400",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-poslanickoj-legitimaciji",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6075,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-narodnoj-skupstini/cl-38/st-5",
+"verzija": "9/2010",
+"tekst_hash": "b13ef9369a1c3d33"
+},
+"druga": {
+"id": "odluka-o-poslanickoj-legitimaciji/tac-5/st-7",
+"verzija": "11/2012",
+"tekst_hash": "13f54de6732dfd3f"
+}
+},
+{
+"id": "H-e6de4358",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uputstvo-o-nacinu-odredjivanja-birackih-mesta-preciscen-tekst",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje",
+"izbori"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3891,
+"opis": "Različita vrednost (pre dana glasanja): 20 dana ↔ 22 dana",
+"prva": {
+"id": "zinp/cl-56/st-2",
+"verzija": "47/2026",
+"tekst_hash": "f03bfd06fc4ec507"
+},
+"druga": {
+"id": "uputstvo-o-nacinu-odredjivanja-birackih-mesta-preciscen-tekst/cl-3/st-2",
+"verzija": "91/2023",
+"tekst_hash": "0acd9e36bbc97e07"
+}
+},
+{
+"id": "H-df31e987",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8226,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-172/st-1",
+"verzija": "109/2025",
+"tekst_hash": "31942f728c6eaf3a"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-76/st-1",
+"verzija": "120/2025",
+"tekst_hash": "d7dd2cb77fdd6215"
+}
+},
+{
+"id": "H-73d2243e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8131,
+"opis": "Različita vrednost (pre dana koji je zaposleni naveo): 15 dana ↔ 20 dana",
+"prva": {
+"id": "zakon-o-radu/cl-178/st-2",
+"verzija": "109/2025",
+"tekst_hash": "860313ce3169ffd7"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-57/st-2",
+"verzija": "120/2025",
+"tekst_hash": "abde93b0b339c559"
+}
+},
+{
+"id": "H-98e8c766",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.79,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-38/st-3",
+"verzija": "120/2025",
+"tekst_hash": "0aab2f42578bc7fc"
+}
+},
+{
+"id": "H-9229644b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7816,
+"opis": "Različita vrednost (ista jedinica): 8 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-158/st-17",
+"verzija": "80/2026",
+"tekst_hash": "80340a71bbf0f0ec"
+},
+"druga": {
+"id": "pravilnik-o-postupku-sprovodjenja-objedinjene-procedure-elektronskim-putem/cl-51a/st-4",
+"verzija": "33/2026",
+"tekst_hash": "38e4fb7a1bf93106"
+}
+},
+{
+"id": "H-add18367",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7816,
+"opis": "Različita vrednost (ista jedinica): 8 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-136/st-4",
+"verzija": "80/2026",
+"tekst_hash": "d33be2ab211c921e"
+},
+"druga": {
+"id": "pravilnik-o-postupku-sprovodjenja-objedinjene-procedure-elektronskim-putem/cl-51a/st-4",
+"verzija": "33/2026",
+"tekst_hash": "38e4fb7a1bf93106"
+}
+},
+{
+"id": "H-7777cf81",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.6697,
+"opis": "Različita vrednost (ista jedinica): 30 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-168/st-5",
+"verzija": "80/2026",
+"tekst_hash": "5f5d1feb1dfd29ab"
+},
+"druga": {
+"id": "pravilnik-o-postupku-sprovodjenja-objedinjene-procedure-elektronskim-putem/cl-25/st-3",
+"verzija": "33/2026",
+"tekst_hash": "9755df80f0d68242"
+}
+},
+{
+"id": "H-e56cdcc8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-lokacijskim-uslovima",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6642,
+"opis": "Različita vrednost (od dana podnošenja prigovora): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-56/st-6",
+"verzija": "80/2026",
+"tekst_hash": "7f45dd90ce5907c9"
+},
+"druga": {
+"id": "uredba-o-lokacijskim-uslovima/cl-15/st-8",
+"verzija": "96/2026",
+"tekst_hash": "027087db217bfcf6"
+}
+},
+{
+"id": "H-2b5a3adc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6606,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-46/st-2",
+"verzija": "80/2026",
+"tekst_hash": "ea26114cfb6e8aed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-nacinu-i-postupku-izrade-dokumenata-prostornog-i-urbanistickog-planir/cl-32/st-2",
+"verzija": "40/2026",
+"tekst_hash": "880354631f68e28d"
+}
+},
+{
+"id": "H-c6d479b4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6604,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-189/st-1",
+"verzija": "109/2025",
+"tekst_hash": "d8e01e9b15894a8e"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-74/st-1",
+"verzija": "120/2025",
+"tekst_hash": "2e3075bc4b8efa23"
+}
+},
+{
+"id": "H-bb9744c4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6567,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 80",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-38/st-2",
+"verzija": "120/2025",
+"tekst_hash": "df018a9d133199b8"
+}
+},
+{
+"id": "H-0bf4cc06",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6561,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-185/st-3",
+"verzija": "109/2025",
+"tekst_hash": "8d2c403160a74255"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-70/st-4",
+"verzija": "120/2025",
+"tekst_hash": "c68d147586142493"
+}
+},
+{
+"id": "H-cbf32c24",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6556,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26 / 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-34/st-1",
+"verzija": "120/2025",
+"tekst_hash": "78e5655933e5b489"
+}
+},
+{
+"id": "H-8f5587e5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6119,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-141/st-11",
+"verzija": "80/2026",
+"tekst_hash": "e7d6ff923151337b"
+},
+"druga": {
+"id": "pravilnik-o-postupku-sprovodjenja-objedinjene-procedure-elektronskim-putem/cl-51a/st-5",
+"verzija": "33/2026",
+"tekst_hash": "807ea643d6ee2edf"
+}
+},
+{
+"id": "H-0ced1ac7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4987,
+"opis": "Različita vrednost (od dana podnošenja prigovora): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-56/st-6",
+"verzija": "80/2026",
+"tekst_hash": "7f45dd90ce5907c9"
+},
+"druga": {
+"id": "pravilnik-o-postupku-sprovodjenja-objedinjene-procedure-elektronskim-putem/cl-14/st-9",
+"verzija": "33/2026",
+"tekst_hash": "3915fed178f04807"
+}
+},
+{
+"id": "H-d0d2cf08",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"drzavno-uredjenje",
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.9575,
+"opis": "Različita vrednost (od dana oglašavanja javnog konkursa u): 15 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+"verzija": "80/2026",
+"tekst_hash": "378499e435c83994"
+},
+"druga": {
+"id": "pravilnik-o-popunjavanju-radnih-mesta-u-sluzbi-poverenika-za-informacije-od-javnog-znacaja/cl-3/st-6",
+"verzija": "99/2021",
+"tekst_hash": "c1fff9538a7c1a30"
+}
+},
+{
+"id": "H-201274da",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-elektronskim-medijima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.869,
+"opis": "Različita vrednost (može se emitovati samo u periodu): 12 god. / 15 god. / 18 god. ↔ 12 god.",
+"prva": {
+"id": "zakon-o-elektronskim-medijima/cl-65/st-4",
+"verzija": "63/2026",
+"tekst_hash": "2c8fe4c8a6a4c258"
+},
+"druga": {
+"id": "pravilnik-o-zastiti-prava-maloletnika-u-oblasti-pruzanja-medijskih-usluga/cl-8/st-1",
+"verzija": "43/2024",
+"tekst_hash": "24652f2bbb76cd45"
+}
+},
+{
+"id": "H-4a27b94d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-elektronskim-medijima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8673,
+"opis": "Različita vrednost (može se emitovati samo u periodu): 12 god. / 15 god. / 18 god. ↔ 15 god.",
+"prva": {
+"id": "zakon-o-elektronskim-medijima/cl-65/st-4",
+"verzija": "63/2026",
+"tekst_hash": "2c8fe4c8a6a4c258"
+},
+"druga": {
+"id": "pravilnik-o-zastiti-prava-maloletnika-u-oblasti-pruzanja-medijskih-usluga/cl-8/st-2",
+"verzija": "43/2024",
+"tekst_hash": "5c8c7f83d4e23374"
+}
+},
+{
+"id": "H-e5ce2e89",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-elektronskim-medijima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7685,
+"opis": "Različita vrednost (može se emitovati samo u periodu): 12 god. / 15 god. / 18 god. ↔ 18 god.",
+"prva": {
+"id": "zakon-o-elektronskim-medijima/cl-65/st-4",
+"verzija": "63/2026",
+"tekst_hash": "2c8fe4c8a6a4c258"
+},
+"druga": {
+"id": "pravilnik-o-zastiti-prava-maloletnika-u-oblasti-pruzanja-medijskih-usluga/cl-8/st-3",
+"verzija": "43/2024",
+"tekst_hash": "e020b0e51ce87b92"
+}
+},
+{
+"id": "H-1f74b267",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6856,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-110/st-1",
+"verzija": "19/2025",
+"tekst_hash": "9d5c5a61a0351f9f"
+},
+"druga": {
+"id": "pravilnik-o-blizim-kriterijumima-za-prepoznavanje-oblika-diskriminacije-od-strane-zaposlen/cl-2/st-1",
+"verzija": "22/2016",
+"tekst_hash": "5a1f103416021516"
+}
+},
+{
+"id": "H-5189c516",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-udzbenicima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6599,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-udzbenicima/cl-11/st-5",
+"verzija": "109/2025",
+"tekst_hash": "1fb5b13b36839613"
+},
+"druga": {
+"id": "pravilnik-o-izdavanju-niskotiraznih-udzbenika/cl-6/st-3",
+"verzija": "69/2018",
+"tekst_hash": "3355abd2bf49368f"
+}
+},
+{
+"id": "H-a8bb573c",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-nauci-i-istrazivanjima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.6483,
+"opis": "Različita vrednost (ista jedinica): 90 dana ↔ 30 dana / 60 dana",
+"prva": {
+"id": "zakon-o-nauci-i-istrazivanjima/cl-84/st-3",
+"verzija": "108/2025",
+"tekst_hash": "84159c8c30f27bf3"
+},
+"druga": {
+"id": "pravilnik-o-sticanju-istrazivackih-i-naucnih-zvanja/cl-13/st-1",
+"verzija": "70/2025",
+"tekst_hash": "7c470dfb2f8abf34"
+}
+},
+{
+"id": "H-c94b5dae",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-osnovnom-obrazovanju-i-vaspitanju",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6127,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-osnovnom-obrazovanju-i-vaspitanju/cl-37/st-1",
+"verzija": "19/2025",
+"tekst_hash": "66de68fc126e40ea"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-organizovanja-nastave-za-ucenike-na-duzem-kucnom-i-bolnickom-lecenju/cl-3/st-2",
+"verzija": "66/2018",
+"tekst_hash": "05864b31d30cfeb3"
+}
+},
+{
+"id": "H-8d2de3c1",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-standardima-i-postupku-za-spoljasnju-proveru-kvaliteta-visokoskolskih-ustanova",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.6092,
+"opis": "Različita vrednost (ista jedinica): 15 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-visokom-obrazovanju/cl-23a/st-5",
+"verzija": "19/2025",
+"tekst_hash": "19ef43c96de551b9"
+},
+"druga": {
+"id": "pravilnik-o-standardima-i-postupku-za-spoljasnju-proveru-kvaliteta-visokoskolskih-ustanova/cl-11/st-5",
+"verzija": "8/2026",
+"tekst_hash": "0cfffb1ff84a9f47"
+}
+},
+{
+"id": "H-67dcc9c6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-kulturi",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5851,
+"opis": "Različita vrednost (od dana podnošenja zahteva): 8 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-kulturi/cl-64/st-3",
+"verzija": "76/2023",
+"tekst_hash": "1c2c84a35a79023b"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-merilima-i-kriterijumima-kao-i-postupku-po-zahtevima-lica-za-u/cl-9/st-3",
+"verzija": "96/2019",
+"tekst_hash": "2f137c1d8bbdb7d2"
+}
+},
+{
+"id": "H-a7aeec9a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-kulturi",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5138,
+"opis": "Različita vrednost (od dana nastanka promene): 15 dana ↔ 3 dana",
+"prva": {
+"id": "zakon-o-kulturi/cl-65/st-1",
+"verzija": "76/2023",
+"tekst_hash": "8d38189ae232b373"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-merilima-i-kriterijumima-kao-i-postupku-po-zahtevima-lica-za-u/cl-11/st-1",
+"verzija": "96/2019",
+"tekst_hash": "6bfe9a4218d77abb"
+}
+},
+{
+"id": "H-bc1f700e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sufinansiranju-projekata-za-ostvarivanje-javnog-interesa-u-oblasti-javnog-info",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3629,
+"opis": "Različita vrednost (od dana realizacije projekta): 30 dana / 60 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-javnom-informisanju-i-medijima/cl-27/st-5",
+"verzija": "51/2025",
+"tekst_hash": "d520718b7d23a113"
+},
+"druga": {
+"id": "pravilnik-o-sufinansiranju-projekata-za-ostvarivanje-javnog-interesa-u-oblasti-javnog-info/cl-29/st-1",
+"verzija": "98/2025",
+"tekst_hash": "31bdebbbc8bbf514"
+}
+},
+{
+"id": "H-1622a051",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-utvrdjivanja-ispunjenosti-uslova-za-dobijanje-saglasnosti-za-priredjiva",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7159,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-igrama-na-srecu/cl-103/st-1",
+"verzija": "94/2024",
+"tekst_hash": "b9563c478be52ddb"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-utvrdjivanja-ispunjenosti-uslova-za-dobijanje-saglasnosti-za-priredjiva/cl-2/st-1",
+"verzija": "103/2025",
+"tekst_hash": "68f6ca18ec0ca33e"
+}
+},
+{
+"id": "H-86228355",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-porezu-na-dobit-pravnih-lica",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7024,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-porezu-na-dobit-pravnih-lica/cl-60/st-4",
+"verzija": "80/2026",
+"tekst_hash": "b9f72e1f863c794b"
+},
+"druga": {
+"id": "pravilnik-o-transfernim-cenama-i-metodama-koje-se-po-principu-van-dohvata-ruke-primenjuju/cl-2/st-3",
+"verzija": "95/2021",
+"tekst_hash": "2dd8ea54a8bc0999"
+}
+},
+{
+"id": "H-49a747a9",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6592,
+"opis": "Različita vrednost (% minimalne akcize na 1): 110 / 120 / 130 / 140 / 150 ↔ 100",
+"prva": {
+"id": "zakon-o-akcizama/cl-14v/st-3",
+"verzija": "80/2026",
+"tekst_hash": "64976b7d17f8f5a7"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-4/st-6",
+"verzija": "69/2026",
+"tekst_hash": "1554676e49f7101a"
+}
+},
+{
+"id": "H-12ab5584",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-porezu-na-dodatu-vrednost",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6412,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-porezu-na-dodatu-vrednost/cl-21/st-6",
+"verzija": "80/2026",
+"tekst_hash": "4c7b4db4b7485fe8"
+},
+"druga": {
+"id": "pravilnik-o-porezu-na-dodatu-vrednost/cl-54/st-2",
+"verzija": "123/2026",
+"tekst_hash": "f2f027607dbf4a8d"
+}
+},
+{
+"id": "H-e1a115f8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6202,
+"opis": "Različita vrednost (% minimalne akcize na 1): 110 / 120 / 130 / 140 / 150 ↔ 100",
+"prva": {
+"id": "zakon-o-akcizama/cl-10/st-15",
+"verzija": "80/2026",
+"tekst_hash": "1b4534bbe6095c96"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-5/st-5",
+"verzija": "69/2026",
+"tekst_hash": "dd7f8e2678d52bb7"
+}
+},
+{
+"id": "H-103fea61",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6086,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-akcizama/cl-39g/st-2",
+"verzija": "80/2026",
+"tekst_hash": "1df03001c5bbe380"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-nacinu-i-postupku-za-ostvarivanje-prava-na-refakciju-placene-akcize-n/cl-4/st-3",
+"verzija": "115/2023",
+"tekst_hash": "ee48de7500b4c537"
+}
+},
+{
+"id": "H-35c27680",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6077,
+"opis": "Različita vrednost (% minimalne akcize na 1): 110 / 120 / 130 / 140 / 150 ↔ 100",
+"prva": {
+"id": "zakon-o-akcizama/cl-10/st-15",
+"verzija": "80/2026",
+"tekst_hash": "1b4534bbe6095c96"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-4/st-5",
+"verzija": "69/2026",
+"tekst_hash": "cc97f8f4953d52ab"
+}
+},
+{
+"id": "H-c972c4fe",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-porezu-na-dodatu-vrednost",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6039,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-porezu-na-dodatu-vrednost/cl-21/st-7",
+"verzija": "80/2026",
+"tekst_hash": "ce80899446860ba9"
+},
+"druga": {
+"id": "pravilnik-o-porezu-na-dodatu-vrednost/cl-54/st-1",
+"verzija": "123/2026",
+"tekst_hash": "e7974abc35b0f46b"
+}
+},
+{
+"id": "H-220a1fd5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.589,
+"opis": "Različita vrednost (% minimalne akcize na 1): 70 ↔ 100",
+"prva": {
+"id": "zakon-o-akcizama/cl-10/st-9",
+"verzija": "80/2026",
+"tekst_hash": "10f3d51c617d3412"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-5/st-5",
+"verzija": "69/2026",
+"tekst_hash": "dd7f8e2678d52bb7"
+}
+},
+{
+"id": "H-cf7ce23f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5678,
+"opis": "Različita vrednost (% minimalne akcize na 1): 70 ↔ 100",
+"prva": {
+"id": "zakon-o-akcizama/cl-10/st-9",
+"verzija": "80/2026",
+"tekst_hash": "10f3d51c617d3412"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-4/st-5",
+"verzija": "69/2026",
+"tekst_hash": "cc97f8f4953d52ab"
+}
+},
+{
+"id": "H-d4492d25",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-blizim-uslovima-dokumentaciji-nacinu-i-postupku-organizovanja-dzekpot-a-ispiti",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5159,
+"opis": "Različita vrednost (% na osnovicu koju čini razlika između): 15 ↔ 20",
+"prva": {
+"id": "zakon-o-igrama-na-srecu/cl-102/st-1",
+"verzija": "94/2024",
+"tekst_hash": "0678caddc2033c02"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-dokumentaciji-nacinu-i-postupku-organizovanja-dzekpot-a-ispiti/cl-3/st-1",
+"verzija": "112/2025",
+"tekst_hash": "8d60a6c0330d0c99"
+}
+},
+{
+"id": "H-7bc25710",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-akcizama",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4967,
+"opis": "Različita vrednost (% minimalne akcize na 1): 70 ↔ 100",
+"prva": {
+"id": "zakon-o-akcizama/cl-10/st-9",
+"verzija": "80/2026",
+"tekst_hash": "10f3d51c617d3412"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-4/st-6",
+"verzija": "69/2026",
+"tekst_hash": "1554676e49f7101a"
+}
+},
+{
+"id": "H-5e478470",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-blizim-uslovima-dokumentaciji-nacinu-i-postupku-organizovanja-dzekpot-a-ispiti",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4258,
+"opis": "Različita vrednost (% na osnovicu koju čini razlika između): 15 ↔ 20",
+"prva": {
+"id": "zakon-o-igrama-na-srecu/cl-76/st-1",
+"verzija": "94/2024",
+"tekst_hash": "aee3c7fe4cdccb5f"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-dokumentaciji-nacinu-i-postupku-organizovanja-dzekpot-a-ispiti/cl-3/st-1",
+"verzija": "112/2025",
+"tekst_hash": "8d60a6c0330d0c99"
+}
+},
+{
+"id": "H-21ab7d1b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-porezu-na-dohodak-gradjana",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4202,
+"opis": "Različita vrednost (koji prethode danu zaključenja ugovora o): 2 god. ↔ 1 god.",
+"prva": {
+"id": "zakon-o-porezu-na-dohodak-gradjana/cl-15v/st-4",
+"verzija": "80/2026",
+"tekst_hash": "63aaa419b12fa215"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-ostvarivanja-prava-na-umanjenje-osnovice-poreza-na-zarade-za-novonastan/cl-5/st-2",
+"verzija": "6/2023",
+"tekst_hash": "ced4f7dceac91b81"
+}
+},
+{
+"id": "H-d10b50dd",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-porezu-na-dohodak-gradjana",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3808,
+"opis": "Različita vrednost (koji prethode danu zaključenja ugovora o): 2 god. ↔ 1 god.",
+"prva": {
+"id": "zakon-o-porezu-na-dohodak-gradjana/cl-15v/st-4",
+"verzija": "80/2026",
+"tekst_hash": "63aaa419b12fa215"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-ostvarivanja-prava-na-umanjenje-osnovice-poreza-na-zarade-za-novonastan/cl-5/st-1",
+"verzija": "6/2023",
+"tekst_hash": "d4d7767da3728fba"
+}
+},
+{
+"id": "H-fcced134",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-uslovima-i-nacinu-za-primenu-mera-za-zastitu-prava-intelektualne-svojine-na-grani",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.368,
+"opis": "Različita vrednost (od dana prihvatanja zahteva): 120 dana ↔ 30 dana",
+"prva": {
+"id": "carinski-zakon/cl-17/st-6",
+"verzija": "138/2022",
+"tekst_hash": "e76ea13ba3d6851d"
+},
+"druga": {
+"id": "uredba-o-uslovima-i-nacinu-za-primenu-mera-za-zastitu-prava-intelektualne-svojine-na-grani/cl-7/st-1",
+"verzija": "144/2022",
+"tekst_hash": "b21fe590ccce3b67"
+}
+},
+{
+"id": "H-7ebd9884",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3629,
+"opis": "Različita vrednost (od dana prijema zahteva): 5 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-39/st-3",
+"verzija": "80/2026",
+"tekst_hash": "16204f961db16505"
+},
+"druga": {
+"id": "pravilnik-o-ispravci-greske-pri-evidentiranju-poreza-i-sporednih-poreskih-davanja/cl-3/st-2",
+"verzija": "77/2014",
+"tekst_hash": "cc24800f4b8a2045"
+}
+},
+{
+"id": "H-2fc49a08",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uslovima-za-obavljanje-popravke-stolova-za-igre-na-srecu-automata-za-igre-na-s",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3506,
+"opis": "Različita vrednost (evra obračunate po zvaničnom srednjem kursu narodne): 1.000.000 ↔ 20.000",
+"prva": {
+"id": "zakon-o-igrama-na-srecu/cl-36/st-1",
+"verzija": "94/2024",
+"tekst_hash": "07aa4e88b158d706"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-za-obavljanje-popravke-stolova-za-igre-na-srecu-automata-za-igre-na-s/cl-3/st-1",
+"verzija": "78/2025",
+"tekst_hash": "e9950abd08da46a4"
+}
+},
+{
+"id": "H-175fbb44",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8721,
+"opis": "Različita vrednost (% vrednosti imovine ucits fonda): 30 / 35 ↔ 30 / 35 / 100",
+"prva": {
+"id": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-44/st-1",
+"verzija": "94/2024",
+"tekst_hash": "70d50be4946cd0d6"
+},
+"druga": {
+"id": "pravilnik-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-46/st-6",
+"verzija": "63/2024",
+"tekst_hash": "2a54a30fcdc7d01f"
+}
+},
+{
+"id": "H-5a0f4573",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-postupku-po-prigovoru-prituzbi-i-predlogu-za-posredovanje-korisnika-finansijskih",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8241,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-korisnika-finansijskih-usluga/cl-60/st-3",
+"verzija": "19/2025",
+"tekst_hash": "aa4218db18afd91c"
+},
+"druga": {
+"id": "odluka-o-postupku-po-prigovoru-prituzbi-i-predlogu-za-posredovanje-korisnika-finansijskih/tac-14/st-1",
+"verzija": "51/2025",
+"tekst_hash": "d9ea1d121730ed79"
+}
+},
+{
+"id": "H-28556d42",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-davanje-do",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8033,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-digitalnoj-imovini/cl-60/st-2",
+"verzija": "153/2020",
+"tekst_hash": "a1dc8a38d64b24ba"
+},
+"druga": {
+"id": "pravilnik-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-davanje-do/cl-11/st-3",
+"verzija": "69/2021",
+"tekst_hash": "524bc853c46491e2"
+}
+},
+{
+"id": "H-6510a51e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-davanje-dozvo",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7973,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-digitalnoj-imovini/cl-60/st-2",
+"verzija": "153/2020",
+"tekst_hash": "a1dc8a38d64b24ba"
+},
+"druga": {
+"id": "odluka-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-davanje-dozvo/tac-11/st-3",
+"verzija": "49/2021",
+"tekst_hash": "f01c6886407fcb92"
+}
+},
+{
+"id": "H-02db99c5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-odobrenje-bel",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7918,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-digitalnoj-imovini/cl-19/st-2",
+"verzija": "153/2020",
+"tekst_hash": "1e3486310672cdfd"
+},
+"druga": {
+"id": "odluka-o-sprovodjenju-odredaba-zakona-o-digitalnoj-imovini-koje-se-odnose-na-odobrenje-bel/tac-3/st-3",
+"verzija": "64/2021",
+"tekst_hash": "d53065d33974d550"
+}
+},
+{
+"id": "H-1295f604",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7811,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-26/st-5",
+"verzija": "19/2025",
+"tekst_hash": "3c1b73324e8a93e0"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-32/st-5",
+"verzija": "121/2026",
+"tekst_hash": "e7b600a6ec4a8527"
+}
+},
+{
+"id": "H-480d59b1",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7811,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-32/st-5",
+"verzija": "121/2026",
+"tekst_hash": "e7b600a6ec4a8527"
+}
+},
+{
+"id": "H-7271a7da",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7811,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-31/st-2",
+"verzija": "121/2026",
+"tekst_hash": "e7b600a6ec4a8527"
+}
+},
+{
+"id": "H-73df67ee",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7811,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-26/st-5",
+"verzija": "19/2025",
+"tekst_hash": "3c1b73324e8a93e0"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-31/st-2",
+"verzija": "121/2026",
+"tekst_hash": "e7b600a6ec4a8527"
+}
+},
+{
+"id": "H-0b061526",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-kontnom-okviru-i-finansijskim-izvestajima-za-investicione-fondove",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7462,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-racunovodstvu/cl-27/st-1",
+"verzija": "44/2021",
+"tekst_hash": "6f3c85b80fecd6cb"
+},
+"druga": {
+"id": "pravilnik-o-kontnom-okviru-i-finansijskim-izvestajima-za-investicione-fondove/cl-6/st-1",
+"verzija": "75/2021",
+"tekst_hash": "dc19646ab8f1a089"
+}
+},
+{
+"id": "H-1fbc5e6a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-olaksicama-u-otplati-kredita",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7292,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-korisnika-finansijskih-usluga/cl-44/st-3",
+"verzija": "19/2025",
+"tekst_hash": "3d0860ba37f70fa2"
+},
+"druga": {
+"id": "odluka-o-olaksicama-u-otplati-kredita/tac-2/st-1",
+"verzija": "78/2025",
+"tekst_hash": "986e5ca41eae7574"
+}
+},
+{
+"id": "H-bb246c69",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7217,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-102/st-9",
+"verzija": "94/2024",
+"tekst_hash": "eacaddc8be2e9628"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-za-obavljanje-poslova-depozitara-otvorenog-investicionog-fonda-sa-jav/cl-27/st-2",
+"verzija": "61/2020",
+"tekst_hash": "e737043359784c08"
+}
+},
+{
+"id": "H-92939999",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6853,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-50/st-1",
+"verzija": "94/2024",
+"tekst_hash": "4088194c8f17f511"
+},
+"druga": {
+"id": "pravilnik-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-21/st-1",
+"verzija": "63/2024",
+"tekst_hash": "d0fae1fc7f292697"
+}
+},
+{
+"id": "H-371efb30",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6629,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-6",
+"verzija": "109/2025",
+"tekst_hash": "dfe476395efb8096"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-84/st-1",
+"verzija": "40/2026",
+"tekst_hash": "4b96a0904960a181"
+}
+},
+{
+"id": "H-5d0c30b7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6541,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-7",
+"verzija": "109/2025",
+"tekst_hash": "faa4310853499368"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-84/st-2",
+"verzija": "40/2026",
+"tekst_hash": "0335b503c8702cd1"
+}
+},
+{
+"id": "H-239b5ee3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6528,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 60 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-94/st-2",
+"verzija": "19/2025",
+"tekst_hash": "3a6e133b4d076cc6"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-431/st-7",
+"verzija": "121/2026",
+"tekst_hash": "ce4cf728837a5974"
+}
+},
+{
+"id": "H-607a2fbb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6528,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 60 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-94/st-2",
+"verzija": "19/2025",
+"tekst_hash": "3a6e133b4d076cc6"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-428/st-7",
+"verzija": "121/2026",
+"tekst_hash": "ce4cf728837a5974"
+}
+},
+{
+"id": "H-a139ad16",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6528,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 60 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-94/st-2",
+"verzija": "19/2025",
+"tekst_hash": "3a6e133b4d076cc6"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-410/st-7",
+"verzija": "121/2026",
+"tekst_hash": "ce4cf728837a5974"
+}
+},
+{
+"id": "H-059ba998",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-trzistu-kapitala",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6489,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-trzistu-kapitala/cl-287/st-3",
+"verzija": "109/2025",
+"tekst_hash": "75f37c36037983f5"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-obavestenja-lica-koje-obavlja-duznost-rukovodioca-ili-lica-koje-je-po/cl-6/st-1",
+"verzija": "77/2022",
+"tekst_hash": "6226b8b0b8e67f55"
+}
+},
+{
+"id": "H-9ad97fbe",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6337,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-6",
+"verzija": "109/2025",
+"tekst_hash": "dfe476395efb8096"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-84/st-2",
+"verzija": "40/2026",
+"tekst_hash": "0335b503c8702cd1"
+}
+},
+{
+"id": "H-90f10496",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6335,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-1",
+"verzija": "109/2025",
+"tekst_hash": "41f68fc6e90094db"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-83/st-1",
+"verzija": "40/2026",
+"tekst_hash": "effe65e5f36936ad"
+}
+},
+{
+"id": "H-d43b1338",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-sprovodjenju-odredaba-zakona-o-platnim-uslugama-koje-se-odnose-na-davanje-dozvola",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6296,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-platnim-uslugama/cl-122/st-1",
+"verzija": "64/2024",
+"tekst_hash": "80cf04089a45de80"
+},
+"druga": {
+"id": "odluka-o-sprovodjenju-odredaba-zakona-o-platnim-uslugama-koje-se-odnose-na-davanje-dozvola/tac-34/st-1",
+"verzija": "95/2025",
+"tekst_hash": "21f99e90509637ff"
+}
+},
+{
+"id": "H-a6f2afa2",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-bankama",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6266,
+"opis": "Različita vrednost (iskustva na rukovodećem položaju u licu): 3 god. / 6 god. ↔ 3 god.",
+"prva": {
+"id": "zakon-o-bankama/cl-72/st-5",
+"verzija": "19/2025",
+"tekst_hash": "419fd15990d6afdc"
+},
+"druga": {
+"id": "odluka-o-blizim-uslovima-i-nacinu-davanja-i-oduzimanja-saglasnosti-za-otvaranje-filijale-i/tac-3/st-6",
+"verzija": "53/2006",
+"tekst_hash": "3f5f4b70bd146b76"
+}
+},
+{
+"id": "H-87ea5a09",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6265,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-7",
+"verzija": "109/2025",
+"tekst_hash": "faa4310853499368"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-84/st-1",
+"verzija": "40/2026",
+"tekst_hash": "4b96a0904960a181"
+}
+},
+{
+"id": "H-50cf1c29",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-posebnim-pravilima-za-izvrsavanje-transfera-odobrenja-i-direktnih-zaduzenja-u-evr",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6248,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-platnim-uslugama/cl-195/st-3",
+"verzija": "64/2024",
+"tekst_hash": "780e2bab2ef235d5"
+},
+"druga": {
+"id": "odluka-o-posebnim-pravilima-za-izvrsavanje-transfera-odobrenja-i-direktnih-zaduzenja-u-evr/tac-4/st-4",
+"verzija": "102/2024",
+"tekst_hash": "aa2a57ad7f3eaf90"
+}
+},
+{
+"id": "H-f88d8837",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6238,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 60 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-94/st-2",
+"verzija": "19/2025",
+"tekst_hash": "3a6e133b4d076cc6"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-69/st-7",
+"verzija": "121/2026",
+"tekst_hash": "653638d627d05020"
+}
+},
+{
+"id": "H-2bc8fc27",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6171,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-431/st-7",
+"verzija": "121/2026",
+"tekst_hash": "ce4cf728837a5974"
+}
+},
+{
+"id": "H-3dd0c896",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6171,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-410/st-7",
+"verzija": "121/2026",
+"tekst_hash": "ce4cf728837a5974"
+}
+},
+{
+"id": "H-82350f96",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6171,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-428/st-7",
+"verzija": "121/2026",
+"tekst_hash": "ce4cf728837a5974"
+}
+},
+{
+"id": "H-300deda9",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6105,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-3",
+"verzija": "109/2025",
+"tekst_hash": "e11c3eb7fa511f2e"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-83/st-1",
+"verzija": "40/2026",
+"tekst_hash": "effe65e5f36936ad"
+}
+},
+{
+"id": "H-56c39a7a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5898,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-69/st-7",
+"verzija": "121/2026",
+"tekst_hash": "653638d627d05020"
+}
+},
+{
+"id": "H-89c153f9",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-trzistu-kapitala",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5726,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 6 mes. ↔ 3 mes.",
+"prva": {
+"id": "zakon-o-trzistu-kapitala/cl-151/st-1",
+"verzija": "109/2025",
+"tekst_hash": "12bb54f339894a7b"
+},
+"druga": {
+"id": "pravilnik-o-davanju-dozvole-za-rad-organizatoru-trzista-i-uslovima-za-poslovanje-mesta-trg/cl-6/st-1",
+"verzija": "77/2022",
+"tekst_hash": "fadf2ea54e9f1c27"
+}
+},
+{
+"id": "H-42eb2c3a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-sadrzini-dokumenata-i-dokaza-koji-se-podnose-uz-zahtev-za-davanje-dozvole-za-rad",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5601,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-26/st-5",
+"verzija": "19/2025",
+"tekst_hash": "3c1b73324e8a93e0"
+},
+"druga": {
+"id": "odluka-o-sadrzini-dokumenata-i-dokaza-koji-se-podnose-uz-zahtev-za-davanje-dozvole-za-rad/tac-16/st-1",
+"verzija": "63/2025",
+"tekst_hash": "7db5e8976cd19c67"
+}
+},
+{
+"id": "H-e4d8320e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-sadrzini-dokumenata-i-dokaza-koji-se-podnose-uz-zahtev-za-davanje-dozvole-za-rad",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5601,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-sadrzini-dokumenata-i-dokaza-koji-se-podnose-uz-zahtev-za-davanje-dozvole-za-rad/tac-16/st-1",
+"verzija": "63/2025",
+"tekst_hash": "7db5e8976cd19c67"
+}
+},
+{
+"id": "H-6d4b4bb2",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-blizim-uslovima-i-nacinu-davanja-saglasnosti-za-osnivanje-ili-sticanje-podredjeno",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.556,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-blizim-uslovima-i-nacinu-davanja-saglasnosti-za-osnivanje-ili-sticanje-podredjeno/tac-7/st-1",
+"verzija": "41/2025",
+"tekst_hash": "61cbf62066990a70"
+}
+},
+{
+"id": "H-8b4b43fb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-blizim-uslovima-i-nacinu-davanja-saglasnosti-za-osnivanje-ili-sticanje-podredjeno",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.556,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-bankama/cl-26/st-5",
+"verzija": "19/2025",
+"tekst_hash": "3c1b73324e8a93e0"
+},
+"druga": {
+"id": "odluka-o-blizim-uslovima-i-nacinu-davanja-saglasnosti-za-osnivanje-ili-sticanje-podredjeno/tac-7/st-1",
+"verzija": "41/2025",
+"tekst_hash": "61cbf62066990a70"
+}
+},
+{
+"id": "H-0934fc8e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.525,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-18/st-3",
+"verzija": "19/2025",
+"tekst_hash": "70826c03d8afde31"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-69/st-5",
+"verzija": "121/2026",
+"tekst_hash": "2ea1e5a5501e6593"
+}
+},
+{
+"id": "H-5d58dfee",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-adekvatnosti-kapitala-banke",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.525,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
+"prva": {
+"id": "zakon-o-bankama/cl-26/st-5",
+"verzija": "19/2025",
+"tekst_hash": "3c1b73324e8a93e0"
+},
+"druga": {
+"id": "odluka-o-adekvatnosti-kapitala-banke/tac-69/st-5",
+"verzija": "121/2026",
+"tekst_hash": "2ea1e5a5501e6593"
+}
+},
+{
+"id": "H-6d8f2535",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uslovima-za-obavljanje-delatnosti-drustva-za-upravljanje-alternativnim-investi",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4931,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 2 mes. ↔ 20 dana",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
+"verzija": "109/2025",
+"tekst_hash": "8faada66adc573c3"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-za-obavljanje-delatnosti-drustva-za-upravljanje-alternativnim-investi/cl-37/st-6",
+"verzija": "40/2026",
+"tekst_hash": "dad82f4115241c90"
+}
+},
+{
+"id": "H-fb46facb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4694,
+"opis": "Različita vrednost (% vrednosti imovine ucits fonda može biti): 35 ↔ 30 / 35 / 100",
+"prva": {
+"id": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-43/st-4",
+"verzija": "94/2024",
+"tekst_hash": "3265d3d70ac89cb9"
+},
+"druga": {
+"id": "pravilnik-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-46/st-6",
+"verzija": "63/2024",
+"tekst_hash": "2a54a30fcdc7d01f"
+}
+},
+{
+"id": "H-40235ed3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-vezanim-zastupnicima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4666,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 6 mes. ↔ 60 dana",
+"prva": {
+"id": "zakon-o-trzistu-kapitala/cl-151/st-1",
+"verzija": "109/2025",
+"tekst_hash": "12bb54f339894a7b"
+},
+"druga": {
+"id": "pravilnik-o-vezanim-zastupnicima/cl-12/st-1",
+"verzija": "54/2026",
+"tekst_hash": "dcb63516a6c0dbeb"
+}
+},
+{
+"id": "H-8c8658ee",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnoj-revizorskoj-instituciji",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4354,
+"opis": "Različita vrednost (od dana uručenja nacrta): 15 dana ↔ 15 dana / 30 dana",
+"prva": {
+"id": "zakon-o-drzavnoj-revizorskoj-instituciji/cl-39/st-2",
+"verzija": "44/2018",
+"tekst_hash": "9f99d9bf93a12a7b"
+},
+"druga": {
+"id": "poslovnik-drzavne-revizorske-institucije/cl-20/st-1",
+"verzija": "9/2009",
+"tekst_hash": "610384d214424acd"
+}
+},
+{
+"id": "H-61976035",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnoj-revizorskoj-instituciji",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3823,
+"opis": "Različita vrednost (od dana uručenja nacrta izveštaja o): 30 dana ↔ 15 dana / 30 dana",
+"prva": {
+"id": "zakon-o-drzavnoj-revizorskoj-instituciji/cl-39/st-5",
+"verzija": "44/2018",
+"tekst_hash": "bc99a448c7ef159b"
+},
+"druga": {
+"id": "poslovnik-drzavne-revizorske-institucije/cl-20/st-1",
+"verzija": "9/2009",
+"tekst_hash": "610384d214424acd"
+}
+},
+{
+"id": "H-5883bbe3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-alternativnim-investicionim-fondovima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3733,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 2 mes. ↔ 15 dana",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
+"verzija": "109/2025",
+"tekst_hash": "8faada66adc573c3"
+},
+"druga": {
+"id": "pravilnik-o-alternativnim-investicionim-fondovima/cl-10đ/st-4",
+"verzija": "40/2026",
+"tekst_hash": "0b0dcdee9ba24c2a"
+}
+},
+{
+"id": "H-c4c35f69",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-vezanim-zastupnicima",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3583,
+"opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-trzistu-kapitala/cl-111/st-3",
+"verzija": "109/2025",
+"tekst_hash": "f0a2458500c97015"
+},
+"druga": {
+"id": "pravilnik-o-vezanim-zastupnicima/cl-12/st-1",
+"verzija": "54/2026",
+"tekst_hash": "dcb63516a6c0dbeb"
+}
+},
+{
+"id": "H-2e8b0d17",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-vojsci-srbije",
+"oblast": "odbrana-vojska-i-unutrasnji-poslovi",
+"oblasti": [
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8336,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-vojsci-srbije/cl-97/st-3",
+"verzija": "109/2025",
+"tekst_hash": "b692eb35c94ec7ce"
+},
+"druga": {
+"id": "uredba-o-radnom-vremenu-odmorima-i-odsustvima-profesionalnih-vojnih-lica/cl-4/st-1",
+"verzija": "52/2023",
+"tekst_hash": "248db0244b2f04b3"
+}
+},
+{
+"id": "H-cd2ab64d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-policijskim-ovlascenjima",
+"oblast": "odbrana-vojska-i-unutrasnji-poslovi",
+"oblasti": [
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7578,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-policiji/cl-126/st-1",
+"verzija": "87/2018",
+"tekst_hash": "dffb389c470b571b"
+},
+"druga": {
+"id": "pravilnik-o-policijskim-ovlascenjima/cl-98/st-1",
+"verzija": "93/2022",
+"tekst_hash": "e00795b6f3d45ff5"
+}
+},
+{
+"id": "H-ef8f7acc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-vojsci-srbije",
+"oblast": "odbrana-vojska-i-unutrasnji-poslovi",
+"oblasti": [
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.634,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-vojsci-srbije/cl-72b/st-1",
+"verzija": "109/2025",
+"tekst_hash": "46b0b3b8b53abcdf"
+},
+"druga": {
+"id": "uredba-o-nacinu-i-uslovima-ostvarivanja-prava-na-penzijsko-i-invalidsko-osiguranje-i-na-na/cl-1/st-1",
+"verzija": "54/2018",
+"tekst_hash": "a4dbd88f0ca6940e"
+}
+},
+{
+"id": "H-82dcecfe",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-ispitivanju-zigosanju-i-obelezavanju-oruzja-naprava-i-municije",
+"oblast": "odbrana-vojska-i-unutrasnji-poslovi",
+"oblasti": [
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6033,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-ispitivanju-zigosanju-i-obelezavanju-oruzja-naprava-i-municije/cl-33/st-1",
+"verzija": "63/2026",
+"tekst_hash": "ee4390f77d16e16f"
+},
+"druga": {
+"id": "odluka-o-osnivanju-agencije-za-ispitivanje-zigosanje-i-obelezavanje-oruzja-naprava-i-munic/tac-1/st-1",
+"verzija": "17/2020",
+"tekst_hash": "87bea5497fad3ba8"
+}
+},
+{
+"id": "H-7d0b90a2",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-vodjenja-registra-lica-ovlascenih-za-obavljanje-poslova-izvoza-i-uvoza",
+"oblast": "odbrana-vojska-i-unutrasnji-poslovi",
+"oblasti": [
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4423,
+"opis": "Različita vrednost (od dana kada su te promene): 15 dana ↔ 5 dana",
+"prva": {
+"id": "zakon-o-izvozu-i-uvozu-naoruzanja-i-vojne-opreme/cl-7/st-4",
+"verzija": "107/2014",
+"tekst_hash": "4c23d17bd6fbd070"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-vodjenja-registra-lica-ovlascenih-za-obavljanje-poslova-izvoza-i-uvoza/cl-6/st-2",
+"verzija": "96/2018",
+"tekst_hash": "313cec8b2c1c597b"
+}
+},
+{
+"id": "H-7da04261",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zadrugama",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7375,
+"opis": "Različita vrednost (od dana prijema izveštaja): 20 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-zadrugama/cl-95/st-1",
+"verzija": "112/2015",
+"tekst_hash": "06e181b622206140"
+},
+"druga": {
+"id": "pravila-o-zadruznoj-reviziji-zadruznog-saveza-jugoslavije/cl-28/st-1",
+"verzija": "28/1998",
+"tekst_hash": "e41e1cf2e2d584b3"
+}
+},
+{
+"id": "H-81045d06",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zadrugama",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7375,
+"opis": "Različita vrednost (od dana prijema izveštaja): 20 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-zadrugama/cl-95/st-1",
+"verzija": "112/2015",
+"tekst_hash": "06e181b622206140"
+},
+"druga": {
+"id": "pravila-o-zadruznoj-reviziji-omladinskih-i-studentskih-zadruga/cl-28/st-1",
+"verzija": "7/2000",
+"tekst_hash": "e41e1cf2e2d584b3"
+}
+},
+{
+"id": "H-bd39e52b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zadrugama",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7375,
+"opis": "Različita vrednost (od dana prijema izveštaja): 20 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-zadrugama/cl-95/st-1",
+"verzija": "112/2015",
+"tekst_hash": "06e181b622206140"
+},
+"druga": {
+"id": "pravila-o-zadruznoj-reviziji-stambenih-zadruga/cl-28/st-1",
+"verzija": "26/1998",
+"tekst_hash": "e41e1cf2e2d584b3"
+}
+},
+{
+"id": "H-7ad6f3da",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-blizim-uslovima-i-nacinu-vrsenja-kontrole-menjackog-poslovanja",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7341,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-deviznom-poslovanju/cl-39b/st-4",
+"verzija": "19/2025",
+"tekst_hash": "1ff206d5d3249947"
+},
+"druga": {
+"id": "odluka-o-blizim-uslovima-i-nacinu-vrsenja-kontrole-menjackog-poslovanja/tac-19/st-2",
+"verzija": "41/2025",
+"tekst_hash": "2a673689b499cdda"
+}
+},
+{
+"id": "H-714156cc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-privredne-komore-srbije",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7239,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-privrednim-komorama/cl-12/st-1",
+"verzija": "112/2015",
+"tekst_hash": "e48a4701ae436e13"
+},
+"druga": {
+"id": "statut-privredne-komore-srbije/cl-13/st-1",
+"verzija": "56/2025",
+"tekst_hash": "8420ea83d5dabec3"
+}
+},
+{
+"id": "H-9bbc3653",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-stecaju",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7001,
+"opis": "Različita vrednost (ista jedinica): 3 mes. ↔ 30 dana",
+"prva": {
+"id": "zakon-o-stecaju/cl-24/st-1",
+"verzija": "44/2025",
+"tekst_hash": "26cfc7cf5fb04771"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-izdavanja-i-obnavljanja-licence-za-obavljanje-poslova-stecajnog-upravni/cl-4/st-1",
+"verzija": "22/2010",
+"tekst_hash": "2d0e2cab8fd46b91"
+}
+},
+{
+"id": "H-2efa4348",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6776,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-57/st-1",
+"verzija": "88/2019",
+"tekst_hash": "1c207af610032441"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-razvoj-i-unapredjivanje-informisanja/cl-38/st-1",
+"verzija": "33/2017",
+"tekst_hash": "3263acb394fdcfcf"
+}
+},
+{
+"id": "H-72c787e0",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6776,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-57/st-1",
+"verzija": "88/2019",
+"tekst_hash": "1c207af610032441"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-nacionalni-park-fruska-gora-sremska-kam/cl-35/st-1",
+"verzija": "8/2017",
+"tekst_hash": "aaa9c83243077f04"
+}
+},
+{
+"id": "H-edf5d87f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6776,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-57/st-1",
+"verzija": "88/2019",
+"tekst_hash": "1c207af610032441"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-nacionalni-park-sar-planina-sa-zakonom/cl-25/st-1",
+"verzija": "46/2013",
+"tekst_hash": "3263acb394fdcfcf"
+}
+},
+{
+"id": "H-1600f28f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6159,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-57/st-1",
+"verzija": "88/2019",
+"tekst_hash": "1c207af610032441"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-elektroprivreda-srbije-beograd-sa-zakon/cl-40/st-1",
+"verzija": "31/2018",
+"tekst_hash": "4986305cbb8bade6"
+}
+},
+{
+"id": "H-09d5f379",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-privrednim-drustvima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6047,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-privrednim-drustvima/cl-382/st-3",
+"verzija": "19/2025",
+"tekst_hash": "5bb84d7120c422ba"
+},
+"druga": {
+"id": "statut-akcionarskog-drustva-elektroprivreda-srbije-beograd/cl-16/st-2",
+"verzija": "27/2023",
+"tekst_hash": "20572059fed27411"
+}
+},
+{
+"id": "H-4aef54cc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-osiguranju",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.475,
+"opis": "Različita vrednost (od dana prijema zapisnika o kontroli): 8 dana ↔ 8 dana / 20 dana",
+"prva": {
+"id": "zakon-o-osiguranju/cl-193/st-3",
+"verzija": "44/2021",
+"tekst_hash": "54aacb4e7f28b537"
+},
+"druga": {
+"id": "odluka-o-uslovima-i-nacinu-vrsenja-nadzora-nad-poslovanjem-drustva-za-osiguranje-reosigura/tac-10/st-2",
+"verzija": "51/2015",
+"tekst_hash": "2ce219e82cd76783"
+}
+},
+{
+"id": "H-714111d0",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-osiguranju",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.404,
+"opis": "Različita vrednost (od dana prijema zapisnika o kontroli): 20 dana ↔ 8 dana / 20 dana",
+"prva": {
+"id": "zakon-o-osiguranju/cl-193/st-2",
+"verzija": "44/2021",
+"tekst_hash": "79472a1062f677db"
+},
+"druga": {
+"id": "odluka-o-uslovima-i-nacinu-vrsenja-nadzora-nad-poslovanjem-drustva-za-osiguranje-reosigura/tac-10/st-2",
+"verzija": "51/2015",
+"tekst_hash": "2ce219e82cd76783"
+}
+},
+{
+"id": "H-67736a67",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.87,
+"opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-8/st-5",
+"verzija": "17/2019",
+"tekst_hash": "146e023c955b8a6c"
+},
+"druga": {
+"id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav/cl-7/st-2",
+"verzija": "44/2018",
+"tekst_hash": "559a89e5d4b8701c"
+}
+},
+{
+"id": "H-ad6905fd",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravlju-bilja",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7588,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zdravlju-bilja/cl-42/st-1",
+"verzija": "17/2019",
+"tekst_hash": "2b5d00c717a546ac"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-objavljivanja-podataka-o-prvoj-pojavi-stetnih-organizama-sa-liste-ia-de/cl-1/st-1",
+"verzija": "56/2010",
+"tekst_hash": "98cd9c92a84799b7"
+}
+},
+{
+"id": "H-7699db91",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravlju-bilja",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7062,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zdravlju-bilja/cl-70/st-2",
+"verzija": "17/2019",
+"tekst_hash": "6a18962e44c6a6d4"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-i-uslovima-za-uvoz-malih-kolicina-bilja-biljnih-proizvoda-i-propisanih/cl-1/st-1",
+"verzija": "48/2011",
+"tekst_hash": "eb53e64a0533b4b5"
+}
+},
+{
+"id": "H-1164f568",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-sredstvima-za-zastitu-bilja",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6415,
+"opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-sredstvima-za-zastitu-bilja/cl-33/st-4",
+"verzija": "17/2019",
+"tekst_hash": "1d71467d3c536720"
+},
+"druga": {
+"id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav-2010/cl-6/st-2",
+"verzija": "44/2018",
+"tekst_hash": "559a89e5d4b8701c"
+}
+},
+{
+"id": "H-f2675fa0",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravlju-bilja",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6024,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zdravlju-bilja/cl-46/st-1",
+"verzija": "17/2019",
+"tekst_hash": "8c0c4bc460a28755"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-objavljivanja-podataka-o-prvoj-pojavi-stetnih-organizama-sa-liste-ia-de/cl-1/st-1",
+"verzija": "56/2010",
+"tekst_hash": "98cd9c92a84799b7"
+}
+},
+{
+"id": "H-afa9aa33",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5111,
+"opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-18/st-6",
+"verzija": "17/2019",
+"tekst_hash": "8758b3e9b659a134"
+},
+"druga": {
+"id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav/cl-7/st-2",
+"verzija": "44/2018",
+"tekst_hash": "559a89e5d4b8701c"
+}
+},
+{
+"id": "H-dcc53fe5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-raspodeli-podsticaja-u-poljoprivredi-i-ruralnom-razvoju-u-2026-godini",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4456,
+"opis": "Različita vrednost (dinara po grlu): 4.000 ↔ 100 / 140 / 300 / 500 / 10.000 / 18.000 / 20.000 / 55.000",
+"prva": {
+"id": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju/cl-24/st-1",
+"verzija": "94/2024",
+"tekst_hash": "1be1c24461ea9e4b"
+},
+"druga": {
+"id": "uredba-o-raspodeli-podsticaja-u-poljoprivredi-i-ruralnom-razvoju-u-2026-godini/cl-6/st-1",
+"verzija": "98/2026",
+"tekst_hash": "705fa15be0c27069"
+}
+},
+{
+"id": "H-a870138d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-raspodeli-podsticaja-u-poljoprivredi-i-ruralnom-razvoju-u-2026-godini",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4409,
+"opis": "Različita vrednost (dinara po grlu u tovu): 1.000 ↔ 1.500 / 3.000 / 22.000",
+"prva": {
+"id": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju/cl-26a/st-1",
+"verzija": "94/2024",
+"tekst_hash": "7521e7642f13d4b6"
+},
+"druga": {
+"id": "uredba-o-raspodeli-podsticaja-u-poljoprivredi-i-ruralnom-razvoju-u-2026-godini/cl-6/st-1",
+"verzija": "98/2026",
+"tekst_hash": "705fa15be0c27069"
+}
+},
+{
+"id": "H-53000f75",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-sredstvima-za-zastitu-bilja",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4338,
+"opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-sredstvima-za-zastitu-bilja/cl-55/st-4",
+"verzija": "17/2019",
+"tekst_hash": "d84724c26dff9a3f"
+},
+"druga": {
+"id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav-2010/cl-6/st-2",
+"verzija": "44/2018",
+"tekst_hash": "559a89e5d4b8701c"
+}
+},
+{
+"id": "H-7048850a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-duvanu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3685,
+"opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-duvanu/cl-7/st-5",
+"verzija": "80/2026",
+"tekst_hash": "63b65f9fe8b15bed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-evidencija-od-strane-proizvodjaca-duvanskih-proizvo/cl-6/st-3",
+"verzija": "14/2024",
+"tekst_hash": "63007e3e2006fc6b"
+}
+},
+{
+"id": "H-9f693b24",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-duvanu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3685,
+"opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-duvanu/cl-7/st-5",
+"verzija": "80/2026",
+"tekst_hash": "63b65f9fe8b15bed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-evidencija-od-strane-proizvodjaca-duvanskih-proizvo/cl-4/st-4",
+"verzija": "14/2024",
+"tekst_hash": "47552cc18f38ee09"
+}
+},
+{
+"id": "H-a8971a7b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-duvanu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3685,
+"opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-duvanu/cl-7/st-5",
+"verzija": "80/2026",
+"tekst_hash": "63b65f9fe8b15bed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-evidencija-od-strane-proizvodjaca-duvanskih-proizvo/cl-5/st-3",
+"verzija": "14/2024",
+"tekst_hash": "63007e3e2006fc6b"
+}
+},
+{
+"id": "H-c75b268c",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-duvanu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3685,
+"opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-duvanu/cl-7/st-5",
+"verzija": "80/2026",
+"tekst_hash": "63b65f9fe8b15bed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-evidencija-od-strane-proizvodjaca-duvanskih-proizvo/cl-2/st-3",
+"verzija": "14/2024",
+"tekst_hash": "63007e3e2006fc6b"
+}
+},
+{
+"id": "H-011a0403",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-duvanu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3618,
+"opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-duvanu/cl-7/st-5",
+"verzija": "80/2026",
+"tekst_hash": "63b65f9fe8b15bed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-evidencija-od-strane-proizvodjaca-duvanskih-proizvo/cl-3/st-3",
+"verzija": "14/2024",
+"tekst_hash": "7beeedea6a30cfc4"
+}
+},
+{
+"id": "H-173a8bd4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-duvanu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3506,
+"opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-duvanu/cl-7/st-5",
+"verzija": "80/2026",
+"tekst_hash": "63b65f9fe8b15bed"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-i-nacinu-vodjenja-evidencija-od-strane-proizvodjaca-srodnih-proizvoda/cl-6/st-1",
+"verzija": "14/2024",
+"tekst_hash": "aa4225d3cfc71912"
+}
+},
+{
+"id": "H-7a21d75e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-izvrsenju-i-obezbedjenju",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.907,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-izvrsenju-i-obezbedjenju/cl-482/st-1",
+"verzija": "91/2025",
+"tekst_hash": "243683904261a0aa"
+},
+"druga": {
+"id": "eticki-kodeks-javnih-izvrsitelja/cl-14/st-2",
+"verzija": "105/2016",
+"tekst_hash": "e7b3ed96f7ff8b33"
+}
+},
+{
+"id": "H-461e2af5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"drzavno-uredjenje",
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8535,
+"opis": "Različita vrednost (od dana oglašavanja javnog konkursa u): 15 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+"verzija": "80/2026",
+"tekst_hash": "378499e435c83994"
+},
+"druga": {
+"id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari-2024/cl-9/st-2",
+"verzija": "33/2024",
+"tekst_hash": "204895b64951379a"
+}
+},
+{
+"id": "H-5e2c97ce",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"drzavno-uredjenje",
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8535,
+"opis": "Različita vrednost (od dana oglašavanja javnog konkursa u): 15 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+"verzija": "80/2026",
+"tekst_hash": "378499e435c83994"
+},
+"druga": {
+"id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari-2024/cl-5/st-3",
+"verzija": "33/2024",
+"tekst_hash": "204895b64951379a"
+}
+},
+{
+"id": "H-757a933f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-advokatske-komore-srbije",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8287,
+"opis": "Različita vrednost (od njenog nastanka): 15 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-advokaturi/cl-49/st-1",
+"verzija": "24/2012",
+"tekst_hash": "10e92ac9ef3605e0"
+},
+"druga": {
+"id": "statut-advokatske-komore-srbije/cl-157/st-1",
+"verzija": "22/2024",
+"tekst_hash": "f30e0f954dfa593d"
+}
+},
+{
+"id": "H-62b65569",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-zastiti-podataka-o-licnosti",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"drzavno-uredjenje",
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.674,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-podataka-o-licnosti/cl-17/st-1",
+"verzija": "87/2018",
+"tekst_hash": "84ad4a022fd36c7e"
+},
+"druga": {
+"id": "pravilnik-o-zastiti-podataka-o-licnosti/cl-2/st-6",
+"verzija": "98/2021",
+"tekst_hash": "63ac53d693afdb0c"
+}
+},
+{
+"id": "H-5070ad88",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnom-tuzilastvu",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5684,
+"opis": "Različita vrednost (od dana prijema odluke): 15 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-javnom-tuzilastvu/cl-111/st-4",
+"verzija": "80/2026",
+"tekst_hash": "a73a31cabfe95d9c"
+},
+"druga": {
+"id": "pravilnik-o-kriterijumima-i-pokazateljima-vrednovanja-rada-glavnog-javnog-tuzioca-i-javnog/cl-62/st-1",
+"verzija": "45/2024",
+"tekst_hash": "5014d8f1884bf123"
+}
+},
+{
+"id": "H-c103db46",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-izvrsenju-vanzavodskih-sankcija-i-mera",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4999,
+"opis": "Različita vrednost (od dana javljanja učinioca otpočne pripreme): 3 dana ↔ 8 dana",
+"prva": {
+"id": "zakon-o-izvrsenju-vanzavodskih-sankcija-i-mera/cl-59/st-1",
+"verzija": "87/2018",
+"tekst_hash": "e9796c85867a35ac"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-izvrsenja-vanzavodskih-sankcija-i-mera-i-organizaciji-i-radu-poverenika/cl-35/st-1",
+"verzija": "30/2015",
+"tekst_hash": "9c2ee7f650b74167"
+}
+},
+{
+"id": "H-a4e8039e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4614,
+"opis": "Različita vrednost (od dana prijema prigovora): 30 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-uredjenju-sudova/cl-36/st-6",
+"verzija": "10/2023",
+"tekst_hash": "2501233395780c72"
+},
+"druga": {
+"id": "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci/cl-26/st-1",
+"verzija": "37/2024",
+"tekst_hash": "07da101246e82666"
+}
+},
+{
+"id": "H-40720ea6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-sudijama",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3736,
+"opis": "Različita vrednost (od dana pokretanja postupka za utvrđivanje): 90 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-sudijama/cl-70/st-3",
+"verzija": "80/2026",
+"tekst_hash": "fdacd477a10dc39c"
+},
+"druga": {
+"id": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-23/st-5",
+"verzija": "24/2024",
+"tekst_hash": "dbc052e71a78a06a"
+}
+},
+{
+"id": "H-47e54670",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+"oblast": "predskolsko-i-osnovno-obrazovanje",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura",
+"predskolsko-i-osnovno-obrazovanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5962,
+"opis": "Različita vrednost (i ostvaruje se u dva obrazovna): 8 god. ↔ 4 god.",
+"prva": {
+"id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-25/st-1",
+"verzija": "19/2025",
+"tekst_hash": "4ea9e76b930c14c4"
+},
+"druga": {
+"id": "pravilnik-o-planu-i-programu-nastave-i-ucenja-za-osnovno-baletsko-obrazovanje-i-vaspitanje/cl-2/st-1",
+"verzija": "7/2019",
+"tekst_hash": "6abddc6903a3c321"
+}
+},
+{
+"id": "H-96f489a8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.9489,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,4 / 10 / 26 / 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-na-teritoriji-republi/cl-60/st-1",
+"verzija": "30/2021",
+"tekst_hash": "ef00eeb9d3721fa9"
+}
+},
+{
+"id": "H-6b511455",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8692,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja/cl-39/st-3",
+"verzija": "65/2024",
+"tekst_hash": "65a51ad5c7e92f54"
+}
+},
+{
+"id": "H-6fa7ec05",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8492,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 65",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja/cl-39/st-2",
+"verzija": "65/2024",
+"tekst_hash": "c50567cdbb58da84"
+}
+},
+{
+"id": "H-82217566",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-zaposlene-u-jedinicama-lokalne-samouprave",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8453,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-6/st-6",
+"verzija": "92/2023",
+"tekst_hash": "a0f8a20c99f51ea8"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-zaposlene-u-jedinicama-lokalne-samouprave/cl-4/st-2",
+"verzija": "48/2026",
+"tekst_hash": "3b9217fca035c7ae"
+}
+},
+{
+"id": "H-dc92c3ec",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8301,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,5 / 5 / 26 / 30 / 120",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnosti-poljoprivrede-prehrambene-duvanske-industrije-i-vo/cl-73/st-1",
+"verzija": "76/2016",
+"tekst_hash": "899287c3cf338edb"
+}
+},
+{
+"id": "H-4a63d8ed",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8291,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-39/st-1",
+"verzija": "109/2025",
+"tekst_hash": "6362b19a2f6d5e4e"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnosti-poljoprivrede-prehrambene-duvanske-industrije-i-vo/cl-15/st-1",
+"verzija": "76/2016",
+"tekst_hash": "be23b7481942a6d7"
+}
+},
+{
+"id": "H-6a893e25",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7746,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-pozarevca/cl-72/st-2",
+"verzija": "69/2015",
+"tekst_hash": "da8195c4160c73bd"
+}
+},
+{
+"id": "H-34f633fc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7507,
+"opis": "Različita vrednost (ista jedinica): 15 god. ↔ 10 god.",
+"prva": {
+"id": "zakon-o-radu/cl-119/st-2",
+"verzija": "109/2025",
+"tekst_hash": "b4a743f620d4252b"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-52/st-1",
+"verzija": "37/2019",
+"tekst_hash": "6b0720638180bef1"
+}
+},
+{
+"id": "H-6eda205f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7456,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 60 ↔ 80",
+"prva": {
+"id": "zakon-o-radu/cl-116/st-1",
+"verzija": "109/2025",
+"tekst_hash": "14068cf7547ffbb9"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-50/st-4",
+"verzija": "37/2019",
+"tekst_hash": "99fb2645f428f205"
+}
+},
+{
+"id": "H-cd01b6ba",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7339,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 70",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-pozarevca/cl-72/st-1",
+"verzija": "69/2015",
+"tekst_hash": "d9fd0e1dbe6a4d4f"
+}
+},
+{
+"id": "H-ab4aa88d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7206,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 75 / 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javno-komunalna-preduzeca-grada-subotice/cl-56/st-1",
+"verzija": "127/2021",
+"tekst_hash": "be81c58dfd8b87b7"
+}
+},
+{
+"id": "H-f906d826",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7071,
+"opis": "Različita vrednost (ista jedinica): 15 god. ↔ 10 god.",
+"prva": {
+"id": "zakon-o-radu/cl-119/st-2",
+"verzija": "109/2025",
+"tekst_hash": "b4a743f620d4252b"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-pozarevca/cl-75/st-1",
+"verzija": "69/2015",
+"tekst_hash": "548e3ff07b584d08"
+}
+},
+{
+"id": "H-1cdc92fe",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.6986,
+"opis": "Različita vrednost (ista jedinica): 15 god. ↔ 8 god.",
+"prva": {
+"id": "zakon-o-radu/cl-119/st-2",
+"verzija": "109/2025",
+"tekst_hash": "b4a743f620d4252b"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja/cl-44/st-1",
+"verzija": "65/2024",
+"tekst_hash": "6591c9b5ea391e21"
+}
+},
+{
+"id": "H-c7510140",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-gradjevinarstvo-i-industriju-gradjevinskog-materijala-srbije",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.694,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-88/st-2",
+"verzija": "109/2025",
+"tekst_hash": "e0da2931525b5231"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-gradjevinarstvo-i-industriju-gradjevinskog-materijala-srbije/cl-41/st-2",
+"verzija": "81/2026",
+"tekst_hash": "bfb28411d4517d5a"
+}
+},
+{
+"id": "H-92c0bdbf",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6764,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,4 / 10 / 26 / 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja/cl-36/st-1",
+"verzija": "65/2024",
+"tekst_hash": "61d8dcb7e8fc5135"
+}
+},
+{
+"id": "H-a188cfb7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "kolektivni-ugovor-za-javno-preduzece-posta-srbije-beograd",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6604,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-187/st-1",
+"verzija": "109/2025",
+"tekst_hash": "82c95e6923bb9bf5"
+},
+"druga": {
+"id": "kolektivni-ugovor-za-javno-preduzece-posta-srbije-beograd/cl-43/st-2",
+"verzija": "112/2026",
+"tekst_hash": "e31a35bcf932559a"
+}
+},
+{
+"id": "H-c191205a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6481,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-163/st-4",
+"verzija": "109/2025",
+"tekst_hash": "08899fac0a6d3c00"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja/cl-58/st-3",
+"verzija": "65/2024",
+"tekst_hash": "4e858d41565dd3a3"
+}
+},
+{
+"id": "H-c569af6f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6466,
+"opis": "Različita vrednost (radnih dana pre dana određenog za korišćenje godišnjeg): 5 ↔ 7",
+"prva": {
+"id": "zakon-o-radu/cl-75/st-4",
+"verzija": "109/2025",
+"tekst_hash": "b14e3b3c2fc9529f"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnosti-poljoprivrede-prehrambene-duvanske-industrije-i-vo/cl-25/st-3",
+"verzija": "76/2016",
+"tekst_hash": "747033020b1c9431"
+}
+},
+{
+"id": "H-15323a7e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "kolektivni-ugovor-za-javno-preduzece-posta-srbije-beograd",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6376,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "kolektivni-ugovor-za-javno-preduzece-posta-srbije-beograd/cl-44/st-1",
+"verzija": "112/2026",
+"tekst_hash": "dd684fccf283b741"
+}
+},
+{
+"id": "H-88dd3da7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6324,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-zdravstvene-ustanove-ciji-je-osnivac-republika-srbija-autonom/cl-101/st-1",
+"verzija": "58/2020",
+"tekst_hash": "36eef3abfd42b137"
+}
+},
+{
+"id": "H-868388c6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6268,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-158/st-2",
+"verzija": "109/2025",
+"tekst_hash": "fe49749c62145f2a"
+},
+"druga": {
+"id": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b/cl-78/st-2",
+"verzija": "40/2026",
+"tekst_hash": "cfd03e538875f785"
+}
+},
+{
+"id": "H-ed7d7f60",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6263,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26 / 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-zaposlene-u-ustanovama-studentskog-standarda-ciji-je-osnivac/cl-20/st-1",
+"verzija": "99/2023",
+"tekst_hash": "ac0d3b9ef83f9fbc"
+}
+},
+{
+"id": "H-565b3eeb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-gradjevinarstvo-i-industriju-gradjevinskog-materijala-srbije",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6167,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-39/st-1",
+"verzija": "109/2025",
+"tekst_hash": "6362b19a2f6d5e4e"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-gradjevinarstvo-i-industriju-gradjevinskog-materijala-srbije/cl-32/st-1",
+"verzija": "81/2026",
+"tekst_hash": "8abb7c9ac5acc7d9"
+}
+},
+{
+"id": "H-bcd1661e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6116,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26 / 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-visoko-obrazovanje/cl-18/st-1",
+"verzija": "12/2025",
+"tekst_hash": "2b23dbdc719d6a0e"
+}
+},
+{
+"id": "H-e39328a6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-zaposlene-u-ustanovama-predskolskog-vaspitanja-i-obrazovanja",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6019,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-radu/cl-155/st-1",
+"verzija": "109/2025",
+"tekst_hash": "c238301f160dd76c"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-zaposlene-u-ustanovama-predskolskog-vaspitanja-i-obrazovanja/cl-50/st-2",
+"verzija": "101/2026",
+"tekst_hash": "d681fcf65395127b"
+}
+},
+{
+"id": "H-a67750cc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5961,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,5",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-33/st-1",
+"verzija": "113/2025",
+"tekst_hash": "ee2958bd52073d01"
+}
+},
+{
+"id": "H-acd133ff",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5701,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-47/st-3",
+"verzija": "37/2019",
+"tekst_hash": "f81b1f2da6960acb"
+}
+},
+{
+"id": "H-2d105563",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5596,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,5",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-47/st-6",
+"verzija": "37/2019",
+"tekst_hash": "b8d5c3c157f72284"
+}
+},
+{
+"id": "H-37f54e5e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.551,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26 / 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-zaposlene-u-osnovnim-i-srednjim-skolama-i-domovima-ucenika/cl-22/st-1",
+"verzija": "13/2025",
+"tekst_hash": "126389e899cf3851"
+}
+},
+{
+"id": "H-028c6bb6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.509,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnost-putne-privrede-republike-srbije/cl-37/st-3",
+"verzija": "14/2018",
+"tekst_hash": "f99ffc8bf59f7450"
+}
+},
+{
+"id": "H-61e39ac5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5027,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 70 / 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b/cl-55/st-1",
+"verzija": "40/2026",
+"tekst_hash": "0eecae379c15c41c"
+}
+},
+{
+"id": "H-e3c0de7b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4887,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,4",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-zdravstvene-ustanove-ciji-je-osnivac-republika-srbija-autonom/cl-95/st-1",
+"verzija": "58/2020",
+"tekst_hash": "c7709858e79475fb"
+}
+},
+{
+"id": "H-2571ca93",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4862,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-34/st-4",
+"verzija": "113/2025",
+"tekst_hash": "9666f7646fe31a1b"
+}
+},
+{
+"id": "H-b0175e71",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4862,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-47/st-4",
+"verzija": "37/2019",
+"tekst_hash": "344842bf8753ea89"
+}
+},
+{
+"id": "H-bced7de4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4862,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnost-putne-privrede-republike-srbije/cl-37/st-5",
+"verzija": "14/2018",
+"tekst_hash": "cc131dac8fc1f77e"
+}
+},
+{
+"id": "H-4731ea1c",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4826,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 15 / 26 / 30 / 120",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-pozarevca/cl-68/st-1",
+"verzija": "69/2015",
+"tekst_hash": "dcd20eea89130b71"
+}
+},
+{
+"id": "H-914c2429",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4698,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-i-stambenoj-delatnosti-grada-beo/cl-20/st-1",
+"verzija": "102/2024",
+"tekst_hash": "b6cee77d0a69f95b"
+}
+},
+{
+"id": "H-dbea0b5c",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4678,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 15 / 26 / 30 / 130",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javno-komunalna-preduzeca-grada-subotice/cl-51/st-1",
+"verzija": "127/2021",
+"tekst_hash": "9fee7819f5ee0570"
+}
+},
+{
+"id": "H-53b367f7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4609,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-47/st-2",
+"verzija": "37/2019",
+"tekst_hash": "5564746daceb989f"
+}
+},
+{
+"id": "H-e95dc3b6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4481,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-34/st-3",
+"verzija": "113/2025",
+"tekst_hash": "8d36ef3d6083c278"
+}
+},
+{
+"id": "H-26e94a08",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-kriterijumima-nacinu-i-drugim-pitanjima-od-znacaja-za-sprovodjenje-mera-aktivn",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4386,
+"opis": "Različita vrednost (od dana zasnivanja radnog odnosa sa): 30 dana ↔ 1 god.",
+"prva": {
+"id": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom/cl-33/st-2",
+"verzija": "14/2022",
+"tekst_hash": "6d4e5160b171c16b"
+},
+"druga": {
+"id": "pravilnik-o-kriterijumima-nacinu-i-drugim-pitanjima-od-znacaja-za-sprovodjenje-mera-aktivn/cl-108/st-1",
+"verzija": "73/2026",
+"tekst_hash": "69baf9d83ac13e40"
+}
+},
+{
+"id": "H-a52c6128",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4341,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 2",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-i-stambenoj-delatnosti-grada-beo/cl-18/st-4",
+"verzija": "102/2024",
+"tekst_hash": "1c09b3aa7f1c2f42"
+}
+},
+{
+"id": "H-539022d4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.407,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-34/st-2",
+"verzija": "113/2025",
+"tekst_hash": "176340a3c00223c1"
+}
+},
+{
+"id": "H-ca99e0ac",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4027,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 70",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-50/st-1",
+"verzija": "37/2019",
+"tekst_hash": "b7078bc61fcbfaf4"
+}
+},
+{
+"id": "H-bb5be67b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3943,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,5",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-i-stambenoj-delatnosti-grada-beo/cl-19/st-1",
+"verzija": "102/2024",
+"tekst_hash": "c11d2283f95382d8"
+}
+},
+{
+"id": "H-180cc8be",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3836,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,4 / 26",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-predskolske-ustanove-ciji-je-osnivac-grad-beograd/cl-70/st-1",
+"verzija": "67/2025",
+"tekst_hash": "f76e73f63b5a42bd"
+}
+},
+{
+"id": "H-9d2b0497",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3824,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 0,4",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnost-putne-privrede-republike-srbije/cl-37/st-6",
+"verzija": "14/2018",
+"tekst_hash": "9a3235edb66adb4b"
+}
+},
+{
+"id": "H-1424d843",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3763,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 15",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnost-putne-privrede-republike-srbije/cl-37/st-4",
+"verzija": "14/2018",
+"tekst_hash": "04c7171e1b8fca9a"
+}
+},
+{
+"id": "H-0942bcf6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3741,
+"opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 110",
+"prva": {
+"id": "zakon-o-radu/cl-108/st-1",
+"verzija": "109/2025",
+"tekst_hash": "e5fb16053305c728"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-delatnost-putne-privrede-republike-srbije/cl-37/st-2",
+"verzija": "14/2018",
+"tekst_hash": "b261910e3a9748ea"
+}
+},
+{
+"id": "H-3e71ad33",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3718,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 70",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-36/st-8",
+"verzija": "113/2025",
+"tekst_hash": "194e8730bbdb8959"
+}
+},
+{
+"id": "H-1a163e59",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "radni-odnosi-i-zaposljavanje",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3677,
+"opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 100",
+"prva": {
+"id": "zakon-o-radu/cl-115/st-1",
+"verzija": "109/2025",
+"tekst_hash": "b82e5c64fe909289"
+},
+"druga": {
+"id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-49/st-1",
+"verzija": "37/2019",
+"tekst_hash": "4ac2b4a56860d183"
+}
+},
+{
+"id": "H-56e883c7",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uslovima-koje-mora-da-ispunjava-kvalifikovano-sredstvo-za-kreiranje-elektronsk",
+"oblast": "razvoj",
+"oblasti": [
+"razvoj"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6217,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1",
+"verzija": "52/2021",
+"tekst_hash": "732ee0378c4721ff"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-koje-mora-da-ispunjava-kvalifikovano-sredstvo-za-kreiranje-elektronsk/cl-4/st-1",
+"verzija": "72/2026",
+"tekst_hash": "5bf2780b09999bf8"
+}
+},
+{
+"id": "H-df7ea8e5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-radu",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"radni-odnosi-i-zaposljavanje",
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.9531,
+"opis": "Različita vrednost (života da obezbedi poklon za božić): 15 god. ↔ 12 god.",
+"prva": {
+"id": "zakon-o-radu/cl-119/st-2",
+"verzija": "109/2025",
+"tekst_hash": "b4a743f620d4252b"
+},
+"druga": {
+"id": "pravilnik-o-radu-agencije-za-upravljanje-lukama/cl-42/st-2",
+"verzija": "69/2023",
+"tekst_hash": "1515495dfacac4d2"
+}
+},
+{
+"id": "H-e7aa7d1e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "opsti-uslovi-za-obavljanje-univerzalne-postanske-usluge-u-posta-srbije-drustvo-s-ogranicen",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.811,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-postanskim-uslugama/cl-79/st-6",
+"verzija": "19/2025",
+"tekst_hash": "7f026f513fcb89c1"
+},
+"druga": {
+"id": "opsti-uslovi-za-obavljanje-univerzalne-postanske-usluge-u-posta-srbije-drustvo-s-ogranicen/cl-81/st-9",
+"verzija": "54/2026",
+"tekst_hash": "1bf3bbf3c68683bc"
+}
+},
+{
+"id": "H-c0db2d55",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-ispitu-za-sticanje-svedocanstva-o-osposobljenosti-za-obavljanje-delatnosti-voz",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.788,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-trgovackom-brodarstvu/cl-19/st-6",
+"verzija": "113/2017",
+"tekst_hash": "923558d2386b98c5"
+},
+"druga": {
+"id": "pravilnik-o-ispitu-za-sticanje-svedocanstva-o-osposobljenosti-za-obavljanje-delatnosti-voz/cl-7/st-6",
+"verzija": "18/2018",
+"tekst_hash": "c054e0d72a6ff88b"
+}
+},
+{
+"id": "H-85632d27",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uslovima-pristupa-do-prve-ili-nakon-prve-razdelne-tacke-i-nacinu-raspodele-tro",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7677,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-elektronskim-komunikacijama/cl-58/st-14",
+"verzija": "35/2023",
+"tekst_hash": "2b360800e042db18"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-pristupa-do-prve-ili-nakon-prve-razdelne-tacke-i-nacinu-raspodele-tro/cl-9/st-1",
+"verzija": "95/2024",
+"tekst_hash": "85635d89cdeb0eed"
+}
+},
+{
+"id": "H-8d81ca9c",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uslovima-dodele-i-koriscenja-radiofrekvencijskog-spektra",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6555,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-elektronskim-komunikacijama/cl-103/st-2",
+"verzija": "35/2023",
+"tekst_hash": "34235c3f163a87c9"
+},
+"druga": {
+"id": "pravilnik-o-uslovima-dodele-i-koriscenja-radiofrekvencijskog-spektra/cl-9/st-2",
+"verzija": "47/2026",
+"tekst_hash": "1d7e12d8d43a7e7f"
+}
+},
+{
+"id": "H-af2ad8a8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-odredjivanja-obaveze-pruzanja-usluga-univerzalnog-servisa-nivou-detaljn",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6526,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-elektronskim-komunikacijama/cl-61/st-2",
+"verzija": "35/2023",
+"tekst_hash": "cce6452ca35319fe"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-odredjivanja-obaveze-pruzanja-usluga-univerzalnog-servisa-nivou-detaljn/cl-2/st-1",
+"verzija": "61/2024",
+"tekst_hash": "99a1d57464b0acce"
+}
+},
+{
+"id": "H-87203ff0",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzaju-obrascima-i-nacinu-vodjenja-brodskih-isprava-i-knjiga-pomorskih-brodo",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6177,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-pomorskoj-plovidbi/cl-40/st-5",
+"verzija": "83/2018",
+"tekst_hash": "7e7104e617e53713"
+},
+"druga": {
+"id": "pravilnik-o-sadrzaju-obrascima-i-nacinu-vodjenja-brodskih-isprava-i-knjiga-pomorskih-brodo/cl-3/st-1",
+"verzija": "94/2022",
+"tekst_hash": "73feb9766c954b9f"
+}
+},
+{
+"id": "H-da5209bb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5925,
+"opis": "Različita vrednost (od dana nastanka promene): 15 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-elektronskim-komunikacijama/cl-39/st-8",
+"verzija": "35/2023",
+"tekst_hash": "6290ff7b0e2b7b5e"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-koriscenja-radio-stanica-od-strane-radio-amatera/cl-32/st-8",
+"verzija": "82/2024",
+"tekst_hash": "a6f7d18351789dd2"
+}
+},
+{
+"id": "H-c1157a9c",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zeleznici",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4503,
+"opis": "Različita vrednost (pre stupanja na snagu reda vožnje): 10 mes. ↔ 20 dana",
+"prva": {
+"id": "zakon-o-zeleznici/cl-34/st-3",
+"verzija": "62/2023",
+"tekst_hash": "6570c7e12fcf3500"
+},
+"druga": {
+"id": "pravilnik-o-roku-za-odgovor-na-zahtev-za-pristup-i-pruzanje-usluga-u-usluznom-objektu-u-ve/cl-3/st-1",
+"verzija": "102/2020",
+"tekst_hash": "fa4bed601554e9b3"
+}
+},
+{
+"id": "H-f99ad1af",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-oglasavanju-medicinskog-sredstva",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.873,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-medicinskim-sredstvima/cl-108/st-2",
+"verzija": "105/2017",
+"tekst_hash": "dab71d7dfce18b89"
+},
+"druga": {
+"id": "pravilnik-o-oglasavanju-medicinskog-sredstva/cl-5/st-3",
+"verzija": "105/2018",
+"tekst_hash": "85086c0a664d9315"
+}
+},
+{
+"id": "H-19981aeb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-lekovima-i-medicinskim-sredstvima",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.8567,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-22/st-3",
+"verzija": "113/2017",
+"tekst_hash": "8db6926c130570e3"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-i-nacinu-upisa-leka-u-registar-tradicionalnih-biljnih-odnosno/cl-3/st-1",
+"verzija": "100/2011",
+"tekst_hash": "8da398f56bfb2294"
+}
+},
+{
+"id": "H-e06ee717",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravstvenom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7597,
+"opis": "Različita vrednost (ista jedinica): 60 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-zdravstvenom-osiguranju/cl-143/st-1",
+"verzija": "109/2025",
+"tekst_hash": "d41d7ba3baacb991"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-i-postupku-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja/cl-35/st-1",
+"verzija": "4/2024",
+"tekst_hash": "e78653dcde0b2130"
+}
+},
+{
+"id": "H-5203716b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uvozu-medicinskih-sredstava-koja-nisu-registrovana",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7322,
+"opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 15 dana ↔ 3 dana; različita vrednost (od dana prijema obaveštenja): 30 dana ↔ 7 dana",
+"prva": {
+"id": "zakon-o-medicinskim-sredstvima/cl-52/st-6",
+"verzija": "105/2017",
+"tekst_hash": "b4e79ebb27a63e22"
+},
+"druga": {
+"id": "pravilnik-o-uvozu-medicinskih-sredstava-koja-nisu-registrovana/cl-12/st-4",
+"verzija": "58/2021",
+"tekst_hash": "3376a16caba2f9a8"
+}
+},
+{
+"id": "H-3032146f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-registraciji-medicinskog-sredstva",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7189,
+"opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 10 dana ↔ 15 dana; različita vrednost (od dana prijema obaveštenja u skladu): 15 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-medicinskim-sredstvima/cl-53/st-6",
+"verzija": "105/2017",
+"tekst_hash": "074d4bd9b354c01d"
+},
+"druga": {
+"id": "pravilnik-o-registraciji-medicinskog-sredstva/cl-11/st-2",
+"verzija": "6/2023",
+"tekst_hash": "6cc4f6755e8e382e"
+}
+},
+{
+"id": "H-7517b84a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-registraciji-medicinskog-sredstva",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7189,
+"opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 10 dana ↔ 15 dana; različita vrednost (od dana prijema obaveštenja u skladu): 15 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-medicinskim-sredstvima/cl-54/st-3",
+"verzija": "105/2017",
+"tekst_hash": "074d4bd9b354c01d"
+},
+"druga": {
+"id": "pravilnik-o-registraciji-medicinskog-sredstva/cl-11/st-2",
+"verzija": "6/2023",
+"tekst_hash": "6cc4f6755e8e382e"
+}
+},
+{
+"id": "H-1b9b74ab",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7157,
+"opis": "Različita vrednost (od dana prijema potpunog zahteva donosi): 210 dana ↔ 150 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
+"verzija": "113/2017",
+"tekst_hash": "667f667c5cc82042"
+},
+"druga": {
+"id": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje/cl-78/st-1",
+"verzija": "94/2018",
+"tekst_hash": "8f008acb087f0ab8"
+}
+},
+{
+"id": "H-5844d198",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7088,
+"opis": "Različita vrednost (ista jedinica): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-40/st-4",
+"verzija": "113/2017",
+"tekst_hash": "cd69759cf3b0db69"
+},
+"druga": {
+"id": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje/cl-96/st-2",
+"verzija": "94/2018",
+"tekst_hash": "54fd83b684fef31d"
+}
+},
+{
+"id": "H-267d06ac",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.7011,
+"opis": "Različita vrednost (ista jedinica): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-4",
+"verzija": "113/2017",
+"tekst_hash": "b5e966e89d589863"
+},
+"druga": {
+"id": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje/cl-96/st-2",
+"verzija": "94/2018",
+"tekst_hash": "54fd83b684fef31d"
+}
+},
+{
+"id": "H-91d3dfcd",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-i-postupku-podnosenja-zahteva-za-uplatu-doprinosa-za-penzijsko-i-invali",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7008,
+"opis": "Različita vrednost (od dana podnošenja zahteva): 1 god. ↔ 60 dana",
+"prva": {
+"id": "zakon-o-uplati-doprinosa-za-penzijsko-i-invalidsko-osiguranje-za-pojedine-kategorije-osigu/cl-7/st-1",
+"verzija": "85/2005",
+"tekst_hash": "394766bf96124630"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-i-postupku-podnosenja-zahteva-za-uplatu-doprinosa-za-penzijsko-i-invali/cl-5/st-1",
+"verzija": "92/2005",
+"tekst_hash": "659f71c3d72ef376"
+}
+},
+{
+"id": "H-5c4a8c2a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-uvozu-medicinskih-sredstava-koja-nisu-registrovana",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6865,
+"opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 10 dana ↔ 3 dana; različita vrednost (od dana prijema obaveštenja u skladu): 15 dana ↔ 7 dana",
+"prva": {
+"id": "zakon-o-medicinskim-sredstvima/cl-53/st-6",
+"verzija": "105/2017",
+"tekst_hash": "074d4bd9b354c01d"
+},
+"druga": {
+"id": "pravilnik-o-uvozu-medicinskih-sredstava-koja-nisu-registrovana/cl-12/st-4",
+"verzija": "58/2021",
+"tekst_hash": "3376a16caba2f9a8"
+}
+},
+{
+"id": "H-a206cd7d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "lista-surfaktanata-za-koje-je-izdato-odobrenje-ili-donet-akt-kojim-se-odobrava-koriscenje",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6825,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-hemikalijama/cl-79/st-1",
+"verzija": "25/2015",
+"tekst_hash": "901fdc287fad1e52"
+},
+"druga": {
+"id": "lista-surfaktanata-za-koje-je-izdato-odobrenje-ili-donet-akt-kojim-se-odobrava-koriscenje/tac-1/st-1",
+"verzija": "94/2010",
+"tekst_hash": "0d517b66e4d72321"
+}
+},
+{
+"id": "H-85d24f62",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-lekovima-i-medicinskim-sredstvima",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6572,
+"opis": "Različita vrednost (od dana kada su zatraženi podaci): 8 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-91/st-4",
+"verzija": "113/2017",
+"tekst_hash": "bdc8c6c21c6e9433"
+},
+"druga": {
+"id": "pravilnik-o-klinickom-ispitivanju-lekova-koji-se-upotrebljavaju-iskljucivo-u-veterinarkoj/cl-48/st-5",
+"verzija": "24/2008",
+"tekst_hash": "75b3f80c89c192ff"
+}
+},
+{
+"id": "H-4dd2b03a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost-siri"
+],
+"slicnost": 0.6563,
+"opis": "Različita vrednost (ista jedinica): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-4",
+"verzija": "113/2017",
+"tekst_hash": "b5e966e89d589863"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46/st-2",
+"verzija": "63/2024",
+"tekst_hash": "f2eb6eedc5516ff9"
+}
+},
+{
+"id": "H-6b503aaa",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravstvenom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6217,
+"opis": "Različita vrednost (života): 18 god. ↔ 15 god.; različita vrednost (života koje je teže telesno ili): 18 god. ↔ 15 god.",
+"prva": {
+"id": "zakon-o-zdravstvenom-osiguranju/cl-107/st-4",
+"verzija": "109/2025",
+"tekst_hash": "cdc5bf7c540a421f"
+},
+"druga": {
+"id": "pravilnik-o-medicinskoj-rehabilitaciji-u-stacionarnim-zdravstvenim-ustanovama-specijalizov/cl-10/st-1",
+"verzija": "56/2019",
+"tekst_hash": "33f770b018548718"
+}
+},
+{
+"id": "H-1f83a4ff",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6091,
+"opis": "Različita vrednost (od dana prijema rešenja o izdavanju): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima/cl-19/st-1",
+"verzija": "31/2011",
+"tekst_hash": "2d1f3bf4dd797ecf"
+},
+"druga": {
+"id": "odluka-o-nacinu-i-uslovima-pripajanja-dobrovoljnih-penzijskih-fondova/tac-5/st-1",
+"verzija": "26/2006",
+"tekst_hash": "afa60ea1e70e7c51"
+}
+},
+{
+"id": "H-8f648e23",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6045,
+"opis": "Različita vrednost (od dana prijema potpunog zahteva donosi): 210 dana ↔ 90 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
+"verzija": "113/2017",
+"tekst_hash": "667f667c5cc82042"
+},
+"druga": {
+"id": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje/cl-90/st-3",
+"verzija": "94/2018",
+"tekst_hash": "e05c5ca70e9bd0ae"
+}
+},
+{
+"id": "H-62882be5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-izdavanju-privremene-dozvole-za-lek-vakcine-za-imunizaciju-stanovnistva-protiv-za",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5869,
+"opis": "Različita vrednost (od dana prijema potpunog zahteva donosi): 210 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
+"verzija": "113/2017",
+"tekst_hash": "667f667c5cc82042"
+},
+"druga": {
+"id": "uredba-o-izdavanju-privremene-dozvole-za-lek-vakcine-za-imunizaciju-stanovnistva-protiv-za/cl-7/st-3",
+"verzija": "97/2021",
+"tekst_hash": "655062438991f4b4"
+}
+},
+{
+"id": "H-6669974a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5304,
+"opis": "Različita vrednost (od dana prijema potpunog zahteva donese): 150 dana ↔ 90 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-34/st-4",
+"verzija": "113/2017",
+"tekst_hash": "87659f1234432c75"
+},
+"druga": {
+"id": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje/cl-90/st-3",
+"verzija": "94/2018",
+"tekst_hash": "e05c5ca70e9bd0ae"
+}
+},
+{
+"id": "H-e5bdb9ae",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-izdavanju-privremene-dozvole-za-lek-vakcine-za-imunizaciju-stanovnistva-protiv-za",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5183,
+"opis": "Različita vrednost (od dana prijema potpunog zahteva donese): 150 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-34/st-4",
+"verzija": "113/2017",
+"tekst_hash": "87659f1234432c75"
+},
+"druga": {
+"id": "uredba-o-izdavanju-privremene-dozvole-za-lek-vakcine-za-imunizaciju-stanovnistva-protiv-za/cl-7/st-3",
+"verzija": "97/2021",
+"tekst_hash": "655062438991f4b4"
+}
+},
+{
+"id": "H-c6ca4444",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-blizim-uslovima-i-nacinu-izdavanja-pojedinih-dozvola-i-saglasnosti-drustvu-za-upr",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4834,
+"opis": "Različita vrednost (od dana podnošenja zahteva): 45 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima/cl-36/st-2",
+"verzija": "31/2011",
+"tekst_hash": "0b13802cf36f5fa7"
+},
+"druga": {
+"id": "odluka-o-blizim-uslovima-i-nacinu-izdavanja-pojedinih-dozvola-i-saglasnosti-drustvu-za-upr/tac-36/st-2",
+"verzija": "29/2018",
+"tekst_hash": "7365279702ff5aba"
+}
+},
+{
+"id": "H-084c375a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4818,
+"opis": "Različita vrednost (od dana konstituisanja skupštine komore): 30 dana / 60 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-komorama-zdravstvenih-radnika/cl-27b/st-7",
+"verzija": "70/2017",
+"tekst_hash": "1db6fc7535e80ac8"
+},
+"druga": {
+"id": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-150/st-2",
+"verzija": "13/2025",
+"tekst_hash": "c658c689be8ef82a"
+}
+},
+{
+"id": "H-2e904d6b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4255,
+"opis": "Različita vrednost (staža osiguranja): 15 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-58/st-2",
+"verzija": "94/2024",
+"tekst_hash": "2538236e6426a1cb"
+},
+"druga": {
+"id": "pravilnik-o-poslovima-na-kojima-se-sudijama-javnim-tuziocima-i-zamenicima-javnih-tuzilaca/cl-3/st-1",
+"verzija": "78/2020",
+"tekst_hash": "9259079b227ff138"
+}
+},
+{
+"id": "H-245ad892",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4154,
+"opis": "Različita vrednost (staža osiguranja): 6 mes. / 8 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-43a/st-1",
+"verzija": "94/2024",
+"tekst_hash": "3f8ee1b199350b26"
+},
+"druga": {
+"id": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-u-upravi-za-izvrsenje-zavodskih-sank/cl-4/st-1",
+"verzija": "16/2024",
+"tekst_hash": "c1869e74cd414809"
+}
+},
+{
+"id": "H-9750f663",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.411,
+"opis": "Različita vrednost (od dana prijema obaveštenja): 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-80/st-2",
+"verzija": "113/2017",
+"tekst_hash": "e49a46c7f297deeb"
+},
+"druga": {
+"id": "pravilnik-o-nacinu-kontrole-kvaliteta-lekova-i-medicinskih-sredstava/cl-46/st-2",
+"verzija": "63/2024",
+"tekst_hash": "f2eb6eedc5516ff9"
+}
+},
+{
+"id": "H-0a7f78a1",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4086,
+"opis": "Različita vrednost (staža osiguranja): 15 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-58/st-2",
+"verzija": "94/2024",
+"tekst_hash": "2538236e6426a1cb"
+},
+"druga": {
+"id": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-u-upravi-za-izvrsenje-zavodskih-sank/cl-4/st-1",
+"verzija": "16/2024",
+"tekst_hash": "c1869e74cd414809"
+}
+},
+{
+"id": "H-79e6fed3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.408,
+"opis": "Različita vrednost (staža osiguranja): 6 mes. / 8 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-43a/st-1",
+"verzija": "94/2024",
+"tekst_hash": "3f8ee1b199350b26"
+},
+"druga": {
+"id": "pravilnik-o-radnim-mestima-odnosno-poslovima-na-kojima-se-staz-osiguranja-racuna-sa-uvecan/cl-2/st-3",
+"verzija": "26/2022",
+"tekst_hash": "d7b3d2ea63b8b37a"
+}
+},
+{
+"id": "H-39651f23",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4061,
+"opis": "Različita vrednost (od dana konstituisanja skupštine komore): 30 dana / 60 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-komorama-zdravstvenih-radnika/cl-27b/st-7",
+"verzija": "70/2017",
+"tekst_hash": "1db6fc7535e80ac8"
+},
+"druga": {
+"id": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-154/st-2",
+"verzija": "13/2025",
+"tekst_hash": "e3e3014a58e93b44"
+}
+},
+{
+"id": "H-8a7cc9cb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-lekarske-komore-srbije",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.399,
+"opis": "Različita vrednost (od dana konstituisanja skupštine komore): 15 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-komorama-zdravstvenih-radnika/cl-27a/st-3",
+"verzija": "70/2017",
+"tekst_hash": "68cfdd6e8f3c3aab"
+},
+"druga": {
+"id": "statut-lekarske-komore-srbije/cl-166/st-2",
+"verzija": "63/2022",
+"tekst_hash": "534051c165cf2555"
+}
+},
+{
+"id": "H-42b20b1a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravstvenom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3942,
+"opis": "Različita vrednost (života): 18 god. / 26 god. ↔ 15 god.",
+"prva": {
+"id": "zakon-o-zdravstvenom-osiguranju/cl-20/st-1",
+"verzija": "109/2025",
+"tekst_hash": "c192a267e8165803"
+},
+"druga": {
+"id": "uredba-o-jedinstvenim-metodoloskim-principima-za-vodjenje-maticne-evidencije/cl-5/st-43",
+"verzija": "54/2010",
+"tekst_hash": "bdb8efd1a626b45f"
+}
+},
+{
+"id": "H-e9449489",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3927,
+"opis": "Različita vrednost (od dana konstituisanja skupštine komore): 90 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-komorama-zdravstvenih-radnika/cl-27a/st-4",
+"verzija": "70/2017",
+"tekst_hash": "1d48c751a3318da0"
+},
+"druga": {
+"id": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-150/st-2",
+"verzija": "13/2025",
+"tekst_hash": "c658c689be8ef82a"
+}
+},
+{
+"id": "H-ce0a22ab",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.385,
+"opis": "Različita vrednost (od dana konstituisanja skupštine komore): 30 dana / 60 dana ↔ 60 dana",
+"prva": {
+"id": "zakon-o-komorama-zdravstvenih-radnika/cl-27b/st-7",
+"verzija": "70/2017",
+"tekst_hash": "1db6fc7535e80ac8"
+},
+"druga": {
+"id": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-149/st-2",
+"verzija": "13/2025",
+"tekst_hash": "a9a9026cab087cb6"
+}
+},
+{
+"id": "H-673253da",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-obustavljanju-i-povlacenju-kao-i-o-tehnickoj-proceni-medicinskog-sredstva-na-t",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3719,
+"opis": "Različita vrednost (od dana podnošenja potpunog zahteva): 30 dana ↔ 8 dana / 30 dana",
+"prva": {
+"id": "zakon-o-medicinskim-sredstvima/cl-102/st-1",
+"verzija": "105/2017",
+"tekst_hash": "e99e5825b0e8a6b4"
+},
+"druga": {
+"id": "pravilnik-o-obustavljanju-i-povlacenju-kao-i-o-tehnickoj-proceni-medicinskog-sredstva-na-t/cl-25/st-2",
+"verzija": "37/2019",
+"tekst_hash": "1f12171038cd76ba"
+}
+},
+{
+"id": "H-45765a74",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3707,
+"opis": "Različita vrednost (staža osiguranja): 6 mes. / 8 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-43a/st-1",
+"verzija": "94/2024",
+"tekst_hash": "3f8ee1b199350b26"
+},
+"druga": {
+"id": "pravilnik-o-poslovima-na-kojima-se-sudijama-javnim-tuziocima-i-zamenicima-javnih-tuzilaca/cl-3/st-1",
+"verzija": "78/2020",
+"tekst_hash": "9259079b227ff138"
+}
+},
+{
+"id": "H-c324e2cf",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-na-kojima-se-staz-osiguranja-racuna",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3598,
+"opis": "Različita vrednost (staža osiguranja): 6 mes. / 8 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-43a/st-1",
+"verzija": "94/2024",
+"tekst_hash": "3f8ee1b199350b26"
+},
+"druga": {
+"id": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-na-kojima-se-staz-osiguranja-racuna/cl-4/st-1",
+"verzija": "49/2026",
+"tekst_hash": "02e77992d4436562"
+}
+},
+{
+"id": "H-2fdfd9d3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3578,
+"opis": "Različita vrednost (staža osiguranja): 15 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-58/st-2",
+"verzija": "94/2024",
+"tekst_hash": "2538236e6426a1cb"
+},
+"druga": {
+"id": "pravilnik-o-radnim-mestima-odnosno-poslovima-na-kojima-se-staz-osiguranja-racuna-sa-uvecan/cl-2/st-3",
+"verzija": "26/2022",
+"tekst_hash": "d7b3d2ea63b8b37a"
+}
+},
+{
+"id": "H-b10bb8eb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-na-kojima-se-staz-osiguranja-racuna",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.3538,
+"opis": "Različita vrednost (staža osiguranja): 15 mes. ↔ 16 mes.",
+"prva": {
+"id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-58/st-2",
+"verzija": "94/2024",
+"tekst_hash": "2538236e6426a1cb"
+},
+"druga": {
+"id": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-na-kojima-se-staz-osiguranja-racuna/cl-4/st-1",
+"verzija": "49/2026",
+"tekst_hash": "02e77992d4436562"
+}
+},
+{
+"id": "H-a0b0b4b8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-patentima",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6741,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-patentima/cl-82/st-2",
+"verzija": "123/2021",
+"tekst_hash": "74cfc6b1e7365714"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-potvrda-prijava-i-zahteva-u-postupku-zastite-pronalazaka-kao-i-o-naci/cl-14/st-1",
+"verzija": "78/2019",
+"tekst_hash": "ef0c61049f659545"
+}
+},
+{
+"id": "H-a6381809",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6489,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-drzavnom-premeru-i-katastru/cl-54/st-4",
+"verzija": "91/2025",
+"tekst_hash": "fd699d8134ff767f"
+},
+"druga": {
+"id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-3",
+"verzija": "100/2026",
+"tekst_hash": "63e1e7fb310e08b1"
+}
+},
+{
+"id": "H-c5c0c211",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.64,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-drzavnom-premeru-i-katastru/cl-54/st-3",
+"verzija": "91/2025",
+"tekst_hash": "6eb182493e2c1b6e"
+},
+"druga": {
+"id": "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-4",
+"verzija": "100/2026",
+"tekst_hash": "00269a365aa70b6f"
+}
+},
+{
+"id": "H-c1341b7e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-sprovodjenju-odredaba-zakona-o-finansijskom-lizingu-koje-se-odnose-na-izdavanje-d",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6225,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-finansijskom-lizingu/cl-13b/st-2",
+"verzija": "99/2011",
+"tekst_hash": "8fef879404e857c8"
+},
+"druga": {
+"id": "odluka-o-sprovodjenju-odredaba-zakona-o-finansijskom-lizingu-koje-se-odnose-na-izdavanje-d/tac-5/st-1",
+"verzija": "29/2018",
+"tekst_hash": "98171ad15764cdba"
+}
+},
+{
+"id": "H-b4b9e5a3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-izdavanju-kartografskih-publikacija",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5753,
+"opis": "Različita vrednost (od dana dostavljanja rešenja): 8 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-drzavnom-premeru-i-katastru/cl-21/st-1",
+"verzija": "91/2025",
+"tekst_hash": "783f30437bfa5925"
+},
+"druga": {
+"id": "pravilnik-o-izdavanju-kartografskih-publikacija/cl-12/st-1",
+"verzija": "95/2026",
+"tekst_hash": "30437c2ad2447307"
+}
+},
+{
+"id": "H-44eee762",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-privatizaciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4595,
+"opis": "Različita vrednost (od dana objavljivanja javnog poziva): 90 dana ↔ 30 dana",
+"prva": {
+"id": "zakon-o-privatizaciji/cl-30/st-1",
+"verzija": "19/2025",
+"tekst_hash": "77012fb05d1fe025"
+},
+"druga": {
+"id": "uredba-o-strateskom-partnerstvu/cl-13/st-1",
+"verzija": "108/2016",
+"tekst_hash": "7f83e24bd58184f3"
+}
+},
+{
+"id": "H-426c62ff",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-izdavanju-kartografskih-publikacija",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.4111,
+"opis": "Različita vrednost (od dana dostavljanja rešenja): 8 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-drzavnom-premeru-i-katastru/cl-105/st-1",
+"verzija": "91/2025",
+"tekst_hash": "4d418a7caa40ba4a"
+},
+"druga": {
+"id": "pravilnik-o-izdavanju-kartografskih-publikacija/cl-12/st-1",
+"verzija": "95/2026",
+"tekst_hash": "30437c2ad2447307"
+}
+},
+{
+"id": "H-12a83572",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.88,
+"opis": "Različita vrednost (od dana slanja poziva za podnošenje): 15 dana / 30 dana ↔ 15 dana / 40 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-54/st-2",
+"verzija": "92/2023",
+"tekst_hash": "eb2d6c7dafd86a44"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-3",
+"verzija": "93/2020",
+"tekst_hash": "36e911f2c3c77ec1"
+}
+},
+{
+"id": "H-868b5183",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.8547,
+"opis": "Različita vrednost (od dana slanja poziva za podnošenje): 15 dana / 30 dana ↔ 10 dana / 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-54/st-2",
+"verzija": "92/2023",
+"tekst_hash": "eb2d6c7dafd86a44"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-10",
+"verzija": "93/2020",
+"tekst_hash": "d3b7befdfd5526b7"
+}
+},
+{
+"id": "H-817cd30b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7944,
+"opis": "Različita vrednost (od dana slanja poziva za podnošenje): 20 dana / 30 dana ↔ 15 dana / 40 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-56/st-2",
+"verzija": "92/2023",
+"tekst_hash": "a9c232c62e8513ec"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-3",
+"verzija": "93/2020",
+"tekst_hash": "36e911f2c3c77ec1"
+}
+},
+{
+"id": "H-22d42058",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7892,
+"opis": "Različita vrednost (od dana slanja poziva za podnošenje): 20 dana / 30 dana ↔ 10 dana / 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-56/st-2",
+"verzija": "92/2023",
+"tekst_hash": "a9c232c62e8513ec"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-10",
+"verzija": "93/2020",
+"tekst_hash": "d3b7befdfd5526b7"
+}
+},
+{
+"id": "H-77e7300d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7844,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-55/st-4",
+"verzija": "92/2023",
+"tekst_hash": "035ec5b08aa976a2"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-10/st-3",
+"verzija": "93/2020",
+"tekst_hash": "8e8ebb2b5704d953"
+}
+},
+{
+"id": "H-36323b3e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7663,
+"opis": "Različita vrednost (od dana slanja na objavljivanje javnog): 20 dana / 30 dana ↔ 10 dana / 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-60/st-7",
+"verzija": "92/2023",
+"tekst_hash": "d3aceeed45082c37"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-6",
+"verzija": "93/2020",
+"tekst_hash": "de6587fb6b9ba87c"
+}
+},
+{
+"id": "H-a6e7ef08",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7663,
+"opis": "Različita vrednost (od dana slanja na objavljivanje javnog): 20 dana / 30 dana ↔ 10 dana / 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-55/st-6",
+"verzija": "92/2023",
+"tekst_hash": "bd3398379bece857"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-6",
+"verzija": "93/2020",
+"tekst_hash": "de6587fb6b9ba87c"
+}
+},
+{
+"id": "H-f7e0662f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-davanju-dozvole-za-obavljanje-delatnosti-trgovanju-i-nadzoru-nad-radom-robne-b",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7362,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-robnim-berzama/cl-20/st-8",
+"verzija": "52/2019",
+"tekst_hash": "e0510cf6bb119f08"
+},
+"druga": {
+"id": "pravilnik-o-davanju-dozvole-za-obavljanje-delatnosti-trgovanju-i-nadzoru-nad-radom-robne-b/cl-27/st-3",
+"verzija": "8/2020",
+"tekst_hash": "1f8da5dc081884a7"
+}
+},
+{
+"id": "H-a5db67dc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7327,
+"opis": "Različita vrednost (od dana slanja poziva za podnošenje): 15 dana / 30 dana ↔ 10 dana / 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-54/st-2",
+"verzija": "92/2023",
+"tekst_hash": "eb2d6c7dafd86a44"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-7",
+"verzija": "93/2020",
+"tekst_hash": "800ae619db9f2205"
+}
+},
+{
+"id": "H-b2184033",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uputstvo-kojim-se-blize-uredjuju-nepostene-trgovacke-prakse",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.7257,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-trgovackim-praksama-za-odredjene-vrste-proizvoda/cl-8/st-1",
+"verzija": "35/2026",
+"tekst_hash": "9360c0c7e12f5694"
+},
+"druga": {
+"id": "uputstvo-kojim-se-blize-uredjuju-nepostene-trgovacke-prakse/tac-161/st-1",
+"verzija": "66/2026",
+"tekst_hash": "f8eaf4c48a0212ae"
+}
+},
+{
+"id": "H-303f010e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-blizim-uslovima-i-nacinu-uplate-sredstava-od-prodatog-turistickog-putovanja-na",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6781,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-turizmu/cl-81/st-1",
+"verzija": "17/2019",
+"tekst_hash": "3a9457592a7e858e"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-i-nacinu-uplate-sredstava-od-prodatog-turistickog-putovanja-na/cl-3/st-3",
+"verzija": "82/2023",
+"tekst_hash": "1ba27d3551cb1df9"
+}
+},
+{
+"id": "H-f0c5fdfb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6616,
+"opis": "Različita vrednost (od dana slanja poziva za podnošenje): 20 dana / 30 dana ↔ 10 dana / 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-56/st-2",
+"verzija": "92/2023",
+"tekst_hash": "a9c232c62e8513ec"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-7",
+"verzija": "93/2020",
+"tekst_hash": "800ae619db9f2205"
+}
+},
+{
+"id": "H-736a75f5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-registru-potrosaca-koji-ne-zele-primati-pozive-i-ili-poruke-u-okviru-promocije",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6359,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-zastiti-potrosaca/cl-39/st-3",
+"verzija": "35/2026",
+"tekst_hash": "e61e5929213df6ed"
+},
+"druga": {
+"id": "pravilnik-o-registru-potrosaca-koji-ne-zele-primati-pozive-i-ili-poruke-u-okviru-promocije/cl-10/st-1",
+"verzija": "82/2026",
+"tekst_hash": "3628bfa27d51520c"
+}
+},
+{
+"id": "H-7ba9214f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-davanju-dozvole-za-obavljanje-delatnosti-trgovanju-i-nadzoru-nad-radom-robne-b",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.6251,
+"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
+"prva": {
+"id": "zakon-o-robnim-berzama/cl-19/st-6",
+"verzija": "52/2019",
+"tekst_hash": "ea8656dce0250617"
+},
+"druga": {
+"id": "pravilnik-o-davanju-dozvole-za-obavljanje-delatnosti-trgovanju-i-nadzoru-nad-radom-robne-b/cl-27/st-3",
+"verzija": "8/2020",
+"tekst_hash": "1f8da5dc081884a7"
+}
+},
+{
+"id": "H-14c24b94",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5732,
+"opis": "Različita vrednost (od dana slanja na objavljivanje javnog): 20 dana / 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-60/st-7",
+"verzija": "92/2023",
+"tekst_hash": "d3aceeed45082c37"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-2",
+"verzija": "93/2020",
+"tekst_hash": "c8ab69093bcd68a5"
+}
+},
+{
+"id": "H-466172d1",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-nabavkama",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5732,
+"opis": "Različita vrednost (od dana slanja na objavljivanje javnog): 20 dana / 30 dana ↔ 15 dana",
+"prva": {
+"id": "zakon-o-javnim-nabavkama/cl-55/st-6",
+"verzija": "92/2023",
+"tekst_hash": "bd3398379bece857"
+},
+"druga": {
+"id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-2",
+"verzija": "93/2020",
+"tekst_hash": "c8ab69093bcd68a5"
+}
+}
+]
+}
