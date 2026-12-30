@@ -9,6 +9,7 @@ Status: uvedeno 12. 12. 2026. Nastavlja izborni pilot (`alati/kandidati_kolizija
 |---|---|---|---|
 | 1. Kandidati, izborni pilot | `alati/kandidati_kolizija.py` | `kolizije/kandidati.json` | CI (`provera.yml`) proverava da je ažuran |
 | 1. Kandidati, ceo korpus | `alati/kandidati_korpus.py` | `kolizije/kandidati-korpus.json` | lokalno pri ažuriranju baze; CI proverava da je ažuran |
+| 1. Kandidati, podzakonski akt ↔ zakon iz osnova | `alati/kandidati_podzakonski.py` | `kolizije/kandidati-podzakonski.json` | lokalno pri ažuriranju baze; CI proverava da je ažuran |
 | 1b. LLM ocena | `alati/oceni_kandidate.py` + Claude sesija (`/oceni-kolizije`) | `kolizije/ocene-llm.json` | lokalno, pri svakom ažuriranju baze; CI pada ako je preskočena |
 | 2. Lean | `lean/SerbianLaw/Kolizije/` | `kolizije/nalazi-lean.json` | formalizabilni nalazi |
 | Prikaz | `mcp/skripte/izgradi_indeks.py`, `sajt/izgradi.py` | `/nalazi/`, `/nalazi/<oblast>/`, MCP alat `nalazi` | `sajt-deploy.yml` |
@@ -63,17 +64,34 @@ prilozi i obrasci: oko 8.700 „stavova“ u 14 zakona), od prvog naslova prilog
 pojedinačni stav poslednji put menjan, pa *lex posterior* po aktu ne mora da važi za odredbu (to piše i u
 ulazu za ocenu). *Lex specialis* se ne određuje automatski, nego ga procenjuje ocena. Ustav je u pretrazi, ali
 prvo pokretanje nema vertikalnih kandidata, pa grana *lex superior* još nije proverena na stvarnim podacima.
-Podzakonski akti još nisu u korpusu, pa odnos zakon ↔ podzakonski akt nije pokriven.
+Odnos zakon ↔ podzakonski akt pokriva poseban alat (sledeći odeljak).
 5. **Oznaka** `H-xxxxxxxx` je heš para odredbi: ne menja se kada se korpus dopuni, pa se na nju
    mogu vezati LLM ocene i stručne ocene.
 
 Rezultat je deterministički (fiksne verzije u `alati/requirements-kolizije.txt`); traje 3 do 8 minuta.
 Prvo pokretanje: 505 kandidata u 17 oblasti.
 
+## Podzakonski akt ↔ zakon (korak 1, *lex superior*)
+
+`alati/kandidati_podzakonski.py` svaku odredbu podzakonskog akta poredi samo sa zakonima iz njegovog osnova
+donošenja (`meta.json → osnov_donosenja`). To je odnos u kome je kolizija najverovatnija: pravilnik se ne uskladi
+kada se zakon promeni. Prvo pokretanje (30. 12. 2026): 9.832 akta, oko 418.000 stavova, 269 kandidata, 22 verovatne
+kolizije, 53 dopuštene razlike.
+
+- Sličnost je TF-IDF, do 5 suseda sa kosinusom ≥ 0,35 (prag je niži nego među zakonima jer je krug poređenja uzak).
+- Signali: `vrednost`, `vrednost-siri` (ista jedinica bez zajedničke vrednosti, kosinus ≥ 0,6) i `modalnost`.
+  Veličina koja se već složila sa sličnijim stavom zakona se ne prijavljuje. Po stavu ostaju najviše dva para.
+- Van pretrage: međunarodni ugovori, akti bez povezanog osnova, odluke o referendumu, uslovi radnog iskustva i osnivački
+  akti prema Zakonu o privrednim društvima.
+- Nije pokriveno: podzakonski akt prema zakonu koji mu nije osnov, podzakonski akti međusobno i neslaganja koja nisu
+  u broju ni u zabrani.
+
+`prva` je zakon, `druga` podzakonski akt. U bazi su to uloge `visa` i `niza`, a opis kolizije navodi pravilo rešavanja.
+
 ## LLM ocena (korak 1b), lokalno
 
 ```
-python3 alati/kandidati_kolizija.py && python3 alati/kandidati_korpus.py
+python3 alati/kandidati_kolizija.py && python3 alati/kandidati_korpus.py && python3 alati/kandidati_podzakonski.py
 python3 alati/oceni_kandidate.py pripremi          # → kolizije/rad/za-ocenu.jsonl (do 200 parova po turi)
 # u Claude sesiji: /oceni-kolizije  (uputstvo: .claude/commands/oceni-kolizije.md) → kolizije/rad/ocene.jsonl
 python3 alati/oceni_kandidate.py upisi kolizije/rad/ocene.jsonl

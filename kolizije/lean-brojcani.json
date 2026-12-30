@@ -102,6 +102,215 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_0ef34d6e.razlicito"
   },
   {
+   "id": "H-1164f568",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana nastale promene",
+   "prva": {
+    "id": "zakon-o-sredstvima-za-zastitu-bilja/cl-33/st-4",
+    "akt": "zakon-o-sredstvima-za-zastitu-bilja",
+    "clan": "33",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "17/2019",
+    "tekst_hash": "1d71467d3c53",
+    "vrednosti": [
+     480
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav-2010/cl-6/st-2",
+    "akt": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav-2010",
+    "clan": "6",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "44/2018",
+    "tekst_hash": "559a89e5d4b8",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_1164f568.razlicito"
+  },
+  {
+   "id": "H-12a83572",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja poziva za podnošenje",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-54/st-2",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "54",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "eb2d6c7dafd8",
+    "vrednosti": [
+     240,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-3",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "36e911f2c3c7",
+    "vrednosti": [
+     240,
+     640
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_12a83572.razlicito"
+  },
+  {
+   "id": "H-14c24b94",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja na objavljivanje javnog",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-60/st-7",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "60",
+    "stav": 7,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "d3aceeed4508",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-2",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "c8ab69093bcd",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_14c24b94.razlicito"
+  },
+  {
+   "id": "H-22d42058",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja poziva za podnošenje",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-56/st-2",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "56",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "a9c232c62e85",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-10",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 10,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "d3b7befdfd55",
+    "vrednosti": [
+     160,
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_22d42058.razlicito"
+  },
+  {
+   "id": "H-2d105563",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% od osnovice",
+   "prva": {
+    "id": "zakon-o-radu/cl-108/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "108",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "e5fb16053305",
+    "vrednosti": [
+     40,
+     2600,
+     11000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-47/st-6",
+    "akt": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis",
+    "clan": "47",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "37/2019",
+    "tekst_hash": "b8d5c3c157f7",
+    "vrednosti": [
+     50
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_2d105563.razlicito"
+  },
+  {
+   "id": "H-35c27680",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% minimalne akcize na 1",
+   "prva": {
+    "id": "zakon-o-akcizama/cl-10/st-15",
+    "akt": "zakon-o-akcizama",
+    "clan": "10",
+    "stav": 15,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "1b4534bbe609",
+    "vrednosti": [
+     11000,
+     12000,
+     13000,
+     14000,
+     15000
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-4/st-5",
+    "akt": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden",
+    "clan": "4",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "69/2026",
+    "tekst_hash": "cc97f8f4953d",
+    "vrednosti": [
+     10000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35c27680.razlicito"
+  },
+  {
    "id": "H-35dd92b7",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -133,6 +342,75 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35dd92b7.razlicito"
+  },
+  {
+   "id": "H-36323b3e",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja na objavljivanje javnog",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-60/st-7",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "60",
+    "stav": 7,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "d3aceeed4508",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-6",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "de6587fb6b9b",
+    "vrednosti": [
+     160,
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_36323b3e.razlicito"
+  },
+  {
+   "id": "H-3e71ad33",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-36/st-8",
+    "akt": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+    "clan": "36",
+    "stav": 8,
+    "tacka": 0,
+    "verzija": "113/2025",
+    "tekst_hash": "194e8730bbdb",
+    "vrednosti": [
+     7000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_3e71ad33.razlicito"
   },
   {
    "id": "H-3f60db52",
@@ -168,6 +446,177 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_3f60db52.razlicito"
   },
   {
+   "id": "H-42b20b1a",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "života",
+   "prva": {
+    "id": "zakon-o-zdravstvenom-osiguranju/cl-20/st-1",
+    "akt": "zakon-o-zdravstvenom-osiguranju",
+    "clan": "20",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "c192a267e816",
+    "vrednosti": [
+     105192,
+     151944
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-jedinstvenim-metodoloskim-principima-za-vodjenje-maticne-evidencije/cl-5/st-43",
+    "akt": "uredba-o-jedinstvenim-metodoloskim-principima-za-vodjenje-maticne-evidencije",
+    "clan": "5",
+    "stav": 43,
+    "tacka": 0,
+    "verzija": "54/2010",
+    "tekst_hash": "bdb8efd1a626",
+    "vrednosti": [
+     87660
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_42b20b1a.razlicito"
+  },
+  {
+   "id": "H-461e2af5",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana oglašavanja javnog konkursa u",
+   "prva": {
+    "id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+    "akt": "zakon-o-drzavnim-sluzbenicima",
+    "clan": "55",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "378499e435c8",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari-2024/cl-9/st-2",
+    "akt": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari-2024",
+    "clan": "9",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "33/2024",
+    "tekst_hash": "204895b64951",
+    "vrednosti": [
+     128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_461e2af5.razlicito"
+  },
+  {
+   "id": "H-466172d1",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja na objavljivanje javnog",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-55/st-6",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "55",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "bd3398379bec",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-2",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "c8ab69093bcd",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_466172d1.razlicito"
+  },
+  {
+   "id": "H-49a747a9",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% minimalne akcize na 1",
+   "prva": {
+    "id": "zakon-o-akcizama/cl-14v/st-3",
+    "akt": "zakon-o-akcizama",
+    "clan": "14v",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "64976b7d17f8",
+    "vrednosti": [
+     11000,
+     12000,
+     13000,
+     14000,
+     15000
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-4/st-6",
+    "akt": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden",
+    "clan": "4",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "69/2026",
+    "tekst_hash": "1554676e49f7",
+    "vrednosti": [
+     10000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_49a747a9.razlicito"
+  },
+  {
+   "id": "H-5070ad88",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana prijema odluke",
+   "prva": {
+    "id": "zakon-o-javnom-tuzilastvu/cl-111/st-4",
+    "akt": "zakon-o-javnom-tuzilastvu",
+    "clan": "111",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "a73a31cabfe9",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-kriterijumima-i-pokazateljima-vrednovanja-rada-glavnog-javnog-tuzioca-i-javnog/cl-62/st-1",
+    "akt": "pravilnik-o-kriterijumima-i-pokazateljima-vrednovanja-rada-glavnog-javnog-tuzioca-i-javnog",
+    "clan": "62",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "45/2024",
+    "tekst_hash": "5014d8f1884b",
+    "vrednosti": [
+     128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_5070ad88.razlicito"
+  },
+  {
    "id": "H-52ed8c32",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -199,6 +648,207 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_52ed8c32.razlicito"
+  },
+  {
+   "id": "H-5e2c97ce",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana oglašavanja javnog konkursa u",
+   "prva": {
+    "id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+    "akt": "zakon-o-drzavnim-sluzbenicima",
+    "clan": "55",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "378499e435c8",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari-2024/cl-5/st-3",
+    "akt": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari-2024",
+    "clan": "5",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "33/2024",
+    "tekst_hash": "204895b64951",
+    "vrednosti": [
+     128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_5e2c97ce.razlicito"
+  },
+  {
+   "id": "H-61e39ac5",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b/cl-55/st-1",
+    "akt": "kolektivni-ugovor-privrednog-drustva-sluzbeni-glasnik-drustvo-s-ogranicenom-odgovornoscu-b",
+    "clan": "55",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "40/2026",
+    "tekst_hash": "0eecae379c15",
+    "vrednosti": [
+     7000,
+     10000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_61e39ac5.razlicito"
+  },
+  {
+   "id": "H-62882be5",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana prijema potpunog zahteva donosi",
+   "prva": {
+    "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
+    "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+    "clan": "33",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "113/2017",
+    "tekst_hash": "667f667c5cc8",
+    "vrednosti": [
+     3360
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-izdavanju-privremene-dozvole-za-lek-vakcine-za-imunizaciju-stanovnistva-protiv-za/cl-7/st-3",
+    "akt": "uredba-o-izdavanju-privremene-dozvole-za-lek-vakcine-za-imunizaciju-stanovnistva-protiv-za",
+    "clan": "7",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "97/2021",
+    "tekst_hash": "655062438991",
+    "vrednosti": [
+     480
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_62882be5.razlicito"
+  },
+  {
+   "id": "H-673253da",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana podnošenja potpunog zahteva",
+   "prva": {
+    "id": "zakon-o-medicinskim-sredstvima/cl-102/st-1",
+    "akt": "zakon-o-medicinskim-sredstvima",
+    "clan": "102",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "105/2017",
+    "tekst_hash": "e99e5825b0e8",
+    "vrednosti": [
+     480
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-obustavljanju-i-povlacenju-kao-i-o-tehnickoj-proceni-medicinskog-sredstva-na-t/cl-25/st-2",
+    "akt": "pravilnik-o-obustavljanju-i-povlacenju-kao-i-o-tehnickoj-proceni-medicinskog-sredstva-na-t",
+    "clan": "25",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "37/2019",
+    "tekst_hash": "1f12171038cd",
+    "vrednosti": [
+     128,
+     480
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_673253da.razlicito"
+  },
+  {
+   "id": "H-67736a67",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana nastale promene",
+   "prva": {
+    "id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-8/st-5",
+    "akt": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+    "clan": "8",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "17/2019",
+    "tekst_hash": "146e023c955b",
+    "vrednosti": [
+     480
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav/cl-7/st-2",
+    "akt": "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav",
+    "clan": "7",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "44/2018",
+    "tekst_hash": "559a89e5d4b8",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_67736a67.razlicito"
+  },
+  {
+   "id": "H-67dcc9c6",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana podnošenja zahteva",
+   "prva": {
+    "id": "zakon-o-kulturi/cl-64/st-3",
+    "akt": "zakon-o-kulturi",
+    "clan": "64",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "76/2023",
+    "tekst_hash": "1c2c84a35a79",
+    "vrednosti": [
+     128
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-blizim-uslovima-merilima-i-kriterijumima-kao-i-postupku-po-zahtevima-lica-za-u/cl-9/st-3",
+    "akt": "pravilnik-o-blizim-uslovima-merilima-i-kriterijumima-kao-i-postupku-po-zahtevima-lica-za-u",
+    "clan": "9",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "96/2019",
+    "tekst_hash": "2f137c1d8bbd",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_67dcc9c6.razlicito"
   },
   {
    "id": "H-6b69d3b3",
@@ -234,6 +884,374 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6b69d3b3.razlicito"
   },
   {
+   "id": "H-6eda205f",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-116/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "116",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "14068cf7547f",
+    "vrednosti": [
+     6000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-50/st-4",
+    "akt": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis",
+    "clan": "50",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "37/2019",
+    "tekst_hash": "99fb2645f428",
+    "vrednosti": [
+     8000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6eda205f.razlicito"
+  },
+  {
+   "id": "H-6fa7ec05",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja/cl-39/st-2",
+    "akt": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja",
+    "clan": "39",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "65/2024",
+    "tekst_hash": "c50567cdbb58",
+    "vrednosti": [
+     6500
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6fa7ec05.razlicito"
+  },
+  {
+   "id": "H-73d2243e",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "pre dana koji je zaposleni naveo",
+   "prva": {
+    "id": "zakon-o-radu/cl-178/st-2",
+    "akt": "zakon-o-radu",
+    "clan": "178",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "860313ce3169",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-57/st-2",
+    "akt": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+    "clan": "57",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "120/2025",
+    "tekst_hash": "abde93b0b339",
+    "vrednosti": [
+     320
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_73d2243e.razlicito"
+  },
+  {
+   "id": "H-757a933f",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od njenog nastanka",
+   "prva": {
+    "id": "zakon-o-advokaturi/cl-49/st-1",
+    "akt": "zakon-o-advokaturi",
+    "clan": "49",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "24/2012",
+    "tekst_hash": "10e92ac9ef36",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "statut-advokatske-komore-srbije/cl-157/st-1",
+    "akt": "statut-advokatske-komore-srbije",
+    "clan": "157",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "22/2024",
+    "tekst_hash": "f30e0f954dfa",
+    "vrednosti": [
+     128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_757a933f.razlicito"
+  },
+  {
+   "id": "H-7d0b90a2",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana kada su te promene",
+   "prva": {
+    "id": "zakon-o-izvozu-i-uvozu-naoruzanja-i-vojne-opreme/cl-7/st-4",
+    "akt": "zakon-o-izvozu-i-uvozu-naoruzanja-i-vojne-opreme",
+    "clan": "7",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "107/2014",
+    "tekst_hash": "4c23d17bd6fb",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-nacinu-vodjenja-registra-lica-ovlascenih-za-obavljanje-poslova-izvoza-i-uvoza/cl-6/st-2",
+    "akt": "pravilnik-o-nacinu-vodjenja-registra-lica-ovlascenih-za-obavljanje-poslova-izvoza-i-uvoza",
+    "clan": "6",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "96/2018",
+    "tekst_hash": "313cec8b2c1c",
+    "vrednosti": [
+     80
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_7d0b90a2.razlicito"
+  },
+  {
+   "id": "H-7da04261",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana prijema izveštaja",
+   "prva": {
+    "id": "zakon-o-zadrugama/cl-95/st-1",
+    "akt": "zakon-o-zadrugama",
+    "clan": "95",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "112/2015",
+    "tekst_hash": "06e181b62220",
+    "vrednosti": [
+     320
+    ]
+   },
+   "druga": {
+    "id": "pravila-o-zadruznoj-reviziji-zadruznog-saveza-jugoslavije/cl-28/st-1",
+    "akt": "pravila-o-zadruznoj-reviziji-zadruznog-saveza-jugoslavije",
+    "clan": "28",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "28/1998",
+    "tekst_hash": "e41e1cf2e2d5",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_7da04261.razlicito"
+  },
+  {
+   "id": "H-81045d06",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana prijema izveštaja",
+   "prva": {
+    "id": "zakon-o-zadrugama/cl-95/st-1",
+    "akt": "zakon-o-zadrugama",
+    "clan": "95",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "112/2015",
+    "tekst_hash": "06e181b62220",
+    "vrednosti": [
+     320
+    ]
+   },
+   "druga": {
+    "id": "pravila-o-zadruznoj-reviziji-omladinskih-i-studentskih-zadruga/cl-28/st-1",
+    "akt": "pravila-o-zadruznoj-reviziji-omladinskih-i-studentskih-zadruga",
+    "clan": "28",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "7/2000",
+    "tekst_hash": "e41e1cf2e2d5",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_81045d06.razlicito"
+  },
+  {
+   "id": "H-817cd30b",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja poziva za podnošenje",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-56/st-2",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "56",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "a9c232c62e85",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-3",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "36e911f2c3c7",
+    "vrednosti": [
+     240,
+     640
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_817cd30b.razlicito"
+  },
+  {
+   "id": "H-85d24f62",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana kada su zatraženi podaci",
+   "prva": {
+    "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-91/st-4",
+    "akt": "zakon-o-lekovima-i-medicinskim-sredstvima",
+    "clan": "91",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "113/2017",
+    "tekst_hash": "bdc8c6c21c6e",
+    "vrednosti": [
+     128
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-klinickom-ispitivanju-lekova-koji-se-upotrebljavaju-iskljucivo-u-veterinarkoj/cl-48/st-5",
+    "akt": "pravilnik-o-klinickom-ispitivanju-lekova-koji-se-upotrebljavaju-iskljucivo-u-veterinarkoj",
+    "clan": "48",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "24/2008",
+    "tekst_hash": "75b3f80c89c1",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_85d24f62.razlicito"
+  },
+  {
+   "id": "H-868b5183",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja poziva za podnošenje",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-54/st-2",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "54",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "eb2d6c7dafd8",
+    "vrednosti": [
+     240,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-10",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 10,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "d3b7befdfd55",
+    "vrednosti": [
+     160,
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_868b5183.razlicito"
+  },
+  {
+   "id": "H-8a7cc9cb",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana konstituisanja skupštine komore",
+   "prva": {
+    "id": "zakon-o-komorama-zdravstvenih-radnika/cl-27a/st-3",
+    "akt": "zakon-o-komorama-zdravstvenih-radnika",
+    "clan": "27a",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "70/2017",
+    "tekst_hash": "68cfdd6e8f3c",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "statut-lekarske-komore-srbije/cl-166/st-2",
+    "akt": "statut-lekarske-komore-srbije",
+    "clan": "166",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "63/2022",
+    "tekst_hash": "534051c165cf",
+    "vrednosti": [
+     480
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_8a7cc9cb.razlicito"
+  },
+  {
    "id": "H-8be32a6c",
    "ocena": "razlika-dopustena",
    "pravilo": "lex posterior",
@@ -265,6 +1283,39 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_8be32a6c.razlicito"
+  },
+  {
+   "id": "H-91d3dfcd",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana podnošenja zahteva",
+   "prva": {
+    "id": "zakon-o-uplati-doprinosa-za-penzijsko-i-invalidsko-osiguranje-za-pojedine-kategorije-osigu/cl-7/st-1",
+    "akt": "zakon-o-uplati-doprinosa-za-penzijsko-i-invalidsko-osiguranje-za-pojedine-kategorije-osigu",
+    "clan": "7",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "85/2005",
+    "tekst_hash": "394766bf9612",
+    "vrednosti": [
+     5844
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-nacinu-i-postupku-podnosenja-zahteva-za-uplatu-doprinosa-za-penzijsko-i-invali/cl-5/st-1",
+    "akt": "pravilnik-o-nacinu-i-postupku-podnosenja-zahteva-za-uplatu-doprinosa-za-penzijsko-i-invali",
+    "clan": "5",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "92/2005",
+    "tekst_hash": "659f71c3d72e",
+    "vrednosti": [
+     960
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_91d3dfcd.razlicito"
   },
   {
    "id": "H-9d05d9bb",
@@ -300,6 +1351,415 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_9d05d9bb.razlicito"
   },
   {
+   "id": "H-a5db67dc",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja poziva za podnošenje",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-54/st-2",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "54",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "eb2d6c7dafd8",
+    "vrednosti": [
+     240,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-7",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 7,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "800ae619db9f",
+    "vrednosti": [
+     160,
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_a5db67dc.razlicito"
+  },
+  {
+   "id": "H-a67750cc",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% od osnovice",
+   "prva": {
+    "id": "zakon-o-radu/cl-108/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "108",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "e5fb16053305",
+    "vrednosti": [
+     40,
+     2600,
+     11000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog/cl-33/st-1",
+    "akt": "poseban-kolektivni-ugovor-za-javna-komunalna-preduzeca-i-druga-javna-preduzeca-grada-novog",
+    "clan": "33",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "113/2025",
+    "tekst_hash": "ee2958bd5207",
+    "vrednosti": [
+     50
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_a67750cc.razlicito"
+  },
+  {
+   "id": "H-a6e7ef08",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja na objavljivanje javnog",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-55/st-6",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "55",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "bd3398379bec",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-6",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "de6587fb6b9b",
+    "vrednosti": [
+     160,
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_a6e7ef08.razlicito"
+  },
+  {
+   "id": "H-a7aeec9a",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana nastanka promene",
+   "prva": {
+    "id": "zakon-o-kulturi/cl-65/st-1",
+    "akt": "zakon-o-kulturi",
+    "clan": "65",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "76/2023",
+    "tekst_hash": "8d38189ae232",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-blizim-uslovima-merilima-i-kriterijumima-kao-i-postupku-po-zahtevima-lica-za-u/cl-11/st-1",
+    "akt": "pravilnik-o-blizim-uslovima-merilima-i-kriterijumima-kao-i-postupku-po-zahtevima-lica-za-u",
+    "clan": "11",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "96/2019",
+    "tekst_hash": "6bfe9a4218d7",
+    "vrednosti": [
+     48
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_a7aeec9a.razlicito"
+  },
+  {
+   "id": "H-ab4aa88d",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-i-javno-komunalna-preduzeca-grada-subotice/cl-56/st-1",
+    "akt": "poseban-kolektivni-ugovor-za-javna-i-javno-komunalna-preduzeca-grada-subotice",
+    "clan": "56",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "127/2021",
+    "tekst_hash": "be81c58dfd8b",
+    "vrednosti": [
+     7500,
+     10000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_ab4aa88d.razlicito"
+  },
+  {
+   "id": "H-bb5be67b",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% od osnovice",
+   "prva": {
+    "id": "zakon-o-radu/cl-108/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "108",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "e5fb16053305",
+    "vrednosti": [
+     40,
+     2600,
+     11000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-i-stambenoj-delatnosti-grada-beo/cl-19/st-1",
+    "akt": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-i-stambenoj-delatnosti-grada-beo",
+    "clan": "19",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "102/2024",
+    "tekst_hash": "c11d2283f953",
+    "vrednosti": [
+     50
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_bb5be67b.razlicito"
+  },
+  {
+   "id": "H-bb9744c4",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije/cl-38/st-2",
+    "akt": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+    "clan": "38",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "120/2025",
+    "tekst_hash": "df018a9d1331",
+    "vrednosti": [
+     8000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_bb9744c4.razlicito"
+  },
+  {
+   "id": "H-bd39e52b",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana prijema izveštaja",
+   "prva": {
+    "id": "zakon-o-zadrugama/cl-95/st-1",
+    "akt": "zakon-o-zadrugama",
+    "clan": "95",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "112/2015",
+    "tekst_hash": "06e181b62220",
+    "vrednosti": [
+     320
+    ]
+   },
+   "druga": {
+    "id": "pravila-o-zadruznoj-reviziji-stambenih-zadruga/cl-28/st-1",
+    "akt": "pravila-o-zadruznoj-reviziji-stambenih-zadruga",
+    "clan": "28",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "26/1998",
+    "tekst_hash": "e41e1cf2e2d5",
+    "vrednosti": [
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_bd39e52b.razlicito"
+  },
+  {
+   "id": "H-c569af6f",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "radni dan",
+   "skala": 100,
+   "kontekst": "radnih dana pre dana određenog za korišćenje godišnjeg",
+   "prva": {
+    "id": "zakon-o-radu/cl-75/st-4",
+    "akt": "zakon-o-radu",
+    "clan": "75",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b14e3b3c2fc9",
+    "vrednosti": [
+     500
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-delatnosti-poljoprivrede-prehrambene-duvanske-industrije-i-vo/cl-25/st-3",
+    "akt": "poseban-kolektivni-ugovor-za-delatnosti-poljoprivrede-prehrambene-duvanske-industrije-i-vo",
+    "clan": "25",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "76/2016",
+    "tekst_hash": "747033020b1c",
+    "vrednosti": [
+     700
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_c569af6f.razlicito"
+  },
+  {
+   "id": "H-ca99e0ac",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis/cl-50/st-1",
+    "akt": "poseban-kolektivni-ugovor-za-javna-i-javna-komunalna-preduzeca-ciji-je-osnivac-grad-nis",
+    "clan": "50",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "37/2019",
+    "tekst_hash": "b7078bc61fcb",
+    "vrednosti": [
+     7000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_ca99e0ac.razlicito"
+  },
+  {
+   "id": "H-cd01b6ba",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% prosečne zarade u prethodnih 12 meseci",
+   "prva": {
+    "id": "zakon-o-radu/cl-115/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "115",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b82e5c64fe90",
+    "vrednosti": [
+     6500,
+     10000
+    ]
+   },
+   "druga": {
+    "id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-pozarevca/cl-72/st-1",
+    "akt": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-pozarevca",
+    "clan": "72",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "69/2015",
+    "tekst_hash": "d9fd0e1dbe6a",
+    "vrednosti": [
+     7000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_cd01b6ba.razlicito"
+  },
+  {
+   "id": "H-d0d2cf08",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana oglašavanja javnog konkursa u",
+   "prva": {
+    "id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
+    "akt": "zakon-o-drzavnim-sluzbenicima",
+    "clan": "55",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "378499e435c8",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-popunjavanju-radnih-mesta-u-sluzbi-poverenika-za-informacije-od-javnog-znacaja/cl-3/st-6",
+    "akt": "pravilnik-o-popunjavanju-radnih-mesta-u-sluzbi-poverenika-za-informacije-od-javnog-znacaja",
+    "clan": "3",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "99/2021",
+    "tekst_hash": "c1fff9538a7c",
+    "vrednosti": [
+     128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_d0d2cf08.razlicito"
+  },
+  {
    "id": "H-d305d723",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -331,6 +1791,39 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_d305d723.razlicito"
+  },
+  {
+   "id": "H-df7ea8e5",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "života da obezbedi poklon za božić",
+   "prva": {
+    "id": "zakon-o-radu/cl-119/st-2",
+    "akt": "zakon-o-radu",
+    "clan": "119",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "b4a743f620d4",
+    "vrednosti": [
+     87660
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-radu-agencije-za-upravljanje-lukama/cl-42/st-2",
+    "akt": "pravilnik-o-radu-agencije-za-upravljanje-lukama",
+    "clan": "42",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "69/2023",
+    "tekst_hash": "1515495dfaca",
+    "vrednosti": [
+     70128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_df7ea8e5.razlicito"
   },
   {
    "id": "H-e007b2e5",
@@ -368,6 +1861,43 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e007b2e5.razlicito"
   },
   {
+   "id": "H-e1a115f8",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "jedinica": "%",
+   "skala": 100,
+   "kontekst": "% minimalne akcize na 1",
+   "prva": {
+    "id": "zakon-o-akcizama/cl-10/st-15",
+    "akt": "zakon-o-akcizama",
+    "clan": "10",
+    "stav": 15,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "1b4534bbe609",
+    "vrednosti": [
+     11000,
+     12000,
+     13000,
+     14000,
+     15000
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden/cl-5/st-5",
+    "akt": "pravilnik-o-nacinu-obracunavanja-i-placanja-akcize-vrsti-sadrzini-i-nacinu-vodjenja-eviden",
+    "clan": "5",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "69/2026",
+    "tekst_hash": "dd7f8e2678d5",
+    "vrednosti": [
+     10000
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e1a115f8.razlicito"
+  },
+  {
    "id": "H-e29da997",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -401,6 +1931,74 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e29da997.razlicito"
   },
   {
+   "id": "H-e9449489",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex superior",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana konstituisanja skupštine komore",
+   "prva": {
+    "id": "zakon-o-komorama-zdravstvenih-radnika/cl-27a/st-4",
+    "akt": "zakon-o-komorama-zdravstvenih-radnika",
+    "clan": "27a",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "70/2017",
+    "tekst_hash": "1d48c751a331",
+    "vrednosti": [
+     1440
+    ]
+   },
+   "druga": {
+    "id": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-150/st-2",
+    "akt": "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst",
+    "clan": "150",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "13/2025",
+    "tekst_hash": "c658c689be8e",
+    "vrednosti": [
+     960
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e9449489.razlicito"
+  },
+  {
+   "id": "H-f0c5fdfb",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana slanja poziva za podnošenje",
+   "prva": {
+    "id": "zakon-o-javnim-nabavkama/cl-56/st-2",
+    "akt": "zakon-o-javnim-nabavkama",
+    "clan": "56",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "92/2023",
+    "tekst_hash": "a9c232c62e85",
+    "vrednosti": [
+     320,
+     480
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-7",
+    "akt": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti",
+    "clan": "14",
+    "stav": 7,
+    "tacka": 0,
+    "verzija": "93/2020",
+    "tekst_hash": "800ae619db9f",
+    "vrednosti": [
+     160,
+     240
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_f0c5fdfb.razlicito"
+  },
+  {
    "id": "H-f90a09d3",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -432,6 +2030,39 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_f90a09d3.razlicito"
+  },
+  {
+   "id": "H-fcced134",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana prihvatanja zahteva",
+   "prva": {
+    "id": "carinski-zakon/cl-17/st-6",
+    "akt": "carinski-zakon",
+    "clan": "17",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "138/2022",
+    "tekst_hash": "e76ea13ba3d6",
+    "vrednosti": [
+     1920
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-uslovima-i-nacinu-za-primenu-mera-za-zastitu-prava-intelektualne-svojine-na-grani/cl-7/st-1",
+    "akt": "uredba-o-uslovima-i-nacinu-za-primenu-mera-za-zastitu-prava-intelektualne-svojine-na-grani",
+    "clan": "7",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "144/2022",
+    "tekst_hash": "b21fe590ccce",
+    "vrednosti": [
+     480
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_fcced134.razlicito"
   }
  ]
 }

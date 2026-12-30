@@ -38,6 +38,9 @@ OCENE = ROOT / "kolizije" / "ocene-llm.json"
 RAD = ROOT / "kolizije" / "rad"           # radni fajlovi, ne idu u git
 UPUTSTVO = ".claude/commands/oceni-kolizije.md"
 
+# zakon ↔ zakon / Ustav, i podzakonski akt ↔ zakon na osnovu kog je donet
+FAJLOVI_KORPUSA = ("kandidati-korpus.json", "kandidati-podzakonski.json")
+
 OCENE_VREDNOSTI = ("kolizija", "razlika-dopustena", "nije-ista-materija")
 PRAVILA = ("lex superior", "lex specialis", "lex posterior", "izuzetak", "nijedno")
 
@@ -67,12 +70,16 @@ def parovi_kandidata() -> list[dict]:
     for k in pilot:
         out.append({"id": k["id"], "a": k["visa"] if "visa" in k else k["prva"],
                     "b": k["niza"] if "niza" in k else k["druga"], "signal": k["opis"], "odnos": k["odnos"]})
-    p = ROOT / "kolizije" / "kandidati-korpus.json"
-    if p.exists():
-        vidjeno = {k["id"] for k in out}
+    vidjeno = {k["id"] for k in out}
+    for ime in FAJLOVI_KORPUSA:
+        p = ROOT / "kolizije" / ime
+        if not p.exists():
+            continue
         for k in json.loads(p.read_text(encoding="utf-8"))["kandidati"]:
             if k["id"] not in vidjeno:
-                out.append({"id": k["id"], "a": k["prva"], "b": k["druga"], "signal": k["opis"], "odnos": k["odnos"]})
+                vidjeno.add(k["id"])
+                out.append({"id": k["id"], "a": k["prva"], "b": k["druga"], "signal": k["opis"], "odnos": k["odnos"],
+                            "noviji": k.get("noviji")})
     return out
 
 
@@ -142,6 +149,7 @@ def cmd_pripremi(a) -> int:
     with open(izlaz, "w", encoding="utf-8") as f:
         for p in nove:
             f.write(json.dumps({"id": p["id"], "odnos": p["odnos"], "signal": p["signal"],
+                                **({"noviji": p["noviji"]} if p.get("noviji") else {}),
                                 "napomena": "Brojevi Sl. glasnika su za ceo akt; datum izmene pojedinačnog stava nije "
                                             "poznat, pa lex posterior po aktu ne mora da važi za odredbu.",
                                 "a": odredba(p["a"], stavovi, akti), "b": odredba(p["b"], stavovi, akti)},
@@ -214,7 +222,7 @@ def kandidati_na_grani(osnova: str) -> dict[str, list] | None:
     import subprocess
     out = {}
     nadjen = False
-    for ime in ("kandidati.json", "kandidati-korpus.json"):
+    for ime in ("kandidati.json", *FAJLOVI_KORPUSA):
         r = subprocess.run(["git", "show", f"{osnova}:kolizije/{ime}"], cwd=ROOT, capture_output=True, text=True)
         if r.returncode != 0:
             continue
@@ -226,7 +234,7 @@ def kandidati_na_grani(osnova: str) -> dict[str, list] | None:
     return out if nadjen else None
 
 
-KOMANDA = ("python3 alati/kandidati_korpus.py && python3 alati/oceni_kandidate.py pripremi, "
+KOMANDA = ("python3 alati/kandidati_korpus.py && python3 alati/kandidati_podzakonski.py && python3 alati/oceni_kandidate.py pripremi, "
            f"pa u Claude sesiji /oceni-kolizije ({UPUTSTVO}), pa python3 alati/oceni_kandidate.py upisi kolizije/rad/ocene.jsonl")
 
 

@@ -9,9 +9,10 @@ CI (`provera.yml`) pada ako je ovaj korak preskočen za nove ili izmenjene kandi
    ```
    python3 alati/kandidati_kolizija.py
    python3 alati/kandidati_korpus.py
+   python3 alati/kandidati_podzakonski.py
    python3 alati/oceni_kandidate.py pripremi --najvise 200
    ```
-2. Pročitaj `kolizije/rad/za-ocenu.jsonl`. Svaki red je jedan par: `id`, `odnos` (vertikalni = Ustav ↔ zakon,
+2. Pročitaj `kolizije/rad/za-ocenu.jsonl`. Svaki red je jedan par: `id`, `odnos` (vertikalni = Ustav ↔ zakon ili zakon ↔ podzakonski akt,
    horizontalni = zakon ↔ zakon), `signal` (šta je pretraga našla) i odredbe `a` i `b` (akt, brojevi Sl. glasnika,
    član, stav, naslov člana, tekst).
 3. Za svaki par napiši jedan red u `kolizije/rad/ocene.jsonl` (JSON, bez drugog teksta):
@@ -25,8 +26,14 @@ CI (`provera.yml`) pada ako je ovaj korak preskočen za nove ili izmenjene kandi
      - `razlika-dopustena`: isto pitanje, ali razliku razrešava pravilo (*lex specialis*: poseban zakon za posebnu
        oblast; *lex posterior*: noviji akt; *lex superior*: viši akt; izričit izuzetak ili upućivanje);
      - `nije-ista-materija`: odredbe samo liče po formulaciji, a uređuju različite postupke, organe, subjekte ili
-       predmete (najčešći slučaj; npr. rok za žalbu u dva različita upravna postupka).
+       predmete (najčešći slučaj; npr. rok za žalbu u dva različita upravna postupka), ili je signal lažan jer
+       su odredbe usklađene (podzakonski akt ponavlja zakon drugim rečima).
      Budi strog: `kolizija` samo kada bi primena jedne odredbe na istu činjenicu značila kršenje druge.
+     **Podzakonski akt ↔ zakon**: pre ocene `kolizija` pročitaj ceo član oba akta i potraži u zakonu odredbu koja baš
+     to pitanje uređuje (pretraga često upari sličan, ali pogrešan član). Nije kolizija: kraći rok organu u okviru
+     zakonskog „najkasnije“, iznos iznad zakonskog minimuma, povoljnije pravo zaposlenog, izričito ovlašćenje
+     donosiocu, ograda „ako zakonom nije drukčije određeno“. Jeste: kraći rok za žalbu ili prigovor, kraći rok
+     obvezniku nego što daje zakon, duži rok organu od zakonskog, donja granica ispod zakonske.
      **Dodatni uslov u nižoj normi** (Ustav ili opšti zakon ne pominje uslov koji niža norma uvodi): razlikuj
      uslov koji *oduzima ili sužava* pravo (neko ko ga po višoj normi ima, po nižoj ga uopšte nema) od uslova koji
      samo određuje *gde, kada ili kako* se pravo ostvaruje (prebivalište u jedinici čiji se organi biraju,

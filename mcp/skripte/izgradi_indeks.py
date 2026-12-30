@@ -740,6 +740,10 @@ def main() -> int:
         elif ocena:
             status = {"kolizija": "llmKolizija", "razlika-dopustena": "llmRazlika"}[ocena["ocena"]]
             opis = ocena["obrazlozenje"]
+            if ocena["pravilo"] == "lex superior" and ocena["ocena"] == "kolizija":
+                opis += " Pravilo: lex superior, primenjuje se odredba višeg akta."
+            elif ocena["pravilo"] != "nijedno":
+                opis += f" Pravilo: {ocena['pravilo']}."
         else:
             status, opis = "kandidat", k["opis"]
         dokaz, dokaz_url = None, f"{GITHUB}{alat}"
@@ -766,14 +770,17 @@ def main() -> int:
     kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
     for k in kandidati:
         dodaj_kandidata(k, "izbori", "alati/kandidati_kolizija.py")
-    korpus_putanja = ROOT / "kolizije" / "kandidati-korpus.json"
-    kandidati_korpus = (json.loads(korpus_putanja.read_text(encoding="utf-8"))["kandidati"]
-                        if korpus_putanja.exists() else [])
     vec_ima = {n["id"] for n in nalazi}
-    for k in kandidati_korpus:
-        if k["id"] not in vec_ima and k["prva"]["id"] in ids and k["druga"]["id"] in ids:
-            dodaj_kandidata(k, k["oblast"], "alati/kandidati_korpus.py")
-    kandidati = kandidati + kandidati_korpus
+    for ime in ("kandidati-korpus.json", "kandidati-podzakonski.json"):
+        putanja = ROOT / "kolizije" / ime
+        if not putanja.exists():
+            continue
+        fajl = json.loads(putanja.read_text(encoding="utf-8"))
+        for k in fajl["kandidati"]:
+            if k["id"] not in vec_ima and k["prva"]["id"] in ids and k["druga"]["id"] in ids:
+                dodaj_kandidata(k, k["oblast"], fajl["generisano_alatom"])
+                vec_ima.add(k["id"])
+        kandidati = kandidati + fajl["kandidati"]
 
     # --- stanje ažurnosti (prikazuje se u svakom odgovoru servera)
     def kljuc_gl(broj: str) -> tuple[int, int]:

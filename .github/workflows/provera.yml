@@ -46,11 +46,15 @@ jobs:
           cache-dependency-path: alati/requirements-kolizije.txt
       - run: pip install -r alati/requirements-kolizije.txt
       - name: Testovi izbora suseda (traže numpy)
-        run: python3 -m unittest testovi.test_kolizije_korpus -v
+        run: python3 -m unittest testovi.test_kolizije_korpus testovi.test_kandidati_podzakonski -v
       - name: Determinističko generisanje kandidata za ceo korpus
         run: |
           python3 alati/kandidati_korpus.py
           git diff --exit-code kolizije/kandidati-korpus.json
+      - name: Determinističko generisanje kandidata podzakonski akt ↔ zakon
+        run: |
+          python3 alati/kandidati_podzakonski.py
+          git diff --exit-code kolizije/kandidati-podzakonski.json
       # Ocena kolizija se radi lokalno u Claude sesiji (docs/kolizije-korpus.md); ovde se samo proverava
       # da nije preskočena: novi ili izmenjeni kandidati moraju imati važeću ocenu.
       - name: LLM ocena kolizija nije preskočena

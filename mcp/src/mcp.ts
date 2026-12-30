@@ -182,15 +182,15 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "kolizije",
     {
       title: "Kolizije i nalazi",
-      description: "Nalazi kompatibilnosti propisa (podrazumevano samo Lean nalazi: saglasno, razlika, anomalija, praznina; izvor='llm' za LLM ocene i 'heuristika' za neocenjene kandidate iz celog korpusa, 'svi' za sve), po odredbi, aktu ili statusu.",
+      description: "Nalazi kompatibilnosti propisa (podrazumevano Lean nalazi (saglasno, razlika, anomalija, praznina) i verovatne kolizije po LLM oceni (status llmKolizija), sa citatima obe odredbe i pravilom koje koliziju rešava; izvor='llm' za LLM ocene i 'heuristika' za neocenjene kandidate iz celog korpusa, 'svi' za sve), po odredbi, aktu ili statusu.",
       inputSchema: z.object({
         ...adresa,
         status: z.string().optional(),
-        izvor: z.enum(["lean", "llm", "heuristika", "svi"]).optional().describe("podrazumevano lean"),
+        izvor: z.enum(["lean", "llm", "heuristika", "svi"]).optional().describe("podrazumevano: lean i verovatne kolizije; uz status: svi"),
       }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.kolizije(env, { ...a, izvor: a.izvor ?? "lean" }), undefined, "kolizije"),
+    async (a) => bezbedno(() => U.kolizije(env, { ...a, izvor: a.izvor ?? (a.status ? "svi" : "osnovno") }), undefined, "kolizije"),
   );
 
   server.registerTool(
