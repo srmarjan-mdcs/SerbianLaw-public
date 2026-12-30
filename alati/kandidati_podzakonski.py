@@ -170,7 +170,8 @@ def main(argv: list[str] | None = None) -> int:
                     "id": kk.oznaka_kandidata(zak_id, pod_id),
                     "odnos": "vertikalni",
                     "pravilo": "lex superior",
-                    "noviji": None if ai["datum"] == aj["datum"] else (ai if ai["datum"] > aj["datum"] else aj)["id"],
+                    "noviji": (None if not ai["datum"] or not aj["datum"] or ai["datum"] == aj["datum"]
+                               else (ai if ai["datum"] > aj["datum"] else aj)["id"]),
                     "oblast": aj["oblast"],
                     "oblasti": sorted({ai["oblast"], aj["oblast"]}),
                     "signali": [sig],

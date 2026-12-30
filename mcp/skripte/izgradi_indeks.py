@@ -779,6 +779,7 @@ def main() -> int:
         for k in fajl["kandidati"]:
             if k["id"] not in vec_ima and k["prva"]["id"] in ids and k["druga"]["id"] in ids:
                 dodaj_kandidata(k, k["oblast"], fajl["generisano_alatom"])
+                vec_ima.add(k["id"])
         kandidati = kandidati + fajl["kandidati"]
 
     # --- stanje ažurnosti (prikazuje se u svakom odgovoru servera)
