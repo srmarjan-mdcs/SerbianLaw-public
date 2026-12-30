@@ -46,7 +46,7 @@ jobs:
           cache-dependency-path: alati/requirements-kolizije.txt
       - run: pip install -r alati/requirements-kolizije.txt
       - name: Testovi izbora suseda (traže numpy)
-        run: python3 -m unittest testovi.test_kolizije_korpus testovi.test_kandidati_podzakonski -v
+        run: python3 -m unittest testovi.test_kolizije_korpus testovi.test_kandidati_podzakonski testovi.test_lean_granice -v
       - name: Determinističko generisanje kandidata za ceo korpus
         run: |
           python3 alati/kandidati_korpus.py
@@ -63,6 +63,8 @@ jobs:
           python3 alati/oceni_kandidate.py proveri --osnova "$osnova"
       - name: Lean modul brojčanih kandidata je ažuran
         run: python3 alati/lean_brojcani.py --proveri
+      - name: Lean modul nadležnosti je ažuran
+        run: python3 alati/lean_nadleznosti.py --proveri
 
   lean:
     runs-on: ubuntu-latest

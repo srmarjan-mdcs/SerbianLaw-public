@@ -275,6 +275,22 @@
    }
   },
   {
+   "id": "H-0333d9f0",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: u oba akta komisiju imenuje ministar, a matični naučni odbori predlažu članove.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-nauci-i-istrazivanjima/cl-30/st-3",
+    "pravilnik-o-kategorizaciji-i-rangiranju-naucnih-casopisa/cl-10/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-nauci-i-istrazivanjima/cl-30/st-3": "2090f453d430efea",
+    "pravilnik-o-kategorizaciji-i-rangiranju-naucnih-casopisa/cl-10/st-2": "1f5076a1416f92fb"
+   }
+  },
+  {
    "id": "H-0362a8da",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -336,6 +352,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-12/st-3": "077ece139f4a55f2",
     "zakon-o-finansijskom-lizingu/cl-10a/st-3": "dd49f14e925df7b0"
+   }
+  },
+  {
+   "id": "H-043bb434",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "obrazlozenje": "Evidenciju nosilaca prava na besplatne akcije po čl. 5 st. 1 zakona vodi ministarstvo nadležno za privatizaciju, a po čl. 3 st. 1 uredbe iz 2008. godine Agencija za privatizaciju. Uredba nije usklađena sa kasnijom izmenom zakona.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri/cl-5/st-1",
+    "uredba-o-postupku-i-nacinu-evidencije-gradjana-koji-imaju-pravo-na-novcanu-naknadu-i-na-pr/cl-3/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri/cl-5/st-1": "a24f715a420f2336",
+    "uredba-o-postupku-i-nacinu-evidencije-gradjana-koji-imaju-pravo-na-novcanu-naknadu-i-na-pr/cl-3/st-1": "739916324ead6242"
    }
   },
   {
@@ -512,6 +544,38 @@
    "tekst_hash": {
     "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-10/st-1": "e570574c66e917e5",
     "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand/cl-10/st-1": "b410d98ce2f91803"
+   }
+  },
+  {
+   "id": "H-07c84e03",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: listu utvrđuje Antidoping agencija, a pravilnik iz 2026. navodi organ Agencije koji to radi, njen Upravni odbor.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-sprecavanju-dopinga-u-sportu/cl-22/st-1",
+    "pravilnik-o-listi-zabranjenih-doping-sredstava-2026/cl-2/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-sprecavanju-dopinga-u-sportu/cl-22/st-1": "060327ff965854d1",
+    "pravilnik-o-listi-zabranjenih-doping-sredstava-2026/cl-2/st-1": "afd43ed6c38058e2"
+   }
+  },
+  {
+   "id": "H-07e7ec87",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: zakon za područja koja su u celini na teritoriji pokrajine predviđa skupštinu autonomne pokrajine, a pravilnik uređuje ko overava takav plan.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-planiranju-i-izgradnji/cl-35/st-2",
+    "pravilnik-o-sadrzini-nacinu-i-postupku-izrade-dokumenata-prostornog-i-urbanistickog-planir/cl-56/st-3"
+   ],
+   "tekst_hash": {
+    "zakon-o-planiranju-i-izgradnji/cl-35/st-2": "c1878abc680816f1",
+    "pravilnik-o-sadrzini-nacinu-i-postupku-izrade-dokumenata-prostornog-i-urbanistickog-planir/cl-56/st-3": "0410865b57dcc1e5"
    }
   },
   {
@@ -819,6 +883,22 @@
    }
   },
   {
+   "id": "H-0e84aa0a",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "obrazlozenje": "Zakon u čl. 15 i 22 kao organe javnog preduzeća poznaje samo nadzorni odbor i direktora, a odluke o statusnim promenama i raspodeli dobiti daje nadzornom odboru. Odluka o osnivanju iz 2002. godine te odluke poverava Upravnom odboru, organu koga zakon više ne predviđa.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-preduzecima/cl-22/st-3",
+    "odluka-o-osnivanju-javnog-preduzeca-za-vodosnabdevanje-i-za-proizvodnju-i-distribuciju-ele/tac-7/st-4"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-preduzecima/cl-22/st-3": "8439df4ea0c47ecd",
+    "odluka-o-osnivanju-javnog-preduzeca-za-vodosnabdevanje-i-za-proizvodnju-i-distribuciju-ele/tac-7/st-4": "b580d9e04889125a"
+   }
+  },
+  {
    "id": "H-0eedb456",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -848,6 +928,22 @@
    "tekst_hash": {
     "zakon-o-privrednim-drustvima/cl-470/st-1": "bb9db9fbc6acdd54",
     "zakon-o-razvojnom-fondu-autonomne-pokrajine-vojvodine/cl-14/st-3": "28147e46054c5da5"
+   }
+  },
+  {
+   "id": "H-0f4bec5f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: Institut „Batut“ je zavod za javno zdravlje osnovan za teritoriju Republike.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-zdravstvenoj-zastiti/cl-101/st-6",
+    "odluka-o-osnivanju-instituta-za-javno-zdravlje-srbije-dr-milan-jovanovic-batut/cl-4/st-3"
+   ],
+   "tekst_hash": {
+    "zakon-o-zdravstvenoj-zastiti/cl-101/st-6": "03c94e69d73b2d49",
+    "odluka-o-osnivanju-instituta-za-javno-zdravlje-srbije-dr-milan-jovanovic-batut/cl-4/st-3": "6fce5164212817b5"
    }
   },
   {
@@ -1168,6 +1264,22 @@
    "tekst_hash": {
     "ustav-rs/cl-101/st-1": "ebaa0b4202f26101",
     "zinp/cl-60/st-2": "beb35c5d621407ef"
+   }
+  },
+  {
+   "id": "H-1408fe4a",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Zakon govori o direktoru centra za socijalni rad, čiji je osnivač lokalna samouprava, a odluka o gerontološkom centru koji je osnovala Vlada.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-socijalnoj-zastiti/cl-124/st-3",
+    "odluka-o-osnivanju-gerontoloskog-centra-valjevo/tac-7/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-socijalnoj-zastiti/cl-124/st-3": "03d0ecf168ad29e5",
+    "odluka-o-osnivanju-gerontoloskog-centra-valjevo/tac-7/st-2": "b21f918bf6249330"
    }
   },
   {
@@ -2243,6 +2355,22 @@
    }
   },
   {
+   "id": "H-26472b1d",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: nadzorni odbor Srbijagasa imenuje osnivač, dakle Vlada u ime Republike, kako zakon i propisuje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-preduzecima/cl-17/st-1",
+    "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-srbijagas-novi-sad-sa-zakonom-o-javnim/cl-22/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-preduzecima/cl-17/st-1": "2c364a3a36819c88",
+    "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-srbijagas-novi-sad-sa-zakonom-o-javnim/cl-22/st-2": "7a09f9b215d77082"
+   }
+  },
+  {
    "id": "H-267d06ac",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -2480,6 +2608,22 @@
    "tekst_hash": {
     "zipr/cl-3/st-1": "8a64caf3b5e8134f",
     "statut-komore-medicinskih-sestara-i-zdravstvenih-tehnicara-srbije-preciscen-tekst/cl-84/st-3": "44731842f9b9a6e5"
+   }
+  },
+  {
+   "id": "H-2b20b900",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "obrazlozenje": "Članove Programskog saveta RTV-a po čl. 29 st. 2 zakona bira odbor Skupštine AP Vojvodine, a po čl. 30 st. 1 statuta bira ih Upravni odbor, na predlog tog odbora. Statut tako prenosi izbor na organ kome ga zakon ne poverava.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-medijskim-servisima/cl-29/st-2",
+    "statut-javne-medijske-ustanove-radio-televizija-vojvodine/cl-30/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-medijskim-servisima/cl-29/st-2": "575762dc7de10782",
+    "statut-javne-medijske-ustanove-radio-televizija-vojvodine/cl-30/st-1": "55c287ac2a463c23"
    }
   },
   {
@@ -2896,6 +3040,22 @@
    "tekst_hash": {
     "zakon-o-predmetima-od-dragocenih-metala/cl-11/st-2": "4b618cb90833bc90",
     "zakon-o-vodama/cl-205/st-3": "1f8619aef3df5b9a"
+   }
+  },
+  {
+   "id": "H-3245cfa5",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: po čl. 22 st. 2 zakona sve akte iz nadležnosti Komisije donosi njen Savet.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-zastiti-konkurencije/cl-31/st-2",
+    "statut-komisije-za-zastitu-konkurencije/cl-32/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-zastiti-konkurencije/cl-31/st-2": "c7d6503394a4a543",
+    "statut-komisije-za-zastitu-konkurencije/cl-32/st-2": "1ed9c4886f7ae3de"
    }
   },
   {
@@ -3728,6 +3888,22 @@
    "tekst_hash": {
     "zakon-o-trzistu-kapitala/cl-151/st-1": "12bb54f339894a7b",
     "pravilnik-o-vezanim-zastupnicima/cl-12/st-1": "dcb63516a6c0dbeb"
+   }
+  },
+  {
+   "id": "H-40247ef2",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Zakon govori o većini u Izbornoj komisiji, a pravilnik o većini u Savetu kada odlučuje u disciplinskoj stvari.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+    "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-23/st-6"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2": "c645c4f5aa43d1c8",
+    "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-23/st-6": "16d68dd3c6028b68"
    }
   },
   {
@@ -5411,6 +5587,22 @@
    }
   },
   {
+   "id": "H-5c5142b4",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: i po zakonu kadrovski plan za sudove i javna tužilaštva donosi ministarstvo nadležno za pravosuđe; Vlada donosi plan za organe uprave.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-drzavnim-sluzbenicima/cl-156/st-2",
+    "uredba-o-pripremi-kadrovskog-plana-u-drzavnim-organima/cl-15/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-drzavnim-sluzbenicima/cl-156/st-2": "ee727492926b59cc",
+    "uredba-o-pripremi-kadrovskog-plana-u-drzavnim-organima/cl-15/st-2": "c199f15b7aea7fbd"
+   }
+  },
+  {
    "id": "H-5c6778a9",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -5795,6 +5987,38 @@
    }
   },
   {
+   "id": "H-63e91a65",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Etički odbor i Komisija za praćenje raspodele predmeta su dva različita tela, svako sa svojim pravilom o većini.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-tuzilastva/cl-24/st-4",
+    "poslovnik-o-radu-komisije-za-pracenje-pravilne-raspodele-predmeta/cl-14/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-tuzilastva/cl-24/st-4": "491e5215283e36e8",
+    "poslovnik-o-radu-komisije-za-pracenje-pravilne-raspodele-predmeta/cl-14/st-1": "b1119fdbf56dd48b"
+   }
+  },
+  {
+   "id": "H-63ea8134",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: jedinica lokalne samouprave odluku o pravu prvenstva donosi preko svoje skupštine.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-poljoprivrednom-zemljistu/cl-64a/st-4",
+    "uredba-o-uslovima-nacinu-i-postupku-za-ostvarivanje-prava-prvenstva-zakupa-kriterijumima-z/cl-15/st-4"
+   ],
+   "tekst_hash": {
+    "zakon-o-poljoprivrednom-zemljistu/cl-64a/st-4": "721dd2a7fa01068a",
+    "uredba-o-uslovima-nacinu-i-postupku-za-ostvarivanje-prava-prvenstva-zakupa-kriterijumima-z/cl-15/st-4": "6246f8cd37a30b8c"
+   }
+  },
+  {
    "id": "H-6510a51e",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -5968,6 +6192,22 @@
    "tekst_hash": {
     "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-8/st-5": "146e023c955b8a6c",
     "pravilnik-o-obrascu-i-sadrzini-zahteva-za-upis-u-registar-distributera-i-uvoznika-sredstav/cl-7/st-2": "559a89e5d4b8701c"
+   }
+  },
+  {
+   "id": "H-67860fae",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: osnovicu obračunava organ uprave jedinice lokalne samouprave, što je nadležni organ iz zakona.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-finansijskoj-podrsci-porodici-sa-decom/cl-14/st-1",
+    "pravilnik-o-blizim-uslovima-i-nacinu-ostvarivanja-prava-na-finansijsku-podrsku-porodici-sa/cl-7/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-finansijskoj-podrsci-porodici-sa-decom/cl-14/st-1": "df03fb5fa79eef63",
+    "pravilnik-o-blizim-uslovima-i-nacinu-ostvarivanja-prava-na-finansijsku-podrsku-porodici-sa/cl-7/st-1": "4217339831878831"
    }
   },
   {
@@ -6931,6 +7171,22 @@
    }
   },
   {
+   "id": "H-78c398f6",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "obrazlozenje": "Komisiju za poseban stručni ispit u službi za obezbeđenje po čl. 258a st. 5 zakona obrazuje direktor Uprave za izvršenje krivičnih sankcija. Čl. 17 st. 1 pravilnika to ovlašćenje daje ministru pravosuđa, koji po st. 10 istog člana zakona samo uređuje način polaganja.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-izvrsenju-krivicnih-sankcija/cl-258a/st-5",
+    "pravilnik-o-strucnom-usavrsavanju-obuci-ispitima-i-programima-kao-i-nacinu-polaganja-struc/cl-17/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-izvrsenju-krivicnih-sankcija/cl-258a/st-5": "c23b5971c8b09521",
+    "pravilnik-o-strucnom-usavrsavanju-obuci-ispitima-i-programima-kao-i-nacinu-polaganja-struc/cl-17/st-1": "3d7488a577d41b23"
+   }
+  },
+  {
    "id": "H-7900d93a",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -7459,6 +7715,22 @@
    }
   },
   {
+   "id": "H-835d0e1f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Etički odbor sudstva i komisija koja sprovodi izbor člana Saveta odlučuju o različitim stvarima.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-24/st-4",
+    "poslovnik-o-radu-komisije-za-izbor-clana-visokog-saveta-sudstva-i-visokog-saveta-tuzilastv/cl-9/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-24/st-4": "491e5215283e36e8",
+    "poslovnik-o-radu-komisije-za-izbor-clana-visokog-saveta-sudstva-i-visokog-saveta-tuzilastv/cl-9/st-1": "b1119fdbf56dd48b"
+   }
+  },
+  {
    "id": "H-837d11da",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -7603,6 +7875,22 @@
    }
   },
   {
+   "id": "H-869b9ccb",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Prijava Odboru odnosi se na kandidate za člana Saveta, a prijava Savetu na kandidate za sudiju porotnika.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-47/st-1",
+    "pravilnik-o-postupku-za-izbor-sudije-porotnika/cl-8/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-47/st-1": "7f078d5d32837e6e",
+    "pravilnik-o-postupku-za-izbor-sudije-porotnika/cl-8/st-1": "77e6100acbbe5063"
+   }
+  },
+  {
    "id": "H-86aa253e",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -7648,6 +7936,38 @@
    "tekst_hash": {
     "zakon-o-pomorskoj-plovidbi/cl-40/st-5": "7e7104e617e53713",
     "pravilnik-o-sadrzaju-obrascima-i-nacinu-vodjenja-brodskih-isprava-i-knjiga-pomorskih-brodo/cl-3/st-1": "73feb9766c954b9f"
+   }
+  },
+  {
+   "id": "H-87a09eb9",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Pravilnik uređuje kako Savet imenuje članove svoje komisije, a zakon kako glasa Izborna komisija.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+    "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci/cl-3/st-4"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2": "c645c4f5aa43d1c8",
+    "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci/cl-3/st-4": "0f453174f60ac861"
+   }
+  },
+  {
+   "id": "H-87df0fb3",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Izborna komisija odlučuje o izborima, a Savet o tome da li je bilo neprimerenog uticaja na sudiju.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+    "pravilnik-o-zastiti-sudije-i-suda-od-neprimerenog-uticaja/cl-17/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2": "c645c4f5aa43d1c8",
+    "pravilnik-o-zastiti-sudije-i-suda-od-neprimerenog-uticaja/cl-17/st-1": "b940beb0c35cd442"
    }
   },
   {
@@ -7712,6 +8032,22 @@
    "tekst_hash": {
     "zakon-o-digitalnoj-imovini/cl-57/st-2": "61a8cd41222e062f",
     "zakon-o-platnim-uslugama/cl-118/st-3": "dd7b354dc0e9ebf7"
+   }
+  },
+  {
+   "id": "H-88f07dc4",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "I Etički odbor i Disciplinskog tužioca imenuje Savet; to su dva različita imenovanja, a organ je isti.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-24/st-2",
+    "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-7/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-24/st-2": "e89a5c50d41c9c16",
+    "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-7/st-2": "7918fc3627974ea1"
    }
   },
   {
@@ -7971,6 +8307,22 @@
    }
   },
   {
+   "id": "H-8cfb0802",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Centar za porodični smeštaj osnovala je Republika, pa na njega ne ide pravilo o direktoru centra za socijalni rad lokalne samouprave.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-socijalnoj-zastiti/cl-124/st-3",
+    "odluka-o-osnivanju-centra-za-porodicni-smestaj-i-usvojenje-nis/tac-7/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-socijalnoj-zastiti/cl-124/st-3": "03d0ecf168ad29e5",
+    "odluka-o-osnivanju-centra-za-porodicni-smestaj-i-usvojenje-nis/tac-7/st-2": "b21f918bf6249330"
+   }
+  },
+  {
    "id": "H-8d13c1bd",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -8163,6 +8515,22 @@
    }
   },
   {
+   "id": "H-9032bcea",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 420 zakona važi za društva sa dvodomnim upravljanjem, a EMS po čl. 30 statuta ima odbor direktora, dakle jednodomno upravljanje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-privrednim-drustvima/cl-420/st-1",
+    "statut-akcionarskog-drustva-elektromreza-srbije-beograd/cl-32/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-privrednim-drustvima/cl-420/st-1": "53a0f95667ff5a2a",
+    "statut-akcionarskog-drustva-elektromreza-srbije-beograd/cl-32/st-1": "5cbfb5add8b35f70"
+   }
+  },
+  {
    "id": "H-90734c83",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -8195,6 +8563,22 @@
    }
   },
   {
+   "id": "H-90d5fc53",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: Upravni odbor je organ Antidoping agencije, kojoj zakon poverava listu zabranjenih sredstava.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-sprecavanju-dopinga-u-sportu/cl-22/st-1",
+    "pravilnik-o-listi-zabranjenih-doping-sredstava/cl-2/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-sprecavanju-dopinga-u-sportu/cl-22/st-1": "060327ff965854d1",
+    "pravilnik-o-listi-zabranjenih-doping-sredstava/cl-2/st-1": "afd43ed6c38058e2"
+   }
+  },
+  {
    "id": "H-90f10496",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -8224,6 +8608,22 @@
    "tekst_hash": {
     "zakon-o-radu/cl-115/st-1": "b82e5c64fe909289",
     "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-i-stambenoj-delatnosti-grada-beo/cl-20/st-1": "b6cee77d0a69f95b"
+   }
+  },
+  {
+   "id": "H-914f6ae8",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "obrazlozenje": "Akt o stimulaciji direktora po zakonu donosi nadzorni odbor, a po osnivačkom aktu ovog društva skupština. Zakon se na društvo sa jednodomnim upravljanjem, koje nadzorni odbor nema, primenjuje shodno, pa odluku donosi skupština.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-preduzecima/cl-29/st-3",
+    "odluka-o-izmeni-osnivackog-akta-drustva-s-ogranicenom-odgovornoscu-rezervat-uvac-nova-varo/cl-32/st-5"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-preduzecima/cl-29/st-3": "337c2d250f45e464",
+    "odluka-o-izmeni-osnivackog-akta-drustva-s-ogranicenom-odgovornoscu-rezervat-uvac-nova-varo/cl-32/st-5": "d860c2b9539396ad"
    }
   },
   {
@@ -8323,6 +8723,22 @@
    }
   },
   {
+   "id": "H-928064ff",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Zakon uređuje obustavu izbora na elektorskoj skupštini, koju sprovodi Odbor, a uputstvo neposredne izbore, koje sprovodi Republička izborna komisija.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-nacionalnim-savetima-nacionalnih-manjina/cl-106/st-3",
+    "uputstvo-za-sprovodjenje-neposrednih-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manj/cl-27/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-nacionalnim-savetima-nacionalnih-manjina/cl-106/st-3": "6360b5aea0e12a58",
+    "uputstvo-za-sprovodjenje-neposrednih-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manj/cl-27/st-1": "b9ff0174761474da"
+   }
+  },
+  {
    "id": "H-92939999",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -8336,6 +8752,22 @@
    "tekst_hash": {
     "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-50/st-1": "4088194c8f17f511",
     "pravilnik-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-21/st-1": "d0fae1fc7f292697"
+   }
+  },
+  {
+   "id": "H-92b185f9",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Većina u Izbornoj komisiji i odluka Saveta povodom rada Etičkog odbora nisu isto pitanje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+    "pravilnik-o-radu-etickog-odbora-visokog-saveta-sudstva/cl-21/st-6"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-30/st-2": "c645c4f5aa43d1c8",
+    "pravilnik-o-radu-etickog-odbora-visokog-saveta-sudstva/cl-21/st-6": "16d68dd3c6028b68"
    }
   },
   {
@@ -8496,6 +8928,22 @@
    "tekst_hash": {
     "zakon-o-igrama-na-srecu/cl-124/st-1": "bc9e1630643b7e29",
     "zakon-o-radu/cl-142/st-2": "38f82f1637b3e753"
+   }
+  },
+  {
+   "id": "H-984d3cfc",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "obrazlozenje": "Zakon kaže da bitna odstupanja utvrđuje Vlada, a uredba da ih za svako društvo utvrđuje Komisija. Vlada je uredbom propisala kriterijume po kojima Komisija ocenjuje, pa se obe odredbe mogu primeniti ako se zakonsko ovlašćenje čita kao ovlašćenje za donošenje kriterijuma.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije/cl-16/st-4",
+    "uredba-o-utvrdjivanju-bitnih-odstupanja-od-opstih-godisnjih-ciljeva-utvrdjenih-smernicama/cl-2/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije/cl-16/st-4": "7387a4f8a158a469",
+    "uredba-o-utvrdjivanju-bitnih-odstupanja-od-opstih-godisnjih-ciljeva-utvrdjenih-smernicama/cl-2/st-1": "383a37223deab350"
    }
   },
   {
@@ -8835,6 +9283,38 @@
    }
   },
   {
+   "id": "H-9d8f4b64",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Obe odredbe nabrajaju nadležnosti Visokog službeničkog saveta; Vlada se pominje samo kao organ koji službenika postavlja.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-drzavnim-sluzbenicima/cl-164/st-2",
+    "poslovnik-visokog-sluzbenickog-saveta/cl-2/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-drzavnim-sluzbenicima/cl-164/st-2": "6932ee5124907d58",
+    "poslovnik-visokog-sluzbenickog-saveta/cl-2/st-1": "b8658db3386accbf"
+   }
+  },
+  {
+   "id": "H-9d95d8ba",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: i u Transnafti nadzorni odbor imenuje osnivač; predsednik se pominje samo kao jedan od pet članova.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-preduzecima/cl-17/st-1",
+    "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-transport-nafte-naftovodima-i-transp/cl-17/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-preduzecima/cl-17/st-1": "2c364a3a36819c88",
+    "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-transport-nafte-naftovodima-i-transp/cl-17/st-1": "2c5390b329732ddc"
+   }
+  },
+  {
    "id": "H-9da20965",
    "ocena": "razlika-dopustena",
    "pravilo": "izuzetak",
@@ -9139,6 +9619,22 @@
    }
   },
   {
+   "id": "H-a15ad1cd",
+   "ocena": "razlika-dopustena",
+   "pravilo": "izuzetak",
+   "obrazlozenje": "Državna lutrija je društvo sa ograničenom odgovornošću bez nadzornog odbora. Pravilo o javnim preduzećima da stimulaciju određuje nadzorni odbor zato se primenjuje shodno, preko skupštine društva i uz saglasnost osnivača.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-preduzecima/cl-29/st-3",
+    "odluka-o-izmeni-osnivackog-akta-drzavne-lutrije-srbije-d-o-o-beograd/cl-30/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-preduzecima/cl-29/st-3": "337c2d250f45e464",
+    "odluka-o-izmeni-osnivackog-akta-drzavne-lutrije-srbije-d-o-o-beograd/cl-30/st-2": "d860c2b9539396ad"
+   }
+  },
+  {
    "id": "H-a188cfb7",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -9392,6 +9888,22 @@
    "tekst_hash": {
     "zakon-o-drzavnom-premeru-i-katastru/cl-54/st-4": "fd699d8134ff767f",
     "pravilnik-o-katastru-infrastrukturnih-i-podzemnih-objekata/cl-2/st-3": "63e1e7fb310e08b1"
+   }
+  },
+  {
+   "id": "H-a652609a",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: i po statutu generalnog sekretara Privredne komore imenuje Upravni odbor na predlog predsednika.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-privrednim-komorama/cl-27/st-1",
+    "statut-privredne-komore-srbije/cl-55/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-privrednim-komorama/cl-27/st-1": "ea12ef7e3a34afd7",
+    "statut-privredne-komore-srbije/cl-55/st-1": "829fa9798c2ff0cd"
    }
   },
   {
@@ -9696,6 +10208,22 @@
    "tekst_hash": {
     "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu/cl-30/st-3": "598231dcf94df7d9",
     "pravilnik-o-nacinu-izbora-i-rada-strucne-komisije-za-ocenu-izvestaja-o-strateskoj-proceni/cl-2/st-2": "dd425631c6649ec8"
+   }
+  },
+  {
+   "id": "H-ab809d3b",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: po čl. 12 st. 1 zakona poslove Nacionalnog centra za primenu Međunarodnog zdravstvenog pravilnika obavlja upravo Zavod.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti/cl-12/st-4",
+    "pravilnik-o-prijavljivanju-zaraznih-bolesti-i-posebnih-zdravstvenih-pitanja/cl-9/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti/cl-12/st-4": "df0c53686c363c4a",
+    "pravilnik-o-prijavljivanju-zaraznih-bolesti-i-posebnih-zdravstvenih-pitanja/cl-9/st-2": "fc4eaf55408ae4a1"
    }
   },
   {
@@ -10048,6 +10576,22 @@
    "tekst_hash": {
     "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-9/st-1": "9d1a05c8989f66ff",
     "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand/cl-9/st-1": "b128ce8424161da8"
+   }
+  },
+  {
+   "id": "H-b1d994ff",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "obrazlozenje": "O žalbi protiv odbijanja akreditacije po čl. 23a zakona odlučuje Komisija za žalbe Nacionalnog akreditacionog tela i ona imenuje žalbenu podkomisiju. Čl. 13 pravilnika žalbu i dalje upućuje Nacionalnom savetu, koji imenuje žalbenu komisiju.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-obrazovanju/cl-23a/st-6",
+    "pravilnik-o-standardima-i-postupku-za-akreditaciju-studijskih-programa-2019/cl-13/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-obrazovanju/cl-23a/st-6": "606f2e987362caed",
+    "pravilnik-o-standardima-i-postupku-za-akreditaciju-studijskih-programa-2019/cl-13/st-2": "64b9c75ccddbb950"
    }
   },
   {
@@ -11203,6 +11747,22 @@
    }
   },
   {
+   "id": "H-c907370e",
+   "ocena": "kolizija",
+   "pravilo": "lex superior",
+   "obrazlozenje": "Po čl. 29 st. 1 zakona članove Programskog saveta RTS-a bira odbor Narodne skupštine nadležan za javno informisanje. Čl. 49 st. 2 statuta taj izbor daje Upravnom odboru RTS-a, a skupštinskom odboru ostavlja samo listu od 30 kandidata.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-medijskim-servisima/cl-29/st-1",
+    "statut-javne-medijske-ustanove-radio-televizija-srbije/cl-49/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-medijskim-servisima/cl-29/st-1": "160d8c019b3c9386",
+    "statut-javne-medijske-ustanove-radio-televizija-srbije/cl-49/st-2": "539073fd009b9eb8"
+   }
+  },
+  {
    "id": "H-c93a1f6d",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -11344,6 +11904,22 @@
    "tekst_hash": {
     "zakon-o-poljoprivredi-i-ruralnom-razvoju/cl-17/st-5": "78a618c169213498",
     "zakon-o-vodama/cl-205/st-3": "1f8619aef3df5b9a"
+   }
+  },
+  {
+   "id": "H-cb747ed8",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: evidenciju vodi Ministarstvo, a sekretar ispitne komisije je zaposleni u Ministarstvu koji taj posao obavlja.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-izvrsenju-i-obezbedjenju/cl-472/st-2",
+    "pravilnik-o-ispitu-za-javnog-izvrsitelja/cl-33/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-izvrsenju-i-obezbedjenju/cl-472/st-2": "80593d3b7589157e",
+    "pravilnik-o-ispitu-za-javnog-izvrsitelja/cl-33/st-1": "a3c598aa94ae38b8"
    }
   },
   {
@@ -11603,6 +12179,22 @@
    }
   },
   {
+   "id": "H-cfab011b",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: nadležni organ za lične karte je Ministarstvo unutrašnjih poslova, koje pravilnik izričito imenuje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-licnoj-karti/cl-25/st-2",
+    "pravilnik-o-licnoj-karti/cl-28/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-licnoj-karti/cl-25/st-2": "54e810485895bec4",
+    "pravilnik-o-licnoj-karti/cl-28/st-1": "94c93b0e5fd53ecb"
+   }
+  },
+  {
    "id": "H-d01c1f46",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -11616,6 +12208,22 @@
    "tekst_hash": {
     "zakon-o-bezbednosti-i-zdravlju-na-radu/cl-73/st-1": "ef7fa4bd9ad6de70",
     "zakon-o-turizmu/cl-55/st-1": "6b36110b33f7fb01"
+   }
+  },
+  {
+   "id": "H-d032f5b1",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Zakon uređuje sastav Etičkog odbora, a pravilnik imenovanje zamenika Disciplinskog tužioca.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-24/st-2",
+    "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-9/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-24/st-2": "e89a5c50d41c9c16",
+    "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-9/st-2": "67670b692b1b3301"
    }
   },
   {
@@ -11648,6 +12256,22 @@
    "tekst_hash": {
     "zakon-o-porezu-na-dohodak-gradjana/cl-15v/st-4": "63aaa419b12fa215",
     "pravilnik-o-nacinu-ostvarivanja-prava-na-umanjenje-osnovice-poreza-na-zarade-za-novonastan/cl-5/st-1": "d4d7767da3728fba"
+   }
+  },
+  {
+   "id": "H-d194063e",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: članove nadzornog odbora JP za skloništa imenuje osnivač, a osnivač je Republika Srbija, za koju postupa Vlada.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnim-preduzecima/cl-17/st-1",
+    "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-sklonista-beograd-novi-beograd-sa-za/cl-20/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnim-preduzecima/cl-17/st-1": "2c364a3a36819c88",
+    "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-sklonista-beograd-novi-beograd-sa-za/cl-20/st-1": "e976fce66bac4535"
    }
   },
   {
@@ -11808,6 +12432,38 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-26/st-5": "3c1b73324e8a93e0",
     "zakon-o-digitalnoj-imovini/cl-94/st-4": "b9e1edaf41740508"
+   }
+  },
+  {
+   "id": "H-d46f6c48",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Centar za zaštitu žrtava trgovine ljudima je republička ustanova, a ne centar za socijalni rad iz čl. 124 st. 3 zakona.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-socijalnoj-zastiti/cl-124/st-3",
+    "odluka-o-osnivanju-centra-za-zastitu-zrtava-trgovine-ljudima/tac-7/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-socijalnoj-zastiti/cl-124/st-3": "03d0ecf168ad29e5",
+    "odluka-o-osnivanju-centra-za-zastitu-zrtava-trgovine-ljudima/tac-7/st-2": "b21f918bf6249330"
+   }
+  },
+  {
+   "id": "H-d495f2e5",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Zakon uređuje prijave za izbor članova Visokog saveta sudstva, a pravilnik prijave za izbor sudija.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-visokom-savetu-sudstva/cl-47/st-1",
+    "pravilnik-o-postupku-za-izbor-sudije-i-predsednika-suda/cl-7/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-visokom-savetu-sudstva/cl-47/st-1": "7f078d5d32837e6e",
+    "pravilnik-o-postupku-za-izbor-sudije-i-predsednika-suda/cl-7/st-1": "eebe54305bc4a214"
    }
   },
   {
@@ -12112,6 +12768,22 @@
    "tekst_hash": {
     "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju/cl-24/st-1": "1be1c24461ea9e4b",
     "uredba-o-raspodeli-podsticaja-u-poljoprivredi-i-ruralnom-razvoju-u-2026-godini/cl-6/st-1": "705fa15be0c27069"
+   }
+  },
+  {
+   "id": "H-dd876aa9",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: kragujevački institut obavlja delatnost zavoda za javno zdravlje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-zdravstvenoj-zastiti/cl-101/st-6",
+    "odluka-o-osnivanju-instituta-za-javno-zdravlje-kragujevac/cl-4/st-3"
+   ],
+   "tekst_hash": {
+    "zakon-o-zdravstvenoj-zastiti/cl-101/st-6": "03c94e69d73b2d49",
+    "odluka-o-osnivanju-instituta-za-javno-zdravlje-kragujevac/cl-4/st-3": "6fce5164212817b5"
    }
   },
   {
@@ -12592,6 +13264,22 @@
    "tekst_hash": {
     "zakon-o-duvanu/cl-80/st-4": "3ac2a1c725a177cb",
     "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja/cl-82/st-2": "9a177818faf4cfe8"
+   }
+  },
+  {
+   "id": "H-e6821b4a",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: niški institut je ustanova javnog zdravlja sa delatnošću koju zakon opisuje za zavode.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-zdravstvenoj-zastiti/cl-101/st-6",
+    "odluka-o-osnivanju-instituta-za-javno-zdravlje-nis/cl-4/st-4"
+   ],
+   "tekst_hash": {
+    "zakon-o-zdravstvenoj-zastiti/cl-101/st-6": "03c94e69d73b2d49",
+    "odluka-o-osnivanju-instituta-za-javno-zdravlje-nis/cl-4/st-4": "6fce5164212817b5"
    }
   },
   {
@@ -13472,6 +14160,22 @@
    "tekst_hash": {
     "zakon-o-medicinskim-sredstvima/cl-108/st-2": "dab71d7dfce18b89",
     "pravilnik-o-oglasavanju-medicinskog-sredstva/cl-5/st-3": "85086c0a664d9315"
+   }
+  },
+  {
+   "id": "H-f9d9068d",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Usklađeno: administrativna komisija prijave prosleđuje Savetu, a pravilnik navodi radno telo Saveta koje ih dalje obrađuje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
+   "odredbe": [
+    "zakon-o-javnom-tuzilastvu/cl-87/st-7",
+    "pravilnik-o-kriterijumima-i-merilima-za-ocenu-strucnosti-osposobljenosti-i-dostojnosti-kan/cl-28/st-6"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnom-tuzilastvu/cl-87/st-7": "d14fbc15487482be",
+    "pravilnik-o-kriterijumima-i-merilima-za-ocenu-strucnosti-osposobljenosti-i-dostojnosti-kan/cl-28/st-6": "3789496d04e9d328"
    }
   },
   {

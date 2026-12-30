@@ -69,6 +69,9 @@ Tekstovi su iz Pravno-informacionog sistema RS (stanje 5. 12. 2026). Broj
   specialis → posterior*; dokazano da Ustav uvek ima prednost, da su pravilnik
   ministarstva i statut AP neuporedivi i da posebna ranija norma ima prednost
   nad opštom kasnijom.
+- **Granice i nadležnosti** (`Osnove/Granica.lean`, `Kolizije/Brojcani.lean`,
+  `Kolizije/Nadleznosti.lean`): šta odredba dopušta („najmanje“, „najviše“,
+  „tačno“) i ko je ovlašćen, sa dokazanim primerom za svaki par koji se razlikuje.
 - **Izborno pravo** (`Izbori/IzbornoPravo.lean`): Ustav čl. 52 i čl. 3 ZINP,
   ZIPR, ZLI, uključujući semantički dokaz da je ZLI poseban u odnosu na ZINP.
 - **Rokovi** (`Izbori/Rokovi.lean`): Ustav čl. 101, 109, 114 i ZINP čl. 60,

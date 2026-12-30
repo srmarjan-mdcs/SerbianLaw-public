@@ -37,6 +37,21 @@ class TestSignal(unittest.TestCase):
         self.assertIsNone(kp.signal("izdavač nije dužan da uplati sredstva.",
                                     "izdavač nema obavezu da uplati sredstva.", 0.8, set())[0])
 
+    def test_nadleznost(self):
+        zakon = "članove programskog saveta bira odbor narodne skupštine nadležan za informisanje."
+        statut = "članove programskog saveta bira upravni odbor iz reda 30 kandidata."
+        self.assertEqual(kp.razlika_nadleznosti(zakon, statut, set()), [("bira", ["odbor"], ["upravni odbor"])])
+        # ministarstvo i ministar su isti organ, a povratni oblik („obrazuje se“) ne imenuje organ
+        self.assertEqual(kp.razlika_nadleznosti("ministarstvo izdaje uverenje.", "uverenje izdaje ministar.", set()), [])
+        self.assertEqual(kp.nadleznosti("sud časti obrazuje se u sedištu komore."), {})
+        # radnja potvrđena u sličnijem stavu se ne prijavljuje
+        potvrdjeno: set = set()
+        kp.razlika_nadleznosti(statut, statut, potvrdjeno)
+        self.assertEqual(kp.razlika_nadleznosti(zakon, statut, potvrdjeno), [])
+
+    def test_primalac_podneska(self):
+        self.assertEqual(kp.nadleznosti("žalba se podnosi upravnom odboru agencije."), {"→žalb": {"upravnom odboru"}})
+
 
 class TestIzlaz(unittest.TestCase):
     @classmethod
@@ -55,6 +70,8 @@ class TestIzlaz(unittest.TestCase):
     def test_najvise_dva_para_po_stavu(self):
         broj: dict[str, int] = {}
         for k in self.izlaz["kandidati"]:
+            if "nadleznost" in k["signali"]:
+                continue  # taj signal ima sopstveno ograničenje, jedan par po stavu
             broj[k["druga"]["id"]] = broj.get(k["druga"]["id"], 0) + 1
         self.assertLessEqual(max(broj.values()), kp.MAKS_PAROVA)
 

@@ -1,6 +1,6 @@
 {
  "generisano_alatom": "alati/lean_brojcani.py",
- "napomena": "Lean potvrđuje da se izdvojene vrednosti razlikuju; pravilo razrešavanja je iz LLM ocene. Vrednosti: trajanje u 1/16 dana, ostalo u stotim delovima jedinice.",
+ "napomena": "Lean potvrđuje da se izdvojene vrednosti razlikuju; pravilo razrešavanja je iz LLM ocene. Vrednosti: trajanje u 1/16 dana, ostalo u stotim delovima jedinice. granice.primer: vrednost koju jedna odredba dopušta, a druga ne (teorema `primer`).",
  "parovi": [
   {
    "id": "H-0223ed90",
@@ -33,7 +33,29 @@
      48
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_0223ed90.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_0223ed90.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      80
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      48
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 64,
+     "dopusta": "prva",
+     "tekst": "4 dana"
+    }
+   }
   },
   {
    "id": "H-05fe7ba8",
@@ -66,7 +88,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_05fe7ba8.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_05fe7ba8.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      480
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "prva",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-0ef34d6e",
@@ -99,7 +143,29 @@
      500
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_0ef34d6e.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_0ef34d6e.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      3000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      500
+     ],
+     "jed": "%"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 500,
+     "dopusta": "druga",
+     "tekst": "5%"
+    }
+   }
   },
   {
    "id": "H-1164f568",
@@ -132,7 +198,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_1164f568.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_1164f568.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      480
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "prva",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-12a83572",
@@ -308,7 +396,31 @@
      10000
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35c27680.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35c27680.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "izmedju",
+     "vrednosti": [
+      11000,
+      15000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "tacno",
+     "vrednosti": [
+      10000
+     ],
+     "jed": "%"
+    },
+    "uslov": "stope od 2026. godine",
+    "odnos": "nespojive",
+    "primer": {
+     "vrednost": 10000,
+     "dopusta": "druga",
+     "tekst": "100%"
+    }
+   }
   },
   {
    "id": "H-35dd92b7",
@@ -341,7 +453,29 @@
      3000
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35dd92b7.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35dd92b7.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      1000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      3000
+     ],
+     "jed": "%"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 1000,
+     "dopusta": "prva",
+     "tekst": "10%"
+    }
+   }
   },
   {
    "id": "H-36323b3e",
@@ -443,7 +577,29 @@
      5844
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_3f60db52.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_3f60db52.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "tacno",
+     "vrednosti": [
+      1461
+     ],
+     "jed": "mesec"
+    },
+    "druga": {
+     "smer": "tacno",
+     "vrednosti": [
+      5844
+     ],
+     "jed": "mesec"
+    },
+    "odnos": "nespojive",
+    "primer": {
+     "vrednost": 5844,
+     "dopusta": "druga",
+     "tekst": "12 meseci"
+    }
+   }
   },
   {
    "id": "H-42b20b1a",
@@ -477,7 +633,30 @@
      87660
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_42b20b1a.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_42b20b1a.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      105192
+     ],
+     "jed": "godina"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      87660
+     ],
+     "jed": "godina"
+    },
+    "uslov": "dete van redovnog školovanja",
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 93504,
+     "dopusta": "prva",
+     "tekst": "16 godina"
+    }
+   }
   },
   {
    "id": "H-461e2af5",
@@ -510,7 +689,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_461e2af5.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_461e2af5.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 128,
+     "dopusta": "druga",
+     "tekst": "8 dana"
+    }
+   }
   },
   {
    "id": "H-466172d1",
@@ -581,7 +782,31 @@
      10000
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_49a747a9.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_49a747a9.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "izmedju",
+     "vrednosti": [
+      11000,
+      15000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "tacno",
+     "vrednosti": [
+      10000
+     ],
+     "jed": "%"
+    },
+    "uslov": "stope od 2026. godine",
+    "odnos": "nespojive",
+    "primer": {
+     "vrednost": 10000,
+     "dopusta": "druga",
+     "tekst": "100%"
+    }
+   }
   },
   {
    "id": "H-5070ad88",
@@ -614,7 +839,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_5070ad88.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_5070ad88.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "prva",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-52ed8c32",
@@ -647,7 +894,29 @@
      1000
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_52ed8c32.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_52ed8c32.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      3000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      1000
+     ],
+     "jed": "%"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 1000,
+     "dopusta": "druga",
+     "tekst": "10%"
+    }
+   }
   },
   {
    "id": "H-5e2c97ce",
@@ -680,7 +949,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_5e2c97ce.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_5e2c97ce.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 128,
+     "dopusta": "druga",
+     "tekst": "8 dana"
+    }
+   }
   },
   {
    "id": "H-61e39ac5",
@@ -748,7 +1039,29 @@
      480
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_62882be5.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_62882be5.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      3360
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      480
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 496,
+     "dopusta": "prva",
+     "tekst": "31 dan"
+    }
+   }
   },
   {
    "id": "H-673253da",
@@ -815,7 +1128,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_67736a67.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_67736a67.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      480
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "prva",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-67dcc9c6",
@@ -848,7 +1183,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_67dcc9c6.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_67dcc9c6.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "druga",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-6b69d3b3",
@@ -881,7 +1238,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6b69d3b3.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6b69d3b3.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "prva",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-6eda205f",
@@ -914,7 +1293,29 @@
      8000
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6eda205f.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6eda205f.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      6000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      8000
+     ],
+     "jed": "%"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 6000,
+     "dopusta": "prva",
+     "tekst": "60%"
+    }
+   }
   },
   {
    "id": "H-6fa7ec05",
@@ -948,7 +1349,30 @@
      6500
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6fa7ec05.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6fa7ec05.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      6500
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      6500
+     ],
+     "jed": "%"
+    },
+    "uslov": "bolest ili povreda van rada",
+    "odnos": "ukrstene",
+    "primer": {
+     "vrednost": 6400,
+     "dopusta": "druga",
+     "tekst": "64%"
+    }
+   }
   },
   {
    "id": "H-73d2243e",
@@ -981,7 +1405,29 @@
      320
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_73d2243e.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_73d2243e.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "tacno",
+     "vrednosti": [
+      320
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 240,
+     "dopusta": "prva",
+     "tekst": "15 dana"
+    }
+   }
   },
   {
    "id": "H-757a933f",
@@ -1014,7 +1460,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_757a933f.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_757a933f.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "prva",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-7d0b90a2",
@@ -1047,7 +1515,29 @@
      80
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_7d0b90a2.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_7d0b90a2.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      80
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 96,
+     "dopusta": "prva",
+     "tekst": "6 dana"
+    }
+   }
   },
   {
    "id": "H-7da04261",
@@ -1080,7 +1570,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_7da04261.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_7da04261.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      320
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "prva",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-81045d06",
@@ -1113,7 +1625,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_81045d06.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_81045d06.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      320
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "prva",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-817cd30b",
@@ -1181,7 +1715,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_85d24f62.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_85d24f62.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "druga",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-868b5183",
@@ -1249,7 +1805,29 @@
      480
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_8a7cc9cb.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_8a7cc9cb.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      480
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "druga",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-8be32a6c",
@@ -1282,7 +1860,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_8be32a6c.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_8be32a6c.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "prva",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-91d3dfcd",
@@ -1315,7 +1915,29 @@
      960
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_91d3dfcd.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_91d3dfcd.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      5844
+     ],
+     "jed": "mesec"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      960
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 976,
+     "dopusta": "prva",
+     "tekst": "61 dan"
+    }
+   }
   },
   {
    "id": "H-9d05d9bb",
@@ -1348,7 +1970,29 @@
      29220
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_9d05d9bb.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_9d05d9bb.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      17532
+     ],
+     "jed": "godina"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      29220
+     ],
+     "jed": "godina"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 23376,
+     "dopusta": "druga",
+     "tekst": "4 godine"
+    }
+   }
   },
   {
    "id": "H-a5db67dc",
@@ -1486,7 +2130,29 @@
      48
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_a7aeec9a.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_a7aeec9a.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      48
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 64,
+     "dopusta": "prva",
+     "tekst": "4 dana"
+    }
+   }
   },
   {
    "id": "H-ab4aa88d",
@@ -1623,7 +2289,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_bd39e52b.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_bd39e52b.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      320
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 256,
+     "dopusta": "prva",
+     "tekst": "16 dana"
+    }
+   }
   },
   {
    "id": "H-c569af6f",
@@ -1656,7 +2344,29 @@
      700
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_c569af6f.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_c569af6f.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      500
+     ],
+     "jed": "radni dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      700
+     ],
+     "jed": "radni dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 600,
+     "dopusta": "druga",
+     "tekst": "6 radnih dana"
+    }
+   }
   },
   {
    "id": "H-ca99e0ac",
@@ -1757,7 +2467,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_d0d2cf08.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_d0d2cf08.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najmanje",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najmanje",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 128,
+     "dopusta": "druga",
+     "tekst": "8 dana"
+    }
+   }
   },
   {
    "id": "H-d305d723",
@@ -1823,7 +2555,29 @@
      70128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_df7ea8e5.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_df7ea8e5.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      87660
+     ],
+     "jed": "godina"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      70128
+     ],
+     "jed": "godina"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 75972,
+     "dopusta": "prva",
+     "tekst": "13 godina"
+    }
+   }
   },
   {
    "id": "H-e007b2e5",
@@ -1895,7 +2649,31 @@
      10000
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e1a115f8.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e1a115f8.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "izmedju",
+     "vrednosti": [
+      11000,
+      15000
+     ],
+     "jed": "%"
+    },
+    "druga": {
+     "smer": "tacno",
+     "vrednosti": [
+      10000
+     ],
+     "jed": "%"
+    },
+    "uslov": "stope od 2026. godine",
+    "odnos": "nespojive",
+    "primer": {
+     "vrednost": 10000,
+     "dopusta": "druga",
+     "tekst": "100%"
+    }
+   }
   },
   {
    "id": "H-e29da997",
@@ -1928,7 +2706,29 @@
      240
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e29da997.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e29da997.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "odnos": "prva-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "druga",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-e9449489",
@@ -1961,7 +2761,29 @@
      960
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e9449489.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e9449489.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      1440
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      960
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 976,
+     "dopusta": "prva",
+     "tekst": "61 dan"
+    }
+   }
   },
   {
    "id": "H-f0c5fdfb",
@@ -2029,7 +2851,29 @@
      128
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_f90a09d3.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_f90a09d3.razlicito",
+   "granice": {
+    "prva": {
+     "smer": "najvise",
+     "vrednosti": [
+      240
+     ],
+     "jed": "dan"
+    },
+    "druga": {
+     "smer": "najvise",
+     "vrednosti": [
+      128
+     ],
+     "jed": "dan"
+    },
+    "odnos": "druga-uklopljena",
+    "primer": {
+     "vrednost": 144,
+     "dopusta": "prva",
+     "tekst": "9 dana"
+    }
+   }
   },
   {
    "id": "H-fcced134",

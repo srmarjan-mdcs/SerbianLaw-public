@@ -13,27 +13,27 @@
 "odbaceno_parova": {
 "dalji-sused": 59,
 "iskustvo": 169,
-"osnivacki-akt": 12
+"osnivacki-akt": 36
 }
 },
 "po_oblasti": {
-"dobra-od-opsteg-interesa-i-zivotna": 12,
-"drzavno-uredjenje": 4,
-"gradjevinarstvo-gradjevinsko-zemljiste": 14,
-"javne-ustanove-nauka-prosveta-kultura": 12,
+"dobra-od-opsteg-interesa-i-zivotna": 13,
+"drzavno-uredjenje": 7,
+"gradjevinarstvo-gradjevinsko-zemljiste": 15,
+"javne-ustanove-nauka-prosveta-kultura": 18,
 "javni-prihodi": 18,
 "monetarni-sistem-finansijske": 45,
-"odbrana-vojska-i-unutrasnji-poslovi": 5,
-"opsti-privredni-propisi-i-ekonomski": 13,
+"odbrana-vojska-i-unutrasnji-poslovi": 6,
+"opsti-privredni-propisi-i-ekonomski": 22,
 "poljoprivredna-delatnost": 15,
-"pravosudje-kazneno-zakonodavstvo": 9,
+"pravosudje-kazneno-zakonodavstvo": 22,
 "predskolsko-i-osnovno-obrazovanje": 1,
 "radni-odnosi-i-zaposljavanje": 51,
 "razvoj": 1,
 "saobracaj-veze-i-energetika": 9,
-"socijalno-osiguranje-zdravstvena": 37,
-"svojinski-i-obligacioni-porodicni": 7,
-"trgovina-turizam-i-ugostiteljstvo": 16
+"socijalno-osiguranje-zdravstvena": 45,
+"svojinski-i-obligacioni-porodicni": 8,
+"trgovina-turizam-i-ugostiteljstvo": 17
 },
 "nazivi_oblasti": {
 "dobra-od-opsteg-interesa-i-zivotna": "Dobra od opšteg interesa i životna sredina",
@@ -154,6 +154,31 @@
 "id": "pravilnik-o-obliku-i-sadrzaju-znaka-zabrane-pusenja-i-znaka-da-je-pusenje-dozvoljeno-u-odr/cl-7/st-2",
 "verzija": "89/2017",
 "tekst_hash": "59e4880fd910aa62"
+}
+},
+{
+"id": "H-63ea8134",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-poljoprivrednom-zemljistu",
+"oblast": "dobra-od-opsteg-interesa-i-zivotna",
+"oblasti": [
+"dobra-od-opsteg-interesa-i-zivotna"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6874,
+"opis": "Nadležnost (donosi): jedinica lokalne samouprave ↔ skupština",
+"prva": {
+"id": "zakon-o-poljoprivrednom-zemljistu/cl-64a/st-4",
+"verzija": "95/2018",
+"tekst_hash": "721dd2a7fa01068a"
+},
+"druga": {
+"id": "uredba-o-uslovima-nacinu-i-postupku-za-ostvarivanje-prava-prvenstva-zakupa-kriterijumima-z/cl-15/st-4",
+"verzija": "30/2018",
+"tekst_hash": "6246f8cd37a30b8c"
 }
 },
 {
@@ -430,6 +455,81 @@
 "id": "odluka-o-poslanickoj-legitimaciji/tac-5/st-7",
 "verzija": "11/2012",
 "tekst_hash": "13f54de6732dfd3f"
+}
+},
+{
+"id": "H-9d8f4b64",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.564,
+"opis": "Nadležnost (odlučuje): savet ↔ vlada",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-164/st-2",
+"verzija": "80/2026",
+"tekst_hash": "6932ee5124907d58"
+},
+"druga": {
+"id": "poslovnik-visokog-sluzbenickog-saveta/cl-2/st-1",
+"verzija": "107/2020",
+"tekst_hash": "b8658db3386accbf"
+}
+},
+{
+"id": "H-928064ff",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uputstvo-za-sprovodjenje-neposrednih-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manj",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5041,
+"opis": "Nadležnost (donosi): odbor ↔ komisija",
+"prva": {
+"id": "zakon-o-nacionalnim-savetima-nacionalnih-manjina/cl-106/st-3",
+"verzija": "47/2018",
+"tekst_hash": "6360b5aea0e12a58"
+},
+"druga": {
+"id": "uputstvo-za-sprovodjenje-neposrednih-izbora-za-clanove-nacionalnih-saveta-nacionalnih-manj/cl-27/st-1",
+"verzija": "100/2022",
+"tekst_hash": "b9ff0174761474da"
+}
+},
+{
+"id": "H-5c5142b4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4759,
+"opis": "Nadležnost (donosi): vlada ↔ ministar",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-156/st-2",
+"verzija": "80/2026",
+"tekst_hash": "ee727492926b59cc"
+},
+"druga": {
+"id": "uredba-o-pripremi-kadrovskog-plana-u-drzavnim-organima/cl-15/st-2",
+"verzija": "8/2006",
+"tekst_hash": "c199f15b7aea7fbd"
 }
 },
 {
@@ -791,6 +891,31 @@
 }
 },
 {
+"id": "H-07e7ec87",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-planiranju-i-izgradnji",
+"oblast": "gradjevinarstvo-gradjevinsko-zemljiste",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5063,
+"opis": "Nadležnost (donosi): vlada ↔ skupština",
+"prva": {
+"id": "zakon-o-planiranju-i-izgradnji/cl-35/st-2",
+"verzija": "80/2026",
+"tekst_hash": "c1878abc680816f1"
+},
+"druga": {
+"id": "pravilnik-o-sadrzini-nacinu-i-postupku-izrade-dokumenata-prostornog-i-urbanistickog-planir/cl-56/st-3",
+"verzija": "40/2026",
+"tekst_hash": "0410865b57dcc1e5"
+}
+},
+{
 "id": "H-0ced1ac7",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -892,6 +1017,56 @@
 }
 },
 {
+"id": "H-07c84e03",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-listi-zabranjenih-doping-sredstava-2026",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.8063,
+"opis": "Nadležnost (utvrđuje): agencija ↔ upravni odbor",
+"prva": {
+"id": "zakon-o-sprecavanju-dopinga-u-sportu/cl-22/st-1",
+"verzija": "63/2026",
+"tekst_hash": "060327ff965854d1"
+},
+"druga": {
+"id": "pravilnik-o-listi-zabranjenih-doping-sredstava-2026/cl-2/st-1",
+"verzija": "133/2026",
+"tekst_hash": "afd43ed6c38058e2"
+}
+},
+{
+"id": "H-90d5fc53",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-sprecavanju-dopinga-u-sportu",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.8063,
+"opis": "Nadležnost (utvrđuje): agencija ↔ upravni odbor",
+"prva": {
+"id": "zakon-o-sprecavanju-dopinga-u-sportu/cl-22/st-1",
+"verzija": "63/2026",
+"tekst_hash": "060327ff965854d1"
+},
+"druga": {
+"id": "pravilnik-o-listi-zabranjenih-doping-sredstava/cl-2/st-1",
+"verzija": "118/2025",
+"tekst_hash": "afd43ed6c38058e2"
+}
+},
+{
 "id": "H-e5ce2e89",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -917,6 +1092,31 @@
 }
 },
 {
+"id": "H-0333d9f0",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-kategorizaciji-i-rangiranju-naucnih-casopisa",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.7664,
+"opis": "Nadležnost (predlaže): ministar ↔ odbor",
+"prva": {
+"id": "zakon-o-nauci-i-istrazivanjima/cl-30/st-3",
+"verzija": "108/2025",
+"tekst_hash": "2090f453d430efea"
+},
+"druga": {
+"id": "pravilnik-o-kategorizaciji-i-rangiranju-naucnih-casopisa/cl-10/st-2",
+"verzija": "110/2025",
+"tekst_hash": "1f5076a1416f92fb"
+}
+},
+{
 "id": "H-1f74b267",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -939,6 +1139,56 @@
 "id": "pravilnik-o-blizim-kriterijumima-za-prepoznavanje-oblika-diskriminacije-od-strane-zaposlen/cl-2/st-1",
 "verzija": "22/2016",
 "tekst_hash": "5a1f103416021516"
+}
+},
+{
+"id": "H-2b20b900",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-medijskim-servisima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6824,
+"opis": "Nadležnost (bira): odbor ↔ upravni odbor",
+"prva": {
+"id": "zakon-o-javnim-medijskim-servisima/cl-29/st-2",
+"verzija": "80/2026",
+"tekst_hash": "575762dc7de10782"
+},
+"druga": {
+"id": "statut-javne-medijske-ustanove-radio-televizija-vojvodine/cl-30/st-1",
+"verzija": "95/2021",
+"tekst_hash": "55c287ac2a463c23"
+}
+},
+{
+"id": "H-c907370e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-medijskim-servisima",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6806,
+"opis": "Nadležnost (bira): odbor ↔ upravni odbor",
+"prva": {
+"id": "zakon-o-javnim-medijskim-servisima/cl-29/st-1",
+"verzija": "80/2026",
+"tekst_hash": "160d8c019b3c9386"
+},
+"druga": {
+"id": "statut-javne-medijske-ustanove-radio-televizija-srbije/cl-49/st-2",
+"verzija": "54/2018",
+"tekst_hash": "539073fd009b9eb8"
 }
 },
 {
@@ -1014,6 +1264,31 @@
 "id": "pravilnik-o-nacinu-organizovanja-nastave-za-ucenike-na-duzem-kucnom-i-bolnickom-lecenju/cl-3/st-2",
 "verzija": "66/2018",
 "tekst_hash": "05864b31d30cfeb3"
+}
+},
+{
+"id": "H-b1d994ff",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-visokom-obrazovanju",
+"oblast": "javne-ustanove-nauka-prosveta-kultura",
+"oblasti": [
+"javne-ustanove-nauka-prosveta-kultura"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6102,
+"opis": "Nadležnost (imenuje): komisija ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-obrazovanju/cl-23a/st-6",
+"verzija": "19/2025",
+"tekst_hash": "606f2e987362caed"
+},
+"druga": {
+"id": "pravilnik-o-standardima-i-postupku-za-akreditaciju-studijskih-programa-2019/cl-13/st-2",
+"verzija": "102/2023",
+"tekst_hash": "64b9c75ccddbb950"
 }
 },
 {
@@ -2792,6 +3067,31 @@
 }
 },
 {
+"id": "H-cfab011b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-licnoj-karti",
+"oblast": "odbrana-vojska-i-unutrasnji-poslovi",
+"oblasti": [
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.575,
+"opis": "Nadležnost (vodi): nadležni organ ↔ ministar",
+"prva": {
+"id": "zakon-o-licnoj-karti/cl-25/st-2",
+"verzija": "53/2021",
+"tekst_hash": "54e810485895bec4"
+},
+"druga": {
+"id": "pravilnik-o-licnoj-karti/cl-28/st-1",
+"verzija": "112/2017",
+"tekst_hash": "94c93b0e5fd53ecb"
+}
+},
+{
 "id": "H-7d0b90a2",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -3092,6 +3392,181 @@
 }
 },
 {
+"id": "H-a652609a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "statut-privredne-komore-srbije",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5668,
+"opis": "Nadležnost (imenuje): upravni odbor ↔ komora",
+"prva": {
+"id": "zakon-o-privrednim-komorama/cl-27/st-1",
+"verzija": "112/2015",
+"tekst_hash": "ea12ef7e3a34afd7"
+},
+"druga": {
+"id": "statut-privredne-komore-srbije/cl-55/st-1",
+"verzija": "56/2025",
+"tekst_hash": "829fa9798c2ff0cd"
+}
+},
+{
+"id": "H-d194063e",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-sklonista-beograd-novi-beograd-sa-za",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.535,
+"opis": "Nadležnost (imenuje): vlada ↔ nadzorni odbor",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-17/st-1",
+"verzija": "88/2019",
+"tekst_hash": "2c364a3a36819c88"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-sklonista-beograd-novi-beograd-sa-za/cl-20/st-1",
+"verzija": "81/2020",
+"tekst_hash": "e976fce66bac4535"
+}
+},
+{
+"id": "H-914f6ae8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.496,
+"opis": "Nadležnost (donosi): nadzorni odbor ↔ skupština",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-29/st-3",
+"verzija": "88/2019",
+"tekst_hash": "337c2d250f45e464"
+},
+"druga": {
+"id": "odluka-o-izmeni-osnivackog-akta-drustva-s-ogranicenom-odgovornoscu-rezervat-uvac-nova-varo/cl-32/st-5",
+"verzija": "33/2017",
+"tekst_hash": "d860c2b9539396ad"
+}
+},
+{
+"id": "H-a15ad1cd",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.496,
+"opis": "Nadležnost (donosi): nadzorni odbor ↔ skupština",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-29/st-3",
+"verzija": "88/2019",
+"tekst_hash": "337c2d250f45e464"
+},
+"druga": {
+"id": "odluka-o-izmeni-osnivackog-akta-drzavne-lutrije-srbije-d-o-o-beograd/cl-30/st-2",
+"verzija": "8/2017",
+"tekst_hash": "d860c2b9539396ad"
+}
+},
+{
+"id": "H-26472b1d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-srbijagas-novi-sad-sa-zakonom-o-javnim",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4876,
+"opis": "Nadležnost (imenuje): vlada ↔ nadzorni odbor",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-17/st-1",
+"verzija": "88/2019",
+"tekst_hash": "2c364a3a36819c88"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-srbijagas-novi-sad-sa-zakonom-o-javnim/cl-22/st-2",
+"verzija": "92/2026",
+"tekst_hash": "7a09f9b215d77082"
+}
+},
+{
+"id": "H-0e84aa0a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4864,
+"opis": "Nadležnost (donosi): nadzorni odbor ↔ upravni odbor",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-22/st-3",
+"verzija": "88/2019",
+"tekst_hash": "8439df4ea0c47ecd"
+},
+"druga": {
+"id": "odluka-o-osnivanju-javnog-preduzeca-za-vodosnabdevanje-i-za-proizvodnju-i-distribuciju-ele/tac-7/st-4",
+"verzija": "13/2002",
+"tekst_hash": "b580d9e04889125a"
+}
+},
+{
+"id": "H-9d95d8ba",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnim-preduzecima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4822,
+"opis": "Nadležnost (imenuje): vlada ↔ predsednik",
+"prva": {
+"id": "zakon-o-javnim-preduzecima/cl-17/st-1",
+"verzija": "88/2019",
+"tekst_hash": "2c364a3a36819c88"
+},
+"druga": {
+"id": "odluka-o-uskladjivanju-poslovanja-javnog-preduzeca-za-transport-nafte-naftovodima-i-transp/cl-17/st-1",
+"verzija": "90/2016",
+"tekst_hash": "2c5390b329732ddc"
+}
+},
+{
 "id": "H-4aef54cc",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -3114,6 +3589,56 @@
 "id": "odluka-o-uslovima-i-nacinu-vrsenja-nadzora-nad-poslovanjem-drustva-za-osiguranje-reosigura/tac-10/st-2",
 "verzija": "51/2015",
 "tekst_hash": "2ce219e82cd76783"
+}
+},
+{
+"id": "H-984d3cfc",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "uredba-o-utvrdjivanju-bitnih-odstupanja-od-opstih-godisnjih-ciljeva-utvrdjenih-smernicama",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4737,
+"opis": "Nadležnost (utvrđuje): vlada ↔ komisija",
+"prva": {
+"id": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije/cl-16/st-4",
+"verzija": "76/2023",
+"tekst_hash": "7387a4f8a158a469"
+},
+"druga": {
+"id": "uredba-o-utvrdjivanju-bitnih-odstupanja-od-opstih-godisnjih-ciljeva-utvrdjenih-smernicama/cl-2/st-1",
+"verzija": "48/2025",
+"tekst_hash": "383a37223deab350"
+}
+},
+{
+"id": "H-9032bcea",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-privrednim-drustvima",
+"oblast": "opsti-privredni-propisi-i-ekonomski",
+"oblasti": [
+"opsti-privredni-propisi-i-ekonomski"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4698,
+"opis": "Nadležnost (imenuje): nadzorni odbor ↔ generalni direktor",
+"prva": {
+"id": "zakon-o-privrednim-drustvima/cl-420/st-1",
+"verzija": "19/2025",
+"tekst_hash": "53a0f95667ff5a2a"
+},
+"druga": {
+"id": "statut-akcionarskog-drustva-elektromreza-srbije-beograd/cl-32/st-1",
+"verzija": "88/2016",
+"tekst_hash": "5cbfb5add8b35f70"
 }
 },
 {
@@ -3619,6 +4144,81 @@
 }
 },
 {
+"id": "H-d495f2e5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-postupku-za-izbor-sudije-i-predsednika-suda",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6964,
+"opis": "Nadležnost (prijava se podnosi): odboru ↔ savetu",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-47/st-1",
+"verzija": "10/2023",
+"tekst_hash": "7f078d5d32837e6e"
+},
+"druga": {
+"id": "pravilnik-o-postupku-za-izbor-sudije-i-predsednika-suda/cl-7/st-1",
+"verzija": "33/2026",
+"tekst_hash": "eebe54305bc4a214"
+}
+},
+{
+"id": "H-63e91a65",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-visokom-savetu-tuzilastva",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.685,
+"opis": "Nadležnost (donosi): odbor ↔ komisija",
+"prva": {
+"id": "zakon-o-visokom-savetu-tuzilastva/cl-24/st-4",
+"verzija": "56/2026",
+"tekst_hash": "491e5215283e36e8"
+},
+"druga": {
+"id": "poslovnik-o-radu-komisije-za-pracenje-pravilne-raspodele-predmeta/cl-14/st-1",
+"verzija": "37/2024",
+"tekst_hash": "b1119fdbf56dd48b"
+}
+},
+{
+"id": "H-835d0e1f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "poslovnik-o-radu-komisije-za-izbor-clana-visokog-saveta-sudstva-i-visokog-saveta-tuzilastv",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.685,
+"opis": "Nadležnost (donosi): odbor ↔ komisija",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-24/st-4",
+"verzija": "10/2023",
+"tekst_hash": "491e5215283e36e8"
+},
+"druga": {
+"id": "poslovnik-o-radu-komisije-za-izbor-clana-visokog-saveta-sudstva-i-visokog-saveta-tuzilastv/cl-9/st-1",
+"verzija": "34/2023",
+"tekst_hash": "b1119fdbf56dd48b"
+}
+},
+{
 "id": "H-62b65569",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -3642,6 +4242,81 @@
 "id": "pravilnik-o-zastiti-podataka-o-licnosti/cl-2/st-6",
 "verzija": "98/2021",
 "tekst_hash": "63ac53d693afdb0c"
+}
+},
+{
+"id": "H-869b9ccb",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-postupku-za-izbor-sudije-porotnika",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6624,
+"opis": "Nadležnost (prijava se podnosi): odboru ↔ savetu",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-47/st-1",
+"verzija": "10/2023",
+"tekst_hash": "7f078d5d32837e6e"
+},
+"druga": {
+"id": "pravilnik-o-postupku-za-izbor-sudije-porotnika/cl-8/st-1",
+"verzija": "37/2024",
+"tekst_hash": "77e6100acbbe5063"
+}
+},
+{
+"id": "H-78c398f6",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-strucnom-usavrsavanju-obuci-ispitima-i-programima-kao-i-nacinu-polaganja-struc",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6407,
+"opis": "Nadležnost (obrazuje): direktor ↔ ministar",
+"prva": {
+"id": "zakon-o-izvrsenju-krivicnih-sankcija/cl-258a/st-5",
+"verzija": "35/2019",
+"tekst_hash": "c23b5971c8b09521"
+},
+"druga": {
+"id": "pravilnik-o-strucnom-usavrsavanju-obuci-ispitima-i-programima-kao-i-nacinu-polaganja-struc/cl-17/st-1",
+"verzija": "56/2023",
+"tekst_hash": "3d7488a577d41b23"
+}
+},
+{
+"id": "H-f9d9068d",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-javnom-tuzilastvu",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.6228,
+"opis": "Nadležnost (prijava se podnosi): savetu ↔ komisiji",
+"prva": {
+"id": "zakon-o-javnom-tuzilastvu/cl-87/st-7",
+"verzija": "80/2026",
+"tekst_hash": "d14fbc15487482be"
+},
+"druga": {
+"id": "pravilnik-o-kriterijumima-i-merilima-za-ocenu-strucnosti-osposobljenosti-i-dostojnosti-kan/cl-28/st-6",
+"verzija": "37/2024",
+"tekst_hash": "3789496d04e9d328"
 }
 },
 {
@@ -3670,6 +4345,56 @@
 }
 },
 {
+"id": "H-40247ef2",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5169,
+"opis": "Nadležnost (donosi): komisija ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+"verzija": "10/2023",
+"tekst_hash": "c645c4f5aa43d1c8"
+},
+"druga": {
+"id": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-23/st-6",
+"verzija": "24/2024",
+"tekst_hash": "16d68dd3c6028b68"
+}
+},
+{
+"id": "H-92b185f9",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-radu-etickog-odbora-visokog-saveta-sudstva",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5169,
+"opis": "Nadležnost (donosi): komisija ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+"verzija": "10/2023",
+"tekst_hash": "c645c4f5aa43d1c8"
+},
+"druga": {
+"id": "pravilnik-o-radu-etickog-odbora-visokog-saveta-sudstva/cl-21/st-6",
+"verzija": "116/2023",
+"tekst_hash": "16d68dd3c6028b68"
+}
+},
+{
 "id": "H-c103db46",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -3695,6 +4420,81 @@
 }
 },
 {
+"id": "H-87df0fb3",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-zastiti-sudije-i-suda-od-neprimerenog-uticaja",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4862,
+"opis": "Nadležnost (donosi): komisija ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+"verzija": "10/2023",
+"tekst_hash": "c645c4f5aa43d1c8"
+},
+"druga": {
+"id": "pravilnik-o-zastiti-sudije-i-suda-od-neprimerenog-uticaja/cl-17/st-1",
+"verzija": "110/2023",
+"tekst_hash": "b940beb0c35cd442"
+}
+},
+{
+"id": "H-88f07dc4",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4776,
+"opis": "Nadležnost (imenuje): odbor ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-24/st-2",
+"verzija": "10/2023",
+"tekst_hash": "e89a5c50d41c9c16"
+},
+"druga": {
+"id": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-7/st-2",
+"verzija": "24/2024",
+"tekst_hash": "7918fc3627974ea1"
+}
+},
+{
+"id": "H-cb747ed8",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-izvrsenju-i-obezbedjenju",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4659,
+"opis": "Nadležnost (vodi): ministar ↔ sekretar",
+"prva": {
+"id": "zakon-o-izvrsenju-i-obezbedjenju/cl-472/st-2",
+"verzija": "91/2025",
+"tekst_hash": "80593d3b7589157e"
+},
+"druga": {
+"id": "pravilnik-o-ispitu-za-javnog-izvrsitelja/cl-33/st-1",
+"verzija": "58/2016",
+"tekst_hash": "a3c598aa94ae38b8"
+}
+},
+{
 "id": "H-a4e8039e",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -3717,6 +4517,56 @@
 "id": "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci/cl-26/st-1",
 "verzija": "37/2024",
 "tekst_hash": "07da101246e82666"
+}
+},
+{
+"id": "H-d032f5b1",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4544,
+"opis": "Nadležnost (imenuje): odbor ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-24/st-2",
+"verzija": "10/2023",
+"tekst_hash": "e89a5c50d41c9c16"
+},
+"druga": {
+"id": "pravilnik-o-postupku-za-utvrdjivanje-disciplinske-odgovornosti-sudija-i-predsednika-sudova/cl-9/st-2",
+"verzija": "24/2024",
+"tekst_hash": "67670b692b1b3301"
+}
+},
+{
+"id": "H-87a09eb9",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.4509,
+"opis": "Nadležnost (donosi): komisija ↔ savet",
+"prva": {
+"id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
+"verzija": "10/2023",
+"tekst_hash": "c645c4f5aa43d1c8"
+},
+"druga": {
+"id": "pravilnik-o-sastavu-nacinu-rada-i-postupku-pred-komisijom-visokog-saveta-sudstva-za-odluci/cl-3/st-4",
+"verzija": "37/2024",
+"tekst_hash": "0f453174f60ac861"
 }
 },
 {
@@ -5397,6 +6247,31 @@
 }
 },
 {
+"id": "H-ab809d3b",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.7308,
+"opis": "Nadležnost (dostavlja): zavod ↔ centar",
+"prva": {
+"id": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti/cl-12/st-4",
+"verzija": "136/2020",
+"tekst_hash": "df0c53686c363c4a"
+},
+"druga": {
+"id": "pravilnik-o-prijavljivanju-zaraznih-bolesti-i-posebnih-zdravstvenih-pitanja/cl-9/st-2",
+"verzija": "58/2018",
+"tekst_hash": "fc4eaf55408ae4a1"
+}
+},
+{
 "id": "H-3032146f",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -5747,6 +6622,156 @@
 }
 },
 {
+"id": "H-0f4bec5f",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravstvenoj-zastiti",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5663,
+"opis": "Nadležnost (vrši): zavod ↔ institut",
+"prva": {
+"id": "zakon-o-zdravstvenoj-zastiti/cl-101/st-6",
+"verzija": "29/2025",
+"tekst_hash": "03c94e69d73b2d49"
+},
+"druga": {
+"id": "odluka-o-osnivanju-instituta-za-javno-zdravlje-srbije-dr-milan-jovanovic-batut/cl-4/st-3",
+"verzija": "51/2006",
+"tekst_hash": "6fce5164212817b5"
+}
+},
+{
+"id": "H-dd876aa9",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravstvenoj-zastiti",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5663,
+"opis": "Nadležnost (vrši): zavod ↔ institut",
+"prva": {
+"id": "zakon-o-zdravstvenoj-zastiti/cl-101/st-6",
+"verzija": "29/2025",
+"tekst_hash": "03c94e69d73b2d49"
+},
+"druga": {
+"id": "odluka-o-osnivanju-instituta-za-javno-zdravlje-kragujevac/cl-4/st-3",
+"verzija": "51/2006",
+"tekst_hash": "6fce5164212817b5"
+}
+},
+{
+"id": "H-e6821b4a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zdravstvenoj-zastiti",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5663,
+"opis": "Nadležnost (vrši): zavod ↔ institut",
+"prva": {
+"id": "zakon-o-zdravstvenoj-zastiti/cl-101/st-6",
+"verzija": "29/2025",
+"tekst_hash": "03c94e69d73b2d49"
+},
+"druga": {
+"id": "odluka-o-osnivanju-instituta-za-javno-zdravlje-nis/cl-4/st-4",
+"verzija": "51/2006",
+"tekst_hash": "6fce5164212817b5"
+}
+},
+{
+"id": "H-1408fe4a",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "odluka-o-osnivanju-gerontoloskog-centra-valjevo",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5597,
+"opis": "Nadležnost (imenuje): nadležni organ ↔ ministar",
+"prva": {
+"id": "zakon-o-socijalnoj-zastiti/cl-124/st-3",
+"verzija": "117/2022",
+"tekst_hash": "03d0ecf168ad29e5"
+},
+"druga": {
+"id": "odluka-o-osnivanju-gerontoloskog-centra-valjevo/tac-7/st-2",
+"verzija": "6/2023",
+"tekst_hash": "b21f918bf6249330"
+}
+},
+{
+"id": "H-8cfb0802",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-socijalnoj-zastiti",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5597,
+"opis": "Nadležnost (imenuje): nadležni organ ↔ ministar",
+"prva": {
+"id": "zakon-o-socijalnoj-zastiti/cl-124/st-3",
+"verzija": "117/2022",
+"tekst_hash": "03d0ecf168ad29e5"
+},
+"druga": {
+"id": "odluka-o-osnivanju-centra-za-porodicni-smestaj-i-usvojenje-nis/tac-7/st-2",
+"verzija": "46/2011",
+"tekst_hash": "b21f918bf6249330"
+}
+},
+{
+"id": "H-d46f6c48",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-socijalnoj-zastiti",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5597,
+"opis": "Nadležnost (imenuje): nadležni organ ↔ ministar",
+"prva": {
+"id": "zakon-o-socijalnoj-zastiti/cl-124/st-3",
+"verzija": "117/2022",
+"tekst_hash": "03d0ecf168ad29e5"
+},
+"druga": {
+"id": "odluka-o-osnivanju-centra-za-zastitu-zrtava-trgovine-ljudima/tac-7/st-2",
+"verzija": "35/2012",
+"tekst_hash": "b21f918bf6249330"
+}
+},
+{
 "id": "H-6669974a",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -5769,6 +6794,31 @@
 "id": "pravilnik-o-sadrzaju-zahteva-i-dokumentacije-kao-i-nacinu-dobijanja-dozvole-za-stavljanje/cl-90/st-3",
 "verzija": "94/2018",
 "tekst_hash": "e05c5ca70e9bd0ae"
+}
+},
+{
+"id": "H-67860fae",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-finansijskoj-podrsci-porodici-sa-decom",
+"oblast": "socijalno-osiguranje-zdravstvena",
+"oblasti": [
+"socijalno-osiguranje-zdravstvena"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5256,
+"opis": "Nadležnost (vrši): nadležni organ ↔ organ uprave",
+"prva": {
+"id": "zakon-o-finansijskoj-podrsci-porodici-sa-decom/cl-14/st-1",
+"verzija": "79/2024",
+"tekst_hash": "df03fb5fa79eef63"
+},
+"druga": {
+"id": "pravilnik-o-blizim-uslovima-i-nacinu-ostvarivanja-prava-na-finansijsku-podrsku-porodici-sa/cl-7/st-1",
+"verzija": "58/2018",
+"tekst_hash": "4217339831878831"
 }
 },
 {
@@ -6322,6 +7372,31 @@
 }
 },
 {
+"id": "H-043bb434",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5796,
+"opis": "Nadležnost (vodi): ministar ↔ agencija",
+"prva": {
+"id": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri/cl-5/st-1",
+"verzija": "19/2025",
+"tekst_hash": "a24f715a420f2336"
+},
+"druga": {
+"id": "uredba-o-postupku-i-nacinu-evidencije-gradjana-koji-imaju-pravo-na-novcanu-naknadu-i-na-pr/cl-3/st-1",
+"verzija": "31/2008",
+"tekst_hash": "739916324ead6242"
+}
+},
+{
 "id": "H-b4b9e5a3",
 "odnos": "vertikalni",
 "pravilo": "lex superior",
@@ -6794,6 +7869,31 @@
 "id": "uredba-o-javnim-nabavkama-u-oblasti-odbrane-i-bezbednosti/cl-14/st-2",
 "verzija": "93/2020",
 "tekst_hash": "c8ab69093bcd68a5"
+}
+},
+{
+"id": "H-3245cfa5",
+"odnos": "vertikalni",
+"pravilo": "lex superior",
+"noviji": "zakon-o-zastiti-konkurencije",
+"oblast": "trgovina-turizam-i-ugostiteljstvo",
+"oblasti": [
+"trgovina-turizam-i-ugostiteljstvo"
+],
+"signali": [
+"nadleznost"
+],
+"slicnost": 0.5494,
+"opis": "Nadležnost (donosi): komisija ↔ savet",
+"prva": {
+"id": "zakon-o-zastiti-konkurencije/cl-31/st-2",
+"verzija": "35/2026",
+"tekst_hash": "c7d6503394a4a543"
+},
+"druga": {
+"id": "statut-komisije-za-zastitu-konkurencije/cl-32/st-2",
+"verzija": "49/2010",
+"tekst_hash": "1ed9c4886f7ae3de"
 }
 }
 ]

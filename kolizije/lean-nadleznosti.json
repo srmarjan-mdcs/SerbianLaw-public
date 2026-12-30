@@ -1,0 +1,186 @@
+{
+ "generisano_alatom": "alati/lean_nadleznosti.py",
+ "napomena": "Lean potvrđuje da nijedan navedeni organ nije ovlašćen po obe odredbe; da je reč o koliziji je LLM ocena.",
+ "parovi": [
+  {
+   "id": "H-043bb434",
+   "ocena": "kolizija",
+   "radnja": "vodi",
+   "prva": {
+    "id": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri/cl-5/st-1",
+    "akt": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+    "clan": "5",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "19/2025",
+    "tekst_hash": "a24f715a420f",
+    "organi": [
+     "ministar"
+    ]
+   },
+   "druga": {
+    "id": "uredba-o-postupku-i-nacinu-evidencije-gradjana-koji-imaju-pravo-na-novcanu-naknadu-i-na-pr/cl-3/st-1",
+    "akt": "uredba-o-postupku-i-nacinu-evidencije-gradjana-koji-imaju-pravo-na-novcanu-naknadu-i-na-pr",
+    "clan": "3",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "31/2008",
+    "tekst_hash": "739916324ead",
+    "organi": [
+     "agencija"
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Nadleznosti.H_043bb434.nespojivo"
+  },
+  {
+   "id": "H-0e84aa0a",
+   "ocena": "kolizija",
+   "radnja": "donosi",
+   "prva": {
+    "id": "zakon-o-javnim-preduzecima/cl-22/st-3",
+    "akt": "zakon-o-javnim-preduzecima",
+    "clan": "22",
+    "stav": 3,
+    "tacka": 0,
+    "verzija": "88/2019",
+    "tekst_hash": "8439df4ea0c4",
+    "organi": [
+     "nadzorni odbor"
+    ]
+   },
+   "druga": {
+    "id": "odluka-o-osnivanju-javnog-preduzeca-za-vodosnabdevanje-i-za-proizvodnju-i-distribuciju-ele/tac-7/st-4",
+    "akt": "odluka-o-osnivanju-javnog-preduzeca-za-vodosnabdevanje-i-za-proizvodnju-i-distribuciju-ele",
+    "clan": "tac-7",
+    "stav": 4,
+    "tacka": 0,
+    "verzija": "13/2002",
+    "tekst_hash": "b580d9e04889",
+    "organi": [
+     "upravni odbor"
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Nadleznosti.H_0e84aa0a.nespojivo"
+  },
+  {
+   "id": "H-2b20b900",
+   "ocena": "kolizija",
+   "radnja": "bira",
+   "prva": {
+    "id": "zakon-o-javnim-medijskim-servisima/cl-29/st-2",
+    "akt": "zakon-o-javnim-medijskim-servisima",
+    "clan": "29",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "575762dc7de1",
+    "organi": [
+     "odbor"
+    ]
+   },
+   "druga": {
+    "id": "statut-javne-medijske-ustanove-radio-televizija-vojvodine/cl-30/st-1",
+    "akt": "statut-javne-medijske-ustanove-radio-televizija-vojvodine",
+    "clan": "30",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "95/2021",
+    "tekst_hash": "55c287ac2a46",
+    "organi": [
+     "upravni odbor"
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Nadleznosti.H_2b20b900.nespojivo"
+  },
+  {
+   "id": "H-78c398f6",
+   "ocena": "kolizija",
+   "radnja": "obrazuje",
+   "prva": {
+    "id": "zakon-o-izvrsenju-krivicnih-sankcija/cl-258a/st-5",
+    "akt": "zakon-o-izvrsenju-krivicnih-sankcija",
+    "clan": "258a",
+    "stav": 5,
+    "tacka": 0,
+    "verzija": "35/2019",
+    "tekst_hash": "c23b5971c8b0",
+    "organi": [
+     "direktor"
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-strucnom-usavrsavanju-obuci-ispitima-i-programima-kao-i-nacinu-polaganja-struc/cl-17/st-1",
+    "akt": "pravilnik-o-strucnom-usavrsavanju-obuci-ispitima-i-programima-kao-i-nacinu-polaganja-struc",
+    "clan": "17",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "56/2023",
+    "tekst_hash": "3d7488a577d4",
+    "organi": [
+     "ministar"
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Nadleznosti.H_78c398f6.nespojivo"
+  },
+  {
+   "id": "H-b1d994ff",
+   "ocena": "kolizija",
+   "radnja": "imenuje",
+   "prva": {
+    "id": "zakon-o-visokom-obrazovanju/cl-23a/st-6",
+    "akt": "zakon-o-visokom-obrazovanju",
+    "clan": "23a",
+    "stav": 6,
+    "tacka": 0,
+    "verzija": "19/2025",
+    "tekst_hash": "606f2e987362",
+    "organi": [
+     "komisija"
+    ]
+   },
+   "druga": {
+    "id": "pravilnik-o-standardima-i-postupku-za-akreditaciju-studijskih-programa-2019/cl-13/st-2",
+    "akt": "pravilnik-o-standardima-i-postupku-za-akreditaciju-studijskih-programa-2019",
+    "clan": "13",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "102/2023",
+    "tekst_hash": "64b9c75ccddb",
+    "organi": [
+     "savet"
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Nadleznosti.H_b1d994ff.nespojivo"
+  },
+  {
+   "id": "H-c907370e",
+   "ocena": "kolizija",
+   "radnja": "bira",
+   "prva": {
+    "id": "zakon-o-javnim-medijskim-servisima/cl-29/st-1",
+    "akt": "zakon-o-javnim-medijskim-servisima",
+    "clan": "29",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "80/2026",
+    "tekst_hash": "160d8c019b3c",
+    "organi": [
+     "odbor"
+    ]
+   },
+   "druga": {
+    "id": "statut-javne-medijske-ustanove-radio-televizija-srbije/cl-49/st-2",
+    "akt": "statut-javne-medijske-ustanove-radio-televizija-srbije",
+    "clan": "49",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "54/2018",
+    "tekst_hash": "539073fd009b",
+    "organi": [
+     "upravni odbor"
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Nadleznosti.H_c907370e.nespojivo"
+  }
+ ]
+}

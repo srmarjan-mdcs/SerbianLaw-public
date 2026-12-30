@@ -235,6 +235,7 @@ d("MCP", () => {
     const k = r.nalazi.find((n: any) => n.id === "H-5070ad88");
     expect(k.status).toBe("llmKolizija");
     expect(k.opis).toContain("lex superior");
+    expect(k.opis).toContain("Lean: dokazano je da 9 dana dopušta viša odredba, a niža ne.");
     expect(k.odredbe.map((o: any) => o.uloga)).toEqual(["visa", "niza"]);
     expect(k.odredbe[1].citat.oznaka).toContain("član 62. stav 1.");
     const poStatusu = await alat("kolizije", { status: "llmKolizija" });
