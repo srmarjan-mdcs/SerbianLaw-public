@@ -40,6 +40,7 @@ sys.path.insert(0, str(ROOT / "alati"))
 from normalizacija import normalizuj, u_latinicu  # noqa: E402
 import bez_clanova  # noqa: E402
 import istorija  # noqa: E402
+import izmene_clanova  # noqa: E402
 from otisak import otisak_stavova  # noqa: E402
 from izmene import KORPUS, OPSEG, Otisci, baze_akata, fts_red, naredbe_ins, otisak_seme  # noqa: E402
 try:  # posle PR #9 parser je alati/ingest.py
@@ -481,6 +482,35 @@ def ucitaj_pis_verzije() -> dict[str, dict[str, str]]:
     return out
 
 
+def vazece_po_oznakama(akt_id: str, verzija: str, clanovi: dict, glasnici: list[dict], oznake: dict,
+                       objave: dict[str, str] | None = None) -> dict[str, dict]:
+    """id člana → {"vazi_od", "tacno": 0}: od kada najkasnije važi današnji tekst člana, po PIS oznakama o
+    izmenama (alati/izmene_clanova.py). Izmena bez poznatog datuma dobija datum prve kasnije koja ga ima.
+    `objave`: broj glasnika → datum objave, za izmene koje PIS ne navodi među izmenama akta (važe osmog dana)."""
+    z = oznake.get(akt_id)
+    if not z or z["verzija"] != verzija:
+        return {}
+    datumi: dict[str, str] = {}
+    brojevi, sledeci = [], None
+    for g in reversed([g for g in glasnici if g["akt_id"] == akt_id]):
+        sledeci = g["stupanje_na_snagu"] or sledeci
+        if sledeci:
+            datumi[g["broj"]] = sledeci
+        brojevi.insert(0, g["broj"])
+    out = {}
+    for c in clanovi["clanovi"]:
+        if "samostalni_clan" in c or "jedinica" in c:
+            continue
+        moguce = izmene_clanova.moguce_izmene(z, c["broj"], brojevi)
+        if all(b in datumi for b in moguce):
+            # ranije objavljena izmena može da stupi na snagu kasnije, pa odlučuje datum, a ne redosled
+            od = max(datumi[b] for b in moguce)
+            if objava := (objave or {}).get(z.get("kasnije", {}).get(c["broj"])):
+                od = max(od, (dt.date.fromisoformat(objava) + dt.timedelta(days=8)).isoformat())
+            out[c["id"]] = {"vazi_od": od, "tacno": 0}
+    return out
+
+
 def ref_u_id(r: dict) -> str:
     if r.get("samostalniGlasnik"):
         broj, god = r["samostalniGlasnik"].split("/")
@@ -549,6 +579,7 @@ def main() -> int:
 
     akti: list[dict] = []
     glasnici: list[dict] = []
+    oznake_izmena = izmene_clanova.ucitaj()
     osnov: list[dict] = []
     odredbe: list[dict] = []
     verzije: list[dict] = []
@@ -564,6 +595,7 @@ def main() -> int:
         par = [(p, m) for p, m in zip(meta_fajlovi, metas) if (m.get("oblast") or [""])[0] != "MEĐUNARODNI UGOVORI"]
         print(f"izostavljeno međunarodnih ugovora: {len(metas) - len(par)}", file=sys.stderr)
         meta_fajlovi, metas = [p for p, _ in par], [m for _, m in par]
+    objave = {g["broj"]: g["datum_objave"] for m in metas for g in m["sluzbeni_glasnik"] if g.get("datum_objave")}
     akti_norm = {m["id"]: normalizuj(m["naziv"]) for m in metas}
 
     baze = baze_akata(akti_norm)
@@ -632,9 +664,11 @@ def main() -> int:
 
         # --- raniji tekst izmenjenih članova
         ist = istorija.ucitaj(meta_path.parent)
-        vazece: dict[str, dict] = {}
+        vazece: dict[str, dict] = vazece_po_oznakama(akt_id, verzija, clanovi, glasnici, oznake_izmena, objave)
         if ist:
-            ranije, vazece = istorija.verzije_odredaba(ist, clanovi)
+            ranije, po_istoriji = istorija.verzije_odredaba(ist, clanovi)
+            promenjeni = {c["id"] for c in ist["clanovi"]}  # za njih je istorija tačnija od oznaka
+            vazece = po_istoriji | {i: v for i, v in vazece.items() if i not in promenjeni}
             for oid, redovi in ranije.items():
                 for r in redovi:
                     verzije.append({"odredba_id": oid, "verzija": r["verzija"], "vazi_od": r["vazi_od"],

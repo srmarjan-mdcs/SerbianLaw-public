@@ -138,6 +138,14 @@ d("MCP", () => {
     expect(r.vazenje.status).toBe("akt_nije_bio_na_snazi");
     expect(r.tekst).toBeNull();
   });
+  it("član koji amandmani nisu dirali ima poznat tekst i pre 2022, a menjani nema", async () => {
+    const isti = await alat("procitaj_odredbu", { id: "ustav-rs/cl-52", datum: "2015-01-01" });
+    expect(isti.vazenje).toMatchObject({ status: "na_snazi", tekst_iz_korpusa_vazi: true, tekst_vazi_od: "2006-11-08" });
+    const menjan = await alat("vazi_li", { id: "ustav-rs/cl-142", datum: "2015-01-01" });
+    expect(menjan).toMatchObject({ status: "tekst_za_datum_nije_u_korpusu", tekst_vazi_od: "2022-02-09" });
+    const grupno = await alat("procitaj_odredbu", { ids: ["ustav-rs/cl-52/st-1"], datum: "2015-01-01" });
+    expect(grupno.odredbe[0].vazenje.status).toBe("na_snazi");
+  });
   it("vazi_li: Ustav na danas", async () => {
     const r = await alat("vazi_li", { id: "ustav-rs/cl-52/st-1" });
     expect(r.akt).toBe("ustav-rs");

@@ -562,6 +562,16 @@ def tekst_tacke(t) -> str:
     return f'<li id="{e(sidro(t["id"]))}" data-id="{e(t["id"])}">{e(t["tekst"])}{podl}</li>' if t.get("id") else f"<li>{e(t['tekst'])}{podl}</li>"
 
 
+def clanovi_od(k, cl: dict, a: dict, gl: list[dict]) -> dict[str, list[str]]:
+    akt_od = gl[-1]["stupanje_na_snagu"] if gl and gl[-1]["broj"] == a["verzija"] else None
+    out: dict[str, list[str]] = defaultdict(list)
+    for c in cl["clanovi"]:
+        vs = k.verzije.get(c["stavovi"][0]["id"]) if c["stavovi"] else None
+        if vs and len(vs) == 1 and vs[0]["vazi_od"] and vs[0]["vazi_od"] != akt_od:
+            out[vs[0]["vazi_od"]].append(c["id"].split("/", 1)[1])
+    return dict(sorted(out.items()))
+
+
 def strana_akta(k: Korpus, akt_id: str) -> str:
     a = k.akti[akt_id]
     cl = k.clanovi(akt_id)
@@ -643,6 +653,8 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
         # verzije akta od početka praćenja glasnika (preuzeta = false: tekst te verzije nemamo)
         "istorija": [{"verzija": v["verzija"], "vazi_od": v["vazi_od"], "vazi_do": v["vazi_do"],
                       "preuzeta": v.get("preuzeta", True)} for v in ist["verzije"]] if ist else [],
+        # od kada najkasnije važi današnji tekst člana, kad je to drugi dan nego za akt: datum → članovi
+        "clanovi_od": clanovi_od(k, cl, a, gl),
         # stavovi sa ranijim tekstom ili dodati od početka praćenja (tačan dan nastanka)
         "verzije": {i: [{x: v[x] for x in ("verzija", "vazi_od", "vazi_od_tacno", "vazi_do", "tekst")} for v in vs]
                     for i, vs in k.verzije_akta.get(akt_id, {}).items()},

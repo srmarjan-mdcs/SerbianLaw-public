@@ -52,6 +52,13 @@ class TestSajt(unittest.TestCase):
         self.assertEqual(stav.group(2), "član 189. stav 1.")
         self.assertNotIn("data-citat=", html)
 
+    def test_datum_po_clanu(self):
+        """Strana Ustava zna da član 52 ima isti tekst od 2006, a član 142 ne (amandmani iz 2022)."""
+        html = (DIST / "propisi" / "ustav-rs" / "index.html").read_text(encoding="utf-8")
+        podaci = json.loads(re.search(r'id="podaci-akta"[^>]*>(.*?)</script>', html, re.S).group(1))
+        self.assertIn("cl-52", podaci["clanovi_od"]["2006-11-08"])
+        self.assertFalse([d for d, l in podaci["clanovi_od"].items() if "cl-142" in l])
+
     def test_jedinstveni_id_na_strani(self):
         for p, html in self.strane.items():
             ids = re.findall(r'\bid="([^"]+)"', html)

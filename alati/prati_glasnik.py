@@ -44,6 +44,7 @@ sys.path.insert(0, str(ROOT / "alati"))
 sys.path.insert(0, str(ROOT / "alati" / "izvori"))
 import ingest  # noqa: E402
 import istorija  # noqa: E402
+import izmene_clanova  # noqa: E402
 import pis  # noqa: E402
 import pis_tekst  # noqa: E402
 import uvoz_podzakonskih as podz  # noqa: E402
@@ -546,6 +547,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"brojevi {iz['od_broja']} → {iz['do_broja']}: "
                   + ", ".join(f"{k} {v}" for k, v in iz["zbir"].items())
                   + f"; izveštaj: registar/pracenje/{a.datum}.md")
+            # koja je izmena poslednja menjala svaki član: oznake sa istih strana
+            izmene_clanova.azuriraj(kes / "pis" / "tekstovi")
     except SajtNedostupan as e:
         print(f"STOP: {e}. Pokreni ponovo sa --datum {a.datum}; nastavlja se iz keša.", file=sys.stderr)
         return 2

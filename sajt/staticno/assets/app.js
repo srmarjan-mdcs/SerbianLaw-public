@@ -276,6 +276,26 @@ function nijePostojala(lista, datum) {
   return !!prva.vazi_od && !!prva.vazi_od_tacno && datum < prva.vazi_od;
 }
 
+/** Za dan pre poslednje izmene akta: članovi koje kasnije izmene nisu dirale imaju isti tekst, ostali se označe.
+ *  Vraća rečenicu za obaveštenje, ili null kad se po članovima ne zna više nego za ceo akt. */
+function oznaciClanove(a, tekst, datum, status) {
+  const od = new Map(Object.entries(a.clanovi_od ?? {}).flatMap(([d, l]) => l.map((id) => [id, d])));
+  const trazi = od.size > 0 && (status === "tekst_za_datum_nije_u_korpusu" || status === "nepoznato");
+  let isti = 0, svi = 0;
+  for (const el of tekst.querySelectorAll("article.clan")) {
+    const id = el.dataset.id.split("/").slice(1).join("/");
+    if (id.startsWith("izm-")) continue; // samostalni član zakona o izmenama nije deo osnovnog teksta
+    const siguran = !!od.get(id) && od.get(id) <= datum;
+    svi++;
+    if (siguran) isti++;
+    el.classList.toggle("mozda-drugaciji", trazi && !siguran);
+  }
+  if (!trazi || !isti) return null;
+  return isti === svi
+    ? "Akt je tada bio na snazi, a kasnije izmene nisu dirale nijedan član: prikazani tekst je važio i tog dana."
+    : `Akt je tada bio na snazi. Kasnije izmene nisu dirale ${isti} od ${svi} članova, pa je njihov prikazani tekst važio i tog dana. Ostali su označeni: menjani su kasnije ili se to ne može utvrditi, a njihov tadašnji tekst nije u bazi.`;
+}
+
 function pokreniDatum() {
   const polje = document.getElementById("datum");
   const pod = document.getElementById("podaci-akta");
@@ -293,7 +313,7 @@ function pokreniDatum() {
     const v = vazenje(a, datum);
     banner.hidden = datum === danas() && v.status === "na_snazi";
     banner.className = "obavestenje" + (v.status === "na_snazi" ? "" : " upozorenje");
-    banner.textContent = `Stanje na dan ${datumSr(datum)}: ${v.tekst}`;
+    banner.textContent = `Stanje na dan ${datumSr(datum)}: ${oznaciClanove(a, tekst, datum, v.status) ?? v.tekst}`.replaceAll("..", ".");
     tekst.classList.toggle("nije-na-snazi", v.status === "akt_nije_bio_na_snazi");
     for (const [id, lista] of Object.entries(a.verzije)) {
       const el = document.getElementById(sidro(id))?.querySelector(".tekst > p");
