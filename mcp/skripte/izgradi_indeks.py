@@ -522,6 +522,20 @@ def git_commit() -> str | None:
         return None
 
 
+def lean_recenica(p: dict, vertikalni: bool) -> str:
+    """Šta je u Lean-u dokazano za par (kolizije/lean-brojcani.json, kolizije/lean-nadleznosti.json), jednom rečenicom."""
+    if "organi" in p["prva"]:
+        return "Lean: dokazano je da nijedan navedeni organ nije ovlašćen po obe odredbe."
+    g = p.get("granice")
+    if not g:
+        return f"Lean: razlika u vrednostima ({p['kontekst']}) je dokazana."
+    sme, ne_sme = ("viša", "niža") if vertikalni else ("prva", "druga")
+    if g["primer"]["dopusta"] == "druga":
+        sme, ne_sme = ne_sme, sme
+    uslov = f" ({g['uslov']})" if g.get("uslov") else ""
+    return f"Lean: dokazano je da {g['primer']['tekst']}{uslov} dopušta {sme} odredba, a {ne_sme} ne."
+
+
 def main() -> int:
     import argparse
     ap = argparse.ArgumentParser()
@@ -749,9 +763,9 @@ def main() -> int:
         dokaz, dokaz_url = None, f"{GITHUB}{alat}"
         bp = brojcani.get(k["id"])
         if bp and not zastarela:
-            # Lean dokazuje da se izdvojene vrednosti razlikuju; pravilo razrešavanja ostaje LLM ocena
-            dokaz, dokaz_url = bp["dokaz"], f"{GITHUB}lean/SerbianLaw/Kolizije/Brojcani.lean"
-            opis = f"{opis} Lean: razlika u vrednostima ({bp['kontekst']}) je dokazana."
+            # Lean dokazuje odnos vrednosti odnosno organa; pravilo razrešavanja ostaje LLM ocena
+            dokaz, dokaz_url = bp["dokaz"], f"{GITHUB}lean/SerbianLaw/Kolizije/{bp['modul']}.lean"
+            opis = f"{opis} {lean_recenica(bp, k['odnos'] == 'vertikalni')}"
         nalazi.append({"id": k["id"], "izvor": "llm" if ocena else "heuristika", "status": status,
                        "vrsta": k["odnos"], "tema": k.get("tema") or ", ".join(k.get("signali", [])),
                        "oblast": oblast, "opis": opis,
@@ -764,9 +778,11 @@ def main() -> int:
     ocene_json = json.loads(ocene_putanja.read_text(encoding="utf-8")) if ocene_putanja.exists() else {}
     ocene_llm = {o["id"]: o for o in ocene_json.get("ocene", [])}
     ocena_stanje = {"ocenjeno": 0, "bez_ocene": 0}
-    brojcani_putanja = ROOT / "kolizije" / "lean-brojcani.json"
-    brojcani = ({p["id"]: p for p in json.loads(brojcani_putanja.read_text(encoding="utf-8"))["parovi"]}
-                if brojcani_putanja.exists() else {})
+    brojcani = {}
+    for ime, modul in (("lean-brojcani.json", "Brojcani"), ("lean-nadleznosti.json", "Nadleznosti")):
+        putanja = ROOT / "kolizije" / ime
+        if putanja.exists():
+            brojcani |= {p["id"]: p | {"modul": modul} for p in json.loads(putanja.read_text(encoding="utf-8"))["parovi"]}
     kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
     for k in kandidati:
         dodaj_kandidata(k, "izbori", "alati/kandidati_kolizija.py")

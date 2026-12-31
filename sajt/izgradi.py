@@ -736,7 +736,7 @@ def strana_nalazi(k: Korpus) -> str:
                      f'<a href="{e(n["dokaz_url"] or GITHUB)}">Izvor</a></div>')
         elif n["dokaz_url"]:
             dokaz = f'<p class="mali sivo">Pronađeno alatom: <a href="{e(n["dokaz_url"])}">{e(n["dokaz_url"].rsplit("/", 1)[-1])}</a></p>'
-        tema = f' · {e(n["tema"])}' if n["tema"] else ""
+        tema = f' · {e(n["tema"].replace("nadleznost", "nadležnost"))}' if n["tema"] else ""
         ocene = k.ocene.get(n["id"], [])
         nova = (f'{GITHUB}/issues/new?template=strucna-ocena.yml&nalaz={n["id"]}'
                 f'&title=Stru%C4%8Dna+ocena%3A+{n["id"]}')
@@ -792,7 +792,7 @@ def strana_nalazi(k: Korpus) -> str:
     else:
         stanje_ocene = f'<p class="mali sivo">{poslednja} Ocenjeni su svi kandidati ({ocenjeno}).</p>'
     uvod = f"""<p class="sivo">Kolizije se traže među matičnim zakonima i Ustavom, i između podzakonskih akata i zakona na osnovu kojih su doneti,
-posle svake izmene korpusa: pretraga predlaže parove sličnih odredbi sa različitim rokom, pragom, iznosom ili modalnošću,
+posle svake izmene korpusa: pretraga predlaže parove sličnih odredbi sa različitim rokom, pragom, iznosom, modalnošću ili nadležnim organom,
 jezički model ih ocenjuje, a Lean potvrđuje ili opovrgava gde je moguće.
 Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe;
 podzakonski akti se još ne porede međusobno ni sa zakonima koji im nisu osnov. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.

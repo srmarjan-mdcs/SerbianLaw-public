@@ -76,15 +76,16 @@ Prvo pokretanje: 505 kandidata u 17 oblasti.
 `alati/kandidati_podzakonski.py` svaku odredbu podzakonskog akta poredi samo sa zakonima iz njegovog osnova
 donošenja (`meta.json → osnov_donosenja`). To je odnos u kome je kolizija najverovatnija: pravilnik se ne uskladi
 kada se zakon promeni. Prvo pokretanje (30. 12. 2026): 9.832 akta, oko 418.000 stavova, 269 kandidata, 22 verovatne
-kolizije, 53 dopuštene razlike.
+kolizije, 53 dopuštene razlike. Signal `nadleznost` je istog dana dodao 44 kandidata i 6 verovatnih kolizija.
 
 - Sličnost je TF-IDF, do 5 suseda sa kosinusom ≥ 0,35 (prag je niži nego među zakonima jer je krug poređenja uzak).
-- Signali: `vrednost`, `vrednost-siri` (ista jedinica bez zajedničke vrednosti, kosinus ≥ 0,6) i `modalnost`.
+- Signali: `vrednost`, `vrednost-siri` (ista jedinica bez zajedničke vrednosti, kosinus ≥ 0,6), `modalnost` i
+  `nadleznost` (ista radnja, drugi organ, kosinus ≥ 0,45).
   Veličina koja se već složila sa sličnijim stavom zakona se ne prijavljuje. Po stavu ostaju najviše dva para.
 - Van pretrage: međunarodni ugovori, akti bez povezanog osnova, odluke o referendumu, uslovi radnog iskustva i osnivački
   akti prema Zakonu o privrednim društvima.
 - Nije pokriveno: podzakonski akt prema zakonu koji mu nije osnov, podzakonski akti međusobno i neslaganja koja nisu
-  u broju ni u zabrani.
+  u broju, zabrani ni nadležnom organu.
 
 `prva` je zakon, `druga` podzakonski akt. U bazi su to uloge `visa` i `niza`, a opis kolizije navodi pravilo rešavanja.
 
@@ -133,3 +134,24 @@ važećom ocenom `razlika-dopustena` ili `kolizija` i `formalizabilno: true` izd
 `razlicito` sa dokazom `decide`, pravilo iz ocene) i `kolizije/lean-brojcani.json`. Lean potvrđuje da
 razlika u vrednostima postoji; pravilo razrešavanja je ocena, ne dokaz. CI proverava da su oba fajla ažurna
 (`--proveri`), a `lake build` proverava dokaze.
+
+**Granice (`lean/SerbianLaw/Osnove/Granica.lean`).** Broj sam ne govori šta odredba dopušta: „u roku od 15 dana“ je gornja
+granica, „ne može biti kraći od 15 dana“ donja, „u visini od 100%“ tačna vrednost. Kad tekst jednoznačno kaže smer,
+generator za par dodaje:
+
+| Teorema | Šta dokazuje |
+|---|---|
+| `primer` | konkretna vrednost koju jedna odredba dopušta, a druga ne (prigovor podnet devetog dana) |
+| `uklopljeno` | sve što dopušta uža odredba dopušta i šira, za svaku vrednost |
+| `nespojivo` | nijedna vrednost ne zadovoljava obe odredbe |
+
+Provere `uklopljena` i `nespojive` su dokazano tačne i potpune (`uklopljena_iff`, `nespojive_iff`). Kad stav ima više
+vrednosti u istom kontekstu, granica se bira ručno u `kolizije/granice-izbor.json`; generator pada ako vrednost ne postoji
+u tekstu. Uža niža norma nije sama po sebi kolizija (kolektivni ugovor sme da da više od zakona) niti je uvek dopuštena
+(pravilnik ne sme da skrati rok za žalbu): to razlikuje ocena, a ne dokaz.
+
+**Nadležnosti.** Signal `nadleznost` u `alati/kandidati_podzakonski.py` nalazi stavove koji istu radnju („bira“, „obrazuje“,
+„vodi evidenciju“) poveravaju različitim organima. `python3 alati/lean_nadleznosti.py` za ocenjene parove piše
+`lean/SerbianLaw/Kolizije/Nadleznosti.lean` i `kolizije/lean-nadleznosti.json`, sa dokazom da nijedan navedeni organ nije
+ovlašćen po obe odredbe. Prepoznaju se samo organi i glagoli sa spiska u alatu, u nominativu uz glagol ili kao primalac
+žalbe, prigovora, zahteva ili prijave.

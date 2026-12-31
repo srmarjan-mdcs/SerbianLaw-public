@@ -12,7 +12,9 @@ podzakonski akt sprovodi i ne sme da menja (čl. 195 Ustava).
          brojem već nađena u sličnijem (ili jednako sličnom) stavu zakona: tada se akt slaže sa zakonom,
          a manje sličan stav uređuje nešto drugo;
        * `vrednost-siri`: kosinus ≥ PRAG_SIRI i ista jedinica bez ijedne zajedničke vrednosti, bez istog konteksta;
-       * `modalnost`: kosinus ≥ PRAG_SIRI, a samo jedna odredba sadrži zabranu.
+       * `modalnost`: kosinus ≥ PRAG_SIRI, a samo jedna odredba sadrži zabranu;
+       * `nadleznost`: kosinus ≥ PRAG_NADLEZNOST, ista radnja (glagol) ali drugi organ („bira odbor Narodne
+         skupštine“ ↔ „bira upravni odbor“). Najviše jedan par po stavu, nezavisno od ostalih signala.
   3. Van pretrage: uslovi radnog iskustva za radna mesta, osnivački akti privrednih društava prema Zakonu o
      privrednim društvima (rokovi su dispozitivni) i odluke o raspisivanju referenduma (sadrže tekst Ustava).
 
@@ -44,6 +46,23 @@ MAKS_PAROVA = 2  # po stavu podzakonskog akta: dalji susedi istog stava su isti 
 _ZABRANA = re.compile(r"\b(?:ne može|ne mogu|ne sme|ne smeju|nije duž(?:an|na|no)|nisu dužn[ie]|"
                       r"nema(?:ju)? (?:pravo|obavezu)|nije obavez(?:an|na|no)|nisu obavezn[ie]|"
                       r"nije dozvoljen[ao]?|nisu dozvoljen[ie]|zabranjen(?:[aoie])?|zabranjuje se)\b")
+PRAG_NADLEZNOST = 0.45
+_ORGAN = (r"(?:ministarstvo|ministar|vlada|agencija|komisija|generalni direktor|direktor|upravni odbor|nadzorni odbor|"
+          r"izvršni odbor|školski odbor|odbor|skupština|predsednik|sud|zavod|poreska uprava|uprava carina|uprava|direkcija|"
+          r"savet|inspektor|inspekcija|republički fond|fond|narodna banka|komora|opština|jedinica lokalne samouprave|"
+          r"organ uprave|nadležni organ|centar|institut|služba|načelnik|rukovodilac|starešina|sekretar|poverenik|"
+          r"tužilac|tužilaštvo|policija|dekan|rektor|senat|veće|registrator)")
+_RADNJA = (r"(?:donosi|izdaje|odlučuje|rešava|utvrđuje|imenuje|razrešava|obrazuje|vodi|vrši|propisuje|odobrava|usvaja|"
+           r"bira|daje saglasnost|daje|oduzima|određuje|sprovodi|objavljuje|potpisuje|overava|raspisuje|predlaže|"
+           r"postavlja|zaključuje|dostavlja|proverava|organizuje|raspoređuje)")
+_ORGAN_PA_RADNJA = re.compile(rf"(?<!\w)({_ORGAN})(?:\s+(?!i\b|ili\b|odnosno\b)\w+){{0,7}}?,?\s+(?:je\s+)?({_RADNJA})\b(?!\s+se\b)")
+_RADNJA_PA_ORGAN = re.compile(rf"\b({_RADNJA})\s+({_ORGAN})\b")
+_PODNESAK = re.compile(
+    r"\b(žalb|prigovor|zahtev|prijav)\w*\b[^.;]{0,60}?\b(ministarstvu|ministru|vladi|agenciji|komisiji|direktoru|"
+    r"upravnom odboru|izvršnom odboru|nadzornom odboru|odboru|skupštini|zavodu|upravi|direkciji|savetu|fondu|komori|"
+    r"inspektoru|načelniku|sudu|centru|rukovodiocu|veću|sekretaru|predsedniku)\b")
+# isti organ pod drugim imenom: ministarstvo radi preko ministra, inspekcija preko inspektora
+_ISTI_ORGAN = {"ministarstvo": "ministar", "ministarstvu": "ministru", "inspekcija": "inspektor"}
 _REFERENDUM = re.compile(r"referendum", re.I)
 _OSNIVACKI = re.compile(r"osnivačk|osnivanj", re.I)
 
@@ -78,6 +97,33 @@ def signal(a: str, b: str, slicnost: float, potvrdjeno: set) -> tuple[str | None
     if bool(_ZABRANA.search(a)) != bool(_ZABRANA.search(b)):
         return "modalnost", []
     return None, []
+
+
+def nadleznosti(tekst: str) -> dict[str, set[str]]:
+    """{radnja: {organi}} iz teksta malim slovima; „→žalb“ je organ kome se podnosi žalba (prigovor, zahtev, prijava)."""
+    out: dict[str, set[str]] = defaultdict(set)
+    for m in _ORGAN_PA_RADNJA.finditer(tekst):
+        out[m.group(2)].add(m.group(1))
+    for m in _RADNJA_PA_ORGAN.finditer(tekst):
+        out[m.group(1)].add(m.group(2))
+    for m in _PODNESAK.finditer(tekst):
+        out["→" + m.group(1)].add(m.group(2))
+    return {r: {_ISTI_ORGAN.get(o, o) for o in org} for r, org in out.items()}
+
+
+def razlika_nadleznosti(a: str, b: str, potvrdjeno: set) -> list[tuple[str, list[str], list[str]]]:
+    """[(radnja, organi u `a`, organi u `b`)] za iste radnje bez ijednog zajedničkog organa."""
+    na, nb = nadleznosti(a), nadleznosti(b)
+    zajednicke = sorted(set(na) & set(nb))
+    potvrdjeno.update(r for r in zajednicke if na[r] & nb[r])
+    return [(r, sorted(na[r]), sorted(nb[r])) for r in zajednicke if r not in potvrdjeno]
+
+
+def opis_nadleznosti(razlike) -> str:
+    def radnja(r: str) -> str:
+        return {"→žalb": "žalba se podnosi", "→prigovor": "prigovor se podnosi", "→zahtev": "zahtev se podnosi",
+                "→prijav": "prijava se podnosi"}.get(r, r)
+    return "; ".join(f"Nadležnost ({radnja(r)}): {', '.join(x)} ↔ {', '.join(y)}" for r, x, y in razlike)
 
 
 def ucitaj(ogranici: set[str] | None = None):
@@ -149,13 +195,18 @@ def main(argv: list[str] | None = None) -> int:
             pod_id, pod_tekst = odredbe[od + r]
             potvrdjeno: set = set()
             nadjeno = 0
+            potvrdjene_radnje: set = set()
+            nadleznost_nadjena = False
             for q in idx.tolist():
                 zak_id, zak_tekst = odredbe[zi[q]]
                 sl = round(float(S[r, q]), 4)
                 sig, razlike = signal(zak_tekst.lower(), pod_tekst.lower(), sl, potvrdjeno)
+                if not sig and not nadleznost_nadjena and sl >= PRAG_NADLEZNOST:
+                    razlike = razlika_nadleznosti(zak_tekst.lower(), pod_tekst.lower(), potvrdjene_radnje)
+                    sig = "nadleznost" if razlike else None
                 if not sig:
                     continue
-                if nadjeno == MAKS_PAROVA:
+                if sig != "nadleznost" and nadjeno == MAKS_PAROVA:
                     odbaceno["dalji-sused"] += 1
                     continue
                 ai, aj = akti[zak_id.split("/", 1)[0]], akti[pid]
@@ -165,7 +216,10 @@ def main(argv: list[str] | None = None) -> int:
                 if ai["id"] == "zakon-o-privrednim-drustvima" and _OSNIVACKI.search(aj["naziv"]):
                     odbaceno["osnivacki-akt"] += 1
                     continue
-                nadjeno += 1
+                if sig == "nadleznost":
+                    nadleznost_nadjena = True
+                else:
+                    nadjeno += 1
                 kandidati.append({
                     "id": kk.oznaka_kandidata(zak_id, pod_id),
                     "odnos": "vertikalni",
@@ -176,7 +230,8 @@ def main(argv: list[str] | None = None) -> int:
                     "oblasti": sorted({ai["oblast"], aj["oblast"]}),
                     "signali": [sig],
                     "slicnost": sl,
-                    "opis": (kk.opis_vrednosti(razlike) if razlike else
+                    "opis": (opis_nadleznosti(razlike) if sig == "nadleznost" else
+                             kk.opis_vrednosti(razlike) if razlike else
                              "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)"),
                     "prva": {"id": zak_id, "verzija": ai["verzija"], "tekst_hash": kk.norm_hash(zak_tekst)},
                     "druga": {"id": pod_id, "verzija": aj["verzija"], "tekst_hash": kk.norm_hash(pod_tekst)},

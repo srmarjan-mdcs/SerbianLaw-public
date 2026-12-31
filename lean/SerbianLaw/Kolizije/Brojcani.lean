@@ -1,6 +1,7 @@
 -- GENERISANO: python3 alati/lean_brojcani.py (ne menjati ručno)
 import SerbianLaw.Osnove.Akt
 import SerbianLaw.Osnove.Kolizija
+import SerbianLaw.Osnove.Granica
 
 /-!
 # Brojčani kandidati kolizija
@@ -8,6 +9,8 @@ import SerbianLaw.Osnove.Kolizija
 Za svaki par odredbi sa istom veličinom u istom kontekstu (rok, prag, iznos) Lean proverava
 da se izdvojene vrednosti razlikuju (`razlicito`, dokaz `decide`). Trajanje je u 1/16 dana
 (mesec = 487/16 dana, godina = 5844/16), ostale veličine u stotim delovima jedinice.
+Gde tekst određuje granicu, `primer` je vrednost koju jedna odredba dopušta, a druga ne, a `uklopljeno`
+odnosno `nespojivo` govori o svim vrednostima (`Osnove/Granica.lean`).
 `pravilo` je pravilo koje razliku razrešava prema LLM oceni (`kolizije/ocene-llm.json`): to NIJE dokaz.
 -/
 
@@ -38,6 +41,12 @@ def par : BrojcaniPar where
   pravilo := some .lexPosterior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 80
+def druga : Granica := .najvise 48
+/-- 4 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 64 = true ∧ druga.dopusta 64 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_0223ed90
 
 namespace H_05fe7ba8
@@ -52,6 +61,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 480
+def druga : Granica := .najvise 240
+/-- 16 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 256 = true ∧ druga.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_05fe7ba8
 
 namespace H_0ef34d6e
@@ -66,6 +81,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 3000
+def druga : Granica := .najmanje 500
+/-- 5%: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 500 = true ∧ prva.dopusta 500 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_0ef34d6e
 
 namespace H_1164f568
@@ -80,6 +101,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 480
+def druga : Granica := .najvise 240
+/-- 16 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 256 = true ∧ druga.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_1164f568
 
 namespace H_12a83572
@@ -150,6 +177,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .izmedju 11000 15000
+def druga : Granica := .tacno 10000
+/-- 100% (stope od 2026. godine): druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 10000 = true ∧ prva.dopusta 10000 = false := by decide
+theorem nespojivo : ∀ x, ¬ (prva.dopusta x = true ∧ druga.dopusta x = true) :=
+  Granica.nespojive_tacna (by decide)
 end H_35c27680
 
 namespace H_35dd92b7
@@ -164,6 +197,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 1000
+def druga : Granica := .najmanje 3000
+/-- 10%: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 1000 = true ∧ druga.dopusta 1000 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_35dd92b7
 
 namespace H_36323b3e
@@ -206,6 +245,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .tacno 1461
+def druga : Granica := .tacno 5844
+/-- 12 meseci: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 5844 = true ∧ prva.dopusta 5844 = false := by decide
+theorem nespojivo : ∀ x, ¬ (prva.dopusta x = true ∧ druga.dopusta x = true) :=
+  Granica.nespojive_tacna (by decide)
 end H_3f60db52
 
 namespace H_42b20b1a
@@ -220,6 +265,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 105192
+def druga : Granica := .najvise 87660
+/-- 16 godina (dete van redovnog školovanja): prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 93504 = true ∧ druga.dopusta 93504 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_42b20b1a
 
 namespace H_461e2af5
@@ -234,6 +285,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 240
+def druga : Granica := .najmanje 128
+/-- 8 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 128 = true ∧ prva.dopusta 128 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_461e2af5
 
 namespace H_466172d1
@@ -262,6 +319,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .izmedju 11000 15000
+def druga : Granica := .tacno 10000
+/-- 100% (stope od 2026. godine): druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 10000 = true ∧ prva.dopusta 10000 = false := by decide
+theorem nespojivo : ∀ x, ¬ (prva.dopusta x = true ∧ druga.dopusta x = true) :=
+  Granica.nespojive_tacna (by decide)
 end H_49a747a9
 
 namespace H_5070ad88
@@ -276,6 +339,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 128
+/-- 9 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 144 = true ∧ druga.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_5070ad88
 
 namespace H_52ed8c32
@@ -290,6 +359,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 3000
+def druga : Granica := .najmanje 1000
+/-- 10%: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 1000 = true ∧ prva.dopusta 1000 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_52ed8c32
 
 namespace H_5e2c97ce
@@ -304,6 +379,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 240
+def druga : Granica := .najmanje 128
+/-- 8 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 128 = true ∧ prva.dopusta 128 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_5e2c97ce
 
 namespace H_61e39ac5
@@ -332,6 +413,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 3360
+def druga : Granica := .najvise 480
+/-- 31 dan: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 496 = true ∧ druga.dopusta 496 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_62882be5
 
 namespace H_673253da
@@ -360,6 +447,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 480
+def druga : Granica := .najvise 240
+/-- 16 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 256 = true ∧ druga.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_67736a67
 
 namespace H_67dcc9c6
@@ -374,6 +467,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 128
+def druga : Granica := .najvise 240
+/-- 9 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 144 = true ∧ prva.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_67dcc9c6
 
 namespace H_6b69d3b3
@@ -388,6 +487,12 @@ def par : BrojcaniPar where
   pravilo := some .lexPosterior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 128
+/-- 9 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 144 = true ∧ druga.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_6b69d3b3
 
 namespace H_6eda205f
@@ -402,6 +507,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 6000
+def druga : Granica := .najmanje 8000
+/-- 60%: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 6000 = true ∧ druga.dopusta 6000 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_6eda205f
 
 namespace H_6fa7ec05
@@ -416,6 +527,10 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 6500
+def druga : Granica := .najvise 6500
+/-- 64% (bolest ili povreda van rada): druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 6400 = true ∧ prva.dopusta 6400 = false := by decide
 end H_6fa7ec05
 
 namespace H_73d2243e
@@ -430,6 +545,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 240
+def druga : Granica := .tacno 320
+/-- 15 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 240 = true ∧ druga.dopusta 240 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_73d2243e
 
 namespace H_757a933f
@@ -444,6 +565,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 128
+/-- 9 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 144 = true ∧ druga.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_757a933f
 
 namespace H_7d0b90a2
@@ -458,6 +585,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 80
+/-- 6 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 96 = true ∧ druga.dopusta 96 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_7d0b90a2
 
 namespace H_7da04261
@@ -472,6 +605,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 320
+def druga : Granica := .najvise 240
+/-- 16 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 256 = true ∧ druga.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_7da04261
 
 namespace H_81045d06
@@ -486,6 +625,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 320
+def druga : Granica := .najvise 240
+/-- 16 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 256 = true ∧ druga.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_81045d06
 
 namespace H_817cd30b
@@ -514,6 +659,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 128
+def druga : Granica := .najvise 240
+/-- 9 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 144 = true ∧ prva.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_85d24f62
 
 namespace H_868b5183
@@ -542,6 +693,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 480
+/-- 16 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 256 = true ∧ prva.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_8a7cc9cb
 
 namespace H_8be32a6c
@@ -556,6 +713,12 @@ def par : BrojcaniPar where
   pravilo := some .lexPosterior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 128
+/-- 9 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 144 = true ∧ druga.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_8be32a6c
 
 namespace H_91d3dfcd
@@ -570,6 +733,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 5844
+def druga : Granica := .najvise 960
+/-- 61 dan: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 976 = true ∧ druga.dopusta 976 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_91d3dfcd
 
 namespace H_9d05d9bb
@@ -584,6 +753,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 17532
+def druga : Granica := .najvise 29220
+/-- 4 godine: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 23376 = true ∧ prva.dopusta 23376 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_9d05d9bb
 
 namespace H_a5db67dc
@@ -640,6 +815,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 48
+/-- 4 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 64 = true ∧ druga.dopusta 64 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_a7aeec9a
 
 namespace H_ab4aa88d
@@ -696,6 +877,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 320
+def druga : Granica := .najvise 240
+/-- 16 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 256 = true ∧ druga.dopusta 256 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_bd39e52b
 
 namespace H_c569af6f
@@ -710,6 +897,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 500
+def druga : Granica := .najvise 700
+/-- 6 radnih dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 600 = true ∧ prva.dopusta 600 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_c569af6f
 
 namespace H_ca99e0ac
@@ -752,6 +945,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najmanje 240
+def druga : Granica := .najmanje 128
+/-- 8 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 128 = true ∧ prva.dopusta 128 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_d0d2cf08
 
 namespace H_d305d723
@@ -780,6 +979,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 87660
+def druga : Granica := .najvise 70128
+/-- 13 godina: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 75972 = true ∧ druga.dopusta 75972 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_df7ea8e5
 
 namespace H_e007b2e5
@@ -808,6 +1013,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .izmedju 11000 15000
+def druga : Granica := .tacno 10000
+/-- 100% (stope od 2026. godine): druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 10000 = true ∧ prva.dopusta 10000 = false := by decide
+theorem nespojivo : ∀ x, ¬ (prva.dopusta x = true ∧ druga.dopusta x = true) :=
+  Granica.nespojive_tacna (by decide)
 end H_e1a115f8
 
 namespace H_e29da997
@@ -822,6 +1033,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 128
+def druga : Granica := .najvise 240
+/-- 9 dana: druga odredba dopušta, prva ne. -/
+theorem primer : druga.dopusta 144 = true ∧ prva.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, prva.dopusta x = true → druga.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_e29da997
 
 namespace H_e9449489
@@ -836,6 +1053,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSuperior
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 1440
+def druga : Granica := .najvise 960
+/-- 61 dan: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 976 = true ∧ druga.dopusta 976 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_e9449489
 
 namespace H_f0c5fdfb
@@ -864,6 +1087,12 @@ def par : BrojcaniPar where
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+def prva : Granica := .najvise 240
+def druga : Granica := .najvise 128
+/-- 9 dana: prva odredba dopušta, druga ne. -/
+theorem primer : prva.dopusta 144 = true ∧ druga.dopusta 144 = false := by decide
+theorem uklopljeno : ∀ x, druga.dopusta x = true → prva.dopusta x = true :=
+  Granica.uklopljena_tacna (by decide)
 end H_f90a09d3
 
 namespace H_fcced134
