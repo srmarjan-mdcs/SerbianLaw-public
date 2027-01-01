@@ -215,6 +215,11 @@ d("MCP", () => {
     const s = await alat("procitaj_odredbu", { akt: "zinp", clan: "60", stav: "2" });
     expect(s.tekst).toContain("45");
   });
+  it("procitaj_odredbu: stav sa slovom (KZ čl. 112 st. 21a)", async () => {
+    const r = await alat("procitaj_odredbu", { akt: "krivicni-zakonik", clan: "112", stav: "21a" });
+    expect(r.tekst).toContain("Privredna delatnost");
+    expect(r.citat.stav).toBe("21a");
+  });
   it("procitaj_odredbu: član iz kog su izmenom obrisani stavovi ima poznat važeći tekst", async () => {
     const id = "pravilnik-o-porezu-na-dodatu-vrednost/izm-71-2026/cl-19";
     const r = await alat("procitaj_odredbu", { id, datum: "2027-01-05" });

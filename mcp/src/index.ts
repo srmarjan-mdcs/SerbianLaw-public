@@ -37,12 +37,18 @@ function broj(v: string | null): number | undefined {
   return n;
 }
 
+function oznakaStava(v: string | null): string | undefined {
+  if (v === null || v === "") return undefined;
+  if (!U.OZNAKA_STAVA.test(v)) throw new U.GreskaUpita("neispravan_unos", `Očekivan broj stava (npr. 2 ili 21a), a ne „${v}“.`);
+  return v;
+}
+
 function adresa(p: URLSearchParams): U.AdresaOdredbe {
   return {
     id: p.get("id") ?? undefined,
     akt: p.get("akt") ?? undefined,
     clan: p.get("clan") ?? undefined,
-    stav: broj(p.get("stav")),
+    stav: oznakaStava(p.get("stav")),
     tacka: broj(p.get("tacka")),
   };
 }

@@ -19,7 +19,7 @@ const adresa = {
   id: z.string().optional().describe("ID odredbe, npr. zipr/cl-14/st-1"),
   akt: z.string().optional().describe("ID ili naziv akta, ako nema id"),
   clan: z.string().optional(),
-  stav: z.coerce.number().int().min(1).max(999).optional(),
+  stav: z.union([z.number().int().min(1).max(999), z.string().regex(U.OZNAKA_STAVA)]).optional().describe("broj stava, ili broj sa slovom (npr. \"21a\")"),
   tacka: z.coerce.number().int().min(1).max(999).optional(),
 };
 const datum = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("podrazumevano danas");
