@@ -57,7 +57,8 @@ za sprovođenje elektorske skupštine za izbor članova nacionalnih saveta nacio
 - 3) najmanje 45 elektora kod nacionalnih manjina čiji broj prema poslednjem popisu stanovništva iznosi više od 20.000 lica, ali manje od 50.000 lica;
 - 4) najmanje 60 kod nacionalnih manjina čiji broj prema poslednjem popisu stanovništva iznosi više od 50.000 lica, ali manje od 100.000 lica;
 - 5) najmanje 100 kod nacionalnih manjina čiji broj prema poslednjem popisu stanovništva iznosi više od 100.000 lica.
-  - (2) U slučaju da ne bude potvrđen najmanji broj elektora iz stava 1. ovog člana, Ministarstvo, 25 dana pre dana održavanja elektorske skupštine, donosi rešenje o obustavljanju postupka izbora članova nacionalnog saveta, koje objavljuje u „Službenom glasniku Republike Srbije”.
+
+<a id="cl4-st2"></a>(2) U slučaju da ne bude potvrđen najmanji broj elektora iz stava 1. ovog člana, Ministarstvo, 25 dana pre dana održavanja elektorske skupštine, donosi rešenje o obustavljanju postupka izbora članova nacionalnog saveta, koje objavljuje u „Službenom glasniku Republike Srbije”.
 
 ###### Član 5
 

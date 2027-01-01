@@ -34,8 +34,10 @@ za pripremu i primopredaju glasačkog materijala
 - 12) identifikacione kartice za članove glasačkih odbora;
 - 13) obrazac Kontrolnog formulara za logičko-računsko slaganje rezultata glasanja na glasačkom mestu;
 - 14) oznaku glasačkog mesta i glasačke kutije, informativne postere za glasače, priručnike, vodiče i dr.
-  - (2) Ukoliko materijal iz stava 1. tačka 9) ovog člana, koji Komisija dostavi potkomisiji, ne bude dovoljan, potkomisija ga umnožava u potrebnom broju primeraka.
-  - (3) Materijal iz stava 1. tačka 11) ovog člana, potkomisija umnožava u potreban broj primeraka.
+
+<a id="cl2-st2"></a>(2) Ukoliko materijal iz stava 1. tačka 9) ovog člana, koji Komisija dostavi potkomisiji, ne bude dovoljan, potkomisija ga umnožava u potrebnom broju primeraka.
+
+<a id="cl2-st3"></a>(3) Materijal iz stava 1. tačka 11) ovog člana, potkomisija umnožava u potreban broj primeraka.
 
 ###### Član 3 – Glasački materijal koji obezbeđuje potkomisija
 
@@ -52,9 +54,12 @@ za pripremu i primopredaju glasačkog materijala
 - 9) pribor za pečaćenje glasačkih kutija i drugog glasačkog materijala (pečat i pečatni vosak);
 - 10) koverte za odlaganje glasačkih listića i potvrda o izbornom pravu za glasanje van glasačkog mesta;
 - 11) ostali materijal (makaze, selotejp, baterije, lenjir, papir za pisanje i dr.).
-  - (2) Za glasačke odbore u inostranstvu materijal iz stava 1. tač. 1) do 5) ovog člana obezbeđuje Komisija.
-  - (3) Za glasačke odbore na Kosovu i Metohiji materijal iz stava 1. ovog člana obezbeđuje Komisija.
-  - (4) Potkomisije, opštinske/gradske uprave, ministarstvo nadležno za pravosuđe i ministarstvo nadležno za spoljne poslove dužni su da blagovremeno obezbede prostor za bezbedno čuvanje glasačkog materijala.
+
+<a id="cl3-st2"></a>(2) Za glasačke odbore u inostranstvu materijal iz stava 1. tač. 1) do 5) ovog člana obezbeđuje Komisija.
+
+<a id="cl3-st3"></a>(3) Za glasačke odbore na Kosovu i Metohiji materijal iz stava 1. ovog člana obezbeđuje Komisija.
+
+<a id="cl3-st4"></a>(4) Potkomisije, opštinske/gradske uprave, ministarstvo nadležno za pravosuđe i ministarstvo nadležno za spoljne poslove dužni su da blagovremeno obezbede prostor za bezbedno čuvanje glasačkog materijala.
 
 ### III. PREDAJA GLASAČKOG MATERIJALA PRE GLASANJA
 
@@ -100,13 +105,20 @@ za pripremu i primopredaju glasačkog materijala
 - 8) zapečaćen koverat sa potvrdama o izbornom pravu glasača koji su glasali van glasačkog mesta;
 - 9) sigurnosnu zatvornicu koja je korišćena za pečaćenje vreće sa glasačkim materijalom prilikom primopredaje glasačkog materijala između potkomisije i glasačkog odbora pre glasanja;
 - 10) jedan primerak evidencije o prisustvu članova glasačkog odbora na glasačkom mestu.
-  - (2) Prilikom primopredaje iz stava 1. ovog člana, glasački odbor predaje opštinskoj/gradskoj upravi preostali materijal (glasačku kutiju, sprejove za obeležavanje prsta glasača, paravane za glasanje, UV lampe, identifikacione kartice članova glasačkih odbora, pribor za pisanje i dr.) i jedan primerak evidencije o prisustvu članova glasačkog odbora na glasačkom mestu.
-  - (3) Na kovertama iz stava 1. tač. 4. do 8. ovog člana ispisuje se naziv opštine/grada, broj glasačkog mesta i naziv materijala koji je u koverti.
-  - (4) Pošto se obavi primopredaja materijala iz stava 1. ovog člana, materijal iz stava 1. tač. 4) do 7) i tačke 9) ovog člana se stavlja u vreću za odlaganje glasačkog materijala, koja se u prisustvu članova odnosno zamenika članova potkomisije i glasačkog odbora koji su predali materijal pečati sigurnosnom zatvornicom, čiji se serijski broj upisuje u zapisnik o primopredaji. Zapečaćena vreća se može otvoriti samo na osnovu odluke potkomisije.
-  - (5) Ako na vreći sa glasačkim materijalom nedostaje nalepnica sa nazivom opštine/grada i rednim brojem glasačkog mesta, potkomisija je dužna da tu vreću obeleži sa navedenim podacima.
-  - (6) Prvi (originalni) primerak zapisnika o radu glasačkog odbora, izvod iz biračkog spiska, poseban izvod iz biračkog spiska i koverat sa potvrdama o izbornom pravu za glasanje van biračkog mesta ne stavljaju se u vreću sa ostalim glasačkim materijalom, već ih potkomisija pakuje odvojeno od ostalog glasačkog materijala i tako odvojeno predaje koordinatoru Komisije.
-  - (7) Materijal iz stava 1. tač. 4) do 7) i tačke 9) čuva se u prostorijama opštinske/gradske uprave do isteka roka čuvanja u skladu sa propisima kojima se uređuje čuvanje arhivske građe i dokumentarnog materijala.
-  - (8) O obavljenoj primopredaji između glasačkog odbora i potkomisije sačinjava se zapisnik na obrascu PP-4, koji je sastavni deo ovog uputstva. Jedan primerak ovog zapisnika čuva se u potkomisiji, dok jedan primerak potkomisija obavezno predaje koordinatoru Komisije.
+
+<a id="cl7-st2"></a>(2) Prilikom primopredaje iz stava 1. ovog člana, glasački odbor predaje opštinskoj/gradskoj upravi preostali materijal (glasačku kutiju, sprejove za obeležavanje prsta glasača, paravane za glasanje, UV lampe, identifikacione kartice članova glasačkih odbora, pribor za pisanje i dr.) i jedan primerak evidencije o prisustvu članova glasačkog odbora na glasačkom mestu.
+
+<a id="cl7-st3"></a>(3) Na kovertama iz stava 1. tač. 4. do 8. ovog člana ispisuje se naziv opštine/grada, broj glasačkog mesta i naziv materijala koji je u koverti.
+
+<a id="cl7-st4"></a>(4) Pošto se obavi primopredaja materijala iz stava 1. ovog člana, materijal iz stava 1. tač. 4) do 7) i tačke 9) ovog člana se stavlja u vreću za odlaganje glasačkog materijala, koja se u prisustvu članova odnosno zamenika članova potkomisije i glasačkog odbora koji su predali materijal pečati sigurnosnom zatvornicom, čiji se serijski broj upisuje u zapisnik o primopredaji. Zapečaćena vreća se može otvoriti samo na osnovu odluke potkomisije.
+
+<a id="cl7-st5"></a>(5) Ako na vreći sa glasačkim materijalom nedostaje nalepnica sa nazivom opštine/grada i rednim brojem glasačkog mesta, potkomisija je dužna da tu vreću obeleži sa navedenim podacima.
+
+<a id="cl7-st6"></a>(6) Prvi (originalni) primerak zapisnika o radu glasačkog odbora, izvod iz biračkog spiska, poseban izvod iz biračkog spiska i koverat sa potvrdama o izbornom pravu za glasanje van biračkog mesta ne stavljaju se u vreću sa ostalim glasačkim materijalom, već ih potkomisija pakuje odvojeno od ostalog glasačkog materijala i tako odvojeno predaje koordinatoru Komisije.
+
+<a id="cl7-st7"></a>(7) Materijal iz stava 1. tač. 4) do 7) i tačke 9) čuva se u prostorijama opštinske/gradske uprave do isteka roka čuvanja u skladu sa propisima kojima se uređuje čuvanje arhivske građe i dokumentarnog materijala.
+
+<a id="cl7-st8"></a>(8) O obavljenoj primopredaji između glasačkog odbora i potkomisije sačinjava se zapisnik na obrascu PP-4, koji je sastavni deo ovog uputstva. Jedan primerak ovog zapisnika čuva se u potkomisiji, dok jedan primerak potkomisija obavezno predaje koordinatoru Komisije.
 
 ###### Član 8 – Predaja glasačkog materijala sa glasačkih mesta u inostranstvu koordinatoru Komisije
 

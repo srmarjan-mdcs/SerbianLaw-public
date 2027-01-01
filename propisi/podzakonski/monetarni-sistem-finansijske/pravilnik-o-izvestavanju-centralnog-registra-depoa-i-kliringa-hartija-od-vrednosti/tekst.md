@@ -44,12 +44,11 @@ o izveštavanju Centralnog registra, depoa i kliringa hartija od vrednosti
 - 2. podaci o zameni i ispisu, odnosno poništenju finansijskih instrumenata;*
 - 3. podaci o akcionarima iz registra koje vodi uključujući:*
 
-<a id="cl4-st3"></a>– iznose i procenat klase akcija u ukupnom obimu tog instrumenta,*
+  – iznose i procenat klase akcija u ukupnom obimu tog instrumenta,*
 
-<a id="cl4-st4"></a>– ograničenja prava raspolaganja po odlukama suda, drugih organa i po zahtevu zakonitog imaoca, odnosno upis prava trećih lica (zaloga prvog ili viših redova),*
+  – ograničenja prava raspolaganja po odlukama suda, drugih organa i po zahtevu zakonitog imaoca, odnosno upis prava trećih lica (zaloga prvog ili viših redova),*
 
-<a id="cl4-st5"></a>– ograničenja drugih prava iz akcija (npr. prava glasa);*
-
+  – ograničenja drugih prava iz akcija (npr. prava glasa);*
 - 4. podatke o korporativnim aktivnostima koje obavlja Centralni registar.
 
 ###### Član 5 – Podaci o javno izdatim finansijskim instrumentima
@@ -61,7 +60,8 @@ o izveštavanju Centralnog registra, depoa i kliringa hartija od vrednosti
 - 3. ukupan broj kupljenih, odnosno dodeljenih hartija od vrednosti;
 - 4. CFI kod i ISIN broj ovih hartija;
 - 5. datum upisa.
-  - (2) Podaci o upisanim hartijama od vrednosti iz stava 1*. ovog člana se dostavljaju Komisiji u roku od tri radna dana od dana upisa hartija od vrednosti na račune zakonitih imalaca.
+
+<a id="cl5-st2"></a>(2) Podaci o upisanim hartijama od vrednosti iz stava 1*. ovog člana se dostavljaju Komisiji u roku od tri radna dana od dana upisa hartija od vrednosti na račune zakonitih imalaca.
 
 ###### Član 6 – Podaci o značajnim učešćima
 
@@ -77,7 +77,8 @@ o izveštavanju Centralnog registra, depoa i kliringa hartija od vrednosti
 - 4. podatke o osnovu (ispravi) i načinu na osnovu koga se dolazi do promene u odnosu na propisane pragove učešća);
 - 5. podatke o broju glasova, u apsolutnom i relativnom iznosu, pre i posle promene propisanih pragova učešća;
 - 6. datum kada je nastala navedena promena.
-  - (4) Obaveze Centralnog registra iz ovog člana shodno se primenjuje ina prelaske pragova propisanih zakonom kojim se uređuje preuzimanje akcionarskih društava.
+
+<a id="cl6-st4"></a>(4) Obaveze Centralnog registra iz ovog člana shodno se primenjuje ina prelaske pragova propisanih zakonom kojim se uređuje preuzimanje akcionarskih društava.
 
 ###### Član 7 – Kvalifikovano učešće
 
@@ -97,8 +98,10 @@ o izveštavanju Centralnog registra, depoa i kliringa hartija od vrednosti
 - 2. MB i PIB;
 - 3. datum prijema u članstvo;
 - 4. razlozi i datum prestanka članstva.
-  - (3) Obaveštenje iz stava 1. ovog člana se dostavlja Komisiji najkasnije u roku od tri dana od dana donošenja odluke o prijemu/prestanku članstva.
-  - (4) Centralni registar je dužan da objavljuje na svojoj internet stranici redovno ažuriran spisak svojih članova.
+
+<a id="cl8-st3"></a>(3) Obaveštenje iz stava 1. ovog člana se dostavlja Komisiji najkasnije u roku od tri dana od dana donošenja odluke o prijemu/prestanku članstva.
+
+<a id="cl8-st4"></a>(4) Centralni registar je dužan da objavljuje na svojoj internet stranici redovno ažuriran spisak svojih članova.
 
 ###### Član 9 – Kontrola članova
 
@@ -146,8 +149,10 @@ o izveštavanju Centralnog registra, depoa i kliringa hartija od vrednosti
 - 1. redovni godišnji finansijski izveštaj,*
 - 2. godišnji izveštaj o poslovanju,*
 - 3. revizorski izveštaj.*
-  - (2) Izveštaji iz stava 1. ovog člana se sastavljaju i objavljuju u skladu sa zakonima kojima se uređuju računovodstvo i revizija.*
-  - (3) Centralni registar je dužan da redovni godišnji finansijski izveštaj i godišnji izveštaj o poslovanju objavi na svojoj internet stranici u roku iz stava 1. ovog člana.*
+
+<a id="cl11-st2"></a>(2) Izveštaji iz stava 1. ovog člana se sastavljaju i objavljuju u skladu sa zakonima kojima se uređuju računovodstvo i revizija.*
+
+<a id="cl11-st3"></a>(3) Centralni registar je dužan da redovni godišnji finansijski izveštaj i godišnji izveštaj o poslovanju objavi na svojoj internet stranici u roku iz stava 1. ovog člana.*
 
 ###### Član 12
 

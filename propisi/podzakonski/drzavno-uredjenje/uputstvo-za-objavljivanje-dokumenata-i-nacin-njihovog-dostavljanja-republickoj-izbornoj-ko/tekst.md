@@ -30,13 +30,17 @@ za objavljivanje dokumenata i način njihovog dostavljanja Republičkoj izbornoj
 - 6) informacija o mestu i vremenu obavljanja primopredaje izbornog materijala pre glasanja;
 - 7) informacija o broju birača koji su se do dana glasanja prijavili lokalnoj izbornoj komisiji radi glasanja van biračkog mesta;
 - 8) rešenje o dodeli mandata odbornika i o popuni upražnjenog odborničkog mesta u skupštini.
-  - (3) Pored odluka iz stava 2. ovog člana lokalna izborna komisija objavljuje i:
+
+<a id="cl2-st3"></a>(3) Pored odluka iz stava 2. ovog člana lokalna izborna komisija objavljuje i:
+
 - 1) izbornu listu kandidata za odbornike;
 - 2) zapisnik o radu biračkog odbora;
 - 3) zapisnik o posmatračima rada biračkog odbora;
 - 4) sva podneta pravna sredstva u sprovođenju izbora (prigovor, zahtev za poništavanje glasanja na biračkom mestu, žalba, odluka po žalbi).
-  - (4) Dokumenta iz stava 2. tač. 1), 3), 4) i 8) i stava 3. tač. 2), 3) i 4) ovog člana objavljuju se kao skenirani dokument u PDF formatu.
-  - (5) Prilozi odluke o obrascima za podnošenje izborne liste kandidata za odbornike, prilozi odluke o obrascima za prijavljivanje domaćih i stranih posmatrača rada organa za sprovođenje izbora za odbornike skupština i dokumenta iz stava 2. tač. 2), 5), 6) i 7) i stava 3. tačka 1) ovog člana objavljuju se u odgovarajućem formatu (WORD ili EXCEL format).
+
+<a id="cl2-st4"></a>(4) Dokumenta iz stava 2. tač. 1), 3), 4) i 8) i stava 3. tač. 2), 3) i 4) ovog člana objavljuju se kao skenirani dokument u PDF formatu.
+
+<a id="cl2-st5"></a>(5) Prilozi odluke o obrascima za podnošenje izborne liste kandidata za odbornike, prilozi odluke o obrascima za prijavljivanje domaćih i stranih posmatrača rada organa za sprovođenje izbora za odbornike skupština i dokumenta iz stava 2. tač. 2), 5), 6) i 7) i stava 3. tačka 1) ovog člana objavljuju se u odgovarajućem formatu (WORD ili EXCEL format).
 
 ###### Član 3 – Dokumenti koje objavljuje skupština
 
@@ -46,7 +50,8 @@ za objavljivanje dokumenata i način njihovog dostavljanja Republičkoj izbornoj
 - 2) odluku o prestanku funkcije ili razrešenju člana ili zamenika člana lokalne izborne komisije;
 - 3) odluku o potvrđivanju mandata odbornika;
 - 4) odluku o konstatovanju prestanka mandata odbornika.
-  - (2) Dokumenta iz stava 1. ovog člana objavljuju se kao skenirani dokument u PDF formatu.
+
+<a id="cl3-st2"></a>(2) Dokumenta iz stava 1. ovog člana objavljuju se kao skenirani dokument u PDF formatu.
 
 ###### Član 4 – Odgovorno lice i obaveze odgovornog lica u vezi sa objavljivanjem odluka lokalne izborne komisije
 

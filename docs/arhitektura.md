@@ -53,6 +53,10 @@ docs/
 ## Identifikatori
 
 `<akt>/cl-<broj>/st-<n>/t-<m>`, npr. `zinp/cl-60/st-2`, `ustav-rs/cl-101/st-1`.
+
+`<n>` je broj stava kako je odštampan u aktu („(2)“, „(21a)“). Ako akt ne štampa brojeve, `<n>` je redni broj
+pasusa koji nije tačka ni podtačka. Kazna u posebnom pasusu („kazniće se …“) pripada stavu iznad sebe; tekst iza tačaka je u
+polju `nastavak`. Napomene o brisanim stavovima su u `napomene_redakcije` i ne pomeraju brojeve.
 Samostalni članovi zakona o izmenama: `<akt>/izm-<broj>-<godina>/cl-<broj>`,
 npr. `zinp/izm-47-2026/cl-17`.
 

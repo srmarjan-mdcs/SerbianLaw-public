@@ -131,8 +131,10 @@ za predlaganje i imenovanje članova i zamenika članova glasačkih odbora
 - 5) ako odnos iz kojeg proističe zabrana postoji između zamenika člana kojeg je predložila poslanička grupa i zamenika člana kojeg je predložio ovlašćeni predlagač, u sastavu glasačkog odbora ne može da bude zamenik člana kojeg je predložio ovlašćeni predlagač;
 - 6) ako odnos iz kojeg proističe zabrana postoji između zamenika člana kojeg je predložila poslanička grupa i člana kojeg je predložio ovlašćeni predlagač, u sastavu glasačkog odbora ne može da bude član kojeg je predložio ovlašćeni predlagač;
 - 7) ako odnos iz kojeg proističe zabrana postoji između člana i zamenika člana kojeg je predložio ovlašćeni predlagač, u sastavu glasačkog odbora ne može da bude zamenik člana;
-  - (4) Kao trenutak predlaganja članova glasačkog odbora uzima se trenutak kada je potkomisija primila predlog poslaničke grupe odnosno ovlašćenog predlagača, za glasačko mesto na kojem se pojavio odnos iz kojeg proističe zabrana.
-  - (5) Koordinator Komisije je ovlašćen da razreši lice u glasačkom odboru koje, primenom kriterijuma iz ovog člana, ne može da bude u glasačkom odboru, ako predlagač nije blagovremeno predložio njegovu zamenu i ako su istekli rokovi iz člana 10. ovog uputstva.
+
+<a id="cl11-st4"></a>(4) Kao trenutak predlaganja članova glasačkog odbora uzima se trenutak kada je potkomisija primila predlog poslaničke grupe odnosno ovlašćenog predlagača, za glasačko mesto na kojem se pojavio odnos iz kojeg proističe zabrana.
+
+<a id="cl11-st5"></a>(5) Koordinator Komisije je ovlašćen da razreši lice u glasačkom odboru koje, primenom kriterijuma iz ovog člana, ne može da bude u glasačkom odboru, ako predlagač nije blagovremeno predložio njegovu zamenu i ako su istekli rokovi iz člana 10. ovog uputstva.
 
 ### III. ZAVRŠNA ODREDBA
 

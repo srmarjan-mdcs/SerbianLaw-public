@@ -60,29 +60,29 @@ o uređenju biračkog mesta i prostorije za glasanje
 
 <a id="cl4-st2"></a>(2) Birački odbor uređuje prostoriju tako da mesta za obavljanje radnji vezanih za sprovođenje glasanja budu postavljena sledećim redosledom:
 
-<a id="cl4-st3"></a>– mesto na kojem član biračkog odbora rukuje UV lampom;
+– mesto na kojem član biračkog odbora rukuje UV lampom;
 
-<a id="cl4-st4"></a>– mesto na kojem se utvrđuje identitet birača;
+– mesto na kojem se utvrđuje identitet birača;
 
-<a id="cl4-st5"></a>– mesto na kojem se nalazi izvod iz biračkog spiska, eventualni spisak naknadnih promena u biračkom spisku odnosno poseban izvod iz biračkog spiska za birače na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije, ako glasaju na tom biračkom mestu;
+– mesto na kojem se nalazi izvod iz biračkog spiska, eventualni spisak naknadnih promena u biračkom spisku odnosno poseban izvod iz biračkog spiska za birače na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije, ako glasaju na tom biračkom mestu;
 
-<a id="cl4-st6"></a>– mesto na kojem član biračkog odbora rukuje sprejom za obeležavanje prsta birača;
+– mesto na kojem član biračkog odbora rukuje sprejom za obeležavanje prsta birača;
 
-<a id="cl4-st7"></a>– mesto na kojem se čuvaju i uručuju glasački listići;
+– mesto na kojem se čuvaju i uručuju glasački listići;
 
-<a id="cl4-st8"></a>– mesto na kojem član biračkog odbora poučava birača o načinu glasanja;
+– mesto na kojem član biračkog odbora poučava birača o načinu glasanja;
 
-<a id="cl4-st9"></a>– mesto za glasanje, na kojem se postavljaju paravani za obezbeđivanje tajnosti glasanja;
+– mesto za glasanje, na kojem se postavljaju paravani za obezbeđivanje tajnosti glasanja;
 
-<a id="cl4-st10"></a>– mesto na kojem se postavlja glasačka kutija;
+– mesto na kojem se postavlja glasačka kutija;
 
-<a id="cl4-st11"></a>– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić.
+– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić.
 
-<a id="cl4-st12"></a>(3) Birački odbor obezbeđuje licima koja prate rad biračkog odbora (posmatračima) odgovarajuće mesto sa koga mogu nesmetano da prate tok glasanja i utvrđivanje rezultata glasanja.
+<a id="cl4-st3"></a>(3) Birački odbor obezbeđuje licima koja prate rad biračkog odbora (posmatračima) odgovarajuće mesto sa koga mogu nesmetano da prate tok glasanja i utvrđivanje rezultata glasanja.
 
-<a id="cl4-st13"></a>(4) Na jednoj od bočnih strana na glasačkoj kutiji lepi se oznaka glasačke kutije, koja je sastavni deo ovog uputstva (Prilog 4).
+<a id="cl4-st4"></a>(4) Na jednoj od bočnih strana na glasačkoj kutiji lepi se oznaka glasačke kutije, koja je sastavni deo ovog uputstva (Prilog 4).
 
-<a id="cl4-st14"></a>(5) Šema uređenja prostorije za glasanje sastavni je deo ovog uputstva (Prilog 5).
+<a id="cl4-st5"></a>(5) Šema uređenja prostorije za glasanje sastavni je deo ovog uputstva (Prilog 5).
 
 ###### Član 5 – Obezbeđivanje tajnosti glasanja
 
@@ -122,49 +122,49 @@ o uređenju biračkog mesta i prostorije za glasanje
 
 <a id="cl8-st1"></a>(1) Ako se istovremeno održavaju izbori za narodne poslanike i izbori za predsednika Republike, birački odbor uređuje biračko mesto i prostoriju u kojoj je biračko mesto tako što ispred prostorije u kojoj je biračko mesto, pored zbirne izborne liste kandidata za narodne poslanike ističe listu kandidata za izbor predsednika Republike, a propisani redosled mesta iz člana 4. stav 2. ovog uputstva dopunjava tako što:
 
-<a id="cl8-st2"></a>– posle mesta na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za narodne poslanike određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za predsednika Republike;
+– posle mesta na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za narodne poslanike određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za predsednika Republike;
 
-<a id="cl8-st3"></a>– posle mesta na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za narodne poslanike određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za predsednika Republike;
+– posle mesta na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za narodne poslanike određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za predsednika Republike;
 
-<a id="cl8-st4"></a>– na mestu na kojem se nalazi glasačka kutija za glasanje na izborima za narodne poslanike postavlja pored nje kutiju za glasanje na izborima za predsednika Republike;
+– na mestu na kojem se nalazi glasačka kutija za glasanje na izborima za narodne poslanike postavlja pored nje kutiju za glasanje na izborima za predsednika Republike;
 
-<a id="cl8-st5"></a>– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić, određuje kao mesto na kojem se taj član biračkog odbora stara i o tome da birač glasačke listiće ubacuje u odgovarajuće glasačke kutije.
+– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić, određuje kao mesto na kojem se taj član biračkog odbora stara i o tome da birač glasačke listiće ubacuje u odgovarajuće glasačke kutije.
 
-<a id="cl8-st6"></a>(2) Na svakoj glasačkoj kutiji lepi se odgovarajuća oznaka glasačke kutije.
+<a id="cl8-st2"></a>(2) Na svakoj glasačkoj kutiji lepi se odgovarajuća oznaka glasačke kutije.
 
-<a id="cl8-st7"></a>(3) Šema uređenja biračkog mesta i prostorije za glasanje sastavni je deo ovog uputstva (Prilozi 6 i 7).
+<a id="cl8-st3"></a>(3) Šema uređenja biračkog mesta i prostorije za glasanje sastavni je deo ovog uputstva (Prilozi 6 i 7).
 
 ###### Član 9 – Istovremeno sprovođenje izbora za narodne poslanike ili izbora za predsednika Republike i izbora za odbornike skupštine jedinice lokalne samouprave
 
 <a id="cl9-st1"></a>(1) Ako se istovremeno sa izborima za narodne poslanike ili izborima za predsednika Republike održavaju i izbori za odbornike skupštine jedinice lokalne samouprave, birački odbor uređuje biračko mesto i prostoriju u kojoj je biračko mesto tako što ispred prostorije u kojoj je biračko mesto, pored zbirne izborne lista kandidata za narodne poslanike ili liste kandidata za izbor predsednika Republike, ističe zbirnu izbornu listu kandidata za odbornike skupštine jedinice lokalne samouprave, a propisani redosled mesta iz člana 4. stav 2. ovog uputstva dopunjava tako što:
 
-<a id="cl9-st2"></a>– posle mesta na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za narodne poslanike ili na izborima za predsednika Republike određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
+– posle mesta na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za narodne poslanike ili na izborima za predsednika Republike određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
 
-<a id="cl9-st3"></a>– posle mesta na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za narodne poslanike ili na izborima za predsednika Republike određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
+– posle mesta na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za narodne poslanike ili na izborima za predsednika Republike određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
 
-<a id="cl9-st4"></a>– na mestu na kojem se nalazi glasačka kutija za glasanje na izborima za narodne poslanike ili na izborima za predsednika Republike postavlja pored nje kutiju za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
+– na mestu na kojem se nalazi glasačka kutija za glasanje na izborima za narodne poslanike ili na izborima za predsednika Republike postavlja pored nje kutiju za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
 
-<a id="cl9-st5"></a>– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić, određuje kao mesto na kojem se taj član biračkog odbora stara i o tome da birač glasačke listiće ubacuje u odgovarajuće glasačke kutije.
+– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić, određuje kao mesto na kojem se taj član biračkog odbora stara i o tome da birač glasačke listiće ubacuje u odgovarajuće glasačke kutije.
 
-<a id="cl9-st6"></a>(2) Na svakoj glasačkoj kutiji lepi se odgovarajuća oznaka glasačke kutije.
+<a id="cl9-st2"></a>(2) Na svakoj glasačkoj kutiji lepi se odgovarajuća oznaka glasačke kutije.
 
-<a id="cl9-st7"></a>(3) Šema uređenja biračkog mesta i prostorije za glasanje je sastavni deo ovog uputstva (Prilozi 8 i 9).
+<a id="cl9-st3"></a>(3) Šema uređenja biračkog mesta i prostorije za glasanje je sastavni deo ovog uputstva (Prilozi 8 i 9).
 
 ###### Član 10 – Istovremeno sprovođenje izbora za narodne poslanike, izbora za predsednika Republike i izbora za odbornike skupštine jedinice lokalne samouprave
 
 <a id="cl10-st1"></a>(1) Ako se istovremeno održavaju izbori za narodne poslanike, izbori za predsednika Republike i izbori za odbornike skupštine jedinice lokalne samouprave, birački odbor uređuje biračko mesto i prostoriju u kojoj je biračko mesto tako što ispred prostorije u kojoj je biračko mesto, pored zbirne izborne liste kandidata za narodne poslanike i liste kandidata za izbor predsednika Republike, ističe zbirnu izbornu listu kandidata za odbornike skupštine jedinice lokalne samouprave, a propisani redosled mesta iz člana 4. stav 2. ovog uputstva dopunjava tako što:
 
-<a id="cl10-st2"></a>– posle mesta na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za narodne poslanike određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za predsednika Republike, a posle njega određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
+– posle mesta na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za narodne poslanike određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za predsednika Republike, a posle njega određuje mesto na kojem se nalazi izvod iz biračkog spiska za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
 
-<a id="cl10-st3"></a>– posle mesta na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za narodne poslanike određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za predsednika Republike, a posle njega određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
+– posle mesta na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za narodne poslanike određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za predsednika Republike, a posle njega određuje mesto na kojem se čuvaju i uručuju glasački listići za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
 
-<a id="cl10-st4"></a>– na mestu na kojem se nalazi glasačka kutija za glasanje na izborima za narodne poslanike postavlja pored nje kutiju za glasanje na izborima za predsednika Republike, a pored nje kutiju za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
+– na mestu na kojem se nalazi glasačka kutija za glasanje na izborima za narodne poslanike postavlja pored nje kutiju za glasanje na izborima za predsednika Republike, a pored nje kutiju za glasanje na izborima za odbornike skupštine jedinice lokalne samouprave;
 
-<a id="cl10-st5"></a>– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić, određuje kao mesto na kojem se taj član biračkog odbora stara i o tome da birač glasačke listiće ubacuje u odgovarajuće glasačke kutije.
+– mesto na kojem se član biračkog odbora stara o tome da birač u glasačku kutiju ubaci presavijeni glasački listić, određuje kao mesto na kojem se taj član biračkog odbora stara i o tome da birač glasačke listiće ubacuje u odgovarajuće glasačke kutije.
 
-<a id="cl10-st6"></a>(2) Na svakoj glasačkoj kutiji lepi se odgovarajuća oznaka glasačke kutije.
+<a id="cl10-st2"></a>(2) Na svakoj glasačkoj kutiji lepi se odgovarajuća oznaka glasačke kutije.
 
-<a id="cl10-st7"></a>(3) Šema uređenja biračkog mesta i prostorije za glasanje sastavni je deo ovog uputstva (Prilozi 10 i 11).
+<a id="cl10-st3"></a>(3) Šema uređenja biračkog mesta i prostorije za glasanje sastavni je deo ovog uputstva (Prilozi 10 i 11).
 
 ### IV. ZAVRŠNA ODREDBA
 

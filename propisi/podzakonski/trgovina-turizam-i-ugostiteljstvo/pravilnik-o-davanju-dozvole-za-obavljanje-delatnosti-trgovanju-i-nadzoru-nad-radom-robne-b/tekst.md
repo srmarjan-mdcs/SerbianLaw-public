@@ -69,49 +69,47 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 1. opšta akta: osnivački akt, statut, pravila poslovanja, tarifnik;
 - 2. dokumentacija o osnivačima:
 
-<a id="cl4-st5"></a>– za pravna lica:
+  – za pravna lica:
 
-<a id="cl4-st6"></a>– obrazac RB – osnivač pravno lice,
+  – obrazac RB – osnivač pravno lice,
 
-<a id="cl4-st7"></a>– izvod iz registra privrednih subjekata,
+  – izvod iz registra privrednih subjekata,
 
-<a id="cl4-st8"></a>– za fizička lica:
+  – za fizička lica:
 
-<a id="cl4-st9"></a>– obrazac RB- osnivač fizičko lice,
+  – obrazac RB- osnivač fizičko lice,
 
-<a id="cl4-st10"></a>– fotokopija lične karte za domaće fizičko lice, odnosno fotokopija pasoša za strano fizičko lice;
-
+  – fotokopija lične karte za domaće fizičko lice, odnosno fotokopija pasoša za strano fizičko lice;
 - 3. dokaz o visini kapitala;
 - 4. izjava o poreklu sredstava, na obrascu RB – poreklo kapitala;
 - 5. dokumentacija o kvalifikacijama i iskustvu članova uprave i to:
 
-<a id="cl4-st11"></a>– odluka nadležnog organa o imenovanju člana uprave sa obrazloženjem,
+  – odluka nadležnog organa o imenovanju člana uprave sa obrazloženjem,
 
-<a id="cl4-st12"></a>– fotokopija lične karte, odnosno fotokopija pasoša za strane državljane,
+  – fotokopija lične karte, odnosno fotokopija pasoša za strane državljane,
 
-<a id="cl4-st13"></a>– poslovna biografija,
+  – poslovna biografija,
 
-<a id="cl4-st14"></a>– dokaz da izabrano lice ne podleže primeni pravnih posledica osude u smislu člana 8. stav 3. tačka 1) Zakona,
+  – dokaz da izabrano lice ne podleže primeni pravnih posledica osude u smislu člana 8. stav 3. tačka 1) Zakona,
 
-<a id="cl4-st15"></a>– izjava imenovanog lica da ispunjava uslove iz člana 8. stav 3. tač. 2) i 3) Zakona,
+  – izjava imenovanog lica da ispunjava uslove iz člana 8. stav 3. tač. 2) i 3) Zakona,
 
-<a id="cl4-st16"></a>– dokaz o zasnivanju radnog odnosa za direktora;
-
+  – dokaz o zasnivanju radnog odnosa za direktora;
 - 6. dokumentacija o kadrovskoj osposobljenosti i ispunjavanju minimalnih tehničkih uslova za rad robne berze:
 
-<a id="cl4-st17"></a>– obrazac RB – kadrovska osposobljenost,
+  – obrazac RB – kadrovska osposobljenost,
 
-<a id="cl4-st18"></a>– dokaz da će berza zaposliti sa punim radnim vremenom odgovarajući broj fizičkih lica sa dozvolom za obavljanje poslova brokera,
+  – dokaz da će berza zaposliti sa punim radnim vremenom odgovarajući broj fizičkih lica sa dozvolom za obavljanje poslova brokera,
 
-<a id="cl4-st19"></a>– organizaciona šema,
+  – organizaciona šema,
 
-<a id="cl4-st20"></a>– dokaz o poslovnom prostoru sa skicom rasporeda prostorija,
+  – dokaz o poslovnom prostoru sa skicom rasporeda prostorija,
 
-<a id="cl4-st21"></a>– izjava o ispunjavanju uslova tehničke opremljenosti sa opisom načina ispunjavanja uslova;
-
+  – izjava o ispunjavanju uslova tehničke opremljenosti sa opisom načina ispunjavanja uslova;
 - 7. program funkcionisanja spot i terminskog tržišta, uključujući vrste poslova, procedure za obavljanje istih i adekvatnu organizacionu strukturu;
 - 8. dokaz o uplaćenim naknadama u skladu sa Pravilnikom o tarifi Komisije.
-  - (5) Podnosioci zahteva dostavljaju dodatnu dokumentaciju po zahtevu Komisije.
+
+<a id="cl4-st5"></a>(5) Podnosioci zahteva dostavljaju dodatnu dokumentaciju po zahtevu Komisije.
 
 ###### Član 5 – Dozvola za obavljanje delatnosti robne berze
 
@@ -119,8 +117,10 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 
 - 1. zahtevu za davanje prethodne saglasnosti na izbor članova uprave, i
 - 2. zahtevu za davanje prethodne saglasnosti na statut, pravila poslovanja i tarifnik.
-  - (2) Zahtevi iz stava (1) ovog člana podnose se na propisanim obrascima – RB član uprave i RB opšta akta.
-  - (3) U slučaju iz stava (1) ovog člana Komisiji se plaća naknada za svaki zahtev pojedinačno u skladu sa odgovarajućim tarifnim brojem propisanim Pravilnikom o tarifi Komisije.
+
+<a id="cl5-st2"></a>(2) Zahtevi iz stava (1) ovog člana podnose se na propisanim obrascima – RB član uprave i RB opšta akta.
+
+<a id="cl5-st3"></a>(3) U slučaju iz stava (1) ovog člana Komisiji se plaća naknada za svaki zahtev pojedinačno u skladu sa odgovarajućim tarifnim brojem propisanim Pravilnikom o tarifi Komisije.
 
 ###### Član 6 – Rešenje o davanju dozvole za obavljanje delatnosti robne berze
 
@@ -143,8 +143,10 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 1. prava i obaveze članova robne berze;
 - 2. profesionalne standarde za zaposlene kod članova robne berze koji posluju na robnoj berzi;
 - 3. pravila koja se odnose na transakcije zaključene na robnoj berzi.
-  - (3) Opšta akta robne berze se objavljuju na internet stranici robne berze i moraju biti istaknuta i dostupna članovima u prostorijama robne berze.
-  - (4) U slučaju izmene opštih akata robne berze, te izmene moraju biti objavljene minimalno sedam dana pre početka njihove primene na internet stranici robne berze kao i na drugi pogodan način kako bi bila dostupna članovima robne berze.
+
+<a id="cl7-st3"></a>(3) Opšta akta robne berze se objavljuju na internet stranici robne berze i moraju biti istaknuta i dostupna članovima u prostorijama robne berze.
+
+<a id="cl7-st4"></a>(4) U slučaju izmene opštih akata robne berze, te izmene moraju biti objavljene minimalno sedam dana pre početka njihove primene na internet stranici robne berze kao i na drugi pogodan način kako bi bila dostupna članovima robne berze.
 
 ###### Član 8 – Statut
 
@@ -216,7 +218,8 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 3. da svako lice koje ima pristup radnoj stanici koja je povezana na informacioni sistem robne berze mora da ima korisničko ime i šifru i dostupnost samo funkcijama koje su neophodne za vršenje posla tog lica, s tim da jedno korisničko ime i šifru može da koristi samo jedno lice;
 - 4. da se u bazu podataka unose samo podaci koji su odobreni i da su u informacioni sistem uneti svi podaci čiji je unos odobren, na način utvrđen aktima robne berze;
 - 5. da se redovno vrši provera tačnosti unetih podataka.
-  - (3) Izvodi iz informacionih sistema robne berze moraju da nose datum i vreme sastavljanja i potpis ovlašćenog lica.
+
+<a id="cl15-st3"></a>(3) Izvodi iz informacionih sistema robne berze moraju da nose datum i vreme sastavljanja i potpis ovlašćenog lica.
 
 ###### Član 16 – Mere za obezbeđivanje kontinuiteta poslovanja
 
@@ -247,9 +250,12 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 
 - 1. transparentna i obavezujuća pravila i postupke za pravično i pravilno trgovanje i efikasno izvršavanje naloga; i
 - 2. procedure kojima se omogućava efikasno i blagovremeno zaključenje i saldiranje transakcija.
-  - (2) Robna berza je dužna da obezbedi da svi članovi mogu istovremeno, ravnopravno i pod jednakim uslovima da imaju jednak pristup informacijama o robi, terminskim ugovorima i brodskom prostoru kojima se trguje.
-  - (3) Robna berza je dužna da obezbedi da svi članovi mogu istovremeno, ravnopravno i pod jednakim uslovima da ispostavljaju naloge za kupovinu, odnosno prodaju kroz informacioni sistem robne berze.
-  - (4) Robna berza pravilima poslovanja bliže propisuje uslove za uključenje i trgovanje tržišnim materijalom i organizaciju trgovanja brodskom prostorom, u skladu sa pravilnikom kojim je propisana minimalna sadržina pravila poslovanja robne berze.
+
+<a id="cl18-st2"></a>(2) Robna berza je dužna da obezbedi da svi članovi mogu istovremeno, ravnopravno i pod jednakim uslovima da imaju jednak pristup informacijama o robi, terminskim ugovorima i brodskom prostoru kojima se trguje.
+
+<a id="cl18-st3"></a>(3) Robna berza je dužna da obezbedi da svi članovi mogu istovremeno, ravnopravno i pod jednakim uslovima da ispostavljaju naloge za kupovinu, odnosno prodaju kroz informacioni sistem robne berze.
+
+<a id="cl18-st4"></a>(4) Robna berza pravilima poslovanja bliže propisuje uslove za uključenje i trgovanje tržišnim materijalom i organizaciju trgovanja brodskom prostorom, u skladu sa pravilnikom kojim je propisana minimalna sadržina pravila poslovanja robne berze.
 
 ### V. TRANSPARENTNOST TRANSAKCIJA
 
@@ -277,21 +283,27 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 2. identifikacionu oznaku robe;
 - 3. cenu; i
 - 4. količinu.
-  - (2) Robna berza je dužna da, za zaključene terminske ugovore, objavljuje najmanje sledeće:
+
+<a id="cl21-st2"></a>(2) Robna berza je dužna da, za zaključene terminske ugovore, objavljuje najmanje sledeće:
+
 - 1. dan zaključenja;
 - 2. identifikacionu oznaku robe;
 - 3. cenu;
 - 4. rok isporuke; i
 - 5. količinu.
-  - (3) Robna berza je dužna da, za zaključene ugovore o korišćenju brodskog prostora, objavljuje najmanje sledeće podatke:
+
+<a id="cl21-st3"></a>(3) Robna berza je dužna da, za zaključene ugovore o korišćenju brodskog prostora, objavljuje najmanje sledeće podatke:
+
 - 1. dan zaključenja;
 - 2. identifikacionu oznaku robe;
 - 3. veličinu prostora;
 - 4. luku utovara i istovara;
 - 5. količinu i vrstu robe koja se transportuje; i
 - 6. ugovorenu cenu.
-  - (4) Informacije iz st. (1)–(3) ovog člana se javno objavljuju na internet stranici robne berze.
-  - (5) Robna berza pravilima poslovanja bliže uređuje podatke koji se objavljuju u smislu st. (1)–(3) ovog člana.
+
+<a id="cl21-st4"></a>(4) Informacije iz st. (1)–(3) ovog člana se javno objavljuju na internet stranici robne berze.
+
+<a id="cl21-st5"></a>(5) Robna berza pravilima poslovanja bliže uređuje podatke koji se objavljuju u smislu st. (1)–(3) ovog člana.
 
 ###### Član 22 – Odlaganje objavljivanja podataka o velikim transakcijama
 
@@ -323,7 +335,9 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 
 - 1. učestvuje u aktivnostima koje mogu dovesti do sukoba interesa; ili
 - 2. na osnovu aktivnosti koju obavlja u ime robne berze ima pristup insajderskim ili drugim poverljivim informacijama koje se odnose na članove i na transakcije.
-  - (2) Robna berza je dužna da obezbedi da:
+
+<a id="cl25-st2"></a>(2) Robna berza je dužna da obezbedi da:
+
 - 1. su sva relevantna lica upoznata sa zabranjenim aktivnostima i merama robne berze u vezi sa ličnim transakcijama i odgovarajućim obaveštavanjima;
 - 2. relevantna lica odmah obaveste robnu berzu o svim ličnim transakcijama;
 - 3. se vode evidencije o svim ličnim transakcijama, a koje moraju uključivati sva odobrenja ili zabrane u vezi sa ličnim transakcijama;
@@ -337,9 +351,9 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 2. da nagovara drugo lice na zaključivanje transakcije tržišnim materijalom i brodskim prostorom;
 - 3. da otkriva drugom licu bilo koje informacije ili mišljenja, osim u okviru redovnog ovlašćenja, ako relevantno lice zna, ili bi trebalo znati, da će takvo postupanje uticati na to drugo lice da:
 
-<a id="cl26-st2"></a>– zaključi transakciju tržišnim materijalom i brodskim prostorom,
+  – zaključi transakciju tržišnim materijalom i brodskim prostorom,
 
-<a id="cl26-st3"></a>– savetuje ili nagovara treće lice na zaključivanje takve transakcije.
+  – savetuje ili nagovara treće lice na zaključivanje takve transakcije.
 
 ###### Član 27 – Zbirni računi i grantna sredstva
 
@@ -376,9 +390,12 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 3. upis promena u Registru privrednih subjekata;
 - 4. zakonom propisan minimalan broj brokera;
 - 5. nastupanje okolnosti na osnovu kojih Komisija povlači saglasnost na izbor člana uprave.
-  - (3) U slučaju promene poslovnog imena društva, robna berza podnosi Komisiji zahtev za davanje saglasnosti na izmene opštih akata.
-  - (4) Uz obaveštenje o promeni sedišta ili adrese, robna berza prilaže dokaz da ispunjava uslove iz čl. 14–16. ovog pravilnika.
-  - (5) Obaveštenja iz st. (2)–(4) ovog člana sadrže opis događaja o kom se daje obaveštenje i datum njegovog nastupanja.
+
+<a id="cl29-st3"></a>(3) U slučaju promene poslovnog imena društva, robna berza podnosi Komisiji zahtev za davanje saglasnosti na izmene opštih akata.
+
+<a id="cl29-st4"></a>(4) Uz obaveštenje o promeni sedišta ili adrese, robna berza prilaže dokaz da ispunjava uslove iz čl. 14–16. ovog pravilnika.
+
+<a id="cl29-st5"></a>(5) Obaveštenja iz st. (2)–(4) ovog člana sadrže opis događaja o kom se daje obaveštenje i datum njegovog nastupanja.
 
 ###### Član 30 – Obaveštenja
 
@@ -390,38 +407,40 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 
 - 1. dnevni izveštaj o izvršenim transakcijama, najkasnije do kraja radnog dana, koji najmanje sadrži sledeće podatke:
 
-<a id="cl31-st2"></a>– identifikacionu oznaku tržišnog materijala i brodskog prostora,
+  – identifikacionu oznaku tržišnog materijala i brodskog prostora,
 
-<a id="cl31-st3"></a>– dan trgovanja,
+  – dan trgovanja,
 
-<a id="cl31-st4"></a>– količinu,
+  – količinu,
 
-<a id="cl31-st5"></a>– cenu po zaključenoj transakciji.
-
+  – cenu po zaključenoj transakciji.
 - 2. mesečni izveštaj za prethodni mesec, do 15. u tekućem mesecu, koji najmanje sadrži sledeće podatke o:
 
-<a id="cl31-st6"></a>– prometu tržišnim materijalom i brodskim prostorom,
+  – prometu tržišnim materijalom i brodskim prostorom,
 
-<a id="cl31-st7"></a>– učešću članova robne berze u prometu,
+  – učešću članova robne berze u prometu,
 
-<a id="cl31-st8"></a>– ostvarenim prihodima i rashodima,
+  – ostvarenim prihodima i rashodima,
 
-<a id="cl31-st9"></a>– iznosu pozicije Kapitala na poslednji dan izveštajnog perioda,
+  – iznosu pozicije Kapitala na poslednji dan izveštajnog perioda,
 
-<a id="cl31-st10"></a>– ukupnom iznosu garantnih sredstava svih članova,
+  – ukupnom iznosu garantnih sredstava svih članova,
 
-<a id="cl31-st11"></a>– upotrebljenom iznosu garantnih sredstava za saldiranje transakcija,
+  – upotrebljenom iznosu garantnih sredstava za saldiranje transakcija,
 
-<a id="cl31-st12"></a>– nadzoru i merama prema članovima robne berze,
+  – nadzoru i merama prema članovima robne berze,
 
-<a id="cl31-st13"></a>– pokrenutim postupcima arbitraže između članova robne berze.
-
+  – pokrenutim postupcima arbitraže između članova robne berze.
 - 3. kvartalni izveštaj za prethodni kvartal, do 15. u mesecu kojim počinje tekući kvartal, a koji najmanje sadrži podatke o potraživanjima i obavezama robne berze (Obrazac SRB–PFI i HOV–PFI);
 - 4. godišnji izveštaj o poslovanju, redovan godišnji finansijski izveštaj i revizorski izveštaj, najkasnije četiri meseca nakon završetka poslovne godine.
-  - (2) Uz godišnji izveštaj o poslovanju robna berza dostavlja i dodatak tom izveštaju koji sadrži podatke propisane ovim pravilnikom za mesečni izveštaj.
-  - (3) Redovan godišnji finansijski izveštaj, godišnji izveštaj o poslovanju i revizorski izveštaj se sastavljaju i objavljuju u skladu sa zakonima kojima se uređuju računovodstvo i revizija i podzakonskim aktima donetim na osnovu tih zakona.
-  - (4) Izveštaje iz stava (3) ovog člana robna berza objavljuje na internet stranici u roku iz stava (1) tačka 4. ovog člana.
-  - (5) Izveštaje iz st. (1) i (2) ovog člana robna berza dostavlja u eksel formatu, a Komisija može propisati obrasce za dostavljanje navedenih izveštaja.
+
+<a id="cl31-st2"></a>(2) Uz godišnji izveštaj o poslovanju robna berza dostavlja i dodatak tom izveštaju koji sadrži podatke propisane ovim pravilnikom za mesečni izveštaj.
+
+<a id="cl31-st3"></a>(3) Redovan godišnji finansijski izveštaj, godišnji izveštaj o poslovanju i revizorski izveštaj se sastavljaju i objavljuju u skladu sa zakonima kojima se uređuju računovodstvo i revizija i podzakonskim aktima donetim na osnovu tih zakona.
+
+<a id="cl31-st4"></a>(4) Izveštaje iz stava (3) ovog člana robna berza objavljuje na internet stranici u roku iz stava (1) tačka 4. ovog člana.
+
+<a id="cl31-st5"></a>(5) Izveštaje iz st. (1) i (2) ovog člana robna berza dostavlja u eksel formatu, a Komisija može propisati obrasce za dostavljanje navedenih izveštaja.
 
 ### VIII. NADZOR
 
@@ -456,7 +475,8 @@ o davanju dozvole za obavljanje delatnosti, trgovanju i nadzoru nad radom robne 
 - 7. robna berza daje posebne uslove članu robne berze čime ga stavlja u privilegovan položaj;
 - 8. robna berza je zloupotrebila sredstva sa namenskog računa ili garantna sredstva članova berze, odnosno ta sredstva je koristila za drugu namenu osim za saldiranje transakcija ili za garanciju dobrog izvršenja transakcija;
 - 9. robna berza ili relevantno lice je izvršilo značajnu povredu odredaba opštih akata robne berze, odredaba Zakona ili ovog pravilnika.
-  - (2) Robna berza ili relevantno lice ima pravo na saslušanje pre nego što Komisija donese rešenje o privremenom ili trajnom oduzimanju dozvole za obavljanje delatnosti robne berze, odnosno rešenje o povlačenju saglasnosti članu uprave.
+
+<a id="cl35-st2"></a>(2) Robna berza ili relevantno lice ima pravo na saslušanje pre nego što Komisija donese rešenje o privremenom ili trajnom oduzimanju dozvole za obavljanje delatnosti robne berze, odnosno rešenje o povlačenju saglasnosti članu uprave.
 
 ### IX. PRELAZNE I ZAVRŠNE ODREDBE
 

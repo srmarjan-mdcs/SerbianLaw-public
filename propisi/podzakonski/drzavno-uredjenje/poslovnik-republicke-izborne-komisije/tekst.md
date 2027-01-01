@@ -74,21 +74,21 @@ Republičke izborne komisije
 
 <a id="cl9-st1"></a>(1) Predsednik Komisije:
 
-<a id="cl9-st2"></a>– predstavlja Komisiju,
+– predstavlja Komisiju,
 
-<a id="cl9-st3"></a>– saziva i predsedava sednicama Komisije,
+– saziva i predsedava sednicama Komisije,
 
-<a id="cl9-st4"></a>– potpisuje akte Komisije,
+– potpisuje akte Komisije,
 
-<a id="cl9-st5"></a>– odobrava službena putovanja u zemlji i inostranstvu,
+– odobrava službena putovanja u zemlji i inostranstvu,
 
-<a id="cl9-st6"></a>– stara se o tome da Komisija svoje poslove obavlja blagovremeno i u skladu sa propisima,
+– stara se o tome da Komisija svoje poslove obavlja blagovremeno i u skladu sa propisima,
 
-<a id="cl9-st7"></a>– stara se o primeni ovog poslovnika i
+– stara se o primeni ovog poslovnika i
 
-<a id="cl9-st8"></a>– obavlja druge poslove utvrđene zakonom i ovim poslovnikom.
+– obavlja druge poslove utvrđene zakonom i ovim poslovnikom.
 
-<a id="cl9-st9"></a>(2) Predsednik Komisije može da ovlasti sekretara Komisije da potpisuje akte Komisije koja se odnose na pitanja operativnog karaktera.
+<a id="cl9-st2"></a>(2) Predsednik Komisije može da ovlasti sekretara Komisije da potpisuje akte Komisije koja se odnose na pitanja operativnog karaktera.
 
 ###### Član 10 – Zamenik predsednika Komisije
 
@@ -304,23 +304,23 @@ Republičke izborne komisije
 
 <a id="cl29-st2"></a>(2) Komisija obezbeđuje javnost rada:
 
-<a id="cl29-st3"></a>– prenosima sednica Komisije i konferencija za medije na veb-prezentaciji Komisije,
+– prenosima sednica Komisije i konferencija za medije na veb-prezentaciji Komisije,
 
-<a id="cl29-st4"></a>– omogućavanjem sredstvima javnog obaveštavanja da prenose sednice Komisije preuzimanjem audio i video signala koji obezbeđuje Komisija,
+– omogućavanjem sredstvima javnog obaveštavanja da prenose sednice Komisije preuzimanjem audio i video signala koji obezbeđuje Komisija,
 
-<a id="cl29-st5"></a>– omogućavanjem akreditovanim predstavnicima sredstava javnog obaveštavanja da prisustvuju sednicama Komisije,
+– omogućavanjem akreditovanim predstavnicima sredstava javnog obaveštavanja da prisustvuju sednicama Komisije,
 
-<a id="cl29-st6"></a>– omogućavanjem zainteresovanim domaćim, stranim i međunarodnim organizacijama i udruženjima (posmatrači) da prate rad Komisije tokom izbornog ili referendumskog postupka,
+– omogućavanjem zainteresovanim domaćim, stranim i međunarodnim organizacijama i udruženjima (posmatrači) da prate rad Komisije tokom izbornog ili referendumskog postupka,
 
-<a id="cl29-st7"></a>– objavljivanjem akata Komisije u „Službenom glasniku Republike Srbije” i na veb-prezentaciji Komisije, u skladu sa zakonom i ovim poslovnikom,
+– objavljivanjem akata Komisije u „Službenom glasniku Republike Srbije” i na veb-prezentaciji Komisije, u skladu sa zakonom i ovim poslovnikom,
 
-<a id="cl29-st8"></a>– objavljivanjem Informatora o radu Komisije i omogućavanjem pristupa informacijama od javnog značaja kojima raspolaže Komisija, u skladu sa zakonom,
+– objavljivanjem Informatora o radu Komisije i omogućavanjem pristupa informacijama od javnog značaja kojima raspolaže Komisija, u skladu sa zakonom,
 
-<a id="cl29-st9"></a>– objavljivanjem informacija o radu Komisije na veb-prezentaciji Komisije i putem društvenih mreža,
+– objavljivanjem informacija o radu Komisije na veb-prezentaciji Komisije i putem društvenih mreža,
 
-<a id="cl29-st10"></a>– izdavanjem saopštenja za javnost, i
+– izdavanjem saopštenja za javnost, i
 
-<a id="cl29-st11"></a>– održavanjem konferencija za medije i davanjem izjava za medije, u skladu sa ovim poslovnikom.
+– održavanjem konferencija za medije i davanjem izjava za medije, u skladu sa ovim poslovnikom.
 
 ###### Član 30 – Predstavnici sredstava javnog obaveštavanja
 

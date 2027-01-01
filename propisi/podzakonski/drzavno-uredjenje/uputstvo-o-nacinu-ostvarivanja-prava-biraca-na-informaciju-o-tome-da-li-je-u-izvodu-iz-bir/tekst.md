@@ -50,10 +50,14 @@ o načinu ostvarivanja prava birača na informaciju o tome da li je u izvodu iz 
 - 2) na Obrascu Z-2 podnosi se zahtev Komisiji za dobijanje informacije o tome da li je u izvodu iz biračkog spiska evidentirano da je birač glasao na izborima na biračkom mestu u inostranstvu;
 - 3) na Obrascu Z-3 podnosi se zahtev lokalnoj izbornoj komisiji za uvid u izvod iz biračkog spiska u cilju provere da li je u izvodu iz biračkog spiska evidentirano da je birač glasao na izborima;
 - 4) na Obrascu Z-4 podnosi se zahtev Komisiji za uvid u izvod iz biračkog spiska u cilju provere da li je u izvodu iz biračkog spiska evidentirano da je birač glasao na izborima na biračkom mestu u inostranstvu.
-  - (3) Obrasci Z-1, Z-2, Z-3 i Z-4 sastavni su deo ovog uputstva.
-  - (4) Lokalna izborna komisija, odnosno Komisija je dužna da postupi po zahtevu koji nije podnet na propisanom obrascu, ako taj zahtev sadrži sve podatke iz stava 1. ovog člana.
-  - (5) Uz zahtev se obavezno prilaže i očitana lična karta, odnosno fotokopija lične karte ili fotokopija pasoša podnosioca zahteva.
-  - (6) Podnosilac zahteva koji usled telesne ili senzorne onesposobljenosti (osoba sa invaliditetom) nije u stanju da svojeručno potpiše zahtev može da se potpiše tako što će na odgovarajuće mesto u zahtevu otisnuti pečat koji sadrži podatke o njegovom ličnom identitetu, odnosno pečat sa ugraviranim potpisom (faksimil).
+
+<a id="cl3-st3"></a>(3) Obrasci Z-1, Z-2, Z-3 i Z-4 sastavni su deo ovog uputstva.
+
+<a id="cl3-st4"></a>(4) Lokalna izborna komisija, odnosno Komisija je dužna da postupi po zahtevu koji nije podnet na propisanom obrascu, ako taj zahtev sadrži sve podatke iz stava 1. ovog člana.
+
+<a id="cl3-st5"></a>(5) Uz zahtev se obavezno prilaže i očitana lična karta, odnosno fotokopija lične karte ili fotokopija pasoša podnosioca zahteva.
+
+<a id="cl3-st6"></a>(6) Podnosilac zahteva koji usled telesne ili senzorne onesposobljenosti (osoba sa invaliditetom) nije u stanju da svojeručno potpiše zahtev može da se potpiše tako što će na odgovarajuće mesto u zahtevu otisnuti pečat koji sadrži podatke o njegovom ličnom identitetu, odnosno pečat sa ugraviranim potpisom (faksimil).
 
 ###### Član 4 – Način podnošenja zahteva
 

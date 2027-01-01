@@ -46,13 +46,13 @@ Ministarstvo poljoprivrede, šumarstva i vodoprivrede Republike Srbije (u daljem
 
 <a id="cl5-st2"></a>(2) Na osnovu karantinskih uslova za pčelinjeg krpelja, pčelinji med koji se izvozi u Kinu:
 
-<a id="cl5-st3"></a>a) u roku od 12 meseci pre izvoza, ne sme biti zvaničnog izveštaja o pojavi pčelinjeg krpelja u radijusu od 5 kilometara oko pčelinjaka; ili
+a) u roku od 12 meseci pre izvoza, ne sme biti zvaničnog izveštaja o pojavi pčelinjeg krpelja u radijusu od 5 kilometara oko pčelinjaka; ili
 
-<a id="cl5-st4"></a>b) mora biti proceđen kroz filter veličine pora manje od 0,42 mm; ili
+b) mora biti proceđen kroz filter veličine pora manje od 0,42 mm; ili
 
-<a id="cl5-st5"></a>c) mora biti zagrevan na temperaturi 50 °C i čuvan na toj temperaturi najmanje 20 minuta, ili
+c) mora biti zagrevan na temperaturi 50 °C i čuvan na toj temperaturi najmanje 20 minuta, ili
 
-<a id="cl5-st6"></a>d) mora biti zamrznut na temperaturi od minus 12 ºC ili manje bar 24 sata, kako bi se pčelinji krpelj i njegova jaja potpuno uništila, te su preduzete neophodne mere za efikasno uklanjanje mrtvih grinja i njenih jaja.
+d) mora biti zamrznut na temperaturi od minus 12 ºC ili manje bar 24 sata, kako bi se pčelinji krpelj i njegova jaja potpuno uništila, te su preduzete neophodne mere za efikasno uklanjanje mrtvih grinja i njenih jaja.
 
 ###### Član 6
 

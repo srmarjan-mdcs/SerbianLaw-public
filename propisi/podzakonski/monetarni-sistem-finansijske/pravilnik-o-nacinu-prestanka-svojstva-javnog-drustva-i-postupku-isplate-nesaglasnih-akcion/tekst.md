@@ -42,12 +42,17 @@ o načinu prestanka svojstva javnog društva i postupku isplate nesaglasnih akci
 - 1. Informacija koja sadrži podatke kojima se dokazuje ispunjenost uslova iz člana 123. stav 2. Zakona;
 - 2. Obaveštenje o pravima akcionara iz člana 3. stav 2. ovog pravilnika (nesaglasnih akcionara) na otkup njihovih akcija i formular zahteva za ostvarivanje tog prava, koji sadrži polja u koja se unosi ime, odnosno poslovno ime akcionara i njegovo prebivalište, odnosno sedište, kao i broj i klasa akcija čiji otkup zahteva;
 - 3. Podaci o knjigovodstvenoj vrednosti akcija i o procenjenoj vrednosti akcija, utvrđeni na dan donošenja odluke o sazivanju sednice skupštine, a u skladu sa zakonom kojim se uređuju privredna društva.
-  - (2) Ako želi da ostvari pravo na otkup njegovih akcija, nesaglasni akcionar dostavlja zahtev iz stava 1. ovog člana po postupku koji propisuje zakon kojim se uređuju privredna društva i to:
+
+<a id="cl4-st2"></a>(2) Ako želi da ostvari pravo na otkup njegovih akcija, nesaglasni akcionar dostavlja zahtev iz stava 1. ovog člana po postupku koji propisuje zakon kojim se uređuju privredna društva i to:
+
 - 1. Na sednici skupštine na kojoj se donosi odluka o isključenju akcija, i to predsedniku skupštine, odnosno licu koga predsedavajući skupštine ovlasti ili
 - 2. U roku od 15 dana od dana zaključenja te sednice skupštine.
-  - (3) Javno društvo je u obavezi da u roku od 60 dana od dana isteka roka iz stava 2. tačka 2. ovog člana, nesaglasnom akcionaru isplati vrednost akcija, koje su predmet zahteva, po knjigovodstvenoj vrednosti odnosno procenjenoj vrednosti ukoliko ja ona viša od knjigovodstvene.
-  - (4) Isplata se vrši u skladu sa pravilima poslovanja Centralnog registra, depoa i kliringa hartija od vrednosti.
-  - (5) Nakon isplate akcionara, a po davanju izjave iz člana 3. stav 3. tačka 2. ovog pravilnika, odluka o povlačenju akcija javnog društva stupa na snagu i ista se, zajedno sa izjavom, dostavlja regulisanom tržištu, odnosno MTP, koji isključuje finansijske instrumente javnog društva sa odgovarajućeg tržišta.
+
+<a id="cl4-st3"></a>(3) Javno društvo je u obavezi da u roku od 60 dana od dana isteka roka iz stava 2. tačka 2. ovog člana, nesaglasnom akcionaru isplati vrednost akcija, koje su predmet zahteva, po knjigovodstvenoj vrednosti odnosno procenjenoj vrednosti ukoliko ja ona viša od knjigovodstvene.
+
+<a id="cl4-st4"></a>(4) Isplata se vrši u skladu sa pravilima poslovanja Centralnog registra, depoa i kliringa hartija od vrednosti.
+
+<a id="cl4-st5"></a>(5) Nakon isplate akcionara, a po davanju izjave iz člana 3. stav 3. tačka 2. ovog pravilnika, odluka o povlačenju akcija javnog društva stupa na snagu i ista se, zajedno sa izjavom, dostavlja regulisanom tržištu, odnosno MTP, koji isključuje finansijske instrumente javnog društva sa odgovarajućeg tržišta.
 
 ###### Član 4a
 
@@ -61,7 +66,8 @@ o načinu prestanka svojstva javnog društva i postupku isplate nesaglasnih akci
 
 - 1. odgovarajuću odluku nadležnog organa društva kojom se konstatuje ispunjenost uslova za prestanak statusa javnog društva i imenuje lice koje je ovlašćeno da podnese Komisiji odgovarajući zahtev za brisanje iz registra;
 - 2. Odgovarajući akt organizatora tržišta o isključenju hartija od vrednosti, kao i drugu dokumentaciju kojom se dokazuje ispunjenost uslova za brisanje iz registra.*
-  - (3) Komisija, na osnovu podnetog zahteva i propisane dokumentacije donosi rešenje o brisanju društva iz Registra, a na osnovu utvrđene ispunjenosti uslova za prestanak statusa javnog društva.
+
+<a id="cl5-st3"></a>(3) Komisija, na osnovu podnetog zahteva i propisane dokumentacije donosi rešenje o brisanju društva iz Registra, a na osnovu utvrđene ispunjenosti uslova za prestanak statusa javnog društva.
 
 ###### Član 6
 

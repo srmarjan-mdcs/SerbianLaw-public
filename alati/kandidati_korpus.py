@@ -38,6 +38,8 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "alati"))
+from ingest import delovi_stava  # noqa: E402
 IZLAZ = ROOT / "kolizije" / "kandidati-korpus.json"
 
 PRAG_SLICNOSTI = 0.55      # TF-IDF kosinus; ispod toga stavovi retko uređuju isto pitanje
@@ -273,7 +275,7 @@ def odredbe_akta(clanovi: list[dict]) -> tuple[list[tuple[str, str]], int]:
             prilog += len(svi) - p
             svi = svi[:p]
         for st in svi:
-            tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
+            tekst = " ".join(delovi_stava(st))
             if (len(tekst) < MIN_DUZINA or kazneni(c, tekst) or _PRELAZNO.search(c.get("glava") or "")
                     or _ZAVRSNO_STAV.search(tekst)):
                 continue

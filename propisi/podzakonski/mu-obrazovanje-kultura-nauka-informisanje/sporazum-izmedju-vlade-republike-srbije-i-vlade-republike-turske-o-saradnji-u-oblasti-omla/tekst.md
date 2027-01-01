@@ -35,8 +35,10 @@ Vlada Republike Srbije i Vlada Republike Turske (u daljem tekstu: Strane), vođe
 
 - 1) Četvoročlanu delegaciju vladinih zvaničnika, koji rade u javnoj administraciji na omladinskim i sportskim pitanjima i stručnjaka koji rade u oblasti omladine i sporta kako bi se upoznali sa omladinskim i sportskim politikama, omladinskim i sportskim razvojnim programima i omladinskim i sportskim organizacijama druge Strane; i
 - 2) Četvoročlanu delegaciju nevladinih omladinskih organizacija i sportskih organizacija kako bi se upoznali sa omladinskim i sportskim organizacijama i omladinskim i sportskim razvojnim programima i učestvovali u omladinskim i sportskim događajima organizovanim u obe zemlje.
-  - (2) Sastanci iz čl. 2. i 3. biće organizovani jednom godišnje, recipročno na teritorijama zemalja obe Strane, a neće trajati duže od tri (3) dana.
-  - (3) Razmena ovih delegacija iz člana 2. zavisiće od potencijalnih događaja organizovanih u svakoj od zemalja i interesovanja svake od strana da u njima učestvuje, kao i od raspoloživih finansijskih sredstava alociranih u ovu svrhu iz godišnjeg budžeta.
+
+<a id="cl5-st2"></a>(2) Sastanci iz čl. 2. i 3. biće organizovani jednom godišnje, recipročno na teritorijama zemalja obe Strane, a neće trajati duže od tri (3) dana.
+
+<a id="cl5-st3"></a>(3) Razmena ovih delegacija iz člana 2. zavisiće od potencijalnih događaja organizovanih u svakoj od zemalja i interesovanja svake od strana da u njima učestvuje, kao i od raspoloživih finansijskih sredstava alociranih u ovu svrhu iz godišnjeg budžeta.
 
 ###### Član 6
 

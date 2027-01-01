@@ -50,17 +50,17 @@ Sporazumeli su se o sledećem:
 
 <a id="cl3-st1"></a>(1) Strane unapređuju razmenu informacija i iskustva o:
 
-<a id="cl3-st2"></a>a. Odredbama zakona i propisima u vezi sa različitim oblicima kriminala navedenih u članu 2;
+a. Odredbama zakona i propisima u vezi sa različitim oblicima kriminala navedenih u članu 2;
 
-<a id="cl3-st3"></a>b. Krivičnim delima koja su izvršena ili nezakonitim aktivnostima koje su sprovedene na teritorijama njihovih država od strane državljana druge Strane;
+b. Krivičnim delima koja su izvršena ili nezakonitim aktivnostima koje su sprovedene na teritorijama njihovih država od strane državljana druge Strane;
 
-<a id="cl3-st4"></a>v. Posebnim istražnim tehnikama poput kontrolisane isporuke, prismotre i prikrivenih operacija;
+v. Posebnim istražnim tehnikama poput kontrolisane isporuke, prismotre i prikrivenih operacija;
 
-<a id="cl3-st5"></a>g. Programima sprečavanja kriminala; i
+g. Programima sprečavanja kriminala; i
 
-<a id="cl3-st6"></a>d. Ostalim aspektima od zajedničkog interesa u cilju sprečavanja i borbe protiv teških oblika kriminala.
+d. Ostalim aspektima od zajedničkog interesa u cilju sprečavanja i borbe protiv teških oblika kriminala.
 
-<a id="cl3-st7"></a>(2) Strane zajedno odlučuju o organizaciji seminara ili kurseva obuke u cilju razmene informacija i iskustva.
+<a id="cl3-st2"></a>(2) Strane zajedno odlučuju o organizaciji seminara ili kurseva obuke u cilju razmene informacija i iskustva.
 
 ###### Član 4
 
@@ -68,25 +68,25 @@ Sporazumeli su se o sledećem:
 
 <a id="cl4-st2"></a>(2) Zahtev sadrži:
 
-<a id="cl4-st3"></a>a. Detalje o nadležnom organu koji traži saradnju uz navođenje, ukoliko je poznato, koji organ prima zahtev;
+a. Detalje o nadležnom organu koji traži saradnju uz navođenje, ukoliko je poznato, koji organ prima zahtev;
 
-<a id="cl4-st4"></a>b. Ukoliko je moguće, kratak pregled okolnosti slučaja vezanog za zahtev;
+b. Ukoliko je moguće, kratak pregled okolnosti slučaja vezanog za zahtev;
 
-<a id="cl4-st5"></a>v. U meri u kojoj je to moguće, detalje vezane za tražene informacije;
+v. U meri u kojoj je to moguće, detalje vezane za tražene informacije;
 
-<a id="cl4-st6"></a>g. Dalje informacije koje bi mogle biti od značaja za dostavljanje odgovora na zahtev za saradnju;
+g. Dalje informacije koje bi mogle biti od značaja za dostavljanje odgovora na zahtev za saradnju;
 
-<a id="cl4-st7"></a>d. Svrhu i razloge zahteva;
+d. Svrhu i razloge zahteva;
 
-<a id="cl4-st8"></a>đ. Datum do kada je informacija potrebna.
+đ. Datum do kada je informacija potrebna.
 
-<a id="cl4-st9"></a>(3) Ukoliko se zahtev za saradnju odnosi na informacije koje sadrže podatke o ličnosti, nadležni organi Strana se obavezuju da će obezbediti nivo zaštite podataka o ličnosti u skladu sa „Konvencijom o zaštiti lica u odnosu na automatsku obradu ličnih podataka”.
+<a id="cl4-st3"></a>(3) Ukoliko se zahtev za saradnju odnosi na informacije koje sadrže podatke o ličnosti, nadležni organi Strana se obavezuju da će obezbediti nivo zaštite podataka o ličnosti u skladu sa „Konvencijom o zaštiti lica u odnosu na automatsku obradu ličnih podataka”.
 
-<a id="cl4-st10"></a>(4) U cilju obezbeđivanja blagovremene i delotvorne komunikacije, sledeći organi/jedinice postupaju kao predstavnici Strana:
+<a id="cl4-st4"></a>(4) U cilju obezbeđivanja blagovremene i delotvorne komunikacije, sledeći organi/jedinice postupaju kao predstavnici Strana:
 
-<a id="cl4-st11"></a>Za Ministarstvo unutrašnjih poslova Republike Srbije: Direkcija policije;
+Za Ministarstvo unutrašnjih poslova Republike Srbije: Direkcija policije;
 
-<a id="cl4-st12"></a>Za Ministarstvo unutrašnjih poslova Republike Finske: Nacionalni odbor policije.
+Za Ministarstvo unutrašnjih poslova Republike Finske: Nacionalni odbor policije.
 
 ###### Član 5
 

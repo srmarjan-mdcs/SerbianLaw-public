@@ -21,6 +21,8 @@ import json
 import re
 from pathlib import Path
 
+from ingest import delovi_stava
+
 IME = "istorija.json"
 
 
@@ -34,7 +36,7 @@ def _tacka(t: dict) -> tuple:
 
 def otisak_clana(c: dict) -> tuple:
     """Ono što čini tekst člana: naslov, stavovi, tačke i podtačke (bez glave i identifikatora)."""
-    return (_n(c.get("naslov")), tuple((_n(s["tekst"]), tuple(_tacka(t) for t in s["tacke"])) for s in c["stavovi"]))
+    return (_n(c.get("naslov")), tuple((_n(s["tekst"]), tuple(_tacka(t) for t in s["tacke"]), *([_n(s["nastavak"])] if s.get("nastavak") else [])) for s in c["stavovi"]))
 
 
 def uporedi(stari: dict, novi: dict) -> dict[str, list[str]]:
@@ -173,7 +175,7 @@ def verzije_odredaba(ist: dict, novi: dict) -> tuple[dict[str, list[dict]], dict
         ostaje, prestaje = delovi(zamena(k)), v[redni[c["zamenila"]]]["vazi_od"]
         for s in c["clan"]["stavovi"]:
             ranije.setdefault(s["id"], []).append(
-                {**red, "nema_od": None if s["id"] in ostaje else prestaje, "tekst": "\n".join([s["tekst"]] + [t["tekst"] for t in s["tacke"]])})
+                {**red, "nema_od": None if s["id"] in ostaje else prestaje, "tekst": "\n".join(delovi_stava(s))})
             for t in s["tacke"]:
                 ranije.setdefault(t["id"], []).append(
                     {**red, "nema_od": None if t["id"] in ostaje else prestaje, "tekst": t["tekst"]})

@@ -38,9 +38,13 @@ za rad glasačkog odbora prilikom sprovođenja glasanja na republičkom referend
 - 8) dostavlja potkomisiji podatke o izlaznosti glasača, ako je glasačko mesto određeno za dostavljanje tih podataka;
 - 9) predaje glasački materijal potkomisiji posle glasanja;
 - 10) obavlja i druge poslove u skladu sa uputstvima Republičke izborne komisije (u daljem tekstu: Komisija).
-  - (2) Izuzetno od stava 1. tač. 1) i 9) ovog člana glasački odbori u inostranstvu glasački materijal preuzimaju od Komisije, odnosno predaju Komisiji.
-  - (3) Pored poslova iz stava 1. ovog člana, glasački odbor je dužan da glasaču koji se kreće uz pomoć psa vodiča i ima odgovarajuću ispravu za kretanje uz pomoć psa vodiča, omogući slobodan pristup objektu u kojem je glasačko mesto i samom glasačkom mestu, kao objektu u javnoj upotrebi, u skladu sa zakonom kojim je uređeno kretanje uz pomoć psa vodiča.
-  - (4) Pod odgovarajućom ispravom za kretanje uz pomoć psa vodiča smatra se:
+
+<a id="cl3-st2"></a>(2) Izuzetno od stava 1. tač. 1) i 9) ovog člana glasački odbori u inostranstvu glasački materijal preuzimaju od Komisije, odnosno predaju Komisiji.
+
+<a id="cl3-st3"></a>(3) Pored poslova iz stava 1. ovog člana, glasački odbor je dužan da glasaču koji se kreće uz pomoć psa vodiča i ima odgovarajuću ispravu za kretanje uz pomoć psa vodiča, omogući slobodan pristup objektu u kojem je glasačko mesto i samom glasačkom mestu, kao objektu u javnoj upotrebi, u skladu sa zakonom kojim je uređeno kretanje uz pomoć psa vodiča.
+
+<a id="cl3-st4"></a>(4) Pod odgovarajućom ispravom za kretanje uz pomoć psa vodiča smatra se:
+
 - 1) dokaz o stečenim znanjima, sposobnostima i veštinama za kretanje sa psom vodičem – za osobu koja se kreće uz pomoć psa vodiča;
 - 2) dokaz o završenoj obuci – za psa vodiča.
 
@@ -131,8 +135,10 @@ za rad glasačkog odbora prilikom sprovođenja glasanja na republičkom referend
 - 2) u prisustvu tog glasača glasački odbor proverava da li je glasačka kutija ispravna i prazna;
 - 3) popunjava se kontrolni list, koji potpisuju svi članovi glasačkog odbora i glasač koji je prvi došao na glasačko mesto;
 - 4) u prisustvu prvog glasača, kontrolni list se ubacuje u glasačku kutiju, koja se nakon toga zatvara i pečati jemstvenikom i pečatnim voskom.
-  - (4) Kada se obave sve radnje navedene u stavu 3. ovog člana, prvom glasaču će se omogućiti da glasa.
-  - (5) Sve izvršene radnje konstatuju se u zapisniku o radu glasačkog odbora.
+
+<a id="cl11-st4"></a>(4) Kada se obave sve radnje navedene u stavu 3. ovog člana, prvom glasaču će se omogućiti da glasa.
+
+<a id="cl11-st5"></a>(5) Sve izvršene radnje konstatuju se u zapisniku o radu glasačkog odbora.
 
 ### VI. SPROVOĐENJE GLASANJA
 

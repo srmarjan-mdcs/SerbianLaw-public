@@ -123,7 +123,8 @@ za utvrđivanje rezultata republičkog referenduma
 - 3) nevažeće glasačke listiće stavlja u poseban koverat koji pečati i na kojem ispisuje da su u njemu nevažeći glasački listići;
 - 4) sve važeće glasačke listiće stavlja u poseban koverat koji pečati i na kojem ispisuje da su u njemu važeći glasački listići;
 - 5) potvrde o izbornom pravu za glasanje van glasačkog mesta stavlja u poseban koverat koji pečati i na kojem ispisuje da su u njemu potvrde o izbornom pravu za glasanje van glasačkog mesta.
-  - (2) Na svim kovertama iz stava 1. ovog člana obavezno treba da bude naveden i naziv opštine/grada i broj glasačkog mesta.
+
+<a id="cl12-st2"></a>(2) Na svim kovertama iz stava 1. ovog člana obavezno treba da bude naveden i naziv opštine/grada i broj glasačkog mesta.
 
 ###### Član 13
 
@@ -203,7 +204,8 @@ za utvrđivanje rezultata republičkog referenduma
 - 2) ne dobije zapisnik o radu glasačkog odbora;
 - 3) dostavljeni zapisnik o radu glasačkog odbora nije potpisao nijedan član glasačkog odbora;
 - 4) postoje grube i neotklonjive logičko-računske greške u popunjavanju zapisnika o radu glasačkog odbora koje se nisu mogle otkloniti ni nakon uvida u celokupni glasački materijal sa glasačkog mesta.
-  - (2) Obrazac rešenja iz stava 1. ovog člana (Obrazac RG-5) sastavni je deo ovog uputstva.
+
+<a id="cl22-st2"></a>(2) Obrazac rešenja iz stava 1. ovog člana (Obrazac RG-5) sastavni je deo ovog uputstva.
 
 ###### Član 23 – Poništavanje glasanja na glasačkom mestu po službenoj dužnosti
 
@@ -213,7 +215,8 @@ za utvrđivanje rezultata republičkog referenduma
 - 2) da je glasački odbor omogućio da glasa lice koje nije upisano u izvod iz biračkog spiska;
 - 3) da u glasačkoj kutiji nema kontrolnog lista za proveru ispravnosti glasačke kutije, odnosno da nije popunjen ili da ga nije potpisao prvi glasač i bar jedan član glasačkog odbora;
 - 4) da je zbir broja neupotrebljenih glasačkih listića i broja glasačkih listića u glasačkoj kutiji veći od broja glasačkih listića koje je primio glasački odbor.
-  - (2) Obrazac rešenja iz stava 1. ovog člana (Obrazac RG-6) sastavni je deo ovog uputstva.
+
+<a id="cl23-st2"></a>(2) Obrazac rešenja iz stava 1. ovog člana (Obrazac RG-6) sastavni je deo ovog uputstva.
 
 ###### Član 24 – Izveštaj o rezultatima glasanja na teritoriji jedinice lokalne samouprave
 
@@ -223,25 +226,25 @@ za utvrđivanje rezultata republičkog referenduma
 
 <a id="cl24-st3"></a>(3) Izveštaj iz stava 1. ovog člana obavezno sadrži:
 
-<a id="cl24-st4"></a>– broj glasačkih mesta na kojima je sprovedeno glasanje;
+– broj glasačkih mesta na kojima je sprovedeno glasanje;
 
-<a id="cl24-st5"></a>– ukupan broj glasača upisanih u izvode iz biračkog spiska, eventualne spiskove naknadnih promena u biračkom spisku i eventualnom posebnom izvodu iz biračkog spiska;
+– ukupan broj glasača upisanih u izvode iz biračkog spiska, eventualne spiskove naknadnih promena u biračkom spisku i eventualnom posebnom izvodu iz biračkog spiska;
 
-<a id="cl24-st6"></a>– ukupan broj glasača koji je glasao;
+– ukupan broj glasača koji je glasao;
 
-<a id="cl24-st7"></a>– ukupan broj glasačkih listića primljenih na glasačkim mestima;
+– ukupan broj glasačkih listića primljenih na glasačkim mestima;
 
-<a id="cl24-st8"></a>– ukupan broj neupotrebljenih glasačkih listića;
+– ukupan broj neupotrebljenih glasačkih listića;
 
-<a id="cl24-st9"></a>– ukupan broj upotrebljenih glasačkih listića (ukupan broj glasačkih listića koji se nalazio u glasačkim kutijama);
+– ukupan broj upotrebljenih glasačkih listića (ukupan broj glasačkih listića koji se nalazio u glasačkim kutijama);
 
-<a id="cl24-st10"></a>– ukupan broj nevažećih glasačkih listića;
+– ukupan broj nevažećih glasačkih listića;
 
-<a id="cl24-st11"></a>– ukupan broj važećih glasačkih listića;
+– ukupan broj važećih glasačkih listića;
 
-<a id="cl24-st12"></a>– ukupan broj glasača koji su se izjasnili zaokruživanjem odgovora „ZA” odnosno „DA”;
+– ukupan broj glasača koji su se izjasnili zaokruživanjem odgovora „ZA” odnosno „DA”;
 
-<a id="cl24-st13"></a>– ukupan broj glasača koji su se izjasnili zaokruživanjem odgovora „PROTIV” odnosno „NE”.
+– ukupan broj glasača koji su se izjasnili zaokruživanjem odgovora „PROTIV” odnosno „NE”.
 
 ###### Član 25
 

@@ -133,7 +133,7 @@ ZAKLJUČILE SU OVAJ SPORAZUM:
 - 7. ispitivanje i odobravanje plana vrednovanja kako je navedeno u članu 57. stav 2. Okvirnih sporazuma;
 - 8. ispitivanje i odobravanje godišnjih i završnih izveštaja o sprovođenju kako je navedeno u članu 80. Okvirnih sporazuma;
 
-<a id="cl9-st5"></a>Poslovnik usvaja Zajednički odbor za praćenje na svom prvom sastanku.
+Poslovnik usvaja Zajednički odbor za praćenje na svom prvom sastanku.
 
 ###### Član 10 – Zajednički tehnički sekretarijat
 
@@ -225,29 +225,29 @@ ZAKLJUČILE SU OVAJ SPORAZUM:
 
 <a id="cl17-st4"></a>(4) Izradu relevantne dokumentacije (koja sadrži Pozive za dostavljanje predloga projekata kao dokumenta, smernice za podnosioce zahteva sa relevantnim aneksima i obrascima zahteva) obezbeđuje Telo za ugovaranje; Tela za PGS Srbije i Crne Gore su neposredno uključena i obezbeđuju sve relevantne informacije u pogledu tehničkih aspekata navedene dokumentacije. Telo za ugovaranje i oba Tela za prekograničnu saradnju takođe su odgovorna za obezbeđivanje svih posebnih odredaba za dati postupak u koje će možda biti potrebno uključiti u smernice za podnosioce zahteva i u anekse, obrasce zahteva ili nacrte ugovora koje se na njih odnose, s obzirom na prirodu Programa. Takve posebne odredbe mogu da uključe, ali se nužno ne ograničavaju na:
 
-<a id="cl17-st5"></a>– Zahtevanje od podnosilaca zahteva da u svoje predloge uključe i postave ciljeve za indikatore na programskom nivou, pri čemu informacije o tim indikatorima treba da budu prikupljene na programskom nivou od strane Zajedničkog tehničkog sekretarijata za potrebe praćenja;
+– Zahtevanje od podnosilaca zahteva da u svoje predloge uključe i postave ciljeve za indikatore na programskom nivou, pri čemu informacije o tim indikatorima treba da budu prikupljene na programskom nivou od strane Zajedničkog tehničkog sekretarijata za potrebe praćenja;
 
-<a id="cl17-st6"></a>– Zahtevanje od glavnih korisnika da redovno podnose Zajedničkom tehničkom sekretarijatu izveštaje o napretku (pored izveštaja koje treba da podnose Telu za ugovaranje zajedno sa zahtevima za plaćanje).
+– Zahtevanje od glavnih korisnika da redovno podnose Zajedničkom tehničkom sekretarijatu izveštaje o napretku (pored izveštaja koje treba da podnose Telu za ugovaranje zajedno sa zahtevima za plaćanje).
 
-<a id="cl17-st7"></a>– Zahtevanje da se podnose izveštaji o verifikaciji troškova za sve ugovore o dodeli bespovratnih sredstava, bez obzira na iznos sredstava, kao i za sve periodične finansijske izvještaje.
+– Zahtevanje da se podnose izveštaji o verifikaciji troškova za sve ugovore o dodeli bespovratnih sredstava, bez obzira na iznos sredstava, kao i za sve periodične finansijske izvještaje.
 
-<a id="cl17-st8"></a>– Informacije o modalitetima za umanjenje iznosa budućih plaćanja prema dospelim iznosima, u slučaju da glavni korisnik nije izvršio postupak povraćaja viška uplaćenih sredstava
+– Informacije o modalitetima za umanjenje iznosa budućih plaćanja prema dospelim iznosima, u slučaju da glavni korisnik nije izvršio postupak povraćaja viška uplaćenih sredstava
 
-<a id="cl17-st9"></a>(5) Nakon objavljivanja poziva za dostavljanje predloga projekata, širenje informacija prvenstveno obezbeđuje Telo za ugovaranje uz podršku Zajedničkog tehničkog sekretarijata po potrebi; on je takođe odgovoran za obezbeđivanje podrške potencijalnim podnosiocima zahteva. Dužnosti i relevantni postupci sadržani su u Priručniku Zajedničkog tehničkog sekretarijata.
+<a id="cl17-st5"></a>(5) Nakon objavljivanja poziva za dostavljanje predloga projekata, širenje informacija prvenstveno obezbeđuje Telo za ugovaranje uz podršku Zajedničkog tehničkog sekretarijata po potrebi; on je takođe odgovoran za obezbeđivanje podrške potencijalnim podnosiocima zahteva. Dužnosti i relevantni postupci sadržani su u Priručniku Zajedničkog tehničkog sekretarijata.
 
-<a id="cl17-st10"></a>(6) U skladu sa članom 76. stav 4. tačka a) Okvirnih sporazuma, članove odbora za vrednovanje sa pravom glasa, čiji broj treba da bude neparan, predlaže Telu za ugovaranje Rukovodilac Tela za prekograničnu saradnju Srbije nakon konsultacija sa rukovodiocima Operativnih struktura Republike Srbije i Crne Gore i sa Telom za prekograničnu saradnju Crne Gore; potrebno je da postoji jedan član više sa pravom glasa iz Crne Gore u odnosu na broj članova sa pravom glasa iz Republike Srbije. Predsedavajućeg i sekretara odbora za vrednovanje predlaže Telo za ugovaranje. Pre imenovanja, potrebno je potvrditi da svi članovi sa pravom glasa i bez njega 1) poseduju odgovarajuće kvalifikacije (uključujući dobro znanje engleskog jezika i dovoljno tehničko znanje potrebno za davanje sadržajnog mišljenja o zahtevima), i 2) stoje na raspolaganju tokom perioda vremenski planiranog za evaluaciju. Završno odobravanje sastava odbora za vrednovanje vrši Telo za ugovaranje. Pored toga, ako smatra da je to potrebno, Telo za ugovaranje može da angažuje spoljne ocenjivače za potrebe ocenjivanja predloga projekata.
+<a id="cl17-st6"></a>(6) U skladu sa članom 76. stav 4. tačka a) Okvirnih sporazuma, članove odbora za vrednovanje sa pravom glasa, čiji broj treba da bude neparan, predlaže Telu za ugovaranje Rukovodilac Tela za prekograničnu saradnju Srbije nakon konsultacija sa rukovodiocima Operativnih struktura Republike Srbije i Crne Gore i sa Telom za prekograničnu saradnju Crne Gore; potrebno je da postoji jedan član više sa pravom glasa iz Crne Gore u odnosu na broj članova sa pravom glasa iz Republike Srbije. Predsedavajućeg i sekretara odbora za vrednovanje predlaže Telo za ugovaranje. Pre imenovanja, potrebno je potvrditi da svi članovi sa pravom glasa i bez njega 1) poseduju odgovarajuće kvalifikacije (uključujući dobro znanje engleskog jezika i dovoljno tehničko znanje potrebno za davanje sadržajnog mišljenja o zahtevima), i 2) stoje na raspolaganju tokom perioda vremenski planiranog za evaluaciju. Završno odobravanje sastava odbora za vrednovanje vrši Telo za ugovaranje. Pored toga, ako smatra da je to potrebno, Telo za ugovaranje može da angažuje spoljne ocenjivače za potrebe ocenjivanja predloga projekata.
 
-<a id="cl17-st11"></a>(7) U skladu sa članom 78. stav 8. tačka b) Okvirnih sporazuma, Telo za ugovaranje podnosi na savetodavno mišljenje Zajedničkom odboru za praćenje preliminarni spisak operacija koje će biti odabrane (tj. pre konačne odluke o dodeli bespovratnih sredstava). Svaki član Zajedničkog odbora za praćenje koji je u sukobu interesa u pogledu operacije koja je uključena na spisak, izuzima se iz razmatranja te operacije; ova odredba je naročito uključena u Izjave o nepristrasnosti i poverljivosti koje potpisuje svaki član Zajedničkog odbora za praćenje.
+<a id="cl17-st7"></a>(7) U skladu sa članom 78. stav 8. tačka b) Okvirnih sporazuma, Telo za ugovaranje podnosi na savetodavno mišljenje Zajedničkom odboru za praćenje preliminarni spisak operacija koje će biti odabrane (tj. pre konačne odluke o dodeli bespovratnih sredstava). Svaki član Zajedničkog odbora za praćenje koji je u sukobu interesa u pogledu operacije koja je uključena na spisak, izuzima se iz razmatranja te operacije; ova odredba je naročito uključena u Izjave o nepristrasnosti i poverljivosti koje potpisuje svaki član Zajedničkog odbora za praćenje.
 
-<a id="cl17-st12"></a>(8) Telo za ugovaranje finalizuje spisak operacija koje će biti odabrane, uzimajući u obzir savetodavno mišljenje Zajedničkog odbora za praćenje i donosi konačnu odluku o dodeli bespovratnih sredstava. Ono naknadno zaključuje ugovore o dodeli bespovratnih sredstava sa glavnim korisnicima odabranih operacija.
+<a id="cl17-st8"></a>(8) Telo za ugovaranje finalizuje spisak operacija koje će biti odabrane, uzimajući u obzir savetodavno mišljenje Zajedničkog odbora za praćenje i donosi konačnu odluku o dodeli bespovratnih sredstava. Ono naknadno zaključuje ugovore o dodeli bespovratnih sredstava sa glavnim korisnicima odabranih operacija.
 
-<a id="cl17-st13"></a>(9) Kao što predviđa član 70. stav 3. Okvirnih sporazuma, operacije se, izuzetno, mogu odabrati van poziva za dostavljanje predloga projekata, u kom slučaju ih je potrebno jasno utvrditi u samom Programu; relevantni postupci su navedeni u odeljku 5. Programskog dokumenta. Kada Operativne strukture identifikuju jednu takvu operaciju i kada obave konsultacije sa Zajedničkim odborom za praćenje, Program bi morao da se izmeni na odgovarajući način, prema članu 16. ovog sporazuma. Tada se zaključuje ugovor između Tela za ugovaranje i vodećeg korisnika.
+<a id="cl17-st9"></a>(9) Kao što predviđa član 70. stav 3. Okvirnih sporazuma, operacije se, izuzetno, mogu odabrati van poziva za dostavljanje predloga projekata, u kom slučaju ih je potrebno jasno utvrditi u samom Programu; relevantni postupci su navedeni u odeljku 5. Programskog dokumenta. Kada Operativne strukture identifikuju jednu takvu operaciju i kada obave konsultacije sa Zajedničkim odborom za praćenje, Program bi morao da se izmeni na odgovarajući način, prema članu 16. ovog sporazuma. Tada se zaključuje ugovor između Tela za ugovaranje i vodećeg korisnika.
 
-<a id="cl17-st14"></a>(10) Ako prethodne kontrole aktivnosti preduzetih u pozivima za dostavljanje predloga projekata i dodeli bespovratnih sredstava treba da obavi Delegacija Evropske unije u Republici Srbiji, u skladu sa članom 50. stav 1. Okvirnog sporazuma Republike Srbije i prema odredbama sadržanim u Finansijskom sporazumu ili sporazumima kojima se finansiraju ti pozivi za dostavljanje predloga projekata, Telo za ugovaranje je odgovorno za slanje zvanične dokumentacije Delegaciji i za prijem zvaničnih komentara od Delegacije. Ono treba na odgovarajući način da informiše relevantna tela Upravljačke strukture i obe Operativne strukture; sa druge strane, ove strukture treba da obezbede blagovremenu podršku u slučaju kada su potrebni ulazni podaci sa njihove strane za razmatranje komentara Delegacije.
+<a id="cl17-st10"></a>(10) Ako prethodne kontrole aktivnosti preduzetih u pozivima za dostavljanje predloga projekata i dodeli bespovratnih sredstava treba da obavi Delegacija Evropske unije u Republici Srbiji, u skladu sa članom 50. stav 1. Okvirnog sporazuma Republike Srbije i prema odredbama sadržanim u Finansijskom sporazumu ili sporazumima kojima se finansiraju ti pozivi za dostavljanje predloga projekata, Telo za ugovaranje je odgovorno za slanje zvanične dokumentacije Delegaciji i za prijem zvaničnih komentara od Delegacije. Ono treba na odgovarajući način da informiše relevantna tela Upravljačke strukture i obe Operativne strukture; sa druge strane, ove strukture treba da obezbede blagovremenu podršku u slučaju kada su potrebni ulazni podaci sa njihove strane za razmatranje komentara Delegacije.
 
-<a id="cl17-st15"></a>––––––––––––––
+<a id="cl17-st11"></a>––––––––––––––
 
-<a id="cl17-st16"></a>6 U smislu člana 64. tačka (a), Okvirnih sporazuma.
+<a id="cl17-st12"></a>6 U smislu člana 64. tačka (a), Okvirnih sporazuma.
 
 ###### Član 18 – Tehnička pomoć
 
@@ -485,29 +485,29 @@ ZAKLJUČILE SU OVAJ SPORAZUM:
 
 <a id="cl38-st2"></a>(2) Sva komunikacija koja se tiče ovog sporazuma šalje se na sledeće adrese:
 
-<a id="cl38-st3"></a>Za Srbiju: Jadranka Joksimović Ministar bez portfelja zadužen za evropske
+Za Srbiju: Jadranka Joksimović Ministar bez portfelja zadužen za evropske
 
-<a id="cl38-st4"></a>integracije Nemanjina 11, Beograd, Srbija
+integracije Nemanjina 11, Beograd, Srbija
 
-<a id="cl38-st5"></a>Faks: +381 3617-597
+Faks: +381 3617-597
 
-<a id="cl38-st6"></a>Imejl adresa:
+Imejl adresa:
 
-<a id="cl38-st7"></a>kabinet@eu.rs
+kabinet@eu.rs
 
-<a id="cl38-st8"></a>Za Crnu Goru: Ambasador Aleksandar
+Za Crnu Goru: Ambasador Aleksandar
 
-<a id="cl38-st9"></a>Andrija Pejović
+Andrija Pejović
 
-<a id="cl38-st10"></a>Ministarstvo vanjskih
+Ministarstvo vanjskih
 
-<a id="cl38-st11"></a>poslova i evropskih
+poslova i evropskih
 
-<a id="cl38-st12"></a>integracija Stanka Dragojevića 2,
+integracija Stanka Dragojevića 2,
 
-<a id="cl38-st13"></a>Podgorica, Crna Gora Faks: +382 (0)20 225 591 Imejl adresa:
+Podgorica, Crna Gora Faks: +382 (0)20 225 591 Imejl adresa:
 
-<a id="cl38-st14"></a>aleksandar.pejovic@mfa.gov.me
+aleksandar.pejovic@mfa.gov.me
 
 ###### Član 39 – Stupanje na snagu i trajanje
 

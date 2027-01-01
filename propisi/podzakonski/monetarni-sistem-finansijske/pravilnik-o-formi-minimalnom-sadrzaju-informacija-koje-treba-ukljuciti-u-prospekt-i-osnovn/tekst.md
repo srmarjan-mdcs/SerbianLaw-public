@@ -151,8 +151,10 @@ o formi, minimalnom sadržaju informacija koje treba uključiti u prospekt i osn
 - 2. format dokumenta u kome je sastavljen prospekt ili osnovni prospekt mora biti takav da ga neovlašćene osobe ne mogu izmeniti;
 - 3. prospekt ili osnovni prospekt ne može da sadrži hiperlinkove, izuzev linkova na adrese na kojima se nalaze informacije uključene u prospekt pozivanjem na te informacije;
 - 4. investitori moraju imati mogućnost preuzimanja i štampanja prospekta ili osnovnog prospekta.
-  - (2) Dokumenti koji sadrže informacije iz stava 1. tačka 3. ovog člana moraju da budu dostupni neposrednim pristupom putem navedenog hiperlinka.
-  - (3) Prospekt koji je stavljen na raspolaganje javnosti na jedan od načina iz člana 31. stav 1. tač. 1. i 2, objavljuje se i u elektronskom obliku u skladu sa stavom 1. tačka 3. ili 4. navedenog člana Zakona.
+
+<a id="cl11-st2"></a>(2) Dokumenti koji sadrže informacije iz stava 1. tačka 3. ovog člana moraju da budu dostupni neposrednim pristupom putem navedenog hiperlinka.
+
+<a id="cl11-st3"></a>(3) Prospekt koji je stavljen na raspolaganje javnosti na jedan od načina iz člana 31. stav 1. tač. 1. i 2, objavljuje se i u elektronskom obliku u skladu sa stavom 1. tačka 3. ili 4. navedenog člana Zakona.
 
 ###### Član 12 – Objavljivanje obaveštenja o prospektu
 
@@ -169,7 +171,8 @@ o formi, minimalnom sadržaju informacija koje treba uključiti u prospekt i osn
 - 7. ukoliko je prospekt objavljen na internet stranici navesti internet adresu na kojoj je objavljen prospekt;
 - 8. izjava gde, i u kom vremenskom periodu se može preuzeti pisani primerak prospekta;
 - 9. datum obaveštenja.
-  - (3) Kopija obaveštenja iz člana 1. ovog člana se dostavlja Komisiji istog dana kada je objavljeno, s tim da se iz kopije može jasno utvrditi naziv dnevnog lista i datum objave.
+
+<a id="cl12-st3"></a>(3) Kopija obaveštenja iz člana 1. ovog člana se dostavlja Komisiji istog dana kada je objavljeno, s tim da se iz kopije može jasno utvrditi naziv dnevnog lista i datum objave.
 
 ###### Član 13 – Objavljivanje godišnjeg dokumenta o objavljenim informacijama
 

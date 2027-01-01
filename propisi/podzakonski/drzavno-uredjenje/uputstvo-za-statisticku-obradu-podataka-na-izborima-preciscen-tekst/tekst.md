@@ -58,17 +58,17 @@ za statističku obradu podataka na izborima (prečišćen tekst)
 
 <a id="cl5-st1"></a>(1) Opštinska/gradska uprava dužna je da na dan glasanja, u sedištu lokalne izborne komisije obezbedi posebnu prostoriju za rad statističara sa sledećom opremom:
 
-<a id="cl5-st2"></a>– računar za svakog statističara sa spiska iz člana 3. stav 4. ovog uputstva, sa pouzdanom internet vezom, na kojima je instaliran veb-pretraživač (Google Chrome ili Mozilla Firefox) i ažuriranim operativnim sistemom;
+– računar za svakog statističara sa spiska iz člana 3. stav 4. ovog uputstva, sa pouzdanom internet vezom, na kojima je instaliran veb-pretraživač (Google Chrome ili Mozilla Firefox) i ažuriranim operativnim sistemom;
 
-<a id="cl5-st3"></a>– najmanje jedan štampač (sa rezervnim tonerom), mrežno povezan sa računarima za unos podataka;
+– najmanje jedan štampač (sa rezervnim tonerom), mrežno povezan sa računarima za unos podataka;
 
-<a id="cl5-st4"></a>– telefon sa fiksnom konekcijom;
+– telefon sa fiksnom konekcijom;
 
-<a id="cl5-st5"></a>– najmanje tri risa papira za štampanje.
+– najmanje tri risa papira za štampanje.
 
-<a id="cl5-st6"></a>(2) Osim materijala iz stava 1. ovog člana, opštinska/gradska uprava dužna je da obezbedi i tehničara za elektronske sisteme (u daljem tekstu: informatičar), čija je obaveza da se stara o tome da oprema neophodna za rad statističara nesmetano funkcioniše te da u slučaju potrebe opremu dovede u funkcionalno stanje.
+<a id="cl5-st2"></a>(2) Osim materijala iz stava 1. ovog člana, opštinska/gradska uprava dužna je da obezbedi i tehničara za elektronske sisteme (u daljem tekstu: informatičar), čija je obaveza da se stara o tome da oprema neophodna za rad statističara nesmetano funkcioniše te da u slučaju potrebe opremu dovede u funkcionalno stanje.
 
-<a id="cl5-st7"></a>(3) Komisija može od opštinske/gradske uprave da zatraži da obezbedi i dodatnu opremu, ukoliko je ona neophodna za statističku obradu podataka.
+<a id="cl5-st3"></a>(3) Komisija može od opštinske/gradske uprave da zatraži da obezbedi i dodatnu opremu, ukoliko je ona neophodna za statističku obradu podataka.
 
 ###### Član 6 – Obaveštavanja o obezbeđenim uslovima za rad statističara
 
@@ -86,19 +86,19 @@ za statističku obradu podataka na izborima (prečišćen tekst)
 
 <a id="cl8-st2"></a>(2) Proveru opreme statističar vrši tako što:
 
-<a id="cl8-st3"></a>– proverava ispravnost računara;
+– proverava ispravnost računara;
 
-<a id="cl8-st4"></a>– zatim preko veb-pretraživača pristupa veb-aplikaciji za unos podataka iz zapisnika o radu biračkih odbora i izradu izveštaja za potrebe lokalne izborne komisije (u daljem tekstu: aplikacija), koju izrađuje Republički zavod za statistiku;
+– zatim preko veb-pretraživača pristupa veb-aplikaciji za unos podataka iz zapisnika o radu biračkih odbora i izradu izveštaja za potrebe lokalne izborne komisije (u daljem tekstu: aplikacija), koju izrađuje Republički zavod za statistiku;
 
-<a id="cl8-st5"></a>– zatim vrši testiranje internet konekcije, funkcionalnost aplikacije i rad štampača prema uputstvu za korišćenje aplikacije.
+– zatim vrši testiranje internet konekcije, funkcionalnost aplikacije i rad štampača prema uputstvu za korišćenje aplikacije.
 
-<a id="cl8-st6"></a>(3) Nakon što izvrši proveru opisanu u stavu 2. ovog člana, statističar obaveštava koordinatora statističara o tome da li su obezbeđeni svi uslovi za njegov rad.
+<a id="cl8-st3"></a>(3) Nakon što izvrši proveru opisanu u stavu 2. ovog člana, statističar obaveštava koordinatora statističara o tome da li su obezbeđeni svi uslovi za njegov rad.
 
-<a id="cl8-st7"></a>(4) U slučaju da nešto od opreme za rad ne funkcioniše, statističar je dužan da u najkraćem mogućem roku o tome obavesti koordinatora statističara i sekretara lokalne izborne komisije.
+<a id="cl8-st4"></a>(4) U slučaju da nešto od opreme za rad ne funkcioniše, statističar je dužan da u najkraćem mogućem roku o tome obavesti koordinatora statističara i sekretara lokalne izborne komisije.
 
-<a id="cl8-st8"></a>(5) Sekretar lokalne izborne komisije dužan je da o problemu u vezi sa opremom za rad statističara obavesti informatičara, koji će pristupiti otklanjanju problema, kao i opštinsku/gradsku upravu koja je dužna da obezbedi rezervnu opremu, u slučaju potrebe.
+<a id="cl8-st5"></a>(5) Sekretar lokalne izborne komisije dužan je da o problemu u vezi sa opremom za rad statističara obavesti informatičara, koji će pristupiti otklanjanju problema, kao i opštinsku/gradsku upravu koja je dužna da obezbedi rezervnu opremu, u slučaju potrebe.
 
-<a id="cl8-st9"></a>(6) Nakon što informatičar otkloni problem, statističar vrši ponovnu proveru opreme za rad i o izvršenoj proveri obaveštava koordinatora statističara i sekretara lokalne izborne komisije.
+<a id="cl8-st6"></a>(6) Nakon što informatičar otkloni problem, statističar vrši ponovnu proveru opreme za rad i o izvršenoj proveri obaveštava koordinatora statističara i sekretara lokalne izborne komisije.
 
 ### IV. POSTUPAK STATISTIČKE OBRADE PODATAKA U LOKALNOJ IZBORNOJ KOMISIJI
 
@@ -202,15 +202,15 @@ za statističku obradu podataka na izborima (prečišćen tekst)
 
 <a id="cl21-st2"></a>(2) Obrasci iz stava 1. ovog člana su:
 
-<a id="cl21-st3"></a>– Izveštaj o kontroli zapisnika o radu biračkog odbora na sprovođenju glasanja;
+– Izveštaj o kontroli zapisnika o radu biračkog odbora na sprovođenju glasanja;
 
-<a id="cl21-st4"></a>– Rešenje o ispravljanju zapisnika o radu biračkog odbora na sprovođenju glasanja;
+– Rešenje o ispravljanju zapisnika o radu biračkog odbora na sprovođenju glasanja;
 
-<a id="cl21-st5"></a>– Rešenje kojim se konstatuje da se na biračkom mestu ne mogu utvrditi rezultati glasanja;
+– Rešenje kojim se konstatuje da se na biračkom mestu ne mogu utvrditi rezultati glasanja;
 
-<a id="cl21-st6"></a>– Rešenje o poništavanju glasanja na biračkom mestu;
+– Rešenje o poništavanju glasanja na biračkom mestu;
 
-<a id="cl21-st7"></a>– Zbirni izveštaj o rezultatima glasanja.
+– Zbirni izveštaj o rezultatima glasanja.
 
 ### VII. PRAĆENJE STATISTIČKE OBRADE PODATAKA
 
