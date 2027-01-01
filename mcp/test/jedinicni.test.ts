@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { citajR2Indeks } from "../src/vektori";
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
-import { datumiPrimene, NAPOMENA, odlozenaNaDatum, odredbaNaDan, opsegPrefiksa, razlikaPoRecima, verzijaNaDan } from "../src/upiti";
+import { datumiPrimene, NAPOMENA, odlozenaNaDatum, odredbaNaDan, opsegPrefiksa, razlikaPoRecima, spojiPretrage, verzijaNaDan } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 import { izvuciIzvode } from "../src/izvodi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
@@ -373,5 +373,19 @@ describe("izvodi upućivanja na druge propise", () => {
     const r = izvuciIzvode(duga);
     expect(r[0].izvod.length).toBeLessThanOrEqual(282);
     expect(r[0].izvod).toContain("zakon kojim se uređuje hipoteka");
+  });
+});
+
+describe("više pravnih pitanja u jednom pozivu", () => {
+  const pretraga = (upit: string, ids: string[], ceo: number): any => ({
+    upit, rezim: "semanticki", semantika: "d1", napomene: ["ista napomena"], vazenje_akata: { [ids[0].split("/")[0]]: { status: "vazi" } },
+    rezultati: ids.map((id, i) => ({ citat: { id }, ...(i < ceo ? { tekst: `tekst ${id}` } : { isecak: "…" }) })),
+  });
+  it("ceo tekst istog stava se daje jednom, a isečak ne zamenjuje ceo tekst", () => {
+    const r = spojiPretrage([pretraga("a", ["x/cl-1/st-1", "x/cl-2/st-1"], 1), pretraga("b", ["x/cl-2/st-1", "x/cl-1/st-1"], 2), pretraga("c", ["y/cl-1/st-1"], 1)]);
+    expect(r.pitanja.map((p) => p.upit)).toEqual(["a", "b", "c"]);
+    expect(r.pitanja[1].rezultati).toEqual([{ citat: { id: "x/cl-2/st-1" }, tekst: "tekst x/cl-2/st-1" }, { id: "x/cl-1/st-1", vec_navedeno_uz: "a" }]);
+    expect(Object.keys(r.vazenje_akata)).toEqual(["x", "y"]);
+    expect(r.napomene).toEqual(["ista napomena"]);
   });
 });

@@ -1,0 +1,805 @@
+{
+ "opis": "Stvarne životne situacije za proveru tumačenja (skripte/oceni_slucajeve.py). `pitanje`: kako bi ga postavio građanin; `potrebno`: sve što tačan odgovor mora da sadrži (za svaku tačku dovoljan je jedan od navedenih stavova); `pravna_pitanja`: isto razloženo na jezik propisa; `odgovor` i `citati`: tumačenje sa doslovnim citatima. Test pada kad citat više nije u važećem tekstu. Odgovore nije pregledao pravnik.",
+ "slucajevi": [
+  {
+   "id": "rad-odmor",
+   "pitanje": "Zaposlila sam se 1. maja u privatnoj firmi, prvi put. Koliko dana godišnjeg odmora imam ove godine i kada mogu da ga uzmem?",
+   "potrebno": [
+    {
+     "sta": "srazmerni deo",
+     "odredbe": [
+      "zakon-o-radu/cl-72/st-1"
+     ]
+    },
+    {
+     "sta": "najmanje 20 radnih dana",
+     "odredbe": [
+      "zakon-o-radu/cl-69/st-1"
+     ]
+    },
+    {
+     "sta": "pravo posle mesec dana rada",
+     "odredbe": [
+      "zakon-o-radu/cl-68/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "srazmerni deo godišnjeg odmora u godini zasnivanja radnog odnosa",
+    "kada zaposleni stiče pravo na godišnji odmor",
+    "najmanja dužina godišnjeg odmora"
+   ],
+   "odgovor": "Za ovu godinu imate pravo na srazmerni deo: dvanaestinu godišnjeg odmora za svaki mesec rada. Ceo odmor je najmanje 20 radnih dana, pa za osam meseci (maj do decembar) to je najmanje 20 × 8/12, oko 13 radnih dana; ugovor ili opšti akt može dati više. Odmor možete da koristite posle mesec dana neprekidnog rada, dakle od početka juna.",
+   "citati": [
+    {
+     "id": "zakon-o-radu/cl-72/st-1",
+     "citat": "dvanaestinu godišnjeg odmora iz člana 69. ovog zakona (srazmerni deo) za svaki mesec dana rada u kalendarskoj godini u kojoj je zasnovao radni odnos"
+    },
+    {
+     "id": "zakon-o-radu/cl-69/st-1",
+     "citat": "a najmanje 20 radnih dana"
+    },
+    {
+     "id": "zakon-o-radu/cl-68/st-2",
+     "citat": "posle mesec dana neprekidnog rada od dana zasnivanja radnog odnosa kod poslodavca"
+    }
+   ]
+  },
+  {
+   "id": "rad-trudnoca",
+   "pitanje": "Trudna sam i poslodavac hoće da mi da otkaz. Ugovor mi je na određeno i ističe za dva meseca. Da li sme?",
+   "potrebno": [
+    {
+     "sta": "zabrana otkaza",
+     "odredbe": [
+      "zakon-o-radu/cl-187/st-1"
+     ]
+    },
+    {
+     "sta": "produženje ugovora na određeno",
+     "odredbe": [
+      "zakon-o-radu/cl-187/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "zabrana otkaza ugovora o radu za vreme trudnoće",
+    "radni odnos na određeno vreme trudnice produžava se"
+   ],
+   "odgovor": "Ne sme. Otkaz u trudnoći je zabranjen, a takvo rešenje je ništavo ako je poslodavac znao za trudnoću ili ga obavestite i dostavite potvrdu lekara u roku od 30 dana od prestanka radnog odnosa. Ugovor na određeno ne ističe za dva meseca: produžava se do kraja odsustva.",
+   "citati": [
+    {
+     "id": "zakon-o-radu/cl-187/st-1",
+     "citat": "Za vreme trudnoće, porodiljskog odsustva, odsustva sa rada radi nege deteta i odsustva sa rada radi posebne nege deteta poslodavac ne može zaposlenom da otkaže ugovor o radu."
+    },
+    {
+     "id": "zakon-o-radu/cl-187/st-2",
+     "citat": "produžava se do isteka korišćenja prava na odsustvo"
+    },
+    {
+     "id": "zakon-o-radu/cl-187/st-3",
+     "citat": "u roku od 30 dana od dana prestanka radnog odnosa obavesti poslodavca"
+    }
+   ]
+  },
+  {
+   "id": "rad-otkazni-rok",
+   "pitanje": "Hoću da dam otkaz u firmi. Koliko unapred moram da ih obavestim?",
+   "potrebno": [
+    {
+     "sta": "otkazni rok zaposlenog",
+     "odredbe": [
+      "zakon-o-radu/cl-178/st-2"
+     ]
+    },
+    {
+     "sta": "duži rok po ugovoru, najviše 30 dana",
+     "odredbe": [
+      "zakon-o-radu/cl-178/st-3"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "otkaz ugovora o radu od strane zaposlenog otkazni rok"
+   ],
+   "odgovor": "Najmanje 15 dana unapred, u pisanom obliku. Proverite ugovor i opšti akt poslodavca: mogu da predvide duži rok, ali najviše 30 dana.",
+   "citati": [
+    {
+     "id": "zakon-o-radu/cl-178/st-2",
+     "citat": "u pisanom obliku, najmanje 15 dana pre dana koji je zaposleni naveo kao dan prestanka radnog odnosa (otkazni rok)"
+    },
+    {
+     "id": "zakon-o-radu/cl-178/st-3",
+     "citat": "može da se utvrdi duži otkazni rok ali ne duži od 30 dana"
+    }
+   ]
+  },
+  {
+   "id": "rad-prekovremeni",
+   "pitanje": "Šef me tera da radim po 10 sati prekovremeno nedeljno i ne plaća mi više. Da li je to dozvoljeno?",
+   "potrebno": [
+    {
+     "sta": "ograničenje prekovremenog rada",
+     "odredbe": [
+      "zakon-o-radu/cl-53/st-2"
+     ]
+    },
+    {
+     "sta": "uvećana zarada",
+     "odredbe": [
+      "zakon-o-radu/cl-108/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "najduže trajanje prekovremenog rada nedeljno",
+    "uvećana zarada za prekovremeni rad"
+   ],
+   "odgovor": "Nije dozvoljeno. Prekovremeni rad može da traje najviše osam časova nedeljno, pa deset prelazi granicu, a za prekovremene sate pripada vam uvećanje od najmanje 26% osnovice.",
+   "citati": [
+    {
+     "id": "zakon-o-radu/cl-53/st-2",
+     "citat": "Prekovremeni rad ne može da traje duže od osam časova nedeljno."
+    },
+    {
+     "id": "zakon-o-radu/cl-108/st-1",
+     "citat": "za prekovremeni rad – najmanje 26% od osnovice"
+    }
+   ]
+  },
+  {
+   "id": "rad-neisplacena-plata",
+   "pitanje": "Bivši poslodavac mi nije isplatio plate pre dve i po godine. Mogu li još da ga tužim?",
+   "potrebno": [
+    {
+     "sta": "zastarelost od tri godine",
+     "odredbe": [
+      "zakon-o-radu/cl-196/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "zastarelost novčanih potraživanja iz radnog odnosa"
+   ],
+   "odgovor": "Možete. Potraživanje plate zastareva za tri godine od dana kada je svaka plata dospela, pa za plate stare dve i po godine rok još teče, ali ističe za oko šest meseci.",
+   "citati": [
+    {
+     "id": "zakon-o-radu/cl-196/st-1",
+     "citat": "Sva novčana potraživanja iz radnog odnosa zastarevaju u roku od tri godine od dana nastanka obaveze."
+    }
+   ]
+  },
+  {
+   "id": "rad-otac-deteta",
+   "pitanje": "Da li otac može da koristi odsustvo za negu deteta umesto majke i koliko ono traje?",
+   "potrebno": [
+    {
+     "sta": "otac i nega deteta",
+     "odredbe": [
+      "zakon-o-radu/cl-94/st-6"
+     ]
+    },
+    {
+     "sta": "ukupno trajanje",
+     "odredbe": [
+      "zakon-o-radu/cl-94/st-1",
+      "zakon-o-radu/cl-94/st-4"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "pravo oca deteta na odsustvo sa rada radi nege deteta",
+    "trajanje porodiljskog odsustva i odsustva radi nege deteta"
+   ],
+   "odgovor": "Može. Otac može da koristi odsustvo radi nege deteta, koje počinje posle porodiljskog odsustva (do navršena tri meseca od porođaja) i traje do isteka 365 dana od početka porodiljskog odsustva. Samo porodiljsko odsustvo otac koristi samo izuzetno, na primer ako je majka sprečena ili nije u radnom odnosu.",
+   "citati": [
+    {
+     "id": "zakon-o-radu/cl-94/st-6",
+     "citat": "Otac deteta može da koristi pravo iz stava 4. ovog člana."
+    },
+    {
+     "id": "zakon-o-radu/cl-94/st-4",
+     "citat": "do isteka 365 dana od dana otpočinjanja porodiljskog odsustva"
+    },
+    {
+     "id": "zakon-o-radu/cl-94/st-5",
+     "citat": "To pravo otac deteta ima i kada majka nije u radnom odnosu."
+    }
+   ]
+  },
+  {
+   "id": "potrosac-telefon",
+   "pitanje": "Kupio sam nov telefon pre osam meseci i pokvario se sam od sebe. Prodavac kaže da dokažem da nisam ja kriv. Ko je u pravu i za koliko mora da mi odgovori na reklamaciju?",
+   "potrebno": [
+    {
+     "sta": "teret dokazivanja u prvoj godini",
+     "odredbe": [
+      "zakon-o-zastiti-potrosaca/cl-59/st-3"
+     ]
+    },
+    {
+     "sta": "odgovornost dve godine",
+     "odredbe": [
+      "zakon-o-zastiti-potrosaca/cl-59/st-1"
+     ]
+    },
+    {
+     "sta": "odgovor za osam dana",
+     "odredbe": [
+      "zakon-o-zastiti-potrosaca/cl-63/st-9"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "pretpostavka da je nesaobraznost robe postojala u trenutku isporuke teret dokazivanja",
+    "rok odgovornosti trgovca za nesaobraznost robe",
+    "rok za odgovor na reklamaciju potrošača"
+   ],
+   "odgovor": "U pravu ste vi. Ako se kvar pojavi u prvoj godini, pretpostavlja se da je postojao pri isporuci i prodavac mora da dokaže suprotno. Prodavac odgovara dve godine. Na reklamaciju mora da odgovori za osam dana, a da je reši najkasnije za 30 dana, jer je telefon tehnička roba.",
+   "citati": [
+    {
+     "id": "zakon-o-zastiti-potrosaca/cl-59/st-3",
+     "citat": "Teret dokazivanja da nije postojala nesaobraznost snosi trgovac."
+    },
+    {
+     "id": "zakon-o-zastiti-potrosaca/cl-59/st-1",
+     "citat": "u roku od dve godine od dana isporuke potrošaču"
+    },
+    {
+     "id": "zakon-o-zastiti-potrosaca/cl-63/st-9",
+     "citat": "odnosno 30 dana za tehničku robu i nameštaj, od dana podnošenja reklamacije"
+    }
+   ]
+  },
+  {
+   "id": "potrosac-internet",
+   "pitanje": "Naručila sam haljinu preko interneta i ne sviđa mi se. Mogu li da je vratim i dobijem novac nazad iako je ispravna?",
+   "potrebno": [
+    {
+     "sta": "odustanak za 14 dana",
+     "odredbe": [
+      "zakon-o-zastiti-potrosaca/cl-29/st-1"
+     ]
+    },
+    {
+     "sta": "povraćaj novca",
+     "odredbe": [
+      "zakon-o-zastiti-potrosaca/cl-35/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "odustanak potrošača od ugovora zaključenog na daljinu",
+    "vraćanje novca potrošaču posle odustanka od ugovora"
+   ],
+   "odgovor": "Možete. Od ugovora zaključenog na daljinu možete da odustanete za 14 dana bez razloga; kod robe rok teče od dana kada ste je primili. Prodavac mora da vrati sav novac, sa troškovima isporuke, najkasnije 14 dana pošto primi obrazac za odustanak.",
+   "citati": [
+    {
+     "id": "zakon-o-zastiti-potrosaca/cl-29/st-1",
+     "citat": "u roku od 14 dana bez navođenja razloga"
+    },
+    {
+     "id": "zakon-o-zastiti-potrosaca/cl-30/st-2",
+     "citat": "od dana kada roba dospe u državinu potrošača"
+    },
+    {
+     "id": "zakon-o-zastiti-potrosaca/cl-35/st-1",
+     "citat": "vratiti potrošaču sve što je platio na osnovu ugovora (kupoprodajnu cenu, troškove isporuke i sl.)"
+    }
+   ]
+  },
+  {
+   "id": "porodica-izdrzavanje",
+   "pitanje": "Razveli smo se, dete je kod mene, a otac ne plaća ništa. Koliko može da mu se odredi za izdržavanje deteta od plate?",
+   "potrebno": [
+    {
+     "sta": "obaveza roditelja",
+     "odredbe": [
+      "porodicni-zakon/cl-154/st-1"
+     ]
+    },
+    {
+     "sta": "15 do 50 odsto primanja",
+     "odredbe": [
+      "porodicni-zakon/cl-162/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "izdržavanje maloletnog deteta od roditelja",
+    "visina izdržavanja u procentu od primanja dužnika izdržavanja"
+   ],
+   "odgovor": "Otac je dužan da izdržava maloletno dete. Ako se izdržavanje traži u procentu, po pravilu je između 15% i 50% njegovih redovnih mesečnih primanja posle poreza i doprinosa; može se tražiti i fiksan iznos. Koliko će tačno biti zavisi od potreba deteta i mogućnosti oca.",
+   "citati": [
+    {
+     "id": "porodicni-zakon/cl-154/st-1",
+     "citat": "Maloletno dete ima pravo na izdržavanje od roditelja."
+    },
+    {
+     "id": "porodicni-zakon/cl-162/st-2",
+     "citat": "ne može biti manja od 15% niti veća od 50% redovnih mesečnih novčanih primanja dužnika izdržavanja umanjenih za poreze i doprinose"
+    },
+    {
+     "id": "porodicni-zakon/cl-160/st-1",
+     "citat": "Izdržavanje se određuje prema potrebama poverioca i mogućnostima dužnika izdržavanja"
+    }
+   ]
+  },
+  {
+   "id": "porodica-student",
+   "pitanje": "Sin mi je student i ima 22 godine. Da li otac još mora da ga izdržava?",
+   "potrebno": [
+    {
+     "sta": "do 26. godine",
+     "odredbe": [
+      "porodicni-zakon/cl-155/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "izdržavanje punoletnog deteta koje se redovno školuje"
+   ],
+   "odgovor": "Da, ako se redovno školuje: najkasnije do navršene 26. godine i srazmerno mogućnostima oca. Izuzetak je kada bi izdržavanje bilo očigledna nepravda za roditelja.",
+   "citati": [
+    {
+     "id": "porodicni-zakon/cl-155/st-2",
+     "citat": "Punoletno dete koje se redovno školuje ima pravo na izdržavanje od roditelja srazmerno njihovim mogućnostima, a najkasnije do navršene 26. godine života."
+    },
+    {
+     "id": "porodicni-zakon/cl-155/st-4",
+     "citat": "očiglednu nepravdu za roditelje"
+    }
+   ]
+  },
+  {
+   "id": "porodica-vidjanje",
+   "pitanje": "Bivša žena mi ne da da viđam dete. Ima li pravo na to?",
+   "potrebno": [
+    {
+     "sta": "pravo deteta na lične odnose",
+     "odredbe": [
+      "porodicni-zakon/cl-61/st-1"
+     ]
+    },
+    {
+     "sta": "ograničava samo sud",
+     "odredbe": [
+      "porodicni-zakon/cl-61/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "pravo deteta da održava lične odnose sa roditeljem sa kojim ne živi",
+    "ograničenje prava na lične odnose sudskom odlukom"
+   ],
+   "odgovor": "Ne može sama da vam uskrati viđanje. Dete ima pravo na lične odnose sa roditeljem sa kojim ne živi, a ograničiti ga može samo sud, u najboljem interesu deteta. Dete sa navršenih 15 godina, sposobno za rasuđivanje, može samo da odluči.",
+   "citati": [
+    {
+     "id": "porodicni-zakon/cl-61/st-1",
+     "citat": "Dete ima pravo da održava lične odnose sa roditeljem sa kojim ne živi."
+    },
+    {
+     "id": "porodicni-zakon/cl-61/st-2",
+     "citat": "može biti ograničeno samo sudskom odlukom kada je to u najboljem interesu deteta"
+    },
+    {
+     "id": "porodicni-zakon/cl-61/st-4",
+     "citat": "Dete koje je navršilo 15. godinu života"
+    }
+   ]
+  },
+  {
+   "id": "nasledstvo-bez-testamenta",
+   "pitanje": "Otac je umro bez testamenta. Ostali smo majka, brat i ja. Kako se deli stan i da li plaćamo porez na nasleđe?",
+   "potrebno": [
+    {
+     "sta": "jednaki delovi",
+     "odredbe": [
+      "zakon-o-nasledjivanju/cl-9/st-2"
+     ]
+    },
+    {
+     "sta": "oslobođenje od poreza",
+     "odredbe": [
+      "zakon-o-porezima-na-imovinu/cl-21/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "zakonsko nasleđivanje prvi nasledni red deca i bračni drug",
+    "oslobođenje od poreza na nasleđe"
+   ],
+   "odgovor": "Majka, brat i vi ste prvi nasledni red i delite na jednake delove, dakle po trećinu onoga što je bilo očevo. Ako je stan zajednička imovina roditelja, prvo se izdvaja majčin deo. Porez na nasleđe niko od vas ne plaća.",
+   "citati": [
+    {
+     "id": "zakon-o-nasledjivanju/cl-9/st-1",
+     "citat": "Prvi nasledni red čine ostaviočevi potomci i njegov bračni drug."
+    },
+    {
+     "id": "zakon-o-nasledjivanju/cl-9/st-2",
+     "citat": "Ostaviočeva deca i bračni drug nasleđuju na jednake delove."
+    },
+    {
+     "id": "zakon-o-porezima-na-imovinu/cl-21/st-1",
+     "citat": "naslednik prvog naslednog reda, supružnik i roditelj ostavioca"
+    }
+   ]
+  },
+  {
+   "id": "nasledstvo-nuzni-deo",
+   "pitanje": "Majka je testamentom sve ostavila mom bratu. Da li meni kao sinu ipak nešto pripada?",
+   "potrebno": [
+    {
+     "sta": "nužni deo",
+     "odredbe": [
+      "zakon-o-nasledjivanju/cl-40/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "nužni deo potomaka u nasleđivanju"
+   ],
+   "odgovor": "Pripada vam nužni deo: polovina onoga što biste dobili po zakonu bez testamenta. Ako ste brat i vi jedini zakonski naslednici, po zakonu bi vam pripala polovina, pa je nužni deo četvrtina zaostavštine.",
+   "citati": [
+    {
+     "id": "zakon-o-nasledjivanju/cl-40/st-2",
+     "citat": "Nužni deo potomaka, usvojenika i njegovih potomaka i ostaviočevog bračnog druga je polovina"
+    },
+    {
+     "id": "zakon-o-nasledjivanju/cl-39/st-1",
+     "citat": "Nužni naslednici su ostaviočevi: potomci"
+    }
+   ]
+  },
+  {
+   "id": "dug-prijatelj",
+   "pitanje": "Pozajmio sam prijatelju 2.000 evra pre šest godina i nije mi vratio. Da li je dug zastareo?",
+   "potrebno": [
+    {
+     "sta": "opšti rok od deset godina",
+     "odredbe": [
+      "zakon-o-obligacionim-odnosima/cl-371/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "opšti rok zastarelosti potraživanja"
+   ],
+   "odgovor": "Nije, ako nema posebnog kraćeg roka: opšti rok zastarelosti je deset godina i teče od dana posle dana kada ste mogli da tražite vraćanje. I kad rok prođe, sud na zastarelost ne pazi sam, već samo ako se dužnik na nju pozove.",
+   "citati": [
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-371/st-1",
+     "citat": "ako zakonom nije određen neki drugi rok zastarelosti"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-361/st-1",
+     "citat": "Zastarelost počinje teći prvog dana posle dana kad je poverilac imao pravo da zahteva ispunjenje obaveze"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-360/st-3",
+     "citat": "Sud se ne može obazirati na zastarelost ako se dužnik nije na nju pozvao."
+    }
+   ]
+  },
+  {
+   "id": "dug-struja",
+   "pitanje": "Elektrodistribucija mi traži da platim račun za struju za stan star tri godine. Moram li?",
+   "potrebno": [
+    {
+     "sta": "rok od jedne godine",
+     "odredbe": [
+      "zakon-o-obligacionim-odnosima/cl-378/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "zastarelost potraživanja za isporučenu električnu energiju domaćinstvu"
+   ],
+   "odgovor": "Račun je po pravilu zastareo, jer potraživanje za struju isporučenu domaćinstvu zastareva za jednu godinu. Ako budete tuženi, na zastarelost morate sami da se pozovete; sud je ne primenjuje po službenoj dužnosti. Proverite da li je u međuvremenu bilo tužbe ili ste priznali dug, jer to prekida zastarelost.",
+   "citati": [
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-387/st-1",
+     "citat": "Zastarevanje se prekida kada dužnik prizna dug."
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-388/st-1",
+     "citat": "Zastarevanje se prekida podizanjem tužbe"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-378/st-1",
+     "citat": "potraživanje naknade za isporučenu električnu i toplotnu energiju, plin, vodu"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-360/st-3",
+     "citat": "Sud se ne može obazirati na zastarelost ako se dužnik nije na nju pozvao."
+    }
+   ]
+  },
+  {
+   "id": "steta-opasna-stvar",
+   "pitanje": "Sa fasade zgrade pao je komad maltera i oštetio mi auto. Ko mi plaća štetu i do kada mogu da tražim?",
+   "potrebno": [
+    {
+     "sta": "ko odgovara",
+     "odredbe": [
+      "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-47/st-1",
+      "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-47/st-2",
+      "zakon-o-obligacionim-odnosima/cl-174/st-1"
+     ]
+    },
+    {
+     "sta": "rok od tri godine",
+     "odredbe": [
+      "zakon-o-obligacionim-odnosima/cl-376/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "odgovornost za štetu od dela zgrade",
+    "odgovornost imaoca za štetu od opasne stvari",
+    "zastarelost potraživanja naknade štete"
+   ],
+   "odgovor": "Štetu možete da tražite od stambene zajednice: ona odgovara za posledice neodržavanja zgrade, a kad se ne zna od kog dela zgrade šteta potiče, sa njom solidarno odgovaraju svi vlasnici posebnih delova. Rok je tri godine od kada ste saznali za štetu i za to ko je odgovoran, a najviše pet godina od nastanka štete.",
+   "citati": [
+    {
+     "id": "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-47/st-1",
+     "citat": "Stambena zajednica odgovara za štetu koja proistekne usled neizvršenja ili nepravilnog izvršenja poslova koji su u njenoj nadležnosti."
+    },
+    {
+     "id": "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-47/st-3",
+     "citat": "zajedno sa stambenom zajednicom za štetu odgovaraju solidarno i svi vlasnici posebnih, odnosno samostalnih delova"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-376/st-1",
+     "citat": "zastareva za tri godine od kad je oštećenik doznao za štetu i za lice koje je štetu učinilo"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-376/st-2",
+     "citat": "U svakom slučaju ovo potraživanje zastareva za pet godina od kad je šteta nastala."
+    }
+   ]
+  },
+  {
+   "id": "stan-zakup",
+   "pitanje": "Gazda mi je rekao da se iselim iz iznajmljenog stana za 15 dana. Koliki je otkazni rok?",
+   "potrebno": [
+    {
+     "sta": "najmanje 90 dana",
+     "odredbe": [
+      "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-70/st-4"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "otkazni rok kod ugovora o zakupu stana"
+   ],
+   "odgovor": "Otkazni rok iz ugovora o zakupu stana ne može biti kraći od 90 dana, pa 15 dana nije dovoljno za redovan otkaz. Izuzetak je neplaćena zakupnina: ugovor može da se otkaže ako ne platite ni u roku od 15 dana od poziva na plaćanje.",
+   "citati": [
+    {
+     "id": "zakon-o-stanovanju-i-odrzavanju-zgrada/cl-70/st-4",
+     "citat": "otkazni rok predviđen tim ugovorom ne može biti kraći od 90 dana"
+    },
+    {
+     "id": "zakon-o-obligacionim-odnosima/cl-584/st-1",
+     "citat": "ako zakupac ne plati zakupninu ni u roku od 15 dana pošto ga je zakupodavac pozvao na plaćanje"
+    }
+   ]
+  },
+  {
+   "id": "stan-prvi",
+   "pitanje": "Kupujem prvi stan od 55 kvadrata od fizičkog lica, sama sam. Da li plaćam porez na prenos?",
+   "potrebno": [
+    {
+     "sta": "oslobođenje do 40 m²",
+     "odredbe": [
+      "zakon-o-porezima-na-imovinu/cl-31a/st-1"
+     ]
+    },
+    {
+     "sta": "porez na razliku površine",
+     "odredbe": [
+      "zakon-o-porezima-na-imovinu/cl-31a/st-4"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "oslobođenje od poreza na prenos apsolutnih prava za kupca prvog stana"
+   ],
+   "odgovor": "Plaća se samo na deo iznad 40 m², dakle na 15 m². Uslov je da ste punoletni državljanin Srbije sa prebivalištem u Srbiji i da od 1. jula 2006. niste imali stan u Srbiji.",
+   "citati": [
+    {
+     "id": "zakon-o-porezima-na-imovinu/cl-31a/st-1",
+     "citat": "za površinu koja za kupca prvog stana iznosi do 40 m²"
+    },
+    {
+     "id": "zakon-o-porezima-na-imovinu/cl-31a/st-4",
+     "citat": "porez se plaća na prenos prava svojine na razliku površine kupljenog i površine odgovarajućeg stana"
+    }
+   ]
+  },
+  {
+   "id": "uprava-zalba",
+   "pitanje": "Opština mi je odbila zahtev rešenjem. Koji je rok za žalbu?",
+   "potrebno": [
+    {
+     "sta": "15 dana",
+     "odredbe": [
+      "zakon-o-opstem-upravnom-postupku/cl-153/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "rok za žalbu na rešenje u upravnom postupku"
+   ],
+   "odgovor": "Petnaest dana od kada ste obavešteni o rešenju, osim ako poseban zakon za tu oblast propisuje drugi rok. Proverite pouku o pravnom sredstvu na kraju rešenja.",
+   "citati": [
+    {
+     "id": "zakon-o-opstem-upravnom-postupku/cl-153/st-1",
+     "citat": "Žalba se podnosi u roku od 15 dana od obaveštavanja stranke o rešenju, ako zakonom nije drukčije propisano."
+    }
+   ]
+  },
+  {
+   "id": "uprava-cutanje",
+   "pitanje": "Predao sam zahtev opštini pre četiri meseca i niko mi ne odgovara. Šta mogu da uradim?",
+   "potrebno": [
+    {
+     "sta": "rok za rešenje",
+     "odredbe": [
+      "zakon-o-opstem-upravnom-postupku/cl-145/st-3"
+     ]
+    },
+    {
+     "sta": "žalba zbog neizdavanja rešenja",
+     "odredbe": [
+      "zakon-o-opstem-upravnom-postupku/cl-151/st-3",
+      "zakon-o-opstem-upravnom-postupku/cl-153/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "rok za izdavanje rešenja u upravnom postupku",
+    "žalba kad rešenje nije izdato u zakonskom roku"
+   ],
+   "odgovor": "Opština je morala da odluči najkasnije za 60 dana (30 dana u postupku neposrednog odlučivanja). Pošto je rok prošao, možete da podnesete žalbu kao da je zahtev odbijen, najkasnije godinu dana od isteka roka. Poseban zakon može da propiše drugi rok ili da se ćutanje smatra usvajanjem zahteva.",
+   "citati": [
+    {
+     "id": "zakon-o-opstem-upravnom-postupku/cl-145/st-3",
+     "citat": "najkasnije u roku od 60 dana od pokretanja postupka"
+    },
+    {
+     "id": "zakon-o-opstem-upravnom-postupku/cl-151/st-3",
+     "citat": "Stranka ima pravo na žalbu ako rešenje nije izdato u zakonom određenom roku."
+    },
+    {
+     "id": "zakon-o-opstem-upravnom-postupku/cl-153/st-2",
+     "citat": "najkasnije u roku od godinu dana od isteka tog roka"
+    }
+   ]
+  },
+  {
+   "id": "informacije",
+   "pitanje": "Tražim od škole kopiju ugovora o nabavci. Za koliko moraju da mi odgovore?",
+   "potrebno": [
+    {
+     "sta": "15 dana",
+     "odredbe": [
+      "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja/cl-16/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "rok za postupanje po zahtevu za slobodan pristup informacijama od javnog značaja"
+   ],
+   "odgovor": "Škola mora da odgovori bez odlaganja, a najkasnije za 15 dana od prijema zahteva, i da vam izda ili pošalje kopiju.",
+   "citati": [
+    {
+     "id": "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja/cl-16/st-1",
+     "citat": "bez odlaganja, a najkasnije u roku od 15 dana od dana prijema zahteva"
+    }
+   ]
+  },
+  {
+   "id": "saobracaj-alkohol",
+   "pitanje": "Policija me je zaustavila sa 0,4 promila. Koliki je to stepen alkoholisanosti i kolika je kazna?",
+   "potrebno": [
+    {
+     "sta": "stepen",
+     "odredbe": [
+      "zakon-o-bezbednosti-saobracaja-na-putevima/cl-187/st-5"
+     ]
+    },
+    {
+     "sta": "kazna",
+     "odredbe": [
+      "zakon-o-bezbednosti-saobracaja-na-putevima/cl-332a/st-1"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "stepeni alkoholisanosti vozača",
+    "novčana kazna za vožnju pod dejstvom alkohola umerena alkoholisanost"
+   ],
+   "odgovor": "To je umerena alkoholisanost (više od 0,20 do 0,50 mg/ml). Za vozača je kazna 10.000 dinara. Stroža pravila važe za neke vozače, na primer za početnike i profesionalne vozače, za koje je zabranjen svaki alkohol.",
+   "citati": [
+    {
+     "id": "zakon-o-bezbednosti-saobracaja-na-putevima/cl-187/st-5",
+     "citat": "više od 0,20 mg/ml do 0,50 mg/ml – umerena alkoholisanost"
+    },
+    {
+     "id": "zakon-o-bezbednosti-saobracaja-na-putevima/cl-332a/st-1",
+     "citat": "Novčanom kaznom u iznosu od 10.000 dinara kazniće se za prekršaj lice koje postupi suprotno odredbama iz sledećih članova ovog zakona"
+    },
+    {
+     "id": "zakon-o-bezbednosti-saobracaja-na-putevima/cl-332a/st-1",
+     "citat": "člana 187. stav 2, kazniće se vozač u stanju umerene alkoholisanosti"
+    }
+   ]
+  },
+  {
+   "id": "krivica-nuzna-odbrana",
+   "pitanje": "Udario sam čoveka koji me je napao nožem. Da li mogu da odgovaram?",
+   "potrebno": [
+    {
+     "sta": "nužna odbrana",
+     "odredbe": [
+      "krivicni-zakonik/cl-19/st-1",
+      "krivicni-zakonik/cl-19/st-2"
+     ]
+    },
+    {
+     "sta": "prekoračenje",
+     "odredbe": [
+      "krivicni-zakonik/cl-19/st-3"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "nužna odbrana krivično delo",
+    "prekoračenje granica nužne odbrane"
+   ],
+   "odgovor": "Ako je odbrana bila neophodna da odbijete napad koji je upravo trajao, nema krivičnog dela. Ako ste preterali u odnosu na napad, kazna može da se ublaži, a kod jake razdraženosti ili prepasti izazvane napadom možete biti i oslobođeni kazne. Šta je od toga slučaj zavisi od okolnosti i ceni ih sud.",
+   "citati": [
+    {
+     "id": "krivicni-zakonik/cl-19/st-1",
+     "citat": "Nije krivično delo ono delo koje je učinjeno u nužnoj odbrani."
+    },
+    {
+     "id": "krivicni-zakonik/cl-19/st-2",
+     "citat": "neophodno potrebna da učinilac od svog dobra ili dobra drugoga odbije istovremen protivpravan napad"
+    },
+    {
+     "id": "krivicni-zakonik/cl-19/st-3",
+     "citat": "usled jake razdraženosti ili prepasti izazvane napadom"
+    }
+   ]
+  },
+  {
+   "id": "krivica-zadrzavanje",
+   "pitanje": "Koliko dugo policija može da me drži u stanici kao osumnjičenog bez sudije?",
+   "potrebno": [
+    {
+     "sta": "48 časova",
+     "odredbe": [
+      "zakonik-o-krivicnom-postupku/cl-294/st-1",
+      "zakonik-o-krivicnom-postupku/cl-69/st-2"
+     ]
+    }
+   ],
+   "pravna_pitanja": [
+    "zadržavanje osumnjičenog radi saslušanja najduže trajanje"
+   ],
+   "odgovor": "Najduže 48 časova od hapšenja ili dolaska na poziv, i to samo izuzetno, po odluci javnog tužioca radi saslušanja. Uhapšeni koji nije saslušan po odluci suda mora u tom roku biti predat sudiji ili pušten.",
+   "citati": [
+    {
+     "id": "zakonik-o-krivicnom-postupku/cl-294/st-1",
+     "citat": "izuzetno zadržati radi saslušanja najduže 48 časova od časa hapšenja, odnosno odazivanja na poziv"
+    },
+    {
+     "id": "zakonik-o-krivicnom-postupku/cl-69/st-2",
+     "citat": "najkasnije u roku od 48 časova, predato nadležnom sudiji za prethodni postupak ili ako se to ne dogodi, pušteno na slobodu"
+    }
+   ]
+  }
+ ]
+}

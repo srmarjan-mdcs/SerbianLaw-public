@@ -81,6 +81,9 @@ class UskladjeniIznosi(unittest.TestCase):
         self.assertEqual(pg.broj_uskladjivanja(stari, ZAGLAVLJE.format("120/2026, 134/2026 ")), "134/2026")
         self.assertEqual(pg.broj_uskladjivanja(stari, ZAGLAVLJE.format("7 од 31. децембра 2026, ")), "7/2026")
         self.assertIsNone(pg.broj_uskladjivanja(stari, stari.replace("Текст", "Друго")))
+        # isti broj u telu starog teksta (pozivanje na drugi propis) ne sme da sakrije usklađivanje
+        telo = stari + "\nЧлан." * pg.ZAGLAVLJE + "\nУредба („Службени гласник РС”, број 134/2026)."
+        self.assertEqual(pg.broj_uskladjivanja(telo, ZAGLAVLJE.format("134/2026 ")), "134/2026")
 
     def test_ista_verzija_dobija_istoriju(self):
         stari, novi = akt("92/2023", {"1": ["100 динара"], "2": ["исто"]}), akt("92/2023", {"1": ["105 динара"], "2": ["исто"]})

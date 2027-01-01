@@ -139,12 +139,12 @@ def iznosi_se_uskladjuju(tekst: str) -> bool:
 
 
 def broj_uskladjivanja(stari: str, novi: str) -> str | None:
-    """Najnoviji broj Glasnika iz zaglavlja novog teksta koga u starom tekstu nema."""
+    """Najnoviji broj Glasnika iz zaglavlja novog teksta koga u zaglavlju starog nema."""
     def svi(t: str, redova: int | None = None) -> set[str]:
         t = "\n".join(t.splitlines()[:redova])
         return (set(re.findall(r"\b\d{1,3}/\d{4}\b", t))
                 | {f"{b}/{g}" for b, g in re.findall(r"\b(\d{1,3})\.? од \d{1,2}\. ?\w+ (\d{4})", t)})
-    return max(svi(novi, ZAGLAVLJE) - svi(stari), key=kljuc_broja, default=None)
+    return max(svi(novi, ZAGLAVLJE) - svi(stari, ZAGLAVLJE), key=kljuc_broja, default=None)
 
 
 def sa_uskladjenim_iznosima(izmene: dict, popis_: list[dict]) -> list[dict]:
