@@ -42,8 +42,6 @@ Sadržina zakona*
 
 <a id="cl13-st1"></a>(1) Zabranjeno je vršenje prava iz obligacionih odnosa protivno cilju zbog koga je ono zakonom ustanovljeno ili priznato.
 
-<a id="cl13-st2"></a>(2) Brisan je (vidi član 7. Zakona – 31/1993-681).
-
 ###### Član 14 – Zabrana stvaranja i iskorišćavanja monopolskog položaja
 
 <a id="cl14-st1"></a>U zasnivanju obligacionih odnosa strane ne mogu ustanovljavati prava i obaveze kojima se za bilo koga stvara ili iskorišćava monopolski položaj na tržištu.*
@@ -105,18 +103,6 @@ Sadržina zakona*
 <a id="cl25-st2"></a>(2) Ugovori u privredi su, u smislu ovog zakona, ugovori koje preduzeća i druga pravna lica koja* obavljaju privrednu delatnost, kao i imaoci radnji i drugi pojedinci koji u vidu registrovanog zanimanja obavljaju neku privrednu delatnost zaključuju među sobom u obavljanju delatnosti koje sačinjavaju predmete njihovog poslovanja ili su u vezi sa tim delatnostima.
 
 <a id="cl25-st3"></a>(3) Odredbe ovog zakona koje se odnose na ugovore shodno se primenjuju i na druge pravne poslove.
-
-<a id="cl25-st4"></a>*Službeni list SRJ, broj 31/1993
-
-<a id="cl25-st5"></a>Glava II
-
-<a id="cl25-st6"></a>NASTANAK OBAVEZA
-
-<a id="cl25-st7"></a>ODELJAK 1.
-
-<a id="cl25-st8"></a>Ugovor
-
-<a id="cl25-st9"></a>Odsek 1.
 
 ### ZAKLJUČENJE UGOVORA – I SAGLASNOST VOLJA
 
@@ -542,8 +528,6 @@ Sadržina zakona*
 
 <a id="cl83-st2"></a>(2) U ovom slučaju, ako odustane strana koja je dala kaparu, ona je gubi, a ako odustane strana koja je kaparu primila, ona je udvojeno vraća.
 
-<a id="cl83-st3"></a>Odsek 2.
-
 ### ZASTUPANJE – I. O ZASTUPANJU UOPŠTE
 
 ###### Član 84 – Mogućnost zastupanja
@@ -672,12 +656,6 @@ Sadržina zakona*
 
 <a id="cl98-st1"></a>(1) Lica koja* rade na takvim poslovima čije je obavljanje vezano za zaključenje i ispunjenje određenih ugovora, kao što su prodavci u prodavnicama, lica* koja obavljaju određene usluge u ugostiteljstvu, lica* na poslovima šalterske službe u pošti, u banci i sl. ovlašćeni su samim tim na zaključenje i ispunjenje tih ugovora.
 
-<a id="cl98-st2"></a>(2) Brisan je (vidi član 16. Zakona – 31/1993-681).
-
-<a id="cl98-st3"></a>*Službeni list SRJ, broj 31/1993
-
-<a id="cl98-st4"></a>Odsek 3.
-
 #### TUMAČENJE UGOVORA
 
 ###### Član 99 – Primena odredaba i tumačenje spornih odredaba
@@ -699,8 +677,6 @@ Sadržina zakona*
 <a id="cl102-st1"></a>(1) Ugovorne strane mogu predvideti da će, u slučaju nesaglasnosti u pogledu smisla i domašaja ugovornih odredbi, neko treći tumačiti ugovor.
 
 <a id="cl102-st2"></a>(2) U tom slučaju, ako ugovorom nije drukčije predviđeno, strane ne mogu pokrenuti spor pred sudom ili drugim nadležnim organom dok prethodno ne pribave tumačenje ugovora, osim ako treće lice odbije da da tumačenje ugovora.
-
-<a id="cl102-st3"></a>Odsek 4.
 
 ### NEVAŽNOST UGOVORA – I. NIŠTAVI UGOVORI
 
@@ -785,8 +761,6 @@ Sadržina zakona*
 <a id="cl117-st1"></a>(1) Pravo zahtevati poništenje rušljivog ugovora prestaje istekom roka od jedne godine od saznanja za razlog rušljivosti, odnosno od prestanka prinude.
 
 <a id="cl117-st2"></a>(2) To pravo u svakom slučaju prestaje istekom roka od tri godine od dana zaključenja ugovora.
-
-<a id="cl117-st3"></a>Odsek 5.
 
 ### DVOSTRANI UGOVORI – I. ODGOVORNOST ZA MATERIJALNE I PRAVNE NEDOSTATKE ISPUNJENJA
 
@@ -1026,12 +1000,6 @@ Sadržina zakona*
 
 <a id="cl153-st2"></a>(2) Obećavalac neće odgovarati ako je drugom obećao da će se samo zauzeti kod trećeg da se ovaj obaveže da nešto učini ili propusti, a u tome nije uspeo i pored sveg potrebnog zalaganja.
 
-<a id="cl153-st3"></a>ODELJAK 2.
-
-<a id="cl153-st4"></a>Prouzrokovanje štete
-
-<a id="cl153-st5"></a>Odsek 1.
-
 #### OPŠTA NAČELA
 
 ###### Član 154 – Osnovi odgovornosti
@@ -1061,8 +1029,6 @@ Sadržina zakona*
 <a id="cl157-st1"></a>(1) Svako ima pravo zahtevati od suda ili drugog nadležnog organa da naredi prestanak radnje kojom se povređuje integritet ljudske ličnosti, ličnog i porodičnog života i drugih prava njegove ličnosti.
 
 <a id="cl157-st2"></a>(2) Sud, odnosno drugi nadležni organ može narediti prestanak radnje pod pretnjom plaćanja izvesne novčane svote, određene ukupno ili po jedinici vremena, u korist povređenog.
-
-<a id="cl157-st3"></a>Odsek 2.
 
 #### ODGOVORNOST PO OSNOVU KRIVICE
 
@@ -1106,8 +1072,6 @@ Sadržina zakona*
 
 <a id="cl163-st2"></a>(2) Ništava je izjava oštećenika kojom je pristao da mu se učini šteta radnjom koja je zakonom zabranjena.
 
-<a id="cl163-st3"></a>Odsek 3.
-
 #### ODGOVORNOST ZA DRUGOG
 
 ###### Član 164 – Duševno bolesni i zaostali u umnom razvoju
@@ -1148,8 +1112,6 @@ Sadržina zakona*
 
 <a id="cl169-st2"></a>(2) Ako je štetu prouzrokovao maloletnik sposoban za rasuđivanje koji nije u stanju da je naknadi, sud može, kad to pravičnost zahteva, a naročito s obzirom na materijalno stanje roditelja i oštećenika, obavezati roditelje da naknade štetu, potpuno ili delimično, iako za nju nisu krivi.
 
-<a id="cl169-st3"></a>Odsek 4.
-
 #### ODGOVORNOST PREDUZEĆA* I DRUGIH PRAVNIH LICA PREMA TREĆEM
 
 ###### Član 170 – Odgovornost preduzeća*
@@ -1176,8 +1138,6 @@ Sadržina zakona*
 
 <a id="cl172-st3"></a>(3) To pravo zastareva u roku od šest meseci od dana isplaćene naknade štete.
 
-<a id="cl172-st4"></a>Odsek 5.
-
 ### ODGOVORNOST ZA ŠTETU OD OPASNE STVARI ILI OPASNE DELATNOSTI – I. OPŠTE ODREDBE
 
 ###### Član 173 – Pretpostavka uzročnosti
@@ -1187,8 +1147,6 @@ Sadržina zakona*
 ###### Član 174 – Ko odgovara za štetu
 
 <a id="cl174-st1"></a>(1) Za štetu od opasne stvari odgovara njen imalac, a za štetu od opasne delatnosti odgovara lice koje se njom bavi.
-
-<a id="cl174-st2"></a>(2) Brisan je (vidi član 27. Zakona – 31/1993-681).
 
 ###### Član 175 – Protivpravno oduzimanje opasne stvari od imaoca
 
@@ -1235,8 +1193,6 @@ Sadržina zakona*
 <a id="cl179-st1"></a>(1) Ko stavi u promet neku stvar koju je proizveo, a koja zbog nekog nedostatka za koji on nije znao predstavlja opasnost štete za lica ili stvari, odgovara za štetu koja bi nastala zbog tog nedostatka.
 
 <a id="cl179-st2"></a>(2) Proizvođač odgovara i za opasna svojstva stvari ako nije preduzeo sve što je potrebno da štetu, koju je mogao predvideti, spreči putem upozorenja, bezbedne ambalaže ili drugom odgovarajućom merom.
-
-<a id="cl179-st3"></a>Odsek 6.
 
 #### POSEBNI SLUČAJEVI ODGOVORNOSTI
 
@@ -1436,8 +1392,6 @@ Sadržina zakona*
 
 <a id="cl208-st3"></a>(3) U slučaju nemogućnosti da se utvrde udeli dužnika, na svakog pada jednak deo, osim ako pravičnost zahteva da se u konkretnom slučaju drukčije odluči.
 
-<a id="cl208-st4"></a>Odsek 9.
-
 #### PRAVO OŠTEĆENIKA POSLE ZASTARELOSTI PRAVA DA ZAHTEVA NAKNADU
 
 ###### Član 209
@@ -1457,10 +1411,6 @@ Sadržina zakona*
 <a id="cl210-st1"></a>(1) Kad je neki deo imovine jednog lica prešao na bilo koji način u imovinu nekog drugog lica, a taj prelaz nema svoj osnov u nekom pravnom poslu ili u zakonu, sticalac je dužan da ga vrati, a kad to nije moguće – da naknadi vrednost postignutih koristi.*
 
 <a id="cl210-st2"></a>(2)* Obaveza vraćanja, odnosno naknade vrednosti nastaje i kad se nešto primi s obzirom na osnov koji se nije ostvario ili koji je kasnije otpao.
-
-<a id="cl210-st3"></a>*Službeni list SRJ, broj 31/1993
-
-<a id="cl210-st4"></a>Odsek 2.
 
 #### PRAVILO VRAĆANJA
 
@@ -1514,10 +1464,6 @@ Sadržina zakona*
 
 <a id="cl220-st2"></a>(2)* Vršenju tuđeg posla može se nezvano pristupiti samo ako posao ne trpi odlaganje, te predstoji šteta ili propuštanje očigledne koristi.
 
-<a id="cl220-st3"></a>*Službeni list SRJ, broj 31/1993
-
-<a id="cl220-st4"></a>Odsek 2.
-
 #### OBAVEZE I PRAVA POSLOVOĐE BEZ NALOGA
 
 ###### Član 221 – Obaveze poslovođe bez naloga
@@ -1564,8 +1510,6 @@ Sadržina zakona*
 
 <a id="cl226-st3"></a>(3) Ali, kad je zabrana vršenja posla protivna zakonu ili moralu, a naročito ako je neko zabranio da drugi ispuni neku njegovu zakonsku obavezu koja ne trpi odlaganje važe opšta pravila o poslovodstvu bez naloga.
 
-<a id="cl226-st4"></a>Odsek 4.
-
 #### NEPRAVO POSLOVODSTVO
 
 ###### Član 227
@@ -1573,8 +1517,6 @@ Sadržina zakona*
 <a id="cl227-st1"></a>(1) Ko vrši tuđi posao u nameri da za sebe zadrži postignute koristi iako zna da je posao tuđ, dužan je na zahtev onoga čiji je posao položiti račun kao poslovođa bez naloga i predati mu sve postignute koristi.
 
 <a id="cl227-st2"></a>(2) Onaj čiji je posao može zahtevati i vraćanje stvari u pređašnje stanje, kao i naknadu štete.
-
-<a id="cl227-st3"></a>Odsek 5.
 
 #### ODOBRENJE
 
@@ -1638,9 +1580,12 @@ Sadržina zakona*
 - 4) tačno označenu obavezu izdavaoca koja proizlazi iz hartije od vrednosti;
 - 5) mesto i datum izdavanja hartije od vrednosti, a kod onih koje se izdaju u seriji i njen serijski broj;
 - 6) potpis izdavaoca hartije od vrednosti odnosno faksimil potpisa izdavaoca hartije od vrednosti koje se izdaju u seriji.
-  - (2) Posebnim zakonom za pojedine hartije od vrednosti mogu biti određeni i drugi bitni sastojci.
-  - (3) Isprava koja ne sadrži bilo koji od bitnih sastojaka ne važi kao hartija od vrednosti.
-  - (4) Hartije od vrednosti izdate u seriji, koje ne sadrže bilo koji od bitnih sastojaka, nemaju pravno dejstvo.
+
+<a id="cl235-st2"></a>(2) Posebnim zakonom za pojedine hartije od vrednosti mogu biti određeni i drugi bitni sastojci.
+
+<a id="cl235-st3"></a>(3) Isprava koja ne sadrži bilo koji od bitnih sastojaka ne važi kao hartija od vrednosti.
+
+<a id="cl235-st4"></a>(4) Hartije od vrednosti izdate u seriji, koje ne sadrže bilo koji od bitnih sastojaka, nemaju pravno dejstvo.
 
 ###### Član 236 – Na koga hartija od vrednosti može glasiti
 
@@ -1956,8 +1901,6 @@ Sadržina zakona*
 
 <a id="cl279-st3"></a>(3) Na povremena dospela novčana davanja teče zatezna kamata od dana kad je sudu podnesen zahtev za njihovu isplatu.
 
-<a id="cl279-st4"></a>Odsek 2.
-
 #### POBIJANJE DUŽNIKOVIH PRAVNIH RADNJI
 
 ###### Član 280 – Opšte pravilo
@@ -2001,8 +1944,6 @@ Sadržina zakona*
 <a id="cl285-st1"></a>(1) Tužba za pobijanje može se podneti u roku od jedne godine za raspolaganje iz člana 281. stav 1. a za ostale slučajeve u roku od tri godine.
 
 <a id="cl285-st2"></a>(2) Rok iz prethodnog stava računa se od dana kada je preduzeta pravna radnja koja se pobija, odnosno od dana kada je trebalo preduzeti propuštenu radnju.
-
-<a id="cl285-st3"></a>Odsek 3.
 
 #### PRAVO ZADRŽAVANJA
 
@@ -2060,23 +2001,11 @@ Sadržina zakona*
 
 <a id="cl294-st2"></a>(2) Kad dužnik naknadno ispuni obavezu, sud može smanjiti tako određenu svotu, vodeći računa o svrsi zbog koje je naredio njeno plaćanje.
 
-<a id="cl294-st3"></a>Glava IV
-
-<a id="cl294-st4"></a>PRESTANAK OBAVEZA
-
-<a id="cl294-st5"></a>ODELJAK 1.
-
 ###### Član 295 – Opšte pravilo
 
 <a id="cl295-st1"></a>(1) Obaveza prestaje kad se ispuni, kao i u drugim zakonom određenim slučajevima.
 
 <a id="cl295-st2"></a>(2) Prestankom glavne obaveze gase se jemstvo, zaloga i druga sporedna prava.
-
-<a id="cl295-st3"></a>ODELJAK 2.
-
-<a id="cl295-st4"></a>Ispunjenje
-
-<a id="cl295-st5"></a>Odsek 1.
 
 ### OPŠTA PRAVILA O ISPUNJENJU – I. KO MOŽE ISPUNITI I TROŠKOVI ISPUNJENJA
 
@@ -2274,8 +2203,6 @@ Sadržina zakona*
 
 <a id="cl323-st4"></a>(4) Dužnik koji je ispunio obavezu samo delimično, ima pravo zahtevati da se to ispunjenje zabeleži na obveznici.
 
-<a id="cl323-st5"></a>Odsek 2.
-
 ### DOCNJA – I. DOCNJA DUŽNIKA
 
 ###### Član 324 – Kad dužnik dolazi u docnju
@@ -2301,8 +2228,6 @@ Sadržina zakona*
 <a id="cl326-st2"></a>(2) Od dana poveriočeve docnje prestaje teći kamata.
 
 <a id="cl326-st3"></a>(3) Poverilac u docnji dužan je naknaditi dužniku štetu nastalu usled docnje za koju odgovara, kao i troškove oko daljeg čuvanja stvari.
-
-<a id="cl326-st4"></a>Odsek 3.
 
 #### POLAGANJE I PRODAJA DUGOVANE STVARI
 
@@ -2371,12 +2296,6 @@ Sadržina zakona*
 <a id="cl335-st1"></a>(1) Ako troškovi čuvanja ne budu isplaćeni u razumnom roku, sud će, na traženje čuvara, narediti da se stvar proda i odredi način prodaje.
 
 <a id="cl335-st2"></a>(2) Od iznosa dobijenog prodajom odbiće se troškovi prodaje i troškovi čuvanja, a ostatak položiti kod suda za poverioca.
-
-<a id="cl335-st3"></a>ODELJAK 3.
-
-<a id="cl335-st4"></a>Ostali načini prestanka obaveza
-
-<a id="cl335-st5"></a>Odsek 1.
 
 #### PREBIJANJE (KOMPENZACIJA)
 
@@ -2502,8 +2421,6 @@ Sadržina zakona*
 
 <a id="cl353-st3"></a>(3) Obaveza upisana u javnoj knjizi prestaje sjedinjenjem tek kad se izvrši upis brisanja.
 
-<a id="cl353-st4"></a>Odsek 5.
-
 #### NEMOGUĆNOST ISPUNJENJA
 
 ###### Član 354 – Prestanak obaveze zbog nemogućnosti ispunjenja
@@ -2543,8 +2460,6 @@ Sadržina zakona*
 <a id="cl358-st5"></a>(5) Strane mogu ugovoriti da će njihov dugovinski odnos prestati samim dostavljanjem otkaza, ako za određeni slučaj zakon ne naređuje što drugo.
 
 <a id="cl358-st6"></a>(6) Poverilac ima pravo da zahteva od dužnika ono što je dospelo pre nego što je obaveza prestala protekom roka ili otkazom.
-
-<a id="cl358-st7"></a>Odsek 7.
 
 #### SMRT
 
@@ -2672,7 +2587,8 @@ Sadržina zakona*
 - 2) potraživanje radio-stanice i radio-televizijske stanice za upotrebu radio-prijemnika i televizijskog prijemnika;
 - 3) potraživanje pošte, telegrafa i telefona za upotrebu telefona i poštanskih pregradaka, kao i druga njihova potraživanja koja se naplaćuju u tromesečnim ili kraćim rokovima;
 - 4) potraživanje pretplate na povremene publikacije, računajući od isteka vremena za koje je publikacija naručena.
-  - (2) Zastarevanje teče iako su isporuke ili usluge produžene.
+
+<a id="cl378-st2"></a>(2) Zastarevanje teče iako su isporuke ili usluge produžene.
 
 ###### Član 379 – Potraživanja utvrđena pred sudom ili drugim nadležnim organima
 
@@ -2693,8 +2609,6 @@ Sadržina zakona*
 <a id="cl380-st5"></a>(5) Neposredan zahtev trećeg oštećenog lica prema osiguravaču zastareva za isto vreme za koje zastareva njegov zahtev prema osiguraniku odgovornom za štetu.
 
 <a id="cl380-st6"></a>(6) Zastarevanje potraživanja koje pripada osiguravaču prema trećem licu odgovornom za nastupanje osiguranog slučaja počinje teći kad i zastarevanje potraživanja osiguranika prema tom licu i navršava se u istom roku.
-
-<a id="cl380-st7"></a>Odsek 3.
 
 #### ZASTOJ ZASTAREVANJA
 
@@ -2818,8 +2732,6 @@ Sadržina zakona*
 
 <a id="cl398-st3"></a>(3) U slučaju ispunjenja novčane obaveze pre roka, dužnik ima pravo da od iznosa duga odbije iznos kamate za vreme od dana isplate do dospelosti obaveze, samo ako je na to ovlašćen ugovorom ili to proizlazi iz običaja.
 
-<a id="cl398-st4"></a>Odsek 2.
-
 #### UGOVORNA KAMATA
 
 ###### Član 399 – Stopa ugovorne kamate
@@ -2884,8 +2796,6 @@ Sadržina zakona*
 
 <a id="cl408-st2"></a>(2) Kad je jedan predmet obaveze postao nemoguć usled događaja za koji je odgovoran poverilac, dužnikova obaveza prestaje, ali u slučaju da njemu pripada pravo izbora, on može tražiti naknadu štete i izvršiti svoju obavezu preostalim predmetom, a ako pravo izbora ima poverilac, on može dati naknadu štete i tražiti preostali predmet.
 
-<a id="cl408-st3"></a>Odsek 2.
-
 ### FAKULTATIVNE OBAVEZE I FAKULTATIVNA POTRAŽIVANJA – I. FAKULTATIVNE OBAVEZE
 
 ###### Član 409 – Ovlašćenje dužnika u fakultativnoj obavezi
@@ -2905,12 +2815,6 @@ Sadržina zakona*
 <a id="cl411-st1"></a>(1) Kad je ugovorom ili zakonom predviđeno da poverilac može umesto dugovanog predmeta zahtevati od dužnika neki drugi određeni predmet, dužnik je dužan predati mu taj predmet ako poverilac to zahteva.
 
 <a id="cl411-st2"></a>(2) Uostalom, za ovakva fakultativna potraživanja važe, prema nameri ugovarača i prema prilikama posla odgovarajuća pravila o fakultativnim i o alternativnim obavezama.
-
-<a id="cl411-st3"></a>ODELJAK 3.
-
-<a id="cl411-st4"></a>Obaveze sa više dužnika ili poverilaca
-
-<a id="cl411-st5"></a>Odsek 1.
 
 #### DELJIVE OBAVEZE
 
@@ -3044,8 +2948,6 @@ Sadržina zakona*
 
 <a id="cl434-st2"></a>(2) Ako iz odnosa među poveriocima ne proističe što drugo, svakom solidarnom poveriocu pripada jednak deo.
 
-<a id="cl434-st3"></a>Odsek 3.
-
 #### NEDELJIVE OBAVEZE
 
 ###### Član 435
@@ -3053,16 +2955,6 @@ Sadržina zakona*
 <a id="cl435-st1"></a>(1) Za nedeljive obaveze u kojima ima više dužnika shodno se primenjuju propisi o solidarnim obavezama.
 
 <a id="cl435-st2"></a>(2) Kad u nedeljivoj obavezi ima više poverilaca među kojima nije ni ugovorena ni zakonom određena solidarnost, jedan poverilac može zahtevati da dužnik ispuni njemu samo ako je ovlašćen od ostalih poverilaca da primi ispunjenje, a inače svaki poverilac može zahtevati od dužnika da obavezu ispuni svim poveriocima zajedno, ili da je položi sudu.
-
-<a id="cl435-st3"></a>Glava VI
-
-<a id="cl435-st4"></a>PROMENA POVERIOCA ILI DUŽNIKA
-
-<a id="cl435-st5"></a>ODELJAK 1.
-
-<a id="cl435-st6"></a>Ustupanje potraživanja ugovorom (cesija)
-
-<a id="cl435-st7"></a>Odsek 1.
 
 #### OPŠTE ODREDBE
 
@@ -3100,8 +2992,6 @@ Sadržina zakona*
 
 <a id="cl440-st2"></a>(2) Dužnik može istaći prijemniku pored prigovora koje ima prema njemu i one prigovore koje je mogao istaći ustupiocu do časa kad je saznao za ustupanje.
 
-<a id="cl440-st3"></a>Odsek 3.
-
 #### ODNOS USTUPIOCA I PRIJEMNIKA
 
 ###### Član 441 – Predaja isprava o dugu
@@ -3121,8 +3011,6 @@ Sadržina zakona*
 <a id="cl443-st1"></a>(1) Ustupilac odgovara za naplativost ustupljenog potraživanja ako je to bilo ugovoreno, ali samo do visine onoga što je primio od prijemnika, kao i za naplativost kamata, troškova oko ustupanja i troškova postupka protiv dužnika.
 
 <a id="cl443-st2"></a>(2) Veća odgovornost savesnog ustupioca ne može se ugovoriti.
-
-<a id="cl443-st3"></a>Odsek 4.
 
 #### POSEBNI SLUČAJEVI USTUPANJA POTRAŽIVANJA
 
@@ -3188,8 +3076,6 @@ Sadržina zakona*
 
 <a id="cl450-st2"></a>(2) Preuzimalac ne može istaći poveriocu prigovore koji potiču iz njegovog pravnog odnosa sa pređašnjim dužnikom, a koji odnos je bio osnov preuzimanja.
 
-<a id="cl450-st3"></a>Odsek 2.
-
 #### PRISTUPANJE DUGU
 
 ###### Član 451 – Ugovor o pristupanju dugu
@@ -3201,10 +3087,6 @@ Sadržina zakona*
 <a id="cl452-st1"></a>(1) Lice na koje pređe na osnovu ugovora neka imovinska celina fizičkog ili* pravnog lica, ili jedan deo te celine, odgovara za dugove koji se odnose na tu celinu, odnosno na njen deo, pored dotadašnjeg imaoca i solidarno s njim, ali samo do vrednosti njene aktive.
 
 <a id="cl452-st2"></a>(2) Nema pravnog dejstva prema poveriocima odredba ugovora kojom bi se isključivala ili ograničavala odgovornost utvrđena u prethodnom stavu.
-
-<a id="cl452-st3"></a>*Službeni list SRJ, broj 31/1993
-
-<a id="cl452-st4"></a>Odsek 3.
 
 #### PREUZIMANJE ISPUNJENJA
 
@@ -3219,12 +3101,6 @@ Sadržina zakona*
 <a id="cl453-st4"></a>Deo drugi
 
 <a id="cl453-st5"></a>UGOVORI
-
-<a id="cl453-st6"></a>Glava VII
-
-<a id="cl453-st7"></a>PRODAJA
-
-<a id="cl453-st8"></a>ODELJAK 1.
 
 #### Opšte odredbe
 
@@ -3251,12 +3127,6 @@ Sadržina zakona*
 <a id="cl457-st2"></a>(2) Kad su predmet ugovora stvari određene po rodu, rizik prelazi na kupca u docnji ako je prodavac izdvojio stvari očigledno namenjene za izvršenje predaje i o tome odaslao obaveštenje kupcu.
 
 <a id="cl457-st3"></a>(3) Ali, kad su stvari određene po rodu takve prirode da prodavac ne može da izdvoji jedan njihov deo, dovoljno je da je prodavac izvršio sve radnje koje su potrebne da bi kupac mogao preuzeti stvari i da je o tome odaslao obaveštenje kupcu.
-
-<a id="cl457-st4"></a>ODELJAK 2.
-
-<a id="cl457-st5"></a>Sastojci ugovora o prodaji
-
-<a id="cl457-st6"></a>Odsek 1.
 
 #### STVAR
 
@@ -3285,8 +3155,6 @@ Sadržina zakona*
 <a id="cl461-st1"></a>(1) Sporno pravo može biti predmet ugovora o prodaji.
 
 <a id="cl461-st2"></a>(2) Ali je ništav ugovor kojim bi advokat ili koji drugi nalogoprimac kupio sporno pravo čije mu je ostvarivanje povereno, ili ugovorio za sebe učešće u podeli iznosa dosuđenog njegovom nalogodavcu.
-
-<a id="cl461-st3"></a>Odsek 2.
 
 #### CENA
 
@@ -3382,8 +3250,6 @@ Sadržina zakona*
 
 <a id="cl477-st2"></a>(2) Međutim, prodavac ne može sprečiti izručenje ako ga zahteva neko treće lice koje je uredan imalac isprave koja ga ovlašćuje da zahteva izručenje stvari, osim ako isprava sadrži rezerve u pogledu dejstva prenosa, ili ako prodavac dokaže da je imalac isprave kad ju je pribavljao postupio svesno na štetu prodavca.
 
-<a id="cl477-st3"></a>Odsek 2.
-
 ### ODGOVORNOST ZA MATERIJALNE NEDOSTATKE – I. O MATERIJALNIM NEDOSTACIMA UOPŠTE
 
 ###### Član 478 – Materijalni nedostaci za koje prodavac odgovara
@@ -3462,8 +3328,10 @@ Sadržina zakona*
 - 1) zahtevati od prodavca da nedostatak ukloni ili da mu preda drugu stvar bez nedostatka (ispunjenje ugovora);
 - 2) zahtevati sniženje cene;
 - 3) izjaviti da raskida ugovor.
-  - (2) U svakom od ovih slučajeva kupac ima pravo i na naknadu štete.
-  - (3) Pored toga, i nezavisno od toga, prodavac odgovara kupcu i za štetu koju je ovaj zbog nedostatka stvari pretrpeo na drugim svojim dobrima, i to prema opštim pravilima o odgovornosti za štetu.
+
+<a id="cl488-st2"></a>(2) U svakom od ovih slučajeva kupac ima pravo i na naknadu štete.
+
+<a id="cl488-st3"></a>(3) Pored toga, i nezavisno od toga, prodavac odgovara kupcu i za štetu koju je ovaj zbog nedostatka stvari pretrpeo na drugim svojim dobrima, i to prema opštim pravilima o odgovornosti za štetu.
 
 ###### Član 489 – Neispunjenje ugovora u razumnom roku
 
@@ -3619,12 +3487,6 @@ Sadržina zakona*
 
 <a id="cl515-st2"></a>(2) Ali, ako je treće lice pre isteka toga roka pokrenulo spor, a kupac pozvao prodavca da se u spor umeša, pravo kupca se gasi tek istekom šest meseci po pravnosnažno okončanom sporu.
 
-<a id="cl515-st3"></a>ODELJAK 4.
-
-<a id="cl515-st4"></a>Obaveze kupca
-
-<a id="cl515-st5"></a>Odsek 1.
-
 #### ISPLATA CENA
 
 ###### Član 516 – Vreme i mesto isplate
@@ -3645,8 +3507,6 @@ Sadržina zakona*
 
 <a id="cl518-st2"></a>(2) Ako je u ugovoru sa uzastopnim isporukama kupac dao prodavcu predujam, prve isporuke naplaćuju se iz predujma, ako nije što drugo ugovoreno.
 
-<a id="cl518-st3"></a>Odsek 2.
-
 #### PREUZIMANJE STVARI
 
 ###### Član 519
@@ -3654,8 +3514,6 @@ Sadržina zakona*
 <a id="cl519-st1"></a>(1) Preuzimanje stvari se sastoji u preduzimanju potrebnih radnji da bi predaja bila moguća, kao i u odnošenju stvari.
 
 <a id="cl519-st2"></a>(2) Ako kupac bez opravdanog razloga odbije da preuzme stvar čija mu je predaja ponuđena na ugovoren ili uobičajen način i na vreme, prodavac može, ako ima osnovanog razloga da posumnja da kupac neće isplatiti cenu, izjaviti da raskida ugovor.
-
-<a id="cl519-st3"></a>ODELJAK 5.
 
 #### Obaveza čuvanja stvari za račun saugovarača
 
@@ -3755,8 +3613,6 @@ Sadržina zakona*
 
 <a id="cl533-st4"></a>(4) Pravila o prodaji sa pravom preče kupovine shodno se primenjuju i na zakonsko pravo preče kupovine.
 
-<a id="cl533-st5"></a>Odsek 2.
-
 #### KUPOVINA NA PROBU
 
 ###### Član 534 – Pojam
@@ -3787,8 +3643,6 @@ Sadržina zakona*
 
 <a id="cl538-st2"></a>(2) Prodavac ne odgovara za nedostatak saobraznosti ako je uzorak, odnosno model podneo kupcu samo radi obaveštenja i približnog određivanja osobine stvari, bez obećanja saobraznosti.
 
-<a id="cl538-st3"></a>Odsek 4.
-
 #### PRODAJA SA SPECIFIKACIJOM
 
 ###### Član 539
@@ -3799,8 +3653,6 @@ Sadržina zakona*
 
 <a id="cl539-st3"></a>(3) Ako kupac ne iskoristi ovu mogućnost, obavezna je specifikacija koju je izvršio prodavac.
 
-<a id="cl539-st4"></a>Odsek 5.
-
 #### PRODAJA SA ZADRŽAVANJEM*, * PRAVA SVOJINE
 
 ###### Član 540 – Uslovi
@@ -3810,8 +3662,6 @@ Sadržina zakona*
 <a id="cl540-st2"></a>(2) Zadržavanje* prava svojine* ima dejstva prema kupčevim poveriocima samo ako je učinjeno u obliku javno overene isprave, pre kupčevog stečaja ili pre plenidbe stvari.
 
 <a id="cl540-st3"></a>(3) Na pokretnim stvarima o kojima se vode posebne javne knjige može se zadržati pravo * svojine samo ako je to predviđeno propisima o uređenju i vođenju tih knjiga.
-
-<a id="cl540-st4"></a>(4) Brisan je (vidi član 43. Zakona – 31/1993-681).
 
 ###### Član 541 – Rizik
 
@@ -3909,12 +3759,6 @@ Sadržina zakona*
 
 <a id="cl556-st2"></a>(2) Ali, njegovi poverioci ne mogu zapleniti stvar dok on ne isplati cenu nalogodavcu.
 
-<a id="cl556-st3"></a>Glava X
-
-<a id="cl556-st4"></a>ZAJAM
-
-<a id="cl556-st5"></a>ODELJAK 1.
-
 #### Opšte odredbe
 
 ###### Član 557 – Pojam
@@ -3926,8 +3770,6 @@ Sadržina zakona*
 <a id="cl558-st1"></a>(1) Zajmoprimac se može obavezati da uz glavnicu duguje i kamatu.
 
 <a id="cl558-st2"></a>(2) U ugovorima u privredi zajmoprimac duguje kamatu i ako ona nije ugovorena.
-
-<a id="cl558-st3"></a>ODELJAK 2.
 
 #### Obaveze zajmodavca
 
@@ -3948,8 +3790,6 @@ Sadržina zakona*
 <a id="cl561-st1"></a>(1) Zajmodavac je dužan naknaditi zajmoprimcu štetu koja bi mu bila prouzrokovana zbog materijalnih nedostataka pozajmljenih stvari.
 
 <a id="cl561-st2"></a>(2) Ali, ako je zajam bez naknade, dužan je naknaditi štetu samo ako su mu nedostaci stvari bili poznati ili mu nisu mogli ostati nepoznati, a on o njima nije obavestio zajmoprimca.
-
-<a id="cl561-st3"></a>ODELJAK 3.
 
 #### Obaveze zajmoprimca
 
@@ -4083,8 +3923,6 @@ Sadržina zakona*
 
 <a id="cl580-st3"></a>(3) U slučaju kad se pravom trećeg samo ograničava zakupčevo pravo, ovaj može, po svom izboru, raskinuti ugovor ili zahtevati sniženje zakupnine, i u svakom slučaju naknadu štete.
 
-<a id="cl580-st4"></a>ODELJAK 3.
-
 #### Obaveze zakupca
 
 ###### Član 581 – Upotreba stvari prema ugovoru
@@ -4122,8 +3960,6 @@ Sadržina zakona*
 <a id="cl585-st4"></a>(4) Ako je za vreme zakupa izvršio kakve promene na stvari, dužan je vratiti je u stanje u kome je bila kad mu je predata u zakup.
 
 <a id="cl585-st5"></a>(5) On može odneti dodatke koje je učinio na stvari ako se mogu odvojiti bez njenog oštećenja, ali ih zakupodavac može zadržati ako mu naknadi njihovu vrednost u vreme vraćanja.
-
-<a id="cl585-st6"></a>ODELJAK 4.
 
 #### Podzakup
 
@@ -4241,8 +4077,6 @@ Sadržina zakona*
 
 <a id="cl602-st2"></a>(2) On odgovara naručiocu za kvalitet upotrebljenog materijala isto kao prodavac.
 
-<a id="cl602-st3"></a>ODELJAK 2.
-
 ###### Član 603 – Nadzor
 
 <a id="cl603-st1"></a>Naručilac ima pravo da vrši nadzor nad obavljanjem posla i daje uputstva kad to odgovara prirodi posla, a poslenik je dužan da mu to omogući.
@@ -4312,8 +4146,6 @@ Sadržina zakona*
 <a id="cl613-st1"></a>(1) Poslenik je dužan predati naručiocu izrađenu ili opravljenu stvar.
 
 <a id="cl613-st2"></a>(2) Poslenik se oslobađa ove obaveze ako stvar koju je izradio ili opravio propadne iz uzroka za koji on ne odgovara.
-
-<a id="cl613-st3"></a>ODELJAK 5.
 
 #### Odgovornost za nedostatke
 
@@ -4394,8 +4226,6 @@ Sadržina zakona*
 <a id="cl624-st2"></a>(2) Ovim se ne isključuje primena pravila o raskidanju i izmeni ugovora zbog promenjenih okolnosti.
 
 <a id="cl624-st3"></a>(3) Ako je naknada ugovorena na osnovu proračuna bez izričitog jemstva poslenika za njegovu tačnost, pa se u toku rada prekoračenje proračuna pokaže neizbežnim, poslenik mora o tome bez odlaganja obavestiti naručioca, inače gubi svako potraživanje zbog povećanih troškova.
-
-<a id="cl624-st4"></a>ODELJAK 7.
 
 #### Rizik
 
@@ -4507,8 +4337,6 @@ Sadržina zakona*
 
 <a id="cl639-st3"></a>(3) U slučaju docnje izvođača radova naručilac ima pravo na srazmerno sniženje cene radova za svako sniženje cene elemenata na osnovu kojih je cena radova određena.
 
-<a id="cl639-st4"></a>ODELJAK 2.
-
 ###### Član 640 – Ugovor o građenju sa posebnom odredbom
 
 <a id="cl640-st1"></a>(1) Ako ugovor o građenju sadrži odredbu „ključ u ruke” ili neku drugu sličnu odredbu izvođač se samostalno obavezuje da izvrši skupa sve radove potrebne za izgradnju i upotrebu određenog celovitog objekta.
@@ -4516,8 +4344,6 @@ Sadržina zakona*
 <a id="cl640-st2"></a>(2) U tom slučaju ugovorena cena obuhvata i vrednost svih nepredviđenih radova i viškova radova, a isključuje uticaj manjkova radova na ugovorenu cenu.
 
 <a id="cl640-st3"></a>(3) Ako u ugovoru „ključ u ruke” učestvuje kao ugovorna strana više izvođača, njihova odgovornost prema naručiocu je solidarna.
-
-<a id="cl640-st4"></a>ODELJAK 3.
 
 #### Odgovornost za nedostatke
 
@@ -4570,12 +4396,6 @@ Sadržina zakona*
 <a id="cl647-st3"></a>(3) Izvođač koji je naknadio štetu nastalu usled nedostatka u izvršenim radovima ima pravo zahtevati naknadu od projektanta u meri u kojoj nedostaci u izvršenim radovima potiču od nedostataka u projektu.
 
 <a id="cl647-st4"></a>(4) Kad je za nedostatak odgovorno lice kome je izvođač poverio obavljanje jednog dela posla, izvođač, ako hoće da od njega zahteva naknadu, mora da ga obavesti o postojanju nedostatka u roku od dva meseca, računajući od dana kad je on sam obavešten od naručioca o istom nedostatku.
-
-<a id="cl647-st5"></a>Glava XIV
-
-<a id="cl647-st6"></a>PREVOZ
-
-<a id="cl647-st7"></a>ODELJAK 1.
 
 #### Opšte odredbe
 
@@ -4753,8 +4573,6 @@ Sadržina zakona*
 
 <a id="cl670-st2"></a>(2) Ako primalac smatra da nije dužan isplatiti prevoziocu onoliko koliko ovaj zahteva, on može vršiti prava iz ugovora samo ako kod suda položi sporni iznos.
 
-<a id="cl670-st3"></a>Odsek 4.
-
 #### ODGOVORNOST PREVOZIOCA ZA GUBITAK, OŠTEĆENJE I ZADOCNJENJE POŠILJKE
 
 ###### Član 671 – Gubitak ili oštećenje pošiljke
@@ -4837,8 +4655,6 @@ Sadržina zakona*
 
 <a id="cl680-st2"></a>(2) Ostala potraživanja komisionara i skladištara, kao i potraživanja otpremnika i prevozioca nastala davanjem predujmova, naplaćuju se tek po isplati potraživanja navedenih u prethodnom stavu, i to po redu kojim su nastala.
 
-<a id="cl680-st3"></a>ODELJAK 3.
-
 #### Ugovor o prevozu lica
 
 ###### Član 681 – Opšta odredba
@@ -4869,12 +4685,6 @@ Sadržina zakona*
 
 <a id="cl685-st3"></a>(3) Za oštećenje stvari koje putnik drži sa sobom, prevozilac odgovara prema opštim pravilima o odgovornosti.
 
-<a id="cl685-st4"></a>Glava XV
-
-<a id="cl685-st5"></a>UGOVOR O LICENCI
-
-<a id="cl685-st6"></a>ODELJAK 1.
-
 #### Opšte odredbe
 
 ###### Član 686 – Pojam
@@ -4902,8 +4712,6 @@ Sadržina zakona*
 <a id="cl690-st1"></a>(1) Pravo iskorišćavanja predmeta licence može biti prostorno ograničeno samo ako to nije protivno propisima o jedinstvenom jugoslovenskom tržištu.
 
 <a id="cl690-st2"></a>(2) Ako ugovorom o licenci nije prostorno ograničeno pravo iskorišćavanja predmeta licence, smatra se da je licenca prostorno neograničena.
-
-<a id="cl690-st3"></a>ODELJAK 2.
 
 #### Obaveze davaoca licence
 
@@ -4995,8 +4803,6 @@ Sadržina zakona*
 
 <a id="cl707-st2"></a>(2) Ali, davalac licence može, radi naplate svojih potraživanja od sticaoca licence nastalih iz licence, zahtevati neposredno od sticaoca podlicence isplatu iznosa koje ovaj duguje davaocu podlicence po osnovu podlicence.
 
-<a id="cl707-st3"></a>ODELJAK 5.
-
 #### Prestanak ugovora
 
 ###### Član 708 – Protek određenog vremena
@@ -5023,16 +4829,6 @@ Sadržina zakona*
 
 <a id="cl711-st3"></a>(3) U slučaju stečaja ili redovne likvidacije sticaoca licence davalac licence može raskinuti ugovor.
 
-<a id="cl711-st4"></a>Glava XVI
-
-<a id="cl711-st5"></a>OSTAVA
-
-<a id="cl711-st6"></a>ODELJAK 1.
-
-<a id="cl711-st7"></a>O ostavi uopšte
-
-<a id="cl711-st8"></a>Odsek 1.
-
 #### OPŠTE ODREDBE
 
 ###### Član 712 – Pojam
@@ -5046,10 +4842,6 @@ Sadržina zakona*
 <a id="cl713-st1"></a>(1) Ugovor o ostavi može punovažno zaključiti u svoje ime i lice koje nije * sopstvenik stvari, i ostavoprimac je dužan vratiti stvar njemu, izuzev ako bi doznao da je stvar ukradena.
 
 <a id="cl713-st2"></a>(2) Ako treće lice tužbom zahteva stvar od ostavoprimca kao * sopstvenik, ostavoprimac je dužan saopštiti sudu od koga lica je stvar primio, a istovremeno obavestiti ostavodavca o podignutoj tužbi.
-
-<a id="cl713-st3"></a>*Službeni list SRJ, broj 31/1993
-
-<a id="cl713-st4"></a>Odsek 2.
 
 #### OBAVEZE OSTAVOPRIMCA
 
@@ -5085,8 +4877,6 @@ Sadržina zakona*
 
 <a id="cl718-st3"></a>(3) Vraćanje se vrši u mestu predaje stvari ostavoprimcu, ako ugovorom nije određeno neko drugo mesto, u kom slučaju ostavoprimac ima pravo na naknadu troškova prenosa stvari.
 
-<a id="cl718-st4"></a>Odsek 3.
-
 #### PRAVA OSTAVOPRIMCA
 
 ###### Član 719 – Naknada troškova i štete
@@ -5102,8 +4892,6 @@ Sadržina zakona*
 <a id="cl721-st1"></a>(1) Ostavoprimac koji se obavezao da besplatno čuva stvar određeno vreme može je vratiti ostavodavcu pre isteka ugovorenog roka ako bi samoj stvari pretila opasnost propasti ili oštećenja ili ako bi mu njeno dalje čuvanje moglo prouzrokovati štetu.
 
 <a id="cl721-st2"></a>(2) Ako rok nije ugovoren, ostavoprimac iz prethodnog stava može u svako doba odustati od ugovora, ali je dužan ostavodavcu odrediti primeren rok za preuzimanje stvari.
-
-<a id="cl721-st3"></a>Odsek 4.
 
 #### POSEBNI SLUČAJEVI OSTAVE
 
@@ -5291,12 +5079,6 @@ Sadržina zakona*
 
 <a id="cl748-st3"></a>(3) Imalac založnice gubi pravo da zahteva isplatu od prenosilaca ako ne bude zahtevao prodaju robe najdalje u roku od mesec dana od protesta.
 
-<a id="cl748-st4"></a>Glava XVIII
-
-<a id="cl748-st5"></a>NALOG
-
-<a id="cl748-st6"></a>ODELJAK 1.
-
 #### Opšte odredbe
 
 ###### Član 749 – Pojam
@@ -5479,8 +5261,6 @@ Sadržina zakona*
 
 <a id="cl775-st3"></a>(3) Ako se berzanska, odnosno tržišna cena i cena koju je odredio komitent ne slažu, komisionar – prodavac ima pravo na manju od ove dve cene, a komisionar – kupac dužan je platiti veću.
 
-<a id="cl775-st4"></a>ODELJAK 2.
-
 #### Obaveze komisionara
 
 ###### Član 776 – Čuvanje i osiguranje
@@ -5518,8 +5298,6 @@ Sadržina zakona*
 <a id="cl781-st1"></a>(1) Komisionar odgovara za ispunjenje obaveza svog saugovarača samo ako je posebno jemčio da će on svoje obaveze ispuniti (delkredere), u kom slučaju on odgovara solidarno sa njim.
 
 <a id="cl781-st2"></a>(2) Komisionar koji je jemčio za ispunjenje obaveza svog saugovarača ima pravo i na posebnu naknadu (delkredere provizija).
-
-<a id="cl781-st3"></a>ODELJAK 3.
 
 #### Obaveze komitenta
 
@@ -5559,8 +5337,6 @@ Sadržina zakona*
 
 <a id="cl786-st3"></a>(3) Pravo prvenstvene naplate ima komisionar iz potraživanja koja je, izvršavajući nalog, stekao za račun komitenta.
 
-<a id="cl786-st4"></a>ODELJAK 5.
-
 #### Odnosi sa trećim licima
 
 ###### Član 787 – Komitentova prava na potraživanja iz posla sa trećim
@@ -5578,12 +5354,6 @@ Sadržina zakona*
 <a id="cl789-st1"></a>(1) U slučaju stečaja komisionara komitent može zahtevati izlučenje iz stečajne mase stvari koje je predao komisionaru radi prodaje za njegov račun, kao i stvari koje je komisionar nabavio za njegov račun.
 
 <a id="cl789-st2"></a>(2) U istom slučaju komitent može zahtevati od trećeg kome je komisionar predao stvari, da mu isplati njihovu cenu, odnosno njen još neisplaćeni deo.
-
-<a id="cl789-st3"></a>Glava XX
-
-<a id="cl789-st4"></a>UGOVOR O TRGOVINSKOM ZASTUPANJU
-
-<a id="cl789-st5"></a>ODELJAK 1.
 
 #### Opšte odredbe
 
@@ -5651,8 +5421,6 @@ Sadržina zakona*
 
 <a id="cl801-st2"></a>(2) U tom slučaju on ima pravo i na posebnu naknadu (delkredere provizija).
 
-<a id="cl801-st3"></a>ODELJAK 3.
-
 #### Obaveze nalogodavca
 
 ###### Član 802 – Materijal i dokumentacija
@@ -5691,8 +5459,6 @@ Sadržina zakona*
 
 <a id="cl808-st2"></a>(2) Ali, on ima pravo na naknadu posebnih troškova koje je učinio u korist nalogodavca, ili po njegovom nalogu.
 
-<a id="cl808-st3"></a>ODELJAK 4.
-
 ###### Član 809 – Založno pravo
 
 <a id="cl809-st1"></a>Radi obezbeđenja naplate svojih dospelih potraživanja nastalih u vezi sa ugovorom zastupnik ima pravo zaloge na svotama koje je naplatio za nalogodavca, po njegovom ovlašćenju, kao i na svim nalogodavčevim stvarima koje je u vezi sa ugovorom primio od nalogodavca ili od nekog drugog, dok se nalaze kod njega, ili kod nekog koji ih drži za njega, ili dok ima u rukama ispravu pomoću koje može raspolagati njima.
@@ -5724,12 +5490,6 @@ Sadržina zakona*
 <a id="cl812-st1"></a>(1) Kad je ugovor o trgovinskom zastupanju zaključen za određeno vreme, on prestaje samim istekom određenog vremena.
 
 <a id="cl812-st2"></a>(2) Ako se takav ugovor prećutno produži, smatra se dalje kao ugovor zaključen za neodređeno vreme.
-
-<a id="cl812-st3"></a>Glava XXI
-
-<a id="cl812-st4"></a>POSREDOVANJE
-
-<a id="cl812-st5"></a>ODELJAK 1.
 
 #### Opšte odredbe
 
@@ -5907,8 +5667,6 @@ Sadržina zakona*
 
 <a id="cl838-st2"></a>(2) Prema zahtevu nalogodavca otpremnik je dužan položiti račun i u toku izvršavanja naloga.
 
-<a id="cl838-st3"></a>ODELJAK 3.
-
 #### Obaveze nalogodavca
 
 ###### Član 839 – Isplata naknade
@@ -5937,8 +5695,6 @@ Sadržina zakona*
 
 <a id="cl843-st2"></a>(2) Kad se u pošiljci nalaze dragocenosti, hartije od vrednosti ili druge skupocene stvari, nalogodavac je dužan obavestiti o tome otpremnika i saopštiti mu njihovu vrednost u času predaje radi otpremanja.
 
-<a id="cl843-st3"></a>ODELJAK 4.
-
 #### Posebni slučajevi otpremanja
 
 ###### Član 844 – Otprema sa fiksnom naknadom
@@ -5954,8 +5710,6 @@ Sadržina zakona*
 <a id="cl845-st2"></a>(2) Ako zbirnom otpremom postigne razliku u vozarini u korist nalogodavca, otpremnik ima pravo na posebnu dodatnu naknadu.
 
 <a id="cl845-st3"></a>(3) U slučaju zbirne otpreme otpremnik odgovara za gubitak ili oštećenje stvari nastale za vreme prevoza do kojih ne bi došlo da nije bilo zbirne otpreme.
-
-<a id="cl845-st4"></a>ODELJAK 5.
 
 ###### Član 846 – Založno pravo otpremnika
 
@@ -6111,8 +5865,6 @@ Sadržina zakona*
 
 <a id="cl870-st3"></a>(3) Ovo ograničenje iznosa naknade ne važi ako je organizator štetu prouzrokovao namerno ili krajnjom nepažnjom.
 
-<a id="cl870-st4"></a>ODELJAK 3.
-
 #### Obaveze putnika
 
 ###### Član 871 – Plaćanje cene
@@ -6263,8 +6015,6 @@ Sadržina zakona*
 
 <a id="cl890-st4"></a>(4) Na osnovu posebne pismene isprave vrši se obračun uzajamnih potraživanja između turističke agencije i ugostitelja.
 
-<a id="cl890-st5"></a>ODELJAK 3.
-
 #### Obaveze ugostitelja
 
 ###### Član 891 – Obaveza stavljanja na korišćenje ugovorenih smeštajnih kapaciteta
@@ -6295,8 +6045,6 @@ Sadržina zakona*
 
 <a id="cl894-st3"></a>(3) Ukoliko procenat provizije nije određen ugovorom, turističkoj agenciji pripada provizija određena opštim uslovima poslovanja turističke agencije ili, ako ovih nema, poslovnim običajima.
 
-<a id="cl894-st4"></a>ODELJAK 4.
-
 #### Pravo turističke agencije da odustane od ugovora
 
 ###### Član 895 – Pravo na odustanak od angažovanih smeštajnih kapaciteta
@@ -6316,16 +6064,6 @@ Sadržina zakona*
 <a id="cl896-st2"></a>(2) Ako u tom slučaju ne popuni angažovane ugostiteljske kapacitete, turistička agencija je dužna da plati ugostitelju naknadu po neiskorišćenom ležaju u danu.
 
 <a id="cl896-st3"></a>(3) Turistička agencija nema tada pravo da putem blagovremenog obaveštenja otkaže ugovor bilo delimično ili u celini.
-
-<a id="cl896-st4"></a>Glava XXVII
-
-<a id="cl896-st5"></a>OSIGURANJE
-
-<a id="cl896-st6"></a>ODELJAK 1.
-
-<a id="cl896-st7"></a>Zajedničke odredbe za imovinska osiguranja i osiguranja lica
-
-<a id="cl896-st8"></a>Odsek 1.
 
 #### OPŠTE ODREDBE
 
@@ -6352,8 +6090,6 @@ Sadržina zakona*
 <a id="cl900-st1"></a>(1) Ugovorom se može odstupiti samo od onih odredaba ove glave u kojima je to odstupanje izričito dopušteno, kao i od onih koje pružaju ugovaračima mogućnost da postupe kako hoće.
 
 <a id="cl900-st2"></a>(2) Odstupanje od ostalih odredaba, ukoliko nije zabranjeno ovim ili kojim drugim zakonom, dopušteno je samo ako je u nesumnjivom interesu osiguranika.
-
-<a id="cl900-st3"></a>Odsek 2.
 
 #### ZAKLJUČENJE UGOVORA
 
@@ -6410,8 +6146,6 @@ Sadržina zakona*
 <a id="cl906-st1"></a>(1) Kad osiguravač ovlasti nekoga da ga zastupa, a ne odredi obim njegovih ovlašćenja, zastupnik je ovlašćen da u ime i za račun osiguravača zaključuje ugovore o osiguranju, da ugovara izmene ugovora ili produženje njihovog važenja, da izda polise osiguranja, da naplaćuje premije i da prima izjave upućene osiguravaču.
 
 <a id="cl906-st2"></a>(2) Ako je osiguravač ograničio ovlašćenja svog zastupnika, a to ugovaraču osiguranja nije bilo poznato, smatra se kao da ta ograničenja nisu ni postojala.
-
-<a id="cl906-st3"></a>Odsek 3.
 
 #### OBAVEZA OSIGURANIKA, ODNOSNO UGOVARAČA OSIGURANJA – I. PRIJAVA OKOLNOSTI ZNAČAJNIH ZA OCENU RIZIKA
 
@@ -6527,8 +6261,6 @@ Sadržina zakona*
 
 <a id="cl921-st2"></a>(2) Izuzetno, protiv zahteva trećeg lica u slučaju dobrovoljnog osiguranja od odgovornosti, i zahteva nosilaca određenih prava na osiguranoj strani, čije je pravo prešlo po samom zakonu sa uništene ili oštećene osigurane stvari na naknadu iz osiguranja, osiguravač može istaći samo prigovore koji su nastali pre nego što se dogodio osigurani slučaj.
 
-<a id="cl921-st3"></a>Odsek 5.
-
 ##### TRAJANJE OSIGURANJA
 
 ###### Član 922 – Početak dejstva osiguranja
@@ -6548,12 +6280,6 @@ Sadržina zakona*
 <a id="cl923-st1"></a>(1) U slučaju stečaja ugovarača osiguranja, osiguranje se nastavlja, ali svaka strana ima pravo da raskine ugovor o osiguranju u roku od tri meseca od otvaranja stečaja, u kom slučaju stečajnoj masi ugovarača pripada deo plaćene premije koji odgovara preostalom vremenu osiguranja.
 
 <a id="cl923-st2"></a>(2) U slučaju stečaja osiguravača, ugovor o osiguranju prestaje po isteku trideset dana od otvaranja stečaja.
-
-<a id="cl923-st3"></a>ODELJAK 2.
-
-<a id="cl923-st4"></a>Osiguranje imovine
-
-<a id="cl923-st5"></a>Odsek 1.
 
 ##### OPŠTE ODREDBE
 
@@ -6599,8 +6325,6 @@ Sadržina zakona*
 
 <a id="cl928-st2"></a>(2) Kad jedna od više stvari obuhvaćenih jednim ugovorom propadne usled nekog događaja koji nije predviđen u polisi, osiguranje ostaje na snazi i dalje u pogledu ostalih stvari uz potrebne izmene zbog smanjenja predmeta osiguranja.
 
-<a id="cl928-st3"></a>Odsek 2.
-
 ##### OGRANIČENJE OSIGURANIH RIZIKA
 
 ###### Član 929 – Štete pokrivene osiguranjem
@@ -6620,8 +6344,6 @@ Sadržina zakona*
 <a id="cl931-st1"></a>(1) Osiguravač nije dužan naknaditi štete prouzrokovane ratnim operacijama ili pobunama, osim ako je drukčije ugovoreno.
 
 <a id="cl931-st2"></a>(2) Osiguravač je dužan dokazati da je šteta prouzrokovana nekim od ovih događaja.
-
-<a id="cl931-st3"></a>Odsek 3.
 
 ##### NADOSIGURANJE I UGOVOR SA VIŠE OSIGURAVAČA
 
@@ -6671,8 +6393,6 @@ Sadržina zakona*
 
 <a id="cl936-st2"></a>(2) Osiguravač je dužan dati potpunu naknadu sve do iznosa svote osiguranja, ako je ugovoreno da odnos između vrednosti stvari i svote osiguranja nema značaja za određivanje iznosa naknade.
 
-<a id="cl936-st3"></a>Odsek 5.
-
 ##### PRELAZ UGOVORA I ISPLATA NAKNADE IZ OSIGURANJA DRUGOME
 
 ###### Član 937 – Prelaz ugovora na pribavioca osigurane stvari
@@ -6697,8 +6417,6 @@ Sadržina zakona*
 
 <a id="cl938-st3"></a>(3) Međutim, ako u času isplate osiguravač nije znao niti je mogao znati za ta prava, izvršena isplata naknade osiguraniku ostaje punovažna.
 
-<a id="cl938-st4"></a>Odsek 6.
-
 ##### PRELAZ OSIGURANIKOVIH PRAVA PREMA ODGOVORNOM LICU NA OSIGURAVAČA (SUBROGACIJA)
 
 ###### Član 939
@@ -6713,8 +6431,6 @@ Sadržina zakona*
 
 <a id="cl939-st5"></a>(5) Ali ako je neko od lica pomenutih u prethodnom stavu bilo osigurano od odgovornosti, osiguravač može zahtevati od njegovog osiguravača naknadu iznosa koji je isplatio osiguraniku.
 
-<a id="cl939-st6"></a>Odsek 7.
-
 ##### OSIGURANJE OD ODGOVORNOSTI
 
 ###### Član 940 – Odgovornost osiguravača
@@ -6728,12 +6444,6 @@ Sadržina zakona*
 <a id="cl941-st1"></a>(1) U slučaju osiguranja od odgovornosti, oštećeno lice može zahtevati neposredno od osiguravača naknadu štete koju je pretrpelo događajem za koji odgovara osiguranik, ali najviše do iznosa osiguravačeve obaveze.
 
 <a id="cl941-st2"></a>(2) Oštećeno lice ima, od dana kada se dogodio osigurani slučaj, sopstveno pravo na naknadu iz osiguranja te je svaka docnija promena u pravima osiguranika prema osiguravaču bez uticaja na pravo oštećenog lica na naknadu.
-
-<a id="cl941-st3"></a>ODELJAK 3.
-
-<a id="cl941-st4"></a>Osiguranje lica
-
-<a id="cl941-st5"></a>Odsek 1.
 
 ##### OPŠTE ODREDBE
 
@@ -6786,8 +6496,6 @@ Sadržina zakona*
 <a id="cl948-st2"></a>(2) Pravo na naknadu od trećeg lica odgovornog za nastupanje osiguranog slučaja, pripada osiguraniku, odnosno korisniku, nezavisno od njegovog prava na osiguranu svotu.
 
 <a id="cl948-st3"></a>(3) Odredbe prethodnih stavova ne odnose se na slučaj kad je osiguranje od posledice nesrećnog slučaja ugovoreno kao osiguranje od odgovornosti.
-
-<a id="cl948-st4"></a>Odsek 2.
 
 ##### ISKLJUČENI RIZICI
 
@@ -6847,8 +6555,6 @@ Sadržina zakona*
 
 <a id="cl956-st3"></a>(3) Kad polisa glasi po naredbi, zalaganje se vrši indosamentom.
 
-<a id="cl956-st4"></a>Odsek 4.
-
 ##### OSIGURANJE ŽIVOTA U KORIST TREĆEG LICA
 
 ###### Član 957 – Određivanje korisnika
@@ -6907,12 +6613,6 @@ Sadržina zakona*
 
 <a id="cl965-st2"></a>(2) Isto važi u slučaju promene korisnika.
 
-<a id="cl965-st3"></a>Glava XXVIII
-
-<a id="cl965-st4"></a>ZALOGA
-
-<a id="cl965-st5"></a>ODELJAK 1.
-
 ##### Opšte odredbe
 
 ###### Član 966 – Pojam
@@ -6949,12 +6649,6 @@ Sadržina zakona*
 
 <a id="cl973-st2"></a>(2) Ali, ako je u zalogu data stvar čija je cena propisana, ugovarači se mogu sporazumeti da će poverilac moći prodati založenu stvar po propisanoj ceni ili je po toj zadržati za sebe.
 
-<a id="cl973-st3"></a>ODELJAK 2.
-
-<a id="cl973-st4"></a>Zalaganje stvari
-
-<a id="cl973-st5"></a>Odsek 1.
-
 ##### OBAVEZE ZALOGODAVCA
 
 ###### Član 974
@@ -6962,8 +6656,6 @@ Sadržina zakona*
 <a id="cl974-st1"></a>(1) Zalogodavac je dužan predati zalogoprimcu ili trećem licu koje su sporazumno odredili stvar koja je predmet ugovora ili ispravu koja daje imaocu isključivo pravo raspolaganja njome.
 
 <a id="cl974-st2"></a>(2) Ugovarači se mogu sporazumeti da zajednički čuvaju stvar ili ispravu.
-
-<a id="cl974-st3"></a>Odsek 2.
 
 ##### OBAVEZE ZALOGOPRIMCA
 
@@ -7105,8 +6797,6 @@ Sadržina zakona*
 
 <a id="cl995-st2"></a>(2) Davanje u zalogu tih prava vrši se na način predviđen za njihovo prenošenje na drugoga, ako za određeni slučaj nije propisano što drugo.
 
-<a id="cl995-st3"></a>Odsek 3.
-
 ##### PRIMENA ODREDBI O DAVANJU U ZALOGU STVARI
 
 ###### Član 996
@@ -7219,8 +6909,6 @@ Sadržina zakona*
 
 <a id="cl1012-st2"></a>(2) Pravilo prethodnog stava važi kako u slučaju kad je pravo nastalo pre zaključenja ugovora o jemstvu, tako i u slučaju kad je nastalo posle toga.
 
-<a id="cl1012-st3"></a>ODELJAK 3.
-
 ##### Odnos jemca i dužnika
 
 ###### Član 1013 – Pravo zahtevati naknadu od dužnika
@@ -7265,12 +6953,6 @@ Sadržina zakona*
 
 <a id="cl1019-st4"></a>(4) Zastoj zastarevanja obaveze glavnog dužnika nema dejstva prema jemcu.
 
-<a id="cl1019-st5"></a>Glava XXX
-
-<a id="cl1019-st6"></a>UPUĆIVANJE (ASIGNACIJA)
-
-<a id="cl1019-st7"></a>ODELJAK 1.
-
 ###### Član 1020 – Pojam ugovora
 
 <a id="cl1020-st1"></a>Upućivanjem (asignacijom) jedno lice, uputilac (asignant) ovlašćuje drugo lice, upućenika (asignat) da za njegov račun izvrši nešto određenom trećem licu, primaocu uputa (asignatar), a ovoga ovlašćuje da to izvršenje primi u svoje ime.
@@ -7304,8 +6986,6 @@ Sadržina zakona*
 <a id="cl1024-st1"></a>(1) Pravo primaoca uputa da zahteva ispunjenje od upućenika zastareva za godinu dana.
 
 <a id="cl1024-st2"></a>(2) Ako za ispunjenje nije određen rok, zastarelost počinje teći kada upućenik prihvati uput, a ako ga je on prihvatio pre nego što je dat primaocu uputa, onda kada bude dat ovome.
-
-<a id="cl1024-st3"></a>ODELJAK 3.
 
 ##### Odnos primaoca uputa i uputioca
 
@@ -7353,8 +7033,6 @@ Sadržina zakona*
 
 <a id="cl1031-st3"></a>(3) Otvaranje stečaja nad imovinom uputioca povlači po samom zakonu opozivanje uputa, izuzev slučaja kad je upućenik bio već prihvatio uput pre otvaranja stečaja, kao i kad u času prihvatanja nije znao niti je morao znati za taj stečaj.
 
-<a id="cl1031-st4"></a>ODELJAK 5.
-
 ###### Član 1032 – Smrt i lišenje poslovne sposobnosti
 
 <a id="cl1032-st1"></a>Smrt uputioca, primaoca uputa ili upućenika, kao i lišenje poslovne sposobnosti nekog od njih, nema uticaja na uput.
@@ -7368,8 +7046,6 @@ Sadržina zakona*
 <a id="cl1033-st2"></a>(2) U tom slučaju svaki imalac hartije ima prema upućeniku položaj primaoca uputa.
 
 <a id="cl1033-st3"></a>(3) Odnosi koji uputom nastaju između primaoca uputa i uputioca, nastaju u ovom slučaju samo između svakog pojedinog imaoca hartije i lica koje mu je hartiju ustupilo.
-
-<a id="cl1033-st4"></a>ODELJAK 7.
 
 ###### Član 1034 – Uput u obliku hartije po naredbi
 
@@ -7426,8 +7102,6 @@ Sadržina zakona*
 <a id="cl1042-st1"></a>(1) Banka plaća kamatu na sredstva koja su kod nje deponovana, ukoliko zakonom nije drukčije određeno.
 
 <a id="cl1042-st2"></a>(2) Visina kamate utvrđuje se ugovorom o deponovanju sredstava, a ako ugovorom ništa nije predviđeno plaća se zakonska kamata.
-
-<a id="cl1042-st3"></a>ODELJAK 2.
 
 ##### Ulog na štednju
 

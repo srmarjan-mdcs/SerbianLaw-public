@@ -31,6 +31,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "alati"))
+from ingest import broj_stava, delovi_stava  # noqa: E402
 
 _HASH_OPT = r'(?:\s+\(some\s+"([0-9a-f]+)"\))?'
 REF_RE = re.compile(r'\bref\s+"([^"]+)"\s+"([^"]+)"\s+(\d+)\s+"([^"]+)"' + _HASH_OPT)
@@ -43,18 +45,21 @@ def norm_hash(text: str) -> str:
     return hashlib.sha256(" ".join(text.split()).encode("utf-8")).hexdigest()[:12]
 
 
+def nadji_stav(clan: dict, stav: int) -> dict | None:
+    """Stav po broju iz akta (`broj` se razlikuje od rednog kad su raniji stavovi brisani)."""
+    return next((s for i, s in enumerate(clan["stavovi"], 1) if broj_stava(s, i) == str(stav)), None)
+
+
 def provision_text(clan: dict, stav: int, tacka: int) -> str:
     if stav == 0:
         parts = []
         for st in clan["stavovi"]:
-            parts.append(st["tekst"])
-            parts.extend(t["tekst"] for t in st["tacke"])
+            parts.extend(delovi_stava(st))
         return "\n".join(parts)
-    st = clan["stavovi"][stav - 1]
+    st = nadji_stav(clan, stav)
     if tacka > 0:
         return st["tacke"][tacka - 1]["tekst"]
-    parts = [st["tekst"]] + [t["tekst"] for t in st["tacke"]]
-    return "\n".join(parts)
+    return "\n".join(delovi_stava(st))
 
 
 def load_corpus() -> dict[str, dict]:
@@ -186,14 +191,14 @@ def validate(refs: list[dict], lean_akti: list[dict] | None, allow_unchanged_tex
         if c is None:
             errors.append(f"{where}: ne postoji {label}")
             continue
-        if stav and stav > len(c["stavovi"]):
+        if stav and nadji_stav(c, stav) is None:
             errors.append(f"{where}: {label} nema stav {stav}")
             continue
         if tacka:
             if stav == 0:
                 errors.append(f"{where}: {label} navodi tačku {tacka} bez stava")
                 continue
-            if tacka > len(c["stavovi"][stav - 1]["tacke"]):
+            if tacka > len(nadji_stav(c, stav)["tacke"]):
                 errors.append(f"{where}: {label} st. {stav} nema tačku {tacka}")
                 continue
 

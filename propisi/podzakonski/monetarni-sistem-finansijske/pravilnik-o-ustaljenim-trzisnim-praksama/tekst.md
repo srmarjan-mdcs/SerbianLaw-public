@@ -22,25 +22,25 @@ o ustaljenim tržišnim praksama
 
 <a id="cl3-st1"></a>(1) U svrhu primene odredaba člana 75. i člana 85. stav 1. tačka 1) Zakona, prilikom ocenjivanja da li može da se prihvati određena tržišna praksa, Komisija će da obezbedi da se uzmu u obzir faktori, kako sledi:
 
-<a id="cl3-st2"></a>(a) nivo transparentnosti tržišne prakse u pogledu celog tržišta;
+(a) nivo transparentnosti tržišne prakse u pogledu celog tržišta;
 
-<a id="cl3-st3"></a>(b) potreba za očuvanjem funkcionisanja odnosa na tržištu i odgovarajućeg odnosa ponude i potražnje;
+(b) potreba za očuvanjem funkcionisanja odnosa na tržištu i odgovarajućeg odnosa ponude i potražnje;
 
-<a id="cl3-st4"></a>(v) do koje mere tržišna praksa ima uticaja na likvidnost i efikasnost tržišta;
+(v) do koje mere tržišna praksa ima uticaja na likvidnost i efikasnost tržišta;
 
-<a id="cl3-st5"></a>(g) do koje mere praksa uzima u obzir mehanizme trgovanja relevantnog tržišta i omogućava učesnicima na tržištu da na odgovarajući i pravovremeni način reaguju na novu situaciju na tržištu koju je ta praksa stvorila;
+(g) do koje mere praksa uzima u obzir mehanizme trgovanja relevantnog tržišta i omogućava učesnicima na tržištu da na odgovarajući i pravovremeni način reaguju na novu situaciju na tržištu koju je ta praksa stvorila;
 
-<a id="cl3-st6"></a>(d) rizik koji praksa predstavlja za integritet tržišta, bilo da su regulisana ili ne, koji se odnosi na relevantni finansijski instrument u EU i u tržišnom okruženju;
+(d) rizik koji praksa predstavlja za integritet tržišta, bilo da su regulisana ili ne, koji se odnosi na relevantni finansijski instrument u EU i u tržišnom okruženju;
 
-<a id="cl3-st7"></a>(đ) ishod svake istrage tržišne prakse koju je sprovela Komisija ili drugo nadležno telo u EU i tržišnom okruženju, posebno ako su se tržišnom praksom prekršila pravila ili propisi čiji je cilj sprečavanje zloupotrebe tržišta ili kodeksa ponašanja, bilo na određenom tržištu ili na direktno ili indirektno povezanim tržištima u EU i tržišnom okruženju;
+(đ) ishod svake istrage tržišne prakse koju je sprovela Komisija ili drugo nadležno telo u EU i tržišnom okruženju, posebno ako su se tržišnom praksom prekršila pravila ili propisi čiji je cilj sprečavanje zloupotrebe tržišta ili kodeksa ponašanja, bilo na određenom tržištu ili na direktno ili indirektno povezanim tržištima u EU i tržišnom okruženju;
 
-<a id="cl3-st8"></a>(e) strukturne karakteristike relevantnog tržišta, uključujući i činjenicu da li je tržište regulisano ili ne, vrste finansijskih instrumenata kojima se trguje i vrsta učesnika na tržištu, uključujući i meru u kojoj mali ulagači učestvuju na relevantnom tržištu.
+(e) strukturne karakteristike relevantnog tržišta, uključujući i činjenicu da li je tržište regulisano ili ne, vrste finansijskih instrumenata kojima se trguje i vrsta učesnika na tržištu, uključujući i meru u kojoj mali ulagači učestvuju na relevantnom tržištu.
 
-<a id="cl3-st9"></a>(2) Prilikom razmatranja potrebe za zaštitom iz stava 1. tačke (b) ovog člana, Komisija će posebno analizirati uticaj tržišne prakse na glavne tržišne parametre, kao što su specifični uslovi na tržištu pre obavljanja tržišne prakse, ponderisana prosečna cena jednog trgovanja ili zadnja dnevna cena.
+<a id="cl3-st2"></a>(2) Prilikom razmatranja potrebe za zaštitom iz stava 1. tačke (b) ovog člana, Komisija će posebno analizirati uticaj tržišne prakse na glavne tržišne parametre, kao što su specifični uslovi na tržištu pre obavljanja tržišne prakse, ponderisana prosečna cena jednog trgovanja ili zadnja dnevna cena.
 
-<a id="cl3-st10"></a>(3) Komisija ne polazi unapred od pretpostavke da su, tržišne prakse, posebno one koje su nove ili u su nastajanju, neprihvatljive zbog toga što nisu bile ranije prihvaćene.
+<a id="cl3-st3"></a>(3) Komisija ne polazi unapred od pretpostavke da su, tržišne prakse, posebno one koje su nove ili u su nastajanju, neprihvatljive zbog toga što nisu bile ranije prihvaćene.
 
-<a id="cl3-st11"></a>(4) Komisija će redovno da vrši proveru tržišnih praksi koje je prihvatila, te će posebno da uzme u obzir značajne promene u relevantnom tržišnom okruženju, poput promena pravila trgovanja ili infrastrukture tržišta.
+<a id="cl3-st4"></a>(4) Komisija će redovno da vrši proveru tržišnih praksi koje je prihvatila, te će posebno da uzme u obzir značajne promene u relevantnom tržišnom okruženju, poput promena pravila trgovanja ili infrastrukture tržišta.
 
 ###### Član 4 – Postupak prihvatanja i izmena tržišne prakse
 

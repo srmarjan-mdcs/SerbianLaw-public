@@ -39,6 +39,7 @@ sys.path.insert(0, str(ROOT / "alati"))
 
 from normalizacija import normalizuj, u_latinicu  # noqa: E402
 import bez_clanova  # noqa: E402
+import ingest  # noqa: E402
 import istorija  # noqa: E402
 import izmene_clanova  # noqa: E402
 from otisak import otisak_stavova  # noqa: E402
@@ -260,7 +261,13 @@ def stupanje_iz_teksta(tekst: str, datum_objave: str | None) -> tuple[str | None
 
 
 def tekst_stava(st: dict) -> str:
-    return "\n".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
+    return "\n".join(ingest.delovi_stava(st))
+
+
+def oznaka_stava(st: dict, redni: int) -> int | str:
+    """Broj stava kao u aktu: broj, a tekst samo za stav sa slovom („21a“)."""
+    b = ingest.broj_stava(st, redni)
+    return int(b) if b.isdigit() else b
 
 
 def vektor_id(odredba_id: str) -> str:
@@ -687,9 +694,10 @@ def main() -> int:
             rb += 1
             odredbe.append({"rb": rb, "id": c["id"], "akt_id": akt_id, "clan_id": c["id"], "nivo": "clan",
                             "clan": c["broj"], "stav": None, "tacka": None, "samostalni_glasnik": sam_gl,
-                            "naslov": naslov, "glava": c.get("glava"), "tekst": clan_tekst, "sidro": sidro(c, 1), "vektor_id": None})
+                            "naslov": naslov, "glava": c.get("glava"), "tekst": clan_tekst, "sidro": sidro(c, oznaka_stava(c["stavovi"][0], 1) if c["stavovi"] else 1), "vektor_id": None})
             tekst_po_id[c["id"]] = clan_tekst
-            for si, st in enumerate(c["stavovi"], 1):
+            for redni, st in enumerate(c["stavovi"], 1):
+                si = oznaka_stava(st, redni)
                 rb += 1
                 tekst = tekst_stava(st)
                 vid = vektor_id(st["id"])

@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "alati"))
+from ingest import delovi_stava  # noqa: E402
 from kandidati_korpus import norm_hash, oznaka_kandidata, razlika_reci  # noqa: E402
 
 BROJEVI = {
@@ -117,7 +118,7 @@ def main() -> None:
             if "samostalni_clan" in c:
                 continue
             for st in c["stavovi"]:
-                tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
+                tekst = " ".join(delovi_stava(st))
                 low = tekst.lower()
                 for tema, d in TEME.items():
                     if all(re.search(p, low) for p in d["sve"]) and any(re.search(p, low) for p in d["bar_jedno"]):

@@ -408,15 +408,15 @@ o vanparničnom postupku
 
 <a id="cl57-st1"></a>(1) Za umrlo može se oglasiti lice:
 
-<a id="cl57-st2"></a>a) o čijem životu za poslednjih pet godina nije bilo nikakvih vesti, a od čijeg je rođenja proteklo sedamdeset godina;
+a) o čijem životu za poslednjih pet godina nije bilo nikakvih vesti, a od čijeg je rođenja proteklo sedamdeset godina;
 
-<a id="cl57-st3"></a>b) o čijem životu za poslednjih pet godina nije bilo nikakvih vesti, a okolnosti pod kojima je nestalo čine verovatnim da više nije u životu;
+b) o čijem životu za poslednjih pet godina nije bilo nikakvih vesti, a okolnosti pod kojima je nestalo čine verovatnim da više nije u životu;
 
-<a id="cl57-st4"></a>v) koje je nestalo u brodolomu, saobraćajnoj nesreći, požaru, poplavi, zemljotresu ili u kakvoj drugoj neposrednoj smrtnoj opasnosti, a o čijem životu nije bilo nikakvih vesti za šest meseci od dana prestanka opasnosti;
+v) koje je nestalo u brodolomu, saobraćajnoj nesreći, požaru, poplavi, zemljotresu ili u kakvoj drugoj neposrednoj smrtnoj opasnosti, a o čijem životu nije bilo nikakvih vesti za šest meseci od dana prestanka opasnosti;
 
-<a id="cl57-st5"></a>g) koje je nestalo u toku rata u vezi sa ratnim događajima, a o čijem životu nije bilo nikakvih vesti za godinu dana od dana prestanka neprijateljstva.
+g) koje je nestalo u toku rata u vezi sa ratnim događajima, a o čijem životu nije bilo nikakvih vesti za godinu dana od dana prestanka neprijateljstva.
 
-<a id="cl57-st6"></a>(2) Rokovi iz tač. a) i b) računaju se od dana kada je po poslednjim vestima nestali nesumnjivo bio živ, a ako se taj dan ne može tačno utvrditi, ti rokovi počinju teći završetkom meseca, odnosno godine u kojoj je nestali po poslednjim vestima bio živ.
+<a id="cl57-st2"></a>(2) Rokovi iz tač. a) i b) računaju se od dana kada je po poslednjim vestima nestali nesumnjivo bio živ, a ako se taj dan ne može tačno utvrditi, ti rokovi počinju teći završetkom meseca, odnosno godine u kojoj je nestali po poslednjim vestima bio živ.
 
 ###### Član 58
 
@@ -1300,9 +1300,9 @@ o vanparničnom postupku
 
 <a id="cl178-st3"></a>(3) Identitet tumača kojeg ne poznaje lično i po imenu javni beležnik utvrđuje uvidom u njegovu ličnu kartu, putnu ispravu, vozačku dozvolu ili drugi službeni dokument s fotografijom.
 
-<a id="cl178-st4"></a>(3) Tumač svojim potpisom i pečatom na ispravi potvrđuje da je učesniku verno preneo sadržinu isprave i sve odgovore i objašnjenja javnog beležnika.
+(3) Tumač svojim potpisom i pečatom na ispravi potvrđuje da je učesniku verno preneo sadržinu isprave i sve odgovore i objašnjenja javnog beležnika.
 
-<a id="cl178-st5"></a>(4) Postupanje javnog beležnika prilikom utvrđivanja ovlašćenja tumača bliže se uređuje Javnobeležničkim poslovnikom.
+<a id="cl178-st4"></a>(4) Postupanje javnog beležnika prilikom utvrđivanja ovlašćenja tumača bliže se uređuje Javnobeležničkim poslovnikom.
 
 ###### Član 179
 
@@ -1338,15 +1338,15 @@ o vanparničnom postupku
 
 <a id="cl182-st3"></a>(3) Pozvani svedok ne može biti lice:
 
-<a id="cl182-st4"></a>– koje radi u javnobeležničkoj kancelariji ili koje je u službi kod javnog beležnika;
+– koje radi u javnobeležničkoj kancelariji ili koje je u službi kod javnog beležnika;
 
-<a id="cl182-st5"></a>– koje je javnom beležniku, odnosno učesniku krvni srodnik u pravoj liniji, pobočni srodnik zaključno sa četvrtim stepenom srodstva, tazbinski srodnik zaključno s drugim stepenom srodstva, srodnik po usvojenju, supružnik, bivši supružnik, vanbračni partner, bivši vanbračni partner, staralac, bivši staralac, štićenik ili bivši štićenik;
+– koje je javnom beležniku, odnosno učesniku krvni srodnik u pravoj liniji, pobočni srodnik zaključno sa četvrtim stepenom srodstva, tazbinski srodnik zaključno s drugim stepenom srodstva, srodnik po usvojenju, supružnik, bivši supružnik, vanbračni partner, bivši vanbračni partner, staralac, bivši staralac, štićenik ili bivši štićenik;
 
-<a id="cl182-st6"></a>– koje je zastupnik, odnosno odgovorno lice u pravnom licu na čiji pravni položaj neposredno ili posredno može uticati pravni posao o kojem se sastavlja isprava;
+– koje je zastupnik, odnosno odgovorno lice u pravnom licu na čiji pravni položaj neposredno ili posredno može uticati pravni posao o kojem se sastavlja isprava;
 
-<a id="cl182-st7"></a>– na čiji pravni položaj neposredno ili posredno može uticati pravni posao o kojem se sastavlja isprava.
+– na čiji pravni položaj neposredno ili posredno može uticati pravni posao o kojem se sastavlja isprava.
 
-<a id="cl182-st8"></a>(4) Pozvani svedok svojeručnim potpisom na ispravi potvrđuje kako su obavljene radnje kojima je prisustvovao.
+<a id="cl182-st4"></a>(4) Pozvani svedok svojeručnim potpisom na ispravi potvrđuje kako su obavljene radnje kojima je prisustvovao.
 
 #### 3. Posebna pravila za testament
 

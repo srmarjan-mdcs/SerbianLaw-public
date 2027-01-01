@@ -835,21 +835,21 @@ o kriterijumima, načinu i drugim pitanjima od značaja za sprovođenje mera akt
 
 <a id="cl86g-st1"></a>(1) Sredstva za finansiranje troškove obuke za potrebe poslodavca za zaposlenog mogu se dodeliti za opravdane troškove:
 
-<a id="cl86g-st2"></a>– predavača za sate koje provedu za usavršavanje polaznika,
+– predavača za sate koje provedu za usavršavanje polaznika,
 
-<a id="cl86g-st3"></a>– operativne troškove predavača i polaznika u vezi sa obukom kao što su putni, troškovi smeštaja, materijala i zaliha, amortizacije opreme i alata, u obimu u kome se isključivo koriste za potrebe obuke,
+– operativne troškove predavača i polaznika u vezi sa obukom kao što su putni, troškovi smeštaja, materijala i zaliha, amortizacije opreme i alata, u obimu u kome se isključivo koriste za potrebe obuke,
 
-<a id="cl86g-st4"></a>– savetodavnih usluga u vezi sa obukom,
+– savetodavnih usluga u vezi sa obukom,
 
-<a id="cl86g-st5"></a>– polaznika i opštih indirektnih troškova (administrativni troškovi, troškovi zakupa i režija) za sate koje polaznici provode na obuci.
+– polaznika i opštih indirektnih troškova (administrativni troškovi, troškovi zakupa i režija) za sate koje polaznici provode na obuci.
 
-<a id="cl86g-st6"></a>(2) Dozvoljena visina državne pomoći za usavršavanje je do 50% opravdanih troškova iz prethodnog stava.
+<a id="cl86g-st2"></a>(2) Dozvoljena visina državne pomoći za usavršavanje je do 50% opravdanih troškova iz prethodnog stava.
 
-<a id="cl86g-st7"></a>(3) Intenzitet pomoći može da se poveća najviše do 70% opravdanih troškova i to:
+<a id="cl86g-st3"></a>(3) Intenzitet pomoći može da se poveća najviše do 70% opravdanih troškova i to:
 
-<a id="cl86g-st8"></a>− za deset procentnih poena za usavršavanje zaposlenih osoba sa invaliditetom ili lica koja se teže zapošljavaju,
+− za deset procentnih poena za usavršavanje zaposlenih osoba sa invaliditetom ili lica koja se teže zapošljavaju,
 
-<a id="cl86g-st9"></a>− za deset procentnih poena za srednja pravna lica, odnosno 20 procentnih poena za mala pravna lica.
+− za deset procentnih poena za srednja pravna lica, odnosno 20 procentnih poena za mala pravna lica.
 
 ###### Član 86d
 
@@ -1229,17 +1229,17 @@ o kriterijumima, načinu i drugim pitanjima od značaja za sprovođenje mera akt
 
 <a id="cl127a-st1"></a>(1) Pomoć male vrednosti (de minimis pomoć) dodeljuje se pojedinačnom privrednom subjektu do iznosa određenog propisima o dodeli pomoći, pri realizaciji mera aktivne politike zapošljavanja, i to:
 
-<a id="cl127a-st2"></a>– subvencije za zapošljavanje nezaposlenih iz kategorije teže zapošljivih,
+– subvencije za zapošljavanje nezaposlenih iz kategorije teže zapošljivih,
 
-<a id="cl127a-st3"></a>– subvencija za samozapošljavanje,
+– subvencija za samozapošljavanje,
 
-<a id="cl127a-st4"></a>– pripravništvo,
+– pripravništvo,
 
-<a id="cl127a-st5"></a>– sticanje praktičnih znanja,
+– sticanje praktičnih znanja,
 
-<a id="cl127a-st6"></a>– obuka na zahtev poslodavca.
+– obuka na zahtev poslodavca.
 
-<a id="cl127a-st7"></a>(2) De minimis pomoć može da se dodeli jednom učesniku na tržištu u visini do 300.000 evra u bilo kom periodu u toku tri uzastopne fiskalne godine, koji period obuhvata tekuću i prethodne dve fiskalne godine.
+<a id="cl127a-st2"></a>(2) De minimis pomoć može da se dodeli jednom učesniku na tržištu u visini do 300.000 evra u bilo kom periodu u toku tri uzastopne fiskalne godine, koji period obuhvata tekuću i prethodne dve fiskalne godine.
 
 ###### Član 127b
 

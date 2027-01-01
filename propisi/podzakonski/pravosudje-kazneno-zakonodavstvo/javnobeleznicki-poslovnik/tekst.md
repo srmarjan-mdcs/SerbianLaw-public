@@ -598,25 +598,25 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl69-st1"></a>(1) Ako je podnosilac isprave u prisustvu javnog beležnika, javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika potpisao ispravu, klauzula o overi potpisa glasi:
 
-<a id="cl69-st2"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno potpisao ovu ispravu.
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno potpisao ovu ispravu.
 
-<a id="cl69-st3"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj)/svedočenjem (navesti za svakog svedoka ime i prezime, adresu i službeni dokumenti na osnovu kojeg je utvrđen njegov identitet).
+Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj)/svedočenjem (navesti za svakog svedoka ime i prezime, adresu i službeni dokumenti na osnovu kojeg je utvrđen njegov identitet).
+
+Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
+
+Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
+
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____ Javnobeležničke tarife.”
+
+<a id="cl69-st2"></a>(2) Ako je podnosilac isprave u prisustvu javnog beležnika javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika priznao potpis na ispravi za svoj, klauzula o overi potpisa glasi:
+
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika, (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) potpis na ovoj ispravi priznao za svoj.
+
+<a id="cl69-st3"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj)/svedočenjem (navesti za svakog svedoka ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
 
 <a id="cl69-st4"></a>Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
 
 <a id="cl69-st5"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
-
-<a id="cl69-st6"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____ Javnobeležničke tarife.”
-
-<a id="cl69-st7"></a>(2) Ako je podnosilac isprave u prisustvu javnog beležnika javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika priznao potpis na ispravi za svoj, klauzula o overi potpisa glasi:
-
-<a id="cl69-st8"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika, (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) potpis na ovoj ispravi priznao za svoj.
-
-<a id="cl69-st9"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj)/svedočenjem (navesti za svakog svedoka ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
-
-<a id="cl69-st10"></a>Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
-
-<a id="cl69-st11"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
 
 ###### Član 70 – Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____ Javnobeležničke tarife.”
 
@@ -650,29 +650,29 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl72-st1"></a>(1) Ako podnosilac isprave istupa kao zakonski zastupnik ili punomoćnik fizičkog lica, klauzula o overi potpisa glasi:
 
-<a id="cl72-st2"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u svojstvu zakonskog zastupnika/punomoćnika (navesti ime i prezime, datum rođenja, adresu prebivališta štićenika/vlastodavca), u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno potpisao ovu ispravu.
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u svojstvu zakonskog zastupnika/punomoćnika (navesti ime i prezime, datum rođenja, adresu prebivališta štićenika/vlastodavca), u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno potpisao ovu ispravu.
 
-<a id="cl72-st3"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
+Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
 
-<a id="cl72-st4"></a>Ovlašćenje podnosioca isprave za zastupanje utvrđeno je na osnovu (navesti akt kojim je dato ovlašćenje za zastupanje).
+Ovlašćenje podnosioca isprave za zastupanje utvrđeno je na osnovu (navesti akt kojim je dato ovlašćenje za zastupanje).
+
+Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
+
+Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
+
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
+
+<a id="cl72-st2"></a>(2) Ako podnosilac isprave istupa kao zastupnik pravnog lica, klauzula o overi potpisa glasi:
+
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u svojstvu zastupnika (navesti naziv, sedište i matični broj pravnog lica), u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno potpisao ovu ispravu.
+
+<a id="cl72-st3"></a>Identitet i zastupnika podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj).
+
+<a id="cl72-st4"></a>Podnosilac isprave je ovlašćen za zastupanje na osnovu (navesti akt iz kojeg proističe ovlašćenje za zastupanje).
 
 <a id="cl72-st5"></a>Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
 
 <a id="cl72-st6"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
-
-<a id="cl72-st7"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
-
-<a id="cl72-st8"></a>(2) Ako podnosilac isprave istupa kao zastupnik pravnog lica, klauzula o overi potpisa glasi:
-
-<a id="cl72-st9"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u svojstvu zastupnika (navesti naziv, sedište i matični broj pravnog lica), u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno potpisao ovu ispravu.
-
-<a id="cl72-st10"></a>Identitet i zastupnika podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj).
-
-<a id="cl72-st11"></a>Podnosilac isprave je ovlašćen za zastupanje na osnovu (navesti akt iz kojeg proističe ovlašćenje za zastupanje).
-
-<a id="cl72-st12"></a>Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
-
-<a id="cl72-st13"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
 
 ##### Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
 
@@ -712,17 +712,17 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl74-st1"></a>(1) Ako je podnosilac isprave u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) stavio otisak prsta na ispravu, klauzula o overi rukoznaka glasi:
 
-<a id="cl74-st2"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) na ovu ispravu stavio otisak (navesti kog prsta i koje ruke).
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) na ovu ispravu stavio otisak (navesti kog prsta i koje ruke).
 
-<a id="cl74-st3"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
+Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
 
-<a id="cl74-st4"></a>Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
+Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
 
-<a id="cl74-st5"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
+Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
 
-<a id="cl74-st6"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
 
-<a id="cl74-st7"></a>(2) U rubrici br. 7. Upisnika o overama i potvrdama javni beležnik stavlja napomenu da je podnosilac isprave stavio otisak prsta (navesti kog prsta i koje ruke).
+<a id="cl74-st2"></a>(2) U rubrici br. 7. Upisnika o overama i potvrdama javni beležnik stavlja napomenu da je podnosilac isprave stavio otisak prsta (navesti kog prsta i koje ruke).
 
 ###### Član 75
 
@@ -746,7 +746,19 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl76-st1"></a>(1) Ako je podnosilac isprave u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno napisao podnetu ispravu, klauzula o overi rukopisa glasi:
 
-<a id="cl76-st2"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno napisao ovu ispravu.
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno napisao ovu ispravu.
+
+Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
+
+Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
+
+Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
+
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
+
+<a id="cl76-st2"></a>(2) Ako je podnosilac isprave u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) priznao da je ranije svojeručno napisao podnetu ispravu, klauzula o overi rukopisa glasi:
+
+„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno napisao ovu ispravu.
 
 <a id="cl76-st3"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
 
@@ -754,37 +766,25 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl76-st5"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
 
-<a id="cl76-st6"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
-
-<a id="cl76-st7"></a>(2) Ako je podnosilac isprave u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) priznao da je ranije svojeručno napisao podnetu ispravu, klauzula o overi rukopisa glasi:
-
-<a id="cl76-st8"></a>„Potvrđuje se da je (navesti ime i prezime, datum rođenja, adresu prebivališta) u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) svojeručno napisao ovu ispravu.
-
-<a id="cl76-st9"></a>Identitet podnosioca isprave utvrđen je uvidom u (navesti službeni dokument, njegovog izdavaoca i serijski broj) / svedočenjem (za svakog svedoka navesti ime i prezime, adresu i službeni dokument na osnovu kojeg je utvrđen njegov identitet).
-
-<a id="cl76-st10"></a>Isprava stranke/stranaka, napisana (navesti kako je napisana i od koliko se strana sastoji), overena je u ___ (navesti koliko) primerka za potrebe stranke/stranaka, a 1 (jedan) overen primerak, ostaje kod postupajućeg javnog beležnika.
-
-<a id="cl76-st11"></a>Javni beležnik overom ove isprave potvrđuje potpis stranke, i ne odgovara za sadržinu isprave.
-
 #### Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.” – 6. Klauzula o overi prepisa
 
 ###### Član 77
 
 <a id="cl77-st1"></a>(1) Klauzula o overi prepisa glasi:
 
-<a id="cl77-st2"></a>„Potvrđuje se da je ovaj prepis, koji je napisan (navesti kako je napisan prepis i od koliko se strana sastoji) podudaran sa izvornikom/ primerkom solemnizovane isprave koji je napisan (navesti kako je napisan izvornik) i koji se sastoji od _____ (navesti koliko) stranica.
+„Potvrđuje se da je ovaj prepis, koji je napisan (navesti kako je napisan prepis i od koliko se strana sastoji) podudaran sa izvornikom/ primerkom solemnizovane isprave koji je napisan (navesti kako je napisan izvornik) i koji se sastoji od _____ (navesti koliko) stranica.
 
-<a id="cl77-st3"></a>Potvrđuje se da navedena isprava nije ispravljena, preinačena, brisana, precrtana, da nije umetnuta ili dodata (ako jeste navesti u kom delu se isprava razlikuje od izvornika isprave).
+Potvrđuje se da navedena isprava nije ispravljena, preinačena, brisana, precrtana, da nije umetnuta ili dodata (ako jeste navesti u kom delu se isprava razlikuje od izvornika isprave).
 
-<a id="cl77-st4"></a>Potvrđuje se da navedena isprava nije pocepana, oštećena ili sumnjiva po svom spoljašnjem obliku (ako jeste navesti u kom delu se isprava razlikuje od izvornika isprave).
+Potvrđuje se da navedena isprava nije pocepana, oštećena ili sumnjiva po svom spoljašnjem obliku (ako jeste navesti u kom delu se isprava razlikuje od izvornika isprave).
 
-<a id="cl77-st5"></a>Javni beležnik (odnosno javnobeležnički pomoćnik, javnobeležnički saradnik ili javnobeležnički pripravnik) potvrđuje da je uporedio prepis sa prepisanom ispravom, te da se prepis slaže sa prepisanom ispravom i u pravopisu, interpunkciji i skraćivanju reči.
+Javni beležnik (odnosno javnobeležnički pomoćnik, javnobeležnički saradnik ili javnobeležnički pripravnik) potvrđuje da je uporedio prepis sa prepisanom ispravom, te da se prepis slaže sa prepisanom ispravom i u pravopisu, interpunkciji i skraćivanju reči.
 
-<a id="cl77-st6"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
 
-<a id="cl77-st7"></a>(2) Ako se prepis sačinjava po službenoj dužnosti za potrebe suda odnosno drugog nadležnog organa, Klauzula o overi prepisa glasi:
+<a id="cl77-st2"></a>(2) Ako se prepis sačinjava po službenoj dužnosti za potrebe suda odnosno drugog nadležnog organa, Klauzula o overi prepisa glasi:
 
-<a id="cl77-st8"></a>„Potvrđuje se da je ovaj prepis, koji je napisan (navesti kako je napisan prepis i od koliko se strana sastoji) podudaran sa izvornikom/ primerkom solemnizovane isprave koji je napisan (navesti kako je napisan izvornik) i koji se sastoji od ______ (navesti koliko) stranica.
+„Potvrđuje se da je ovaj prepis, koji je napisan (navesti kako je napisan prepis i od koliko se strana sastoji) podudaran sa izvornikom/ primerkom solemnizovane isprave koji je napisan (navesti kako je napisan izvornik) i koji se sastoji od ______ (navesti koliko) stranica.
 
 #### Naknada za overu prepisa nije naplaćena. Radnja overe prepisa izvršena po službenoj dužnosti.” – 7. Klauzula o overi kopije
 
@@ -792,13 +792,13 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl78-st1"></a>(1) Ako je kopirana isprava sačinjena na jeziku kojim javni beležnik vlada, klauzula o overi kopije glasi:
 
-<a id="cl78-st2"></a>„Potvrđuje se da je ova kopija istovetna sa kopiranom ispravom koja je napisana (navesti kako je napisana kopirana isprava) i koja se sastoji od _______ strana.
+„Potvrđuje se da je ova kopija istovetna sa kopiranom ispravom koja je napisana (navesti kako je napisana kopirana isprava) i koja se sastoji od _______ strana.
 
-<a id="cl78-st3"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
 
-<a id="cl78-st4"></a>(2) Ako je kopirana isprava sačinjena na jeziku kojim javni beležnik ne vlada, odnosno ako sadrži crteže, planove, skice ili fotografije, klauzula o overi kopije glasi:
+<a id="cl78-st2"></a>(2) Ako je kopirana isprava sačinjena na jeziku kojim javni beležnik ne vlada, odnosno ako sadrži crteže, planove, skice ili fotografije, klauzula o overi kopije glasi:
 
-<a id="cl78-st5"></a>„Potvrđuje se da je ova kopija načinjena pod nadzorom postupajućeg javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) i da je istovetna sa kopiranom ispravom koja je napisana (navesti kako je napisana kopirana isprava) i koja se sastoji od _______ strana.
+„Potvrđuje se da je ova kopija načinjena pod nadzorom postupajućeg javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) i da je istovetna sa kopiranom ispravom koja je napisana (navesti kako je napisana kopirana isprava) i koja se sastoji od _______ strana.
 
 #### Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDV-om na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.” – 8. Klauzula o potvrđivanju isprave (solemnizaciona klauzula)
 
@@ -838,19 +838,19 @@ JAVNOBELEŽNIČKI POSLOVNIK
 
 <a id="cl82-st1"></a>(1) Klauzula o overi odštampanog primerka elektronskog dokumenta glasi:
 
-<a id="cl82-st2"></a>„Potvrđuje se da je ovaj pismeni primerak elektronskog dokumenta odštampan pod nadzorom postupajućeg javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) i da je istovetan sa elektronskim dokumentom koji je kvalifikovanim elektronskim potpisom potpisao (navesti podatke o potpisniku).
+„Potvrđuje se da je ovaj pismeni primerak elektronskog dokumenta odštampan pod nadzorom postupajućeg javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) i da je istovetan sa elektronskim dokumentom koji je kvalifikovanim elektronskim potpisom potpisao (navesti podatke o potpisniku).
 
-<a id="cl82-st3"></a>Kvalifikovani elektronski sertifikat izdao je (navesti podatke o izdavaocu kvalifikovanog elektronskog sertifikata).
+Kvalifikovani elektronski sertifikat izdao je (navesti podatke o izdavaocu kvalifikovanog elektronskog sertifikata).
 
-<a id="cl82-st4"></a>Provera kvalifikovanog elektronskog sertifikata izvršena je (navesti dan, mesec i godinu) u (navesti vreme).
+Provera kvalifikovanog elektronskog sertifikata izvršena je (navesti dan, mesec i godinu) u (navesti vreme).
 
-<a id="cl82-st5"></a>Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDVom na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
+Naknada za overu ____ (navesti koliko) primerka naplaćena je u ukupnom iznosu od _______ dinara sa uračunatim PDVom na osnovu člana ___tarifnog broja _____Javnobeležničke tarife.”
 
-<a id="cl82-st6"></a>(2) Klauzula o overi digitalizovanog primerka kopiranog dokumenta glasi:
+<a id="cl82-st2"></a>(2) Klauzula o overi digitalizovanog primerka kopiranog dokumenta glasi:
 
-<a id="cl82-st7"></a>„Potvrđuje se da je ova elektronska kopija isprave digitalizovana u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) i da je istovetna sa originalnom ispravom.
+„Potvrđuje se da je ova elektronska kopija isprave digitalizovana u prisustvu javnog beležnika (odnosno javnobeležničkog pomoćnika, javnobeležničkog saradnika ili javnobeležničkog pripravnika) i da je istovetna sa originalnom ispravom.
 
-<a id="cl82-st8"></a>Javni beležnik je dužan da čuva izvornik, prepis ili overenu kopiju isprave koju je digitalizovao.
+<a id="cl82-st3"></a>Javni beležnik je dužan da čuva izvornik, prepis ili overenu kopiju isprave koju je digitalizovao.
 
 #### 12. Posebna pravila za overavanje blanko potpisa
 

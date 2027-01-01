@@ -288,19 +288,19 @@ o Stalnoj arbitraži pri Privrednoj komori Srbije
 
 <a id="cl26-st3"></a>(3) Zahtev za arbitražu sadrži:
 
-<a id="cl26-st4"></a>a) ime (poslovno ime) tužioca i tuženog, njihova prebivališta, odnosno sedišta;
+a) ime (poslovno ime) tužioca i tuženog, njihova prebivališta, odnosno sedišta;
 
-<a id="cl26-st5"></a>b) dokaz o postojanju sporazuma o Arbitraži;
+b) dokaz o postojanju sporazuma o Arbitraži;
 
-<a id="cl26-st6"></a>c) imenovanje arbitra;
+c) imenovanje arbitra;
 
-<a id="cl26-st7"></a>(4) Tužba sadrži pored elemenata navedenih u stavu 3. ovog člana, opis i vrednost predmeta spora, predloge dokaza i jedan ili više tužbenih zahteva.
+<a id="cl26-st4"></a>(4) Tužba sadrži pored elemenata navedenih u stavu 3. ovog člana, opis i vrednost predmeta spora, predloge dokaza i jedan ili više tužbenih zahteva.
 
-<a id="cl26-st8"></a>(5) Zahtev za arbitražu ili tužba i dokazi podnose se na jeziku o kome su se stranke sporazumele, a ako takvog sporazuma nema, na srpskom ili engleskom jeziku.
+<a id="cl26-st5"></a>(5) Zahtev za arbitražu ili tužba i dokazi podnose se na jeziku o kome su se stranke sporazumele, a ako takvog sporazuma nema, na srpskom ili engleskom jeziku.
 
-<a id="cl26-st9"></a>(6) Ako u sporu ima više lica na strani tuženog, potrebno je za svako od tih lica Sekretarijatu Arbitraže dostaviti odgovarajući broj primeraka zahteva za arbitražu ili tužbe sa prilozima.
+<a id="cl26-st6"></a>(6) Ako u sporu ima više lica na strani tuženog, potrebno je za svako od tih lica Sekretarijatu Arbitraže dostaviti odgovarajući broj primeraka zahteva za arbitražu ili tužbe sa prilozima.
 
-<a id="cl26-st10"></a>(7) Sekretarijat Arbitraže dostavlja zahtev za arbitražu ili tužbu sa prilozima tuženoj strani na odgovor, uz naznačenje u kom broju primeraka odgovor sa prilozima treba da bude podnet.
+<a id="cl26-st7"></a>(7) Sekretarijat Arbitraže dostavlja zahtev za arbitražu ili tužbu sa prilozima tuženoj strani na odgovor, uz naznačenje u kom broju primeraka odgovor sa prilozima treba da bude podnet.
 
 #### ODGOVOR NA ZAHTEV ZA ARBITRAŽU ILI TUŽBU
 
@@ -464,13 +464,13 @@ o Stalnoj arbitraži pri Privrednoj komori Srbije
 
 <a id="cl41-st2"></a>(2) Arbitražno veće ili arbitar pojedinac donosi zaključak o obustavljanju arbitražnog postupka:
 
-<a id="cl41-st3"></a>a) kada tužilac ne podnese tužbu u skladu sa ovim pravilnikom;
+a) kada tužilac ne podnese tužbu u skladu sa ovim pravilnikom;
 
-<a id="cl41-st4"></a>b) kada tužilac povuče tužbu, osim ako se tuženi tome ne usprotivi, a arbitražno veće odnosno arbitar pojedinac oceni da tuženi ima opravdan interes da se donese konačna arbitražna odluka u sporu;
+b) kada tužilac povuče tužbu, osim ako se tuženi tome ne usprotivi, a arbitražno veće odnosno arbitar pojedinac oceni da tuženi ima opravdan interes da se donese konačna arbitražna odluka u sporu;
 
-<a id="cl41-st5"></a>c) kada se stranke sporazumeju o obustavi postupka;
+c) kada se stranke sporazumeju o obustavi postupka;
 
-<a id="cl41-st6"></a>d) kada arbitražno veće odnosno arbitar pojedinac utvrdi da je nastavak arbitražnog postupka iz bilo kog drugog razloga postao nepotreban ili nemoguć.
+d) kada arbitražno veće odnosno arbitar pojedinac utvrdi da je nastavak arbitražnog postupka iz bilo kog drugog razloga postao nepotreban ili nemoguć.
 
 ### V. ARBITRAŽNA ODLUKA
 
@@ -514,15 +514,15 @@ o Stalnoj arbitraži pri Privrednoj komori Srbije
 
 <a id="cl45-st1"></a>(1) Odluka sadrži uvod, izreku i obrazloženje:
 
-<a id="cl45-st2"></a>a) uvod sadrži naziv Arbitraže, ime i prezime predsednika i članova veća, odnosno arbitra pojedinca, poslovno ime ili ime i prezime, zanimanje i sedište odnosno prebivalište stranaka, njihovih zastupnika ili punomoćnika, kratko označenje predmeta spora i datum i mesto donošenja odluke;
+a) uvod sadrži naziv Arbitraže, ime i prezime predsednika i članova veća, odnosno arbitra pojedinca, poslovno ime ili ime i prezime, zanimanje i sedište odnosno prebivalište stranaka, njihovih zastupnika ili punomoćnika, kratko označenje predmeta spora i datum i mesto donošenja odluke;
 
-<a id="cl45-st3"></a>b) izreka sadrži odluku o usvajanju ili odbijanju pojedinih zahteva koji se tiču predmeta spora kao i odluku o troškovima;
+b) izreka sadrži odluku o usvajanju ili odbijanju pojedinih zahteva koji se tiču predmeta spora kao i odluku o troškovima;
 
-<a id="cl45-st4"></a>c) obrazloženje sadrži zahteve stranaka, hronologiju spora, stavove i relevantne navode stranaka o razmatranim činjeničnim i pravnim pitanjima, dokaze koji su podneti i izvedeni, pravo i pravila koji su primenjeni i razloge zbog kojih je odlučeno u izreci.
+c) obrazloženje sadrži zahteve stranaka, hronologiju spora, stavove i relevantne navode stranaka o razmatranim činjeničnim i pravnim pitanjima, dokaze koji su podneti i izvedeni, pravo i pravila koji su primenjeni i razloge zbog kojih je odlučeno u izreci.
 
-<a id="cl45-st5"></a>(2) Odluka ne mora biti činjenično i pravno obrazložena ako su stranke izjavile da to ne traže.
+<a id="cl45-st2"></a>(2) Odluka ne mora biti činjenično i pravno obrazložena ako su stranke izjavile da to ne traže.
 
-<a id="cl45-st6"></a>(3) Odluka se može objaviti u celosti samo uz pristanak stranaka. Po ovlašćenju predsednika, odluka se može objaviti u stručnim i naučnim glasilima, bez navođenja imena stranaka i podataka koji mogu biti štetni po interese stranaka.
+<a id="cl45-st3"></a>(3) Odluka se može objaviti u celosti samo uz pristanak stranaka. Po ovlašćenju predsednika, odluka se može objaviti u stručnim i naučnim glasilima, bez navođenja imena stranaka i podataka koji mogu biti štetni po interese stranaka.
 
 #### RAZMATRANJE ODLUKE
 
@@ -636,15 +636,15 @@ o Stalnoj arbitraži pri Privrednoj komori Srbije
 
 <a id="cl55-st1"></a>(1) Ako tužilac povuče tužbu, deo uplaćenih sredstava iz člana 51. vratiće mu se:
 
-<a id="cl55-st2"></a>a) pre obrazovanja arbitražnog veća, odnosno imenovanja arbitra pojedinca – 50%;
+a) pre obrazovanja arbitražnog veća, odnosno imenovanja arbitra pojedinca – 50%;
 
-<a id="cl55-st3"></a>b) pre zakazane usmene rasprave – 40%;
+b) pre zakazane usmene rasprave – 40%;
 
-<a id="cl55-st4"></a>c) po zakazanoj, a pre održane usmene rasprave – 15%.
+c) po zakazanoj, a pre održane usmene rasprave – 15%.
 
-<a id="cl55-st5"></a>(2) Po održanoj usmenoj raspravi ili po donetoj odluci arbitražnog veća ili arbitra pojedinca da se rasprava ne održi, navedena sredstva se ne vraćaju.
+<a id="cl55-st2"></a>(2) Po održanoj usmenoj raspravi ili po donetoj odluci arbitražnog veća ili arbitra pojedinca da se rasprava ne održi, navedena sredstva se ne vraćaju.
 
-<a id="cl55-st6"></a>(3) Sredstva uplaćena na ime registracionih troškova Arbitraže, ne vraćaju se.
+<a id="cl55-st3"></a>(3) Sredstva uplaćena na ime registracionih troškova Arbitraže, ne vraćaju se.
 
 #### NAKNADE
 

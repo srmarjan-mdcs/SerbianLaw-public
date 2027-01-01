@@ -50,7 +50,8 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 
 - 1. ako se prema diskriminisanom postupa gore nego što se postupa ili bi se postupalo prema drugome, isključivo ili uglavnom zbog toga što je diskriminisani tražio, odnosno namerava da traži pravnu zaštitu od diskriminacije ili zbog toga što je ponudio ili namerava da ponudi dokaze o diskriminatorskom postupanju;
 - 2. ako se prema diskriminisanom očigledno ponižavajuće postupa, isključivo ili uglavnom zbog njegove invalidnosti.
-  - (5) Diskriminacijom se smatra i pozivanje i navođenje na diskriminaciju i pomaganje u diskriminatorskom postupanju.
+
+<a id="cl6-st5"></a>(5) Diskriminacijom se smatra i pozivanje i navođenje na diskriminaciju i pomaganje u diskriminatorskom postupanju.
 
 ###### Član 7 – Povreda načela jednakih prava i obaveza
 
@@ -90,7 +91,8 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 - 2. postavljanje posebnih uslova za ostvarivanje prava osobi sa invaliditetom, osim ako takve uslove ne opravdavaju razlozi opšte, lične i imovinske bezbednosti, koje organ javne vlasti mora posebno naznačiti;
 - 3. uskraćivanje prava u okviru diskrecionog ovlašćenja, ako je do uskraćivanja došlo zbog invalidnosti podnosioca zahteva;
 - 4. vođenje postupka ostvarivanja prava osoba sa invaliditetom na način koji faktički onemogućuje ili znatno otežava ostvarenje prava.
-  - (3) Posebno težak oblik diskriminacije zbog invalidnosti jeste uznemiravanje, vređanje i omalovažavanje osoba sa invaliditetom od strane nosilaca javnih funkcija i lica zaposlenih u organima javne vlasti u toku postupka ostvarivanja prava osoba sa invaliditetom, zbog njene invalidnosti.
+
+<a id="cl11-st3"></a>(3) Posebno težak oblik diskriminacije zbog invalidnosti jeste uznemiravanje, vređanje i omalovažavanje osoba sa invaliditetom od strane nosilaca javnih funkcija i lica zaposlenih u organima javne vlasti u toku postupka ostvarivanja prava osoba sa invaliditetom, zbog njene invalidnosti.
 
 ###### Član 12 – Diskriminacija u vezi sa udruženjima
 
@@ -102,7 +104,8 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 - 2. postavljanje posebnih uslova za učlanjenje osoba sa invaliditetom u udruženje;
 - 3. uskraćivanje prava osobi sa invaliditetom da bira i bude birana u organe upravljanja udruženja;
 - 4. postavljanje posebnih uslova za izbor osoba sa invaliditetom u organe upravljanja udruženja.
-  - (3) Diskriminacijom zbog invalidnosti ne smatra se osnivanje ili delovanje udruženja osoba sa invaliditetom i drugih oblika njihovog samoorganizovanja.
+
+<a id="cl12-st3"></a>(3) Diskriminacijom zbog invalidnosti ne smatra se osnivanje ili delovanje udruženja osoba sa invaliditetom i drugih oblika njihovog samoorganizovanja.
 
 ###### Član 13 – Diskriminacija u vezi sa pružanjem usluga i korišćenjem objekata i površina
 
@@ -182,8 +185,10 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 - 2. pratiocu osobe sa invaliditetom koji traži zaposlenje;
 - 3. zaposlenoj osobi sa invaliditetom;
 - 4. zaposlenom pratiocu osobe sa invaliditetom.
-  - (2) Pod osobom koja traži zaposlenje, u smislu ovog zakona, smatra se osoba uredno prijavljena službi nadležnoj za zapošljavanje u skladu sa zakonom kojim se uređuje zapošljavanje.
-  - (3) Pod pratiocem osobe sa invaliditetom, u smislu ovog zakona, smatra se svako lice, bez obzira na srodstvo, koje živi u zajedničkom domaćinstvu sa osobom sa invaliditetom i trajno joj pomaže u zadovoljavanju svakodnevnih životnih potreba bez novčane ili druge materijalne naknade.
+
+<a id="cl21-st2"></a>(2) Pod osobom koja traži zaposlenje, u smislu ovog zakona, smatra se osoba uredno prijavljena službi nadležnoj za zapošljavanje u skladu sa zakonom kojim se uređuje zapošljavanje.
+
+<a id="cl21-st3"></a>(3) Pod pratiocem osobe sa invaliditetom, u smislu ovog zakona, smatra se svako lice, bez obzira na srodstvo, koje živi u zajedničkom domaćinstvu sa osobom sa invaliditetom i trajno joj pomaže u zadovoljavanju svakodnevnih životnih potreba bez novčane ili druge materijalne naknade.
 
 ###### Član 22
 
@@ -247,7 +252,8 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 - 1. uskraćivanje prava na brak osobama sa invaliditetom;
 - 2. postavljanje posebnih uslova za sklapanje braka osoba sa invaliditetom;
 - 3. postavljanje posebnih uslova osobama sa invaliditetom za vršenje roditeljskog prava.
-  - (3) Diskriminacijom u vezi sa bračnim i porodičnim odnosima zbog invalidnosti ne smatra se uskraćivanje ili ograničavanje prava koje je u skladu sa zakonom kojim se uređuju bračni i porodični odnosi.
+
+<a id="cl30-st3"></a>(3) Diskriminacijom u vezi sa bračnim i porodičnim odnosima zbog invalidnosti ne smatra se uskraćivanje ili ograničavanje prava koje je u skladu sa zakonom kojim se uređuju bračni i porodični odnosi.
 
 ###### Član 31 – Diskriminacija udruženja osoba sa invaliditetom
 

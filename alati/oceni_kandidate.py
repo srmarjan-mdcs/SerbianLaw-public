@@ -32,6 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "alati"))
+from ingest import delovi_stava  # noqa: E402
 from kandidati_korpus import norm_hash, oznaka_kandidata  # noqa: E402
 
 OCENE = ROOT / "kolizije" / "ocene-llm.json"
@@ -58,7 +59,7 @@ def korpus_tekstovi(potrebni: set[str]) -> tuple[dict[str, dict], dict[str, dict
         for c in cl["clanovi"]:
             for st in c.get("stavovi", []):
                 if st["id"] in potrebni:
-                    tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
+                    tekst = " ".join(delovi_stava(st))
                     stavovi[st["id"]] = {"tekst": tekst, "clan": c.get("broj"), "naslov": c.get("naslov") or "",
                                          "akt": meta["id"]}
     return stavovi, akti

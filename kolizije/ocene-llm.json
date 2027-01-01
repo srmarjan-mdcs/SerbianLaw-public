@@ -1,6 +1,6 @@
 {
  "generisano_alatom": "alati/oceni_kandidate.py",
- "azurirano": "2026-12-30",
+ "azurirano": "2027-01-01",
  "ocene": [
   {
    "id": "H-002e0d2f",
@@ -1027,6 +1027,22 @@
    }
   },
   {
+   "id": "H-1041c7f7",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Osam dana iz čl. 8 st. 4 važi za žalbu na rešenje katastra o promeni vrste zemljišta RTB Bor, a 15 dana iz čl. 46đ st. 2 Zakona o strancima za žalbu na odbijanje zahteva za jedinstvenu dozvolu stranca; postupci, organi i stranke su različiti.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-8/st-4",
+    "zakon-o-strancima/cl-46đ/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-8/st-4": "6bd8500f1fcf3d4e",
+    "zakon-o-strancima/cl-46đ/st-2": "0d2c8103a0d7f404"
+   }
+  },
+  {
    "id": "H-10841f6b",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -1488,6 +1504,22 @@
    "tekst_hash": {
     "zakon-o-igrama-na-srecu/cl-103/st-1": "b9563c478be52ddb",
     "pravilnik-o-nacinu-utvrdjivanja-ispunjenosti-uslova-za-dobijanje-saglasnosti-za-priredjiva/cl-2/st-1": "68f6ca18ec0ca33e"
+   }
+  },
+  {
+   "id": "H-1721505e",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Trideset dana iz čl. 78 st. 2 Zakona o javnoj svojini teče za žalbu na rešenje o upisu javne svojine, a 15 dana iz čl. 46đ st. 2 Zakona o strancima za žalbu na odbijanje jedinstvene dozvole; reč je o dva odvojena upravna postupka.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-javnoj-svojini/cl-78/st-2",
+    "zakon-o-strancima/cl-46đ/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-javnoj-svojini/cl-78/st-2": "26ce3f5723616abf",
+    "zakon-o-strancima/cl-46đ/st-2": "0d2c8103a0d7f404"
    }
   },
   {
@@ -4147,6 +4179,22 @@
    }
   },
   {
+   "id": "H-4383dc8f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Rok iz čl. 4 st. 4 zakona o Železari Smederevo odnosi se na deklarativno rešenje o vrsti zemljišta Železare, a rok iz čl. 46đ st. 2 Zakona o strancima na jedinstvenu dozvolu za stranca, pa su predmeti odlučivanja različiti.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-4/st-4",
+    "zakon-o-strancima/cl-46đ/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-4/st-4": "6bd8500f1fcf3d4e",
+    "zakon-o-strancima/cl-46đ/st-2": "0d2c8103a0d7f404"
+   }
+  },
+  {
    "id": "H-43f16d30",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -6259,22 +6307,6 @@
    }
   },
   {
-   "id": "H-68d6a2f7",
-   "ocena": "nije-ista-materija",
-   "pravilo": "nijedno",
-   "obrazlozenje": "Uputstvo u spisku odluka protiv kojih se podnosi prigovor navodi i utvrđivanje liste kandidata za predsednika, što zakon dopušta. Zakonsko ograničenje iz čl. 17 st. 10 tiče se samo razloga prigovora.",
-   "formalizabilno": false,
-   "model": "claude-opus-5-6 (nit „Objavi potvrđene kolizije sa citatima“)",
-   "odredbe": [
-    "zipr/cl-17/st-10",
-    "uputstvo-o-nacinu-podnosenja-i-postupanja-u-republickoj-izbornoj-komisiji-po-prigovorima-i/cl-4/st-11"
-   ],
-   "tekst_hash": {
-    "zipr/cl-17/st-10": "ae228c1755f17b24",
-    "uputstvo-o-nacinu-podnosenja-i-postupanja-u-republickoj-izbornoj-komisiji-po-prigovorima-i/cl-4/st-11": "e9fc4d620d51c5d0"
-   }
-  },
-  {
    "id": "H-692a6568",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -8176,6 +8208,22 @@
    "tekst_hash": {
     "zakon-o-energetici/cl-145/st-2": "e607e2d1ba402111",
     "zakon-o-gasu/cl-62/st-1": "31bd71e3d24e0d45"
+   }
+  },
+  {
+   "id": "H-8a6affef",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Odredbe su po sadržini iste (žalba isključena, upravni spor dopušten), a odnose se na različita rešenja: saglasnost za direktni vod (čl. 36v st. 5 Zakona o energetici) i troškove prinudnog udaljenja stranca (čl. 94 st. 6 Zakona o strancima). Signal modalnosti je lažan.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-energetici/cl-36v/st-5",
+    "zakon-o-strancima/cl-94/st-6"
+   ],
+   "tekst_hash": {
+    "zakon-o-energetici/cl-36v/st-5": "9a853d2a26f65f50",
+    "zakon-o-strancima/cl-94/st-6": "20b863fb2a9287be"
    }
   },
   {
@@ -11235,6 +11283,22 @@
    }
   },
   {
+   "id": "H-c10e7e34",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 19 st. 3 zakona o RTB Bor uređuje žalbu na upis prava svojine u katastar po službenoj dužnosti, dok čl. 46đ st. 2 Zakona o strancima uređuje žalbu stranca kome je odbijena dozvola za boravak i rad; rokovi se nikad ne primenjuju na isto rešenje.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-19/st-3",
+    "zakon-o-strancima/cl-46đ/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-19/st-3": "6bd8500f1fcf3d4e",
+    "zakon-o-strancima/cl-46đ/st-2": "0d2c8103a0d7f404"
+   }
+  },
+  {
    "id": "H-c1157a9c",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -12192,6 +12256,22 @@
    "tekst_hash": {
     "zakon-o-licnoj-karti/cl-25/st-2": "54e810485895bec4",
     "pravilnik-o-licnoj-karti/cl-28/st-1": "94c93b0e5fd53ecb"
+   }
+  },
+  {
+   "id": "H-cfda50e6",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Rešenje iz čl. 2 st. 7 zakona o Železari Smederevo donosi katastar radi upisa svojine Železare; čl. 46đ st. 2 Zakona o strancima govori o rešenju kojim se strancu odbija jedinstvena dozvola. Sličan je samo obrazac odredbe o žalbi.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-2/st-9",
+    "zakon-o-strancima/cl-46đ/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-2/st-9": "0dfcccbd9f4f9124",
+    "zakon-o-strancima/cl-46đ/st-2": "0d2c8103a0d7f404"
    }
   },
   {

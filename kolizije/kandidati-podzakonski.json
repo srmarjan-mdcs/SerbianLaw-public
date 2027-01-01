@@ -4,21 +4,21 @@
 "prag_slicnosti": 0.35,
 "obuhvat": {
 "podzakonskih_akata": 9832,
-"podzakonskih_stavova": 418083,
+"podzakonskih_stavova": 417885,
 "izuzeto_akata": {
 "bez-osnova": 907,
 "medjunarodni": 1030,
 "referendum": 25
 },
 "odbaceno_parova": {
-"dalji-sused": 59,
+"dalji-sused": 60,
 "iskustvo": 169,
 "osnivacki-akt": 36
 }
 },
 "po_oblasti": {
 "dobra-od-opsteg-interesa-i-zivotna": 13,
-"drzavno-uredjenje": 7,
+"drzavno-uredjenje": 6,
 "gradjevinarstvo-gradjevinsko-zemljiste": 15,
 "javne-ustanove-nauka-prosveta-kultura": 18,
 "javni-prihodi": 18,
@@ -93,7 +93,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.754,
+"slicnost": 0.7537,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zastiti-prirode/cl-90/st-2",
@@ -118,7 +118,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7504,
+"slicnost": 0.7501,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zastiti-prirode/cl-90/st-2",
@@ -218,7 +218,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6629,
+"slicnost": 0.6628,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-vodama/cl-10v/st-2",
@@ -243,7 +243,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.646,
+"slicnost": 0.6459,
 "opis": "Različita vrednost (od dana prijema urednog zahteva za): 15 dana ↔ 10 dana",
 "prva": {
 "id": "zakon-o-proceni-uticaja-na-zivotnu-sredinu/cl-19/st-1",
@@ -393,7 +393,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.79,
+"slicnost": 0.7901,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-55/st-5",
@@ -404,32 +404,6 @@
 "id": "pravilnik-o-popunjavanju-radnih-mesta-u-strucnoj-sluzbi-poverenika-za-zastitu-ravnopravnos/cl-4/st-4",
 "verzija": "61/2015",
 "tekst_hash": "38cabd5e68e5ae38"
-}
-},
-{
-"id": "H-68d6a2f7",
-"odnos": "vertikalni",
-"pravilo": "lex superior",
-"noviji": "uputstvo-o-nacinu-podnosenja-i-postupanja-u-republickoj-izbornoj-komisiji-po-prigovorima-i",
-"oblast": "drzavno-uredjenje",
-"oblasti": [
-"drzavno-uredjenje",
-"izbori"
-],
-"signali": [
-"modalnost"
-],
-"slicnost": 0.6078,
-"opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
-"prva": {
-"id": "zipr/cl-17/st-10",
-"verzija": "47/2026",
-"tekst_hash": "ae228c1755f17b24"
-},
-"druga": {
-"id": "uputstvo-o-nacinu-podnosenja-i-postupanja-u-republickoj-izbornoj-komisiji-po-prigovorima-i/cl-4/st-11",
-"verzija": "91/2023",
-"tekst_hash": "e9fc4d620d51c5d0"
 }
 },
 {
@@ -444,7 +418,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6075,
+"slicnost": 0.6079,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-narodnoj-skupstini/cl-38/st-5",
@@ -494,7 +468,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5041,
+"slicnost": 0.504,
 "opis": "Nadležnost (donosi): odbor ↔ komisija",
 "prva": {
 "id": "zakon-o-nacionalnim-savetima-nacionalnih-manjina/cl-106/st-3",
@@ -545,7 +519,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3891,
+"slicnost": 0.3888,
 "opis": "Različita vrednost (pre dana glasanja): 20 dana ↔ 22 dana",
 "prva": {
 "id": "zinp/cl-56/st-2",
@@ -648,7 +622,7 @@
 "signali": [
 "vrednost-siri"
 ],
-"slicnost": 0.7816,
+"slicnost": 0.7814,
 "opis": "Različita vrednost (ista jedinica): 8 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-158/st-17",
@@ -673,7 +647,7 @@
 "signali": [
 "vrednost-siri"
 ],
-"slicnost": 0.7816,
+"slicnost": 0.7814,
 "opis": "Različita vrednost (ista jedinica): 8 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-136/st-4",
@@ -698,7 +672,7 @@
 "signali": [
 "vrednost-siri"
 ],
-"slicnost": 0.6697,
+"slicnost": 0.6698,
 "opis": "Različita vrednost (ista jedinica): 30 dana ↔ 8 dana",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-168/st-5",
@@ -774,7 +748,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6604,
+"slicnost": 0.6603,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-radu/cl-189/st-1",
@@ -800,7 +774,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6567,
+"slicnost": 0.6566,
 "opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 80",
 "prva": {
 "id": "zakon-o-radu/cl-115/st-1",
@@ -826,7 +800,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6561,
+"slicnost": 0.656,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-radu/cl-185/st-3",
@@ -852,7 +826,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6556,
+"slicnost": 0.6555,
 "opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26 / 110",
 "prva": {
 "id": "zakon-o-radu/cl-108/st-1",
@@ -902,7 +876,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5063,
+"slicnost": 0.5062,
 "opis": "Nadležnost (donosi): vlada ↔ skupština",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-35/st-2",
@@ -927,7 +901,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4987,
+"slicnost": 0.4988,
 "opis": "Različita vrednost (od dana podnošenja prigovora): 30 dana ↔ 60 dana",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-56/st-6",
@@ -978,7 +952,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.869,
+"slicnost": 0.8691,
 "opis": "Različita vrednost (može se emitovati samo u periodu): 12 god. / 15 god. / 18 god. ↔ 12 god.",
 "prva": {
 "id": "zakon-o-elektronskim-medijima/cl-65/st-4",
@@ -1003,7 +977,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8674,
 "opis": "Različita vrednost (može se emitovati samo u periodu): 12 god. / 15 god. / 18 god. ↔ 15 god.",
 "prva": {
 "id": "zakon-o-elektronskim-medijima/cl-65/st-4",
@@ -1078,7 +1052,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7685,
+"slicnost": 0.7686,
 "opis": "Različita vrednost (može se emitovati samo u periodu): 12 god. / 15 god. / 18 god. ↔ 18 god.",
 "prva": {
 "id": "zakon-o-elektronskim-medijima/cl-65/st-4",
@@ -1103,7 +1077,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.7664,
+"slicnost": 0.7665,
 "opis": "Nadležnost (predlaže): ministar ↔ odbor",
 "prva": {
 "id": "zakon-o-nauci-i-istrazivanjima/cl-30/st-3",
@@ -1128,7 +1102,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6856,
+"slicnost": 0.6858,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-110/st-1",
@@ -1228,7 +1202,7 @@
 "signali": [
 "vrednost-siri"
 ],
-"slicnost": 0.6483,
+"slicnost": 0.6484,
 "opis": "Različita vrednost (ista jedinica): 90 dana ↔ 30 dana / 60 dana",
 "prva": {
 "id": "zakon-o-nauci-i-istrazivanjima/cl-84/st-3",
@@ -1253,7 +1227,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6127,
+"slicnost": 0.6128,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-osnovnom-obrazovanju-i-vaspitanju/cl-37/st-1",
@@ -1328,7 +1302,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5851,
+"slicnost": 0.585,
 "opis": "Različita vrednost (od dana podnošenja zahteva): 8 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-kulturi/cl-64/st-3",
@@ -1578,7 +1552,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6039,
+"slicnost": 0.604,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-porezu-na-dodatu-vrednost/cl-21/st-7",
@@ -1653,7 +1627,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5159,
+"slicnost": 0.5158,
 "opis": "Različita vrednost (% na osnovicu koju čini razlika između): 15 ↔ 20",
 "prva": {
 "id": "zakon-o-igrama-na-srecu/cl-102/st-1",
@@ -1878,7 +1852,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8241,
+"slicnost": 0.8242,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zastiti-korisnika-finansijskih-usluga/cl-60/st-3",
@@ -1903,7 +1877,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8033,
+"slicnost": 0.8034,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-60/st-2",
@@ -1928,7 +1902,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7973,
+"slicnost": 0.7974,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-60/st-2",
@@ -2078,7 +2052,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7462,
+"slicnost": 0.7461,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-racunovodstvu/cl-27/st-1",
@@ -2103,7 +2077,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7292,
+"slicnost": 0.7293,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zastiti-korisnika-finansijskih-usluga/cl-44/st-3",
@@ -2428,7 +2402,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6265,
+"slicnost": 0.6264,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-222/st-7",
@@ -2603,7 +2577,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5898,
+"slicnost": 0.5897,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 6 mes.",
 "prva": {
 "id": "zakon-o-bankama/cl-18/st-3",
@@ -2628,7 +2602,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5726,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 6 mes. ↔ 3 mes.",
 "prva": {
 "id": "zakon-o-trzistu-kapitala/cl-151/st-1",
@@ -2703,7 +2677,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.556,
+"slicnost": 0.5561,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
 "prva": {
 "id": "zakon-o-bankama/cl-18/st-3",
@@ -2728,7 +2702,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.556,
+"slicnost": 0.5561,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 30 dana ↔ 60 dana",
 "prva": {
 "id": "zakon-o-bankama/cl-26/st-5",
@@ -2803,7 +2777,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4931,
+"slicnost": 0.493,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 2 mes. ↔ 20 dana",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -2853,7 +2827,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4666,
+"slicnost": 0.4665,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 6 mes. ↔ 60 dana",
 "prva": {
 "id": "zakon-o-trzistu-kapitala/cl-151/st-1",
@@ -2928,7 +2902,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3733,
+"slicnost": 0.3732,
 "opis": "Različita vrednost (od dana prijema urednog zahteva): 2 mes. ↔ 15 dana",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -2978,7 +2952,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8336,
+"slicnost": 0.8335,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-vojsci-srbije/cl-97/st-3",
@@ -3003,7 +2977,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7578,
+"slicnost": 0.7581,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-policiji/cl-126/st-1",
@@ -3078,7 +3052,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.575,
+"slicnost": 0.5745,
 "opis": "Nadležnost (vodi): nadležni organ ↔ ministar",
 "prva": {
 "id": "zakon-o-licnoj-karti/cl-25/st-2",
@@ -3528,7 +3502,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4864,
+"slicnost": 0.4862,
 "opis": "Nadležnost (donosi): nadzorni odbor ↔ upravni odbor",
 "prva": {
 "id": "zakon-o-javnim-preduzecima/cl-22/st-3",
@@ -3553,7 +3527,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4822,
+"slicnost": 0.4825,
 "opis": "Nadležnost (imenuje): vlada ↔ predsednik",
 "prva": {
 "id": "zakon-o-javnim-preduzecima/cl-17/st-1",
@@ -3628,7 +3602,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4698,
+"slicnost": 0.4699,
 "opis": "Nadležnost (imenuje): nadzorni odbor ↔ generalni direktor",
 "prva": {
 "id": "zakon-o-privrednim-drustvima/cl-420/st-1",
@@ -3653,7 +3627,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.404,
+"slicnost": 0.4039,
 "opis": "Različita vrednost (od dana prijema zapisnika o kontroli): 20 dana ↔ 8 dana / 20 dana",
 "prva": {
 "id": "zakon-o-osiguranju/cl-193/st-2",
@@ -3678,7 +3652,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.87,
+"slicnost": 0.8702,
 "opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-8/st-5",
@@ -3703,7 +3677,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7588,
+"slicnost": 0.7585,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zdravlju-bilja/cl-42/st-1",
@@ -3753,7 +3727,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6415,
+"slicnost": 0.6416,
 "opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-sredstvima-za-zastitu-bilja/cl-33/st-4",
@@ -3778,7 +3752,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6024,
+"slicnost": 0.6023,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zdravlju-bilja/cl-46/st-1",
@@ -3803,7 +3777,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5111,
+"slicnost": 0.5112,
 "opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-18/st-6",
@@ -3853,7 +3827,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4409,
+"slicnost": 0.441,
 "opis": "Različita vrednost (dinara po grlu u tovu): 1.000 ↔ 1.500 / 3.000 / 22.000",
 "prva": {
 "id": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju/cl-26a/st-1",
@@ -3878,7 +3852,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4338,
+"slicnost": 0.4339,
 "opis": "Različita vrednost (od dana nastale promene): 30 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-sredstvima-za-zastitu-bilja/cl-55/st-4",
@@ -3903,7 +3877,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3685,
+"slicnost": 0.3686,
 "opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-duvanu/cl-7/st-5",
@@ -3928,7 +3902,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3685,
+"slicnost": 0.3686,
 "opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-duvanu/cl-7/st-5",
@@ -3953,7 +3927,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3685,
+"slicnost": 0.3686,
 "opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-duvanu/cl-7/st-5",
@@ -3978,7 +3952,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3685,
+"slicnost": 0.3686,
 "opis": "Različita vrednost (od dana isteka perioda za koji): 10 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-duvanu/cl-7/st-5",
@@ -4130,7 +4104,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8287,
+"slicnost": 0.8288,
 "opis": "Različita vrednost (od njenog nastanka): 15 dana ↔ 8 dana",
 "prva": {
 "id": "zakon-o-advokaturi/cl-49/st-1",
@@ -4231,7 +4205,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.674,
+"slicnost": 0.6742,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-zastiti-podataka-o-licnosti/cl-17/st-1",
@@ -4281,7 +4255,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.6407,
+"slicnost": 0.6408,
 "opis": "Nadležnost (obrazuje): direktor ↔ ministar",
 "prva": {
 "id": "zakon-o-izvrsenju-krivicnih-sankcija/cl-258a/st-5",
@@ -4306,7 +4280,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.6228,
+"slicnost": 0.6229,
 "opis": "Nadležnost (prijava se podnosi): savetu ↔ komisiji",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-87/st-7",
@@ -4331,7 +4305,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5684,
+"slicnost": 0.5683,
 "opis": "Različita vrednost (od dana prijema odluke): 15 dana ↔ 8 dana",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-111/st-4",
@@ -4356,7 +4330,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5169,
+"slicnost": 0.5171,
 "opis": "Nadležnost (donosi): komisija ↔ savet",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
@@ -4381,7 +4355,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5169,
+"slicnost": 0.5171,
 "opis": "Nadležnost (donosi): komisija ↔ savet",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
@@ -4406,7 +4380,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4999,
+"slicnost": 0.4997,
 "opis": "Različita vrednost (od dana javljanja učinioca otpočne pripreme): 3 dana ↔ 8 dana",
 "prva": {
 "id": "zakon-o-izvrsenju-vanzavodskih-sankcija-i-mera/cl-59/st-1",
@@ -4431,7 +4405,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4862,
+"slicnost": 0.4863,
 "opis": "Nadležnost (donosi): komisija ↔ savet",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
@@ -4456,7 +4430,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4776,
+"slicnost": 0.4777,
 "opis": "Nadležnost (imenuje): odbor ↔ savet",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-24/st-2",
@@ -4481,7 +4455,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4659,
+"slicnost": 0.466,
 "opis": "Nadležnost (vodi): ministar ↔ sekretar",
 "prva": {
 "id": "zakon-o-izvrsenju-i-obezbedjenju/cl-472/st-2",
@@ -4506,7 +4480,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4614,
+"slicnost": 0.4615,
 "opis": "Različita vrednost (od dana prijema prigovora): 30 dana ↔ 60 dana",
 "prva": {
 "id": "zakon-o-uredjenju-sudova/cl-36/st-6",
@@ -4531,7 +4505,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4544,
+"slicnost": 0.4545,
 "opis": "Nadležnost (imenuje): odbor ↔ savet",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-24/st-2",
@@ -4556,7 +4530,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.4509,
+"slicnost": 0.451,
 "opis": "Nadležnost (donosi): komisija ↔ savet",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-30/st-2",
@@ -4907,7 +4881,7 @@
 "signali": [
 "vrednost-siri"
 ],
-"slicnost": 0.7071,
+"slicnost": 0.7072,
 "opis": "Različita vrednost (ista jedinica): 15 god. ↔ 10 god.",
 "prva": {
 "id": "zakon-o-radu/cl-119/st-2",
@@ -4932,7 +4906,7 @@
 "signali": [
 "vrednost-siri"
 ],
-"slicnost": 0.6986,
+"slicnost": 0.6987,
 "opis": "Različita vrednost (ista jedinica): 15 god. ↔ 8 god.",
 "prva": {
 "id": "zakon-o-radu/cl-119/st-2",
@@ -5032,7 +5006,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6481,
+"slicnost": 0.6494,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-radu/cl-163/st-4",
@@ -5382,7 +5356,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5027,
+"slicnost": 0.5026,
 "opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 70 / 100",
 "prva": {
 "id": "zakon-o-radu/cl-115/st-1",
@@ -5532,7 +5506,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4698,
+"slicnost": 0.4697,
 "opis": "Različita vrednost (% prosečne zarade u prethodnih 12 meseci): 65 / 100 ↔ 100",
 "prva": {
 "id": "zakon-o-radu/cl-115/st-1",
@@ -5582,7 +5556,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4609,
+"slicnost": 0.4608,
 "opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 110",
 "prva": {
 "id": "zakon-o-radu/cl-108/st-1",
@@ -5607,7 +5581,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4481,
+"slicnost": 0.448,
 "opis": "Različita vrednost (% od osnovice): 0,4 / 26 / 110 ↔ 26",
 "prva": {
 "id": "zakon-o-radu/cl-108/st-1",
@@ -5632,7 +5606,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4386,
+"slicnost": 0.4375,
 "opis": "Različita vrednost (od dana zasnivanja radnog odnosa sa): 30 dana ↔ 1 god.",
 "prva": {
 "id": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom/cl-33/st-2",
@@ -6083,7 +6057,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6177,
+"slicnost": 0.6174,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-pomorskoj-plovidbi/cl-40/st-5",
@@ -6158,7 +6132,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.873,
+"slicnost": 0.8729,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-medicinskim-sredstvima/cl-108/st-2",
@@ -6233,7 +6207,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7322,
+"slicnost": 0.7321,
 "opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 15 dana ↔ 3 dana; različita vrednost (od dana prijema obaveštenja): 30 dana ↔ 7 dana",
 "prva": {
 "id": "zakon-o-medicinskim-sredstvima/cl-52/st-6",
@@ -6258,7 +6232,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.7308,
+"slicnost": 0.7309,
 "opis": "Nadležnost (dostavlja): zavod ↔ centar",
 "prva": {
 "id": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti/cl-12/st-4",
@@ -6283,7 +6257,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7189,
+"slicnost": 0.7188,
 "opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 10 dana ↔ 15 dana; različita vrednost (od dana prijema obaveštenja u skladu): 15 dana ↔ 30 dana",
 "prva": {
 "id": "zakon-o-medicinskim-sredstvima/cl-53/st-6",
@@ -6308,7 +6282,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7189,
+"slicnost": 0.7188,
 "opis": "Različita vrednost (od dana podnošenja zahteva obavesti podnosioca): 10 dana ↔ 15 dana; različita vrednost (od dana prijema obaveštenja u skladu): 15 dana ↔ 30 dana",
 "prva": {
 "id": "zakon-o-medicinskim-sredstvima/cl-54/st-3",
@@ -6333,7 +6307,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7157,
+"slicnost": 0.7155,
 "opis": "Različita vrednost (od dana prijema potpunog zahteva donosi): 210 dana ↔ 150 dana",
 "prva": {
 "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
@@ -6408,7 +6382,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7008,
+"slicnost": 0.7007,
 "opis": "Različita vrednost (od dana podnošenja zahteva): 1 god. ↔ 60 dana",
 "prva": {
 "id": "zakon-o-uplati-doprinosa-za-penzijsko-i-invalidsko-osiguranje-za-pojedine-kategorije-osigu/cl-7/st-1",
@@ -6458,7 +6432,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6825,
+"slicnost": 0.6824,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-hemikalijama/cl-79/st-1",
@@ -6533,7 +6507,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6217,
+"slicnost": 0.6218,
 "opis": "Različita vrednost (života): 18 god. ↔ 15 god.; različita vrednost (života koje je teže telesno ili): 18 god. ↔ 15 god.",
 "prva": {
 "id": "zakon-o-zdravstvenom-osiguranju/cl-107/st-4",
@@ -6583,7 +6557,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6045,
+"slicnost": 0.6043,
 "opis": "Različita vrednost (od dana prijema potpunog zahteva donosi): 210 dana ↔ 90 dana",
 "prva": {
 "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
@@ -6608,7 +6582,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5869,
+"slicnost": 0.5867,
 "opis": "Različita vrednost (od dana prijema potpunog zahteva donosi): 210 dana ↔ 30 dana",
 "prva": {
 "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-33/st-5",
@@ -6708,7 +6682,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5597,
+"slicnost": 0.5598,
 "opis": "Nadležnost (imenuje): nadležni organ ↔ ministar",
 "prva": {
 "id": "zakon-o-socijalnoj-zastiti/cl-124/st-3",
@@ -6733,7 +6707,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5597,
+"slicnost": 0.5598,
 "opis": "Nadležnost (imenuje): nadležni organ ↔ ministar",
 "prva": {
 "id": "zakon-o-socijalnoj-zastiti/cl-124/st-3",
@@ -6758,7 +6732,7 @@
 "signali": [
 "nadleznost"
 ],
-"slicnost": 0.5597,
+"slicnost": 0.5598,
 "opis": "Nadležnost (imenuje): nadležni organ ↔ ministar",
 "prva": {
 "id": "zakon-o-socijalnoj-zastiti/cl-124/st-3",
@@ -6858,7 +6832,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4834,
+"slicnost": 0.4833,
 "opis": "Različita vrednost (od dana podnošenja zahteva): 45 dana ↔ 30 dana",
 "prva": {
 "id": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima/cl-36/st-2",
@@ -7033,7 +7007,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4061,
+"slicnost": 0.406,
 "opis": "Različita vrednost (od dana konstituisanja skupštine komore): 30 dana / 60 dana ↔ 60 dana",
 "prva": {
 "id": "zakon-o-komorama-zdravstvenih-radnika/cl-27b/st-7",
@@ -7083,7 +7057,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3942,
+"slicnost": 0.3941,
 "opis": "Različita vrednost (života): 18 god. / 26 god. ↔ 15 god.",
 "prva": {
 "id": "zakon-o-zdravstvenom-osiguranju/cl-20/st-1",
@@ -7258,7 +7232,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.3538,
+"slicnost": 0.3539,
 "opis": "Različita vrednost (staža osiguranja): 15 mes. ↔ 16 mes.",
 "prva": {
 "id": "zakon-o-penzijskom-i-invalidskom-osiguranju/cl-58/st-2",
@@ -7308,7 +7282,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6489,
+"slicnost": 0.6491,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-drzavnom-premeru-i-katastru/cl-54/st-4",
@@ -7333,7 +7307,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.64,
+"slicnost": 0.6401,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-drzavnom-premeru-i-katastru/cl-54/st-3",
@@ -7408,7 +7382,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5753,
+"slicnost": 0.575,
 "opis": "Različita vrednost (od dana dostavljanja rešenja): 8 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-drzavnom-premeru-i-katastru/cl-21/st-1",
@@ -7458,7 +7432,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.4111,
+"slicnost": 0.4108,
 "opis": "Različita vrednost (od dana dostavljanja rešenja): 8 dana ↔ 15 dana",
 "prva": {
 "id": "zakon-o-drzavnom-premeru-i-katastru/cl-105/st-1",
@@ -7658,7 +7632,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7362,
+"slicnost": 0.736,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-robnim-berzama/cl-20/st-8",
@@ -7683,7 +7657,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7327,
+"slicnost": 0.7326,
 "opis": "Različita vrednost (od dana slanja poziva za podnošenje): 15 dana / 30 dana ↔ 10 dana / 15 dana",
 "prva": {
 "id": "zakon-o-javnim-nabavkama/cl-54/st-2",
@@ -7708,7 +7682,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7257,
+"slicnost": 0.7256,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-trgovackim-praksama-za-odredjene-vrste-proizvoda/cl-8/st-1",
@@ -7808,7 +7782,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.6251,
+"slicnost": 0.6249,
 "opis": "Modalnost: samo jedna od dve odredbe sadrži zabranu („ne može“, „zabranjeno je“)",
 "prva": {
 "id": "zakon-o-robnim-berzama/cl-19/st-6",

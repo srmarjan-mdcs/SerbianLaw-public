@@ -36,8 +36,10 @@ za obaveštavanje glasača o republičkom referendumu
 
 - 1) da od opštinske/gradske uprave mogu, do zaključenja biračkog spiska, zahtevati donošenje rešenja na kojima se zasnivaju promene u biračkom spisku;
 - 2) da nadležnoj opštinskoj/gradskoj upravi mogu, najkasnije pet dana pre dana zaključenja biračkog spiska, podneti zahtev da se u birački spisak upiše podatak da će glasač na predstojećem referendumu glasati prema mestu boravišta u zemlji.
-  - (5) Dan posle raspisivanja republičkog referenduma, diplomatsko-konzularna predstavništva Republike Srbije obaveštavaju glasače koji imaju boravište u inostranstvu da preko diplomatsko-konzularnog predstavništva mogu, najkasnije pet dana pre dana zaključenja biračkog spiska, podneti zahtev da se u birački spisak upiše podatak da će na predstojećem referendumu glasati u inostranstvu.
-  - (6) Ministarstvo nadležno za vođenje biračkog spiska u obavezi je da odmah po raspisivanju referenduma obaveštenje iz stava 4. ovog člana objavi na svojoj veb prezentaciji.
+
+<a id="cl3-st5"></a>(5) Dan posle raspisivanja republičkog referenduma, diplomatsko-konzularna predstavništva Republike Srbije obaveštavaju glasače koji imaju boravište u inostranstvu da preko diplomatsko-konzularnog predstavništva mogu, najkasnije pet dana pre dana zaključenja biračkog spiska, podneti zahtev da se u birački spisak upiše podatak da će na predstojećem referendumu glasati u inostranstvu.
+
+<a id="cl3-st6"></a>(6) Ministarstvo nadležno za vođenje biračkog spiska u obavezi je da odmah po raspisivanju referenduma obaveštenje iz stava 4. ovog člana objavi na svojoj veb prezentaciji.
 
 ###### Član 4 – Obaveštenje o danu i vremenu održavanja republičkog referenduma
 

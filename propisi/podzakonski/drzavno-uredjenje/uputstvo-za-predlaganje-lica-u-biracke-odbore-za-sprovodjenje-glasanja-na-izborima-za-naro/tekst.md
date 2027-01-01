@@ -50,8 +50,10 @@ za predlaganje lica u biračke odbore za sprovođenje glasanja na izborima za na
 - 2) ukupan broj predsednika, zamenika predsednika, članova i zamenika članova biračkih odbora ženskog pola u stalnom sastavu,
 - 3) ukupan broj članova i zamenika članova biračkih odbora muškog pola u proširenom sastavu,
 - 4) ukupan broj članova i zamenika članova biračkih odbora ženskog pola u proširenom sastavu.
-  - (2) U slučaju da na pojedinom biračkom mestu glasanje bude ponovljeno, podaci iz stava 1. ovog člana treba da obuhvate i članstvo u biračkom odboru koji je sproveo ponovljeno glasanje.
-  - (3) Republička izborna komisija na veb-prezentaciji objavljuje podatke iz stava 1. ovog člana, uključujući i podatke o strukturi članstva u biračkim odborima na biračkim mestima u inostranstvu i u zavodima za izvršenje krivičnih sankcija.
+
+<a id="cl3-st2"></a>(2) U slučaju da na pojedinom biračkom mestu glasanje bude ponovljeno, podaci iz stava 1. ovog člana treba da obuhvate i članstvo u biračkom odboru koji je sproveo ponovljeno glasanje.
+
+<a id="cl3-st3"></a>(3) Republička izborna komisija na veb-prezentaciji objavljuje podatke iz stava 1. ovog člana, uključujući i podatke o strukturi članstva u biračkim odborima na biračkim mestima u inostranstvu i u zavodima za izvršenje krivičnih sankcija.
 
 ###### Član 4 – Opšta pravila o predlaganju lica u biračke odbore
 

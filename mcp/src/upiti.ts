@@ -483,14 +483,14 @@ interface NaDan {
   vazi_od: string | null;
 }
 
-const brojStava = (id: string) => Number(id.match(/\/st-(\d+)$/)?.[1] ?? 0);
+const brojStava = (id: string) => Number(id.match(/\/st-(\d+)[a-zčćđšž]?$/)?.[1] ?? 0);
 
 /** Tekst odredbe na dan, za odredbe koje imaju raniju verziju, a za dane pre poslednje izmene akta (`aktVaziOd`) i
  * za one čiji datum znamo po članu (izmena ih nije dirala); inače null (važi pravilo po aktu). */
 export function odredbaNaDan(o: Pick<OdredbaRed, "id" | "nivo">, sve: Map<string, VerzijaRed[]>, vazeci: Map<string, string>, datum: string,
   aktVaziOd: string | null = null): NaDan | null {
   const delovi = o.nivo === "clan"
-    ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
+    ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+[a-zčćđšž]?$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
     : [o.id];
   const liste = delovi.map((id) => sve.get(id) ?? []);
   const poClanu = (v: VerzijaRed) => v.vazi_od !== null && v.vazi_od !== aktVaziOd &&

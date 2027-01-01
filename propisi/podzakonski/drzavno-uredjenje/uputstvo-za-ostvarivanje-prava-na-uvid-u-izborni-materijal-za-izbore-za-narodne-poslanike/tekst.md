@@ -88,21 +88,21 @@ za ostvarivanje prava na uvid u izborni materijal za izbore za narodne poslanike
 
 <a id="cl7-st4"></a>(4) Kada se vrši uvid u izborni materijal pre glasanja, izričito je zabranjeno:
 
-<a id="cl7-st5"></a>– snimanje ili fotografisanje izbornog materijala;
+– snimanje ili fotografisanje izbornog materijala;
 
-<a id="cl7-st6"></a>– kopiranje izbornog materijala;
+– kopiranje izbornog materijala;
 
-<a id="cl7-st7"></a>– beleženje podataka o ličnosti sadržanih u izbornom materijalu;
+– beleženje podataka o ličnosti sadržanih u izbornom materijalu;
 
-<a id="cl7-st8"></a>– pisanje po izbornom materijalu;
+– pisanje po izbornom materijalu;
 
-<a id="cl7-st9"></a>– nepravilno rukovanje izbornim materijalom koje za posledicu može imati njegovo oštećenje ili uništenje.
+– nepravilno rukovanje izbornim materijalom koje za posledicu može imati njegovo oštećenje ili uništenje.
 
-<a id="cl7-st10"></a>(5) Ukoliko se lice koje vrši uvid u izborni materijal pre glasanja ne pridržava uputstava službenog lica ili postupa suprotno zabranama iz stava 4. ovog člana, službeno lice je dužno da bez odlaganja o tome obavesti sekretara Komisije.
+<a id="cl7-st5"></a>(5) Ukoliko se lice koje vrši uvid u izborni materijal pre glasanja ne pridržava uputstava službenog lica ili postupa suprotno zabranama iz stava 4. ovog člana, službeno lice je dužno da bez odlaganja o tome obavesti sekretara Komisije.
 
-<a id="cl7-st11"></a>(6) Sekretar Komisije je ovlašćen da licu koje vrši uvid i koje se ne pridržava uputstava službenog lica ili postupa suprotno zabranama iz stava 4. ovog člana uskrati pravo daljeg uvida u izborni materijal pre glasanja.
+<a id="cl7-st6"></a>(6) Sekretar Komisije je ovlašćen da licu koje vrši uvid i koje se ne pridržava uputstava službenog lica ili postupa suprotno zabranama iz stava 4. ovog člana uskrati pravo daljeg uvida u izborni materijal pre glasanja.
 
-<a id="cl7-st12"></a>(7) O izvršenom uvidu u izborni materijal pre glasanja službeno lice sačinjava službenu belešku koju dostavlja sekretaru Komisije.
+<a id="cl7-st7"></a>(7) O izvršenom uvidu u izborni materijal pre glasanja službeno lice sačinjava službenu belešku koju dostavlja sekretaru Komisije.
 
 ### IV. UVID U IZBORNI MATERIJAL NAKON GLASANJA
 
@@ -114,9 +114,9 @@ za ostvarivanje prava na uvid u izborni materijal za izbore za narodne poslanike
 
 <a id="cl8-st3"></a>(3) Osim ovlašćenih subjekata iz stava 1. ovog člana, pravo da u roku od 48 časova od završetka glasanja izvrši uvid u izborni materijal sa svakog biračkog mesta i da proveri da li je glasao birač koji mu dostavi svoju adresu, jedinstveni matični broj građana i pismenu saglasnost za tu proveru ima:
 
-<a id="cl8-st4"></a>– član i zamenik člana Komisije;
+– član i zamenik člana Komisije;
 
-<a id="cl8-st5"></a>– član i zamenik člana lokalne izborne komisije, za izborni materijal sa biračkih mesta koja se nalaze na teritoriji lokalne izborne komisije u koju je imenovan.
+– član i zamenik člana lokalne izborne komisije, za izborni materijal sa biračkih mesta koja se nalaze na teritoriji lokalne izborne komisije u koju je imenovan.
 
 ###### Član 9 – Sadržina zahteva za uvid u izborni materijal nakon glasanja
 

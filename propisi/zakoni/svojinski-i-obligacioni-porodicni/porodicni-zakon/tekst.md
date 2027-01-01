@@ -565,7 +565,8 @@ PORODIČNI ZAKON
 - 1. upozorava roditelje na nedostatke u vršenju roditeljskog prava;
 - 2. upućuje roditelje na razgovor u porodično savetovalište ili u ustanovu specijalizovanu za posredovanje u porodičnim odnosima;
 - 3. zahteva od roditelja da polože račun o upravljanju imovinom deteta.
-  - (3) U obavljanju korektivnog nadzora organ starateljstva pokreće i sudske postupke u skladu sa zakonom.
+
+<a id="cl80-st3"></a>(3) U obavljanju korektivnog nadzora organ starateljstva pokreće i sudske postupke u skladu sa zakonom.
 
 ##### Lišenje roditeljskog prava
 
@@ -580,14 +581,18 @@ PORODIČNI ZAKON
 - 3. ako podstiče dete na vršenje krivičnih dela;
 - 4. ako navikava dete na odavanje rđavim sklonostima;
 - 5. ako na drugi način zloupotrebljava prava iz sadržine roditeljskog prava.
-  - (3) Roditelj grubo zanemaruje dužnosti iz sadržine roditeljskog prava:
+
+<a id="cl81-st3"></a>(3) Roditelj grubo zanemaruje dužnosti iz sadržine roditeljskog prava:
+
 - 1. ako je napustio dete;
 - 2. ako se uopšte ne stara o detetu sa kojim živi;
 - 3. ako izbegava da izdržava dete ili da održava lične odnose sa detetom sa kojim ne živi, odnosno ako sprečava održavanje ličnih odnosa deteta i roditelja sa kojim dete ne živi;
 - 4. ako s namerom i neopravdano izbegava da stvori uslove za zajednički život sa detetom koje se nalazi u ustanovi socijalne zaštite za smeštaj korisnika;
 - 5. ako na drugi način grubo zanemaruje dužnosti iz sadržine roditeljskog prava.
-  - (4) Sudska odluka o potpunom lišenju roditeljskog prava lišava roditelja svih prava i dužnosti iz sadržine roditeljskog prava, osim dužnosti da izdržava dete.
-  - (5) Sudskom odlukom o potpunom lišenju roditeljskog prava može biti određena jedna ili više mera zaštite deteta od nasilja u porodici.
+
+<a id="cl81-st4"></a>(4) Sudska odluka o potpunom lišenju roditeljskog prava lišava roditelja svih prava i dužnosti iz sadržine roditeljskog prava, osim dužnosti da izdržava dete.
+
+<a id="cl81-st5"></a>(5) Sudskom odlukom o potpunom lišenju roditeljskog prava može biti određena jedna ili više mera zaštite deteta od nasilja u porodici.
 
 ###### Član 82 – Delimično lišenje roditeljskog prava
 
@@ -616,7 +621,8 @@ PORODIČNI ZAKON
 - 3. kada dete bude usvojeno;
 - 4. kada roditelj bude potpuno lišen roditeljskog prava;
 - 5. kada umru dete ili roditelj.
-  - (2) Roditeljsko pravo ne prestaje roditelju kada njegovo dete usvoji njegov supružnik.
+
+<a id="cl84-st2"></a>(2) Roditeljsko pravo ne prestaje roditelju kada njegovo dete usvoji njegov supružnik.
 
 ##### Produženje roditeljskog prava
 
@@ -747,8 +753,10 @@ PORODIČNI ZAKON
 
 - 1. da se ne mogu naći usvojitelji među domaćim državljanima;
 - 2. da se ministar nadležan za porodičnu zaštitu saglasio sa usvojenjem.
-  - (2) Smatraće se da se usvojitelji ne mogu naći među domaćim državljanima ako je prošlo više od godinu dana od dana unošenja podataka o budućem usvojeniku u Jedinstveni lični registar usvojenja.
-  - (3) Izuzetno, ministar nadležan za porodičnu zaštitu može dozvoliti usvojenje stranom državljaninu i pre isteka roka iz stava 2. ovog člana ako je to u najboljem interesu deteta.
+
+<a id="cl103-st2"></a>(2) Smatraće se da se usvojitelji ne mogu naći među domaćim državljanima ako je prošlo više od godinu dana od dana unošenja podataka o budućem usvojeniku u Jedinstveni lični registar usvojenja.
+
+<a id="cl103-st3"></a>(3) Izuzetno, ministar nadležan za porodičnu zaštitu može dozvoliti usvojenje stranom državljaninu i pre isteka roka iz stava 2. ovog člana ako je to u najboljem interesu deteta.
 
 ### II. DEJSTVA USVOJENJA
 
@@ -874,8 +882,10 @@ PORODIČNI ZAKON
 - 3. kada dete bude usvojeno;
 - 4. kada umru dete ili hranitelj;
 - 5. raskidom hraniteljstva.
-  - (2) Hraniteljstvo se može produžiti najkasnije do navršene 26. godine života deteta ako se dete redovno školuje.
-  - (3) U slučaju smrti hranitelja, lice koje je sa njim živelo u istoj porodičnoj zajednici ima prvenstvo prilikom zasnivanja novog hraniteljstva.
+
+<a id="cl121-st2"></a>(2) Hraniteljstvo se može produžiti najkasnije do navršene 26. godine života deteta ako se dete redovno školuje.
+
+<a id="cl121-st3"></a>(3) U slučaju smrti hranitelja, lice koje je sa njim živelo u istoj porodičnoj zajednici ima prvenstvo prilikom zasnivanja novog hraniteljstva.
 
 ###### Član 122 – Raskid hraniteljstva
 
@@ -966,7 +976,8 @@ PORODIČNI ZAKON
 - 4. stranom državljaninu koji se nalazi ili ima imovinu na teritoriji Republike Srbije;
 - 5. licu koje zahteva da mu bude postavljen privremeni staratelj i za to navede opravdan razlog;
 - 6. drugom licu kada je to predviđeno zakonom.
-  - (3) Odlukom o postavljanju privremenog staratelja određuje se pravni posao ili vrsta pravnog posla koju on može preduzeti u zavisnosti od okolnosti svakog konkretnog slučaja.
+
+<a id="cl132-st3"></a>(3) Odlukom o postavljanju privremenog staratelja određuje se pravni posao ili vrsta pravnog posla koju on može preduzeti u zavisnosti od okolnosti svakog konkretnog slučaja.
 
 #### 2. Razrešenje staratelja
 
@@ -1095,9 +1106,12 @@ PORODIČNI ZAKON
 - 4. kada bude doneta pravnosnažna sudska odluka o vraćanju roditeljskog prava odnosno o sticanju ili vraćanju poslovne sposobnosti roditelju maloletnog štićenika;
 - 5. kada bude doneta pravnosnažna sudska odluka o vraćanju poslovne sposobnosti punoletnom štićeniku;
 - 6. kada štićenik umre.
-  - (2) Starateljstvo može da prestane i kada roditelj koji se nije starao o detetu ili se starao o detetu na neodgovarajući način počne da se stara o detetu na odgovarajući način.
-  - (3) Prestankom starateljstva prestaju prava i dužnosti staratelja.
-  - (4) Starateljstvo ne prestaje razrešenjem ili smrću staratelja.
+
+<a id="cl145-st2"></a>(2) Starateljstvo može da prestane i kada roditelj koji se nije starao o detetu ili se starao o detetu na neodgovarajući način počne da se stara o detetu na odgovarajući način.
+
+<a id="cl145-st3"></a>(3) Prestankom starateljstva prestaju prava i dužnosti staratelja.
+
+<a id="cl145-st4"></a>(4) Starateljstvo ne prestaje razrešenjem ili smrću staratelja.
 
 ### V. LIŠENJE POSLOVNE SPOSOBNOSTI
 
@@ -1267,11 +1281,15 @@ PORODIČNI ZAKON
 
 - 1. kada istekne vreme trajanja izdržavanja;
 - 2. smrću poverioca ili dužnika izdržavanja.
-  - (2) Izdržavanje može da prestane:
+
+<a id="cl167-st2"></a>(2) Izdržavanje može da prestane:
+
 - 1. kada poverilac izdržavanja stekne dovoljno sredstava za izdržavanje, osim ako poverilac izdržavanja nije maloletno dete;
 - 2. kada dužnik izdržavanja izgubi mogućnost za davanje izdržavanja ili davanje izdržavanja postane za njega očigledno nepravično, osim ako poverilac izdržavanja nije maloletno dete.
-  - (3) Izdržavanje supružnika prestaje i kada poverilac izdržavanja sklopi novi brak odnosno vanbračnu zajednicu.
-  - (4) Supružnik čije je pravo na izdržavanje jednom prestalo ne može ponovo ostvariti pravo na izdržavanje od istog supružnika.
+
+<a id="cl167-st3"></a>(3) Izdržavanje supružnika prestaje i kada poverilac izdržavanja sklopi novi brak odnosno vanbračnu zajednicu.
+
+<a id="cl167-st4"></a>(4) Supružnik čije je pravo na izdržavanje jednom prestalo ne može ponovo ostvariti pravo na izdržavanje od istog supružnika.
 
 ## Osmi deo: IMOVINSKI ODNOSI
 
@@ -1491,7 +1509,9 @@ PORODIČNI ZAKON
 - 4. navođenje na seksualni odnos ili seksualni odnos sa licem koje nije navršilo 14. godinu života ili nemoćnim licem;
 - 5. ograničavanje slobode kretanja ili komuniciranja sa trećim licima;
 - 6. vređanje, kao i svako drugo drsko, bezobzirno i zlonamerno ponašanje.
-  - (3) Članovima porodice u smislu stava 1. ovog člana smatraju se:
+
+<a id="cl197-st3"></a>(3) Članovima porodice u smislu stava 1. ovog člana smatraju se:
+
 - 1. supružnici ili bivši supružnici;
 - 2. deca, roditelji i ostali krvni srodnici, te lica u tazbinskom ili adoptivnom srodstvu, odnosno lica koja vezuje hraniteljstvo;
 - 3. lica koja žive ili su živela u istom porodičnom domaćinstvu;
@@ -1509,8 +1529,10 @@ PORODIČNI ZAKON
 - 3. zabrana približavanja članu porodice na određenoj udaljenosti;
 - 4. zabrana pristupa u prostor oko mesta stanovanja ili mesta rada člana porodice;
 - 5. zabrana daljeg uznemiravanja člana porodice.
-  - (3) Mera zaštite od nasilja u porodici može trajati najviše godinu dana.
-  - (4) Vreme provedeno u pritvoru kao i svako lišenje slobode u vezi s krivičnim delom odnosno prekršajem uračunava se u vreme trajanja mere zaštite od nasilja u porodici.
+
+<a id="cl198-st3"></a>(3) Mera zaštite od nasilja u porodici može trajati najviše godinu dana.
+
+<a id="cl198-st4"></a>(4) Vreme provedeno u pritvoru kao i svako lišenje slobode u vezi s krivičnim delom odnosno prekršajem uračunava se u vreme trajanja mere zaštite od nasilja u porodici.
 
 ###### Član 199 – Produžavanje mere zaštite
 
@@ -1969,7 +1991,7 @@ PORODIČNI ZAKON
 - 2. da dozvoli detetu da neposredno izrazi svoje mišljenje i da mišljenju deteta posveti dužnu pažnju u skladu sa godinama i zrelošću deteta;
 - 3. da mišljenje deteta utvrdi na način i na mestu koje je u skladu sa njegovim godinama i zrelošću,
 
-<a id="cl266-st4"></a>osim ako bi to očigledno bilo u suprotnosti sa najboljim interesom deteta.
+osim ako bi to očigledno bilo u suprotnosti sa najboljim interesom deteta.
 
 ###### Član 267 – Dužnost kolizijskog staratelja ili privremenog zastupnika
 
@@ -2372,7 +2394,8 @@ PORODIČNI ZAKON
 - 1. ako su budući usvojitelji podobni da usvoje dete (opšta podobnost usvojitelja);
 - 2. ako je dete podobno da bude usvojeno (opšta podobnost usvojenika) i
 - 3. ako utvrdi da je uzajamno prilagođavanje budućih usvojitelja i deteta bilo uspešno (posebna podobnost usvojitelja i usvojenika).
-  - (2) Usvojenje je zasnovano danom donošenja rešenja o usvojenju.
+
+<a id="cl320-st2"></a>(2) Usvojenje je zasnovano danom donošenja rešenja o usvojenju.
 
 ###### Član 321 – Upoznavanje sa pravnim posledicama
 
@@ -2584,7 +2607,8 @@ PORODIČNI ZAKON
 - 1. zadrži svoje prezime;
 - 2. umesto svog uzme prezime drugog supružnika;
 - 3. svom prezimenu doda prezime drugog supružnika odnosno prezimenu drugog supružnika doda svoje prezime.
-  - (2) Supružnik koji je promenio prezime sklapanjem braka može u roku od 60 dana od dana prestanka braka uzeti prezime koje je imao pre sklapanja braka.
+
+<a id="cl348-st2"></a>(2) Supružnik koji je promenio prezime sklapanjem braka može u roku od 60 dana od dana prestanka braka uzeti prezime koje je imao pre sklapanja braka.
 
 ###### Član 349 – Promena prezimena deteta
 
@@ -2592,8 +2616,10 @@ PORODIČNI ZAKON
 
 - 1. utvrđivanjem materinstva odnosno očinstva;
 - 2. osporavanjem materinstva odnosno očinstva.
-  - (2) Usvojenom detetu može se promeniti prezime prema prezimenu jednog ili oba usvojitelja.
-  - (3) Dete koje je promenilo prezime usvojenjem može posle prestanka usvojenja poništenjem uzeti svoje prezime.
+
+<a id="cl349-st2"></a>(2) Usvojenom detetu može se promeniti prezime prema prezimenu jednog ili oba usvojitelja.
+
+<a id="cl349-st3"></a>(3) Dete koje je promenilo prezime usvojenjem može posle prestanka usvojenja poništenjem uzeti svoje prezime.
 
 ###### Član 350 – Stvarna i mesna nadležnost
 

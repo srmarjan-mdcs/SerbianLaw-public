@@ -60,25 +60,25 @@ o izmenama osnivačkog akta Građevinske direkcije Srbije kao jednočlanog druš
 
 <a id="cl8-st1"></a>(1) Pretežna delatnost Društva je:
 
-<a id="cl8-st2"></a>41.10 Razrada građevinskih projekata.
+41.10 Razrada građevinskih projekata.
 
-<a id="cl8-st3"></a>(2) Pored pretežne delatnosti iz stava 1. ovog člana Društvo obavlja i sledeće delatnosti:
+<a id="cl8-st2"></a>(2) Pored pretežne delatnosti iz stava 1. ovog člana Društvo obavlja i sledeće delatnosti:
 
-<a id="cl8-st4"></a>41.20 – Izgradnja stambenih i nestambenih zgrada
+41.20 – Izgradnja stambenih i nestambenih zgrada
 
-<a id="cl8-st5"></a>68.10 – kupovina i prodaja vlastitih nekretnina,
+68.10 – kupovina i prodaja vlastitih nekretnina,
 
-<a id="cl8-st6"></a>68.20 – Iznajmljivanje vlastitih ili iznajmljenih nekretnina i upravljanje njima,
+68.20 – Iznajmljivanje vlastitih ili iznajmljenih nekretnina i upravljanje njima,
 
-<a id="cl8-st7"></a>70.22 – Konsultantske aktivnosti u vezi sa poslovanjem i ostalim upravljanjem
+70.22 – Konsultantske aktivnosti u vezi sa poslovanjem i ostalim upravljanjem
 
-<a id="cl8-st8"></a>71.11 – Arhitektonska delatnost
+71.11 – Arhitektonska delatnost
 
-<a id="cl8-st9"></a>71.12. – Inženjerske delatnosti i tehničko savetovanje
+71.12. – Inženjerske delatnosti i tehničko savetovanje
 
-<a id="cl8-st10"></a>73.20 – Istraživanje tržišta i ispitivanje javnog mnjenja
+73.20 – Istraživanje tržišta i ispitivanje javnog mnjenja
 
-<a id="cl8-st11"></a>(3) Društo može obavljati i druge delatnosti, uključujući i spoljnotrgovinsku delatnost, ukoliko za to ispunjava uslove predviđene zakonom.
+<a id="cl8-st3"></a>(3) Društo može obavljati i druge delatnosti, uključujući i spoljnotrgovinsku delatnost, ukoliko za to ispunjava uslove predviđene zakonom.
 
 ### VI. OSNOVNI KAPITAL
 
@@ -98,7 +98,8 @@ o izmenama osnivačkog akta Građevinske direkcije Srbije kao jednočlanog druš
 - 2) odlučuje o raspodeli dobiti;
 - 3) učestvuje u raspodeli likvidacione ili stečajne mase, posle prestanka Društva stečajem ili likvidacijom, a po podmirenju obaveza Društva;
 - 4) bude informisan.
-  - (2) Pored prava iz stava 1. ovog člana osnivač ima i druga prava u skladu sa zakonom i ovom odlukom.
+
+<a id="cl10-st2"></a>(2) Pored prava iz stava 1. ovog člana osnivač ima i druga prava u skladu sa zakonom i ovom odlukom.
 
 ### VIII. RASPODELA DOBITI
 
@@ -181,7 +182,8 @@ o izmenama osnivačkog akta Građevinske direkcije Srbije kao jednočlanog druš
 - 1) verodostojnosti i potpunosti finansijskih izveštaja Društva;
 - 2) osnovanosti predloga za raspodelu dobiti;
 - 3) drugim pitanjima od značaja za ocenu zakonitosti i celishodnosti postupanja u sprovođenju poslovne politike i poslovanju Društva.
-  - (2) Interni revizor podnosi izveštaj po pitanjima iz stava 1. ovog člana najmanje jedanput godišnje prilikom razmatranja godišnjeg finansijskog izveštaja, a po potrebi i u toku godine kada to zatraži Skupština Društva.
+
+<a id="cl19-st2"></a>(2) Interni revizor podnosi izveštaj po pitanjima iz stava 1. ovog člana najmanje jedanput godišnje prilikom razmatranja godišnjeg finansijskog izveštaja, a po potrebi i u toku godine kada to zatraži Skupština Društva.
 
 ### XII. AKTI I DOKUMENTA DRUŠTVA
 

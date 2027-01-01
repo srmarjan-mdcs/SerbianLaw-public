@@ -8,6 +8,7 @@ ovde se traže greške uvoza i parsiranja koje prolaze tiho, a kvare pretragu,
   redosled_clanova          brojevi osnovnih članova ne rastu redom (npr. član ugovora upao među članove zakona)
   ponovljeni_brojevi        isti broj osnovnog člana dva puta (npr. ceo ugovor parsiran kao članovi)
   rupe_u_numeraciji         nedostaju brojevi članova (član nije prepoznat ili je izostavljen)
+  broj_stava                odštampan broj „(2)“ nije broj stava u oznaci, stav je ostao među podtačkama ili je kazna zaseban stav
   naslov_clana_u_stavu      u tekstu stava stoji zaglavlje „Član N“ (propušten početak člana, ugovor u tekstu)
   uputi_na_nepostojeci      „članom N … ovog zakona“, a član N ne postoji u aktu
   napomena_u_stavu          redakcijska napomena PIS-a („Prestali su da važe (vidi …)“, „Čl. 153-177đ“) upisana kao stav
@@ -50,6 +51,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "alati"))
+from ingest import BROJ_STAVA_RE, KAZNA_RE, broj_stava  # noqa: E402
+
 POZNATI = ROOT / "registar" / "kvalitet-korpusa.json"
 DUGACAK = 8000
 GODINE = (1900, 2100)
@@ -92,6 +96,24 @@ def stavovi(c: dict):
                 yield t
 
 
+def pogresni_brojevi_stavova(c: dict) -> list[str]:
+    """Stavovi člana čiji se broj u oznaci ne slaže sa odštampanim."""
+    st = c.get("stavovi") or []
+    lose = [f"{b['id']}: kazna odvojena od stava" for a, b in zip(st, st[1:])
+            if KAZNA_RE.match(b["tekst"]) and (a["tacke"] or a["tekst"].endswith(","))]
+    if "jedinica" in c or not st or not BROJ_STAVA_RE.match(st[0]["tekst"]):
+        return lose  # bez odštampanih brojeva; u aktu bez članova „(1)“ je podstav tačke
+    for i, s in enumerate(st, 1):
+        m = BROJ_STAVA_RE.match(s["tekst"])
+        if m and m.group(1) + m.group(2) != broj_stava(s, i):
+            lose.append(f"{s['id']}: odštampano ({m.group(1)}{m.group(2)})")
+        for t in s["tacke"]:
+            prva = next((n for p in t.get("podtacke", []) if (n := BROJ_STAVA_RE.match(p["tekst"]))), None)
+            if prva and prva.group(1) != "1":
+                lose.append(f"{t['id']}: podtačka ({prva.group(1)}) je možda stav")
+    return lose
+
+
 def proveri_akt(d: Path) -> tuple[dict, list[tuple[str, str]]]:
     """(meta, [(kod, opis)]) za jedan akt."""
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
@@ -129,6 +151,7 @@ def proveri_akt(d: Path) -> tuple[dict, list[tuple[str, str]]]:
 
     for c in clanovi:
         samostalni = "samostalni_clan" in c
+        nal += [("broj_stava", x) for x in pogresni_brojevi_stavova(c)]
         for s in stavovi(c):
             t = s.get("tekst") or ""
             sid = s.get("id", c.get("id", "?"))

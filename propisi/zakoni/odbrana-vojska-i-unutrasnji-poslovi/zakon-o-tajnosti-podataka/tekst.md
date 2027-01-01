@@ -857,23 +857,23 @@ o tajnosti podataka
 
 <a id="cl98-st1"></a>Ko neovlašćeno nepozvanom licu saopšti, preda ili učini dostupnim podatke ili dokumenta koji su mu povereni ili do kojih je na drugi način došao ili pribavlja podatke ili dokumenta, a koji predstavljaju tajne podatke sa oznakom tajnosti „INTERNO” ili „POVERLJIVO”, određene prema ovom zakonu,
 
-<a id="cl98-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl98-st3"></a>Ako je delo iz stava 1. ovog člana učinjeno u odnosu na podatke označene, u skladu sa ovim zakonom, stepenom tajnosti „STROGO POVERLJIVO”,
+<a id="cl98-st2"></a>Ako je delo iz stava 1. ovog člana učinjeno u odnosu na podatke označene, u skladu sa ovim zakonom, stepenom tajnosti „STROGO POVERLJIVO”,
 
-<a id="cl98-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl98-st5"></a>Ako je delo iz stava 1. ovog člana učinjeno u odnosu na podatke označene, u skladu sa ovim zakonom, stepenom tajnosti „DRŽAVNA TAJNA”,
+<a id="cl98-st3"></a>Ako je delo iz stava 1. ovog člana učinjeno u odnosu na podatke označene, u skladu sa ovim zakonom, stepenom tajnosti „DRŽAVNA TAJNA”,
 
-<a id="cl98-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
-<a id="cl98-st7"></a>Ako je delo iz st. 1. do 3. ovog člana učinjeno iz koristoljublja ili radi objavljivanja ili korišćenja tajnih podataka u inostranstvu ili je izvršeno za vreme ratnog ili vanrednog stanja,
+<a id="cl98-st4"></a>Ako je delo iz st. 1. do 3. ovog člana učinjeno iz koristoljublja ili radi objavljivanja ili korišćenja tajnih podataka u inostranstvu ili je izvršeno za vreme ratnog ili vanrednog stanja,
 
-<a id="cl98-st8"></a>učinilac će se kazniti za delo iz stava 1. ovog člana zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od jedne do osam godina, a za delo iz stava 3. zatvorom od pet do petnaest godina.
+učinilac će se kazniti za delo iz stava 1. ovog člana zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od jedne do osam godina, a za delo iz stava 3. zatvorom od pet do petnaest godina.
 
-<a id="cl98-st9"></a>Ako je delo iz st. 1. do 3. ovog člana učinjeno iz nehata,
+<a id="cl98-st5"></a>Ako je delo iz st. 1. do 3. ovog člana učinjeno iz nehata,
 
-<a id="cl98-st10"></a>učinilac će se kazniti za delo iz stava 1. ovog člana zatvorom do dve godine, za delo iz stava 2. zatvorom od tri meseca do tri godine, a za delo iz stava 3. zatvorom od šest meseci do pet godina.
+učinilac će se kazniti za delo iz stava 1. ovog člana zatvorom do dve godine, za delo iz stava 2. zatvorom od tri meseca do tri godine, a za delo iz stava 3. zatvorom od šest meseci do pet godina.
 
 ###### Član 99 – Prekršajna odgovornost odgovornog lica u organu javne vlasti
 

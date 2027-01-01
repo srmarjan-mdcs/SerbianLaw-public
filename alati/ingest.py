@@ -331,6 +331,122 @@ def odvoji_naslove(body: list[str], j: int, struktura: dict, napomene: list[dict
     return content, trailing
 
 
+# --------------------------------------------------------------------------- stavovi člana
+
+# odštampan broj stava: „(1) …“, „(21a) …“, „(3)* …“ (zvezdica je PIS oznaka izmene), „((3) …“ (greška u izvoru)
+BROJ_STAVA_RE = re.compile(r"^\({1,2}(\d{1,3})([a-zčćđšž]?)\)\**(?=\s|[A-ZČĆŠŽĐ„])")
+# „(2) brisan je (vidi član 21. Zakona – 62/2023-56).“, „St. (2)-(5) brisani su (vidi …)“
+NAPOMENA_STAVA_RE = re.compile(
+    r"^(?:\(\d+[a-zčćđšž]?\)|St(?:av|\.)?\s*\(\d+\)(?:\s*(?:-|–|,|i|do)\s*\(\d+\))*)\s*"
+    r"(?:brisan[aoei]?|presta(?:o|la|lo|li|le)) (?:je|su)\b.*\([Vv]idi\s*[^()]*\)?\.?$", re.I)
+# kazna u posebnom pasusu završava rečenicu prethodnog: „Ko … izazove paniku, / kazniće se zatvorom …“
+KAZNA_RE = re.compile(r"^(?:(?:učinilac|izvršilac) )?(?:kazniće se|će se kazniti)\b")
+ZVEZDICA_TACKE_RE = re.compile(r"^\d+[a-z]?[.)]\*+ +\S")  # „5)* odluku o uslovnoj osudi;“
+CRTA_RE = re.compile(r"^[–—−-] *[^\W\d_]")
+NASLOV_NIVOA_RE = re.compile(r"^(?:Odsek|Odeljak|Glava|Deo) (?:\d+|[IVXLC]+)\.?$", re.I)
+
+
+def _dodaj_podtacku(stav: dict, red: str) -> None:
+    t = stav["tacke"][-1]
+    if isinstance(t, str):
+        t = stav["tacke"][-1] = {"tekst": t, "podtacke": []}
+    t["podtacke"].append(red)
+
+
+def _nastavi(stav: dict, red: str) -> None:
+    """Pasus bez svog broja koji pripada stavu: iza tačaka ide u `nastavak`, inače u `tekst`."""
+    kljuc = "nastavak" if stav["tacke"] else "tekst"
+    stav[kljuc] = f"{stav[kljuc]}\n{red}" if stav.get(kljuc) else red
+
+
+def podeli_stavove(redovi: list[str], napomene: list[dict], broj_clana: str) -> list[dict]:
+    """Stavovi jednog člana. Ako član ima odštampane brojeve stavova, važe oni; inače je svaki
+    pasus koji nije tačka ili podtačka stav, osim kazne koja završava rečenicu prethodnog."""
+    if any(BROJ_STAVA_RE.match(x) for x in redovi):
+        tekst = [x for x in redovi if not NAPOMENA_STAVA_RE.match(x)]
+        if tekst and BROJ_STAVA_RE.match(tekst[0]):
+            napomene.extend({"posle_clana": broj_clana, "tekst": x} for x in redovi if NAPOMENA_STAVA_RE.match(x))
+            return _numerisani_stavovi(tekst, napomene, broj_clana)
+    stavovi: list[dict] = []
+    for red in redovi:
+        if PODTACKA_RE.match(red) and stavovi and stavovi[-1]["tacke"]:
+            _dodaj_podtacku(stavovi[-1], red)
+        elif TACKA_RE.match(red) and stavovi:
+            stavovi[-1]["tacke"].append(red)
+        elif KAZNA_RE.match(red) and stavovi and (stavovi[-1]["tacke"] or stavovi[-1]["tekst"].endswith(",")):
+            _nastavi(stavovi[-1], red)
+        else:
+            stavovi.append({"tekst": red, "tacke": []})
+    return stavovi
+
+
+def _numerisani_stavovi(redovi: list[str], napomene: list[dict], broj_clana: str) -> list[dict]:
+    """Stavovi po odštampanim brojevima. Broj se upisuje u `broj` samo kad nije redni broj stava.
+
+    Pasusi bez broja pripadaju stavu iznad sebe. Ono što stoji iza poslednjeg numerisanog stava, a ne
+    nastavlja njegovu rečenicu (potpisi, prevod sporazuma), ostaje zasebno i broji se dalje redom."""
+    stavovi: list[dict] = []
+    poslednji, rep, naslovi = 0, False, False
+
+    def sledeca_oznaka(i: int) -> int | None:
+        return next((int(m.group(1)) for x in redovi[i:] if (m := BROJ_STAVA_RE.match(x))), None)
+
+    for i, red in enumerate(redovi):
+        st = stavovi[-1] if stavovi else None
+        naslovi = (naslovi or bool(NASLOV_NIVOA_RE.match(red))) and sledeca_oznaka(i) is None  # „Odsek 3.“ / „ZAJAM“
+        if naslovi or FUSNOTA_GLASNIK_RE.match(red):
+            napomene.append({"posle_clana": broj_clana, "tekst": red})
+            continue
+        m = BROJ_STAVA_RE.match(red)
+        if m and not rep:
+            n = int(m.group(1))
+            podtacke = st["tacke"][-1].get("podtacke", []) if st and st["tacke"] and isinstance(st["tacke"][-1], dict) else []
+            pm = BROJ_STAVA_RE.match(podtacke[-1]) if podtacke else None
+            nastavlja_podtacke = pm is not None and int(pm.group(1)) == n - 1
+            if (n > poslednji or (n == poslednji and m.group(2))) and (st is None or n <= poslednji + 20) and not nastavlja_podtacke:
+                stavovi.append({"broj": m.group(1) + m.group(2), "tekst": red, "tacke": []})
+                poslednji = n
+                continue
+        if st and st["tacke"] and PODTACKA_RE.match(red) and "nastavak" not in st:
+            _dodaj_podtacku(st, red)
+        elif st and st["tacke"] and CRTA_RE.match(red) and "nastavak" not in st:
+            if isinstance(t := st["tacke"][-1], dict):
+                t["podtacke"][-1] += f"\n{red}"  # alineja ispod podtačke
+            else:
+                st["tacke"][-1] = f"{t}\n{red}"  # alineja ispod tačke
+        elif st and (TACKA_RE.match(red) or ZVEZDICA_TACKE_RE.match(red)):
+            st["tacke"].append(red)
+        elif not rep and (_nastavlja_recenicu(st, red) or sledeca_oznaka(i + 1) == poslednji + 1):
+            _nastavi(st, red)
+        else:
+            rep = True
+            poslednji += 1
+            stavovi.append({"broj": str(poslednji), "tekst": red, "tacke": []})
+    for i, s in enumerate(stavovi, 1):
+        if s["broj"] == str(i):
+            del s["broj"]
+    return stavovi
+
+
+def _nastavlja_recenicu(stav: dict, red: str) -> bool:
+    kraj = stav.get("nastavak") or stav["tekst"]
+    if stav["tacke"] and "nastavak" not in stav:
+        t = stav["tacke"][-1]
+        kraj = t if isinstance(t, str) else (t["podtacke"] or [t["tekst"]])[-1]
+    return bool(KAZNA_RE.match(red) or CRTA_RE.match(red) or PODTACKA_RE.match(red) or red[0].islower()
+                or not kraj.rstrip("* ").endswith((".", "!", "?", "“", "”", '"', ")")))
+
+
+def delovi_stava(stav: dict) -> list[str]:
+    """Tekst stava iz `clanovi.json` po redu: uvodni tekst, tačke, pa ono što stoji iza tačaka."""
+    return [stav["tekst"], *(t["tekst"] for t in stav["tacke"]), *([stav["nastavak"]] if stav.get("nastavak") else [])]
+
+
+def broj_stava(stav: dict, redni: int) -> str:
+    """Broj stava u oznaci: odštampan broj ako se razlikuje od rednog."""
+    return stav.get("broj") or str(redni)
+
+
 def parse(text: str, podzakonski: bool = False) -> dict:
     """`podzakonski`: potpisni blok bilo gde u osnovnom tekstu završava akt; sve posle njega (i
     „članovi“ iz tabela priloga, npr. „Član 154.“ u šifarniku) ide u `prilozi`. Kod zakona se
@@ -464,20 +580,7 @@ def parse(text: str, podzakonski: bool = False) -> dict:
                 napomene.extend({"posle_clana": None, "tekst": hs[x]} for x in izgubljeni)
             elif hs:
                 napomene.extend({"posle_clana": None, "tekst": x} for x in hs)
-            stavovi: list[dict] = []
-            for line in content:
-                if line == NAPOMENA_MESTO:
-                    continue
-                if PODTACKA_RE.match(line) and stavovi and stavovi[-1]["tacke"]:
-                    last_t = stavovi[-1]["tacke"][-1]
-                    if isinstance(last_t, str):
-                        last_t = {"tekst": last_t, "podtacke": []}
-                        stavovi[-1]["tacke"][-1] = last_t
-                    last_t["podtacke"].append(line)
-                elif TACKA_RE.match(line) and stavovi:
-                    stavovi[-1]["tacke"].append(line)
-                else:
-                    stavovi.append({"tekst": line, "tacke": []})
+            stavovi = podeli_stavove([x for x in content if x != NAPOMENA_MESTO], napomene, CLAN_RE.match(seg[k]).group(1))
             broj = CLAN_RE.match(seg[k]).group(1)
             clan = {
                 "broj": broj,
@@ -588,7 +691,7 @@ def sufiks_ponavljanja(c: dict) -> str:
     return f"-p{c['ponavljanje']}" if "ponavljanje" in c else ""
 
 
-def anchor_id(clan: dict, stav_idx: int) -> str:
+def anchor_id(clan: dict, stav_idx: int | str) -> str:
     """Jedinstveno HTML sidro za stav (samostalni članovi dobijaju prefiks izm-<glasnik>)."""
     if "samostalni_clan" in clan:
         gl = (clan["samostalni_clan"]["sluzbeni_glasnik"] or ["nepoznat"])[0].replace("/", "-")
@@ -623,15 +726,17 @@ def to_markdown(doc: dict) -> str:
         title = bez_clanova.naziv_jedinice(c) + (f" – {c['naslov']}" if c.get("naslov") else "")
         out += [f"###### {title}", ""]
         for n, s in enumerate(c["stavovi"], 1):
-            out.append(f"<a id=\"{anchor_id(c, n)}\"></a>{s['tekst']}")
+            out.append(f"<a id=\"{anchor_id(c, broj_stava(s, n))}\"></a>" + s["tekst"].replace("\n", "\n\n"))
             out.append("")
             for t in s["tacke"]:
-                out.append(f"- {t['tekst'] if isinstance(t, dict) else t}")
+                out.append("- " + (t["tekst"] if isinstance(t, dict) else t).replace("\n", "\n\n  "))
                 if isinstance(t, dict) and t.get("podtacke"):
                     for pt in t["podtacke"]:
-                        out.append(f"  - {pt['tekst'] if isinstance(pt, dict) else pt}")
+                        out.append("  - " + (pt["tekst"] if isinstance(pt, dict) else pt).replace("\n", "\n\n    "))
             if s["tacke"]:
                 out.append("")
+            if s.get("nastavak"):
+                out += [s["nastavak"].replace("\n", "\n\n"), ""]
     for pr in doc.get("prilozi", []):
         posle = "" if any("jedinica" in c for c in doc["clanovi"]) else f" (posle člana {pr['posle_clana']})"
         out += [f"## Potpis i prilozi{posle}", ""]
@@ -641,7 +746,7 @@ def to_markdown(doc: dict) -> str:
 
 
 def assign_ids(doc: dict, akt: str) -> None:
-    """Stabilni identifikatori: <akt>/cl-<broj>/st-<n>/t-<m>.
+    """Stabilni identifikatori: <akt>/cl-<broj>/st-<n>/t-<m>; <n> je odštampan broj stava ako ga akt ima.
 
     Samostalni članovi zakona o izmenama dobijaju prefiks izm-<broj glasnika>, a ponovljeni broj
     člana u podzakonskom aktu sufiks -p<n> (vidi `oznaci_ponavljanja`).
@@ -656,7 +761,8 @@ def assign_ids(doc: dict, akt: str) -> None:
             base = f"{akt}/cl-{c['broj']}"
         base += sufiks_ponavljanja(c)
         c["id"] = base
-        for n, st in enumerate(c["stavovi"], 1):
+        for redni, st in enumerate(c["stavovi"], 1):
+            n = broj_stava(st, redni)
             st["id"] = f"{base}/st-{n}"
             tacke_out = []
             for m, t in enumerate(st["tacke"], 1):

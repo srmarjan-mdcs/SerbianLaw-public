@@ -72,7 +72,8 @@ o načinu određivanja biračkih mesta (prečišćen tekst)
 - 2) naziv biračkog mesta (naziv objekta u kojem se nalazi biračko mesto);
 - 3) adresa biračkog mesta (naziv naseljenog mesta, ulica i kućni broj);
 - 4) područje sa kojeg glasaju birači na tom biračkom mestu (ulica, kućni broj, selo, zaselak, naselje i sl.).
-  - (8) Rešenje se donosi prema Obrascu BM-1, koji je sastavni deo ovog uputstva.
+
+<a id="cl4-st8"></a>(8) Rešenje se donosi prema Obrascu BM-1, koji je sastavni deo ovog uputstva.
 
 ###### Član 5 – Objekti u kojima se nalaze biračka mesta
 
@@ -122,7 +123,8 @@ o načinu određivanja biračkih mesta (prečišćen tekst)
 - 2) naziv biračkog mesta (naziv zavoda za izvršenje krivičnih sankcija);
 - 3) adresa biračkog mesta (naziv naseljenog mesta, ulica i kućni broj);
 - 4) područje sa kojeg glasaju birači na tom biračkom mestu.
-  - (5) Rešenje se donosi prema Obrascu BM-2, koji je sastavni deo ovog uputstva.
+
+<a id="cl8-st5"></a>(5) Rešenje se donosi prema Obrascu BM-2, koji je sastavni deo ovog uputstva.
 
 ###### Član 9 – Način utvrđivanja predloga biračkih mesta od strane ministarstva nadležnog za spoljne poslove
 
@@ -141,7 +143,8 @@ o načinu određivanja biračkih mesta (prečišćen tekst)
 - 3) naziv biračkog mesta (naziv diplomatsko-konzularnog predstavništva Republike Srbije ili drugog objekta u kojem je biračko mesto);
 - 4) adresa biračkog mesta (naziv države, naziv grada, ulica i kućni broj);
 - 5) područje sa kojeg glasaju birači na tom biračkom mestu.
-  - (6) Rešenje se donosi prema Obrascu BM-3, koji je sastavni deo ovog uputstva.
+
+<a id="cl9-st6"></a>(6) Rešenje se donosi prema Obrascu BM-3, koji je sastavni deo ovog uputstva.
 
 ###### Član 10 – Rok za određivanje biračkih mesta
 
