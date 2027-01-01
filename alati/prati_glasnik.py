@@ -147,6 +147,28 @@ def broj_uskladjivanja(stari: str, novi: str) -> str | None:
     return max(svi(novi, ZAGLAVLJE) - svi(stari, ZAGLAVLJE), key=kljuc_broja, default=None)
 
 
+def brojevi_ispod_clana(tekst: str, broj: str) -> set[str]:
+    """Brojevi Glasnika iz napomena ispod (osnovnog) člana: „****Службени гласник РС, број 115/2025“."""
+    out, u_clanu = set(), False
+    for r in ingest.u_latinicu(tekst).splitlines():
+        if m := re.fullmatch(r"Član (\d+[a-zčćšđž]*)\.?\**", r.strip()):
+            if u_clanu:
+                break
+            u_clanu = m.group(1) == broj
+        elif u_clanu and re.match(r"\*+\d*\s*Službeni glasnik", r):
+            out |= set(re.findall(r"\b\d{1,3}/\d{4}\b", r))
+    return out
+
+
+def raniji_iznosi_od(stari_tekst: str, stari_doc: dict, clanovi: list[str], datumi: list[str | None], novi_od: str | None) -> dict[str, str]:
+    """Kad PIS nove iznose unese u istu verziju teksta (isti pis_id), njen početak pripada novim iznosima. Član koji
+    poslednja izmena akta nije dirala (vidi se iz napomena ispod njega) glasio je isto i u prethodnoj verziji."""
+    pre = max((d for d in datumi if d and novi_od and d < novi_od), default=None)
+    po_id = {c["id"]: c for c in stari_doc["clanovi"]}
+    return {i: pre for i in clanovi if pre and "samostalni_clan" not in po_id[i]
+            and (b := brojevi_ispod_clana(stari_tekst, po_id[i]["broj"])) and stari_doc["verzija"] not in b}
+
+
 def sa_uskladjenim_iznosima(izmene: dict, popis_: list[dict]) -> list[dict]:
     """Akti iz korpusa čiji se iznosi usklađuju, a nisu među izmenjenim aktima ovog praćenja."""
     vec = {a["guid"] for v in ("novi", "izmenjeni", "uklonjeni") for a in izmene[v]}
@@ -368,8 +390,12 @@ class Primena:
             if broj and any(clanovi.values()) and iznosi_se_uskladjuju(pre["izvorni.txt"].decode("utf-8")):
                 od = {str(v["pis_id"]): v["primena_od"] or None for v in d["verzije"]}
                 stari_id, novi_id = str(stari_meta["izvor"].get("pis_id")), str(d["izvori"]["pis"]["id"])
-                ist = istorija.uskladi_iznose(json.loads(pre[istorija.IME]) if istorija.IME in pre else None, stari_doc, nov_doc,
-                                              broj, od.get(stari_id) if stari_id != novi_id else None, od.get(novi_id))
+                isti_id, novi_od = stari_id == novi_id, od.get(novi_id)
+                ist = istorija.uskladi_iznose(
+                    json.loads(pre[istorija.IME]) if istorija.IME in pre else None, stari_doc, nov_doc, broj,
+                    None if isti_id else od.get(stari_id), novi_od,
+                    raniji_iznosi_od(pre["izvorni.txt"].decode("utf-8"), stari_doc, clanovi["izmenjen"], list(od.values()), novi_od)
+                    if isti_id else None)
                 istorija.upisi(nov_dst, ist)
                 return dog | {"ishod": "uskladjeni-iznosi", "broj": broj}
             if istorija.IME in pre:

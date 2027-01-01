@@ -102,6 +102,19 @@ class UskladjeniIznosi(unittest.TestCase):
                          [("92/2023, iznosi pre 134/2026", "92/2023, iznosi pre 130/2027"), ("92/2023, iznosi pre 130/2027", "92/2023")])
         self.assertEqual(istorija.proveri(ist, treci), [])
 
+    def test_iznosi_u_istoj_verziji_teksta(self):
+        tekst = ("Члан 1\n100 динара\n***Службени гласник РС, број 138/2022\n****Службени гласник РС, број 115/2025\n"
+                 "Члан 2.\n100 динара\n*6Службени гласник РС, број 80/2026\nЧлан 3.\n100 динара")
+        stari = akt("80/2026", {b: ["100 dinara"] for b in "123"})
+        novi = akt("80/2026", {b: ["105 dinara"] for b in "123"})
+        od = pg.raniji_iznosi_od(tekst, stari, ["z/cl-1", "z/cl-2", "z/cl-3"], ["2026-01-01", "2026-02-01", None, "2027-01-01"], "2027-01-01")
+        self.assertEqual(od, {"z/cl-1": "2026-02-01"})  # član 2 je menjala poslednja izmena, za član 3 se ne zna
+        ist = istorija.uskladi_iznose(None, stari, novi, "129/2026", None, "2027-01-01", od)
+        self.assertEqual(istorija.proveri(ist, novi), [])
+        ranije, _ = istorija.verzije_odredaba(ist, novi)
+        self.assertEqual([(r["vazi_od"], r["vazi_do"], r["tacno"]) for b in "12" for r in ranije[f"z/cl-{b}/st-1"]],
+                         [("2026-02-01", "2027-01-01", 0), (None, "2027-01-01", 0)])
+
     def test_nova_verzija_nije_uskladjivanje(self):
         with self.assertRaises(ValueError):
             istorija.uskladi_iznose(None, akt("1/2020", {"1": ["a"]}), akt("2/2021", {"1": ["b"]}), "2/2021", None, None)
