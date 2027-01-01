@@ -218,7 +218,7 @@ d("MCP", () => {
   it("procitaj_odredbu: stav sa slovom (KZ čl. 112 st. 21a)", async () => {
     const r = await alat("procitaj_odredbu", { akt: "krivicni-zakonik", clan: "112", stav: "21a" });
     expect(r.tekst).toContain("Privredna delatnost");
-    expect(r.citat.stav).toBe("21a");
+    expect(r.citat.oznaka).toContain("član 112. stav 21a");
   });
   it("procitaj_odredbu: član iz kog su izmenom obrisani stavovi ima poznat važeći tekst", async () => {
     const id = "pravilnik-o-porezu-na-dodatu-vrednost/izm-71-2026/cl-19";
