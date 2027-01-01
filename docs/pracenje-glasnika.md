@@ -19,6 +19,11 @@ propisa** uz svaki akt navodi sve brojeve u kojima je objavljen. Zato se svež p
 | akt je nestao iz registra | `status` postaje „nije u registru važećih propisa“; tekst ostaje |
 | akt samo u PDF-u | navodi se u izveštaju |
 
+**Usklađeni iznosi.** Nove dinarske iznose poreza i naknada Vlada objavljuje u Glasniku, PIS ih unese u prečišćen
+tekst zakona, ali taj broj ne doda među izmene akta, pa ih popis ne pokazuje. Zato se tekst propisa koji na početku
+imaju napomenu o usklađivanju (dvanaest u korpusu 1.1.2027) preuzima pri svakom praćenju. Kad se iznosi promene, verzija
+akta ostaje ista, a raniji tekst u `istorija.json` dobija oznaku kao „92/2023, iznosi pre 134/2026“.
+
 Akt čiji tekst nije preuzet, nije ažuriran ili ne može da se razloži **čeka**: korpus se ne menja, a njegov
 red u popisu ostaje star, pa ga sledeće praćenje ponovo nalazi. Pojedinačni akti koji ne ulaze u registar
 važećih propisa (npr. rešenja o imenovanju) se ne prate.

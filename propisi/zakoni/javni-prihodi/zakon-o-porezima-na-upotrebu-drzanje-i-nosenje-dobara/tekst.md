@@ -2,11 +2,11 @@ ZAKON
 
 o porezima na upotrebu, držanje i nošenje dobara
 
-„Službeni glasnik RS“, br. 26 od 20. aprila 2001, 80 od 26. novembra 2002, 43 od 20. aprila 2004, 31 od 30. aprila 2009, 101 od 29. decembra 2010, 24 od 4. aprila 2011, 68 od 3. jula 2014 - dr. zakon, 112 od 30. decembra 2015, 86 od 6. decembra 2019, 118 od 9. decembra 2021, 92 od 27. oktobra 2023.
+„Službeni glasnik RS”, br. 26 od 20. aprila 2001, 80 od 26. novembra 2002, 43 od 20. aprila 2004, 31 od 30. aprila 2009, 101 od 29. decembra 2010, 24 od 4. aprila 2011, 68 od 3. jula 2014 – dr. zakon, 112 od 30. decembra 2015, 86 od 6. decembra 2019, 118 od 9. decembra 2021, 92 od 27. oktobra 2023.
 
-Vlada Republike Srbije ovlašćena je da objavljuje usklađene dinarske iznose poreza utvrđene zakonom. Usklađeni iznosi poreza objavljeni su u „Službenom glasniku RS“, br.: 132 od 10. decembra 2004, 112 od 17. decembra 2005, 114 od 22. decembra 2006, 118 od 13. decembra 2007, 114 od 16. decembra 2008, 106 od 17. decembra 2009, 95 od 17. decembra 2010, 100 od 29. decembra 2011, 120 od 21. decembra 2012, 113 od 20. decembra 2013, 140 od 22. decembra 2014, 109 od 25. decembra 2015, 105 od 26. decembra 2016, 119 od 29. decembra 2017, 104 od 28. decembra 2018, 90 od 20. decembra 2019, 156 od 25. decembra 2020, 132 od 30. decembra 2021, 141 od 23. decembra 2022, 116 od 26. decembra 2023. i 101 od 20. decembra 2024. i 118 od 26. decembra 2025.
+Vlada Republike Srbije ovlašćena je da objavljuje usklađene dinarske iznose poreza utvrđene zakonom. Usklađeni iznosi poreza objavljeni su u „Službenom glasniku RS”, br: 132 od 10. decembra 2004, 112 od 17. decembra 2005, 114 od 22. decembra 2006, 118 od 13. decembra 2007, 114 od 16. decembra 2008, 106 od 17. decembra 2009, 95 od 17. decembra 2010, 100 od 29. decembra 2011, 120 od 21. decembra 2012, 113 od 20. decembra 2013, 140 od 22. decembra 2014, 109 od 25. decembra 2015, 105 od 26. decembra 2016, 119 od 29. decembra 2017, 104 od 28. decembra 2018, 90 od 20. decembra 2019, 156 od 25. decembra 2020, 132 od 30. decembra 2021, 141 od 23. decembra 2022, 116 od 26. decembra 2023, 101 od 20. decembra 2024, 118 od 26. decembra 2025. i 134 od 25. decembra 2026.
 
-Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Službeni glasnik RS", broj 118/2025) primenjuju se od 1. januara 2026. godine (vidi tačku 2. Usklađenih dinarskih iznosa - 118/2025-63).
+Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara („Službeni glasnik RS”, broj 134/2026) primenjuju se od 1. januara 2027. godine (vidi tačku 2. Usklađenih dinarskih iznosa – 134/2026-26).
 
 ###### Član 1
 
@@ -44,31 +44,31 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 - 1) do 1.150 cm³
 
-<a id="cl4-st3"></a>1.910
+<a id="cl4-st3"></a>2.000
 
 - 2) preko 1.150 do 1.300 cm³
 
-<a id="cl4-st4"></a>3.740
+<a id="cl4-st4"></a>3.910
 
 - 3) preko 1.300 do 1.600 cm³
 
-<a id="cl4-st5"></a>8.230
+<a id="cl4-st5"></a>8.610
 
 - 4) preko 1.600 do 2.000 cm³
 
-<a id="cl4-st6"></a>16.890
+<a id="cl4-st6"></a>17.670
 
 - 5) preko 2.000 do 2.500 cm³
 
-<a id="cl4-st7"></a>83.470
+<a id="cl4-st7"></a>87.310
 
 - 6) preko 2.500 do 3.000 cm³
 
-<a id="cl4-st8"></a>169.120
+<a id="cl4-st8"></a>176.900
 
 - 7) preko 3.000 cm³
 
-<a id="cl4-st9"></a>349.560
+<a id="cl4-st9"></a>365.640
 
 - 2. Motocikle, odnosno za motocikle sa bočnim sedištem, odnosno za teške tricikle
 
@@ -76,27 +76,27 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 - 1) do 125 cm³
 
-<a id="cl4-st11"></a>2.230
+<a id="cl4-st11"></a>2.330
 
 - 2) preko 125 do 250 cm³
 
-<a id="cl4-st12"></a>3.740
+<a id="cl4-st12"></a>3.910
 
 - 3) preko 250 do 500 cm³
 
-<a id="cl4-st13"></a>5.630
+<a id="cl4-st13"></a>5.890
 
 - 4) preko 500 do 750 cm³
 
-<a id="cl4-st14"></a>11.270
+<a id="cl4-st14"></a>11.790
 
 - 5) preko 750 do 1.100 cm³
 
-<a id="cl4-st15"></a>13.780
+<a id="cl4-st15"></a>14.410
 
 - 6) preko 1.100 cm³
 
-<a id="cl4-st16"></a>19.710
+<a id="cl4-st16"></a>20.620
 
 <a id="cl4-st17"></a>Porez na upotrebu motornih vozila plaća se za period od jedne godine, u iznosima iz stava 1. ovog člana, odnosno u iznosima usklađenim shodno odredbama člana 27a ovog zakona (u daljem tekstu: propisani iznos poreza na upotrebu motornih vozila).
 
@@ -191,190 +191,190 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 - 1. Čamce (bez kabine) dužine do pet metara, sa motornim pogonom
 - 1) do 7,35 kw
 
-<a id="cl15-st4"></a>5.930
+<a id="cl15-st4"></a>6.200
 
 - 2) preko 7,35 kw do 22,05 kw
 
-<a id="cl15-st5"></a>8.840
+<a id="cl15-st5"></a>9.250
 
 - 3) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st6"></a>12.790
+<a id="cl15-st6"></a>13.380
 
 - 4) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st7"></a>19.710
+<a id="cl15-st7"></a>20.620
 
 - 5) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st8"></a>39.420
+<a id="cl15-st8"></a>41.230
 
 - 6) preko 220,62 kw
 
-<a id="cl15-st9"></a>59.140
+<a id="cl15-st9"></a>61.860
 
 - 2. Čamce (bez kabine) dužine preko pet do deset metara, sa motornim pogonom
 - 1) do 7,35 kw
 
-<a id="cl15-st10"></a>9.820
+<a id="cl15-st10"></a>10.270
 
 - 2) preko 7,35 kw do 22,05 kw
 
-<a id="cl15-st11"></a>13.780
+<a id="cl15-st11"></a>14.410
 
 - 3) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st12"></a>19.710
+<a id="cl15-st12"></a>20.620
 
 - 4) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st13"></a>29.570
+<a id="cl15-st13"></a>30.930
 
 - 5) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st14"></a>47.340
+<a id="cl15-st14"></a>49.520
 
 - 6) preko 220,62 kw
 
-<a id="cl15-st15"></a>70.960
+<a id="cl15-st15"></a>74.220
 
 - 3. Čamce (bez kabine) dužine preko deset do 15 metara, sa motornim pogonom
 - 1) od 7,35 kw do 22,05 kw
 
-<a id="cl15-st16"></a>12.790
+<a id="cl15-st16"></a>13.380
 
 - 2) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st17"></a>21.680
+<a id="cl15-st17"></a>22.680
 
 - 3) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st18"></a>29.570
+<a id="cl15-st18"></a>30.930
 
 - 4) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st19"></a>59.140
+<a id="cl15-st19"></a>61.860
 
 - 5) preko 220,62 kw
 
-<a id="cl15-st20"></a>98.540
+<a id="cl15-st20"></a>103.070
 
 - 4. Čamce (bez kabine) dužine preko 15 do manje od 20 metara, sa motornim pogonom
 - 1) od 7,35 kw do 22,05 kw
 
-<a id="cl15-st21"></a>23.690
+<a id="cl15-st21"></a>24.780
 
 - 2) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st22"></a>33.480
+<a id="cl15-st22"></a>35.020
 
 - 3) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st23"></a>49.270
+<a id="cl15-st23"></a>51.540
 
 - 4) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st24"></a>72.950
+<a id="cl15-st24"></a>76.310
 
 - 5) preko 220,62 kw
 
-<a id="cl15-st25"></a>108.420
+<a id="cl15-st25"></a>113.410
 
 - 5. Čamce (sa kabinom) dužine do pet metara, sa motornim pogonom
 - 1) do 7,35 kw
 
-<a id="cl15-st26"></a>9.820
+<a id="cl15-st26"></a>10.270
 
 - 2) preko 7,35 kw do 22,05 kw
 
-<a id="cl15-st27"></a>14.770
+<a id="cl15-st27"></a>15.450
 
 - 3) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st28"></a>21.680
+<a id="cl15-st28"></a>22.680
 
 - 4) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st29"></a>31.530
+<a id="cl15-st29"></a>32.980
 
 - 5) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st30"></a>45.350
+<a id="cl15-st30"></a>47.440
 
 - 6) preko 220,62 kw
 
-<a id="cl15-st31"></a>63.100
+<a id="cl15-st31"></a>66.000
 
 - 6. Čamce (sa kabinom) dužine preko pet do 15 metara, sa motornim pogonom
 - 1) do 7,35 kw
 
-<a id="cl15-st32"></a>17.740
+<a id="cl15-st32"></a>18.560
 
 - 2) preko 7,35 kw do 22,05 kw
 
-<a id="cl15-st33"></a>31.530
+<a id="cl15-st33"></a>32.980
 
 - 3) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st34"></a>39.420
+<a id="cl15-st34"></a>41.230
 
 - 4) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st35"></a>49.270
+<a id="cl15-st35"></a>51.540
 
 - 5) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st36"></a>63.100
+<a id="cl15-st36"></a>66.000
 
 - 6) preko 220,62 kw
 
-<a id="cl15-st37"></a>78.840
+<a id="cl15-st37"></a>82.470
 
 - 7. Čamce (sa kabinom) dužine preko 15 do manje od 20 metara, sa motornim pogonom
 - 1) od 7,35 kw do 22,05 kw
 
-<a id="cl15-st38"></a>35.480
+<a id="cl15-st38"></a>37.110
 
 - 2) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st39"></a>45.350
+<a id="cl15-st39"></a>47.440
 
 - 3) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st40"></a>57.180
+<a id="cl15-st40"></a>59.810
 
 - 4) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st41"></a>70.960
+<a id="cl15-st41"></a>74.220
 
 - 5) preko 220,62 kw
 
-<a id="cl15-st42"></a>94.600
+<a id="cl15-st42"></a>98.950
 
 - 8. Brodove i jahte sa motornim pogonom
 - 1) od 7,35 kw do 22,05 kw
 
-<a id="cl15-st43"></a>98.540
+<a id="cl15-st43"></a>103.070
 
 - 2) preko 22,05 kw do 73,60 kw
 
-<a id="cl15-st44"></a>137.980
+<a id="cl15-st44"></a>144.330
 
 - 3) preko 73,60 kw do 96,60 kw
 
-<a id="cl15-st45"></a>187.290
+<a id="cl15-st45"></a>195.910
 
 - 4) preko 96,60 kw do 220,62 kw
 
-<a id="cl15-st46"></a>236.560
+<a id="cl15-st46"></a>247.440
 
 - 5) preko 220,62 kw
 
-<a id="cl15-st47"></a>394.290
+<a id="cl15-st47"></a>412.430
 
 - 9. Plutajuće objekte – ugostiteljske objekte po 1 m2 površine
 
-<a id="cl15-st48"></a>1.980
+<a id="cl15-st48"></a>2.070
 
 <a id="cl15-st49"></a>Porez na upotrebu plovila plaća se u iznosima iz stava 2. ovog člana, odnosno u iznosima usklađenim shodno odredbama člana 27a ovog zakona (u daljem tekstu: propisani iznos poreza na upotrebu plovila).
 
@@ -432,28 +432,28 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 - 1) veličine do 6 sedišta
 
-<a id="cl19-st3"></a>1.673.370
+<a id="cl19-st3"></a>1.750.350
 
 - 2) preko 6 do 12 sedišta
 
-<a id="cl19-st4"></a>3.346.770
+<a id="cl19-st4"></a>3.500.720
 
 - 3) preko 12 do 20 sedišta
 
-<a id="cl19-st5"></a>4.183.510
+<a id="cl19-st5"></a>4.375.950
 
 - 4) preko 20 sedišta
 
-<a id="cl19-st6"></a>5.020.190
+<a id="cl19-st6"></a>5.251.120
 
 - 2. Sportsko, odnosno amatersko letenje
 - 1) veličine do četiri sedišta
 
-<a id="cl19-st7"></a>1.004.060
+<a id="cl19-st7"></a>1.050.250
 
 - 2) preko 4 sedišta
 
-<a id="cl19-st8"></a>1.673.370
+<a id="cl19-st8"></a>1.750.350
 
 <a id="cl19-st9"></a>Porez na upotrebu vazduhoplova plaća se u iznosima iz stava 1. ovog člana, odnosno u iznosima usklađenim shodno odredbama člana 27a ovog zakona (u daljem tekstu: propisani iznos poreza na upotrebu vazduhoplova ).
 
@@ -509,19 +509,19 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 - 1) automatsku pušku
 
-<a id="cl24-st3"></a>20.000
+<a id="cl24-st3"></a>20.920
 
 - 2) poluautomatsku pušku
 
-<a id="cl24-st4"></a>8.020
+<a id="cl24-st4"></a>8.390
 
 - 3) oružje za ličnu bezbednost kategorije B za koje je izdata isprava za držanje oružja
 
-<a id="cl24-st5"></a>5.420
+<a id="cl24-st5"></a>5.670
 
 - 4) oružje za ličnu bezbednost kategorije B za koje je izdata isprava za držanje i nošenje oružja (uključujući oružni list za pravna lica i preduzetnike)
 
-<a id="cl24-st6"></a>27.040
+<a id="cl24-st6"></a>28.280
 
 <a id="cl24-st7"></a>Izuzetno od stava 1. ovog člana, obveznik poreza za više komada registrovanog oružja za ličnu bezbednost kome je izdata isprava za nošenje oružja, porez na registrovano oružje plaća u godišnjem iznosu, jednakom zbiru iznosa iz stava 1. tačka 4) ovog člana (za jedan komad registrovanog oružja na koje se porez plaća) i iznosa iz stava 1. tačka 3) ovog člana za svaki naredni komad registrovanog oružja na koji se porez plaća.
 

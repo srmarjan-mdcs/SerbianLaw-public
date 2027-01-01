@@ -127,6 +127,36 @@ def spoji_popis(stari: list[dict], novi: list[dict], cekaju: set[str]) -> list[d
     return out
 
 
+# izdavačeva napomena na početku propisa čije iznose Vlada ili ministar periodično usklađuje
+USKLADJUJE_SE_RE = re.compile(r"[Уу]склађен\w* .{0,80}објављен[иа]? (?:је |су )?у |Динарски износи .{0,60}усклађују се")
+ZAGLAVLJE = 14  # redova
+
+
+def iznosi_se_uskladjuju(tekst: str) -> bool:
+    """Novi iznosi menjaju prečišćen tekst, a broj Glasnika PIS ne dodaje među izmene akta, pa ih poređenje
+    popisa ne vidi: tekst ovih propisa se proverava pri svakom praćenju."""
+    return any(USKLADJUJE_SE_RE.search(r[:1500]) for r in tekst.splitlines()[:ZAGLAVLJE] if not r.startswith("На основу"))
+
+
+def broj_uskladjivanja(stari: str, novi: str) -> str | None:
+    """Najnoviji broj Glasnika iz zaglavlja novog teksta koga u starom tekstu nema."""
+    def svi(t: str, redova: int | None = None) -> set[str]:
+        t = "\n".join(t.splitlines()[:redova])
+        return (set(re.findall(r"\b\d{1,3}/\d{4}\b", t))
+                | {f"{b}/{g}" for b, g in re.findall(r"\b(\d{1,3})\.? од \d{1,2}\. ?\w+ (\d{4})", t)})
+    return max(svi(novi, ZAGLAVLJE) - svi(stari), key=kljuc_broja, default=None)
+
+
+def sa_uskladjenim_iznosima(izmene: dict, popis_: list[dict]) -> list[dict]:
+    """Akti iz korpusa čiji se iznosi usklađuju, a nisu među izmenjenim aktima ovog praćenja."""
+    vec = {a["guid"] for v in ("novi", "izmenjeni", "uklonjeni") for a in izmene[v]}
+    u_popisu = {r["guid"]: r for r in popis_ if r["guid"]}
+    return [{"kljuc": g, "guid": g, "naziv": r["naziv"], "vrsta": pis.vrsta_akta(r["vrsta"]), "brojevi": []}
+            for v in podz.korpus().values()
+            if (g := v["pis_guid"]) and g not in vec and (r := u_popisu.get(g)) and (p := v["putanja"] / "izvorni.txt").exists()
+            and iznosi_se_uskladjuju(p.read_text(encoding="utf-8"))]
+
+
 # --------------------------------------------------------------------------- mreža
 
 def _klijent(kes: Path) -> Klijent:
@@ -160,6 +190,7 @@ def popis(kes: Path) -> dict:
     if len(novi) < NAJMANJI_UDEO * len(stari):
         raise SystemExit(f"svež popis ima {len(novi)} unosa, a stari {len(stari)}: verovatno nepotpun odgovor, ne nastavljam")
     izmene = uporedi_popise(stari, novi)
+    izmene["iznosi"] = sa_uskladjenim_iznosima(izmene, novi)
     pis.upisi_atomicno(kes / "izmene.json", json.dumps(izmene, ensure_ascii=False, indent=1) + "\n")
     print(f"od broja {najnoviji_broj(stari)} do {najnoviji_broj(novi)}: "
           + ", ".join(f"{k} {len(v)}" for k, v in izmene.items()))
@@ -171,7 +202,7 @@ def preuzmi(kes: Path) -> None:
     redovi = {r["guid"]: r for r in pis.izaberi(pis.ucitaj_jsonl(kes / "registar" / "pis" / "popis.jsonl"), ["sve"])}
     k = _klijent(kes)
     detalji, greske = [], []
-    trazeni = [a for v in ("izmenjeni", "novi") for a in izmene[v] if a["guid"]]
+    trazeni = [a for v in ("izmenjeni", "novi", "iznosi") for a in izmene.get(v, []) if a["guid"]]
     for i, a in enumerate(trazeni, 1):
         try:
             detalji.append(pis.detalji_akta(k, redovi[a["guid"]], kes))
@@ -331,10 +362,19 @@ class Primena:
             return dog | {"ishod": "ceka", "razlog": "prečišćeni tekst u PIS-u još nije ažuriran"}
         nov_doc = json.loads((nov_dst / "clanovi.json").read_text(encoding="utf-8"))
         if stari_doc["verzija"] == nov_doc["verzija"]:  # PIS je ispravio tekst iste verzije: nije izmena propisa
+            clanovi = istorija.uporedi(stari_doc, nov_doc)
+            broj = broj_uskladjivanja(pre["izvorni.txt"].decode("utf-8"), (nov_dst / "izvorni.txt").read_text(encoding="utf-8"))
+            dog |= {"dir": nov_dst.relative_to(ROOT).as_posix(), "clanovi": clanovi, "problemi": [p["kod"] for p in probl]}
+            if broj and any(clanovi.values()) and iznosi_se_uskladjuju(pre["izvorni.txt"].decode("utf-8")):
+                od = {str(v["pis_id"]): v["primena_od"] or None for v in d["verzije"]}
+                stari_id, novi_id = str(stari_meta["izvor"].get("pis_id")), str(d["izvori"]["pis"]["id"])
+                ist = istorija.uskladi_iznose(json.loads(pre[istorija.IME]) if istorija.IME in pre else None, stari_doc, nov_doc,
+                                              broj, od.get(stari_id) if stari_id != novi_id else None, od.get(novi_id))
+                istorija.upisi(nov_dst, ist)
+                return dog | {"ishod": "uskladjeni-iznosi", "broj": broj}
             if istorija.IME in pre:
                 (nov_dst / istorija.IME).write_bytes(pre[istorija.IME])
-            return dog | {"ishod": "ispravljen-tekst", "dir": nov_dst.relative_to(ROOT).as_posix(),
-                          "clanovi": istorija.uporedi(stari_doc, nov_doc), "problemi": [p["kod"] for p in probl]}
+            return dog | {"ishod": "ispravljen-tekst"}
         linija = vremenska_linija(d, stari_meta["izvor"].get("pis_id"), stari_doc["verzija"], nov_doc["verzija"])
         stara_ist = json.loads(pre[istorija.IME]) if istorija.IME in pre else None
         ist = istorija.dopuni(stara_ist, stari_doc, nov_doc, linija)
@@ -354,6 +394,9 @@ class Primena:
         self._zakoni(zakoni)
         self._podzakonski(ostali)
         self._uklonjeni()
+        # redovno proveravani akti čiji se iznosi nisu promenili nisu vest
+        iznosi = {a["guid"] for a in self.izmene.get("iznosi", [])}
+        self.dogadjaji = [d for d in self.dogadjaji if not (d["ishod"] == "vec-u-korpusu" and d["guid"] in iznosi)]
         for a in self.izmene["novi"] + self.izmene["izmenjeni"]:
             if not a["guid"]:
                 self.dogadjaji.append({"ishod": "samo-pdf", "naziv": pis.latinica(a["naziv"]), "vrsta": a["vrsta"],
@@ -486,6 +529,7 @@ def _clanovi(ids: list[str], akt: str) -> str:
 
 
 NASLOVI = [("nova-verzija", "Nove verzije akata u korpusu"), ("nov", "Novi akti u korpusu"),
+           ("uskladjeni-iznosi", "Usklađeni iznosi (ista verzija akta)"),
            ("ceka", "Čekaju sledeće praćenje"), ("uklonjen", "Nestali iz registra važećih propisa (proveriti)"),
            ("izostavljen", "Akti bez podele na članove (samo u registru)"),
            ("ispravljen-tekst", "Ispravljen tekst iste verzije"), ("vec-u-korpusu", "Već obrađeni"),
@@ -512,8 +556,10 @@ def izvestaj_md(iz: dict) -> str:
                        ("; ".join(delovi) or "tekst članova je isti")
                 if d["medjuverzije"]:
                     red += f"; tekst međuverzije nije dostupan ({', '.join(d['medjuverzije'])})"
+            elif kod == "uskladjeni-iznosi":
+                red += f": iznosi iz broja {d['broj']}, primena od {d['vazi_od'] or 'nepoznatog dana'}; čl. {_clanovi(d['clanovi']['izmenjen'], d['id'])}"
             elif kod == "ispravljen-tekst":
-                red += f": čl. {_clanovi(d['clanovi']['izmenjen'], d['id'])}"
+                red += f": čl. {_clanovi(d['clanovi']['izmenjen'], d['id'])}" if d["clanovi"]["izmenjen"] else ": samo zaglavlje i napomene"
             elif kod == "nov":
                 red += f": {d['clanova']} članova, primena od {d['vazi_od'] or 'nepoznatog dana'}"
             elif d.get("razlog"):
