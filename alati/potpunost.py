@@ -279,6 +279,8 @@ def _tekstovi(doc: dict):
                 yield t["tekst"]
                 for pt in t.get("podtacke", []):
                     yield pt["tekst"]
+            if s.get("nastavak"):
+                yield s["nastavak"]
     for n in doc.get("napomene_redakcije", []):
         yield n["tekst"]
     for p in doc.get("prilozi", []):

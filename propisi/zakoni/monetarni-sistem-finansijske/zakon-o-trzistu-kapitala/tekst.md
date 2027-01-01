@@ -6801,11 +6801,11 @@ o tržištu kapitala
 - 2) zaključi transakcije ili izda naloge za trgovanje u kojima se upotrebljavaju fiktivni postupci ili svaki drugi oblik obmane ili prevare;
 - 3) širi informacije putem medija, uključujući i internet ili bilo kojim drugim putem prenosi neistinite vesti ili vesti koje mogu izazvati zabludu o finansijskim instrumentima, ako je znalo ili je moralo znati da su te informacije neistinite ili da dovode u zabludu,
 
-<a id="cl402-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl402-st3"></a>Ako je usled dela iz stava 1. ovog člana došlo do znatnog poremećaja na regulisanom tržištu, odnosno MTP učinilac će se kazniti zatvorom od tri do osam godina.
+<a id="cl402-st2"></a>Ako je usled dela iz stava 1. ovog člana došlo do znatnog poremećaja na regulisanom tržištu, odnosno MTP učinilac će se kazniti zatvorom od tri do osam godina.
 
-<a id="cl402-st4"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl402-st3"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 403 – Korišćenje, otkrivanje i preporučivanje insajderskih informacija
 
@@ -6815,15 +6815,15 @@ o tržištu kapitala
 - 2) za otkrivanje i činjenje dostupnim insajderske informacije bilo kom drugom licu;
 - 3) za preporučivanje ili navođenje drugog lica da na osnovu insajderske informacije stekne ili otuđi finansijske instrumente na koje se ta informacija odnosi,
 
-<a id="cl403-st2"></a>kazniće se novčanom kaznom ili kaznom zatvora do jedne godine.
+kazniće se novčanom kaznom ili kaznom zatvora do jedne godine.
 
-<a id="cl403-st3"></a>Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom do tri godine i novčanom kaznom.
+<a id="cl403-st2"></a>Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl403-st4"></a>Ako je delo iz stava 1. učinilo lice koje poseduje insajderske informacije putem članstva u upravnim ili nadzornim organima izdavaoca ili javnog društva, učešća u kapitalu izdavaoca ili javnog društva, pristupa informacijama do kojih dolazi obavljanjem dužnosti na radnom mestu, vršenjem profesije ili drugih dužnosti, odnosno putem krivičnih dela koje je počinilo, učinilac će se kazniti novčanom kaznom ili kaznom zatvora do tri godine.
+<a id="cl403-st3"></a>Ako je delo iz stava 1. učinilo lice koje poseduje insajderske informacije putem članstva u upravnim ili nadzornim organima izdavaoca ili javnog društva, učešća u kapitalu izdavaoca ili javnog društva, pristupa informacijama do kojih dolazi obavljanjem dužnosti na radnom mestu, vršenjem profesije ili drugih dužnosti, odnosno putem krivičnih dela koje je počinilo, učinilac će se kazniti novčanom kaznom ili kaznom zatvora do tri godine.
 
-<a id="cl403-st5"></a>Ako je delom iz stava 3. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+<a id="cl403-st4"></a>Ako je delom iz stava 3. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl403-st6"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl403-st5"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 404 – Neovlašćeno pružanje investicionih usluga
 

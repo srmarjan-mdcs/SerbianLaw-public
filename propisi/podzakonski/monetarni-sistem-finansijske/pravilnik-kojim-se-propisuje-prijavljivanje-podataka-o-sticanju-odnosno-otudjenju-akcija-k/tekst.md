@@ -31,7 +31,8 @@ kojim se propisuje prijavljivanje podataka o sticanju, odnosno otuđenju akcija 
 - 8. druge informacije u vezi sa navedenim sticanjem ili otuđenjem;
 - 9. ime i prezime, e-mail i poštanska adresa i telefonski broj lica koje dostavlja podatke;
 - 10. datum dostavljanja obaveštenja i potpis podnosioca obaveštenja .
-  - (3) Informacije iz stava 2. ovog člana dostavljaju se na INS obrascu koji je sastavni deo ovog pravilnika preko portala Komisije za hartije od vrednosti, u skladu sa tehničkim uputstvom Komisije.
+
+<a id="cl2-st3"></a>(3) Informacije iz stava 2. ovog člana dostavljaju se na INS obrascu koji je sastavni deo ovog pravilnika preko portala Komisije za hartije od vrednosti, u skladu sa tehničkim uputstvom Komisije.
 
 ###### Član 3 – Vrednost obavljenih sticanja, odnosno otuđenja
 

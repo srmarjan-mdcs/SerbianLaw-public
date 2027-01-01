@@ -30,19 +30,19 @@ o saveznim javnim ustanovama
 
 <a id="cl4-st2"></a>(2) Savezne javne ustanove osnivaju se radi:
 
-<a id="cl4-st3"></a>– obavljanja stručnih i tehničkih poslova u vezi sa izvršavanjem obaveza Savezne Republike Jugoslavije koje proizlaze iz saveznih zakona, drugih saveznih propisa i opštih akata, kao i potvrđenih i objavljenih međunarodnih ugovora;
+– obavljanja stručnih i tehničkih poslova u vezi sa izvršavanjem obaveza Savezne Republike Jugoslavije koje proizlaze iz saveznih zakona, drugih saveznih propisa i opštih akata, kao i potvrđenih i objavljenih međunarodnih ugovora;
 
-<a id="cl4-st4"></a>– obavljanja naučnih i drugih istraživanja od značaja za rad saveznih organa i organizacija;
+– obavljanja naučnih i drugih istraživanja od značaja za rad saveznih organa i organizacija;
 
-<a id="cl4-st5"></a>– obaveštavanja javnosti o događajima u Saveznoj Republici Jugoslaviji i svetu, kao i ostvarivanja drugih vidova javnog informisanja;
+– obaveštavanja javnosti o događajima u Saveznoj Republici Jugoslaviji i svetu, kao i ostvarivanja drugih vidova javnog informisanja;
 
-<a id="cl4-st6"></a>– stvaranja uslova za korišćenje i zaštitu kulturno-istorijskih dobara od interesa za ostvarivanje nadležnosti Savezne Republike Jugoslavije;
+– stvaranja uslova za korišćenje i zaštitu kulturno-istorijskih dobara od interesa za ostvarivanje nadležnosti Savezne Republike Jugoslavije;
 
-<a id="cl4-st7"></a>– obavljanja drugih delatnosti čije je vršenje nužan uslov za ostvarivanje nadležnosti Savezne Republike Jugoslavije.
+– obavljanja drugih delatnosti čije je vršenje nužan uslov za ostvarivanje nadležnosti Savezne Republike Jugoslavije.
 
-<a id="cl4-st8"></a>(3) Delatnosti iz stava 2. ovog člana obavljaju se na način kojim se obezbeđuje stalno, uredno i pod jednakim uslovima dostupno njihovo vršenje za potrebe saveznih organa i organizacija.
+<a id="cl4-st3"></a>(3) Delatnosti iz stava 2. ovog člana obavljaju se na način kojim se obezbeđuje stalno, uredno i pod jednakim uslovima dostupno njihovo vršenje za potrebe saveznih organa i organizacija.
 
-<a id="cl4-st9"></a>(4) Savezna javna ustanova može, u skladu sa svojom delatnošću, obavljati usluge i poslove za potrebe i drugih korisnika, ako time ne dovodi u pitanje potpuno i blagovremeno vršenje delatnosti radi koje je osnovana.
+<a id="cl4-st4"></a>(4) Savezna javna ustanova može, u skladu sa svojom delatnošću, obavljati usluge i poslove za potrebe i drugih korisnika, ako time ne dovodi u pitanje potpuno i blagovremeno vršenje delatnosti radi koje je osnovana.
 
 ###### Član 5 – Osnivanje
 
@@ -156,7 +156,8 @@ o saveznim javnim ustanovama
 - 1) unapređivanje obavljanja delatnosti;
 - 2) rezerve savezne javne ustanove u visini koja je utvrđena statutom;
 - 3) za druge namene utvrđene statutom ustanove.
-  - (2) Na odluku o raspoređivanju viška prihoda nad rashodima saglasnost daje Savezna vlada.
+
+<a id="cl14-st2"></a>(2) Na odluku o raspoređivanju viška prihoda nad rashodima saglasnost daje Savezna vlada.
 
 ###### Član 15 – Opšti i pojedinačni akti
 
@@ -174,8 +175,10 @@ o saveznim javnim ustanovama
 - 6) oblicima odgovornosti ustanove za obaveze u pravnom prometu;
 - 7) raspodeli viška prihoda nad rashodima ustanove;
 - 8) drugim pitanjima značajnim za saveznu javnu ustanovu.
-  - (4) Drugi opšti akti savezne javne ustanove moraju biti u saglasnosti sa statutom.
-  - (5) Pojedinačni akti koje donose organi i ovlašćeni poje-dinci u ustanovi, moraju biti u skladu s odgovarajućim opštim aktom ustanove.
+
+<a id="cl15-st4"></a>(4) Drugi opšti akti savezne javne ustanove moraju biti u saglasnosti sa statutom.
+
+<a id="cl15-st5"></a>(5) Pojedinačni akti koje donose organi i ovlašćeni poje-dinci u ustanovi, moraju biti u skladu s odgovarajućim opštim aktom ustanove.
 
 ###### Član 16 – Izvori sredstava za obavljanje delatnosti
 
@@ -254,11 +257,14 @@ o saveznim javnim ustanovama
 - 1) ako ne ispunjava propisane uslove za obavljanje delatnosti;
 - 2) ako se pravnosnažnom sudskom odlukom utvrdi ništavost upisa u sudski registar;
 - 3) ako joj je izrečena mera zabrane obavljanja delatnosti zbog toga što ne ispunjava uslove za obavljanje delatnosti, a u roku određenom u izrečenoj meri ne ispuni te uslove, odnosno ne promeni obavljanje delatnosti.
-  - (2) Savezna vlada može doneti odluku o prestanku savezne javne ustanove ako:
+
+<a id="cl27-st2"></a>(2) Savezna vlada može doneti odluku o prestanku savezne javne ustanove ako:
+
 - 1) ne postoji više potreba za njenom delatnošću;
 - 2) potrebe za delatnošću ustanove mogu da se ostvare na racionalniji i ekonomičniji način poveravanjem vršenja delatnosti ustanove drugom obliku organizovanja;
 - 3) ne ostvaruje utvrđene ciljeve i zadatke zbog kojih je ustanova osnovana.
-  - (3) Na osnovu akta o prestanku savezne javne ustanove sprovodi se postupak likvidacije, u skladu sa zakonom.
+
+<a id="cl27-st3"></a>(3) Na osnovu akta o prestanku savezne javne ustanove sprovodi se postupak likvidacije, u skladu sa zakonom.
 
 ###### Član 28 – Način obezbeđivanja opšteg interesa
 
@@ -274,7 +280,8 @@ o saveznim javnim ustanovama
 - 2) obustaviti od izvršenja akt ustanove koji dovodi u pitanje ostvarivanje cilja zbog kojeg je ustanova osnovana;
 - 3) naložiti radno angažovanje zaposlenih u ustanovi radi pružanja usluga kojima se ostvaruje obavljanje delatnosti, odnosno poslova od opšteg interesa u skladu sa saveznim zakonom kojim se uređuje štrajk;
 - 4) preduzeti druge mere utvrđene saveznim zakonom kojim se uređuje obavljanje delatnosti ustanove.
-  - (2) Ako savezna javna ustanova ne otkloni uzroke poremećaja u obavljanju delatnosti od opšteg interesa u roku koji joj je određen, Savezna vlada može doneti odluku o prestanku ustanove.
+
+<a id="cl29-st2"></a>(2) Ako savezna javna ustanova ne otkloni uzroke poremećaja u obavljanju delatnosti od opšteg interesa u roku koji joj je određen, Savezna vlada može doneti odluku o prestanku ustanove.
 
 ###### Član 30 – Primena drugih propisa
 

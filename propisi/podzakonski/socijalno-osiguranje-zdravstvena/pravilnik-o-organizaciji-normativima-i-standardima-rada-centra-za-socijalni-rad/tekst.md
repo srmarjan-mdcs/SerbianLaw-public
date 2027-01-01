@@ -57,51 +57,52 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 9. određivanju i promeni ličnog imena deteta;
 - 10. merama preventivnog nadzora nad vršenjem roditeljskog prava;
 - 11. merama korektivnog nadzora nad vršenjem roditeljskog prava.
-  - (2) U vršenju javnih ovlašćenja, centar, u skladu sa zakonom, obavlja sledeće poslove:
 
-<a id="cl4-st2"></a>– sprovodi postupak posredovanja – medijacije u porodičnim odnosima (mirenje i nagodba);
+<a id="cl4-st2"></a>(2) U vršenju javnih ovlašćenja, centar, u skladu sa zakonom, obavlja sledeće poslove:
 
-<a id="cl4-st3"></a>– dostavlja nalaz i stručno mišljenje, na zahtev suda, u parnicama u kojima se odlučuje o zaštiti prava deteta ili o vršenju, odnosno lišenju roditeljskog prava;
+– sprovodi postupak posredovanja – medijacije u porodičnim odnosima (mirenje i nagodba);
 
-<a id="cl4-st4"></a>– dostavlja, na zahtev suda, mišljenje o svrsishodnosti mere zaštite od nasilja u porodici koju je tražio drugi ovlašćeni tužilac;
+– dostavlja nalaz i stručno mišljenje, na zahtev suda, u parnicama u kojima se odlučuje o zaštiti prava deteta ili o vršenju, odnosno lišenju roditeljskog prava;
 
-<a id="cl4-st5"></a>– pruža pomoć u pribavljanju potrebnih dokaza sudu pred kojim se vodi postupak u sporu za zaštitu od nasilja u porodici;
+– dostavlja, na zahtev suda, mišljenje o svrsishodnosti mere zaštite od nasilja u porodici koju je tražio drugi ovlašćeni tužilac;
 
-<a id="cl4-st6"></a>– sprovodi postupak procene opšte podobnosti hranitelja, usvojitelja i staratelja;
+– pruža pomoć u pribavljanju potrebnih dokaza sudu pred kojim se vodi postupak u sporu za zaštitu od nasilja u porodici;
 
-<a id="cl4-st7"></a>– vrši popis i procenu imovine lica pod starateljstvom;
+– sprovodi postupak procene opšte podobnosti hranitelja, usvojitelja i staratelja;
 
-<a id="cl4-st8"></a>– sarađuje sa javnim tužiocem, odnosno sudijom za maloletnike u izboru i primeni vaspitnih naloga;
+– vrši popis i procenu imovine lica pod starateljstvom;
 
-<a id="cl4-st9"></a>– sprovodi medijaciju između maloletnog učinioca i žrtve krivičnog dela;
+– sarađuje sa javnim tužiocem, odnosno sudijom za maloletnike u izboru i primeni vaspitnih naloga;
 
-<a id="cl4-st10"></a>– podnosi izveštaj o ispunjenju vaspitnog naloga javnom tužiocu, odnosno sudiji za maloletnike;
+– sprovodi medijaciju između maloletnog učinioca i žrtve krivičnog dela;
 
-<a id="cl4-st11"></a>– prisustvuje, po odobrenju suda, radnjama u pripremnom postupku protiv maloletnog učinioca krivičnog dela (saslušanje maloletnog učinioca krivičnog dela, saslušanje drugih lica), stavlja predloge i upućuje pitanja licima koja se saslušavaju;
+– podnosi izveštaj o ispunjenju vaspitnog naloga javnom tužiocu, odnosno sudiji za maloletnike;
 
-<a id="cl4-st12"></a>– dostavlja mišljenje sudu pred kojim se vodi krivični postupak protiv maloletnika u pogledu činjenica koje se odnose na uzrast maloletnika, činjenica potrebnih za ocenu njegove zrelosti, ispituje sredinu u kojoj i prilike pod kojima maloletnik živi i druge okolnosti koje se tiču njegove ličnosti i ponašanja;
+– prisustvuje, po odobrenju suda, radnjama u pripremnom postupku protiv maloletnog učinioca krivičnog dela (saslušanje maloletnog učinioca krivičnog dela, saslušanje drugih lica), stavlja predloge i upućuje pitanja licima koja se saslušavaju;
 
-<a id="cl4-st13"></a>– prisustvuje sednici veća za maloletnike i glavnom pretresu u krivičnom postupku protiv maloletnog učinioca krivičnog dela;
+– dostavlja mišljenje sudu pred kojim se vodi krivični postupak protiv maloletnika u pogledu činjenica koje se odnose na uzrast maloletnika, činjenica potrebnih za ocenu njegove zrelosti, ispituje sredinu u kojoj i prilike pod kojima maloletnik živi i druge okolnosti koje se tiču njegove ličnosti i ponašanja;
 
-<a id="cl4-st14"></a>– obaveštava sud nadležan za izvršenje zavodske vaspitne mere i organ unutrašnjih poslova kada izvršenje mere ne može da započne ili da se nastavi zbog odbijanja ili bekstva maloletnika;
+– prisustvuje sednici veća za maloletnike i glavnom pretresu u krivičnom postupku protiv maloletnog učinioca krivičnog dela;
 
-<a id="cl4-st15"></a>– stara se o izvršenju vaspitnih mera posebnih obaveza;
+– obaveštava sud nadležan za izvršenje zavodske vaspitne mere i organ unutrašnjih poslova kada izvršenje mere ne može da započne ili da se nastavi zbog odbijanja ili bekstva maloletnika;
 
-<a id="cl4-st16"></a>– proverava izvršenje vaspitne mere pojačanog nadzora od strane roditelja, usvojitelja ili staratelja i ukazuje im pomoć u izvršenju mere;
+– stara se o izvršenju vaspitnih mera posebnih obaveza;
 
-<a id="cl4-st17"></a>– proverava izvršenje vaspitne mere pojačanog nadzora u drugoj porodici i ukazuje pomoć porodici u koju je maloletnik smešten;
+– proverava izvršenje vaspitne mere pojačanog nadzora od strane roditelja, usvojitelja ili staratelja i ukazuje im pomoć u izvršenju mere;
 
-<a id="cl4-st18"></a>– sprovodi vaspitnu meru pojačanog nadzora od strane organa starateljstva tako što se brine o školovanju maloletnika, njegovom zaposlenju, odvajanju iz sredine koja na njega štetno utiče, potrebnom lečenju i sređivanju prilika u kojima živi;
+– proverava izvršenje vaspitne mere pojačanog nadzora u drugoj porodici i ukazuje pomoć porodici u koju je maloletnik smešten;
 
-<a id="cl4-st19"></a>– stara se o izvršenju vaspitne mere pojačanog nadzora uz obavezu dnevnog boravaka u ustanovi za vaspitavanje i obrazovanje maloletnika,
+– sprovodi vaspitnu meru pojačanog nadzora od strane organa starateljstva tako što se brine o školovanju maloletnika, njegovom zaposlenju, odvajanju iz sredine koja na njega štetno utiče, potrebnom lečenju i sređivanju prilika u kojima živi;
 
-<a id="cl4-st20"></a>– dostavlja sudu i javnom tužiocu za maloletnike izveštaj o toku izvršenja vaspitnih mera o čijem se izvršenju stara;
+– stara se o izvršenju vaspitne mere pojačanog nadzora uz obavezu dnevnog boravaka u ustanovi za vaspitavanje i obrazovanje maloletnika,
 
-<a id="cl4-st21"></a>– predlaže sudu donošenje odluke o troškovima izvršenja vaspitnih mera;
+– dostavlja sudu i javnom tužiocu za maloletnike izveštaj o toku izvršenja vaspitnih mera o čijem se izvršenju stara;
 
-<a id="cl4-st22"></a>– obavlja druge poslove utvrđene zakonom.
+– predlaže sudu donošenje odluke o troškovima izvršenja vaspitnih mera;
 
-<a id="cl4-st23"></a>(3) Centar u vršenju javnih ovlašćenja pruža usluge socijalnog rada i pokreće sudske postupke kada je zakonom na to ovlašćen.
+– obavlja druge poslove utvrđene zakonom.
+
+<a id="cl4-st3"></a>(3) Centar u vršenju javnih ovlašćenja pruža usluge socijalnog rada i pokreće sudske postupke kada je zakonom na to ovlašćen.
 
 ###### Član 5 – Javnost rada
 
@@ -119,15 +120,15 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl7-st2"></a>(2) U radu sa korisnicima, neposredno ili preko ugovora sa drugim službama, centar neće, na osnovu pripadnosti iz stava 1. ovog člana:
 
-<a id="cl7-st3"></a>– ograničiti osobu na bilo koji način u korišćenju usluga, informacija, pomoći i pravne zaštite koje pruža centar za socijalni rad;
+– ograničiti osobu na bilo koji način u korišćenju usluga, informacija, pomoći i pravne zaštite koje pruža centar za socijalni rad;
 
-<a id="cl7-st4"></a>– odnositi se na drugačiji način prema osobi u određivanju da li ispunjava kriterijume za korišćenje usluge ili prava;
+– odnositi se na drugačiji način prema osobi u određivanju da li ispunjava kriterijume za korišćenje usluge ili prava;
 
-<a id="cl7-st5"></a>– ograničiti bilo kog pojedinca u mogućnosti da učestvuje u programima centra, ili mu omogućiti da učestvuje na drugačiji način nego drugim osobama;
+– ograničiti bilo kog pojedinca u mogućnosti da učestvuje u programima centra, ili mu omogućiti da učestvuje na drugačiji način nego drugim osobama;
 
-<a id="cl7-st6"></a>– onemogućiti ili ograničiti mogućnost da bilo koji pojedinac učestvuje u radu grupa, komisija i savetodavnih odbora koji su sastavni deo rada centra za socijalni rad.
+– onemogućiti ili ograničiti mogućnost da bilo koji pojedinac učestvuje u radu grupa, komisija i savetodavnih odbora koji su sastavni deo rada centra za socijalni rad.
 
-<a id="cl7-st7"></a>(3) Neće se smatrati diskriminacijom aktivnosti centra kojima se otklanja ili popravlja nepovoljan položaj pojedinih grupa korisnika ili pružaju usluge vezane za specifičan način zadovoljavanja potreba.
+<a id="cl7-st3"></a>(3) Neće se smatrati diskriminacijom aktivnosti centra kojima se otklanja ili popravlja nepovoljan položaj pojedinih grupa korisnika ili pružaju usluge vezane za specifičan način zadovoljavanja potreba.
 
 ###### Član 8 – Dostupnost usluga
 
@@ -135,17 +136,17 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl8-st2"></a>(2) Dostupnost usluga centra obezbeđuje se:
 
-<a id="cl8-st3"></a>– koordinacijom aktivnosti sa drugim javnim službama, humanitarnim organizacijama, udruženjima građana i drugim organizacijama u lokalnoj zajednici;
+– koordinacijom aktivnosti sa drugim javnim službama, humanitarnim organizacijama, udruženjima građana i drugim organizacijama u lokalnoj zajednici;
 
-<a id="cl8-st4"></a>– informisanjem građana putem sredstava javnog informisanja, javnih predavanja, prezentacija, pamfleta i na drugi način, o programima, pravima i uslugama koje centar pruža kao i o drugim pravima i obavezama koje im po zakonu pripadaju;
+– informisanjem građana putem sredstava javnog informisanja, javnih predavanja, prezentacija, pamfleta i na drugi način, o programima, pravima i uslugama koje centar pruža kao i o drugim pravima i obavezama koje im po zakonu pripadaju;
 
-<a id="cl8-st5"></a>– omogućavanjem podnošenja zahteva i opštenja sa korisnicima elektronskim putem;
+– omogućavanjem podnošenja zahteva i opštenja sa korisnicima elektronskim putem;
 
-<a id="cl8-st6"></a>– isticanjem kontakt adrese i telefona centra na odgovarajućim javnim mestima i u službama u zajednici (zgrada jedinice lokalne samouprave, zdravstveni centar, služba zapošljavanja, lokalna sredstva informisanja i sl.);
+– isticanjem kontakt adrese i telefona centra na odgovarajućim javnim mestima i u službama u zajednici (zgrada jedinice lokalne samouprave, zdravstveni centar, služba zapošljavanja, lokalna sredstva informisanja i sl.);
 
-<a id="cl8-st7"></a>– otvaranjem kancelarija u udaljenim mestima;
+– otvaranjem kancelarija u udaljenim mestima;
 
-<a id="cl8-st8"></a>– na drugi odgovarajući način.
+– na drugi odgovarajući način.
 
 ###### Član 9 – Prevencija
 
@@ -155,15 +156,15 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl9-st3"></a>(3) Preventivni programi treba da budu usmereni na:
 
-<a id="cl9-st4"></a>– pojedince, porodice u riziku i marginalizovane grupe, njihovo osposobljavanje za produktivan život u zajednici, odgovorno roditeljstvo i predupređenje zavisnosti od socijalnih službi;
+– pojedince, porodice u riziku i marginalizovane grupe, njihovo osposobljavanje za produktivan život u zajednici, odgovorno roditeljstvo i predupređenje zavisnosti od socijalnih službi;
 
-<a id="cl9-st5"></a>– sprečavanje nastanka socijalnih problema, kao što su: nasilje u porodici, prestupništvo mladih, zavisnosti od psiho-aktivnih supstanci i slično;
+– sprečavanje nastanka socijalnih problema, kao što su: nasilje u porodici, prestupništvo mladih, zavisnosti od psiho-aktivnih supstanci i slično;
 
-<a id="cl9-st6"></a>– razvijanje volonterskih kapaciteta u zajednici;
+– razvijanje volonterskih kapaciteta u zajednici;
 
-<a id="cl9-st7"></a>– kampanja usmerenih ka jačanju građanske svesti i odgovornosti za zadovoljavanje zajedničkih potreba, prepoznavanje i otklanjanje problema u zajednici.
+– kampanja usmerenih ka jačanju građanske svesti i odgovornosti za zadovoljavanje zajedničkih potreba, prepoznavanje i otklanjanje problema u zajednici.
 
-<a id="cl9-st8"></a>(4) Preventivne aktivnosti centra definišu se kroz plan preventivnih aktivnosti i programe u okviru godišnjeg operativnog plana aktivnosti.
+<a id="cl9-st4"></a>(4) Preventivne aktivnosti centra definišu se kroz plan preventivnih aktivnosti i programe u okviru godišnjeg operativnog plana aktivnosti.
 
 ###### Član 10 – Razvijanje socijalnih funkcija lokalne zajednice
 
@@ -173,17 +174,17 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl11-st1"></a>(1) Rad službi u centru treba da bude organizovan tako da omogući:
 
-<a id="cl11-st2"></a>– usmerenost stručnog rada prema korisniku;
+– usmerenost stručnog rada prema korisniku;
 
-<a id="cl11-st3"></a>– aktivno učešće korisnika u procesu zaštite, a posebno u donošenju odluka o načinu zadovoljavanja sopstvenih potreba;
+– aktivno učešće korisnika u procesu zaštite, a posebno u donošenju odluka o načinu zadovoljavanja sopstvenih potreba;
 
-<a id="cl11-st4"></a>– efikasno, ekonomično i odgovorno upravljanje radom na slučaju primenom metoda vođenja slučaja;
+– efikasno, ekonomično i odgovorno upravljanje radom na slučaju primenom metoda vođenja slučaja;
 
-<a id="cl11-st5"></a>– efikasno i ekonomično upravljanje obimom posla i ljudskim resursima;
+– efikasno i ekonomično upravljanje obimom posla i ljudskim resursima;
 
-<a id="cl11-st6"></a>– ostvarivanje koordinativne uloge centra u lokalnoj zajednici u organizovanju socijalnih aktivnosti i programa.
+– ostvarivanje koordinativne uloge centra u lokalnoj zajednici u organizovanju socijalnih aktivnosti i programa.
 
-<a id="cl11-st7"></a>(2) U skladu sa principima ekonomičnosti i efikasnosti, a radi obezbeđivanja nesmetanog pristupa uslugama, dva ili više centara mogu zajedno organizovati pružanje pojedinih usluga korisnicima iz svoje nadležnosti.
+<a id="cl11-st2"></a>(2) U skladu sa principima ekonomičnosti i efikasnosti, a radi obezbeđivanja nesmetanog pristupa uslugama, dva ili više centara mogu zajedno organizovati pružanje pojedinih usluga korisnicima iz svoje nadležnosti.
 
 ###### Član 12 – Stručno usavršavanje
 
@@ -199,25 +200,25 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl14-st2"></a>(2) Službenom tajnom smatraju se i:
 
-<a id="cl14-st3"></a>– imena i adrese korisnika i vrsta pružene usluge pojedinom korisniku;
+– imena i adrese korisnika i vrsta pružene usluge pojedinom korisniku;
 
-<a id="cl14-st4"></a>– podaci koji stoje u zahtevu korisnika;
+– podaci koji stoje u zahtevu korisnika;
 
-<a id="cl14-st5"></a>– podaci koji stoje u izveštajima zdravstvenih ustanova za korisnika;
+– podaci koji stoje u izveštajima zdravstvenih ustanova za korisnika;
 
-<a id="cl14-st6"></a>– sadržaj prepiske sa drugim ustanovama ili organizacijama, ako ta prepiska sadrži informacije o korisniku ili drugim osobama koje su sa njim povezane.
+– sadržaj prepiske sa drugim ustanovama ili organizacijama, ako ta prepiska sadrži informacije o korisniku ili drugim osobama koje su sa njim povezane.
 
-<a id="cl14-st7"></a>(3) Ne smatraju se poverljivim opšte informacije koje nisu povezane sa korisnikom, kao što su: troškovi administracije, troškovi pojedinih usluga, broj i struktura korisnika, broj i vrsta pruženih usluga, statistički podaci dobijeni iz istraživanja i evaluacije rada centra i dr.
+<a id="cl14-st3"></a>(3) Ne smatraju se poverljivim opšte informacije koje nisu povezane sa korisnikom, kao što su: troškovi administracije, troškovi pojedinih usluga, broj i struktura korisnika, broj i vrsta pruženih usluga, statistički podaci dobijeni iz istraživanja i evaluacije rada centra i dr.
 
-<a id="cl14-st8"></a>(4) Pristup podacima korisnika, osim zaposlenima u centru, obezbediće se i nadležnom nadzornom organu, pravosudnim organima i policiji, korisniku na koga se podaci odnose, kao i njegovom zakonskom zastupniku, odnosno punomoćniku.
+<a id="cl14-st4"></a>(4) Pristup podacima korisnika, osim zaposlenima u centru, obezbediće se i nadležnom nadzornom organu, pravosudnim organima i policiji, korisniku na koga se podaci odnose, kao i njegovom zakonskom zastupniku, odnosno punomoćniku.
 
-<a id="cl14-st9"></a>(5) Volonterima koji po ugovoru obavljaju pripravnički staž i studentima na praksi može se obezbediti pristup podacima korisnika po prethodnom odobrenju mentora i uz upozorenje o obavezi da su dužni da štite podatke na isti način kao i zaposleni u centru.
+<a id="cl14-st5"></a>(5) Volonterima koji po ugovoru obavljaju pripravnički staž i studentima na praksi može se obezbediti pristup podacima korisnika po prethodnom odobrenju mentora i uz upozorenje o obavezi da su dužni da štite podatke na isti način kao i zaposleni u centru.
 
-<a id="cl14-st10"></a>(6) Pojedini podaci evidencije o korisniku mogu se davati drugim službama kao što su zdravstvene ili obrazovne ustanove, služba zapošljavanja i druge, samo ako se za to obezbedi pristanak korisnika na koga se ti podaci odnose, osim ako drukčije nije propisano zakonom.
+<a id="cl14-st6"></a>(6) Pojedini podaci evidencije o korisniku mogu se davati drugim službama kao što su zdravstvene ili obrazovne ustanove, služba zapošljavanja i druge, samo ako se za to obezbedi pristanak korisnika na koga se ti podaci odnose, osim ako drukčije nije propisano zakonom.
 
-<a id="cl14-st11"></a>(7) Ime korisnika neće biti otkriveno grupama ili pojedincima koji sponzorišu humanitarne i druge javne akcije bez prethodne saglasnosti korisnika ili članova njegove porodice ili bez prethodno usvojenog protokola postupanja kojim će se garantovati poverljivost podataka.
+<a id="cl14-st7"></a>(7) Ime korisnika neće biti otkriveno grupama ili pojedincima koji sponzorišu humanitarne i druge javne akcije bez prethodne saglasnosti korisnika ili članova njegove porodice ili bez prethodno usvojenog protokola postupanja kojim će se garantovati poverljivost podataka.
 
-<a id="cl14-st12"></a>(8) Donacije u naturi ili novcu biće uručene korisniku na način koji ne narušava njegovo dostojanstvo i privatnost.
+<a id="cl14-st8"></a>(8) Donacije u naturi ili novcu biće uručene korisniku na način koji ne narušava njegovo dostojanstvo i privatnost.
 
 ### II. ORGANIZACIJA RADA
 
@@ -251,7 +252,7 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 - 2. Grupisanje poslova
 
-<a id="cl17-st4"></a>Kriterijumi
+Kriterijumi
 
 ###### Član 22 – Obuka novozaposlenih
 
@@ -271,17 +272,17 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl24-st2"></a>(2) Osnovne unutrašnje organizacione jedinice su:
 
-<a id="cl24-st3"></a>– služba za zaštitu dece i mladih;
+– služba za zaštitu dece i mladih;
 
-<a id="cl24-st4"></a>– služba za zaštitu odraslih i starih;
+– služba za zaštitu odraslih i starih;
 
-<a id="cl24-st5"></a>– služba za pravne poslove;
+– služba za pravne poslove;
 
-<a id="cl24-st6"></a>– služba za finansijsko-administrativne i tehničke poslove.
+– služba za finansijsko-administrativne i tehničke poslove.
 
-<a id="cl24-st7"></a>(3) U centru se mogu, zavisno od broja i strukture zaposlenih, obrazovati kao posebne unutrašnje organizacione jedinice – prijemna služba i služba za planiranje i razvoj.
+<a id="cl24-st3"></a>(3) U centru se mogu, zavisno od broja i strukture zaposlenih, obrazovati kao posebne unutrašnje organizacione jedinice – prijemna služba i služba za planiranje i razvoj.
 
-<a id="cl24-st8"></a>(4) U centru koji, s obzirom na broj i strukturu zaposlenih, ne ispunjava uslove za obrazovanje unutrašnjih organizacionih jedinica, poslove iz delokruga centra obavljaju svi zaposleni stručni radnici, u skladu sa opštim aktom o unutrašnjem uređenju i sistematizaciji radnih mesta.
+<a id="cl24-st4"></a>(4) U centru koji, s obzirom na broj i strukturu zaposlenih, ne ispunjava uslove za obrazovanje unutrašnjih organizacionih jedinica, poslove iz delokruga centra obavljaju svi zaposleni stručni radnici, u skladu sa opštim aktom o unutrašnjem uređenju i sistematizaciji radnih mesta.
 
 ###### Član 25 – Službe za zaštitu određenih grupacija korisnika
 
@@ -327,9 +328,12 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 8) prati rad pripravnika i volontera koji su raspoređeni na rad u organizacionu jedinicu, određuje mentora za svakog pripravnika i volontera i sa mentorom sačinjava planove i programe njihovog stručnog osposobljavanja;
 - 9) sačinjava operacionalne planove i programe rada organizacione jedinice (operativne, mesečne, kvartalne i godišnje);
 - 10) sačinjava izveštaje o radu organizacione jedinice (operativne, mesečne, kvartalne i godišnje).
-  - (3) U centrima za socijalni rad koji imaju od 11-16 zaposlenih stručnih radnika poslove rukovodioca službi za određene grupacije korisnika obavlja jedan stručni radnik na uslugama socijalnog rada.
-  - (4) U centrima za socijalni rad koji imaju više od 16 zaposlenih stručnih radnika, poslove rukovodioca službi za decu i mlade, odrasle i stare, kao i pravne poslove obavljaju tri zaposlena stručna radnika.
-  - (5) Poslove rukovodioca službe mogu obavljati stručni radnici sa završenim osnovnim akademskim studijama u okviru obrazovno-naučnog polja društveno-humanističkih i pravnih nauka.
+
+<a id="cl28-st3"></a>(3) U centrima za socijalni rad koji imaju od 11-16 zaposlenih stručnih radnika poslove rukovodioca službi za određene grupacije korisnika obavlja jedan stručni radnik na uslugama socijalnog rada.
+
+<a id="cl28-st4"></a>(4) U centrima za socijalni rad koji imaju više od 16 zaposlenih stručnih radnika, poslove rukovodioca službi za decu i mlade, odrasle i stare, kao i pravne poslove obavljaju tri zaposlena stručna radnika.
+
+<a id="cl28-st5"></a>(5) Poslove rukovodioca službe mogu obavljati stručni radnici sa završenim osnovnim akademskim studijama u okviru obrazovno-naučnog polja društveno-humanističkih i pravnih nauka.
 
 ###### Član 29 – 3.3. Supervizor
 
@@ -353,7 +357,8 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 2) organizuje i realizuje postupak supervizije u svim fazama stručnog rada kod prijema, početne procene, procene, planiranja, evaluacije i ponovnog pregleda,
 - 3) obaveštava rukovodioca u slučajevima neprofesionalnog, nezakonitog i nekompetentnog ponašanja voditelja slučaja;
 - 4) sačinjava godišnje izveštaje o napretku u radu voditelja slučaja i stručnih radnika čiji rad supervizira i predlaže planove i programe stručnog usavršavanja stručnih radnika.
-  - (2) Supervizor može, saglasno svojim posebnim znanjima i veštinama, obavljati i specijalizovane stručne poslove, odnosno pružati usluge korisnicima kao što su: individualno i grupno savetovanje, posredovanje-medijacija, socio-edukativne aktivnosti, procena opšte i posebne podobnosti budućih usvojitelja, hranitelja, staratelja i drugo, ukoliko to ne remeti proces supervizije i nije u suprotnosti sa interesima korisnika.
+
+<a id="cl30-st2"></a>(2) Supervizor može, saglasno svojim posebnim znanjima i veštinama, obavljati i specijalizovane stručne poslove, odnosno pružati usluge korisnicima kao što su: individualno i grupno savetovanje, posredovanje-medijacija, socio-edukativne aktivnosti, procena opšte i posebne podobnosti budućih usvojitelja, hranitelja, staratelja i drugo, ukoliko to ne remeti proces supervizije i nije u suprotnosti sa interesima korisnika.
 
 ###### Član 31 – 3.4 Voditelj slučaja
 
@@ -377,9 +382,12 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 12) sačinjava posebne izveštaje – nalaze i mišljenja o korisniku i obezbeđuje potrebne informacije drugim službama koje pružaju pomoć i podršku korisniku;
 - 13) zalaže se da korisnici koji su, usled svog stanja ili okolnosti nesposobni da se sami staraju o svojim pravima i interesima, imaju nesmetan pristup komisijama za razvrstavanje, invalidskim komisijama, disciplinskim školskim komisijama, sudovima, upravnim i drugim organima koji donose odluke o njihovim pravima i interesima;
 - 14) pred drugim upravnim i sudskim organima obrazlaže nalaz i stručno mišljenje o potrebama, pravima i interesima pojedinačnog korisnika.
-  - (2) Voditelj slučaja, saglasno svojim posebnim znanjima i veštinama, može obavljati i specijalizovane stručne poslove, odnosno pružati usluge korisnicima kao što su: individualno i grupno savetovanje, posredovanje-medijacija, socio-edukativne aktivnosti, procena opšte i posebne podobnosti budućih usvojitelja, hranitelja, staratelja i dr.
-  - (3) Voditelj slučaja ne može biti staratelj niti može pružati usluge posredovanja – medijacije korisniku čijim je slučajem zadužen.
-  - (4) Izuzetno, voditelj slučaja može se postaviti za privremenog staratelja, osim u postupcima u vezi sa lišenjem poslovne sposobnosti i lišenjem roditeljskog prava.
+
+<a id="cl32-st2"></a>(2) Voditelj slučaja, saglasno svojim posebnim znanjima i veštinama, može obavljati i specijalizovane stručne poslove, odnosno pružati usluge korisnicima kao što su: individualno i grupno savetovanje, posredovanje-medijacija, socio-edukativne aktivnosti, procena opšte i posebne podobnosti budućih usvojitelja, hranitelja, staratelja i dr.
+
+<a id="cl32-st3"></a>(3) Voditelj slučaja ne može biti staratelj niti može pružati usluge posredovanja – medijacije korisniku čijim je slučajem zadužen.
+
+<a id="cl32-st4"></a>(4) Izuzetno, voditelj slučaja može se postaviti za privremenog staratelja, osim u postupcima u vezi sa lišenjem poslovne sposobnosti i lišenjem roditeljskog prava.
 
 ###### Član 33 – 3.5. Konsultativna podrška voditelju slučaja
 
@@ -428,8 +436,10 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 3. kada se razmatra starateljski izveštaj privremenog staratelja i staratelja;
 - 4. kada se odlučuje o davanju prethodne saglasnosti staratelju za obavljanje poslova koji prelaze okvire redovnih poslova u zastupanju štićenika ili redovnog upravljanja njegovom imovinom;
 - 5. kada je potrebno odlučiti o davanju prethodne saglasnosti za raspolaganje imovinom štićenika, odnosno raspolaganje imovinom deteta pod roditeljskim staranjem.
-  - (4) U slučajevima iz stava 3. tač. 2–5. ovog člana, u radu stručnog tima, pored stručnjaka iz stava 1. ovog člana, obavezno učestvuju i pravnik i rukovodilac službe u okviru koje se donose navedene odluke, a ako u centru nisu formirane službe kao posebne organizacione jedinice, učestvuje najmanje jedan od stručnjaka koji, saglasno odluci direktora i opštem aktu o unutrašnjem uređenju i sistematizaciji radnih mesta, ima posebna ovlašćenja i odgovornosti.
-  - (5) Stručni tim o pitanjima iz stava 3. tač. 2–5. ovog člana donosi poseban zaključak koji se unosi u zapisnik koji potpisuju svi prisutni članovi stručnog tima, a koji se bez odlaganja prosleđuje pravnoj službi radi izrade odgovarajućeg upravnog akta.
+
+<a id="cl38-st4"></a>(4) U slučajevima iz stava 3. tač. 2–5. ovog člana, u radu stručnog tima, pored stručnjaka iz stava 1. ovog člana, obavezno učestvuju i pravnik i rukovodilac službe u okviru koje se donose navedene odluke, a ako u centru nisu formirane službe kao posebne organizacione jedinice, učestvuje najmanje jedan od stručnjaka koji, saglasno odluci direktora i opštem aktu o unutrašnjem uređenju i sistematizaciji radnih mesta, ima posebna ovlašćenja i odgovornosti.
+
+<a id="cl38-st5"></a>(5) Stručni tim o pitanjima iz stava 3. tač. 2–5. ovog člana donosi poseban zaključak koji se unosi u zapisnik koji potpisuju svi prisutni članovi stručnog tima, a koji se bez odlaganja prosleđuje pravnoj službi radi izrade odgovarajućeg upravnog akta.
 
 #### 5. Obezbeđivanje nesmetanog pristupa uslugama
 
@@ -518,8 +528,10 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 1) do 10% ukoliko je prosečan broj korisnika po zaposlenom u odnosu na prosečan broj korisnika po zaposlenom u Republici u prethodnoj godini uvećan do 100%;
 - 2) do 15% ukoliko je prosečan broj korisnika po zaposlenom u odnosu na prosečan broj korisnika po zaposlenom u Republici u prethodnoj godini uvećan od 100% do 150%;
 - 3) do 20% ukoliko je prosečan broj korisnika po zaposlenom u odnosu na prosečan broj korisnika po zaposlenom u Republici u prethodnoj godini uvećan preko 150%.
-  - (2) Obrazložen zahtev za povećanje broja radnika u smislu stava 1. ovog člana, centar podnosi nadležnom ministarstvu, sa izveštajem o radu za prethodnu godinu, a najkasnije do kraja februara tekuće godine.
-  - (3) Prosečan broj korisnika prava i usluga iz nadležnosti Republike po zaposlenom u centru, u prethodnoj godini, utvrđuje ministarstvo nadležno za socijalna pitanja.
+
+<a id="cl44-st2"></a>(2) Obrazložen zahtev za povećanje broja radnika u smislu stava 1. ovog člana, centar podnosi nadležnom ministarstvu, sa izveštajem o radu za prethodnu godinu, a najkasnije do kraja februara tekuće godine.
+
+<a id="cl44-st3"></a>(3) Prosečan broj korisnika prava i usluga iz nadležnosti Republike po zaposlenom u centru, u prethodnoj godini, utvrđuje ministarstvo nadležno za socijalna pitanja.
 
 ###### Član 44a
 
@@ -555,37 +567,37 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl46-st5"></a>(5) Slučaj u smislu stava 4. ovog člana prosleđuje se rukovodiocu službe, odnosno stručnom radniku zaduženom za procenu ukoliko sadržaj podneska odgovara opisu sledećih situacija:
 
-<a id="cl46-st6"></a>– fizičko, emocionalno, seksualno zlostavljanje i zanemarivanje dece;
+– fizičko, emocionalno, seksualno zlostavljanje i zanemarivanje dece;
 
-<a id="cl46-st7"></a>– kada dete nema roditelje, odnosno čiji roditelji ili staratelji nisu u stanju da se brinu o detetu;
+– kada dete nema roditelje, odnosno čiji roditelji ili staratelji nisu u stanju da se brinu o detetu;
 
-<a id="cl46-st8"></a>– u kojima dete ispoljava probleme u ponašanju;
+– u kojima dete ispoljava probleme u ponašanju;
 
-<a id="cl46-st9"></a>– dece čije posebne potrebe za negom prevazilaze mogućnosti njihovih porodica;
+– dece čije posebne potrebe za negom prevazilaze mogućnosti njihovih porodica;
 
-<a id="cl46-st10"></a>– u kojima se roditelji spore oko načina nege i staranja o deci;
+– u kojima se roditelji spore oko načina nege i staranja o deci;
 
-<a id="cl46-st11"></a>– osoba starija od 65 godina ili odraslo lice sa invaliditetom samostalno ili preko člana porodice podnosi zahtev za uslugom koja je u nadležnosti centra;
+– osoba starija od 65 godina ili odraslo lice sa invaliditetom samostalno ili preko člana porodice podnosi zahtev za uslugom koja je u nadležnosti centra;
 
-<a id="cl46-st12"></a>– odrasle žrtve nasilja u porodici, osobe sa invaliditetom i stare osobe za koje postoji sumnja da su zanemarivane, zlostavljane ili eksploatisane;
+– odrasle žrtve nasilja u porodici, osobe sa invaliditetom i stare osobe za koje postoji sumnja da su zanemarivane, zlostavljane ili eksploatisane;
 
-<a id="cl46-st13"></a>– odraslo ili staro lice podnosi zahtev za ostvarivanje prava na materijalnu pomoć;
+– odraslo ili staro lice podnosi zahtev za ostvarivanje prava na materijalnu pomoć;
 
-<a id="cl46-st14"></a>– u drugim situacijama u skladu sa zakonom.
+– u drugim situacijama u skladu sa zakonom.
 
 ###### Član 47 – Informisanje podnosioca
 
 <a id="cl47-st1"></a>(1) Stručni radnik na prijemu dužan je da primi podnesak koji mu se predaje ili je podnet elektronskim putem ili da uzme u zapisnik podnesak koji mu se usmeno saopštava, odnosno da sastavi belešku o saopštenju primljenom putem telefona te da podnosiocu preda potvrdu o prijemu kreiranu u Pisarnici i pruži informacije:
 
-<a id="cl47-st2"></a>– o nadležnosti i proceduri koja se sprovodi u centru povodom upućenog podneska, dužini trajanja postupka, vrsti pomoći i podrške koju može da očekuje od centra, uključujući i informacije o poverljivosti;
+– o nadležnosti i proceduri koja se sprovodi u centru povodom upućenog podneska, dužini trajanja postupka, vrsti pomoći i podrške koju može da očekuje od centra, uključujući i informacije o poverljivosti;
 
-<a id="cl47-st3"></a>– daje pouku o potrebnoj dokumentaciji koja se uz podnesak prilaže;
+– daje pouku o potrebnoj dokumentaciji koja se uz podnesak prilaže;
 
-<a id="cl47-st4"></a>– daje potpunu informaciju o očekivanjima od podnosioca, uključujući i informaciju o zakonskim propisima koji regulišu način učešća stranaka u postupku.
+– daje potpunu informaciju o očekivanjima od podnosioca, uključujući i informaciju o zakonskim propisima koji regulišu način učešća stranaka u postupku.
 
-<a id="cl47-st5"></a>(2) Ako službeno lice na prijemu oceni da centar nije nadležan za prijem podneska, podnesak će zavesti u Pisarnici i dodeliti u rad drugoj službi ili organu nadležnom za postupanje, a podnosiocu će se predati potvrda o prijemu na način na koji je podnesak podnet.
+<a id="cl47-st2"></a>(2) Ako službeno lice na prijemu oceni da centar nije nadležan za prijem podneska, podnesak će zavesti u Pisarnici i dodeliti u rad drugoj službi ili organu nadležnom za postupanje, a podnosiocu će se predati potvrda o prijemu na način na koji je podnesak podnet.
 
-<a id="cl47-st6"></a>(3) Ako je podnesak upućen centru putem pošte, a sadržina informacija iz podneska nesumnjivo ukazuje da je za postupanje po istom nadležan neki drugi organ ili služba a ne centar, stručni radnik na prijemu će isti bez odlaganja proslediti nadležnom organu, odnosno službi, a podnosiocu će predati potvrdu o prijemu bez odlaganja nakon prijema podneska.
+<a id="cl47-st3"></a>(3) Ako je podnesak upućen centru putem pošte, a sadržina informacija iz podneska nesumnjivo ukazuje da je za postupanje po istom nadležan neki drugi organ ili služba a ne centar, stručni radnik na prijemu će isti bez odlaganja proslediti nadležnom organu, odnosno službi, a podnosiocu će predati potvrdu o prijemu bez odlaganja nakon prijema podneska.
 
 ###### Član 48 – Pokretanje postupka
 
@@ -614,8 +626,10 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 5. kvalitet saradnje roditelja ili staratelja deteta, odnosno odrasle ili stare osobe i članova porodice;
 - 6. postojeći stresovi koji ugrožavaju dete, odraslu ili staru osobu i porodicu;
 - 7. neodložnost postupanja.
-  - (4) Ako na osnovu okolnosti iz stava 3. ovog člana stručni radnik na prijemu proceni da prijavu zlostavljanja treba odbaciti, dužan je da popunjeni Prijemni list dostavi supervizoru na potvrdu.
-  - (5) Prijemni list koji sadrži belešku o odbacivanju prijave zlostavljanja sa potvrdom supervizora, registruje se u posebnom Upisniku odbačenih prijava, uz oznaku „Službena tajna.
+
+<a id="cl49-st4"></a>(4) Ako na osnovu okolnosti iz stava 3. ovog člana stručni radnik na prijemu proceni da prijavu zlostavljanja treba odbaciti, dužan je da popunjeni Prijemni list dostavi supervizoru na potvrdu.
+
+<a id="cl49-st5"></a>(5) Prijemni list koji sadrži belešku o odbacivanju prijave zlostavljanja sa potvrdom supervizora, registruje se u posebnom Upisniku odbačenih prijava, uz oznaku „Službena tajna.
 
 ###### Član 50 – Stepeni prioriteta postupanja
 
@@ -658,66 +672,68 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 3. ko će još biti uključen u postupak (npr. policija, zdravstvena služba, drugi stručni radnik ukoliko je potrebno);
 - 4. način prikupljanja neophodnih podataka (intervjui, dokumentacija, testovi, skale, upitnici, kućna poseta, poseta školi, radnom mestu i sl.);
 - 5. vremenski okvir za sprovođenje potrebnih aktivnosti.
-  - (3) U svakom konkretnom slučaju voditelj slučaja odlučuje da li će za zakazivanje prvog susreta korisnik, odnosno porodica biti kontaktirani telefonom ili pozvani pismenim putem u centar.
-  - (4) Voditelj slučaja bez najave može otići u posetu porodici ukoliko ima saznanja da se dete, odnosno odrasla ili stara osoba u riziku nalazi u neposrednoj opasnosti i ukoliko bi najava posete porodici mogla da ugrozi bezbednost deteta, odrasle ili stare osobe ili onemogući prikupljanje činjenica neophodnih za vođenje postupaka zaštite.
+
+<a id="cl54-st3"></a>(3) U svakom konkretnom slučaju voditelj slučaja odlučuje da li će za zakazivanje prvog susreta korisnik, odnosno porodica biti kontaktirani telefonom ili pozvani pismenim putem u centar.
+
+<a id="cl54-st4"></a>(4) Voditelj slučaja bez najave može otići u posetu porodici ukoliko ima saznanja da se dete, odnosno odrasla ili stara osoba u riziku nalazi u neposrednoj opasnosti i ukoliko bi najava posete porodici mogla da ugrozi bezbednost deteta, odrasle ili stare osobe ili onemogući prikupljanje činjenica neophodnih za vođenje postupaka zaštite.
 
 ###### Član 55 – Postupci početne procene
 
 <a id="cl55-st1"></a>(1) U okviru početne procene za decu i mlade realizuju se sledeći postupci:
 
-<a id="cl55-st2"></a>– opservacija i razgovor sa detetom i svom drugom decom u domaćinstvu (u skladu sa uzrastom i komunikacionim sposobnostima deteta);
+– opservacija i razgovor sa detetom i svom drugom decom u domaćinstvu (u skladu sa uzrastom i komunikacionim sposobnostima deteta);
 
-<a id="cl55-st3"></a>– opservacija i razgovor sa članovima porodice (članovi domaćinstva i šire porodice, druge značajne osobe iz korisnikovog okruženja);
+– opservacija i razgovor sa članovima porodice (članovi domaćinstva i šire porodice, druge značajne osobe iz korisnikovog okruženja);
 
-<a id="cl55-st4"></a>– direktna opservacija životnih uslova deteta i porodice;
+– direktna opservacija životnih uslova deteta i porodice;
 
-<a id="cl55-st5"></a>– prikupljanje i analiziranje pristupačnih informacija iz različitih izvora (uključujući postojeću dokumentaciju u centru, zdravstvenim, obrazovnim i drugim institucijama);
+– prikupljanje i analiziranje pristupačnih informacija iz različitih izvora (uključujući postojeću dokumentaciju u centru, zdravstvenim, obrazovnim i drugim institucijama);
 
-<a id="cl55-st6"></a>– pribavljanje relevantnih podataka od stručnjaka drugih službi i drugih lica koja su u kontaktu sa detetom i porodicom.
+– pribavljanje relevantnih podataka od stručnjaka drugih službi i drugih lica koja su u kontaktu sa detetom i porodicom.
 
-<a id="cl55-st7"></a>(2) U okviru početne procene za odrasla i stara lica realizuju se sledeći postupci:
+<a id="cl55-st2"></a>(2) U okviru početne procene za odrasla i stara lica realizuju se sledeći postupci:
 
-<a id="cl55-st8"></a>– opservacija i razgovor sa odraslom ili starom osobom;
+– opservacija i razgovor sa odraslom ili starom osobom;
 
-<a id="cl55-st9"></a>– opservacija i razgovor sa članovima porodice (članovi domaćinstva i šire porodice, druge značajne osobe iz korisnikovog okruženja);
+– opservacija i razgovor sa članovima porodice (članovi domaćinstva i šire porodice, druge značajne osobe iz korisnikovog okruženja);
 
-<a id="cl55-st10"></a>– direktna opservacija životnih uslova korisnika;
+– direktna opservacija životnih uslova korisnika;
 
-<a id="cl55-st11"></a>– prikupljanje i analiziranje pristupačnih informacija iz različitih izvora (uključujući postojeću dokumentaciju u centru, zdravstvenim, obrazovnim i drugim ustanovama);
+– prikupljanje i analiziranje pristupačnih informacija iz različitih izvora (uključujući postojeću dokumentaciju u centru, zdravstvenim, obrazovnim i drugim ustanovama);
 
-<a id="cl55-st12"></a>– pribavljanje relevantnih podataka od stručnjaka drugih službi i drugih lica koja su u kontaktu sa odraslom ili starom osobom, članovima porodice i drugim značajnim osobama.
+– pribavljanje relevantnih podataka od stručnjaka drugih službi i drugih lica koja su u kontaktu sa odraslom ili starom osobom, članovima porodice i drugim značajnim osobama.
 
-<a id="cl55-st13"></a>(3) U okviru početne procene iz st. 1. i 2. ovog člana vrši se uvid u podatke o podnosiocu i članovima porodice, odnosno domaćinstva u Socijalnoj karti.
+<a id="cl55-st3"></a>(3) U okviru početne procene iz st. 1. i 2. ovog člana vrši se uvid u podatke o podnosiocu i članovima porodice, odnosno domaćinstva u Socijalnoj karti.
 
 ###### Član 56 – Sadržaj početne procene
 
 <a id="cl56-st1"></a>(1) Početna procena za decu i mlade obuhvata sledeće sadržaje:
 
 - 1. Procena situacije i potreba deteta i porodice, uključujući i navode iz podneska: bezbednost deteta, rizici, socijalna istorija, potrebe deteta i porodice i podaci o incidentu koji je izazvao zabrinutost ili teškoću koju identifikuje porodica ili uputna služba, odnosno organ, i to:
-
-<a id="cl56-st2"></a>1.1. Opis i procena detetovog stanja i potreba (lična svojstva i razvojne potrebe – zdravlje, obrazovanje, razvoj emocija i ponašanja, identitet, predstavljanje u društvu, veštine deteta da brine o sebi, porodični i socijalni odnosi deteta).
-
-<a id="cl56-st3"></a>1.2. Opis i procena porodičnog funkcionisanja (kod deteta i druge dece u porodici: osnovna nega, emocionalna toplina, stimulacija, vođstvo i granice; lična svojstva roditelja i članova šire porodice: fizičko i mentalno zdravlje, zloupotreba supstanci, mentalna ometenost, zlostavljanje u detinjstvu, stabilnost porodičnog okruženja, porodična istorija i funkcionisanje, podrška šire porodice).
-
-<a id="cl56-st4"></a>1.3. Opis i procena sredinskih faktora (zaposlenost, prihodi, stambena situacija, položaj porodice u zajednici, resursi zajednice.
-
-<a id="cl56-st5"></a>1.4. Sumarna procena: Procena snaga, lični, porodični i sredinski resursi koji mogu doprineti prevladavanju problema ili teškoća i procena bezbednosti i opis rizika, odnosno glavnih oblasti problema. Procena bezbednosti se usmerava na aktuelnu situaciju i potencijalnu težinu povrede deteta. Rizici se odnose na predviđanje nepovoljnih ili opasnih ponašanja, stanja i okolnosti koje mogu nastati u budućnosti, te obuhvataju činioce koji ugrožavaju razvoj: biološke, porodične i činioce iz okruženja.
-
 - 2. Rad sa porodicom na stvaranju bezbedne situacije za dete, odnosno prevladavanje aktuelne teškoće ukoliko je indikovano;
 - 3. Preduzimanje postupaka za zaštitu deteta i aranžiranje pristupa uslugama koje treba da prevaziđu postojeću situaciju i odgovore na problem, ukoliko je potrebno.
-  - (2) Početna procena za odrasle i stare osobe obuhvata sledeće sadržaje:
+
+1.1. Opis i procena detetovog stanja i potreba (lična svojstva i razvojne potrebe – zdravlje, obrazovanje, razvoj emocija i ponašanja, identitet, predstavljanje u društvu, veštine deteta da brine o sebi, porodični i socijalni odnosi deteta).
+
+1.2. Opis i procena porodičnog funkcionisanja (kod deteta i druge dece u porodici: osnovna nega, emocionalna toplina, stimulacija, vođstvo i granice; lična svojstva roditelja i članova šire porodice: fizičko i mentalno zdravlje, zloupotreba supstanci, mentalna ometenost, zlostavljanje u detinjstvu, stabilnost porodičnog okruženja, porodična istorija i funkcionisanje, podrška šire porodice).
+
+1.3. Opis i procena sredinskih faktora (zaposlenost, prihodi, stambena situacija, položaj porodice u zajednici, resursi zajednice.
+
+1.4. Sumarna procena: Procena snaga, lični, porodični i sredinski resursi koji mogu doprineti prevladavanju problema ili teškoća i procena bezbednosti i opis rizika, odnosno glavnih oblasti problema. Procena bezbednosti se usmerava na aktuelnu situaciju i potencijalnu težinu povrede deteta. Rizici se odnose na predviđanje nepovoljnih ili opasnih ponašanja, stanja i okolnosti koje mogu nastati u budućnosti, te obuhvataju činioce koji ugrožavaju razvoj: biološke, porodične i činioce iz okruženja.
+
+<a id="cl56-st2"></a>(2) Početna procena za odrasle i stare osobe obuhvata sledeće sadržaje:
+
 - 1. Procenu stanja i potreba odrasle ili stare osobe uključujući i navode iz prijave, uputa ili zahteva (biološki, psihološki i socijalni rizici, socijalna istorija, potrebe korisnika, kao i podaci o incidentu koji je izazvao zabrinutost, odnosno teškoću koju identifikuje porodica ili uputna služba ili organ), što uključuje:
-
-<a id="cl56-st6"></a>1.1. opis i procenu stanja i potreba korisnika (lična svojstva i predstavljanje u društvu, veštine korisnika za brigu o sebi, porodični i socijalni odnosi korisnika);
-
-<a id="cl56-st7"></a>1.2. opis i procenu porodičnog funkcionisanja (lična svojstva članova porodice i domaćinstva: fizičko i mentalno zdravlje, zloupotreba supstanci, mentalna ometenost, zlostavljanje u detinjstvu, stabilnost porodičnog okruženja, porodična istorija i funkcionisanje, podrška šire porodice za odrasle i stare osobe u riziku: osnovna nega, emocionalna povezanost, stimulacija);
-
-<a id="cl56-st8"></a>1.3. opis i procenu sredinskih faktora (zaposlenost, prihodi, stambena situacija, položaj porodice u zajednici, resursi zajednice);
-
-<a id="cl56-st9"></a>1.4. sumarnu procenu: procena snaga, lični, porodični i sredinski resursi koji mogu doprineti prevladavanju problema – teškoća, opis rizika, glavnih oblasti problema, odnosno procena bezbednosti (za odrasle ili stare osobe u riziku). Rizici se odnose na predviđanje nepovoljnih ili opasnih ponašanja, stanja i okolnosti koje mogu nastati u budućnosti, te obuhvataju činioce koji ugrožavaju kvalitet života odrasle ili stare osobe: biološke, porodične i činioce iz okruženja. Procena bezbednosti se usmerava na aktuelnu situaciju i potencijalnu težinu povrede odrasle ili stare osobe u riziku.
-
 - 2. Rad sa korisnikom, članovima porodice i drugim značajnim osobama na prevladavanju aktuelne teškoće, odnosno, ukoliko je indikovano, stvaranju bezbedne situacije za odraslu ili staru osobu u riziku;
 - 3. Preduzimanje postupaka za zaštitu odrasle ili stare osobe u riziku i aranžiranje pristupa uslugama koje treba da prevaziđu postojeću situaciju i odgovore na problem, ukoliko je potrebno.
+
+1.1. opis i procenu stanja i potreba korisnika (lična svojstva i predstavljanje u društvu, veštine korisnika za brigu o sebi, porodični i socijalni odnosi korisnika);
+
+1.2. opis i procenu porodičnog funkcionisanja (lična svojstva članova porodice i domaćinstva: fizičko i mentalno zdravlje, zloupotreba supstanci, mentalna ometenost, zlostavljanje u detinjstvu, stabilnost porodičnog okruženja, porodična istorija i funkcionisanje, podrška šire porodice za odrasle i stare osobe u riziku: osnovna nega, emocionalna povezanost, stimulacija);
+
+1.3. opis i procenu sredinskih faktora (zaposlenost, prihodi, stambena situacija, položaj porodice u zajednici, resursi zajednice);
+
+1.4. sumarnu procenu: procena snaga, lični, porodični i sredinski resursi koji mogu doprineti prevladavanju problema – teškoća, opis rizika, glavnih oblasti problema, odnosno procena bezbednosti (za odrasle ili stare osobe u riziku). Rizici se odnose na predviđanje nepovoljnih ili opasnih ponašanja, stanja i okolnosti koje mogu nastati u budućnosti, te obuhvataju činioce koji ugrožavaju kvalitet života odrasle ili stare osobe: biološke, porodične i činioce iz okruženja. Procena bezbednosti se usmerava na aktuelnu situaciju i potencijalnu težinu povrede odrasle ili stare osobe u riziku.
 
 ###### Član 57 – Izveštavanje o rezultatima početne procene
 
@@ -730,8 +746,10 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 3. dete, u skladu sa uzrastom i zrelošću;
 - 4. korisnik, u skladu sa sposobnošću da primi potrebne informacije;
 - 5. član porodice, staratelj, odnosno osoba koja se neposredno stara o odrasloj ili staroj osobi.
-  - (3) Izveštavanje o rezultatima procene ne vrši se ukoliko to može da ugrozi bezbednost korisnika, tekuću ili predvidljivu istragu u pretkrivičnom i krivičnom postupku.
-  - (4) Za odluku o načinu izveštavanja o rezultatima početne procene potrebno je odobrenje supervizora, odnosno rukovodioca službe.
+
+<a id="cl57-st3"></a>(3) Izveštavanje o rezultatima procene ne vrši se ukoliko to može da ugrozi bezbednost korisnika, tekuću ili predvidljivu istragu u pretkrivičnom i krivičnom postupku.
+
+<a id="cl57-st4"></a>(4) Za odluku o načinu izveštavanja o rezultatima početne procene potrebno je odobrenje supervizora, odnosno rukovodioca službe.
 
 ###### Član 58 – Odlučivanje tokom početne procene
 
@@ -755,35 +773,35 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl60-st2"></a>(2) Voditelj slučaja, uz odobrenje supervizora, odnosno rukovodioca službe, planira:
 
-<a id="cl60-st3"></a>– na koje oblasti procene se treba dalje usmeriti;
+– na koje oblasti procene se treba dalje usmeriti;
 
-<a id="cl60-st4"></a>– koga od članova porodice i osoba iz sredine korisnika treba uključiti u dalju procenu da li je potrebno uključiti još nekoga, sa kim će kontaktirati, ko će sve biti intervjuisan;
+– koga od članova porodice i osoba iz sredine korisnika treba uključiti u dalju procenu da li je potrebno uključiti još nekoga, sa kim će kontaktirati, ko će sve biti intervjuisan;
 
-<a id="cl60-st5"></a>– za koje oblasti procene je potrebno uključiti druge stručne radnike centra za socijalni rad, a za koje je potrebna saradnja stručnjaka iz drugih ustanova i službi (specijalistička zdravstvena procena, obrazovna procena, procena profesionalne orjentacije i sl.);
+– za koje oblasti procene je potrebno uključiti druge stručne radnike centra za socijalni rad, a za koje je potrebna saradnja stručnjaka iz drugih ustanova i službi (specijalistička zdravstvena procena, obrazovna procena, procena profesionalne orjentacije i sl.);
 
-<a id="cl60-st6"></a>– ko će još biti uključen u postupak (npr. policija, zdravstvena služba, drugi stručni radnik ukoliko je potrebno);
+– ko će još biti uključen u postupak (npr. policija, zdravstvena služba, drugi stručni radnik ukoliko je potrebno);
 
-<a id="cl60-st7"></a>– način prikupljanja neophodnih podataka (intervjui, dokumentacija, testovi, skale, upitnici, kućna poseta, poseta školi, radnom mestu i sl.);
+– način prikupljanja neophodnih podataka (intervjui, dokumentacija, testovi, skale, upitnici, kućna poseta, poseta školi, radnom mestu i sl.);
 
-<a id="cl60-st8"></a>– vremenski okvir za sprovođenje potrebnih aktivnosti.
+– vremenski okvir za sprovođenje potrebnih aktivnosti.
 
 ###### Član 61 – Obavezna realizacija usluge usmerene procene
 
 <a id="cl61-st1"></a>(1) Usmerena procena u organizovanju zaštite dece i mladih obavezno se sprovodi u sledećim slučajevima:
 
-<a id="cl61-st2"></a>– kada je dete izdvojeno iz porodice da bi mu se osigurala bezbednost;
+– kada je dete izdvojeno iz porodice da bi mu se osigurala bezbednost;
 
-<a id="cl61-st3"></a>– kada se planira smeštaj deteta van porodice uz saglasnost ili bez saglasnosti roditelja;
+– kada se planira smeštaj deteta van porodice uz saglasnost ili bez saglasnosti roditelja;
 
-<a id="cl61-st4"></a>– kada slučaj uđe u sudsku proceduru, a prisutna je složenost elemenata koji utiču na odluku.
+– kada slučaj uđe u sudsku proceduru, a prisutna je složenost elemenata koji utiču na odluku.
 
-<a id="cl61-st5"></a>(2) Usmerena procena u organizovanju zaštite odraslih i starih obavezno se sprovodi u sledećim slučajevima:
+<a id="cl61-st2"></a>(2) Usmerena procena u organizovanju zaštite odraslih i starih obavezno se sprovodi u sledećim slučajevima:
 
-<a id="cl61-st6"></a>– kada je pokrenut postupak za lišenje poslovne sposobnosti i stavljanje odrasle ili stare osobe pod starateljstvo;
+– kada je pokrenut postupak za lišenje poslovne sposobnosti i stavljanje odrasle ili stare osobe pod starateljstvo;
 
-<a id="cl61-st7"></a>– u drugim slučajevima kada je za dobijanje potrebnih usluga potreban detaljniji uvid u stanje korisnika.
+– u drugim slučajevima kada je za dobijanje potrebnih usluga potreban detaljniji uvid u stanje korisnika.
 
-<a id="cl61-st8"></a>(3) O rezultatima usmerene procene izveštava se na način utvrđen u čl. 57, 58. i 62. ovog pravilnika.
+<a id="cl61-st3"></a>(3) O rezultatima usmerene procene izveštava se na način utvrđen u čl. 57, 58. i 62. ovog pravilnika.
 
 ###### Član 62 – Nalaz i stručno mišljenje
 
@@ -818,41 +836,41 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl64-st2"></a>(2) Nalaz i stručno mišljenje, po pravilu, sadrži:
 
-<a id="cl64-st3"></a>– razlog za pokretanje postupka u centru ili stanje koje je doprinelo nastanku problema;
+– razlog za pokretanje postupka u centru ili stanje koje je doprinelo nastanku problema;
 
-<a id="cl64-st4"></a>– korisnikovo viđenje problema, uključujući i kako korisnik razume uključenost centra i šta vidi kao potrebu za promenom;
+– korisnikovo viđenje problema, uključujući i kako korisnik razume uključenost centra i šta vidi kao potrebu za promenom;
 
-<a id="cl64-st5"></a>– način na koji značajne osobe iz korisnikove sredine vide problem, razumeju intervenciju centra i šta vide kao potrebu za promenom;
+– način na koji značajne osobe iz korisnikove sredine vide problem, razumeju intervenciju centra i šta vide kao potrebu za promenom;
 
-<a id="cl64-st6"></a>– bezbednost korisnika: potrebe za intervencijama koje će osigurati bezbednost;
+– bezbednost korisnika: potrebe za intervencijama koje će osigurati bezbednost;
 
-<a id="cl64-st7"></a>– lične i porodične snage i resursi;
+– lične i porodične snage i resursi;
 
-<a id="cl64-st8"></a>– resurse zajednice i to: opis i procena resursa zajednice u kojoj korisnik živi, načina na koji ih koristi i procena nedovoljno pristupačnih ili nedostajućih resursa u odnosu na problem ili situaciju korisnika;
+– resurse zajednice i to: opis i procena resursa zajednice u kojoj korisnik živi, načina na koji ih koristi i procena nedovoljno pristupačnih ili nedostajućih resursa u odnosu na problem ili situaciju korisnika;
 
-<a id="cl64-st9"></a>– socijalnu podršku koju korisnik i porodica imaju;
+– socijalnu podršku koju korisnik i porodica imaju;
 
-<a id="cl64-st10"></a>– aktuelno stanje i socijalnu istoriju korisnika, uključujući položaj korisnika u porodici, način zadovoljavanja potreba korisnika u porodici, emocionalno, fizičko, socijalno funkcionisanje i teškoće u funkcionisanju;
+– aktuelno stanje i socijalnu istoriju korisnika, uključujući položaj korisnika u porodici, način zadovoljavanja potreba korisnika u porodici, emocionalno, fizičko, socijalno funkcionisanje i teškoće u funkcionisanju;
 
-<a id="cl64-st11"></a>– porodičnu sredinu i funkcionisanje, uključujući fizičko okruženje porodice (domaćinstva), uslove stanovanja, susedstvo, strukturu porodice, stabilnost, prisutne stresove i odnose članova porodice;
+– porodičnu sredinu i funkcionisanje, uključujući fizičko okruženje porodice (domaćinstva), uslove stanovanja, susedstvo, strukturu porodice, stabilnost, prisutne stresove i odnose članova porodice;
 
-<a id="cl64-st12"></a>– obrazovanje, zaposlenost i prihode svih članova porodice;
+– obrazovanje, zaposlenost i prihode svih članova porodice;
 
-<a id="cl64-st13"></a>– pitanja kulture, religije, etničke pripadnosti i način na koji utiču na potrebe korisnika;
+– pitanja kulture, religije, etničke pripadnosti i način na koji utiču na potrebe korisnika;
 
-<a id="cl64-st14"></a>– istoriju zlostavljanja, zanemarivanja i nasilja u porodici za članove porodice;
+– istoriju zlostavljanja, zanemarivanja i nasilja u porodici za članove porodice;
 
-<a id="cl64-st15"></a>– zdravstvene i potrebe mentalnog zdravlja, uključujući i aktuelno stanje i istoriju zdravstvenih tretmana, upotrebu lekova, hospitalizacije;
+– zdravstvene i potrebe mentalnog zdravlja, uključujući i aktuelno stanje i istoriju zdravstvenih tretmana, upotrebu lekova, hospitalizacije;
 
-<a id="cl64-st16"></a>– aktuelno stanje i istoriju zloupotrebe psihoaktivnih supstanci (alkohola, droga, tableta i drugih supstanci) korisnika i drugih članova porodice ukoliko je relevantno za problem ili situaciju korisnika;
+– aktuelno stanje i istoriju zloupotrebe psihoaktivnih supstanci (alkohola, droga, tableta i drugih supstanci) korisnika i drugih članova porodice ukoliko je relevantno za problem ili situaciju korisnika;
 
-<a id="cl64-st17"></a>– način na koji su korisnik i drugi članovi porodice umešani u sudske i pravne procese aktuelno i u prošlosti ukoliko je relevantno za problem ili situaciju korisnika;
+– način na koji su korisnik i drugi članovi porodice umešani u sudske i pravne procese aktuelno i u prošlosti ukoliko je relevantno za problem ili situaciju korisnika;
 
-<a id="cl64-st18"></a>– dodatne informacije, uključujući i plan za dobijanje daljih potrebnih informacija;
+– dodatne informacije, uključujući i plan za dobijanje daljih potrebnih informacija;
 
-<a id="cl64-st19"></a>– preduzete i planirane mere i usluge od strane centra i drugih relevantnih službi i ustanova;
+– preduzete i planirane mere i usluge od strane centra i drugih relevantnih službi i ustanova;
 
-<a id="cl64-st20"></a>– druge mere i usluge koje su potrebne za stabilizovanje stanja korisnika i zadovoljavanje potreba koje se traže od drugih službi i organa.
+– druge mere i usluge koje su potrebne za stabilizovanje stanja korisnika i zadovoljavanje potreba koje se traže od drugih službi i organa.
 
 ###### Član 65 – Sadržina nalaza i mišljenja u postupku utvrđivanja prava na materijalno obezbeđenje
 
@@ -862,15 +880,15 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl66-st2"></a>(2) Tokom rada sa korisnikom donose se sledeći planovi:
 
-<a id="cl66-st3"></a>– početni plan usluga, najkasnije 15 dana od dana kada je započet rad sa korisnikom;
+– početni plan usluga, najkasnije 15 dana od dana kada je započet rad sa korisnikom;
 
-<a id="cl66-st4"></a>– plan usluga i mera za porodicu sa planom stalnosti za dete, najkasnije 60 dana od dana kada je započeo rad sa korisnikom;
+– plan usluga i mera za porodicu sa planom stalnosti za dete, najkasnije 60 dana od dana kada je započeo rad sa korisnikom;
 
-<a id="cl66-st5"></a>– plan usluga i mera za odraslog ili starog korisnika, 60 dana od dana kada je započeo rad sa korisnikom;
+– plan usluga i mera za odraslog ili starog korisnika, 60 dana od dana kada je započeo rad sa korisnikom;
 
-<a id="cl66-st6"></a>– plan za samostalni život, odnosno emancipaciju mlade osobe – pre navršene 14. godine života.
+– plan za samostalni život, odnosno emancipaciju mlade osobe – pre navršene 14. godine života.
 
-<a id="cl66-st7"></a>(3) Planovi iz stava 2. ovog člana beleže se u Plan usluga u SOZIS-u.
+<a id="cl66-st3"></a>(3) Planovi iz stava 2. ovog člana beleže se u Plan usluga u SOZIS-u.
 
 ###### Član 67 – Opšti sadržaj planiranja usluga u centru
 
@@ -894,15 +912,21 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 3. druge značajne osobe iz okruženja deteta ili mlade osobe;
 - 4. ukoliko je dete izdvojeno iz porodice, osoba kod koje je dete smešteno (srodnik, hranitelj i sl.), odnosno stručni radnik ustanove u kojoj se dete nalazi;
 - 5. predstavnici drugih službi koji treba da obezbede ili već pružaju neke usluge detetu i porodici.
-  - (2) U sačinjavanju početnog plana usluga i mera i plana usluga za odrasle i stare osobe pored voditelja slučaja učestvuju, u skladu sa okolnostima, spremnošću i sposobnošću za učešće i:
+
+<a id="cl68-st2"></a>(2) U sačinjavanju početnog plana usluga i mera i plana usluga za odrasle i stare osobe pored voditelja slučaja učestvuju, u skladu sa okolnostima, spremnošću i sposobnošću za učešće i:
+
 - 1. korisnik, u skladu sa svojim sposobnostima i na način koji će obezbediti njegovo najveće moguće učešće;
 - 2. član porodice, staratelj ili osoba koja se neposredno stara o odrasloj ili staroj osobi;
 - 3. druge značajne osobe iz okruženja odrasle ili stare osobe;
 - 4. predstavnici drugih službi koji treba da obezbede ili već pružaju neke usluge korisniku.
-  - (3) Ukoliko voditelj slučaja ne može da uključi bilo koju od potrebnih osoba u razvijanje plana usluga, treba da u tom planu opiše preduzete napore da se uključe potrebne osobe, odnosno učesnici, kao i razlog za njihovo neuključivanje.
-  - (4) Svi učesnici potpisuju plan, a supervizor odobrava i potpisuje plan.
-  - (5) Voditelj slučaja obezbeđuje da sve uključene strane, odnosno učesnici dobiju kopiju plana usluga.
-  - (6) Ukoliko bilo ko od strana uključenih u donošenje plana usluga, ne potpiše plan usluga, potrebno je da obrazloži razloge za to.
+
+<a id="cl68-st3"></a>(3) Ukoliko voditelj slučaja ne može da uključi bilo koju od potrebnih osoba u razvijanje plana usluga, treba da u tom planu opiše preduzete napore da se uključe potrebne osobe, odnosno učesnici, kao i razlog za njihovo neuključivanje.
+
+<a id="cl68-st4"></a>(4) Svi učesnici potpisuju plan, a supervizor odobrava i potpisuje plan.
+
+<a id="cl68-st5"></a>(5) Voditelj slučaja obezbeđuje da sve uključene strane, odnosno učesnici dobiju kopiju plana usluga.
+
+<a id="cl68-st6"></a>(6) Ukoliko bilo ko od strana uključenih u donošenje plana usluga, ne potpiše plan usluga, potrebno je da obrazloži razloge za to.
 
 ###### Član 69 – Početni plan usluga i mera
 
@@ -930,25 +954,25 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl71-st3"></a>(3) Planom stalnosti mora da se odredi datum (mesec i godina) kada će se dostići jedan od sledećih ciljeva stalnosti u skladu sa najboljim interesom deteta:
 
-<a id="cl71-st4"></a>– ostanak deteta sa roditeljima (oba ili jednim);
+– ostanak deteta sa roditeljima (oba ili jednim);
 
-<a id="cl71-st5"></a>– povratak deteta u porodicu roditelja;
+– povratak deteta u porodicu roditelja;
 
-<a id="cl71-st6"></a>– smeštaj deteta kod srodnika, hranitelja ili staratelja;
+– smeštaj deteta kod srodnika, hranitelja ili staratelja;
 
-<a id="cl71-st7"></a>– usvojenje deteta;
+– usvojenje deteta;
 
-<a id="cl71-st8"></a>– drugi stalni životni aranžman mlade osobe kroz osamostaljenje.
+– drugi stalni životni aranžman mlade osobe kroz osamostaljenje.
 
-<a id="cl71-st9"></a>(4) Ako je dete privremeno odvojeno od roditelja, prvi cilj stalnosti je povratak kući, roditeljima, osim:
+<a id="cl71-st4"></a>(4) Ako je dete privremeno odvojeno od roditelja, prvi cilj stalnosti je povratak kući, roditeljima, osim:
 
-<a id="cl71-st10"></a>– ako dete nema žive roditelje ili su roditelji nepoznati ili se sa njima ne može stupiti u kontakt posle potrage od najmanje šest meseci;
+– ako dete nema žive roditelje ili su roditelji nepoznati ili se sa njima ne može stupiti u kontakt posle potrage od najmanje šest meseci;
 
-<a id="cl71-st11"></a>– ako su roditelji dali saglasnost za usvojenje deteta;
+– ako su roditelji dali saglasnost za usvojenje deteta;
 
-<a id="cl71-st12"></a>– ako su roditelji zloupotrebili roditeljsko pravo ili grubo zanemarili roditeljske dužnosti tako da je potpuno lišenje roditeljskog prava odgovarajuće;
+– ako su roditelji zloupotrebili roditeljsko pravo ili grubo zanemarili roditeljske dužnosti tako da je potpuno lišenje roditeljskog prava odgovarajuće;
 
-<a id="cl71-st13"></a>– ako za dete nije moguće obezbediti bezbedno okruženje uz roditelja, u razumnom vremenskom periodu (najduže dve godine) uz primenu svih pristupačnih usluga socijalnih i drugih službi u zajednici.
+– ako za dete nije moguće obezbediti bezbedno okruženje uz roditelja, u razumnom vremenskom periodu (najduže dve godine) uz primenu svih pristupačnih usluga socijalnih i drugih službi u zajednici.
 
 ###### Član 72 – Ponovni pregled plana usluga i mera za porodicu sa planom stalnosti za dete
 
@@ -984,8 +1008,10 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 4. da li su posete roditelja odgovarajuće, odnosno u interesu deteta, uključujući i procenu rizika;
 - 5. način i učestalost kontakta deteta sa roditeljima, braćom i sestrama i drugim članovima porodice;
 - 6. trajanje i učestalost poseta treba progresivno da napreduju sa približavanjem vremena za ponovno ujedinjenje porodice.
-  - (3) Kontakti roditelja i deteta se beleže u evidenciji korisnika.
-  - (4) Voditelj slučaja obaveštava roditelje i članove porodice deteta o pravilima i ograničenjima poseta i beleži obaveštenje u evidenciji korisnika.
+
+<a id="cl73-st3"></a>(3) Kontakti roditelja i deteta se beleže u evidenciji korisnika.
+
+<a id="cl73-st4"></a>(4) Voditelj slučaja obaveštava roditelje i članove porodice deteta o pravilima i ograničenjima poseta i beleži obaveštenje u evidenciji korisnika.
 
 ###### Član 74 – Plan usluga i mera za odraslog i starog korisnika
 
@@ -1005,53 +1031,54 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl75-st2"></a>(2) U izradi plana za napuštanje zaštite i osamostaljivanje pored voditelja slučaja učestvuju u skladu sa okolnostima, spremnošću i sposobnošću za učešće i:
 
-<a id="cl75-st3"></a>– mlada osoba;
+– mlada osoba;
 
-<a id="cl75-st4"></a>– roditelj, odnosno staratelj;
+– roditelj, odnosno staratelj;
 
-<a id="cl75-st5"></a>– hranitelji, po potrebi članovi porodice hranitelja ili stručni radnici, odnosno radnici centra za porodični smeštaj ili ustanove u kojoj je mlada osoba smeštena;
+– hranitelji, po potrebi članovi porodice hranitelja ili stručni radnici, odnosno radnici centra za porodični smeštaj ili ustanove u kojoj je mlada osoba smeštena;
 
-<a id="cl75-st6"></a>– druge odgovarajuće službe i ustanove;
+– druge odgovarajuće službe i ustanove;
 
-<a id="cl75-st7"></a>– druge osobe koje mlada osoba označi kao značajne.
+– druge osobe koje mlada osoba označi kao značajne.
 
-<a id="cl75-st8"></a>(3) Izradi plana za osamostaljivanje i emancipaciju mlade osobe prethodi procena veština za svakodnevni život koja treba da obrazloži u odgovarajućem dokumentu snage, potrebe, kapacitete i motivaciju mlade osobe da savlada veštine potrebne za samostalan život.
+<a id="cl75-st3"></a>(3) Izradi plana za osamostaljivanje i emancipaciju mlade osobe prethodi procena veština za svakodnevni život koja treba da obrazloži u odgovarajućem dokumentu snage, potrebe, kapacitete i motivaciju mlade osobe da savlada veštine potrebne za samostalan život.
 
-<a id="cl75-st9"></a>(4) Procena iz stav 3. ovog člana usmerava se na kapacitet mlade osobe za samostalan život i brigu o sebi kroz:
+<a id="cl75-st4"></a>(4) Procena iz stav 3. ovog člana usmerava se na kapacitet mlade osobe za samostalan život i brigu o sebi kroz:
 
 - 1. procenu svakodnevnih životnih veština, uključujući i potrebe mlade osobe za sticanjem životnih veština, u sledećim oblastima:
 
-<a id="cl75-st10"></a>– briga o sebi, higijena,
+  – briga o sebi, higijena,
 
-<a id="cl75-st11"></a>– upravljanje budžetom i korišćenje novca,
+  – upravljanje budžetom i korišćenje novca,
 
-<a id="cl75-st12"></a>– stanovanje,
+  – stanovanje,
 
-<a id="cl75-st13"></a>– zdravstvena i stomatološka nega,
+  – zdravstvena i stomatološka nega,
 
-<a id="cl75-st14"></a>– lična bezbednost i snalaženje u kriznim situacijama,
+  – lična bezbednost i snalaženje u kriznim situacijama,
 
-<a id="cl75-st15"></a>– ishrana i priprema hrane,
+  – ishrana i priprema hrane,
 
-<a id="cl75-st16"></a>– kupovina potrepština,
+  – kupovina potrepština,
 
-<a id="cl75-st17"></a>– planiranje porodice i prevencija seksualno prenosivih bolesti,
+  – planiranje porodice i prevencija seksualno prenosivih bolesti,
 
-<a id="cl75-st18"></a>– roditeljske veštine za mlade koji imaju ili očekuju dete,
+  – roditeljske veštine za mlade koji imaju ili očekuju dete,
 
-<a id="cl75-st19"></a>– zaposlenje,
+  – zaposlenje,
 
-<a id="cl75-st20"></a>– planiranje obrazovanja i zanimanja,
+  – planiranje obrazovanja i zanimanja,
 
-<a id="cl75-st21"></a>– veština rešavanja problema i donošenja odluka,
+  – veština rešavanja problema i donošenja odluka,
 
-<a id="cl75-st22"></a>– korišćenje resursa zajednice,
+  – korišćenje resursa zajednice,
 
-<a id="cl75-st23"></a>– poznavanje zakonskih prava.
-
+  – poznavanje zakonskih prava.
 - 2. procenu pristupačnih ličnih, porodičnih i resursa zajednice, uključujući i finansijske resurse za emancipaciju ili delimičnu emancipaciju mlade osobe.
-  - (5) Plan iz stava 1. ovog člana i na osnovu njega preduzete aktivnosti, imaju za cilj da omoguće mladoj osobi pripremu za prelazak iz struktuiranog, nadgledanog okruženja u samostalan život i sticanje životnih veština koje će ga omogućiti i olakšati.
-  - (6) Plan iz stava 1. ovog člana obavezno sadrži opis načina na koji će svaka utvrđena potreba biti zadovoljena.
+
+<a id="cl75-st5"></a>(5) Plan iz stava 1. ovog člana i na osnovu njega preduzete aktivnosti, imaju za cilj da omoguće mladoj osobi pripremu za prelazak iz struktuiranog, nadgledanog okruženja u samostalan život i sticanje životnih veština koje će ga omogućiti i olakšati.
+
+<a id="cl75-st6"></a>(6) Plan iz stava 1. ovog člana obavezno sadrži opis načina na koji će svaka utvrđena potreba biti zadovoljena.
 
 ###### Član 76 – Kontakti sa korisnikom tokom rada na slučaju
 
@@ -1059,13 +1086,13 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl76-st2"></a>(2) Ukoliko korisnik prima usluge van svoje kuće, uključujući i smeštaj u hraniteljsku ili srodničku porodicu i ustanovu socijalne zaštite, kontakt podrazumeva najmanje:
 
-<a id="cl76-st3"></a>– jedan neposredni kontakt sa detetom tokom prvog meseca od izdvajanja iz porodice, a nakon toga najmanje tri puta godišnje;
+– jedan neposredni kontakt sa detetom tokom prvog meseca od izdvajanja iz porodice, a nakon toga najmanje tri puta godišnje;
 
-<a id="cl76-st4"></a>– jedan neposredni kontakt sa odraslim ili starim korisnikom tokom prvog meseca od izdvajanja iz porodice i nakon toga, najmanje dva puta godišnje neposredni kontakt sa korisnikom smeštenim u drugu porodicu, odnosno najmanje jednom godišnje neposredni kontakt sa odraslim ili starim korisnikom smeštenim u ustanovu.
+– jedan neposredni kontakt sa odraslim ili starim korisnikom tokom prvog meseca od izdvajanja iz porodice i nakon toga, najmanje dva puta godišnje neposredni kontakt sa korisnikom smeštenim u drugu porodicu, odnosno najmanje jednom godišnje neposredni kontakt sa odraslim ili starim korisnikom smeštenim u ustanovu.
 
-<a id="cl76-st5"></a>(3) Deo kontakta sa korisnicima iz stava 2. ovog člana obavezno se odvija nasamo, a najmanje jednom godišnje uključuje i opservaciju mesta gde korisnik živi.
+<a id="cl76-st3"></a>(3) Deo kontakta sa korisnicima iz stava 2. ovog člana obavezno se odvija nasamo, a najmanje jednom godišnje uključuje i opservaciju mesta gde korisnik živi.
 
-<a id="cl76-st6"></a>(4) Svi kontakti voditelja slučaja sa korisnikom beleže se u Listu praćenja kontakata i rada na slučaju.
+<a id="cl76-st4"></a>(4) Svi kontakti voditelja slučaja sa korisnikom beleže se u Listu praćenja kontakata i rada na slučaju.
 
 ###### Član 77 – Ponovni pregled i evaluacija planova pružanja usluga korisnicima i rada na slučaju
 
@@ -1099,31 +1126,31 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl81-st1"></a>(1) Ponovni pregled i evaluacija treba da odredi:
 
-<a id="cl81-st2"></a>– da li preduzete usluge i mere odgovaraju na potrebe korisnika;
+– da li preduzete usluge i mere odgovaraju na potrebe korisnika;
 
-<a id="cl81-st3"></a>– ukoliko je korisnik smešten van porodice, kako okolnosti u drugoj porodici ili ustanovi odgovaraju potrebama korisnika;
+– ukoliko je korisnik smešten van porodice, kako okolnosti u drugoj porodici ili ustanovi odgovaraju potrebama korisnika;
 
-<a id="cl81-st4"></a>– ukoliko dete živi sa roditeljima, na koji način je osigurana bezbednost deteta;
+– ukoliko dete živi sa roditeljima, na koji način je osigurana bezbednost deteta;
 
-<a id="cl81-st5"></a>– da li dete, roditelji i drugi članovi porodice primaju usluge u skladu sa porodičnim planom usluga i napreduju u pravcu određenih ishoda koji su utvrđeni planom;
+– da li dete, roditelji i drugi članovi porodice primaju usluge u skladu sa porodičnim planom usluga i napreduju u pravcu određenih ishoda koji su utvrđeni planom;
 
-<a id="cl81-st6"></a>– koje prepreke i okolnosti ometaju napredak prema postavljenim ciljevima i ishodima;
+– koje prepreke i okolnosti ometaju napredak prema postavljenim ciljevima i ishodima;
 
-<a id="cl81-st7"></a>– da li su utvrđeni rokovi odgovarajući i da li ih treba menjati i prilagoditi novonastalim okolnostima;
+– da li su utvrđeni rokovi odgovarajući i da li ih treba menjati i prilagoditi novonastalim okolnostima;
 
-<a id="cl81-st8"></a>– da li su korisniku i porodici potrebne neke dodatne usluge i način na koji one mogu da budu obezbeđene;
+– da li su korisniku i porodici potrebne neke dodatne usluge i način na koji one mogu da budu obezbeđene;
 
-<a id="cl81-st9"></a>– da li su preduzete usluge i mere odgovarajuće za ispunjenje cilja stalnosti za dete, odnosno cilja rada sa odraslom ili starom osobom;
+– da li su preduzete usluge i mere odgovarajuće za ispunjenje cilja stalnosti za dete, odnosno cilja rada sa odraslom ili starom osobom;
 
-<a id="cl81-st10"></a>– ukoliko korisnik i porodica primaju usluge od strane više ustanova, odnosno organizacija, da li su usluge koordinirane na odgovarajući način kako bi se pravovremeno, usklađeno i delotvorno odgovorilo na njihove potrebe.
+– ukoliko korisnik i porodica primaju usluge od strane više ustanova, odnosno organizacija, da li su usluge koordinirane na odgovarajući način kako bi se pravovremeno, usklađeno i delotvorno odgovorilo na njihove potrebe.
 
-<a id="cl81-st11"></a>(2) Učesnicima treba omogućiti da potpišu revidirani plan usluga, a supervizor treba i da odobri i da potpiše plan.
+<a id="cl81-st2"></a>(2) Učesnicima treba omogućiti da potpišu revidirani plan usluga, a supervizor treba i da odobri i da potpiše plan.
 
-<a id="cl81-st12"></a>(3) Voditelj slučaja treba da obezbedi da učesnici dobiju kopiju plana.
+<a id="cl81-st3"></a>(3) Voditelj slučaja treba da obezbedi da učesnici dobiju kopiju plana.
 
-<a id="cl81-st13"></a>(4) Ukoliko bilo ko od učesnika ne potpiše revidirani plan, potrebno je na planu pribeležiti razlog za to.
+<a id="cl81-st4"></a>(4) Ukoliko bilo ko od učesnika ne potpiše revidirani plan, potrebno je na planu pribeležiti razlog za to.
 
-<a id="cl81-st14"></a>(5) Rezultati ponovnog pregleda i evaluacije beleže se u SOZIS-u.
+<a id="cl81-st5"></a>(5) Rezultati ponovnog pregleda i evaluacije beleže se u SOZIS-u.
 
 ###### Član 82 – Vanredan ponovni pregled i evaluacija
 
@@ -1159,9 +1186,12 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 2. kratak pregled obezbeđenih usluga, uključujući i napredak koji je postignut u skladu sa ciljevima socijalne zaštite;
 - 3. procenu preostalih rizika u koju je uključena procena aktuelnog stanja korisnika i porodice, potreba, snaga i rizika;
 - 4. konačne preporuke, što uključuje i preporuke stručnom radniku koji treba da, eventualno, nastavi rad na slučaju.
-  - (2) Centar će zatvoriti rad na slučaju po predviđenim kriterijumima najkasnije 90 dana od poslednjeg direktnog kontakta sa korisnikom i odložiti predmet i evidenciju korisnika u arhivu.
-  - (3) Odluka o zatvaranju rada i dokumentovani podaci se pregledaju od strane supervizora stručnog rada pre odlaganja u arhivu.
-  - (4) O završetku rada sa korisnikom izveštava se u proceni u SOZIS-u.
+
+<a id="cl84-st2"></a>(2) Centar će zatvoriti rad na slučaju po predviđenim kriterijumima najkasnije 90 dana od poslednjeg direktnog kontakta sa korisnikom i odložiti predmet i evidenciju korisnika u arhivu.
+
+<a id="cl84-st3"></a>(3) Odluka o zatvaranju rada i dokumentovani podaci se pregledaju od strane supervizora stručnog rada pre odlaganja u arhivu.
+
+<a id="cl84-st4"></a>(4) O završetku rada sa korisnikom izveštava se u proceni u SOZIS-u.
 
 ### V. EVIDENCIJA I DOKUMENTACIJA
 
@@ -1175,25 +1205,25 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 
 <a id="cl85-st4"></a>(4) U Registar korisnika unose se lični podaci o korisniku i to:
 
-<a id="cl85-st5"></a>– brisana je (vidi član 19. Pravilnika - 83/2022-9)
+– brisana je (vidi član 19. Pravilnika - 83/2022-9)
 
-<a id="cl85-st6"></a>– datum upisa;
+– datum upisa;
 
-<a id="cl85-st7"></a>– ime i prezime;
+– ime i prezime;
 
-<a id="cl85-st8"></a>– JMBG;
+– JMBG;
 
-<a id="cl85-st9"></a>– adresa i mesto prebivališta ili boravišta;
+– adresa i mesto prebivališta ili boravišta;
 
-<a id="cl85-st10"></a>– napomena.
+– napomena.
 
-<a id="cl85-st11"></a>(5) Izuzetno, po zahtevima za ostvarivanje prava na materijalno obezbeđenje, u Registar korisnika evidentira se samo podnosilac zahteva.
+<a id="cl85-st5"></a>(5) Izuzetno, po zahtevima za ostvarivanje prava na materijalno obezbeđenje, u Registar korisnika evidentira se samo podnosilac zahteva.
 
-<a id="cl85-st12"></a>(6) U Registar korisnika ne unose se podaci iz odbačenih prijava zlostavljanja.
+<a id="cl85-st6"></a>(6) U Registar korisnika ne unose se podaci iz odbačenih prijava zlostavljanja.
 
-<a id="cl85-st13"></a>(7) Registar korisnika vodi se kao elektronska baza podataka, u SOZIS-u,
+<a id="cl85-st7"></a>(7) Registar korisnika vodi se kao elektronska baza podataka, u SOZIS-u,
 
-<a id="cl85-st14"></a>(8) Registar prava korisnika vodi se kao elektronska baza podataka u Socijalnoj karti.
+<a id="cl85-st8"></a>(8) Registar prava korisnika vodi se kao elektronska baza podataka u Socijalnoj karti.
 
 ###### Član 86 – Evidencija korisnika
 
@@ -1208,7 +1238,9 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 3. list kontakata i rada na slučaju;
 - 4. početni plan rada na slučaju;
 - 5. doneti upravni i drugi akti.
-  - (4) Evidencija korisnika može da uključi druge odgovarajuće dokumente, kao što su:
+
+<a id="cl86-st4"></a>(4) Evidencija korisnika može da uključi druge odgovarajuće dokumente, kao što su:
+
 - 1. nalozi i dopisi suda i tužilaštva;
 - 2. izveštaji o smeštaju korisnika;
 - 3. medicinska dokumentacija;
@@ -1216,7 +1248,8 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 5. beleške o rezultatima usmerene ili ponovne procene stanja i potreba korisnika;
 - 6. nalazi i mišljenja;
 - 7. planovi rada na slučaju i drugo.
-  - (5) Sve aktivnosti u pružanju usluga i zaštiti prava korisnika dokumentuju se do završetka rada sa korisnikom i odlaganja Evidencije korisnika u arhivu.
+
+<a id="cl86-st5"></a>(5) Sve aktivnosti u pružanju usluga i zaštiti prava korisnika dokumentuju se do završetka rada sa korisnikom i odlaganja Evidencije korisnika u arhivu.
 
 ###### Član 87 – Porodični dosije
 
@@ -1241,8 +1274,11 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 3. da se obezbedi planirano, blagovremeno, celovito i kontinuirano pružanje usluga korisnicima;
 - 4. da se izvrši provera svih preduzetih radnji i postupaka, odgovornih stručnih i drugih radnika u postupku pružanja usluga korisniku;
 - 5. da se prikupe i objedine podaci na nivou centra radi izveštavanja, planiranja, utvrđivanja potreba i razvoja novih usluga.
-  - (3) Beleženje aktivnosti u pružanju usluga i zaštiti prava korisnika odvija se prema dinamici rada na slučaju u skladu sa potrebama i planom rada, a najmanje jednom u šest meseci kada se vrši evaluacija i ponovni pregled.
-  - (4) Beleženje aktivnosti u pružanju usluga i zaštiti prava korisnika uključuje najmanje sledeće informacije:
+
+<a id="cl89-st3"></a>(3) Beleženje aktivnosti u pružanju usluga i zaštiti prava korisnika odvija se prema dinamici rada na slučaju u skladu sa potrebama i planom rada, a najmanje jednom u šest meseci kada se vrši evaluacija i ponovni pregled.
+
+<a id="cl89-st4"></a>(4) Beleženje aktivnosti u pružanju usluga i zaštiti prava korisnika uključuje najmanje sledeće informacije:
+
 - 1. tekuće nalaze i procene funkcionisanja korisnika i porodice;
 - 2. sumarni prikaz kontakata;
 - 3. procenu napretka prema postavljenim ciljevima rada na slučaju, uključujući i korisnikovo viđenje napretka, ukoliko je to moguće;
@@ -1251,9 +1287,12 @@ o organizaciji, normativima i standardima rada centra za socijalni rad
 - 6. promene i dopune u Planu usluga i mera;
 - 7. način na koji je sud umešan u postupak;
 - 8. druge osobe i službe koje su uključene u rad na slučaju.
-  - (5) Plan usluga i mera mora da sadrži sve predviđene informacije.
-  - (6) List praćenja kontakata i rada na slučaju popunjava se redovno,
-  - (7) Podaci o korisniku prava i sa njim povezanim licima vode se i u Socijalnoj karti.
+
+<a id="cl89-st5"></a>(5) Plan usluga i mera mora da sadrži sve predviđene informacije.
+
+<a id="cl89-st6"></a>(6) List praćenja kontakata i rada na slučaju popunjava se redovno,
+
+<a id="cl89-st7"></a>(7) Podaci o korisniku prava i sa njim povezanim licima vode se i u Socijalnoj karti.
 
 ###### Član 90 – Zahtev za ostvarivanje prava na materijalno obezbeđenje
 

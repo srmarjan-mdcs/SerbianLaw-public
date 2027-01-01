@@ -554,12 +554,22 @@ def veze_clana(k: Korpus, clan_id: str, ids: set[str]) -> str:
     return f'<details class="veze"><summary>Veze: {e(" · ".join(sazetak))}</summary><div class="veze-telo">{"".join(delovi)}</div></details>'
 
 
+def pasusi(t: str | None) -> str:
+    """Stav može imati više pasusa („Ko … , / kazniće se …“)."""
+    return "".join(f"<p>{e(x)}</p>" for x in (t or "").split("\n") if x)
+
+
+def _prelomi(t: str) -> str:
+    """Tačka sa alinejama ispod sebe ima više redova."""
+    return "<br>".join(e(x) for x in t.split("\n"))
+
+
 def tekst_tacke(t) -> str:
     if isinstance(t, str):
-        return f"<li>{e(t)}</li>"
+        return f"<li>{_prelomi(t)}</li>"
     pod = t.get("podtacke") or []
     podl = f'<ol class="tacke">{"".join(tekst_tacke(p) for p in pod)}</ol>' if pod else ""
-    return f'<li id="{e(sidro(t["id"]))}" data-id="{e(t["id"])}">{e(t["tekst"])}{podl}</li>' if t.get("id") else f"<li>{e(t['tekst'])}{podl}</li>"
+    return f'<li id="{e(sidro(t["id"]))}" data-id="{e(t["id"])}">{_prelomi(t["tekst"])}{podl}</li>' if t.get("id") else f"<li>{_prelomi(t['tekst'])}{podl}</li>"
 
 
 def clanovi_od(k, cl: dict, a: dict, gl: list[dict]) -> dict[str, list[str]]:
@@ -618,7 +628,7 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
             c_attr = f' data-c="{e(oznaka_stava(k, s["id"]))}"' if s["id"] in k.odredbe else ""
             stavovi.append(
                 f'<div class="stav" id="{e(sidro(s["id"]))}" data-id="{e(s["id"].split("/", 1)[1])}"{c_attr}>{br_html}'
-                f'<div class="tekst"><p>{e(s["tekst"])}</p>{tacke}</div></div>')
+                f'<div class="tekst">{pasusi(s["tekst"])}{tacke}{pasusi(s.get("nastavak"))}</div></div>')
         naslov = c.get("naslov") or (c.get("samostalni_clan") or {}).get("naslov_clana")
         # u naslovu člana samo Lean nalazi, jedna značka po statusu; svi su u „Veze“
         po_statusu: dict[str, str] = {}

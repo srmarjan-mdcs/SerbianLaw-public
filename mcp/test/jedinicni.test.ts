@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { citajR2Indeks } from "../src/vektori";
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
-import { datumiPrimene, NAPOMENA, odlozenaNaDatum, odredbaNaDan, opsegPrefiksa, razlikaPoRecima, spojiPretrage, verzijaNaDan } from "../src/upiti";
+import { datumiPrimene, NAPOMENA, odlozenaNaDatum, odredbaNaDan, OZNAKA_STAVA, oznakaStava, opsegPrefiksa, razlikaPoRecima, spojiPretrage, verzijaNaDan } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 import { izvuciIzvode } from "../src/izvodi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
@@ -11,6 +11,17 @@ import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
 describe("normalizacija (isti primeri kao skripte/normalizacija.py)", () => {
   const primeri: [string, string][] = JSON.parse(readFileSync(new URL("./normalizacija.json", import.meta.url), "utf8"));
   for (const [ulaz, izlaz] of primeri) it(ulaz, () => expect(normalizuj(ulaz)).toBe(izlaz));
+});
+
+describe("oznaka stava", () => {
+  it("broj ostaje broj, stav sa slovom ostaje tekst", () => {
+    expect(oznakaStava("zinp/cl-60/st-2")).toBe(2);
+    expect(oznakaStava("krivicni-zakonik/cl-112/st-21a")).toBe("21a");
+    expect(oznakaStava("zinp/cl-60")).toBeNull();
+  });
+  it("unos: „2“ i „21a“, ne „0“, „2.“ ni „a“", () => {
+    expect(["2", "21a", "0", "2.", "a", "2/t-1"].map((x) => OZNAKA_STAVA.test(x))).toEqual([true, true, false, false, false, false]);
+  });
 });
 
 describe("FTS upit", () => {

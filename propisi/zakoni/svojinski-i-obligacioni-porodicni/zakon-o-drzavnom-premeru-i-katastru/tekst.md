@@ -57,7 +57,8 @@ o državnom premeru i katastru
 - 1) zemljište (katastarske parcele poljoprivrednog, šumskog, građevinskog, vodnog i drugog zemljišta);
 - 2) nadzemni građevinski objekti (u daljem tekstu: objekti);
 - 3) posebni delovi objekata koji čine građevinsku celinu (stan, poslovni prostor, garaža, garažno mesto i drugi prostor).
-  - (3) Objekti, u smislu ovog zakona, jesu: zgrade svih vrsta, privredni objekti, objekti kulture, sporta i rekreacije i drugi građevinski objekti.
+
+<a id="cl4-st3"></a>(3) Objekti, u smislu ovog zakona, jesu: zgrade svih vrsta, privredni objekti, objekti kulture, sporta i rekreacije i drugi građevinski objekti.
 
 ###### Član 5 – Program i plan radova
 
@@ -132,14 +133,20 @@ o državnom premeru i katastru
 - 22) oblast geomagnetizma i aeronomije;
 - 23) pružanje usluga iz delokruga Zavoda u okviru međunarodne saradnje;
 - 24) izdavanje sertifikata profesionalnim korisnicima u smislu zakona kojim se uređuje postupak upisa u katastar nepokretnosti, kojim se potvrđuje da su stručno osposobljeni za korišćenje geodetsko-katastarskog informacionog sistema.
-  - (2) Sertifikat iz stava 1. tačka 24) ovog člana Zavod izdaje licu koje je prethodno pohađalo i uspešno završilo obuku organizovanu od strane Zavoda za korišćenje geodetsko-katastarskog informacionog sistema.
-  - (3) Na državne službenike u Zavodu (u daljem tekstu: katastarski službenici) primenjuju se propisi o državnoj upravi i propisi o radnim odnosima u državnim organima, ako ovim zakonom nije drukčije propisano.
-  - (4) Zvanja katastarskih službenika su:
+
+<a id="cl10-st2"></a>(2) Sertifikat iz stava 1. tačka 24) ovog člana Zavod izdaje licu koje je prethodno pohađalo i uspešno završilo obuku organizovanu od strane Zavoda za korišćenje geodetsko-katastarskog informacionog sistema.
+
+<a id="cl10-st3"></a>(3) Na državne službenike u Zavodu (u daljem tekstu: katastarski službenici) primenjuju se propisi o državnoj upravi i propisi o radnim odnosima u državnim organima, ako ovim zakonom nije drukčije propisano.
+
+<a id="cl10-st4"></a>(4) Zvanja katastarskih službenika su:
+
 - 1) sa srednjom stručnom spremom: mlađi katastarski referent, katastarski referent i viši katastarski referent;
 - 2) sa osnovnim akademskim studijama u obimu od najmanje 180 ESPB bodova, osnovnim strukovnim studijama, odnosno sa studijama u trajanju do tri godine: mlađi katastarski saradnik, katastarski saradnik i viši katastarski saradnik;
 - 3) sa osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama, odnosno sa osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu: mlađi katastarski savetnik, katastarski savetnik, samostalni katastarski savetnik i viši katastarski savetnik.
-  - (5) Katastarski službenici sa odgovarajućim obrazovanjem, stiču zvanje mlađeg katastarskog referenta, mlađeg katastarskog saradnika i mlađeg katastarskog savetnika po završenom pripravničkom stažu i položenom državnom stručnom ispitu.
-  - (6) Razvrstavanje radnih mesta u zvanja prema složenosti i prirodi poslova, kao i opis poslova radnih mesta uređuje se aktom o unutrašnjem uređenju i sistematizaciji radnih mesta u Zavodu.
+
+<a id="cl10-st5"></a>(5) Katastarski službenici sa odgovarajućim obrazovanjem, stiču zvanje mlađeg katastarskog referenta, mlađeg katastarskog saradnika i mlađeg katastarskog savetnika po završenom pripravničkom stažu i položenom državnom stručnom ispitu.
+
+<a id="cl10-st6"></a>(6) Razvrstavanje radnih mesta u zvanja prema složenosti i prirodi poslova, kao i opis poslova radnih mesta uređuje se aktom o unutrašnjem uređenju i sistematizaciji radnih mesta u Zavodu.
 
 ###### Član 11 – Upravni poslovi
 
@@ -174,11 +181,16 @@ o državnom premeru i katastru
 - 1) je registrovana kod nadležnog organa Republike Srbije za izvođenje geodetskih radova;
 - 2) ima ovim zakonom propisani broj zaposlenih geodetske struke sa odgovarajućim geodetskim licencama ili zaposlenih geodetske struke kojima se ne izdaje geodetska licenca u skladu sa ovim zakonom;
 - 3) ima radne prostorije i poseduje odgovarajuće merne instrumente i opremu.
-  - (4) Pravnom licu koje je korisnik budžetskih sredstava i javnom preduzeću, može se izdati licenca za rad za radove iz člana 12. ovog zakona, koje mogu da obavljaju samo za svoje potrebe.
-  - (5) Visokoškolskoj ustanovi koja realizuje studijski program u naučnoj, odnosno stručnoj oblasti Geodetsko inženjerstvo može se izdati licenca za rad samo za radove iz člana 12. tačka 1) ovog zakona.
-  - (6) Geodetska organizacija registrovana u inostranstvu može u Republici Srbiji izvoditi samo geodetske radove iz člana 12. tačka 2) ovog zakona, ako je na međunarodnom tenderu izabrana za izvođača radova, a po ispunjenosti uslova propisanih odredbama ovog zakona.
-  - (7) Licencu za rad iz st. 1–5. ovog člana Zavod neće izdati geodetskoj organizaciji u slučaju kada je odgovornom licu u geodetskoj organizaciji u smislu člana 19. ovog zakona, prethodno oduzeta geodetska licenca rešenjem Zavoda, a od dana pravnosnažnosti tog rešenja nije protekao rok od pet godina.
-  - (8) Licencu za rad iz st. 1–5. ovog člana Zavod neće izdati geodetskoj organizaciji u kojoj je ovlašćeno lice, lice koje je u proteklom periodu bilo ovlašćeno lice u geodetskoj organizaciji kojoj je oduzeta licenca za rad rešenjem Zavoda u smislu člana 20. ovog zakona, a od dana pravnosnažnosti tog rešenja nije protekao rok od pet godina.
+
+<a id="cl13-st4"></a>(4) Pravnom licu koje je korisnik budžetskih sredstava i javnom preduzeću, može se izdati licenca za rad za radove iz člana 12. ovog zakona, koje mogu da obavljaju samo za svoje potrebe.
+
+<a id="cl13-st5"></a>(5) Visokoškolskoj ustanovi koja realizuje studijski program u naučnoj, odnosno stručnoj oblasti Geodetsko inženjerstvo može se izdati licenca za rad samo za radove iz člana 12. tačka 1) ovog zakona.
+
+<a id="cl13-st6"></a>(6) Geodetska organizacija registrovana u inostranstvu može u Republici Srbiji izvoditi samo geodetske radove iz člana 12. tačka 2) ovog zakona, ako je na međunarodnom tenderu izabrana za izvođača radova, a po ispunjenosti uslova propisanih odredbama ovog zakona.
+
+<a id="cl13-st7"></a>(7) Licencu za rad iz st. 1–5. ovog člana Zavod neće izdati geodetskoj organizaciji u slučaju kada je odgovornom licu u geodetskoj organizaciji u smislu člana 19. ovog zakona, prethodno oduzeta geodetska licenca rešenjem Zavoda, a od dana pravnosnažnosti tog rešenja nije protekao rok od pet godina.
+
+<a id="cl13-st8"></a>(8) Licencu za rad iz st. 1–5. ovog člana Zavod neće izdati geodetskoj organizaciji u kojoj je ovlašćeno lice, lice koje je u proteklom periodu bilo ovlašćeno lice u geodetskoj organizaciji kojoj je oduzeta licenca za rad rešenjem Zavoda u smislu člana 20. ovog zakona, a od dana pravnosnažnosti tog rešenja nije protekao rok od pet godina.
 
 ###### Član 14 – Geodetska licenca
 
@@ -214,7 +226,8 @@ o državnom premeru i katastru
 
 - 1) predstavljanja imaocima prava na nepokretnosti prilikom ulaska na parcele i u objekte radi obavljanja geodetskih radova na terenu;
 - 2) predstavljanja ovlašćenom licu koje vrši inspekcijski nadzor.
-  - (3) Zaposleni u geodetskoj organizaciji kome je prestao radni odnos u toj geodetskoj organizaciji, dužan je da Zavodu vrati legitimaciju.
+
+<a id="cl16-st3"></a>(3) Zaposleni u geodetskoj organizaciji kome je prestao radni odnos u toj geodetskoj organizaciji, dužan je da Zavodu vrati legitimaciju.
 
 ###### Član 17 – Uslovi za izvođenje geodetskih radova
 
@@ -251,15 +264,21 @@ o državnom premeru i katastru
 - 9) obezbedi odgovarajući dokument o ispravnosti geodetskog instrumenta kojim izvodi geodetske radove;
 - 10) licu koje vrši stručni ili inspekcijski nadzor nad radom geodetske organizacije i Zavodu kada vrši pregled i prijem radova, stavi na uvid tehničku i drugu dokumentaciju i omogući nesmetano vršenje nadzora i pregleda radova;
 - 11) po zahtevu inspektora sačini i dostavi izveštaj o samoproveri ispunjenosti zahteva iz kontrolne liste i samoproceni rizika, u roku od 15 dana od dana prijema zahteva.
-  - (2) Pored dužnosti iz stava 1. ovog člana, geodetska organizacija kojoj je izdata licenca za izvođenje geodetskih radova u održavanju katastra nepokretnosti i održavanju katastra infrastrukture dužna je da:
+
+<a id="cl18-st2"></a>(2) Pored dužnosti iz stava 1. ovog člana, geodetska organizacija kojoj je izdata licenca za izvođenje geodetskih radova u održavanju katastra nepokretnosti i održavanju katastra infrastrukture dužna je da:
+
 - 1) vodi evidenciju primljenih zahteva stranaka;
 - 2) u postupku održavanja katastra nepokretnosti prihvati zahtev stranke za obavljanje geodetskih radova na teritoriji jedinice lokalne samouprave gde ima sedište ili poslovni prostor van sedišta, odnosno ne sme da odbije zahtev bez opravdanog razloga;
 - 3) obavesti Zavod o sprečenosti za izvođenje radova koja traje duže od jednog meseca, u roku od tri dana od dana nastanka razloga sprečenosti za rad;
 - 4) o svom trošku izvrši ponovni uviđaj na terenu i utvrdi činjenično stanje u slučaju kad se u postupku po pravnom leku ili po nalogu inspektora oceni da te činjenice nisu pravilno utvrđene.
-  - (3) U slučaju promene iz stava 1. tačka 5) ovog člana ili promene za koju je Zavod saznao na drugi način, a koja je od uticaja na ispunjenost uslova za rad geodetske organizacije, odnosno za izvođenje određene vrste geodetskih radova, Zavod donosi rešenje o promeni.
-  - (4) Opravdanim razlogom, u smislu stava 2. tačka 2) ovog člana, smatra se bolest ili druga sprečenost za rad zaposlenog u geodetskoj organizaciji i odsustvovanje sa posla zaposlenog u geodetskoj organizaciji u skladu sa zakonom.
-  - (5) Za štetu koju zaposleni u geodetskoj organizaciji prouzrokuje trećem licu prilikom obavljanja geodetskih radova odgovara geodetska organizacija u skladu sa zakonom.
-  - (6) Podaci o ličnosti koje sadrži evidencija iz stava 2. tačka 1) ovog člana su: ime, prezime, prebivalište i adresa i jedinstveni matični broj građana.
+
+<a id="cl18-st3"></a>(3) U slučaju promene iz stava 1. tačka 5) ovog člana ili promene za koju je Zavod saznao na drugi način, a koja je od uticaja na ispunjenost uslova za rad geodetske organizacije, odnosno za izvođenje određene vrste geodetskih radova, Zavod donosi rešenje o promeni.
+
+<a id="cl18-st4"></a>(4) Opravdanim razlogom, u smislu stava 2. tačka 2) ovog člana, smatra se bolest ili druga sprečenost za rad zaposlenog u geodetskoj organizaciji i odsustvovanje sa posla zaposlenog u geodetskoj organizaciji u skladu sa zakonom.
+
+<a id="cl18-st5"></a>(5) Za štetu koju zaposleni u geodetskoj organizaciji prouzrokuje trećem licu prilikom obavljanja geodetskih radova odgovara geodetska organizacija u skladu sa zakonom.
+
+<a id="cl18-st6"></a>(6) Podaci o ličnosti koje sadrži evidencija iz stava 2. tačka 1) ovog člana su: ime, prezime, prebivalište i adresa i jedinstveni matični broj građana.
 
 ###### Član 19 – Dužnosti lica koje izvodi geodetske radove
 
@@ -270,8 +289,11 @@ o državnom premeru i katastru
 - 1) geodetske radove izvodi u skladu sa ovim zakonom, drugim propisima, standardima i tehničkim normativima;
 - 1a) u elaboratu geodetskih radova verodostojno prikaže faktičko stanje na terenu utvrđeno uviđajem na licu mesta, po podnetom zahtevu;
 - 2) potpiše i overi svojim pečatom, odnosno pečatom geodetske organizacije elaborat o izvršenim geodetskim radovima i zapisnik o izvršenom uviđaju.
-  - (3) Ako lice iz stava 1. ovog člana ne izvodi geodetske radove u skladu sa ovim zakonom, drugim propisima, standardima i tehničkim normativima ili potpiše i overi elaborat o izvršenim geodetskim radovima i zapisnik o izvršenom uviđaju o nepostojećim promenama ili sa neistinitim podacima, kao i ako potpiše i overi elaborat i zapisnik koje je izradilo lice koje nije zaposleno, odnosno angažovano u toj geodetskoj organizaciji, Zavod će rešenjem oduzeti geodetsku licencu, pečat i legitimaciju i zabraniti izvođenje geodetskih radova.
-  - (4) Geodetska licenca, pečat i legitimacija oduzimaju se i izvođenje geodetskih radova zabranjuje:
+
+<a id="cl19-st3"></a>(3) Ako lice iz stava 1. ovog člana ne izvodi geodetske radove u skladu sa ovim zakonom, drugim propisima, standardima i tehničkim normativima ili potpiše i overi elaborat o izvršenim geodetskim radovima i zapisnik o izvršenom uviđaju o nepostojećim promenama ili sa neistinitim podacima, kao i ako potpiše i overi elaborat i zapisnik koje je izradilo lice koje nije zaposleno, odnosno angažovano u toj geodetskoj organizaciji, Zavod će rešenjem oduzeti geodetsku licencu, pečat i legitimaciju i zabraniti izvođenje geodetskih radova.
+
+<a id="cl19-st4"></a>(4) Geodetska licenca, pečat i legitimacija oduzimaju se i izvođenje geodetskih radova zabranjuje:
+
 - 1) na tri meseca, ako lice sa geodetskom licencom ne izvodi geodetske radove u skladu sa ovim zakonom, drugim propisima, standardima i tehničkim normativima;
 - 1a) na tri meseca, geodetskom stručnjaku ako se u periodu od jedne godine pet puta zapisnikom o izvršenom pregledu utvrdi da elaborat geodetskih radova koji je overio svojim pečatom i potpisom sadrži nedostatke;
 - 1b) na jednu godinu, ako u periodu od godinu dana nakon izrečene mere iz tačke 1) ovog stava, lice sa geodetskom licencom ne izvodi geodetske radove u skladu sa ovim zakonom, drugim propisima, standardima i tehničkim normativima;
@@ -279,13 +301,20 @@ o državnom premeru i katastru
 - 3) trajno, ako u periodu od tri godine posle izrečene mere iz tačke 2) ovog stava, lice sa geodetskom licencom overi svojim pečatom elaborat o izvršenim geodetskim radovima i zapisnik o izvršenom uviđaju o nepostojećim promenama ili sa neistinitim podacima;
 - 4) trajno, ako lice koje je zaposleno u pravnom licu koje je korisnik budžetskih sredstava ili javnom preduzeću kojem je izdata licenca za obavljanje geodetskih radova samo za svoje potrebe, obavlja poslove van delokruga rada tog pravnog lica odnosno javnog preduzeća;
 - 5) trajno, ako ustupi svoju geodetsku licencu, pečat ili kvalifikovani elektronski potpis drugom licu radi obavljanja geodetskih poslova.
-  - (5) Licu geodetske struke zaposlenom u geodetskoj organizaciji koje izvodi geodetske radove, a kome se ne izdaje geodetska licenca, zabraniće se izvođenje geodetskih radova, shodno odredbama st. 3. i 4. ovog člana.
-  - (6) Izuzetno od stava 1. ovog člana, za izvođenje radova katastarskog klasiranja, bonitiranja i komasacione procene zemljišta odgovorno je lice poljoprivredne struke koje izvodi te radove.
-  - (7) Licu poljoprivredne struke iz stava 6. ovog člana zabraniće se izvođenje radova, shodno odredbama st. 3. i 4. ovog člana.
-  - (8) Lice iz st. 3. i 5. ovog člana dužno je da u roku od osam dana od dana dostavljanja rešenja vrati Zavodu legitimaciju i pečat, odnosno legitimaciju.
-  - (9) Rešenjem iz stava 3, odnosno stava 5. ovog člana zabranjuje se pristup servisima Zavoda na period za koji je oduzeta licenca, odnosno zabranjeno izvođenje radova.
-  - (10) Zavod, u roku od osam dana od dana proteka roka određenog rešenjem iz st. 3. i 5. ovog člana, vraća pristup servisima Zavoda, pečat i legitimaciju.
-  - (11) Lice iz stava 4. tač. 1a), 1b) i 2) ovog člana obavezno je da, u periodu za koji mu je oduzeta geodetska licenca pohađa i uspešno završi obuku koju organizuje Zavod za korišćenje geodetsko-katastarskog informacionog sistema. Nakon isteka tog perioda i po pribavljanju sertifikata za korišćenje geodetsko-katastarskog informacionog sistema lice stiče uslov da mu se ponovo aktivira geodetska licenca.
+
+<a id="cl19-st5"></a>(5) Licu geodetske struke zaposlenom u geodetskoj organizaciji koje izvodi geodetske radove, a kome se ne izdaje geodetska licenca, zabraniće se izvođenje geodetskih radova, shodno odredbama st. 3. i 4. ovog člana.
+
+<a id="cl19-st6"></a>(6) Izuzetno od stava 1. ovog člana, za izvođenje radova katastarskog klasiranja, bonitiranja i komasacione procene zemljišta odgovorno je lice poljoprivredne struke koje izvodi te radove.
+
+<a id="cl19-st7"></a>(7) Licu poljoprivredne struke iz stava 6. ovog člana zabraniće se izvođenje radova, shodno odredbama st. 3. i 4. ovog člana.
+
+<a id="cl19-st8"></a>(8) Lice iz st. 3. i 5. ovog člana dužno je da u roku od osam dana od dana dostavljanja rešenja vrati Zavodu legitimaciju i pečat, odnosno legitimaciju.
+
+<a id="cl19-st9"></a>(9) Rešenjem iz stava 3, odnosno stava 5. ovog člana zabranjuje se pristup servisima Zavoda na period za koji je oduzeta licenca, odnosno zabranjeno izvođenje radova.
+
+<a id="cl19-st10"></a>(10) Zavod, u roku od osam dana od dana proteka roka određenog rešenjem iz st. 3. i 5. ovog člana, vraća pristup servisima Zavoda, pečat i legitimaciju.
+
+<a id="cl19-st11"></a>(11) Lice iz stava 4. tač. 1a), 1b) i 2) ovog člana obavezno je da, u periodu za koji mu je oduzeta geodetska licenca pohađa i uspešno završi obuku koju organizuje Zavod za korišćenje geodetsko-katastarskog informacionog sistema. Nakon isteka tog perioda i po pribavljanju sertifikata za korišćenje geodetsko-katastarskog informacionog sistema lice stiče uslov da mu se ponovo aktivira geodetska licenca.
 
 ###### Član 20 – Prestanak važenja licence za rad
 
@@ -300,7 +329,8 @@ o državnom premeru i katastru
 - 2a) dostavi elaborat geodetskih radova i zapisnik o izvršenom uviđaju o nepostojećim promenama ili sa neistinitim podacima, ili je elaborat izradilo lice koje nije zaposleno, odnosno angažovano u toj geodetskoj organizaciji;
 - 3) posle izrečene zabrane izvođenja određene vrste geodetskih radova rešenjem inspektora koje je postalo izvršno, nastavlja da izvodi te radove;
 - 4) posle izrečene zabrane izvođenja radova, u periodu od tri godine od dana izricanja te zabrane, ponovo dobije zabranu izvođenja radova rešenjem inspektora koje je postalo izvršno.
-  - (4) Svim zaposlenima u geodetskoj organizaciji kojoj je licenca prestala da važi ili je oduzeta, prestaju da važe legitimacije danom prestanka važenja licence, odnosno danom izvršnosti rešenja o oduzimanju licence.
+
+<a id="cl20-st4"></a>(4) Svim zaposlenima u geodetskoj organizaciji kojoj je licenca prestala da važi ili je oduzeta, prestaju da važe legitimacije danom prestanka važenja licence, odnosno danom izvršnosti rešenja o oduzimanju licence.
 
 ###### Član 21 – Osporavanje rešenja o licencama
 
@@ -336,8 +366,10 @@ o državnom premeru i katastru
 - 4) topografskog premera i topografsko-kartografske delatnosti;
 - 5) komasacionog premera i uređenja zemljišne teritorije komasacijom;
 - 6) izrade geodetskih podloga za potrebe raznih vrsta projekata u inženjersko-tehničkim oblastima.
-  - (2) Glavni projekat izrađuje Zavod ili geodetska organizacija na osnovu projektnog zadatka koji obezbeđuje i overava investitor.
-  - (3) Izuzetno od stava 1. tačka 6) ovog člana, geodetske podloge za radove manjeg obima i složenosti, izrađuju se na osnovu projektnog zadatka, koji obezbeđuje i overava investitor.
+
+<a id="cl25-st2"></a>(2) Glavni projekat izrađuje Zavod ili geodetska organizacija na osnovu projektnog zadatka koji obezbeđuje i overava investitor.
+
+<a id="cl25-st3"></a>(3) Izuzetno od stava 1. tačka 6) ovog člana, geodetske podloge za radove manjeg obima i složenosti, izrađuju se na osnovu projektnog zadatka, koji obezbeđuje i overava investitor.
 
 ###### Član 26 – Sadržina glavnog projekta
 
@@ -384,9 +416,12 @@ o državnom premeru i katastru
 - 1) kontrolu da li se izvođenje radova vrši prema tehničkoj dokumentaciji;
 - 2) kontrolu i proveru kvaliteta izvođenja svih vrsta radova;
 - 3) primenu propisa, standarda i tehničkih normativa.
-  - (2) Stručni nadzor nad izvođenjem geodetskih radova u osnovnim geodetskim radovima, katastarskom premeru, u oblasti uređenja zemljišne teritorije komasacijom, osnivanju i obnovi katastra nepokretnosti, premera infrastrukturnih i podzemnih objekata i osnivanja katastra infrastrukture i topografskom premeru i topografsko-kartografskoj delatnosti, vrši Zavod.
-  - (3) Stručni nadzor nad radovima iz člana 25. stav 1. tačka 6) ovog zakona vrši geodetska organizacija koju bira investitor.
-  - (4) Geodetska organizacija ne može da vrši stručni nadzor nad radovima koje ona izvodi.
+
+<a id="cl29-st2"></a>(2) Stručni nadzor nad izvođenjem geodetskih radova u osnovnim geodetskim radovima, katastarskom premeru, u oblasti uređenja zemljišne teritorije komasacijom, osnivanju i obnovi katastra nepokretnosti, premera infrastrukturnih i podzemnih objekata i osnivanja katastra infrastrukture i topografskom premeru i topografsko-kartografskoj delatnosti, vrši Zavod.
+
+<a id="cl29-st3"></a>(3) Stručni nadzor nad radovima iz člana 25. stav 1. tačka 6) ovog zakona vrši geodetska organizacija koju bira investitor.
+
+<a id="cl29-st4"></a>(4) Geodetska organizacija ne može da vrši stručni nadzor nad radovima koje ona izvodi.
 
 ### GLAVA IV: OSNOVNI GEODETSKI RADOVI
 
@@ -506,8 +541,11 @@ o državnom premeru i katastru
 - 4) geodetsko merenje i prikupljanje podataka o nepokretnostima prema faktičkom stanju;
 - 5) prikupljanje podataka o imaocu prava na nepokretnosti;
 - 6) katastarsko klasiranje zemljišta;
-  - (2) U postupku katastarskog premera može se vršiti i bonitiranje zemljišta.
-  - (3) Pre početka katastarskog premera Zavod je dužan da:
+
+<a id="cl45-st2"></a>(2) U postupku katastarskog premera može se vršiti i bonitiranje zemljišta.
+
+<a id="cl45-st3"></a>(3) Pre početka katastarskog premera Zavod je dužan da:
+
 - 1) u najmanje jednom mediju dostupnom na čitavoj teritoriji Republike Srbije i na internet stranici Zavoda, obavesti o vršenju katastarskog premera i objavi poziv imaocima prava da učestvuju u postupku katastarskog premera;
 - 2) pojedinačno pozove sve imaoce prava na zemljištu upisane u katastar zemljišta, zemljišnu knjigu i knjigu tapija, odnosno katastar nepokretnosti da izvrše obeležavanje graničnih tačaka parcela.
 
@@ -545,8 +583,10 @@ o državnom premeru i katastru
 - 2) parcelama;
 - 3) objektima;
 - 4) posebnim delovima objekta.
-  - (3) Podaci o objektu i posebnom delu objekta prikupljaju se prema faktičkom stanju ili preuzimaju iz postojećih evidencija i tehničke dokumentacije.
-  - (4) Kada se podaci o posebnom delu objekta prikupljaju prema faktičkom stanju, površina i struktura se utvrđuju prema važećem standardu u oblasti izgradnje objekata.
+
+<a id="cl50-st3"></a>(3) Podaci o objektu i posebnom delu objekta prikupljaju se prema faktičkom stanju ili preuzimaju iz postojećih evidencija i tehničke dokumentacije.
+
+<a id="cl50-st4"></a>(4) Kada se podaci o posebnom delu objekta prikupljaju prema faktičkom stanju, površina i struktura se utvrđuju prema važećem standardu u oblasti izgradnje objekata.
 
 ###### Član 51 – Prikupljanje podataka o imaocu prava na nepokretnosti
 
@@ -686,8 +726,11 @@ o državnom premeru i katastru
 - 2) objektima;
 - 3) posebnim delovima objekata;
 - 4) imaocima prava na nepokretnostima.
-  - (2) U bazi podataka katastra nepokretnosti vode se podaci adresnog registra i registra prostornih jedinica.
-  - (3) O imaocima prava na nepokretnostima vode se podaci o:
+
+<a id="cl70-st2"></a>(2) U bazi podataka katastra nepokretnosti vode se podaci adresnog registra i registra prostornih jedinica.
+
+<a id="cl70-st3"></a>(3) O imaocima prava na nepokretnostima vode se podaci o:
+
 - 1) imenu, imenu jednog roditelja i prezimenu za fizičko lice, odnosno nazivu pravnog lica;
 - 2) prebivalištu i adresi za fizička lica, odnosno sedištu i adresi za pravna lica;
 - 3) jedinstvenom matičnom broju građana, odnosno matičnom broju pravnog lica.
@@ -704,11 +747,12 @@ o državnom premeru i katastru
 
 - 1) nepokretnost;
 - 2) imaoca prava.
-  - (2) Izvod iz stava 1. tačka 1) ovog člana sadrži podatke koji se odnose na jednu nepokretnost.
-  - (3) Izvod iz stava 1. tačka 2) sadrži podatke koji se odnose na sve nepokretnosti koje pripadaju istom imaocu prava.
-  - (4) U izvodu iz baze podataka katastra nepokretnosti sadržani su podaci o imaocu prava iz člana 70. stav 3. ovog zakona.
 
-<a id="cl72-st2"></a>**Službeni glasnik RS, broj 92/2023
+<a id="cl72-st2"></a>(2) Izvod iz stava 1. tačka 1) ovog člana sadrži podatke koji se odnose na jednu nepokretnost.
+
+<a id="cl72-st3"></a>(3) Izvod iz stava 1. tačka 2) sadrži podatke koji se odnose na sve nepokretnosti koje pripadaju istom imaocu prava.
+
+<a id="cl72-st4"></a>(4) U izvodu iz baze podataka katastra nepokretnosti sadržani su podaci o imaocu prava iz člana 70. stav 3. ovog zakona.
 
 - 3. UPIS U KATASTAR NEPOKRETNOSTI
 
@@ -719,7 +763,8 @@ o državnom premeru i katastru
 - 1) upisane nepokretnosti;
 - 2) upisanog prethodnika;
 - 3) isprave za upis.
-  - (2) Opšti uslovi uvek moraju biti ispunjeni, osim ako je zakonom drukčije određen uslov i osnov upisa.
+
+<a id="cl83-st2"></a>(2) Opšti uslovi uvek moraju biti ispunjeni, osim ako je zakonom drukčije određen uslov i osnov upisa.
 
 ###### Član 84 – Upisana nepokretnost
 
@@ -742,10 +787,15 @@ o državnom premeru i katastru
 - 1) mesto i datum sastavljanja, odnosno overe;
 - 2) označenje nepokretnosti na koju se isprava odnosi prema podacima katastra nepokretnosti (katastarska opština, broj i površina parcele, broj i površina objekta, broj i površina posebnog dela objekta).
 - 3) prezime, ime i ime jednog roditelja, odnosno naziv, prebivalište, odnosno boravište, ili sedište i jedinstveni matični broj građana, odnosno matični broj upisanog prethodnika i lica u čiju korist se upis zahteva;
-  - (3) Izuzetno od stava 2. tač. 2) i 3) ovog člana, za upis zabeležbe koja se odnosi na ličnost imaoca prava isprava za upis ne mora da sadrži podatke o označenju nepokretnosti, a za upis zabeležbe koja se odnosi na samu nepokretnost isprava ne mora da sadrži podatke o upisanom prethodniku.
-  - (4) Isprava za upis mora biti priložena u originalu ili overenoj kopiji ili u drugom obliku propisanom zakonom, a ako je isprava na stranom jeziku uz nju treba dostaviti i overen prevod.
-  - (5) Izuzetno od stava 1. ovog člana, za upis zabeležbe prvenstvenog reda ne mora da postoji posebna isprava za upis.
-  - (6) Izuzetno od stava 2. ovog člana:
+
+<a id="cl86-st3"></a>(3) Izuzetno od stava 2. tač. 2) i 3) ovog člana, za upis zabeležbe koja se odnosi na ličnost imaoca prava isprava za upis ne mora da sadrži podatke o označenju nepokretnosti, a za upis zabeležbe koja se odnosi na samu nepokretnost isprava ne mora da sadrži podatke o upisanom prethodniku.
+
+<a id="cl86-st4"></a>(4) Isprava za upis mora biti priložena u originalu ili overenoj kopiji ili u drugom obliku propisanom zakonom, a ako je isprava na stranom jeziku uz nju treba dostaviti i overen prevod.
+
+<a id="cl86-st5"></a>(5) Izuzetno od stava 1. ovog člana, za upis zabeležbe prvenstvenog reda ne mora da postoji posebna isprava za upis.
+
+<a id="cl86-st6"></a>(6) Izuzetno od stava 2. ovog člana:
+
 - 1) isprava za upis nastala pre stupanja na snagu katastra nepokretnosti u katastarskoj opštini na koju se isprava odnosi, mora sadržati označenje nepokretnosti koja je predmet upisa i podatke o upisanom prethodniku i licu u čiju korist se zahteva upis, na način koji omogućava njihovu pouzdanu identifikaciju;
 - 2) isprava o univerzalnom pravnom sledbeništvu pravnog lica upisanog u katastar nepokretnosti ne mora da sadrži označenje nepokretnosti, ako je pravni sledbenik jedno lice;
 - 3) podaci o površini posebnog dela objekta sadržani u ugovoru o otkupu stana u društvenoj, odnosno državnoj svojini sačinjenom u skladu sa zakonom mogu odstupiti od podataka katastra nepokretnosti, u kom slučaju se upisuje površina iz ugovora.
@@ -757,8 +807,10 @@ o državnom premeru i katastru
 
 - 1) biti sačinjena u pisanoj formi uz overu potpisa lica između kojih se isprava sačinjava, ako posebna forma isprave nije propisana posebnim zakonom;
 - 2) sadržavati izjavu o dozvoli upisa, koja nije uslovljena niti oročena.
-  - (2) Ako izjava o dozvoli upisa nije sadržana u privatnoj ispravi, odnosno ispravi o pravnom poslu, može biti data u posebnoj ispravi uz overu potpisa lica koje izjavu daje.
-  - (3) U slučaju da izjava o dozvoli upisa nije sadržana u ispravi o pravnom poslu nastaloj pre stupanja na snagu katastra nepokretnosti u katastarskoj opštini na koju se isprava odnosi, upis će se izvršiti ako se ustanovi da nema drugih smetnji za upis.
+
+<a id="cl87-st2"></a>(2) Ako izjava o dozvoli upisa nije sadržana u privatnoj ispravi, odnosno ispravi o pravnom poslu, može biti data u posebnoj ispravi uz overu potpisa lica koje izjavu daje.
+
+<a id="cl87-st3"></a>(3) U slučaju da izjava o dozvoli upisa nije sadržana u ispravi o pravnom poslu nastaloj pre stupanja na snagu katastra nepokretnosti u katastarskoj opštini na koju se isprava odnosi, upis će se izvršiti ako se ustanovi da nema drugih smetnji za upis.
 
 ###### Član 88 – Javna isprava
 
@@ -786,7 +838,8 @@ o državnom premeru i katastru
 - 6) ako je predmet pravnog posla prenos prava korišćenja građevinskog zemljišta u državnoj svojini, od strane fizičkog lica, koji je u vreme zaključenja pravnog posla bio zakonom ograničen;
 - 7) ako se ne slažu podaci o licu iz isprava o sticanju nepokretnosti koje su priložene kao dokaz o kontinuitetu sa upisanim prethodnikom, a istovetnost tog lica su potvrdila najmanje dva svedoka izjavama overenim kod javnog beležnika;
 - 8) ako lice označeno u rešenju o izuzimanju, eksproprijaciji, prenosu ili oduzimanju zemljišta iz poseda korisnika nije upisano u katastar nepokretnosti, a upisi promene imaoca prava koji su vršeni u katastru od dana donošenja tog rešenja nisu zasnovani na teretnom pravnom poslu.
-  - (2) Tač. 1), 4), 5) i 7) ovog člana ne odnose se na isprave o sticanju poljoprivrednog i šumskog zemljišta, kao i na nepokretnosti upisane kao javna, odnosno državna svojina.
+
+<a id="cl88b-st2"></a>(2) Tač. 1), 4), 5) i 7) ovog člana ne odnose se na isprave o sticanju poljoprivrednog i šumskog zemljišta, kao i na nepokretnosti upisane kao javna, odnosno državna svojina.
 
 ###### Član 89 – 3.3. Zabrana upisa u katastar nepokretnosti
 
@@ -806,9 +859,12 @@ o državnom premeru i katastru
 
 - 1) katastra zemljišta, zemljišne knjige i knjige tapija, odnosno intabulacione knjige i podacima komasacije koja nije provedena u katastru zemljišta, odnosno zemljišnoj knjizi (u daljem tekstu: neprovedena komasacija);
 - 2) katastarskog ili komasacionog premera.
-  - (5) U katastarskim opštinama u kojima je na snazi katastar zemljišta, katastar nepokretnosti osniva se i prema podacima knjige prodatih društvenih stanova sa hipotekom formirane u skladu sa Zakonom o premeru i katastru i upisima prava na nepokretnostima („Službeni glasnik SRS”, broj 28/90 i „Službeni glasnik RS”, broj 13/90).
-  - (6) Katastar nepokretnosti osniva se u postupku izlaganja na javni uvid podataka o nepokretnostima i stvarnim pravima na njima od strane komisije za izlaganje na javni uvid podataka o nepokretnostima i stvarnim pravima na njima.
-  - (7) Na osnovu podataka iz stava 4. ovog člana formira se baza podataka katastra nepokretnosti.
+
+<a id="cl90-st5"></a>(5) U katastarskim opštinama u kojima je na snazi katastar zemljišta, katastar nepokretnosti osniva se i prema podacima knjige prodatih društvenih stanova sa hipotekom formirane u skladu sa Zakonom o premeru i katastru i upisima prava na nepokretnostima („Službeni glasnik SRS”, broj 28/90 i „Službeni glasnik RS”, broj 13/90).
+
+<a id="cl90-st6"></a>(6) Katastar nepokretnosti osniva se u postupku izlaganja na javni uvid podataka o nepokretnostima i stvarnim pravima na njima od strane komisije za izlaganje na javni uvid podataka o nepokretnostima i stvarnim pravima na njima.
+
+<a id="cl90-st7"></a>(7) Na osnovu podataka iz stava 4. ovog člana formira se baza podataka katastra nepokretnosti.
 
 ###### Član 91 – Osnivanje katastra nepokretnosti prema podacima katastarskog premera
 
@@ -816,7 +872,8 @@ o državnom premeru i katastru
 
 - 1) ako je postojeći premer katastra zemljišta u stereografskoj ili Zoldnerovoj projekciji;
 - 2) radi unapređenja tačnosti ili ažurnosti postojećeg premera.
-  - (2) Odluku o katastarskom premeru i osnivanju katastra nepokretnosti donosi Zavod.
+
+<a id="cl91-st2"></a>(2) Odluku o katastarskom premeru i osnivanju katastra nepokretnosti donosi Zavod.
 
 ###### Član 92 – Preuzimanje zemljišne knjige, knjige tapija, intabulacione knjige i dostavljanje podataka
 
@@ -862,10 +919,14 @@ o državnom premeru i katastru
 - 1) lice koje je u katastru zemljišta upisano do 6. aprila 1941. godine;
 - 2) lice koje je u katastru zemljišta upisano posle 6. aprila 1941. godine, ako je taj upis izvršen na osnovu isprave koja je u vreme upisa bila podobna za sticanje prava svojine na parceli;
 - 3) lice koje nije upisano na osnovu isprave u smislu tačke 2) ovog stava, a upisano je u katastar zemljišta u postupku prvog premera, koji je izrađen posle 6. aprila 1941. godine.
-  - (2) Ako se primenom odredaba stava 1. ovog člana ne može upisati imalac prava svojine na parceli, lice koje je poslednje upisano u katastru zemljišta upisaće se kao držalac parcele, ako je parcela u njegovom posedu.
-  - (3) Ako nema lica iz stava 2. ovog člana, kao držalac upisaće se lice koje nije upisano u katastru zemljišta, ako se utvrdi da je parcela u njegovom posedu.
-  - (4) Odredbe ovog člana o upisu prava svojine shodno se primenjuju i na upis prava korišćenja na parceli u državnoj, odnosno javnoj svojini.
-  - (5) Odredbe stava 3. ovog člana neće se primenjivati na parceli u državnoj, odnosno javnoj svojini bez obzira na posed parcele.
+
+<a id="cl96-st2"></a>(2) Ako se primenom odredaba stava 1. ovog člana ne može upisati imalac prava svojine na parceli, lice koje je poslednje upisano u katastru zemljišta upisaće se kao držalac parcele, ako je parcela u njegovom posedu.
+
+<a id="cl96-st3"></a>(3) Ako nema lica iz stava 2. ovog člana, kao držalac upisaće se lice koje nije upisano u katastru zemljišta, ako se utvrdi da je parcela u njegovom posedu.
+
+<a id="cl96-st4"></a>(4) Odredbe ovog člana o upisu prava svojine shodno se primenjuju i na upis prava korišćenja na parceli u državnoj, odnosno javnoj svojini.
+
+<a id="cl96-st5"></a>(5) Odredbe stava 3. ovog člana neće se primenjivati na parceli u državnoj, odnosno javnoj svojini bez obzira na posed parcele.
 
 ###### Član 97 – Upis prava svojine na objektu
 
@@ -874,9 +935,12 @@ o državnom premeru i katastru
 - 1) graditelj koji ima pravo svojine, odnosno graditelji koji imaju pravo susvojine ili zajedničke svojine na parceli;
 - 2) graditelj koji je imalac drugog odgovarajućeg stvarnog prava na parceli ako je za objekat izdata građevinska dozvola ili je objekat izgrađen u vreme kad građevinska dozvola nije bila uslov za gradnju;
 - 3) graditelj kome je izdata građevinska i upotrebna dozvola.
-  - (2) Izuzetno od stava 1. tačka 1) ovog člana, kao imalac prava svojine na objektu upisuje se suvlasnik ili zajedničar na parceli, koji je od svih ostalih stekao pravo koje ga ovlašćuje da na parceli izgradi objekat.
-  - (3) Ako se primenom odredbi st. 1. i 2. ovog člana ne može upisati imalac prava svojine na objektu, graditelj objekta ili držalac parcele upisuje se za držaoca objekta.
-  - (4) Za držaoca objekta upisuje se i lice kome je izdata građevinska dozvola za gradnju objekta privremenog karaktera.
+
+<a id="cl97-st2"></a>(2) Izuzetno od stava 1. tačka 1) ovog člana, kao imalac prava svojine na objektu upisuje se suvlasnik ili zajedničar na parceli, koji je od svih ostalih stekao pravo koje ga ovlašćuje da na parceli izgradi objekat.
+
+<a id="cl97-st3"></a>(3) Ako se primenom odredbi st. 1. i 2. ovog člana ne može upisati imalac prava svojine na objektu, graditelj objekta ili držalac parcele upisuje se za držaoca objekta.
+
+<a id="cl97-st4"></a>(4) Za držaoca objekta upisuje se i lice kome je izdata građevinska dozvola za gradnju objekta privremenog karaktera.
 
 ###### Član 98 – Upis prava svojine na posebnom delu objekta
 
@@ -884,8 +948,10 @@ o državnom premeru i katastru
 
 - 1) lice koje je imalac prava svojine na objektu;
 - 2) lice koje ima ispravu za upis prava svojine ako svoje pravo izvodi od imaoca prava svojine na objektu.
-  - (2) Izuzetno od stava 1. ovog člana, za imaoca prava svojine na posebnom delu objekta upisuje se lice koje priloži ugovor o otkupu stana u društvenoj, odnosno državnoj svojini, sačinjen u skladu sa zakonom.
-  - (3) Ako se primenom odredaba st. 1. i 2. ovog člana ne može upisati imalac prava svojine na posebnom delu objekta, lice u posedu posebnog dela objekta upisuje se kao držalac, ako ima ispravu koja vodi sticanju svojine na posebnom delu objekta.
+
+<a id="cl98-st2"></a>(2) Izuzetno od stava 1. ovog člana, za imaoca prava svojine na posebnom delu objekta upisuje se lice koje priloži ugovor o otkupu stana u društvenoj, odnosno državnoj svojini, sačinjen u skladu sa zakonom.
+
+<a id="cl98-st3"></a>(3) Ako se primenom odredaba st. 1. i 2. ovog člana ne može upisati imalac prava svojine na posebnom delu objekta, lice u posedu posebnog dela objekta upisuje se kao držalac, ako ima ispravu koja vodi sticanju svojine na posebnom delu objekta.
 
 ###### Član 99 – 4.1.2. Upis prava svojine prema podacima zemljišne knjige, knjige tapija i intabulacione knjige
 
@@ -893,11 +959,16 @@ o državnom premeru i katastru
 
 - 1) lice koje je poslednje upisano u zemljišnoj knjizi, odnosno knjizi tapija;
 - 2) lice koje ima osnov za upis prava svojine, ako to pravo izvodi od lica iz stava 1. tačka 1) ovog člana.
-  - (2) Izuzetno od stava 1. ovog člana, za imaoca prava svojine posebnog dela objekta upisuje se lice koje priloži ugovor o otkupu stana u društvenoj, odnosno državnoj svojini sačinjen u skladu sa zakonom.
-  - (3) Ako nema lica koje se može upisati za imaoca prava svojine, kao držalac na objektu ili posebnom delu objekta upisuje se lice koje ne ispunjava uslove iz st. 1. i 2. ovog člana, ako je u posedu objekta, odnosno posebnog dela objekta i ako ima ispravu koja vodi sticanju prava svojine.
-  - (4) Na objektima ili posebnim delovima objekata koji nisu upisani u zemljišnu knjigu, upis prava svojine vrši se shodnom primenom odredaba čl. 97. i 98. ovog zakona.
-  - (5) Na nepokretnostima koje nisu upisane u knjigu tapija, a upisane su u katastar zemljišta, upis prava vrši se shodno odredbama čl. 96, 97. i 98. ovog zakona.
-  - (6) U katastarskim opštinama u kojima postoji intabulaciona knjiga, podaci o teretima iz te knjige upisuju se u katastar nepokretnosti na nepokretnostima na kojima je upisano pravo prema odredbama ovog člana i čl. 96, 97. i 98. ovog zakona.
+
+<a id="cl99-st2"></a>(2) Izuzetno od stava 1. ovog člana, za imaoca prava svojine posebnog dela objekta upisuje se lice koje priloži ugovor o otkupu stana u društvenoj, odnosno državnoj svojini sačinjen u skladu sa zakonom.
+
+<a id="cl99-st3"></a>(3) Ako nema lica koje se može upisati za imaoca prava svojine, kao držalac na objektu ili posebnom delu objekta upisuje se lice koje ne ispunjava uslove iz st. 1. i 2. ovog člana, ako je u posedu objekta, odnosno posebnog dela objekta i ako ima ispravu koja vodi sticanju prava svojine.
+
+<a id="cl99-st4"></a>(4) Na objektima ili posebnim delovima objekata koji nisu upisani u zemljišnu knjigu, upis prava svojine vrši se shodnom primenom odredaba čl. 97. i 98. ovog zakona.
+
+<a id="cl99-st5"></a>(5) Na nepokretnostima koje nisu upisane u knjigu tapija, a upisane su u katastar zemljišta, upis prava vrši se shodno odredbama čl. 96, 97. i 98. ovog zakona.
+
+<a id="cl99-st6"></a>(6) U katastarskim opštinama u kojima postoji intabulaciona knjiga, podaci o teretima iz te knjige upisuju se u katastar nepokretnosti na nepokretnostima na kojima je upisano pravo prema odredbama ovog člana i čl. 96, 97. i 98. ovog zakona.
 
 ###### Član 100 – 4.1.3. Nesaglasnost podataka
 
@@ -996,7 +1067,8 @@ o državnom premeru i katastru
 - 1) ako je postojeći premer katastra nepokretnosti u stereografskoj ili Zoldnerovoj projekciji;
 - 2) u cilju unapređenja tačnosti postojećeg premera;
 - 3) ako su podaci katastra nepokretnosti uništeni ili neupotrebljivi.
-  - (2) Odluku o katastarskom premeru i obnovi katastra nepokretnosti donosi Zavod.
+
+<a id="cl110-st2"></a>(2) Odluku o katastarskom premeru i obnovi katastra nepokretnosti donosi Zavod.
 
 #### 6. ADRESNI REGISTAR I REGISTAR PROSTORNIH JEDINICA
 
@@ -1007,10 +1079,6 @@ o državnom premeru i katastru
 <a id="cl111-st2"></a>(2) Adresni registar iz stava 1. ovog člana vodi i održava Služba.
 
 <a id="cl111-st3"></a>(3) Adresni registar obuhvata utvrđivanje kućnih brojeva za stambene i poslovne zgrade, kao i za građevinske parcele i vođenje podataka o kućnim brojevima, ulicama i trgovima u okviru naseljenog mesta.
-
-<a id="cl111-st4"></a>(4) Prestao je da važi (vidi član 37. Zakona - 9/2020-32).
-
-<a id="cl111-st5"></a>(5) Prestao je da važi (vidi član 37. Zakona - 9/2020-32).
 
 ###### Član 112 – Registar prostornih jedinica
 
@@ -1039,11 +1107,16 @@ o državnom premeru i katastru
 - 9) promenom vrednosti nepokretnosti;
 - 10) promenom koja se odnosi na sticanje, prenos, ograničenje i prestanak stvarnog prava ili držaoca nepokretnosti;
 - 11) promenom ličnih, statusnih i drugih podataka o imaocu prava na nepokretnosti.
-  - (2) Izgrađenim objektom, u smislu ovog zakona, smatra se objekat koji je stavljen pod krov ili je stavljen u funkciju za koju je namenjen.
-  - (3) Ne smatra se promenom razlika u površini parcela i objekata nastala u postupku prevođenja postojećeg analognog katastarskog plana u digitalni oblik, ako je u propisanim granicama, kao i u postupku prelaska na prostorni referentni sistem ETRS 89 i UTM projekciju.
-  - (4) O razlici u površini iz stava 3. ovog člana imaoci prava obaveštavaju se putem obaveštenja na internet stranici Zavoda.
-  - (5) Ako razlika površina iz stava 3. ovog člana nije u propisanim granicama, donosi se rešenje shodno članu 137. ovog zakona.
-  - (6) Promena naziva ulice i trga, kao i promene iz stava 1. tač. 7) do 9) ovog člana, provode se u bazi podataka bez donošenja rešenja.
+
+<a id="cl114-st2"></a>(2) Izgrađenim objektom, u smislu ovog zakona, smatra se objekat koji je stavljen pod krov ili je stavljen u funkciju za koju je namenjen.
+
+<a id="cl114-st3"></a>(3) Ne smatra se promenom razlika u površini parcela i objekata nastala u postupku prevođenja postojećeg analognog katastarskog plana u digitalni oblik, ako je u propisanim granicama, kao i u postupku prelaska na prostorni referentni sistem ETRS 89 i UTM projekciju.
+
+<a id="cl114-st4"></a>(4) O razlici u površini iz stava 3. ovog člana imaoci prava obaveštavaju se putem obaveštenja na internet stranici Zavoda.
+
+<a id="cl114-st5"></a>(5) Ako razlika površina iz stava 3. ovog člana nije u propisanim granicama, donosi se rešenje shodno članu 137. ovog zakona.
+
+<a id="cl114-st6"></a>(6) Promena naziva ulice i trga, kao i promene iz stava 1. tač. 7) do 9) ovog člana, provode se u bazi podataka bez donošenja rešenja.
 
 ###### Član 115 – Nadležnost za prikupljanje podataka o nastalim promenama
 
@@ -1203,7 +1276,8 @@ o državnom premeru i katastru
 - 2) podzemne i nadzemne instalacije (vodovi);
 - 3) elektronske komunikacione mreže i sredstva;
 - 4) podzemni objekti.
-  - (2) Klasifikacija infrastrukturnih i podzemnih objekata iz stava 1. ovog člana utvrdiće se katalogom šifara i naziva za katastar infrastrukture, koji donosi direktor Zavoda.
+
+<a id="cl142-st2"></a>(2) Klasifikacija infrastrukturnih i podzemnih objekata iz stava 1. ovog člana utvrdiće se katalogom šifara i naziva za katastar infrastrukture, koji donosi direktor Zavoda.
 
 ###### Član 143 – Katastarski plan infrastrukturnih i podzemnih objekata
 
@@ -1304,8 +1378,10 @@ o državnom premeru i katastru
 - 1) digitalni model terena;
 - 2) digitalni ortofoto;
 - 3) osnovni topografski model.
-  - (4) Za potrebe ažuriranja topografsko-kartografske baze podataka iz stava 1. ovog člana, vrši se periodično snimanje iz vazduha teritorije Republike Srbije i prikupljanje podataka drugim metodama i postupcima.
-  - (5) Periodično snimanje iz vazduha teritorije Republike Srbije, Zavod sprovodi najmanje jednom u tri godine.
+
+<a id="cl153-st4"></a>(4) Za potrebe ažuriranja topografsko-kartografske baze podataka iz stava 1. ovog člana, vrši se periodično snimanje iz vazduha teritorije Republike Srbije i prikupljanje podataka drugim metodama i postupcima.
+
+<a id="cl153-st5"></a>(5) Periodično snimanje iz vazduha teritorije Republike Srbije, Zavod sprovodi najmanje jednom u tri godine.
 
 ###### Član 153a – Osnovni topografski model
 
@@ -1414,7 +1490,8 @@ o državnom premeru i katastru
 - 2) digitalni ortofoto ;
 - 3) digitalni model terena;
 - 4) digitalne podloge zahtevanog sadržaja.
-  - (2) Pored geodetskih podloga iz stava 1. ovog člana, za potrebe raznih vrsta projekata u inženjersko-tehničkim oblastima, koriste se i izvodi iz baze podataka geodetsko-katastarskog informacionog sistema (katastarski plan, katastarski plan infrastrukturnih i podzemnih objekata, osnovna državna karta i ostale karte i dr.).
+
+<a id="cl170-st2"></a>(2) Pored geodetskih podloga iz stava 1. ovog člana, za potrebe raznih vrsta projekata u inženjersko-tehničkim oblastima, koriste se i izvodi iz baze podataka geodetsko-katastarskog informacionog sistema (katastarski plan, katastarski plan infrastrukturnih i podzemnih objekata, osnovna državna karta i ostale karte i dr.).
 
 ###### Član 171 – Uslovi i nadležnosti
 
@@ -1455,13 +1532,17 @@ o državnom premeru i katastru
 - 3) su izvršeni radovi u skladu sa zakonom i propisanim standardima, tehničkim normativima i normama kvaliteta;
 - 4) geodetska organizacija vodi dnevnik radova na propisan način;
 - 5) je geodetska organizacija otklonila utvrđene nedostatke u određenom roku.
-  - (4) Nadzor se obavlja u prostorijama Zavoda, geodetske organizacije ili na terenu u toku izvođenja geodetskih radova.
-  - (5) U vršenju inspekcijskog nadzora nad pravnim subjektom koji se bavi izdavanjem kartografskih publikacija, inspektor proverava:
+
+<a id="cl176-st4"></a>(4) Nadzor se obavlja u prostorijama Zavoda, geodetske organizacije ili na terenu u toku izvođenja geodetskih radova.
+
+<a id="cl176-st5"></a>(5) U vršenju inspekcijskog nadzora nad pravnim subjektom koji se bavi izdavanjem kartografskih publikacija, inspektor proverava:
+
 - 1) teritoriju predstavljanja;
 - 2) razmer, odnosno nivo geoinformacija;
 - 3) projekciju i druge matematičke elemente;
 - 4) kartografske izvore i način njihovog sticanja.
-  - (6) Nadzor se obavlja u prostorijama pravnog subjekta koji se bavi izdavanjem kartografskih publikacija.
+
+<a id="cl176-st6"></a>(6) Nadzor se obavlja u prostorijama pravnog subjekta koji se bavi izdavanjem kartografskih publikacija.
 
 ###### Član 177 – Ovlašćenja inspektora
 
@@ -1471,15 +1552,22 @@ o državnom premeru i katastru
 - 2) ako utvrdi nepravilnosti, istim zapisnikom naloži preduzimanje mera za njihovo otklanjanje u određenom roku;
 - 3) ako u određenom roku nije postupljeno po naloženim merama, zabrani izvođenje određene vrste geodetskih radova, na period od tri meseca;
 - 4) ako geodetska organizacija ponovi nepravilnosti iz tačke 2) ovog stava u roku od jedne godine od prvobitno naloženih mera za otklanjanje nepravilnosti, za utvrđenu nepravilnost geodetskoj organizaciji zabrani izvođenje geodetskih radova, na period od šest meseci.
-  - (2) Za zabranu izvođenja radova iz stava 1. ovog člana inspektor donosi rešenje.
-  - (3) U vršenju inspekcijskog nadzora nad pravnim subjektom koji se bavi izdavanjem kartografskih publikacija, inspektor je ovlašćen da:
+
+<a id="cl177-st2"></a>(2) Za zabranu izvođenja radova iz stava 1. ovog člana inspektor donosi rešenje.
+
+<a id="cl177-st3"></a>(3) U vršenju inspekcijskog nadzora nad pravnim subjektom koji se bavi izdavanjem kartografskih publikacija, inspektor je ovlašćen da:
+
 - 1) obustavi izdavanje i stavljanje u promet kartografske publikacije i odredi rok za otklanjanje utvrđene nepravilnosti;
 - 2) zabrani izdavanje i stavljanje u promet kartografske publikacije;
 - 3) preduzme druge mere utvrđene zakonom.
-  - (4) Za obustavu i zabranu izdavanja i stavljanja u promet kartografskih publikacija inspektor donosi rešenje.
-  - (5) Protiv rešenja inspektora iz st. 2. i 4. ovog člana može se izjaviti žalba Zavodu, u roku od osam dana od dana dostavljanja rešenja.
-  - (6) Žalba izjavljena protiv rešenja inspektora iz st. 2. i 4. ovog člana ne odlaže izvršenje rešenja.
-  - (7) Protiv rešenja Zavoda donetog po žalbi iz stava 5. ovog člana, može se pokrenuti upravni spor u roku od 30 dana od dana dostavljanja rešenja.
+
+<a id="cl177-st4"></a>(4) Za obustavu i zabranu izdavanja i stavljanja u promet kartografskih publikacija inspektor donosi rešenje.
+
+<a id="cl177-st5"></a>(5) Protiv rešenja inspektora iz st. 2. i 4. ovog člana može se izjaviti žalba Zavodu, u roku od osam dana od dana dostavljanja rešenja.
+
+<a id="cl177-st6"></a>(6) Žalba izjavljena protiv rešenja inspektora iz st. 2. i 4. ovog člana ne odlaže izvršenje rešenja.
+
+<a id="cl177-st7"></a>(7) Protiv rešenja Zavoda donetog po žalbi iz stava 5. ovog člana, može se pokrenuti upravni spor u roku od 30 dana od dana dostavljanja rešenja.
 
 ###### Član 178 – Dužnosti inspektora
 
@@ -1505,7 +1593,7 @@ o državnom premeru i katastru
 
 ###### Član 181
 
-<a id="cl181-st1"></a>(2) Direktor Zavoda propisuje:
+<a id="cl181-st2"></a>(2) Direktor Zavoda propisuje:
 
 - 1) sadržinu i način rada kod izrade i kontrole tehničke dokumentacije za izvođenje geodetskih radova i vršenje stručnog nadzora;
 - 1a) način i postupak vršenja inspekcijskog nadzora;
@@ -1536,8 +1624,10 @@ o državnom premeru i katastru
 
 - 1) ne obavlja geodetske radove na osnovu podataka preuzetih iz geodetsko-katastarskog informacionog sistema (član 18. stav 1. tačka 1);
 - 2) ne izvodi geodetske radove u skladu sa ovim zakonom, drugim propisima, standardima i tehničkim normativima (član 18. stav 1. tačka 2).
-  - (2) Novčanom kaznom od 50.000 do 500.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik-osnivač geodetske organizacije koja nema svojstvo pravnog lica.
-  - (3) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u geodetskoj organizaciji, novčanom kaznom od 30.000 do 50.000 dinara.
+
+<a id="cl182-st2"></a>(2) Novčanom kaznom od 50.000 do 500.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik-osnivač geodetske organizacije koja nema svojstvo pravnog lica.
+
+<a id="cl182-st3"></a>(3) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u geodetskoj organizaciji, novčanom kaznom od 30.000 do 50.000 dinara.
 
 ###### Član 183
 
@@ -1557,10 +1647,14 @@ o državnom premeru i katastru
 - 10) odbije zahtev stranke bez opravdanog razloga [član 18. stav 2. tačka 2)];
 - 11) ne obavesti Zavod o sprečenosti obavljanja poslova koja traje duže od jednog meseca, u roku od tri dana od dana nastanka razloga sprečenosti [član 18. stav 2. tačka 3)];
 - 12) ne vrati legitimaciju i pečat, odnosno legitimaciju (član 19. stav 8.).
-  - (2) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u geodetskoj organizaciji koja ima svojstvo pravnog lica, novčanom kaznom od 25.000 do 50.000 dinara.
-  - (3) Novčanom kaznom od 30.000 do 250.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik-osnivač geodetske organizacije koja nema svojstvo pravnog lica.
-  - (4) Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj pravno lice koje izda ili stavi u promet kartografsku publikaciju bez prethodno pribavljene saglasnosti Zavoda (član 156. stav 3).
-  - (5) Za prekršaj iz stava 4. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 25.000 do 50.000 dinara.
+
+<a id="cl183-st2"></a>(2) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u geodetskoj organizaciji koja ima svojstvo pravnog lica, novčanom kaznom od 25.000 do 50.000 dinara.
+
+<a id="cl183-st3"></a>(3) Novčanom kaznom od 30.000 do 250.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik-osnivač geodetske organizacije koja nema svojstvo pravnog lica.
+
+<a id="cl183-st4"></a>(4) Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj pravno lice koje izda ili stavi u promet kartografsku publikaciju bez prethodno pribavljene saglasnosti Zavoda (član 156. stav 3).
+
+<a id="cl183-st5"></a>(5) Za prekršaj iz stava 4. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 25.000 do 50.000 dinara.
 
 ###### Član 184
 
@@ -1574,8 +1668,10 @@ o državnom premeru i katastru
 - 6) ne omogući korišćenje dokumentacije o infrastrukturnim i podzemnim objektima kojom raspolaže (član 138. stav 3);
 - 7) ne prijavi u propisanom roku nastalu promenu na infrastrukturnom i podzemnom objektu (član 147. stav 1);
 - 8) podzemne vodove zatrpa pre nego što se izvrši njihovo geodetsko merenje (član 147. stav 4);
-  - (2) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 15.000 do 30.000 dinara.
-  - (3) Preduzetnik – osnivač radnje kazniće se za prekršaj iz stava 1. ovog člana, novčanom kaznom od 20.000 do 100.000 dinara.
+
+<a id="cl184-st2"></a>(2) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 15.000 do 30.000 dinara.
+
+<a id="cl184-st3"></a>(3) Preduzetnik – osnivač radnje kazniće se za prekršaj iz stava 1. ovog člana, novčanom kaznom od 20.000 do 100.000 dinara.
 
 ###### Član 185
 
@@ -1697,7 +1793,7 @@ o državnom premeru i katastru
 
 ###### Član 31
 
-<a id="izm-65-2013-cl31-st1"></a>(3) Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+<a id="izm-65-2013-cl31-st3"></a>(3) Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
 ## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmenama i dopunama Zakona o državnom premeru i katastru ("Sl. glasnik RS", br. 96/2015)
 

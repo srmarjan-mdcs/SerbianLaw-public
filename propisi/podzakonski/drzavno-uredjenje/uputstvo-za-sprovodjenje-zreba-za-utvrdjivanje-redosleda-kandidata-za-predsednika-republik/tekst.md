@@ -92,15 +92,15 @@ za sprovođenje žreba za utvrđivanje redosleda kandidata za predsednika Republ
 
 <a id="cl10-st1"></a>(1) Postupak žreba se sprovodi vršenjem sledećih radnji:
 
-<a id="cl10-st2"></a>– iz bubnja za žrebanje u kojem se nalaze imena kandidata za predsednika Republike, sekretar Republičke izborne komisije, ne gledajući u bubanj, izvlači kuglu i predaje je predsedniku Republičke izborne komisije;
+– iz bubnja za žrebanje u kojem se nalaze imena kandidata za predsednika Republike, sekretar Republičke izborne komisije, ne gledajući u bubanj, izvlači kuglu i predaje je predsedniku Republičke izborne komisije;
 
-<a id="cl10-st3"></a>– iz bubnja za žrebanje u kojem se nalaze redni brojevi na listi kandidata za izbor predsednika Republike, zamenik sekretara Republičke izborne komisije, ne gledajući u bubanj, izvlači kuglu i predaje je zameniku predsednika Republičke izborne komisije;
+– iz bubnja za žrebanje u kojem se nalaze redni brojevi na listi kandidata za izbor predsednika Republike, zamenik sekretara Republičke izborne komisije, ne gledajući u bubanj, izvlači kuglu i predaje je zameniku predsednika Republičke izborne komisije;
 
-<a id="cl10-st4"></a>– predsednik Republičke izborne komisije otvara kuglu i čita ime i prezime kandidata za predsednika Republike;
+– predsednik Republičke izborne komisije otvara kuglu i čita ime i prezime kandidata za predsednika Republike;
 
-<a id="cl10-st5"></a>– zamenik predsednika Republičke izborne komisije otvara kuglu i objavljuje redni broj koji će taj kandidat za predsednika Republike imati na listi kandidata za izbor predsednika Republike.
+– zamenik predsednika Republičke izborne komisije otvara kuglu i objavljuje redni broj koji će taj kandidat za predsednika Republike imati na listi kandidata za izbor predsednika Republike.
 
-<a id="cl10-st6"></a>(2) Postupak iz stava 1. ovog člana se ponavlja sve dok se ne izvuku i poslednje kugle iz bubnjeva za žrebanje.
+<a id="cl10-st2"></a>(2) Postupak iz stava 1. ovog člana se ponavlja sve dok se ne izvuku i poslednje kugle iz bubnjeva za žrebanje.
 
 ###### Član 11
 

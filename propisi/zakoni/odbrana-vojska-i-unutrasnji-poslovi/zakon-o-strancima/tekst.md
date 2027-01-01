@@ -17,7 +17,8 @@ o strancima
 - 1) su podneli zahtev za dobijanje azila ili kojima je u Republici Srbiji odobren azil ili privremena zaštita, ako zakonom nije drugačije određeno;
 - 2) po međunarodnom pravu uživaju privilegije i imunitete u delu koji je tim privilegijama i imunitetima isključen;
 - 3) su stekli izbeglički status u smislu Zakona o izbeglicama.
-  - (2) Na lica bez državljanstva primenjuju se odredbe Konvencije o pravnom položaju lica bez državljanstva, ako je to za njih povoljnije.
+
+<a id="cl2-st2"></a>(2) Na lica bez državljanstva primenjuju se odredbe Konvencije o pravnom položaju lica bez državljanstva, ako je to za njih povoljnije.
 
 ###### Član 3 – Značenje izraza
 
@@ -152,7 +153,9 @@ o strancima
 
 - 1) stranac boravi na teritoriji Republike Srbije u skladu sa odredbama ovog zakona;
 - 2) strancu, nakon završetka turističkog ili poslovnog putovanja, odnosno u roku važenja vize koja je izdata na osnovu pozivnog pisma pozivara, obezbedi putnu kartu u cilju njegovog zakonitog napuštanja teritorije Republike Srbije.
-  - (3) Ako je stranac ušao u Republiku Srbiju sa vizom za duži boravak po osnovu zaposlenja, pozivar, na osnovu čijeg pozivnog pisma je viza izdata, dužan je da preduzme mere i radnje koje se odnose na obezbeđivanje uslova za njegov zakonit boravak i rad u Republici Srbiji, a naročito da:
+
+<a id="cl13a-st3"></a>(3) Ako je stranac ušao u Republiku Srbiju sa vizom za duži boravak po osnovu zaposlenja, pozivar, na osnovu čijeg pozivnog pisma je viza izdata, dužan je da preduzme mere i radnje koje se odnose na obezbeđivanje uslova za njegov zakonit boravak i rad u Republici Srbiji, a naročito da:
+
 - 1) stranac radi na teritoriji Republike Srbije, u skladu sa odredbama ovog zakona i propisa kojim se uređuje zapošljavanje stranaca u Republici Srbiji;
 - 2) izvrši urednu prijavu stranca na obavezno socijalno osiguranje, u skladu sa zakonom;
 - 3) strancu, nakon završetka poslovnih aktivnosti zbog kojih je došao u Republiku Srbiju, obezbedi putnu kartu za njegov povratak u zemlju porekla u cilju njegovog zakonitog napuštanja teritorije Republike Srbije.
@@ -167,8 +170,10 @@ o strancima
 - 4) uz upotrebu tuđe, nevažeće, odnosno lažne putne ili druge isprave;
 - 5) uz davanje neistinitih podataka graničnoj policiji;
 - 6) za vreme trajanja zaštitne mere udaljenja ili mere bezbednosti proterivanja stranca, odnosno mere zabrane ulaska.
-  - (2) Zabranjeno je pomaganje ili pokušaj pomaganja stranom državljaninu da nezakonito uđe u Republiku Srbiju, tranzitira preko teritorije Republike Srbije ili da nezakonito boravi na teritoriji Republike Srbije.
-  - (3) Pomaganjem u smislu stava (2) ovog člana ne smatra se pomaganje radi spasavanja života, sprečavanja ozleđivanja, pružanja hitne medicinske pomoći, pružanja humanitarne pomoći, odnosno pomaganje iz humanitarnih razloga, bez namere sprečavanja ili odlaganja prinudnog udaljenja.
+
+<a id="cl14-st2"></a>(2) Zabranjeno je pomaganje ili pokušaj pomaganja stranom državljaninu da nezakonito uđe u Republiku Srbiju, tranzitira preko teritorije Republike Srbije ili da nezakonito boravi na teritoriji Republike Srbije.
+
+<a id="cl14-st3"></a>(3) Pomaganjem u smislu stava (2) ovog člana ne smatra se pomaganje radi spasavanja života, sprečavanja ozleđivanja, pružanja hitne medicinske pomoći, pružanja humanitarne pomoći, odnosno pomaganje iz humanitarnih razloga, bez namere sprečavanja ili odlaganja prinudnog udaljenja.
 
 ###### Član 15 – Odbijanje ulaska
 
@@ -187,12 +192,18 @@ o strancima
 - 11) je stranac već boravio u Republici Srbiji 90 dana tokom 180 dana, ukoliko međunarodnim ugovorom nije drugačije određeno, osim ako se radi o strancu koji ima vizu za duži boravak (vizu D) ili odobreni privremeni boravak;
 - 12) postoji opravdana sumnja da boravak neće koristiti u nameravanu svrhu;
 - 13) postoji opravdana sumnja da neće napustiti Republiku Srbiju pre isteka roka važenja vize, odnosno ako postoji mogućnost nezakonite migracije po ulasku u Republiku Srbiju.
-  - (2) Ulazak se odbija putem odluke o odbijanju ulaska izdate na propisanom obrascu u kome se navode razlozi odbijanja ulaska iz stava (1) ovog člana. Odbijanje ulaska upisuje se u putnu ispravu stranca.
-  - (3) Izuzetno, strancu za koga se utvrdi da postoje neke od smetnji iz stava (1) ovog člana, može se odobriti ulazak u Republiku Srbiju ukoliko za to postoje humanitarni razlozi, interes Republike Srbije ili to nalažu međunarodne obaveze Republike Srbije.
-  - (4) Ulazak se odobrava putem odluke o odobrenju ulaska izdate na propisanom obrascu u kojoj se navodi razlog ulaska, mesto i adresa smeštaja u Republici Srbiji, vreme u kome stranac može zakonito boraviti u Republici Srbiji i granični prelaz na kome stranac mora izaći iz Republike Srbije.
-  - (5) Izgled obrasca o odbijanju ulaska u Republiku Srbiju, obrasca o odobrenju ulaska u Republiku Srbiju i način unosa podatka o odbijanju ulaska propisuje ministar nadležan za unutrašnje poslove.
-  - (6) Protiv odluke o odbijanju ulaska može se izjaviti žalba.
-  - (7) Bliže uslove za odbijanje ulaska iz stava (1) tač. 2), 5), 7), 8) i 12) ovog člana propisuje Vlada.
+
+<a id="cl15-st2"></a>(2) Ulazak se odbija putem odluke o odbijanju ulaska izdate na propisanom obrascu u kome se navode razlozi odbijanja ulaska iz stava (1) ovog člana. Odbijanje ulaska upisuje se u putnu ispravu stranca.
+
+<a id="cl15-st3"></a>(3) Izuzetno, strancu za koga se utvrdi da postoje neke od smetnji iz stava (1) ovog člana, može se odobriti ulazak u Republiku Srbiju ukoliko za to postoje humanitarni razlozi, interes Republike Srbije ili to nalažu međunarodne obaveze Republike Srbije.
+
+<a id="cl15-st4"></a>(4) Ulazak se odobrava putem odluke o odobrenju ulaska izdate na propisanom obrascu u kojoj se navodi razlog ulaska, mesto i adresa smeštaja u Republici Srbiji, vreme u kome stranac može zakonito boraviti u Republici Srbiji i granični prelaz na kome stranac mora izaći iz Republike Srbije.
+
+<a id="cl15-st5"></a>(5) Izgled obrasca o odbijanju ulaska u Republiku Srbiju, obrasca o odobrenju ulaska u Republiku Srbiju i način unosa podatka o odbijanju ulaska propisuje ministar nadležan za unutrašnje poslove.
+
+<a id="cl15-st6"></a>(6) Protiv odluke o odbijanju ulaska može se izjaviti žalba.
+
+<a id="cl15-st7"></a>(7) Bliže uslove za odbijanje ulaska iz stava (1) tač. 2), 5), 7), 8) i 12) ovog člana propisuje Vlada.
 
 ###### Član 16 – Ulazak i boravak bez vize
 
@@ -213,7 +224,8 @@ o strancima
 - 1) ne poseduje važeću putnu ili drugu ispravu koja služi za prelazak državne granice;
 - 2) ne poseduje vizu koja je potrebna za ulazak u drugu državu;
 - 3) postoji opravdana sumnja da bi izlaskom iz Republike Srbije mogao da izbegne krivično, odnosno prekršajno gonjenje, izdržavanje kazne zatvora, izvršenje sudske naredbe, lišenje slobode ili izvršenje dospele imovinsko-pravne obaveze, po nalogu nadležnog državnog organa ili suda.
-  - (3) Po prestanku razloga iz stava (2) ovog člana, strancu će se dopustiti da izađe iz Republike Srbije.
+
+<a id="cl17-st3"></a>(3) Po prestanku razloga iz stava (2) ovog člana, strancu će se dopustiti da izađe iz Republike Srbije.
 
 ### III. VIZE
 
@@ -306,13 +318,20 @@ o strancima
 - 5) dokaze o svrsi i razlozima boravka u Republici Srbiji;
 - 6) pozivno pismo;
 - 7) odgovarajuće i važeće putno zdravstveno osiguranje.
-  - (4) Diplomatsko-konzularno predstavništvo će odbaciti zahtev za izdavanje vize ukoliko podnosilac zahteva ne ispuni jedan ili više opštih uslova iz stava (3) ovog člana ili ne podnese zahtev u propisanom roku.
-  - (5) U slučaju odbacivanja zahteva za izdavanje vize isprave koje su priložene uz zahtev kao i iznos uplaćene takse za izdavanje vize vraćaju se podnosiocu zahteva.
-  - (6) Kada postoje humanitarni razlozi ili interes Republike Srbije, zahtev za vizu će se razmatrati i u slučaju kada nisu ispunjeni svi opšti uslovi iz stava (3) ovog člana.
-  - (7) Ako se zahtev za izdavanje vize uzme u razmatranje, u putnu ispravu stranca se unosi štambilj kojim se potvrđuje prijem zahteva za vizu.
-  - (8) Štambilj se ne unosi u diplomatske i službene putne isprave.
-  - (9) Izgled obrasca za podnošenje zahteva za vizu kao i štambilja kojim se potvrđuje prijem zahteva propisuje ministar nadležan za spoljne poslove.
-  - (10) Bliže uslove za podnošenje zahteva za izdavanje vize elektronskim putem, bliže uslove za odobravanje viza, kao i izgled i sadržaj pozivnog pisma propisuju sporazumno ministar nadležan za spoljne poslove, ministar nadležan za unutrašnje poslove i ministar nadležan za poslove zapošljavanja.
+
+<a id="cl25-st4"></a>(4) Diplomatsko-konzularno predstavništvo će odbaciti zahtev za izdavanje vize ukoliko podnosilac zahteva ne ispuni jedan ili više opštih uslova iz stava (3) ovog člana ili ne podnese zahtev u propisanom roku.
+
+<a id="cl25-st5"></a>(5) U slučaju odbacivanja zahteva za izdavanje vize isprave koje su priložene uz zahtev kao i iznos uplaćene takse za izdavanje vize vraćaju se podnosiocu zahteva.
+
+<a id="cl25-st6"></a>(6) Kada postoje humanitarni razlozi ili interes Republike Srbije, zahtev za vizu će se razmatrati i u slučaju kada nisu ispunjeni svi opšti uslovi iz stava (3) ovog člana.
+
+<a id="cl25-st7"></a>(7) Ako se zahtev za izdavanje vize uzme u razmatranje, u putnu ispravu stranca se unosi štambilj kojim se potvrđuje prijem zahteva za vizu.
+
+<a id="cl25-st8"></a>(8) Štambilj se ne unosi u diplomatske i službene putne isprave.
+
+<a id="cl25-st9"></a>(9) Izgled obrasca za podnošenje zahteva za vizu kao i štambilja kojim se potvrđuje prijem zahteva propisuje ministar nadležan za spoljne poslove.
+
+<a id="cl25-st10"></a>(10) Bliže uslove za podnošenje zahteva za izdavanje vize elektronskim putem, bliže uslove za odobravanje viza, kao i izgled i sadržaj pozivnog pisma propisuju sporazumno ministar nadležan za spoljne poslove, ministar nadležan za unutrašnje poslove i ministar nadležan za poslove zapošljavanja.
 
 ###### Član 26 – Dokazi o ispunjenosti uslova za izdavanje vize
 
@@ -324,8 +343,10 @@ o strancima
 - 2) o dovoljnom iznosu finansijskih sredstava za troškove smeštaja ili drugi dokaz u vezi sa smeštajem;
 - 3) o iznosu raspoloživih sredstava za izdržavanje tokom nameravanog boravka i za povratak u zemlju porekla ili mesto uobičajenog boravišta;
 - 4) druge dokaze na osnovu kojih se može proveriti namera podnosioca da napusti Republiku Srbiju pre isteka zatražene vize.
-  - (3) Prilikom podnošenja zahteva za vizu za duži boravak, podnosilac je dužan da, osim dokaza iz stava (2) ovog člana, priloži i dokaze, odnosno isprave koje je u skladu sa odredbama ovog zakona potrebno priložiti prilikom podnošenja zahteva za privremeni boravak (u zavisnosti od osnova boravka).
-  - (4) Diplomatsko-konzularno predstavništvo može razmatrati zahtev za izdavanje vize za kraći boravak i ukoliko jedan ili više dokaza iz stava (2) ovog člana nije priložen, pod uslovom da je podnosilac zahteva za vizu zakonito koristio prethodno izdate vize i ukoliko nema sumnje da postoje razlozi za odbijanje ulaska stranca u Republiku Srbiju iz člana 15. ovog zakona.
+
+<a id="cl26-st3"></a>(3) Prilikom podnošenja zahteva za vizu za duži boravak, podnosilac je dužan da, osim dokaza iz stava (2) ovog člana, priloži i dokaze, odnosno isprave koje je u skladu sa odredbama ovog zakona potrebno priložiti prilikom podnošenja zahteva za privremeni boravak (u zavisnosti od osnova boravka).
+
+<a id="cl26-st4"></a>(4) Diplomatsko-konzularno predstavništvo može razmatrati zahtev za izdavanje vize za kraći boravak i ukoliko jedan ili više dokaza iz stava (2) ovog člana nije priložen, pod uslovom da je podnosilac zahteva za vizu zakonito koristio prethodno izdate vize i ukoliko nema sumnje da postoje razlozi za odbijanje ulaska stranca u Republiku Srbiju iz člana 15. ovog zakona.
 
 ###### Član 27 – Pozivno pismo
 
@@ -456,10 +477,14 @@ o strancima
 - 15) je očigledno da je brak zaključen ili vanbračna zajednica uspostavljena iz koristi u cilju dobijanja vize;
 - 16) se lično ne odazove na poziv diplomatsko-konzularnog predstavništva Republike Srbije;
 - 17) se utvrdi da ne ispunjava uslove potrebne za izdavanje vize za duži boravak.
-  - (2) Izuzetno od stava (1) ovog člana, viza se može izdati iz humanitarnih razloga, ako je to u interesu Republike Srbije ili ako to nalažu međunarodno prihvaćene obaveze.
-  - (3) Odluka o odbijanju zahteva za izdavanje vize u kojoj se navode razlozi na kojima se ona zasniva dostavlja se na propisanom obrascu.
-  - (4) Protiv odluke o odbijanju zahteva za izdavanje vize može se izjaviti žalba.
-  - (5) Izgled obrasca o odbijanju zahteva za vizu propisuje ministar nadležan za spoljne poslove.
+
+<a id="cl36-st2"></a>(2) Izuzetno od stava (1) ovog člana, viza se može izdati iz humanitarnih razloga, ako je to u interesu Republike Srbije ili ako to nalažu međunarodno prihvaćene obaveze.
+
+<a id="cl36-st3"></a>(3) Odluka o odbijanju zahteva za izdavanje vize u kojoj se navode razlozi na kojima se ona zasniva dostavlja se na propisanom obrascu.
+
+<a id="cl36-st4"></a>(4) Protiv odluke o odbijanju zahteva za izdavanje vize može se izjaviti žalba.
+
+<a id="cl36-st5"></a>(5) Izgled obrasca o odbijanju zahteva za vizu propisuje ministar nadležan za spoljne poslove.
 
 ###### Član 37 – Poništavanje i ukidanje vize
 
@@ -525,10 +550,12 @@ o strancima
 - 12) statusa pretpostavljene žrtve trgovine ljudima;
 - 13) statusa žrtve trgovine ljudima;
 - 14) drugih opravdanih razloga u skladu sa zakonom ili međunarodnim ugovorom.
-  - (2) U slučajevima iz stava (1) tač. 2)–4) i 6)–14) ovog člana izdaje se dozvola za privremeni boravak, a u slučajevima iz tač. 1) i 5) jedinstvena dozvola.
-  - (3) Stranac kome je privremeni boravak odobren po nekom od osnova propisanih u stavu (1) ovog člana, dužan je da u Republici Srbiji boravi u skladu sa osnovom zbog koje mu je boravak i odobren.
-  - (4) Izuzetno od stava (1) ovog člana, a u skladu sa interesom Republike Srbije, Vlada aktom utvrđuje kategorije stranaca, kriterijume, način i bliže uslove odobravanja privremenog boravka strancima, kao što su: stranci investitori u Republici Srbiji, stranci talenti, stranci koji su uključeni u inovacione delatnosti, stranci srpskog porekla, stranci digitalni nomadi, stranci sa visokim kvalifikacijama i dr.
-  - (5) brisan je (vidi član 12. Zakona – 62/2023-56).
+
+<a id="cl40-st2"></a>(2) U slučajevima iz stava (1) tač. 2)–4) i 6)–14) ovog člana izdaje se dozvola za privremeni boravak, a u slučajevima iz tač. 1) i 5) jedinstvena dozvola.
+
+<a id="cl40-st3"></a>(3) Stranac kome je privremeni boravak odobren po nekom od osnova propisanih u stavu (1) ovog člana, dužan je da u Republici Srbiji boravi u skladu sa osnovom zbog koje mu je boravak i odobren.
+
+<a id="cl40-st4"></a>(4) Izuzetno od stava (1) ovog člana, a u skladu sa interesom Republike Srbije, Vlada aktom utvrđuje kategorije stranaca, kriterijume, način i bliže uslove odobravanja privremenog boravka strancima, kao što su: stranci investitori u Republici Srbiji, stranci talenti, stranci koji su uključeni u inovacione delatnosti, stranci srpskog porekla, stranci digitalni nomadi, stranci sa visokim kvalifikacijama i dr.
 
 ###### Član 41 – Podnošenje zahteva za privremeni boravak i rokovi
 
@@ -573,8 +600,10 @@ o strancima
 - 4) dokaz o zdravstvenom osiguranju tokom planiranog boravka;
 - 5) dokaze o opravdanosti zahteva za odobrenje privremenog boravka u skladu sa osnovama propisanim članom 40. ovog zakona, kao i druga dokumenta na zahtev nadležnog organa;
 - 6) dokaz o uplati propisane administrativne takse.
-  - (2) Lični dokument koji se prilaže uz zahtev mora važiti najmanje tri meseca duže od perioda na koji se traži odobrenje privremenog boravka.
-  - (3) Bliže uslove za odobrenje privremenog boravka, izgled zahteva za odobrenje privremenog boravka i izgled obrasca dozvole za privremeni boravak propisuje ministar nadležan za unutrašnje poslove.
+
+<a id="cl43-st2"></a>(2) Lični dokument koji se prilaže uz zahtev mora važiti najmanje tri meseca duže od perioda na koji se traži odobrenje privremenog boravka.
+
+<a id="cl43-st3"></a>(3) Bliže uslove za odobrenje privremenog boravka, izgled zahteva za odobrenje privremenog boravka i izgled obrasca dozvole za privremeni boravak propisuje ministar nadležan za unutrašnje poslove.
 
 ###### Član 43a
 
@@ -584,9 +613,7 @@ o strancima
 
 <a id="cl44-st1"></a>(1) Privremeni boravak može se odobriti u trajanju do tri godine i može se produžavati na isti period, u zavisnosti od postojanja razloga zbog kojih se privremeni boravak odobrava.
 
-<a id="cl44-st2"></a>St. (2)-(5) brisani su (vidi član 17. Zakona – 62/2023-56).
-
-<a id="cl44-st3"></a>(2) Izuzetno, ukoliko za to postoje humanitarni razlozi, interes Republike Srbije ili viša sila, strancu koji nema važeću putnu ispravu, a ispunjava opšte uslove iz člana 43. ovog zakona, privremeni boravak se odobrava ili produžava rešenjem.
+<a id="cl44-st2"></a>(2) Izuzetno, ukoliko za to postoje humanitarni razlozi, interes Republike Srbije ili viša sila, strancu koji nema važeću putnu ispravu, a ispunjava opšte uslove iz člana 43. ovog zakona, privremeni boravak se odobrava ili produžava rešenjem.
 
 ###### Član 45 – Odbijanje zahteva za privremeni boravak
 
@@ -601,12 +628,16 @@ o strancima
 - 6) stranac priloži falsifikovanu putnu ispravu;
 - 7) se utvrdi da su dokazi priloženi uz zahtev za privremeni boravak falsifikovani ili pribavljeni na nezakonit način;
 - 8) postoje razlozi da se opravdano veruje da neće postupati u skladu sa pravnim poretkom Republike Srbije.
-  - (2) brisan je (vidi član 18. Zakona – 62/2023-56).
-  - (2) Protiv rešenja o odbijanju zahteva za odobrenje privremenog boravka, odnosno za produženje privremenog boravka stranac može, preko nadležnog organa, izjaviti žalbu u roku od 15 dana od dana prijema rešenja.
-  - (3) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
-  - (4) O žalbi na rešenje o odbijanju zahteva za odobrenje privremenog boravka, odnosno za produženje privremenog boravka odlučuje Ministarstvo unutrašnjih poslova.
-  - (5) Žalba odlaže izvršenje rešenja.
-  - (6) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor, a pokretanje upravnog spora ne odlaže izvršenje rešenja drugostepenog organa.
+
+<a id="cl45-st2"></a>(2) Protiv rešenja o odbijanju zahteva za odobrenje privremenog boravka, odnosno za produženje privremenog boravka stranac može, preko nadležnog organa, izjaviti žalbu u roku od 15 dana od dana prijema rešenja.
+
+<a id="cl45-st3"></a>(3) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
+
+<a id="cl45-st4"></a>(4) O žalbi na rešenje o odbijanju zahteva za odobrenje privremenog boravka, odnosno za produženje privremenog boravka odlučuje Ministarstvo unutrašnjih poslova.
+
+<a id="cl45-st5"></a>(5) Žalba odlaže izvršenje rešenja.
+
+<a id="cl45-st6"></a>(6) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor, a pokretanje upravnog spora ne odlaže izvršenje rešenja drugostepenog organa.
 
 ###### Član 46 – Privremeni boravak po osnovu zapošljavanja
 
@@ -653,8 +684,10 @@ o strancima
 - 1) važeći lični ili službeni pasoš, odnosno važeću ličnu kartu države čiji državljani, u skladu sa važećim propisima, mogu da ulaze u Republiku Srbiju sa ličnom kartom;
 - 2) dokaz o opravdanosti zahteva za izdavanje jedinstvene dozvole u skladu sa propisima kojima se uređuje zapošljavanje stranaca, kao i druga dokumenta na zahtev nadležnog organa;
 - 3) adresu boravišta, adresu stanovanja, odnosno izjavu o nameravanoj adresi stanovanja za stranca koji zahtev za izdavanje, odnosno produženje jedinstvene dozvole podnosi iz inostranstva.
-  - (2) Lični dokument iz stava (1) tačka 1) ovog člana mora važiti najmanje tri meseca duže od perioda na koji se traži izdavanje jedinstvene dozvole.
-  - (3) Dokazi iz stava (1) ovog člana prilažu se u elektronskoj formi, i to u formi elektronskog dokumenta u originalu ili u formi digitalizovanog dokumenta.
+
+<a id="cl46v-st2"></a>(2) Lični dokument iz stava (1) tačka 1) ovog člana mora važiti najmanje tri meseca duže od perioda na koji se traži izdavanje jedinstvene dozvole.
+
+<a id="cl46v-st3"></a>(3) Dokazi iz stava (1) ovog člana prilažu se u elektronskoj formi, i to u formi elektronskog dokumenta u originalu ili u formi digitalizovanog dokumenta.
 
 ###### Član 46g – Postupak odlučivanja
 
@@ -664,10 +697,14 @@ o strancima
 
 - 1) procenu državnog organa nadležnog za zaštitu bezbednosti Republike Srbije da li boravak stranca na teritoriji Republike Srbije predstavlja neprihvatljiv bezbednosni rizik;
 - 2) procenu organizacije nadležne za poslove zapošljavanja o ispunjenosti uslova za zapošljavanje, posebne slučajeve zapošljavanja i samozapošljavanje stranca, u skladu sa propisima kojima je uređeno zapošljavanje stranaca.
-  - (3) Procene iz stava (2) ovog člana dostavljaju se nadležnom organu u roku od 10 dana od dana dostavljanja zahteva na razmatranje.
-  - (4) Nadležni organ, organizacija nadležna za zapošljavanje i organ nadležan za zaštitu bezbednosti Republike Srbije, u jedinstvenom postupku, elektronskim putem razmenjuju podatke neophodne za odlučivanje po zahtevu za izdavanje jedinstvene dozvole.
-  - (5) Ako su ispunjeni uslovi za izdavanje, odnosno produženje jedinstvene dozvole propisani zakonom, nadležni organ strancu izdaje jedinstvenu dozvolu.
-  - (6) Stranac lično preuzima jedinstvenu dozvolu.
+
+<a id="cl46g-st3"></a>(3) Procene iz stava (2) ovog člana dostavljaju se nadležnom organu u roku od 10 dana od dana dostavljanja zahteva na razmatranje.
+
+<a id="cl46g-st4"></a>(4) Nadležni organ, organizacija nadležna za zapošljavanje i organ nadležan za zaštitu bezbednosti Republike Srbije, u jedinstvenom postupku, elektronskim putem razmenjuju podatke neophodne za odlučivanje po zahtevu za izdavanje jedinstvene dozvole.
+
+<a id="cl46g-st5"></a>(5) Ako su ispunjeni uslovi za izdavanje, odnosno produženje jedinstvene dozvole propisani zakonom, nadležni organ strancu izdaje jedinstvenu dozvolu.
+
+<a id="cl46g-st6"></a>(6) Stranac lično preuzima jedinstvenu dozvolu.
 
 ###### Član 46d – Osnov izdavanja jedinstvene dozvole
 
@@ -689,11 +726,16 @@ o strancima
 - 6) se utvrdi da su dokumenta, odnosno dokazi priloženi uz zahtev za jedinstvenu dozvolu falsifikovani ili pribavljeni na nezakonit način;
 - 7) postoje razlozi da se opravdano veruje da stranac neće postupati u skladu sa pravnim poretkom Republike Srbije;
 - 8) nadležni organ, u postupku po zahtevu za produženje jedinstvene dozvole, utvrdi da stranac prethodno izdatu jedinstvenu dozvolu nije koristio u skladu sa osnovom za koju mu je izdata.
-  - (2) Protiv rešenja iz stava (1) ovog člana može se, preko nadležnog organa, izjaviti žalba u roku od 15 dana od dana prijema rešenja.
-  - (3) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
-  - (4) O žalbi na rešenje o odbijanju zahteva za izdavanje, odnosno produženje jedinstvene dozvole odlučuje Ministarstvo unutrašnjih poslova.
-  - (5) Žalba odlaže izvršenje rešenja.
-  - (6) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor.
+
+<a id="cl46đ-st2"></a>(2) Protiv rešenja iz stava (1) ovog člana može se, preko nadležnog organa, izjaviti žalba u roku od 15 dana od dana prijema rešenja.
+
+<a id="cl46đ-st3"></a>(3) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
+
+<a id="cl46đ-st4"></a>(4) O žalbi na rešenje o odbijanju zahteva za izdavanje, odnosno produženje jedinstvene dozvole odlučuje Ministarstvo unutrašnjih poslova.
+
+<a id="cl46đ-st5"></a>(5) Žalba odlaže izvršenje rešenja.
+
+<a id="cl46đ-st6"></a>(6) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor.
 
 ###### Član 46e – Važenje jedinstvene dozvole
 
@@ -737,11 +779,7 @@ o strancima
 
 <a id="cl48-st1"></a>(1) Privremeni boravak po osnovu studiranja u Republici Srbiji može da se odobri strancu koji ispunjava opšte uslove iz člana 43. ovog zakona i koji priloži dokaz da je upisao studije u akreditovanoj visokoškolskoj ustanovi radi sticanja visokog obrazovanja u Republici Srbiji.
 
-<a id="cl48-st2"></a>(2) brisan je (vidi član 21. Zakona – 62/2023-56).
-
-<a id="cl48-st3"></a>(2) U slučaju da studije traju kraće od tri godine, privremeni boravak se odobrava za period trajanja studija.
-
-<a id="cl48-st4"></a>(4) brisan je (vidi član 21. Zakona – 62/2023-56).
+<a id="cl48-st2"></a>(2) U slučaju da studije traju kraće od tri godine, privremeni boravak se odobrava za period trajanja studija.
 
 ###### Član 49 – Privremeni boravak po osnovu učešća u programima međunarodne razmene učenika i studenata
 
@@ -755,11 +793,7 @@ o strancima
 
 <a id="cl51-st1"></a>(1) Privremeni boravak po osnovu naučno-istraživačkog rada ili drugih naučno-obrazovnih aktivnosti može da se odobri strancu koji ispunjava opšte uslove iz člana 43. ovog zakona i koji priloži ugovor zaključen sa naučno-istraživačkom organizacijom o obavljanju naučno-istraživačkog rada i sprovođenja istraživačkih aktivnosti.
 
-<a id="cl51-st2"></a>(2) brisan je (vidi član 23. Zakona – 62/2023-56).
-
-<a id="cl51-st3"></a>(2) Ako naučno-istraživački rad ili druga naučno-obrazovna aktivnost traje kraće od tri godine, privremeni boravak se odobrava za period trajanja istraživačkog rada ili druge naučno-obrazovne aktivnosti.
-
-<a id="cl51-st4"></a>(4) brisan je (vidi član 23. Zakona – 62/2023-56).
+<a id="cl51-st2"></a>(2) Ako naučno-istraživački rad ili druga naučno-obrazovna aktivnost traje kraće od tri godine, privremeni boravak se odobrava za period trajanja istraživačkog rada ili druge naučno-obrazovne aktivnosti.
 
 ###### Član 52 – Privremeni boravak po osnovu obavljanja verske službe
 
@@ -785,7 +819,8 @@ o strancima
 
 - 1) drugi srodnik državljanina Srbije ili stranca kome je odobren privremeni boravak ili stalno nastanjenje u Republici Srbiji ili drugi srodnik njegovog supružnika ili vanbračnog partnera, koji zavisi od njih i nema adekvatnu porodičnu brigu u zemlji porekla ili
 - 2) punoletno dete državljanina Srbije ili stranca kome je odobren privremeni boravak ili stalno nastanjenje u Republici Srbiji ili punoletno dete njegovog supružnika ili vanbračnog partnera koje nije zaključilo brak, koje ne može da podmiruje svoje potrebe zbog zdravstvenog stanja.
-  - (4) U slučaju poligamnog braka, spajanje porodice odobriće se samo jednom supružniku i njihovoj zajedničkoj deci do navršenih 18 godina života koja nisu zaključila brak.
+
+<a id="cl55-st4"></a>(4) U slučaju poligamnog braka, spajanje porodice odobriće se samo jednom supružniku i njihovoj zajedničkoj deci do navršenih 18 godina života koja nisu zaključila brak.
 
 ###### Član 56 – Privremeni boravak za člana porodice stranca kome je odobren azil
 
@@ -797,11 +832,9 @@ o strancima
 
 ###### Član 57 – Rok važenja privremenog boravka po osnovu spajanja porodice
 
-<a id="cl57-st1"></a>(1) brisan je (vidi član 24. Zakona – 62/2023-56).
+<a id="cl57-st1"></a>(1) Strancu kome se privremeni boravak odobrava po osnovu spajanja porodice sa strancem kome je odobren privremeni boravak u Republici Srbiji, privremeni boravak se odobrava do isteka roka važenja odobrenja privremenog boravka stranca sa kojim se traži spajanje porodice.
 
-<a id="cl57-st2"></a>(1) Strancu kome se privremeni boravak odobrava po osnovu spajanja porodice sa strancem kome je odobren privremeni boravak u Republici Srbiji, privremeni boravak se odobrava do isteka roka važenja odobrenja privremenog boravka stranca sa kojim se traži spajanje porodice.
-
-<a id="cl57-st3"></a>(2) Strancu kome se privremeni boravak odobrava po osnovu spajanja porodice sa strancem kome je izdata jedinstvena dozvola, privremeni boravak odobrava se do isteka roka važenja jedinstvene dozvole stranca sa kojim se traži spajanje porodice.
+<a id="cl57-st2"></a>(2) Strancu kome se privremeni boravak odobrava po osnovu spajanja porodice sa strancem kome je izdata jedinstvena dozvola, privremeni boravak odobrava se do isteka roka važenja jedinstvene dozvole stranca sa kojim se traži spajanje porodice.
 
 ###### Član 58 – Privremeni boravak maloletnog stranca rođenog na teritoriji Republike Srbije
 
@@ -817,8 +850,6 @@ o strancima
 
 <a id="cl59-st3"></a>(3) Izuzetno, strancu iz stava (1) ovog člana, kome je odobren privremeni boravak radi spajanja porodice u vremenskom periodu koji je kraći od četiri godine, a žrtva je porodičnog nasilja ili u slučaju drugih posebno teških okolnosti može se, na njegov zahtev, odobriti samostalni boravak u slučaju kada nisu ispunjeni opšti uslovi predviđeni članom 43. ovog zakona.
 
-<a id="cl59-st4"></a>(4) brisan je (vidi član 26. Zakona – 62/2023-56).
-
 ###### Član 60 – Brak iz koristi
 
 <a id="cl60-st1"></a>(1) Brakom iz koristi, u smislu ovog zakona, smatra se brak koji je sklopljen sa namerom da se strancu omogući ulazak ili boravak u Republici Srbiji suprotno uslovima propisanim ovim zakonom.
@@ -831,8 +862,10 @@ o strancima
 - 4) ne govore jezik koji oboje razumeju;
 - 5) da su za sklapanje braka data materijalna sredstva, osim ako se ne radi o sredstvima koja se daju kao miraz, a supružnici dolaze iz zemalja u kojima je davanje miraza običaj;
 - 6) da postoje dokazi ranijih brakova iz koristi na strani bilo kog supružnika u Republici Srbiji ili inostranstvu.
-  - (3) Privremeni boravak, odnosno produženje privremenog boravka radi spajanja porodice neće se odobriti strancu ako se nakon izvršenih provera koje se odnose na okolnosti sklapanja njegovog braka osnovano može pretpostaviti da je brak sklopljen iz koristi, odnosno da postoji opravdana sumnja da je brak zaključen u cilju odobrenja privremenog boravka.
-  - (4) Odredbe ovog člana se primenjuju i na vanbračnu zajednicu.
+
+<a id="cl60-st3"></a>(3) Privremeni boravak, odnosno produženje privremenog boravka radi spajanja porodice neće se odobriti strancu ako se nakon izvršenih provera koje se odnose na okolnosti sklapanja njegovog braka osnovano može pretpostaviti da je brak sklopljen iz koristi, odnosno da postoji opravdana sumnja da je brak zaključen u cilju odobrenja privremenog boravka.
+
+<a id="cl60-st4"></a>(4) Odredbe ovog člana se primenjuju i na vanbračnu zajednicu.
 
 ###### Član 61 – Privremeni boravak iz humanitarnih razloga
 
@@ -843,8 +876,10 @@ o strancima
 - 3) strancem koji je žrtva teškog krivičnog dela, uključujući i lica koja su bila umešana u akciju za omogućavanje iregularne migracije i koji sarađuje sa policijom i pravosudnim organima, a njegovo prisustvo je neophodno u krivičnom postupku ili učestvuje u istrazi kao svedok ili oštećeni;
 - 4) maloletnom strancu koji je napušten, koji je žrtva organizovanog kriminala ili je iz drugih razloga ostao bez roditeljskog staranja ili bez pratnje;
 - 5) ozbiljnim i opravdanim ličnim razlozima humanitarne prirode, postojanja interesa Republike Srbije ili međunarodno preuzetih obaveza.
-  - (2) Nadležni organ će odobriti privremeni boravak iz humanitarnih razloga i ukoliko utvrdi da su okolnosti na osnovu kojih je podnet zahtev osnovane, ali da iz opravdanih razloga nisu ispunjeni uslovi iz člana 41. stav (2) i člana 43. ovog zakona.
-  - (3) Privremeni boravak iz humanitarnih razloga se odobrava u vremenskom trajanju od najmanje šest meseci, a najduže do godinu dana i može se produžiti, ukoliko okolnosti na osnovu kojih je privremeni boravak odobren i dalje postoje.
+
+<a id="cl61-st2"></a>(2) Nadležni organ će odobriti privremeni boravak iz humanitarnih razloga i ukoliko utvrdi da su okolnosti na osnovu kojih je podnet zahtev osnovane, ali da iz opravdanih razloga nisu ispunjeni uslovi iz člana 41. stav (2) i člana 43. ovog zakona.
+
+<a id="cl61-st3"></a>(3) Privremeni boravak iz humanitarnih razloga se odobrava u vremenskom trajanju od najmanje šest meseci, a najduže do godinu dana i može se produžiti, ukoliko okolnosti na osnovu kojih je privremeni boravak odobren i dalje postoje.
 
 ###### Član 62 – Privremeni boravak stranca za kog se pretpostavlja da je žrtva trgovine ljudima
 
@@ -892,7 +927,8 @@ o strancima
 - 2) ako je stranac kome je odobren privremeni boravak prestao da sarađuje ili se u procesu saradnje služi prevarama;
 - 3) kada to zahtevaju razlozi zaštite bezbednosti Republike Srbije i njenih građana;
 - 4) kada pravosudni organi odluče da obustave postupak.
-  - (2) Privremeni boravak iz humanitarnih razloga iz člana 61. stav (1) tač. 1), 2), 4) i 5) prestaje ako prestanu okolnosti zbog kojih je strancu odobren privremeni boravak ili to zahtevaju razlozi zaštite bezbednosti Republike Srbije i njenih građana.
+
+<a id="cl64-st2"></a>(2) Privremeni boravak iz humanitarnih razloga iz člana 61. stav (1) tač. 1), 2), 4) i 5) prestaje ako prestanu okolnosti zbog kojih je strancu odobren privremeni boravak ili to zahtevaju razlozi zaštite bezbednosti Republike Srbije i njenih građana.
 
 ###### Član 65 – Načela prilikom odlučivanja
 
@@ -986,8 +1022,10 @@ o strancima
 - 3) dokaz o zdravstvenom osiguranju;
 - 4) dokaze o opravdanosti zahteva za odobrenje stalnog nastanjenja;
 - 5) dokaz o uplati propisane takse.
-  - (2) Strancu kome je odobreno stalno nastanjenje izdaje se lična karta za stranca.
-  - (3) Stranac lično preuzima ličnu kartu za stranca.
+
+<a id="cl70-st2"></a>(2) Strancu kome je odobreno stalno nastanjenje izdaje se lična karta za stranca.
+
+<a id="cl70-st3"></a>(3) Stranac lično preuzima ličnu kartu za stranca.
 
 ###### Član 71 – Odbijanje zahteva za stalno nastanjenje
 
@@ -998,13 +1036,20 @@ o strancima
 - 3) ako to zahtevaju razlozi zaštite bezbednosti Republike Srbije i njenih građana;
 - 4) strancu je na snazi zabrana ulaska u Republiku Srbiju;
 - 5) strancu je izrečena mera bezbednosti ili mera proterivanja stranca.
-  - (2) Prilikom donošenja odluke iz stava (1) tač. 1), 2) i 3) ovog člana, cene se posebne okolnosti svakog pojedinačnog slučaja, uzimajući u obzir dužinu trajanja prethodnih privremenih boravaka, njegove lične, porodične, kulturne, ekonomske i druge veze sa Republikom Srbijom, odnosno ozbiljnost učinjenog krivičnog dela za koje se goni po službenoj dužnosti, kao i pretnju koju podnosilac zahteva predstavlja po bezbednost Republike Srbije i njenih građana.
-  - (3) Odbijanje zahteva za stalno nastanjenje u Republici Srbiji ne dovodi u pitanje mogućnost da stranac dalje boravi u Republici Srbiji po osnovu odobrenog privremenog boravka, ukoliko ispunjava uslove predviđene odredbama ovog zakona kojima se reguliše privremeni boravak.
-  - (4) Protiv rešenja o odbijanju zahteva za stalno nastanjenje stranac može izjaviti žalbu organu koji je doneo rešenje u roku od 15 dana od dana prijema rešenja.
-  - (5) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
-  - (6) O žalbi na rešenje o odbijanju zahteva za stalno nastanjenje odlučuje Vlada.
-  - (7) Žalba odlaže izvršenje rešenja.
-  - (8) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor. Pokretanje upravnog spora ne odlaže izvršenje rešenja drugostepenog organa.
+
+<a id="cl71-st2"></a>(2) Prilikom donošenja odluke iz stava (1) tač. 1), 2) i 3) ovog člana, cene se posebne okolnosti svakog pojedinačnog slučaja, uzimajući u obzir dužinu trajanja prethodnih privremenih boravaka, njegove lične, porodične, kulturne, ekonomske i druge veze sa Republikom Srbijom, odnosno ozbiljnost učinjenog krivičnog dela za koje se goni po službenoj dužnosti, kao i pretnju koju podnosilac zahteva predstavlja po bezbednost Republike Srbije i njenih građana.
+
+<a id="cl71-st3"></a>(3) Odbijanje zahteva za stalno nastanjenje u Republici Srbiji ne dovodi u pitanje mogućnost da stranac dalje boravi u Republici Srbiji po osnovu odobrenog privremenog boravka, ukoliko ispunjava uslove predviđene odredbama ovog zakona kojima se reguliše privremeni boravak.
+
+<a id="cl71-st4"></a>(4) Protiv rešenja o odbijanju zahteva za stalno nastanjenje stranac može izjaviti žalbu organu koji je doneo rešenje u roku od 15 dana od dana prijema rešenja.
+
+<a id="cl71-st5"></a>(5) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
+
+<a id="cl71-st6"></a>(6) O žalbi na rešenje o odbijanju zahteva za stalno nastanjenje odlučuje Vlada.
+
+<a id="cl71-st7"></a>(7) Žalba odlaže izvršenje rešenja.
+
+<a id="cl71-st8"></a>(8) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor. Pokretanje upravnog spora ne odlaže izvršenje rešenja drugostepenog organa.
 
 ###### Član 72 – Prestanak prava na stalno nastanjenje
 
@@ -1015,16 +1060,26 @@ o strancima
 - 3) je dao lažne podatke o svom identitetu ili prikrio okolnosti koje su bile od značaja za odlučivanje o pravima u prethodnom postupku;
 - 4) se utvrdi da se iselio iz Republike Srbije ili da je neprekidno boravio u inostranstvu duže od jedne godine;
 - 5) se odrekao od prava na stalno nastanjenje.
-  - (2) Stranac predstavlja stvarnu i ozbiljnu pretnju po javni poredak ukoliko je pravosnažno osuđen za krivično delo kaznom zatvora u trajanju dužem od jedne godine, ukoliko je u periodu od pet godina pravosnažno osuđivan na kaznu zatvora u ukupnom trajanju od tri godine ili ukoliko je pravosnažno osuđen na kaznu zatvora za krivično delo protiv čovečnosti i drugih dobara zaštićenih međunarodnim pravom.
-  - (3) Prilikom donošenja odluke o prestanku prava na stalno nastanjenje posebno će se ceniti okolnosti svakog pojedinačnog slučaja uzimajući u obzir pre svega dužinu trajanja prethodnog boravka stranca u Republici Srbiji, lične, porodične okolnosti stranca, kao i veze stranca sa Republikom Srbijom, u odnosu na pretnju koju predstavlja po javni poredak a posebno ozbiljnost učinjenog krivičnog dela.
-  - (4) Ukoliko se rešenje o prestanku prava na stalno nastanjenje donosi iz razloga iz stava (1) tač. 1), 2) i 3) ovog člana, Ministarstvo unutrašnjih poslova će odrediti rok u kome je dužan da napusti Republiku Srbiju koji ne može biti duži od 30 dana. Rešenjem o prestanku stalnog nastanjenja može se izreći i zabrana ulaska u određenom vremenskom periodu.
-  - (5) Na izricanje zabrane shodno se primenjuje član 78. ovog zakona.
-  - (6) O prestanku prava na stalno nastanjenje odlučuje Ministarstvo unutrašnjih poslova.
-  - (7) Protiv rešenja o prestanku prava na stalno nastanjenje stranac može izjaviti žalbu organu koji je doneo odluku u roku od 15 dana od dana prijema rešenja.
-  - (8) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
-  - (9) Žalba odlaže izvršenje rešenja.
-  - (10) O žalbi na rešenje o prestanku prava na stalno nastanjenje odlučuje Vlada.
-  - (11) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor. Pokretanje upravnog spora ne odlaže izvršenje rešenja drugostepenog organa.
+
+<a id="cl72-st2"></a>(2) Stranac predstavlja stvarnu i ozbiljnu pretnju po javni poredak ukoliko je pravosnažno osuđen za krivično delo kaznom zatvora u trajanju dužem od jedne godine, ukoliko je u periodu od pet godina pravosnažno osuđivan na kaznu zatvora u ukupnom trajanju od tri godine ili ukoliko je pravosnažno osuđen na kaznu zatvora za krivično delo protiv čovečnosti i drugih dobara zaštićenih međunarodnim pravom.
+
+<a id="cl72-st3"></a>(3) Prilikom donošenja odluke o prestanku prava na stalno nastanjenje posebno će se ceniti okolnosti svakog pojedinačnog slučaja uzimajući u obzir pre svega dužinu trajanja prethodnog boravka stranca u Republici Srbiji, lične, porodične okolnosti stranca, kao i veze stranca sa Republikom Srbijom, u odnosu na pretnju koju predstavlja po javni poredak a posebno ozbiljnost učinjenog krivičnog dela.
+
+<a id="cl72-st4"></a>(4) Ukoliko se rešenje o prestanku prava na stalno nastanjenje donosi iz razloga iz stava (1) tač. 1), 2) i 3) ovog člana, Ministarstvo unutrašnjih poslova će odrediti rok u kome je dužan da napusti Republiku Srbiju koji ne može biti duži od 30 dana. Rešenjem o prestanku stalnog nastanjenja može se izreći i zabrana ulaska u određenom vremenskom periodu.
+
+<a id="cl72-st5"></a>(5) Na izricanje zabrane shodno se primenjuje član 78. ovog zakona.
+
+<a id="cl72-st6"></a>(6) O prestanku prava na stalno nastanjenje odlučuje Ministarstvo unutrašnjih poslova.
+
+<a id="cl72-st7"></a>(7) Protiv rešenja o prestanku prava na stalno nastanjenje stranac može izjaviti žalbu organu koji je doneo odluku u roku od 15 dana od dana prijema rešenja.
+
+<a id="cl72-st8"></a>(8) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
+
+<a id="cl72-st9"></a>(9) Žalba odlaže izvršenje rešenja.
+
+<a id="cl72-st10"></a>(10) O žalbi na rešenje o prestanku prava na stalno nastanjenje odlučuje Vlada.
+
+<a id="cl72-st11"></a>(11) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor. Pokretanje upravnog spora ne odlaže izvršenje rešenja drugostepenog organa.
 
 ###### Član 73 – Ponovno sticanje prava na stalno nastanjenje
 
@@ -1047,7 +1102,8 @@ o strancima
 - 7) stranac izrazio nameru da podnese zahtev za azil, ali se u roku od 72 sata nije javio u objekat za smeštaj tražilaca azila, Kancelariju za azil nije obavestio o promeni adrese stanovanja ili je samovoljno napustio objekat za smeštaj tražilaca azila pre podnošenja zahteva za azil;
 - 8) strancu kome je pravosnažnom odlukom zahtev za azil odbačen ili odbijen, postupak po podnetom zahtevu za azil obustavljen ili kome je iz zakonom predviđenih razloga prestalo pravo na privremenu zaštitu ili azil, a nije postupio po nalogu za napuštanje teritorije Republike Srbije izrečenog u pravosnažnoj odluci organa koji je rešavao po njegovom zahtevu za azil;
 - 9) strancu izrečena zaštitna mera udaljenja ili mera bezbednosti proterivanja.
-  - (2) U slučaju da su ispunjeni uslovi iz stava (1) tač. 1)–8) ovog člana, nadležni organ nakon sprovedenog postupka donosi rešenje o vraćanju.
+
+<a id="cl74-st2"></a>(2) U slučaju da su ispunjeni uslovi iz stava (1) tač. 1)–8) ovog člana, nadležni organ nakon sprovedenog postupka donosi rešenje o vraćanju.
 
 ###### Član 75 – Načela u postupku vraćanja
 
@@ -1093,7 +1149,9 @@ o strancima
 
 - 1) strancu nije odobren period dobrovoljnog povratka u skladu sa članom 77. stav (7) ovog zakona;
 - 2) stranac nije ispunio obavezu napuštanja Republike Srbije u skladu sa rokom za dobrovoljni povratak određenim prethodnim rešenjem o vraćanju.
-  - (2) Strancu se može izreći zabrana ulaska u Republiku Srbiju u određenom vremenskom periodu i u slučajevima kada:
+
+<a id="cl78-st2"></a>(2) Strancu se može izreći zabrana ulaska u Republiku Srbiju u određenom vremenskom periodu i u slučajevima kada:
+
 - 1) postoji opravdana sumnja da boravak nije korišćen u nameravanu svrhu;
 - 2) stranac krši propise o zapošljavanju i radu stranaca, sprečavanju nereda na sportskim takmičenjima, javnom redu i miru, oružju, zloupotrebi opojnih droga ili poreskim obavezama;
 - 3) je stranac pravosnažno osuđen za krivično delo za koje se goni po službenoj dužnosti ili ako je za takvo krivično delo pokrenut postupak;
@@ -1104,10 +1162,14 @@ o strancima
 - 8) je stranac osuđen na kaznu zatvora zbog krivičnog dela protiv međunarodno zaštićenih prava;
 - 9) ako to zahtevaju razlozi zaštite bezbednosti Republike Srbije i njenih građana;
 - 10) stranac sklopi brak iz koristi.
-  - (3) Dužina zabrane ulaska određuje se uzimajući u obzir sve okolnosti pojedinačnog slučaja i ne izriče se na period duži od pet godina, osim u slučaju da stranac predstavlja ozbiljnu pretnju po bezbednost Republike Srbije i njenih građana.
-  - (4) U putnu ispravu stranca može se utisnuti pečat zabrane ulaska.
-  - (5) Nadležni organ se može uzdržati od izricanja mere zabrane ulaska u pojedinačnim slučajevima iz humanitarnih razloga, a naročito ukoliko postoje okolnosti iz člana 75. st. (1) i (3) ovog zakona.
-  - (6) Izgled pečata zabrane ulaska i način unošenja zabrane ulaska u stranu putnu ispravu propisuje ministar nadležan za unutrašnje poslove.
+
+<a id="cl78-st3"></a>(3) Dužina zabrane ulaska određuje se uzimajući u obzir sve okolnosti pojedinačnog slučaja i ne izriče se na period duži od pet godina, osim u slučaju da stranac predstavlja ozbiljnu pretnju po bezbednost Republike Srbije i njenih građana.
+
+<a id="cl78-st4"></a>(4) U putnu ispravu stranca može se utisnuti pečat zabrane ulaska.
+
+<a id="cl78-st5"></a>(5) Nadležni organ se može uzdržati od izricanja mere zabrane ulaska u pojedinačnim slučajevima iz humanitarnih razloga, a naročito ukoliko postoje okolnosti iz člana 75. st. (1) i (3) ovog zakona.
+
+<a id="cl78-st6"></a>(6) Izgled pečata zabrane ulaska i način unošenja zabrane ulaska u stranu putnu ispravu propisuje ministar nadležan za unutrašnje poslove.
 
 ###### Član 79 – Skraćivanje i ukidanje zabrane ulaska
 
@@ -1136,10 +1198,14 @@ o strancima
 - 1) ne napusti Republiku Srbiju u roku koji mu je određen za dobrovoljni povratak;
 - 2) period za dobrovoljni povratak nije izrečen;
 - 3) je sudskom odlukom izrečena mera bezbednosti proterivanja ili zaštitna mera udaljenja stranca iz zemlje.
-  - (2) Ukoliko se prinudno udaljenje sprovodi iz razloga propisanih u stavu (1) tačka 3) ovog člana, nadležni organ će doneti rešenje o otkazu boravka i zabrani ulaska stranca u Republiku Srbiju u vremenskom trajanju izrečene mere bezbednosti proterivanja ili zaštitne mere udaljenja stranca iz zemlje, i odrediti rok za napuštanje teritorije Republike Srbije koji ne može biti duži od 30 dana. Protiv rešenja iz ovog stava ne može se izjaviti žalba, ali se može pokrenuti upravni spor.
-  - (3) Prinudno udaljenje vrše policijski službenici nadležnog organa ili prihvatilišta za strance u skladu sa svojim ovlašćenjima.
-  - (4) Radi obezbeđenja izvršenja prinudnog udaljenja, strancu se mogu privremeno oduzeti putne i druge isprave, putne karte, kao i imovinske vrednosti u skladu sa odredbama Zakona o policiji.
-  - (5) Ministar nadležan za unutrašnje poslove doneće propis kojim se bliže uređuju uslovi i način sprovođenja prinudnog udaljenja stranca iz Republike Srbije.
+
+<a id="cl81-st2"></a>(2) Ukoliko se prinudno udaljenje sprovodi iz razloga propisanih u stavu (1) tačka 3) ovog člana, nadležni organ će doneti rešenje o otkazu boravka i zabrani ulaska stranca u Republiku Srbiju u vremenskom trajanju izrečene mere bezbednosti proterivanja ili zaštitne mere udaljenja stranca iz zemlje, i odrediti rok za napuštanje teritorije Republike Srbije koji ne može biti duži od 30 dana. Protiv rešenja iz ovog stava ne može se izjaviti žalba, ali se može pokrenuti upravni spor.
+
+<a id="cl81-st3"></a>(3) Prinudno udaljenje vrše policijski službenici nadležnog organa ili prihvatilišta za strance u skladu sa svojim ovlašćenjima.
+
+<a id="cl81-st4"></a>(4) Radi obezbeđenja izvršenja prinudnog udaljenja, strancu se mogu privremeno oduzeti putne i druge isprave, putne karte, kao i imovinske vrednosti u skladu sa odredbama Zakona o policiji.
+
+<a id="cl81-st5"></a>(5) Ministar nadležan za unutrašnje poslove doneće propis kojim se bliže uređuju uslovi i način sprovođenja prinudnog udaljenja stranca iz Republike Srbije.
 
 ###### Član 82 – Nadzor postupka prinudnog udaljenja
 
@@ -1162,11 +1228,16 @@ o strancima
 - 1) nije utvrđen identitet stranca i to ne njegovom krivicom;
 - 2) nije moguće izvršiti prevoz stranca iz Republike Srbije;
 - 3) se pojave ozbiljne poteškoće vezane za psihičko, fizičko ili zdravstveno stanja stranca.
-  - (2) Kada se odlaže prinudno udaljenje za jednog člana porodice, nadležni organ pri donošenju rešenja o odlaganju prinudnog udaljenja ostalih članova porodice uzima u obzir načelo porodičnog jedinstva.
-  - (3) Pri donošenju rešenja o odlaganju prinudnog udaljenja, nadležni organ može da odredi boravak u skladu sa članom 93. ovog zakona.
-  - (4) Stranac kome je prinudno udaljenje odloženo ostvaruje pravo na hitnu medicinsku pomoć u skladu sa odredbama zakona koji uređuje zdravstveno osiguranje, a u slučaju maloletnika i pravo na osnovno obrazovanje.
-  - (5) Strancu kome je odloženo prinudno udaljenje ne prestaje obaveza napuštanja Republike Srbije.
-  - (6) Strancu kome je prinudno udaljenje odloženo izdaje se privremena lična karta za stranca.
+
+<a id="cl84-st2"></a>(2) Kada se odlaže prinudno udaljenje za jednog člana porodice, nadležni organ pri donošenju rešenja o odlaganju prinudnog udaljenja ostalih članova porodice uzima u obzir načelo porodičnog jedinstva.
+
+<a id="cl84-st3"></a>(3) Pri donošenju rešenja o odlaganju prinudnog udaljenja, nadležni organ može da odredi boravak u skladu sa članom 93. ovog zakona.
+
+<a id="cl84-st4"></a>(4) Stranac kome je prinudno udaljenje odloženo ostvaruje pravo na hitnu medicinsku pomoć u skladu sa odredbama zakona koji uređuje zdravstveno osiguranje, a u slučaju maloletnika i pravo na osnovno obrazovanje.
+
+<a id="cl84-st5"></a>(5) Strancu kome je odloženo prinudno udaljenje ne prestaje obaveza napuštanja Republike Srbije.
+
+<a id="cl84-st6"></a>(6) Strancu kome je prinudno udaljenje odloženo izdaje se privremena lična karta za stranca.
 
 ###### Član 85
 
@@ -1201,7 +1272,9 @@ o strancima
 - 1) postoji rizik da stranac neće biti dostupan nadležnom organu radi sprovođenja prinudnog udaljenja,
 - 2) stranac izbegava ili ometa pripremu za vraćanje odnosno prinudno udaljenje.
 - 3) njegov boravak na teritoriji Republike Srbije predstavlja neprihvatljiv bezbednosni rizik za Republiku Srbiju i njene građane, u skladu sa članom 9. ovog zakona.
-  - (3) Rizik da stranac neće biti dostupan nadležnom organu radi sprovođenja prinudnog udaljenja predstavlja postojanje opravdane sumnje da strani državljanin neće dobrovoljno napustiti Republiku Srbiju i postupiti u skladu sa rešenjem o vraćanju. Osnovana sumnja iz ovog stava postoji ukoliko stranac:
+
+<a id="cl87-st3"></a>(3) Rizik da stranac neće biti dostupan nadležnom organu radi sprovođenja prinudnog udaljenja predstavlja postojanje opravdane sumnje da strani državljanin neće dobrovoljno napustiti Republiku Srbiju i postupiti u skladu sa rešenjem o vraćanju. Osnovana sumnja iz ovog stava postoji ukoliko stranac:
+
 - 1) ne poseduje dokumenta za utvrđivanje identiteta;
 - 2) ne sarađuje u postupku vraćanja ili ometa svoje udaljenje;
 - 3) nije dobrovoljno napustio Republiku Srbiju;
@@ -1211,9 +1284,12 @@ o strancima
 - 7) nije poštovao obaveze iz rešenja o obaveznom boravku u određenom mestu;
 - 8) nema rodbinu ili društvene veze u Republici Srbiji;
 - 9) nema sredstava za obezbeđivanje smeštaja, odnosno izdržavanje.
-  - (4) Smatra se da stranac izbegava ili ometa pripreme za vraćanje ili prinudno udaljenje ukoliko njegov identitet ne može da se utvrdi, odnosno ukoliko stranac ne poseduje putnu ispravu.
-  - (5) Izuzetno od stava (1) ovog člana, strancu koji ima zdravstvene ili druge posebne potrebe, obezbediće se drugi odgovarajući smeštaj.
-  - (6) Stranac kome se određuje boravak u prihvatilištu se u najkraćem roku, pisanim putem, na jeziku koji razume ili se opravdano pretpostavlja da ga razume, obaveštava o razlozima za određivanje boravka.
+
+<a id="cl87-st4"></a>(4) Smatra se da stranac izbegava ili ometa pripreme za vraćanje ili prinudno udaljenje ukoliko njegov identitet ne može da se utvrdi, odnosno ukoliko stranac ne poseduje putnu ispravu.
+
+<a id="cl87-st5"></a>(5) Izuzetno od stava (1) ovog člana, strancu koji ima zdravstvene ili druge posebne potrebe, obezbediće se drugi odgovarajući smeštaj.
+
+<a id="cl87-st6"></a>(6) Stranac kome se određuje boravak u prihvatilištu se u najkraćem roku, pisanim putem, na jeziku koji razume ili se opravdano pretpostavlja da ga razume, obaveštava o razlozima za određivanje boravka.
 
 ###### Član 88 – Trajanje boravka u prihvatilištu
 
@@ -1223,9 +1299,12 @@ o strancima
 
 - 1) strancu i dalje nije utvrđen identitet;
 - 2) stranac namerno ometa prinudno udaljenje.
-  - (3) Rešenje o produženju smeštaja stranca u prihvatilištu donosi Ministarstvo unutrašnjih poslova najkasnije 15 dana pre isteka vremena za koje je određen boravak u prihvatilištu.
-  - (4) Ukupno vreme boravka u prihvatilištu ne može biti duže od 180 dana.
-  - (5) Vreme koje je stranac proveo na izdržavanju kazne zatvora ili u pritvoru, ne uračunava se u vreme boravka u prihvatilištu.
+
+<a id="cl88-st3"></a>(3) Rešenje o produženju smeštaja stranca u prihvatilištu donosi Ministarstvo unutrašnjih poslova najkasnije 15 dana pre isteka vremena za koje je određen boravak u prihvatilištu.
+
+<a id="cl88-st4"></a>(4) Ukupno vreme boravka u prihvatilištu ne može biti duže od 180 dana.
+
+<a id="cl88-st5"></a>(5) Vreme koje je stranac proveo na izdržavanju kazne zatvora ili u pritvoru, ne uračunava se u vreme boravka u prihvatilištu.
 
 ###### Član 89 – Otpuštanje iz prihvatilišta
 
@@ -1315,12 +1394,18 @@ o strancima
 - 2) prevoznik koji nije odvezao stranca u skladu sa članom 13. st. (2) i (3) ovog zakona;
 - 3) organizator turističkih ili poslovnih putovanja iz člana 13. stav (4) ovog zakona;
 - 4) poslodavac koji je zaposlio stranca suprotno odredbama ovog zakona ili propisa kojim je uređeno zapošljavanje stranaca.
-  - (5) U slučaju iz stava (4) ovog člana Ministarstvo unutrašnjih poslova rešenjem utvrđuje visinu troškova prinudnog udaljenja stranca, uzimajući u obzir stvarne troškove.
-  - (6) Protiv rešenja iz stava (5) ovog člana nije dozvoljena žalba, ali se može pokrenuti upravni spor.
-  - (7) Naplata troškova prinudnog udaljenja iz stava (4) ovog člana zastareva nakon pet godina, računajući od dana izvršnosti rešenja iz stava (5) ovog člana.
-  - (8) Troškovi koje nije moguće naplatiti na način iz st. (1)–(4) ovog člana, padaju na teret budžeta Republike Srbije.
-  - (9) U troškove prinudnog udaljenja stranca spadaju troškovi nabavke putne isprave zemlje porekla stranca, putne karte za povratak u zemlju porekla stranca, troškovi smeštaja stranca u prihvatilištu za strance, troškovi smeštaja i putovanja policijske pratnje u inostranstvo, kao i drugi troškovi koji mogu nastati u vezi prinudnog udaljenja stranca.
-  - (10) Obrazac potvrde o oduzetim novčanim sredstvima, obrazac potvrde o troškovima prinudnog udaljenja i način izračunavanja troškova prinudnog udaljenja propisuje ministar nadležan za unutrašnje poslove.
+
+<a id="cl94-st5"></a>(5) U slučaju iz stava (4) ovog člana Ministarstvo unutrašnjih poslova rešenjem utvrđuje visinu troškova prinudnog udaljenja stranca, uzimajući u obzir stvarne troškove.
+
+<a id="cl94-st6"></a>(6) Protiv rešenja iz stava (5) ovog člana nije dozvoljena žalba, ali se može pokrenuti upravni spor.
+
+<a id="cl94-st7"></a>(7) Naplata troškova prinudnog udaljenja iz stava (4) ovog člana zastareva nakon pet godina, računajući od dana izvršnosti rešenja iz stava (5) ovog člana.
+
+<a id="cl94-st8"></a>(8) Troškovi koje nije moguće naplatiti na način iz st. (1)–(4) ovog člana, padaju na teret budžeta Republike Srbije.
+
+<a id="cl94-st9"></a>(9) U troškove prinudnog udaljenja stranca spadaju troškovi nabavke putne isprave zemlje porekla stranca, putne karte za povratak u zemlju porekla stranca, troškovi smeštaja stranca u prihvatilištu za strance, troškovi smeštaja i putovanja policijske pratnje u inostranstvo, kao i drugi troškovi koji mogu nastati u vezi prinudnog udaljenja stranca.
+
+<a id="cl94-st10"></a>(10) Obrazac potvrde o oduzetim novčanim sredstvima, obrazac potvrde o troškovima prinudnog udaljenja i način izračunavanja troškova prinudnog udaljenja propisuje ministar nadležan za unutrašnje poslove.
 
 ### VII. PUTNE ISPRAVE ZA STRANCE
 
@@ -1341,7 +1426,8 @@ o strancima
 - 1) mu je prestalo državljanstvo Republike Srbije – za odlazak u inostranstvo;
 - 2) je izgubio stranu putnu ispravu ili je na drugi način ostao bez nje, a država čiji je državljanin nema svoje diplomatsko ili konzularno predstavništvo u Republici Srbiji, niti njene interese zastupa druga država – za odlazak u inostranstvo;
 - 3) se prinudno udaljava – za odlazak u inostranstvo.
-  - (2) Putni list za stranca može da se izda i drugom strancu ako za to postoje opravdani razlozi.
+
+<a id="cl97-st2"></a>(2) Putni list za stranca može da se izda i drugom strancu ako za to postoje opravdani razlozi.
 
 ###### Član 98 – Nadležnost za izdavanje putnog lista za stranca
 
@@ -1349,8 +1435,10 @@ o strancima
 
 - 1) u slučaju iz člana 97. stav (1) ovog zakona – nadležni organ;
 - 2) u slučajevima iz člana 97. stav (2) ovog zakona – nadležni organ ili diplomatsko-konzularno predstavništvo uz prethodnu saglasnost Ministarstva unutrašnjih poslova.
-  - (2) Putni list za stranca izdaje se sa rokom važenja do 30 dana.
-  - (3) Izgled obrasca i postupak izdavanja putnog lista za stranca propisuje ministar nadležan za unutrašnje poslove.
+
+<a id="cl98-st2"></a>(2) Putni list za stranca izdaje se sa rokom važenja do 30 dana.
+
+<a id="cl98-st3"></a>(3) Izgled obrasca i postupak izdavanja putnog lista za stranca propisuje ministar nadležan za unutrašnje poslove.
 
 ###### Član 99 – Odbijanje zahteva za izdavanje putne isprave za stranca
 
@@ -1361,14 +1449,22 @@ o strancima
 - 3) ako nije izmirio svoju dospelu imovinskopravnu obavezu za koju postoji pravosnažno rešenje, na zahtev nadležnog suda;
 - 4) ako to zahtevaju razlozi zaštite javnog poretka ili bezbednosti Republike Srbije;
 - 5) ako to nalažu međunarodne obaveze Republike Srbije.
-  - (2) Putni list za stranca iz člana 97. stav (1) tačka 3) može se izdati iako postoje smetnje iz stava (1) tač. 1)–4) ovog člana.
-  - (3) Protiv rešenja o odbijanju zahteva za izdavanje putne isprave za stranca iz člana 96. i 97. ovog zakona stranac može izjaviti žalbu organu koji je doneo odluku u roku od osam dana od dana prijema odluke.
-  - (4) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
-  - (5) O žalbi na rešenje o odbijanju zahteva za izdavanje putne isprave iz čl. 96. i 97. odlučuje Ministarstvo unutrašnjih poslova ili ministarstvo nadležno za spoljne poslove, u zavisnosti od organa koji je doneo odluku iz stava (1) ovog člana.
-  - (6) Žalba ne odlaže izvršenje rešenja.
-  - (7) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor.
-  - (8) Iz razloga predviđenih u stavu (1) ovog člana, strancu kome je već izdata putna isprava za strance ista se može privremeno oduzeti, o čemu se izdaje potvrda.
-  - (9) Nadležni organ će privremeno oduzetu putnu ispravu za stranca vratiti strancu kad prestanu razlozi iz stava (1) ovog člana.
+
+<a id="cl99-st2"></a>(2) Putni list za stranca iz člana 97. stav (1) tačka 3) može se izdati iako postoje smetnje iz stava (1) tač. 1)–4) ovog člana.
+
+<a id="cl99-st3"></a>(3) Protiv rešenja o odbijanju zahteva za izdavanje putne isprave za stranca iz člana 96. i 97. ovog zakona stranac može izjaviti žalbu organu koji je doneo odluku u roku od osam dana od dana prijema odluke.
+
+<a id="cl99-st4"></a>(4) Žalba se podnosi u pisanoj formi, na srpskom jeziku, uz plaćanje propisane takse.
+
+<a id="cl99-st5"></a>(5) O žalbi na rešenje o odbijanju zahteva za izdavanje putne isprave iz čl. 96. i 97. odlučuje Ministarstvo unutrašnjih poslova ili ministarstvo nadležno za spoljne poslove, u zavisnosti od organa koji je doneo odluku iz stava (1) ovog člana.
+
+<a id="cl99-st6"></a>(6) Žalba ne odlaže izvršenje rešenja.
+
+<a id="cl99-st7"></a>(7) Protiv rešenja donetog u drugostepenom postupku može se pokrenuti upravni spor.
+
+<a id="cl99-st8"></a>(8) Iz razloga predviđenih u stavu (1) ovog člana, strancu kome je već izdata putna isprava za strance ista se može privremeno oduzeti, o čemu se izdaje potvrda.
+
+<a id="cl99-st9"></a>(9) Nadležni organ će privremeno oduzetu putnu ispravu za stranca vratiti strancu kad prestanu razlozi iz stava (1) ovog člana.
 
 ### VIII. ISPRAVE ZA DOKAZIVANJE IDENTITETA
 
@@ -1495,8 +1591,10 @@ o strancima
 - 1) je stekao državljanstvo Republike Srbije;
 - 2) se iseljava iz Republike Srbije;
 - 3) mu je prestalo pravo na stalno nastanjenje .
-  - (2) Stranac je dužan da o nestanku lične karte za stranca ili privremene lične karte za stranca bez odlaganja obavesti nadležni organ, koji rešenjem proglašava ličnu kartu za stranca ili privremenu ličnu kartu za stranca nevažećom i isto oglašava na zvaničnoj veb prezentaciji Ministarstva unutrašnjih poslova.
-  - (3) Protiv rešenja o proglašavanju nevažećom lične karte za stranca ili privremene lične karte za stranca nije dopuštena žalba, ali se može pokrenuti upravni spor.
+
+<a id="cl108-st2"></a>(2) Stranac je dužan da o nestanku lične karte za stranca ili privremene lične karte za stranca bez odlaganja obavesti nadležni organ, koji rešenjem proglašava ličnu kartu za stranca ili privremenu ličnu kartu za stranca nevažećom i isto oglašava na zvaničnoj veb prezentaciji Ministarstva unutrašnjih poslova.
+
+<a id="cl108-st3"></a>(3) Protiv rešenja o proglašavanju nevažećom lične karte za stranca ili privremene lične karte za stranca nije dopuštena žalba, ali se može pokrenuti upravni spor.
 
 ###### Član 109 – Obaveze stranca u slučaju nestanka dozvole za privremeni boravak i jedinstvene dozvole
 
@@ -1551,8 +1649,10 @@ o strancima
 - 1) neophodno za sprovođenje postupaka i poslova predviđenih ovim zakonom;
 - 2) neophodno radi zaštite javnog poretka ili bezbednosti Republike Srbije;
 - 3) predviđeno zakonom ili međunarodnim ugovorom.
-  - (2) Obrada podataka o ličnosti stranaca i državljana Republike Srbije koji se dovode u vezu sa stranim državljaninom vrši se u skladu sa odredbama zakona kojim se uređuju evidencija i obrada podataka u oblasti unutrašnjih poslova.
-  - (3) Osnov obrade podataka o ličnosti su odredbe ovog zakona.
+
+<a id="cl113-st2"></a>(2) Obrada podataka o ličnosti stranaca i državljana Republike Srbije koji se dovode u vezu sa stranim državljaninom vrši se u skladu sa odredbama zakona kojim se uređuju evidencija i obrada podataka u oblasti unutrašnjih poslova.
+
+<a id="cl113-st3"></a>(3) Osnov obrade podataka o ličnosti su odredbe ovog zakona.
 
 ###### Član 114 – Svrha obrade podataka o ličnosti
 
@@ -1573,17 +1673,26 @@ o strancima
 - 9) prijavi nestalih i pronađenih isprava za dokazivanje identiteta u skladu sa ovim zakonom;
 - 10) prijavi nestalih i pronađenih nacionalnih putnih i drugih isprava stranaca;
 - 11) odbijenim i izdatim vizama na graničnom prelazu, o poništenim, ukinutim i produženim vizama.
-  - (2) Na pitanja koja se odnose na evidencije i obradu podataka koje se vode u skladu sa stavom (1) ovog člana, kao i na sadržinu tih evidencija, ažuriranje i brisanje, rokove čuvanja i mere zaštite podataka primenjuju se propisi o evidencijama i obradi podataka i u oblasti unutrašnjih poslova.
-  - (3) Ministarstvo nadležno za spoljne poslove, u svrhu obavljanja poslova utvrđenih ovim zakonom, a u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti, može da prikuplja i obrađuje podatke o ličnosti stranca i sa njim povezanih fizičkih i pravnih lica i o tome vodi evidencije koje sadrže sledeće podatke:
+
+<a id="cl115-st2"></a>(2) Na pitanja koja se odnose na evidencije i obradu podataka koje se vode u skladu sa stavom (1) ovog člana, kao i na sadržinu tih evidencija, ažuriranje i brisanje, rokove čuvanja i mere zaštite podataka primenjuju se propisi o evidencijama i obradi podataka i u oblasti unutrašnjih poslova.
+
+<a id="cl115-st3"></a>(3) Ministarstvo nadležno za spoljne poslove, u svrhu obavljanja poslova utvrđenih ovim zakonom, a u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti, može da prikuplja i obrađuje podatke o ličnosti stranca i sa njim povezanih fizičkih i pravnih lica i o tome vodi evidencije koje sadrže sledeće podatke:
+
 - 1) evidencija o vizama (ime i prezime stranca; prezime pri rođenju; datum rođenja; mesto i država rođenja; pol stranca; fotografija stranca; državljanstvo; ime i prezime roditelja; adresa stranca u inostranstvu; telefonski broj; elektronska adresa stranca; vrsta, broj i rok važenja strane putne isprave; zanimanje, naziv i adresa poslodavca u inostranstvu; naziv i adresa obrazovne ustanove u inostranstvu koju stranac pohađa; da li u slučaju tranzita stranac poseduje dozvolu za ulazak u treću državu; da li u putnoj ispravi ima dozvolu za povratak u državu boravka ako to nije zemlja njegovog porekla; prethodni boravci u Republici Srbiji; datum dolaska i odlaska iz Republike Srbije; prevozno sredstvo kojim stranac dolazi u Republiku Srbiju; ime i prezime, datum, mesto, država rođenja i državljanstvo supružnika, vanbračnog partnera i dece stranca; ime, prezime, adresa, državljanstvo, telefonski broj, matični ili evidencijski broj pozivara i razlog pozivanja stranca u Republiku Srbiju; naziv, sedište, matični broj, poreski identifikacioni broj, ime, prezime i matični broj odgovornog lica u pravnom licu koje poziva stranca u posetu i razlog pozivanja stranca u Republiku Srbiju; broj i naziv organa koji vrši overu garantnog pisma, datum overe garantnog pisma; serijski brojevi drugih viza koje su izdate u poslednje tri godine i važnost tih viza; mesto i datum podnošenja zahteva za vizu; vrsta vize koja se traži; broj traženih ulazaka; serijski broj vize; period važenja vize; broj dana boravka; svrha putovanja; datum i razlog odbijanja vize; datum, razlog i naziv organa koji je poništio ili ukinuo vizu);
 - 2) o izdatim putnim listovima za strance (ime i prezime stranca, prezime pri rođenju, datum rođenja, mesto i država rođenja, pol stranca, državljanstvo, ime i prezime supružnika ili vanbračnog partnera stranca; ime i prezime roditelja; adresa stranca u inostranstvu, adresa stranca u Republici Srbiji, telefonski broj, elektronska adresa stranca, fotografija stranca, serijski broj, datum izdavanja i rok važenja putnog lista za strance i organ koji ga je izdao);
 - 3) o izdatim posebnim ličnim kartama za strance (prezime i ime stranca, datum rođenja, mesto i država rođenja, fotografija, pol, državljanstvo, vrsta, broj i rok važenja putne isprave, datum prelaska državne granice, zvanje nosioca posebne lične karte u okviru strane diplomatske misije, naziv diplomatske misije, adresa boravka u Republici Srbiji, vrsta, registarski broj, serijski broj, datum izdavanja i rok važenja posebne lične karte za stranca).
-  - (4) Podaci iz evidencija o vizama iz stava (3) tačka 1) ovog člana se obrađuju i vode elektronski, u nacionalnom Viznom informacionom sistemu.
-  - (5) Rok čuvanja podataka iz evidencija iz stava (3) ovog člana je pet godina.
-  - (6) Organ nadležan za upravljanje migracijama u Republici Srbiji u svrhu sprovođenja programa dobrovoljnog povratka stranca, a u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti može da prikuplja i obrađuje podatke o ličnosti stranca i sa njim povezanih fizičkih i pravnih lica i o tome vodi evidenciju koja sadrži sledeće podatke: ime i prezime stranca; prezime pri rođenju; datum rođenja; mesto i država rođenja; pol stranca; fotografija stranca; državljanstvo; ime i prezime roditelja; vrsta, broj i rok važenja strane putne isprave; boravište stranca u Republici Srbiji; ime i prezime, telefon i elektronska adresa staratelja stranca ako ima postavljenog staratelja; datum i evidencioni broj prijave za dobrovoljni povratak; ime i prezime, datum rođenja supružnika ili vanbračnog partnera i dece stranca koji sa njim učestvuju u programu dobrovoljnog povratka; datum i mesto dobrovoljnog odlaska stranca; adresa stranca u zemlji dobrovoljnog povratka.
-  - (7) Zahtevi stranca za ostvarivanje nekog od prava propisanih ovim zakonom i dokumenta koja stranac podnosi u tom postupku čuvaju se za tekuću i prethodne dve godine, nakon čega se uništavaju, izuzev zahteva za stalno nastanjenje stranca koji se čuva trajno.
-  - (8) Ministarstvo unutrašnjih poslova, ministarstvo nadležno za spoljne poslove i organ nadležan za upravljanje migracijama su rukovaoci podataka koje obrađuju u svojim evidencijama.
-  - (9) Državni organ nadležan za poslove bezbednosti Republike Srbije i njenih građana korisnik je podataka iz evidencija koje se vode u skladu sa ovim zakonom.
+
+<a id="cl115-st4"></a>(4) Podaci iz evidencija o vizama iz stava (3) tačka 1) ovog člana se obrađuju i vode elektronski, u nacionalnom Viznom informacionom sistemu.
+
+<a id="cl115-st5"></a>(5) Rok čuvanja podataka iz evidencija iz stava (3) ovog člana je pet godina.
+
+<a id="cl115-st6"></a>(6) Organ nadležan za upravljanje migracijama u Republici Srbiji u svrhu sprovođenja programa dobrovoljnog povratka stranca, a u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti može da prikuplja i obrađuje podatke o ličnosti stranca i sa njim povezanih fizičkih i pravnih lica i o tome vodi evidenciju koja sadrži sledeće podatke: ime i prezime stranca; prezime pri rođenju; datum rođenja; mesto i država rođenja; pol stranca; fotografija stranca; državljanstvo; ime i prezime roditelja; vrsta, broj i rok važenja strane putne isprave; boravište stranca u Republici Srbiji; ime i prezime, telefon i elektronska adresa staratelja stranca ako ima postavljenog staratelja; datum i evidencioni broj prijave za dobrovoljni povratak; ime i prezime, datum rođenja supružnika ili vanbračnog partnera i dece stranca koji sa njim učestvuju u programu dobrovoljnog povratka; datum i mesto dobrovoljnog odlaska stranca; adresa stranca u zemlji dobrovoljnog povratka.
+
+<a id="cl115-st7"></a>(7) Zahtevi stranca za ostvarivanje nekog od prava propisanih ovim zakonom i dokumenta koja stranac podnosi u tom postupku čuvaju se za tekuću i prethodne dve godine, nakon čega se uništavaju, izuzev zahteva za stalno nastanjenje stranca koji se čuva trajno.
+
+<a id="cl115-st8"></a>(8) Ministarstvo unutrašnjih poslova, ministarstvo nadležno za spoljne poslove i organ nadležan za upravljanje migracijama su rukovaoci podataka koje obrađuju u svojim evidencijama.
+
+<a id="cl115-st9"></a>(9) Državni organ nadležan za poslove bezbednosti Republike Srbije i njenih građana korisnik je podataka iz evidencija koje se vode u skladu sa ovim zakonom.
 
 ###### Član 116 – Saradnja državnih organa
 
@@ -1597,12 +1706,18 @@ o strancima
 - 2) državnog organa nadležnog za zaštitu bezbednosti Republike Srbije, u svrhu zaštite bezbednosti Republike Srbije i njenih građana;
 - 3) organizacije nadležne za poslove zapošljavanja, u svrhu primene propisa o zapošljavanju stranaca;
 - 4) organa nadležnog za upravljanje migracijama, u svrhu uključivanja stranca u program podrške dobrovoljnom povratku.
-  - (2) U skladu sa stavom (1) tačka 1) ovog člana, Ministarstvo unutrašnjih poslova preuzima podatke o podnetim zahtevima za vizu u diplomatsko-konzularnim predstavništvima i, u skladu sa članom 29. ovog zakona, vrši provere po podnetom zahtevu i daje prethodnu saglasnost, dok ministarstvo nadležno za spoljne poslove, u skladu sa članom 29. stav (1) ovog zakona, vrši provere kroz evidencije propisane članom 115. stav (1) tač. 1), 2), 3), 4) i 5) ovog zakona.
-  - (3) U skladu sa stavom (1) tačka 2) ovog člana organ nadležan za poslove zaštite bezbednosti Republike Srbije i njenih građana preuzima podatke iz evidencija koje se vode na osnovu ovog zakona.
-  - (4) U skladu sa stavom (1) tačka 3) ovog člana organizacija nadležna za poslove zapošljavanja od Ministarstva unutrašnjih poslova preuzima podatke o odobrenom privremenom boravku ili stalnom nastanjenju stranca, odnosno jedinstvenim dozvolama, dok Ministarstvo unutrašnjih poslova preuzima podatke o proceni ispunjenosti uslova za izdavanje jedinstvene dozvole, u skladu sa zakonom.
-  - (5) U skladu sa stavom (1) tač. 4) ovog člana organ nadležan za upravljanje migracijama od Ministarstva unutrašnjih poslova preuzima podatke o strancima kojima je doneto rešenje o vraćanju, dok Ministarstvo unutrašnjih poslova preuzima podatke o strancima koji se uključuju u program podrške dobrovoljnog povratka.
-  - (6) Organi iz stava (1) ovog člana obavezni su da obezbede zaštitu podataka o ličnosti stranca i sa njim povezanih fizičkih i pravnih lica iz evidencija od slučajnog ili neovlašćenog pristupa, korišćenja, obrade i prosleđivanja, u skladu sa zakonom.
-  - (7) Podaci iz evidencija mogu se koristiti za statističke, naučne i istraživačke svrhe, bez oznake identiteta lica na koga se podaci odnose, u skladu sa zakonom.
+
+<a id="cl117-st2"></a>(2) U skladu sa stavom (1) tačka 1) ovog člana, Ministarstvo unutrašnjih poslova preuzima podatke o podnetim zahtevima za vizu u diplomatsko-konzularnim predstavništvima i, u skladu sa članom 29. ovog zakona, vrši provere po podnetom zahtevu i daje prethodnu saglasnost, dok ministarstvo nadležno za spoljne poslove, u skladu sa članom 29. stav (1) ovog zakona, vrši provere kroz evidencije propisane članom 115. stav (1) tač. 1), 2), 3), 4) i 5) ovog zakona.
+
+<a id="cl117-st3"></a>(3) U skladu sa stavom (1) tačka 2) ovog člana organ nadležan za poslove zaštite bezbednosti Republike Srbije i njenih građana preuzima podatke iz evidencija koje se vode na osnovu ovog zakona.
+
+<a id="cl117-st4"></a>(4) U skladu sa stavom (1) tačka 3) ovog člana organizacija nadležna za poslove zapošljavanja od Ministarstva unutrašnjih poslova preuzima podatke o odobrenom privremenom boravku ili stalnom nastanjenju stranca, odnosno jedinstvenim dozvolama, dok Ministarstvo unutrašnjih poslova preuzima podatke o proceni ispunjenosti uslova za izdavanje jedinstvene dozvole, u skladu sa zakonom.
+
+<a id="cl117-st5"></a>(5) U skladu sa stavom (1) tač. 4) ovog člana organ nadležan za upravljanje migracijama od Ministarstva unutrašnjih poslova preuzima podatke o strancima kojima je doneto rešenje o vraćanju, dok Ministarstvo unutrašnjih poslova preuzima podatke o strancima koji se uključuju u program podrške dobrovoljnog povratka.
+
+<a id="cl117-st6"></a>(6) Organi iz stava (1) ovog člana obavezni su da obezbede zaštitu podataka o ličnosti stranca i sa njim povezanih fizičkih i pravnih lica iz evidencija od slučajnog ili neovlašćenog pristupa, korišćenja, obrade i prosleđivanja, u skladu sa zakonom.
+
+<a id="cl117-st7"></a>(7) Podaci iz evidencija mogu se koristiti za statističke, naučne i istraživačke svrhe, bez oznake identiteta lica na koga se podaci odnose, u skladu sa zakonom.
 
 ### XII. NADZOR
 
@@ -1619,11 +1734,16 @@ o strancima
 - 1) koje na teritoriju Republike Srbije doveze stranca ili odbije da ga odveze sa graničnog prelaza ili iz Republike Srbije, suprotno odredbi člana 13. st. (1) i (2) ovog zakona;
 - 2) koje ne osigura da stranac koji, u njegovoj organizaciji, odnosno po osnovu pozivnog pisma dođe u Republiku Srbiju, boravi u zemlji u skladu sa odredbama ovog zakona i ne preduzme mere kojima predupređuje nezakonit boravak stranca nakon ulaska u Republiku Srbiju (član 13a stav (1) ovog zakona);
 - 3) koje ne preduzme mere i radnje koje se odnose na obezbeđivanje uslova za zakonit boravak i rad stranca u Republici Srbiji, a na osnovu čijeg pozivnog pisma je stranac ušao u Republiku Srbiju sa vizom za duži boravak po osnovu zaposlenja (član 13a stav (3) ovog zakona).
-  - (2) Za prekršaj iz stava (1) ovog člana, novčanom kaznom od 50.000 do 150.000 dinara, kazniće se i odgovorno lice u pravnom licu.
-  - (3) Novčanom kaznom od 100.000 do 500.000 dinara kazniće se preduzetnik za prekršaj iz stava (1) ovog člana.
-  - (4) Uz kaznu za prekršaj iz stava (1) tačka 1) ovog člana, učiniocu se može izreći i zaštitna mera zabrane obavljanja delatnosti međunarodnog prevoza putnika u vazdušnom, drumskom, vodnom ili železničkom saobraćaju, a za prekršaj iz stava (1) tačka 2) ovog člana, zaštitna mera zabrane organizovanja međunarodnih turističkih ili poslovnih putovanja.
-  - (5) Uz kaznu za prekršaj iz stava (1) tačka 3) ovog člana, pozivaru se može izreći i zaštitna mera zabrane obavljanja delatnosti.
-  - (6) Novčanom kaznom od 50.000 do 150.000 dinara kazniće se fizičko lice za prekršaj iz stava (1) tačka 3) ovog člana.
+
+<a id="cl119-st2"></a>(2) Za prekršaj iz stava (1) ovog člana, novčanom kaznom od 50.000 do 150.000 dinara, kazniće se i odgovorno lice u pravnom licu.
+
+<a id="cl119-st3"></a>(3) Novčanom kaznom od 100.000 do 500.000 dinara kazniće se preduzetnik za prekršaj iz stava (1) ovog člana.
+
+<a id="cl119-st4"></a>(4) Uz kaznu za prekršaj iz stava (1) tačka 1) ovog člana, učiniocu se može izreći i zaštitna mera zabrane obavljanja delatnosti međunarodnog prevoza putnika u vazdušnom, drumskom, vodnom ili železničkom saobraćaju, a za prekršaj iz stava (1) tačka 2) ovog člana, zaštitna mera zabrane organizovanja međunarodnih turističkih ili poslovnih putovanja.
+
+<a id="cl119-st5"></a>(5) Uz kaznu za prekršaj iz stava (1) tačka 3) ovog člana, pozivaru se može izreći i zaštitna mera zabrane obavljanja delatnosti.
+
+<a id="cl119-st6"></a>(6) Novčanom kaznom od 50.000 do 150.000 dinara kazniće se fizičko lice za prekršaj iz stava (1) tačka 3) ovog člana.
 
 ###### Član 120 – Pružaoci usluga smeštaja
 
@@ -1632,9 +1752,12 @@ o strancima
 - 1) od 5.000 do 150.000 dinara za fizičko lice;
 - 2) od 50.000 do 2.000.000 dinara za pravno lice;
 - 3) od 10.000 do 500.000 dinara za preduzetnika.
-  - (2) Za prekršaj iz stava (1) ovog člana, novčanom kaznom od 5.000 do 150.000 dinara, kazniće se i odgovorno lice u pravnom licu.
-  - (3) Uz kaznu za prekršaj iz stava (1) ovog člana, učiniocu se može izreći i zaštitna mera zabrane obavljanja delatnosti pružanja usluga smeštaja strancima.
-  - (4) Novčanom kaznom u iznosu od 5.000 do 150.000 dinara kazniće se stranac koji nadležnom organu u roku od 24 časa od ulaska u Republiku Srbiju, odnosno od dana promene boravišta ne izvrši prijavu boravišta (član 111. stav (3) ovog zakona).
+
+<a id="cl120-st2"></a>(2) Za prekršaj iz stava (1) ovog člana, novčanom kaznom od 5.000 do 150.000 dinara, kazniće se i odgovorno lice u pravnom licu.
+
+<a id="cl120-st3"></a>(3) Uz kaznu za prekršaj iz stava (1) ovog člana, učiniocu se može izreći i zaštitna mera zabrane obavljanja delatnosti pružanja usluga smeštaja strancima.
+
+<a id="cl120-st4"></a>(4) Novčanom kaznom u iznosu od 5.000 do 150.000 dinara kazniće se stranac koji nadležnom organu u roku od 24 časa od ulaska u Republiku Srbiju, odnosno od dana promene boravišta ne izvrši prijavu boravišta (član 111. stav (3) ovog zakona).
 
 ###### Član 121 – Kršenje propisa u vezi sa ulaskom i zadržavanjem
 
@@ -1645,9 +1768,12 @@ o strancima
 - 3) uđe ili boravi u Republici Srbiji, a izrečena mu je zabrana ulaska (čl. 39, 66, 72. i 78. ovog zakona);
 - 4) napusti prihvatilište bez odobrenja ili se ne pridržava kućnog reda i pravila boravka u prihvatilištu (član 91. stav (1) ovog zakona);
 - 5) napusti mesto obaveznog boravka koje mu je odredio nadležni organ ili se redovno ne javlja nadležnom organu (član 93. ovog zakona).
-  - (2) Uz kaznu za prekršaj iz stava (1) ovog člana strancu se može izreći i zaštitna mera udaljenja stranca sa teritorije Republike Srbije.
-  - (3) Kaznom zatvora do 60 dana zatvora i novčanom kaznom u iznosu od 50.000 do 150.000 dinara kazniće se za prekršaj fizičko lice koje pomogne ili pokuša da pomogne stranom državljaninu da nezakonito uđe u Republiku Srbiju, tranzitira preko teritorije Republike Srbije ili da nezakonito boravi na teritoriji Republike Srbije (član 14. stav (2) ovog zakona).
-  - (4) Uz kaznu za prekršaj iz stava (3) ovog člana učiniocu se može izreći zaštitna mera oduzimanje predmeta.
+
+<a id="cl121-st2"></a>(2) Uz kaznu za prekršaj iz stava (1) ovog člana strancu se može izreći i zaštitna mera udaljenja stranca sa teritorije Republike Srbije.
+
+<a id="cl121-st3"></a>(3) Kaznom zatvora do 60 dana zatvora i novčanom kaznom u iznosu od 50.000 do 150.000 dinara kazniće se za prekršaj fizičko lice koje pomogne ili pokuša da pomogne stranom državljaninu da nezakonito uđe u Republiku Srbiju, tranzitira preko teritorije Republike Srbije ili da nezakonito boravi na teritoriji Republike Srbije (član 14. stav (2) ovog zakona).
+
+<a id="cl121-st4"></a>(4) Uz kaznu za prekršaj iz stava (3) ovog člana učiniocu se može izreći zaštitna mera oduzimanje predmeta.
 
 ###### Član 122 – Nezakonit boravak i legitimisanje
 
@@ -1659,7 +1785,8 @@ o strancima
 - 2) nezakonito boravi u Republici Srbiji (član 74. stav (1) ovog zakona);
 - 3) odbije da pokaže policijskom službeniku nadležnog organa ispravu o identitetu (član 101. stav (1) ovog zakona);
 - 4) prepusti svoj lični dokument drugoj osobi na korišćenje, ili koristi nevažeći lični dokument, ili koristi tuđi lični dokument kao svoj (član 101. stav (2) ovog zakona).
-  - (2) Uz kaznu za prekršaj iz stava (1) ovog člana strancu se može izreći i zaštitna mera udaljenja stranca sa teritorije Republike Srbije.
+
+<a id="cl122-st2"></a>(2) Uz kaznu za prekršaj iz stava (1) ovog člana strancu se može izreći i zaštitna mera udaljenja stranca sa teritorije Republike Srbije.
 
 ###### Član 123 – Kršenje propisa u vezi sa odobrenim boravkom
 
@@ -1686,9 +1813,7 @@ o strancima
 
 <a id="cl124-st2"></a>(2) Vlada će, na predlog ministra unutrašnjih poslova, u slučaju utvrđivanja posebnih okolnosti koje se odnose na nezakonito prisustvo većeg broja stranih državljana na teritoriji Republike Srbije, a koje nije moguće vratiti u zemlju porekla zbog primene principa zabrane vraćanja ili koji ne mogu da napuste Republiku Srbiju zbog okolnosti koje ne zavise od njih, doneti uredbu kojom se uređuje njihovo tolerisano prisustvo na teritoriji Republike Srbije sa ograničenim rokom primene.
 
-<a id="cl124-st3"></a>(3) Brisan je (vidi član 16. Zakona - 31/2019-7)
-
-<a id="cl124-st4"></a>(3) Ministar nadležan za unutrašnje poslove će u roku od šest meseci od dana stupanja na snagu ovog zakona doneti propise o:
+<a id="cl124-st3"></a>(3) Ministar nadležan za unutrašnje poslove će u roku od šest meseci od dana stupanja na snagu ovog zakona doneti propise o:
 
 - 1) izgledu obrasca o odbijanju ulaska u Republiku Srbiju, izgledu obrasca o odobrenju ulaska u Republiku Srbiju i načinu unosa podatka o odbijanju ulaska u putnu ispravu stranca iz člana 15. stav (5) ovog zakona;
 - 2) izgledu obrasca o odbijanju zahteva za vizu na graničnom prelazu iz člana 34. stav (7) ovog zakona;
@@ -1702,14 +1827,17 @@ o strancima
 - 10) izgledu obrasca i postupku izdavanja putnog lista za stranca iz člana 98. stav (3) ovog zakona;
 - 11) izgledu obrasca i postupku izdavanja lične karte za stranca i privremene lične karte za stranca iz člana 104. stav (7) ovog zakona;
 - 12) izgledu obrasca prijave boravišta stranca, načinu prijavljivanja boravišta stranca, adrese stanovanja, promene adrese stanovanja, prijave i odjave prebivališta stranca iz člana 111. stav (6) ovog zakona.
-  - (4) Ministar nadležan za spoljne poslove će u roku od šest meseci od dana stupanja na snagu ovog zakona doneti propis o:
+
+<a id="cl124-st4"></a>(4) Ministar nadležan za spoljne poslove će u roku od šest meseci od dana stupanja na snagu ovog zakona doneti propis o:
+
 - 1) izgledu obrasca za unošenje vize i načinu unošenja vize u obrazac iz člana 24. stav (4) ovog zakona;
 - 2) izgledu obrasca zahteva za vizu i izgledu štambilja kojim se potvrđuje prijem zahteva za vizu iz člana 25. stav (9) ovog zakona;
 - 3) izgledu i načinu unošenja nalepnice vize u stranu putnu ispravu iz člana 32. stav (3) ovog zakona;
 - 4) izgledu obrasca o odbijanju zahteva za vizu iz člana 36. stav (5) ovog zakona;
 - 5) izgledu obrasca o ukidanju ili poništavanju vize, kao i načinu poništavanja i ukidanja vize iz člana 37. stav (7) ovog zakona;
 - 6) izgledu obrasca i postupku izdavanja posebne lične karte iz člana 104. stav (7) ovog zakona.
-  - (5) Ministar nadležan za unutrašnje poslove će, uz saglasnost rukovodioca državnog organa nadležnog za zaštitu bezbednosti Republike Srbije i njenih građana, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis kojim se uređuju bliži uslovi i način sprovođenja predloga za izricanje zabrane ulaska stranca i nadzora i kontrole stranca prilikom ulaska i kretanja preko teritorije Republike Srbije iz člana 115. stav (1) tačka 5) ovog zakona.
+
+<a id="cl124-st5"></a>(5) Ministar nadležan za unutrašnje poslove će, uz saglasnost rukovodioca državnog organa nadležnog za zaštitu bezbednosti Republike Srbije i njenih građana, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis kojim se uređuju bliži uslovi i način sprovođenja predloga za izricanje zabrane ulaska stranca i nadzora i kontrole stranca prilikom ulaska i kretanja preko teritorije Republike Srbije iz člana 115. stav (1) tačka 5) ovog zakona.
 
 ###### Član 125
 
@@ -1755,11 +1883,14 @@ o strancima
 - 2) bližim uslovima za odobravanje stalnog nastanjenja i izgledu zahteva za odobrenje stalnog nastanjenja iz člana 28. stav (6) ovog zakona;
 - 3) bližim uslovima za podnošenje zahteva za odobrenje stalnog nastanjenja elektronskim putem iz člana 31. stav (3) ovog zakona.
 - 4) o obrascu potvrde o oduzetim novčanim sredstvima, obrascu potvrde o troškovima prinudnog udaljenja i načinu izračunavanja troškova prinudnog udaljenja iz člana 36. stav (10) ovog zakona.
-  - (3) Ministar nadležan za spoljne poslove će, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis o izgledu obrasca vize u elektronskom formatu i bliže uslove za izdavanje vize u elektronskom formatu iz člana 8. stav (5) ovog zakona.
-  - (4) Ministar nadležan za unutrašnje poslove, ministar nadležan za poslove zapošljavanja i ministar nadležan za spoljne poslove će, sporazumno, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis o bližim uslovima za podnošenje zahteva za izdavanje vize elektronskim putem, bližim uslovima za odobravanje viza, kao i izgledu i sadržaju pozivnog pisma iz člana 10. stav (2) ovog zakona.
-  - (5) Ministar nadležan za unutrašnje poslove i ministar nadležan za poslove zapošljavanja, će sporazumno, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis o bližim uslovima za podnošenje i obradu zahteva za izdavanje jedinstvene dozvole elektronskim putem, bližim uslovima za izdavanje jedinstvene dozvole, kao i izgledu obrasca jedinstvene dozvole iz člana 46b stav (10) ovog zakona.
 
-<a id="izm-62-2023-cl51-st3"></a>Okončanje započetih postupaka
+<a id="izm-62-2023-cl51-st3"></a>(3) Ministar nadležan za spoljne poslove će, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis o izgledu obrasca vize u elektronskom formatu i bliže uslove za izdavanje vize u elektronskom formatu iz člana 8. stav (5) ovog zakona.
+
+<a id="izm-62-2023-cl51-st4"></a>(4) Ministar nadležan za unutrašnje poslove, ministar nadležan za poslove zapošljavanja i ministar nadležan za spoljne poslove će, sporazumno, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis o bližim uslovima za podnošenje zahteva za izdavanje vize elektronskim putem, bližim uslovima za odobravanje viza, kao i izgledu i sadržaju pozivnog pisma iz člana 10. stav (2) ovog zakona.
+
+<a id="izm-62-2023-cl51-st5"></a>(5) Ministar nadležan za unutrašnje poslove i ministar nadležan za poslove zapošljavanja, će sporazumno, u roku od šest meseci od dana stupanja na snagu ovog zakona, doneti propis o bližim uslovima za podnošenje i obradu zahteva za izdavanje jedinstvene dozvole elektronskim putem, bližim uslovima za izdavanje jedinstvene dozvole, kao i izgledu obrasca jedinstvene dozvole iz člana 46b stav (10) ovog zakona.
+
+<a id="izm-62-2023-cl51-st6"></a>Okončanje započetih postupaka
 
 ###### Član 52
 

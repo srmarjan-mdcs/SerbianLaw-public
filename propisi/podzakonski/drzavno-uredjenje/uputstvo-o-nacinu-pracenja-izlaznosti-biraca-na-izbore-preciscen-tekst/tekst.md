@@ -60,31 +60,31 @@ o načinu praćenja izlaznosti birača na izbore (prečišćen tekst)
 
 <a id="cl4-st1"></a>(1) Birački odbor dostavlja lokalnoj izbornoj komisiji podatke o broju birača koji su izašli na izbore na biračkom mestu prema sledećim presecima:
 
-<a id="cl4-st2"></a>– prvo dostavljanje do 10.15 časova, sa stanjem izlaznosti do 10.00 časova;
+– prvo dostavljanje do 10.15 časova, sa stanjem izlaznosti do 10.00 časova;
 
-<a id="cl4-st3"></a>– drugo dostavljanje do 12.15 časova, sa stanjem izlaznosti do 12.00 časova;
+– drugo dostavljanje do 12.15 časova, sa stanjem izlaznosti do 12.00 časova;
 
-<a id="cl4-st4"></a>– treće dostavljanje do 14.15 časova, sa stanjem izlaznosti do 14.00 časova;
+– treće dostavljanje do 14.15 časova, sa stanjem izlaznosti do 14.00 časova;
 
-<a id="cl4-st5"></a>– četvrto dostavljanje do 16.15 časova, sa stanjem izlaznosti do 16.00 časova;
+– četvrto dostavljanje do 16.15 časova, sa stanjem izlaznosti do 16.00 časova;
 
-<a id="cl4-st6"></a>– peto dostavljanje do 18.15 časova, sa stanjem izlaznosti do 18.00 časova.
+– peto dostavljanje do 18.15 časova, sa stanjem izlaznosti do 18.00 časova.
 
-<a id="cl4-st7"></a>(2) Broj birača koji su izašli na izbore na biračkom mestu dobija se tako što birački odbor prebroji birače koji su se potpisali u izvod iz biračkog spiska, eventualni spisak naknadnih promena u biračkom spisku i poseban izvod iz biračkog spiska, ako na biračkom mestu glasaju i birači koji se nalaze na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije, kao i napomene u izvodu iz biračkog spiska o biračima koji su glasali van biračkog mesta.
+<a id="cl4-st2"></a>(2) Broj birača koji su izašli na izbore na biračkom mestu dobija se tako što birački odbor prebroji birače koji su se potpisali u izvod iz biračkog spiska, eventualni spisak naknadnih promena u biračkom spisku i poseban izvod iz biračkog spiska, ako na biračkom mestu glasaju i birači koji se nalaze na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije, kao i napomene u izvodu iz biračkog spiska o biračima koji su glasali van biračkog mesta.
 
-<a id="cl4-st8"></a>(3) Birački odbor obaveštava lokalnu izbornu komisiju o broju birača koji su izašli na izbore na biračkom mestu na broj telefona koji je dobio od lokalne izborne komisije.
+<a id="cl4-st3"></a>(3) Birački odbor obaveštava lokalnu izbornu komisiju o broju birača koji su izašli na izbore na biračkom mestu na broj telefona koji je dobio od lokalne izborne komisije.
 
-<a id="cl4-st9"></a>(4) Prilikom dostavljanja podataka, birački odbor treba da vodi računa o sledećem:
+<a id="cl4-st4"></a>(4) Prilikom dostavljanja podataka, birački odbor treba da vodi računa o sledećem:
 
-<a id="cl4-st10"></a>– za presek stanja do 10.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 10.00 časova;
+– za presek stanja do 10.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 10.00 časova;
 
-<a id="cl4-st11"></a>– za presek stanja do 12.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 12.00 časova;
+– za presek stanja do 12.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 12.00 časova;
 
-<a id="cl4-st12"></a>– za presek stanja do 14.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 14.00 časova;
+– za presek stanja do 14.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 14.00 časova;
 
-<a id="cl4-st13"></a>– za presek stanja do 16.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 16.00 časova;
+– za presek stanja do 16.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 16.00 časova;
 
-<a id="cl4-st14"></a>– za presek stanja do 18.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 18.00 časova.
+– za presek stanja do 18.00 časova, u broj birača koji su izašli na izbore na biračkom mestu računaju se svi birači koji su glasali od 7.00 do 18.00 časova.
 
 ###### Član 5 – Obaveze korisnika
 
@@ -106,17 +106,17 @@ o načinu praćenja izlaznosti birača na izbore (prečišćen tekst)
 
 <a id="cl7-st1"></a>(1) Tokom trajanja glasanja, Komisija objavljuje podatke o izlaznosti birača na izbore na redovnim konferencijama za medije, i to u sledećim vremenskim intervalima:
 
-<a id="cl7-st2"></a>– u 11.05 časova izlaznost do 10.00 časova;
+– u 11.05 časova izlaznost do 10.00 časova;
 
-<a id="cl7-st3"></a>– u 13.05 časova izlaznost do 12.00 časova;
+– u 13.05 časova izlaznost do 12.00 časova;
 
-<a id="cl7-st4"></a>– u 15.05 časova izlaznost do 14.00 časova;
+– u 15.05 časova izlaznost do 14.00 časova;
 
-<a id="cl7-st5"></a>– u 17.05 časova izlaznost do 16.00 časova;
+– u 17.05 časova izlaznost do 16.00 časova;
 
-<a id="cl7-st6"></a>– u 19.05 časova izlaznost do 18.00 časova.
+– u 19.05 časova izlaznost do 18.00 časova.
 
-<a id="cl7-st7"></a>(2) Nakon završetka glasanja odnosno zatvaranja biračkih mesta, podatke o izlaznosti Komisija objavljuje na svojoj veb-prezentaciji, zajedno sa rezultatima glasanja na obrađenim biračkim mestima, počev od prvog obrađenog biračkog mesta.
+<a id="cl7-st2"></a>(2) Nakon završetka glasanja odnosno zatvaranja biračkih mesta, podatke o izlaznosti Komisija objavljuje na svojoj veb-prezentaciji, zajedno sa rezultatima glasanja na obrađenim biračkim mestima, počev od prvog obrađenog biračkog mesta.
 
 ### IV. ISTOVREMENO SPROVOĐENJE IZBORA
 

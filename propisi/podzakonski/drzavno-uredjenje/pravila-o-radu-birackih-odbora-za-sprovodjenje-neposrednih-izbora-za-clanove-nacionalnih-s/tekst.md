@@ -218,7 +218,8 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 - 1) da može da glasa samo za jednu izbornu listu, zaokruživanjem rednog broja ispred naziva te izborne liste;
 - 2) da je glasanje tajno i da se obavlja iza paravana za glasanje;
 - 3) da je glasanje slobodno i da niko nema pravo da sprečava ili primorava birača da glasa, da ga poziva na odgovornost zbog toga što jeste ili nije glasao ili da traži od birača da se izjasni zašto je i za koga glasao.
-  - (3) Pošto popuni glasački listić, birač sâm presavija glasački listić tako da se ne vidi kako je glasao i stavlja glasački listić u glasačku kutiju, a zatim napušta biračko mesto.
+
+<a id="cl21-st3"></a>(3) Pošto popuni glasački listić, birač sâm presavija glasački listić tako da se ne vidi kako je glasao i stavlja glasački listić u glasačku kutiju, a zatim napušta biračko mesto.
 
 ###### Član 22
 
@@ -247,11 +248,11 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 
 <a id="cl24-st2"></a>(2) U Zapisnik o radu biračkog odbora se upisuje:
 
-<a id="cl24-st3"></a>– ukupan broj birača određene nacionalne manjine koji su glasali uz pomoć pomagača,
+– ukupan broj birača određene nacionalne manjine koji su glasali uz pomoć pomagača,
 
-<a id="cl24-st4"></a>– koliko je od tog broja glasalo slepih lica, koliko lica sa drugim vidovima invaliditeta i koliko nepismenih lica,
+– koliko je od tog broja glasalo slepih lica, koliko lica sa drugim vidovima invaliditeta i koliko nepismenih lica,
 
-<a id="cl24-st5"></a>– pod kojim rednim brojevima su ti birači upisani u izvod iz biračkog spiska.
+– pod kojim rednim brojevima su ti birači upisani u izvod iz biračkog spiska.
 
 ##### b) Lice koje nije u stanju da dođe na biračko mesto
 
@@ -299,13 +300,13 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 
 <a id="cl27-st5"></a>(5) Birački odbor unosi u zapisnik o radu biračkog odbora određene nacionalne manjine:
 
-<a id="cl27-st6"></a>– ukupan broj birača te nacionalne manjine koji su glasali van biračkog mesta;
+– ukupan broj birača te nacionalne manjine koji su glasali van biračkog mesta;
 
-<a id="cl27-st7"></a>– koliko je od tog broja glasalo lica koja nisu mogla da dođu na biračko mesto iz zdravstvenih razloga, koliko lica sa invaliditetom i koliko nemoćnih starih lica,
+– koliko je od tog broja glasalo lica koja nisu mogla da dođu na biračko mesto iz zdravstvenih razloga, koliko lica sa invaliditetom i koliko nemoćnih starih lica,
 
-<a id="cl27-st8"></a>– pod kojim rednim brojevima su ti birači upisani u izvod iz biračkog spiska.
+– pod kojim rednim brojevima su ti birači upisani u izvod iz biračkog spiska.
 
-<a id="cl27-st9"></a>(6) Prilikom primopredaje izbornog materijala posle glasanja, birački odbor, uz ostali izborni materijal, Radnom telu predaje potpisane potvrde o izbornom pravu birača koji su glasali van biračkog mesta, razvrstane za svaku nacionalnu manjinu u posebnim kovertama.
+<a id="cl27-st6"></a>(6) Prilikom primopredaje izbornog materijala posle glasanja, birački odbor, uz ostali izborni materijal, Radnom telu predaje potpisane potvrde o izbornom pravu birača koji su glasali van biračkog mesta, razvrstane za svaku nacionalnu manjinu u posebnim kovertama.
 
 ### VII. ODRŽAVANJE REDA NA BIRAČKOM MESTU
 
@@ -413,17 +414,20 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 - 1) glasački listić na kome je birač zaokružio ili podvukao više od jednog rednog broja ispred naziva izbornih lista;
 - 2) glasački listić na kome je birač zaokružio ili podvukao naziv više od jedne izborne liste;
 - 3) glasački listić na kome je birač zaokružio ili podvukao ime više od jednog nosioca izborne liste.
-  - (2) Važeći glasački listić jeste onaj na kome je zaokružen jedan redni broj ispred naziva izborne liste, kao i glasački listić koji je popunjen na način iz kojeg se sa sigurnošću može zaključiti za koga je birač glasao, na primer:
+
+<a id="cl38-st2"></a>(2) Važeći glasački listić jeste onaj na kome je zaokružen jedan redni broj ispred naziva izborne liste, kao i glasački listić koji je popunjen na način iz kojeg se sa sigurnošću može zaključiti za koga je birač glasao, na primer:
+
 - 1) ako je na glasačkom listiću birač zaokružio ili podvukao ime i prezime prvog kandidata na izbornoj listi;
 - 2) ako je na glasačkom listiću birač zaokružio ili podvukao naziv ili deo naziva jedne izborne liste;
 - 3) ako je na glasačkom listiću birač istovremeno zaokružio ili podvukao redni broj i naziv izborne liste i ime i prezime prvog kandidata na toj izbornoj listi;
 - 4) ako je na glasačkom listiću birač zaokružio ili podvukao ime jednog nosioca izborne liste;
 - 5) ako je na glasačkom listiću birač istovremeno zaokružio ili podvukao ime i prezime prvog kandidata na izbornoj listi i ime nosioca te izborne liste.
-  - (3) Ako je glasački listić popunjen na način iz koga se može pouzdano utvrditi za koju izbornu listu je birač glasao, on će biti važeći uprkos tome:
 
-<a id="cl38-st2"></a>– što su na glasačkom listiću ispisani ili nacrtani komentari, parole i druge poruke;
+<a id="cl38-st3"></a>(3) Ako je glasački listić popunjen na način iz koga se može pouzdano utvrditi za koju izbornu listu je birač glasao, on će biti važeći uprkos tome:
 
-<a id="cl38-st3"></a>– što su druge izborne liste precrtane.
+– što su na glasačkom listiću ispisani ili nacrtani komentari, parole i druge poruke;
+
+– što su druge izborne liste precrtane.
 
 ### XI. LOGIČKO-RAČUNSKA KONTROLA UTVRĐENIH REZULTATA GLASANJA
 
@@ -484,7 +488,8 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 - 3) nevažeće glasačke listiće stavlja u poseban koverat koji pečati i na kojem ispisuje naziv nacionalne manjine i da su u njemu nevažeći glasački listići;
 - 4) sve važeće glasačke listiće stavlja u poseban koverat koji pečati i na kojem ispisuje naziv nacionalne manjine i da su u njemu važeći glasački listići;
 - 5) potvrde o izbornom pravu za glasanje van biračkog mesta stavlja u poseban koverat koji pečati i na kojem ispisuje naziv nacionalne manjine i da su u njemu potvrde o izbornom pravu za glasanje van biračkog mesta.
-  - (2) Na svim kovertama iz stava 1. ovog člana obavezno treba da bude naveden i naziv opštine/grada i broj biračkog mesta.
+
+<a id="cl44-st2"></a>(2) Na svim kovertama iz stava 1. ovog člana obavezno treba da bude naveden i naziv opštine/grada i broj biračkog mesta.
 
 ###### Član 45
 
@@ -500,11 +505,11 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 
 <a id="cl47-st1"></a>(1) Zapisnik o radu biračkog odbora izrađuje se na obrascu koji propisuje Republička izborna komisija i štampa se u šest primeraka, od kojih se:
 
-<a id="cl47-st2"></a>– prvi primerak obavezno dostavlja Radnom telu;
+– prvi primerak obavezno dostavlja Radnom telu;
 
-<a id="cl47-st3"></a>– drugi primerak ističe na biračkom mestu na javni uvid;
+– drugi primerak ističe na biračkom mestu na javni uvid;
 
-<a id="cl47-st4"></a>– preostala četiri primerka uručuju predstavnicima predlagača izbornih lista koji su osvojili najveći broj glasova na biračkom mestu, ako su prisutni na biračkom mestu.
+– preostala četiri primerka uručuju predstavnicima predlagača izbornih lista koji su osvojili najveći broj glasova na biračkom mestu, ako su prisutni na biračkom mestu.
 
 ### XIII. POSEBNE ODREDBE O UTVRĐIVANJU REZULTATA GLASANJA U SLUČAJU DA SE NA BIRAČKOM MESTU GLASA ZA IZBOR ČLANOVA VIŠE NACIONALNIH SAVETA NACIONALNIH MANJINA
 
@@ -537,11 +542,16 @@ o radu biračkih odbora za sprovođenje neposrednih izbora za članove nacionaln
 - 7) zapečaćene koverte u koje su stavljene potpisane potvrde o izbornom pravu za glasanje van biračkog mesta za glasanje na izborima za članove svakog nacionalnog saveta posebno,
 - 8) sigurnosnu zatvornicu koja je korišćena za pečaćenje vreće sa izbornim materijalom prilikom primopredaje izbornog materijala između Radnog tela i biračkog odbora pre glasanja,
 - 9) ostali izborni materijal.
-  - (3) Prilikom predaje izbornog materijala, birački odbor će strogo voditi računa da ne pomeša izborni materijal za sprovođenje izbora za članove nacionalnih saveta različitih nacionalnih manjina.
-  - (4) Preostali materijal (identifikacione kartice, glasačku kutiju, paravane za glasanje, UV lampe, pribor za pisanje i dr.) birački odbor predaje opštinskom/gradskom organu uprave.
-  - (5) O primopredaji iz stava 2. ovog člana sastavlja se zapisnik na obrascu koji propisuje Republička izborna komisija. Jedan primerak ovog zapisnika čuva se u opštinskom/gradskom organu uprave najmanje četiri godine, dok jedan primerak Radno telo obavezno predaje Koordinatoru Republičke izborne komisije.
-  - (6) Pošto se obavi primopredaja materijala iz stava 2. ovog člana, materijal iz stava 2. tač. 3) do 6) i tačke 8) ovog člana stavlja se u vreću za odlaganje izbornog materijala, koja se u prisustvu članova Radnog tela i članova biračkog odbora koji su predali materijal pečati sigurnosnom zatvornicom, čiji se serijski broj upisuje u zapisnik o primopredaji iz stava 5. ovog člana. Vreća mora da bude obeležena nalepnicom koja sadrži naziv grada/opštine i redni broj biračkog mesta.
-  - (7) Zapisnici o radu biračkog odbora, izvodi iz biračkog spiska, posebni izvodi iz biračkog spiska i koverte sa potvrdama o izbornom pravu za glasanje van biračkog mesta ne stavljaju se u vreću sa ostalim izbornim materijalom, već ih Radno telo pakuje odvojeno od ostalog izbornog materijala i tako odvojeno predaje Koordinatoru Republičke izborne komisije.
+
+<a id="cl49-st3"></a>(3) Prilikom predaje izbornog materijala, birački odbor će strogo voditi računa da ne pomeša izborni materijal za sprovođenje izbora za članove nacionalnih saveta različitih nacionalnih manjina.
+
+<a id="cl49-st4"></a>(4) Preostali materijal (identifikacione kartice, glasačku kutiju, paravane za glasanje, UV lampe, pribor za pisanje i dr.) birački odbor predaje opštinskom/gradskom organu uprave.
+
+<a id="cl49-st5"></a>(5) O primopredaji iz stava 2. ovog člana sastavlja se zapisnik na obrascu koji propisuje Republička izborna komisija. Jedan primerak ovog zapisnika čuva se u opštinskom/gradskom organu uprave najmanje četiri godine, dok jedan primerak Radno telo obavezno predaje Koordinatoru Republičke izborne komisije.
+
+<a id="cl49-st6"></a>(6) Pošto se obavi primopredaja materijala iz stava 2. ovog člana, materijal iz stava 2. tač. 3) do 6) i tačke 8) ovog člana stavlja se u vreću za odlaganje izbornog materijala, koja se u prisustvu članova Radnog tela i članova biračkog odbora koji su predali materijal pečati sigurnosnom zatvornicom, čiji se serijski broj upisuje u zapisnik o primopredaji iz stava 5. ovog člana. Vreća mora da bude obeležena nalepnicom koja sadrži naziv grada/opštine i redni broj biračkog mesta.
+
+<a id="cl49-st7"></a>(7) Zapisnici o radu biračkog odbora, izvodi iz biračkog spiska, posebni izvodi iz biračkog spiska i koverte sa potvrdama o izbornom pravu za glasanje van biračkog mesta ne stavljaju se u vreću sa ostalim izbornim materijalom, već ih Radno telo pakuje odvojeno od ostalog izbornog materijala i tako odvojeno predaje Koordinatoru Republičke izborne komisije.
 
 ###### Član 50
 

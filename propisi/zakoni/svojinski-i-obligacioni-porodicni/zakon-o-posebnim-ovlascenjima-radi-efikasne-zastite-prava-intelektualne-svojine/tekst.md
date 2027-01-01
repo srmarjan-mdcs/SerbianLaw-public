@@ -31,7 +31,8 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 - 9) efikasna tehnološka mera jeste tehnološki postupak, sredstvo, proizvod, komponenta, odnosno deo kojim se kontroliše pristup zaštićenom autorskom delu ili predmetu srodnog prava ili kojim se sprečava njihovo neovlašćeno korišćenje, odnosno kojim se omogućava otkrivanje krivotvotvorenog žiga ili piratskog primerka autorskog dela, odnosno predmeta srodnog prava;
 - 10) emitovanje je javno saopštavanje autorskog dela ili predmeta srodnog prava žičnim ili bežičnim prenosom elektromagnetnih, električnih ili drugih signala na daljinu (zemaljska radio-difuzija, satelitska radio-difuzija i kablovska difuzija);
 - 11) emiter je fizičko ili pravno lice registrovano za delatnosti proizvodnje i emitovanja radio ili televizijskog programa, kome je izdata dozvola za emitovanje programa, u skladu s zakonom.
-  - (2) Robom sa krivotvorenim žigom, odnosno piratskim primerkom autorskog dela ili predmeta srodnog prava, u smislu ovog zakona, smatra se i kalup ili matrica napravljena, odnosno prilagođena za izradu krivotvorenog žiga ili proizvoda koji nosi takav žig, odnosno koja se koristi za izradu piratskih primeraka autorskih dela ili predmeta srodnog prava.
+
+<a id="cl3-st2"></a>(2) Robom sa krivotvorenim žigom, odnosno piratskim primerkom autorskog dela ili predmeta srodnog prava, u smislu ovog zakona, smatra se i kalup ili matrica napravljena, odnosno prilagođena za izradu krivotvorenog žiga ili proizvoda koji nosi takav žig, odnosno koja se koristi za izradu piratskih primeraka autorskih dela ili predmeta srodnog prava.
 
 ###### Član 4 – Zabrana proizvodnje i prometa
 
@@ -101,8 +102,11 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 
 - 1) privremeno oduzima svu zatečenu robu, odnosno sve proizvode koji su predmet ili sredstvo povrede prava intelektualne svojine;
 - 2) izriče meru privremene zabrane obavljanja delatnosti kojom se povređuje pravo intelektualne svojine.
-  - (2) Akt nadležnog organa iz stava 1. tačka 1) ovog člana sadrži i upozorenje licu od koga je roba privremeno oduzeta, da će ta roba biti konačno oduzeta i uništena ako se to lice, u roku od 15 dana od dana privremenog oduzimanja robe ne upusti u osporavanje razloga za oduzimanje robe.
-  - (3) Nadležni organ, u slučaju iz stava 1. ovog člana, po službenoj dužnosti:
+
+<a id="cl15-st2"></a>(2) Akt nadležnog organa iz stava 1. tačka 1) ovog člana sadrži i upozorenje licu od koga je roba privremeno oduzeta, da će ta roba biti konačno oduzeta i uništena ako se to lice, u roku od 15 dana od dana privremenog oduzimanja robe ne upusti u osporavanje razloga za oduzimanje robe.
+
+<a id="cl15-st3"></a>(3) Nadležni organ, u slučaju iz stava 1. ovog člana, po službenoj dužnosti:
+
 - 1) uzima uzorke predmetne robe, odnosno proizvoda radi ispitivanja postojanja povrede prava intelektualne svojine, odnosno radi obezbeđivanja dokaza o tome;
 - 2) podnosi prijavu nadležnom javnom tužiocu, odnosno prekršajnom organu;
 - 3) izvodi i druge dokaze neophodne za utvrđivanje povrede prava intelektualne svojine.
@@ -114,8 +118,10 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 - 1) nosioca prava, ako je njegova adresa poznata;
 - 2) drugi organ nadležan za zaštitu prava intelektualne svojine, ako je to potrebno radi pribavljanja relevantnih podataka;
 - 3) zainteresovana lica, ako postoje i ako su poznata.
-  - (2) Nadležni organ u obaveštenju iz stava 1. tačka 1) ovog člana, poziva nosioca prava da, u roku od 15 dana od dana prijema obaveštenja, pokrene postupak za zaštitu svog prava pred nadležnim sudom i da u tom roku obavesti nadležni organ o pokrenutom postupku, odnosno o privremenoj meri koju je odredio sud.
-  - (3) Nadležni organ, na zahtev nosioca prava, može da produži rok iz stava 2. ovog člana za dodatnih 15 dana.
+
+<a id="cl16-st2"></a>(2) Nadležni organ u obaveštenju iz stava 1. tačka 1) ovog člana, poziva nosioca prava da, u roku od 15 dana od dana prijema obaveštenja, pokrene postupak za zaštitu svog prava pred nadležnim sudom i da u tom roku obavesti nadležni organ o pokrenutom postupku, odnosno o privremenoj meri koju je odredio sud.
+
+<a id="cl16-st3"></a>(3) Nadležni organ, na zahtev nosioca prava, može da produži rok iz stava 2. ovog člana za dodatnih 15 dana.
 
 ###### Član 17 – Trajanje mera
 
@@ -150,7 +156,9 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 - 2) podatke na osnovu kojih nadležni organ može da prepozna robu kojom se povređuju prava intelektualne svojine;
 - 3) dokaz da je podnosilac zahteva nosilac prava u odnosu na tu robu, i
 - 4) predlog vremenskog perioda u kome se od nadležnog organa zahteva preduzimanje mera.
-  - (2) Pored podataka iz stava 1. ovog člana, zahtev može da sadrži:
+
+<a id="cl21-st2"></a>(2) Pored podataka iz stava 1. ovog člana, zahtev može da sadrži:
+
 - 1) podatke na osnovu kojih može da se prepozna pošiljka ili pakovanje;
 - 2) podatke o mestu na kome se roba nalazi ili o njenom pretpostavljenom odredištu;
 - 3) naziv proizvođača, uvoznika, vlasnika ili držaoca robe;
@@ -197,7 +205,8 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 
 - 1) uzme uzorke predmetne robe, odnosno proizvoda, radi ispitivanja osnovanosti ocene da je povređeno pravo intelektualne svojine;
 - 2) izvede druge dokaze neophodne radi utvrđivanja povrede prava intelektualne svojine.
-  - (5) Nosilac prava, vlasnik robe i lice od koga je roba privremeno oduzeta imaju pravo da pregledaju i identifikuju privremeno oduzetu robu, pod nadzorom nadležnog organa.
+
+<a id="cl26-st5"></a>(5) Nosilac prava, vlasnik robe i lice od koga je roba privremeno oduzeta imaju pravo da pregledaju i identifikuju privremeno oduzetu robu, pod nadzorom nadležnog organa.
 
 ###### Član 27 – Obaveštenje o preduzetoj meri
 
@@ -230,7 +239,8 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 - 1) umanji rizik ponovne povrede prava intelektualne svojine;
 - 2) ne nanese šteta nosiocu prava;
 - 3) nosiocu prava omogući da predloži način uništenja, odnosno uklanjanja robe iz prometa.
-  - (2) Uklanjanje, odnosno skidanje žiga sa krivotvorene robe, ne smatra se uništenjem, odnosno isključenjem robe iz prometa.
+
+<a id="cl31-st2"></a>(2) Uklanjanje, odnosno skidanje žiga sa krivotvorene robe, ne smatra se uništenjem, odnosno isključenjem robe iz prometa.
 
 ###### Član 32 – Oduzimanje i uništenje robe po službenoj dužnosti
 
@@ -239,11 +249,14 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 - 1) postoji osnovana sumnja da se tom robom povređuju prava intelektualne svojine;
 - 2) nosilac prava ne pokrene postupak za zaštitu svojih prava pred nadležnim sudom u roku iz člana 27. stav 2. ovog zakona, i
 - 3) se lice od kojeg je roba privremeno oduzeta u skladu sa odredbom člana 15. stav 1, odnosno člana 26. stav 3. ovog zakona, nije upustilo u postupak osporavanja razloga za oduzimanje te robe.
-  - (2) U slučaju iz stava 1. ovog člana, nadležni organ vodi računa da se:
+
+<a id="cl32-st2"></a>(2) U slučaju iz stava 1. ovog člana, nadležni organ vodi računa da se:
+
 - 1) umanji rizik ponovne povrede prava intelektualne svojine;
 - 2) ne nanese šteta nosiocu prava;
 - 3) nosiocu prava omogući da predloži način uništenja, odnosno uklanjanja robe iz prometa.
-  - (3) Nadležni organ će postupiti u skladu sa odredbom stava 1. ovog člana i ako je lice od koga je roba oduzeta nedostupno nadležnom organu.
+
+<a id="cl32-st3"></a>(3) Nadležni organ će postupiti u skladu sa odredbom stava 1. ovog člana i ako je lice od koga je roba oduzeta nedostupno nadležnom organu.
 
 ###### Član 33
 

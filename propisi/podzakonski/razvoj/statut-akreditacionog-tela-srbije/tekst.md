@@ -92,7 +92,8 @@ Akreditacionog tela Srbije
 - 8. organizuje seminare i kurseve i vrši promociju značaja i uloge akreditacije;
 - 9. priprema i izdaje informatore, publikacije i biltene iz oblasti akreditacije, i
 - 10. obavlja i druge poslove iz oblasti akreditacije, u skladu sa zakonom, aktom o osnivanju i ovim statutom.
-  - (2) ATS ne obavlja poslove radi sticanja dobiti.
+
+<a id="cl8-st2"></a>(2) ATS ne obavlja poslove radi sticanja dobiti.
 
 ### V. FINANSIRANJE
 
@@ -194,7 +195,8 @@ Akreditacionog tela Srbije
 - 17) donosi poslovnik o radu upravnog odbora;
 - 18) donosi odluku o proširenju oblasti delovanja odnosno uvođenju novih šema akreditacije, na inicijativu Saveta za akreditaciju;
 - 19) obavlja i druge poslove u skladu sa zakonom, aktom o osnivanju i ovim statutom.
-  - (2) Odluke iz stava 1. tač. 1)–4) ovog člana upravni odbor donosi uz saglasnost osnivača, a akt iz stava 1. tačka 7) ovog člana po prethodno pribavljenoj saglasnosti osnivača.
+
+<a id="cl17-st2"></a>(2) Odluke iz stava 1. tač. 1)–4) ovog člana upravni odbor donosi uz saglasnost osnivača, a akt iz stava 1. tačka 7) ovog člana po prethodno pribavljenoj saglasnosti osnivača.
 
 ###### Član 18
 

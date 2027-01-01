@@ -44,27 +44,27 @@ za uređivanje glasačkog mesta za sprovođenje republičkog referenduma
 
 <a id="cl4-st2"></a>(2) Glasački odbor uređuje prostoriju tako da mesta za obavljanje radnji, od značaja za sprovođenje glasanja budu, postavljena sledećim redosledom:
 
-<a id="cl4-st3"></a>– mesto na kojem član glasačkog odbora rukuje UV lampom;
+– mesto na kojem član glasačkog odbora rukuje UV lampom;
 
-<a id="cl4-st4"></a>– mesto na kojem se utvrđuje identitet glasača;
+– mesto na kojem se utvrđuje identitet glasača;
 
-<a id="cl4-st5"></a>– mesto na kojem se nalazi izvod iz biračkog spiska, eventualni spisak naknadnih promena u biračkom spisku odnosno poseban izvod iz biračkog spiska za glasače na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije, ako glasaju na tom glasačkom mestu;
+– mesto na kojem se nalazi izvod iz biračkog spiska, eventualni spisak naknadnih promena u biračkom spisku odnosno poseban izvod iz biračkog spiska za glasače na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije, ako glasaju na tom glasačkom mestu;
 
-<a id="cl4-st6"></a>– mesto na kojem član glasačkog odbora rukuje sprejom za obeležavanje prsta glasača;
+– mesto na kojem član glasačkog odbora rukuje sprejom za obeležavanje prsta glasača;
 
-<a id="cl4-st7"></a>– mesto na kojem se čuvaju i uručuju glasački listići;
+– mesto na kojem se čuvaju i uručuju glasački listići;
 
-<a id="cl4-st8"></a>– mesto na kojem član glasačkog odbora poučava glasača o načinu glasanja;
+– mesto na kojem član glasačkog odbora poučava glasača o načinu glasanja;
 
-<a id="cl4-st9"></a>– mesto za glasanje, na kojem se postavljaju paravani za obezbeđivanje tajnosti glasanja;
+– mesto za glasanje, na kojem se postavljaju paravani za obezbeđivanje tajnosti glasanja;
 
-<a id="cl4-st10"></a>– glasačka kutija.
+– glasačka kutija.
 
-<a id="cl4-st11"></a>(3) Glasački odbor obezbeđuje licima koja prate rad glasačkog odbora (posmatračima) odgovarajuće mesto sa koga mogu da prate tok glasanja i utvrđivanje rezultata glasanja.
+<a id="cl4-st3"></a>(3) Glasački odbor obezbeđuje licima koja prate rad glasačkog odbora (posmatračima) odgovarajuće mesto sa koga mogu da prate tok glasanja i utvrđivanje rezultata glasanja.
 
-<a id="cl4-st12"></a>(4) Na jednoj od bočnih strana glasačke kutije ističe se oznaka glasačke kutije, koja je sastavni deo ovog uputstva.
+<a id="cl4-st4"></a>(4) Na jednoj od bočnih strana glasačke kutije ističe se oznaka glasačke kutije, koja je sastavni deo ovog uputstva.
 
-<a id="cl4-st13"></a>(5) Šema uređenja prostorije za glasanje je sastavni deo ovog uputstva.
+<a id="cl4-st5"></a>(5) Šema uređenja prostorije za glasanje je sastavni deo ovog uputstva.
 
 ###### Član 5 – Obezbeđivanje tajnosti glasanja
 

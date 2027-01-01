@@ -92,10 +92,9 @@ o davanju saglasnosti na imenovanje članova uprave berze*, investicionog društ
 - 5. dokaz da izabrano lice ne podleže primeni pravnih posledica osude:
 - 6. izjava imenovanog lica:
 
-<a id="cl9-st3"></a>– da ispunjava uslove iz člana 107. stav 6. tač. 2)- 6) Zakona za člana uprave berze i Centralnog registra,
+  – da ispunjava uslove iz člana 107. stav 6. tač. 2)- 6) Zakona za člana uprave berze i Centralnog registra,
 
-<a id="cl9-st4"></a>– da ispunjava uslove iz člana 154. stav 2. tač. 2)-5) Zakona za člana uprave investicionog društva;
-
+  – da ispunjava uslove iz člana 154. stav 2. tač. 2)-5) Zakona za člana uprave investicionog društva;
 - 7. dokaz o odgovarajućoj poslovnoj reputaciji - preporuka pravnog lica kod koga je ovo lice bilo ili je zaposleno (preporuke sadrže mišljenje o profesionalnim i etičkim kvalitetima tih lica) ili drugi odgovarajući dokaz;
 - 8. dokaz o radnom iskustvu na poslovima u vezi sa hartijama od vrednosti – potvrda pravnog lica o vrsti poslova i periodu obavljanja tih poslova i fotokopija radne knjižice;
 - 9. dokaz o zasnivanju radnog odnosa za direktora;
@@ -125,7 +124,9 @@ o davanju saglasnosti na imenovanje članova uprave berze*, investicionog društ
 - 8. u Centralnom registru;
 - 9. na poslovima naučnog radnika iz oblasti hartija od vrednosti, privrednog prava, računovodstva i revizije;
 - 10. u privrednom društvu ili drugom pravnom licu na finansijskim poslovima.
-  - (2) Poslovima iz stava 1. se smatraju poslovi:
+
+<a id="cl11-st2"></a>(2) Poslovima iz stava 1. se smatraju poslovi:
+
 - 1. sa korporativnim i državnih hartijama od vrednosti;
 - 2. sa finansijskim derivatima;
 - 3. na međubankarskom tržištu;

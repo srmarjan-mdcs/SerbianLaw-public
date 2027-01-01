@@ -1765,15 +1765,15 @@ o digitalnoj imovini
 - 2) za otkrivanje i činjenje dostupnim insajderske informacije bilo kom drugom licu, ili
 - 3) za preporučivanje ili navođenje drugog lica da na osnovu insajderske informacije stekne ili otuđi digitalnu imovinu na koju se ta informacija odnosi,
 
-<a id="cl140-st2"></a>kazniće se novčanom kaznom ili kaznom zatvora do jedne godine.
+kazniće se novčanom kaznom ili kaznom zatvora do jedne godine.
 
-<a id="cl140-st3"></a>Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom do tri godine i novčanom kaznom.
+<a id="cl140-st2"></a>Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl140-st4"></a>Ako je delo iz stava 1. učinilo lice koje poseduje insajderske informacije putem članstva u upravnim ili nadzornim organima izdavaoca, učešća u kapitalu izdavaoca, pristupa informacijama do kojih dolazi obavljanjem dužnosti na radnom mestu, vršenjem profesije ili drugih dužnosti, odnosno putem krivičnih dela koje je počinilo, učinilac će se kazniti novčanom kaznom ili kaznom zatvora do tri godine.
+<a id="cl140-st3"></a>Ako je delo iz stava 1. učinilo lice koje poseduje insajderske informacije putem članstva u upravnim ili nadzornim organima izdavaoca, učešća u kapitalu izdavaoca, pristupa informacijama do kojih dolazi obavljanjem dužnosti na radnom mestu, vršenjem profesije ili drugih dužnosti, odnosno putem krivičnih dela koje je počinilo, učinilac će se kazniti novčanom kaznom ili kaznom zatvora do tri godine.
 
-<a id="cl140-st5"></a>Ako je delom iz stava 3. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+<a id="cl140-st4"></a>Ako je delom iz stava 3. ovog člana pribavljena imovinska korist ili drugim licima naneta imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara, učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl140-st6"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl140-st5"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 141
 
@@ -1783,11 +1783,11 @@ o digitalnoj imovini
 - 2) zaključuje transakcije ili izda naloge za trgovanje kojima se upotrebljavaju fiktivni postupci ili svaki drugi oblik obmane ili prevare, ili
 - 3) širi informacije putem medija, uključujući internet, ili bilo kojim drugim putem prenosi neistinite vesti ili vesti koje mogu izazvati zabludu o digitalnoj imovini, ako je znalo ili je moralo znati da su te informacije neistinite ili da dovode u zabludu,
 
-<a id="cl141-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl141-st3"></a>Ako je usled dela iz stava 1. ovog člana došlo do značajnog poremećaja na tržištu digitalne imovine, učinilac će se kazniti zatvorom od tri do osam godina.
+<a id="cl141-st2"></a>Ako je usled dela iz stava 1. ovog člana došlo do značajnog poremećaja na tržištu digitalne imovine, učinilac će se kazniti zatvorom od tri do osam godina.
 
-<a id="cl141-st4"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl141-st3"></a>Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 142 – Mere i kazne finansijskoj instituciji pod nadzorom Narodne banke Srbije
 

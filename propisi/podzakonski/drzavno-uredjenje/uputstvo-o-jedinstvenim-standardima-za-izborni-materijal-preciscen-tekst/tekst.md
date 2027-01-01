@@ -116,8 +116,10 @@ o jedinstvenim standardima za izborni materijal (prečišćen tekst)
 - 5) broj nevažećih glasačkih listića;
 - 6) broj važećih glasačkih listića;
 - 7) broj glasova koji je dobila svaka izborna lista, odnosno kandidat za predsednika.
-  - (2) Zapisnik o radu biračkog odbora sadrži i druge činjenice značajne za tok i utvrđivanje rezultata glasanja na biračkom mestu, uključujući podatke o vremenu kada je otvoreno i zatvoreno biračko mesto, o proveri ispravnosti glasačke kutije i popunjavanju i potpisivanju kontrolnog lista, o proveri da li je glasačka kutija sve vreme bila ispravna i zapečaćena i da li je pronađen kontrolni list, o eventualnom prekidu glasanja i narušavanju reda na biračkom mestu, primedbe članova biračkog odbora, kao i ime prezime i potpis članova odnosno zamenika članova biračkog odbora.
-  - (3) Komisija posebnim aktom za svake izbore propisuje obrazac zapisnika o radu biračkog odbora.
+
+<a id="cl11-st2"></a>(2) Zapisnik o radu biračkog odbora sadrži i druge činjenice značajne za tok i utvrđivanje rezultata glasanja na biračkom mestu, uključujući podatke o vremenu kada je otvoreno i zatvoreno biračko mesto, o proveri ispravnosti glasačke kutije i popunjavanju i potpisivanju kontrolnog lista, o proveri da li je glasačka kutija sve vreme bila ispravna i zapečaćena i da li je pronađen kontrolni list, o eventualnom prekidu glasanja i narušavanju reda na biračkom mestu, primedbe članova biračkog odbora, kao i ime prezime i potpis članova odnosno zamenika članova biračkog odbora.
+
+<a id="cl11-st3"></a>(3) Komisija posebnim aktom za svake izbore propisuje obrazac zapisnika o radu biračkog odbora.
 
 ###### Član 12 – Zapisnik o posmatračima rada biračkog odbora
 
@@ -132,7 +134,8 @@ o jedinstvenim standardima za izborni materijal (prečišćen tekst)
 - 7) podatak o vremenu kada je predstavnik posmatrača došao na biračko mesto, odnosno kada je napustio biračko mesto;
 - 8) ime, prezime i potpis predstavnika posmatrača;
 - 9) ime, prezime i potpis predsednika, odnosno zamenika predsednika biračkog odbora.
-  - (2) Komisija posebnim aktom za svake izbore propisuje obrazac zapisnika o posmatračima rada biračkog odbora.
+
+<a id="cl12-st2"></a>(2) Komisija posebnim aktom za svake izbore propisuje obrazac zapisnika o posmatračima rada biračkog odbora.
 
 ###### Član 13 – Potvrda o izbornom pravu za glasanje van biračkog mesta
 
@@ -192,15 +195,15 @@ o jedinstvenim standardima za izborni materijal (prečišćen tekst)
 
 <a id="cl16-st4"></a>(4) Delovi paravana u obliku kabine za glasanje imaju sledeći izgled i dimenzije:
 
-<a id="cl16-st5"></a>– materijal zidnih panela za tri bočne strane je od čvrstog materijala (PP saćasta ploča ili HDF/lesonit) obostrano presvučen PVC folijom. Boja zidnih panela sa spoljne strane je tamno siva, onosno crna sa unutrašnje strane. Konstrukcija se izrađuje od aluminijuma. Tri bočne strane konstrukcije su preklopne pomoću odgovarajućih šarki. Donji deo konstrukcije (tri preklapajuće bočne strane) je povezan alumunijumskim profilima. Zidni paneli pokrivaju tri bočne strane paravana od vrha konstrukcije do visine 70 cm od dna konstrukcije;
+– materijal zidnih panela za tri bočne strane je od čvrstog materijala (PP saćasta ploča ili HDF/lesonit) obostrano presvučen PVC folijom. Boja zidnih panela sa spoljne strane je tamno siva, onosno crna sa unutrašnje strane. Konstrukcija se izrađuje od aluminijuma. Tri bočne strane konstrukcije su preklopne pomoću odgovarajućih šarki. Donji deo konstrukcije (tri preklapajuće bočne strane) je povezan alumunijumskim profilima. Zidni paneli pokrivaju tri bočne strane paravana od vrha konstrukcije do visine 70 cm od dna konstrukcije;
 
-<a id="cl16-st6"></a>– četvrta, prednja strana konstrukcije paravana je zavesa, kroz koju se provlači aluminijumski profil, koji povezuje dve paralelne bočne strane paravana. Zavesa je od poliester platna sa neprovidnim slojem koji obezbeđuje tajnost glasanja, u tamno sivoj boji;
+– četvrta, prednja strana konstrukcije paravana je zavesa, kroz koju se provlači aluminijumski profil, koji povezuje dve paralelne bočne strane paravana. Zavesa je od poliester platna sa neprovidnim slojem koji obezbeđuje tajnost glasanja, u tamno sivoj boji;
 
-<a id="cl16-st7"></a>– unutar paravana nalazi se nesavitljiva i čvrsta ploča u sivoj boji, dubine 40 cm, koja se kači na tri preklapajuće bočne strane paravana, sa mogućnošću kačenja na visinu od 73 cm +/- 2 cm kao i na visinu od 105 cm +/- 2 cm;
+– unutar paravana nalazi se nesavitljiva i čvrsta ploča u sivoj boji, dubine 40 cm, koja se kači na tri preklapajuće bočne strane paravana, sa mogućnošću kačenja na visinu od 73 cm +/- 2 cm kao i na visinu od 105 cm +/- 2 cm;
 
-<a id="cl16-st8"></a>– na gornju stranu paravana kači se aluminijumski profil sa LED trakom i difuzorom za LED traku, svetlo u prirodno beloj boji, snage minimum 12–14W.
+– na gornju stranu paravana kači se aluminijumski profil sa LED trakom i difuzorom za LED traku, svetlo u prirodno beloj boji, snage minimum 12–14W.
 
-<a id="cl16-st9"></a>(5) Skice paravana iz st. 1. do 4. ovog člana sastavni su deo ovog uputstva.
+<a id="cl16-st5"></a>(5) Skice paravana iz st. 1. do 4. ovog člana sastavni su deo ovog uputstva.
 
 ###### Član 17 – Sprej za obeležavanje prsta birača
 

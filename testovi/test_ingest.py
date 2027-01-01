@@ -226,6 +226,44 @@ class NapomeneTest(unittest.TestCase):
         self.assertEqual(c20["stavovi"], [])
         self.assertEqual(c21["naslov"], "Zabrana diskriminacije")
 
+    def _stavovi(self, telo: str) -> list[dict]:
+        doc = ing.parse(f"ZAKON\nČlan 1.\n{telo}\nČlan 2.\nKraj.\n")
+        ing.assign_ids(doc, "a")
+        self.doc = doc
+        return doc["clanovi"][0]["stavovi"]
+
+    def test_kazna_u_posebnom_pasusu_pripada_stavu(self):
+        st = self._stavovi("(1) Ko izazove paniku,\nkazniće se zatvorom do tri godine.\n"
+                           "(2) Ako je delo iz stava 1. učinjeno na skupu,\nučinilac će se kazniti zatvorom do pet godina.")
+        self.assertEqual([s["id"] for s in st], ["a/cl-1/st-1", "a/cl-1/st-2"])
+        self.assertEqual(st[0]["tekst"], "(1) Ko izazove paniku,\nkazniće se zatvorom do tri godine.")
+        self.assertIn('<a id="cl1-st2"></a>(2) Ako', ing.to_markdown(self.doc))
+        # i bez odštampanih brojeva, i kad kazna stoji iza tačaka
+        self.assertEqual(len(self._stavovi("Ko prevari drugog,\nkazniće se zatvorom.")), 1)
+        st = self._stavovi("Ko:\n1) laže;\n2) krade,\nkazniće se zatvorom.")
+        self.assertEqual((len(st), len(st[0]["tacke"]), st[0]["nastavak"]), (1, 2, "kazniće se zatvorom."))
+        self.assertEqual(ing.delovi_stava(st[0]), ["Ko:", "1) laže;", "2) krade,", "kazniće se zatvorom."])
+
+    def test_brisani_stavovi_ne_pomeraju_odstampane_brojeve(self):
+        st = self._stavovi("(1) Prvi.\nSt. (2)-(3) brisani su (vidi član 17. Zakona – 62/2023-56).\n(2) Drugi.\n(5) Peti.\n(5a) Posle petog.")
+        self.assertEqual([s["id"].split("-")[-1] for s in st], ["1", "2", "5", "5a"])
+        self.assertEqual([x["tekst"][:13] for x in self.doc["napomene_redakcije"]], ["St. (2)-(3) b"])
+
+    def test_stav_iza_tacaka_nije_podtacka(self):
+        st = self._stavovi("(1) Uslovi su:\n1) prvi:\n(1) a;\n(2) b;\n2) drugi.\n(2) Drugi stav:\n1) tačka:\n– alineja.\n(3) Treći.")
+        self.assertEqual([s["tekst"][:3] for s in st], ["(1)", "(2)", "(3)"])
+        self.assertEqual(len(st[0]["tacke"][0]["podtacke"]), 2)
+        self.assertEqual(st[1]["tacke"][0]["tekst"], "1) tačka:\n– alineja.")
+
+    def test_potpis_iza_numerisanih_stavova_ostaje_zaseban(self):
+        st = self._stavovi("(1) Stupa na snagu:\n– odmah.\n(2) Drugi.\nSačinjeno u Beogradu.\nZa vladu.\n(1) This Agreement.")
+        self.assertEqual([s["tekst"][:9] for s in st], ["(1) Stupa", "(2) Drugi", "Sačinjeno", "Za vladu.", "(1) This "])
+        self.assertEqual([s["id"].split("-")[-1] for s in st], ["1", "2", "3", "4", "5"])
+
+    def test_spisak_u_zagradama_iza_uvodnog_stava_nije_numeracija_stavova(self):
+        st = self._stavovi("Uslovi su:\n(1) prvi;\n(2) drugi.")
+        self.assertEqual([s["id"].split("-")[-1] for s in st], ["1", "2", "3"])
+
     def test_napomena_usred_clana_ne_pomera_stavove(self):
         for napomena in ("Брисан је ранији став 3. (Види члан 47. Закона - 40/2021-1)",
                          "Брисан је ранији став 2. (видичлан 30. Закона - 86/2019-31)",

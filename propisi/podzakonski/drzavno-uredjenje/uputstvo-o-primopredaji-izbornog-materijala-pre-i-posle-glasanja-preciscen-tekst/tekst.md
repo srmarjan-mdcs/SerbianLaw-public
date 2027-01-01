@@ -56,9 +56,12 @@ o primopredaji izbornog materijala pre i posle glasanja (prečišćen tekst)
 - 18) dve UV-lampe;
 - 19) baterije za UV lampe;
 - 20) vreću za odlaganje izbornog materijala, sigurnosne zatvornice za pečaćenje vreće pre i posle glasanja i nalepnicu za obeležavanje vreće.
-  - (2) Za biračko mesto u zavodu za izvršenje krivičnih sankcija i biračko mesto u inostranstvu Komisija obezbeđuje i Rešenje o imenovanju članova i zamenika članova biračkog odbora, u stalnom i proširenom sastavu.
-  - (3) Ukoliko materijal iz stava 1. tačka 10) ovog člana, koji Komisija dostavi lokalnoj izbornoj komisiji, ne bude dovoljan, lokalna izborna komisija ga umnožava u potrebnom broju primeraka.
-  - (4) Materijal iz stava 1. tačka 12) ovog člana, lokalna izborna komisija umnožava u potreban broj primeraka.
+
+<a id="cl2-st2"></a>(2) Za biračko mesto u zavodu za izvršenje krivičnih sankcija i biračko mesto u inostranstvu Komisija obezbeđuje i Rešenje o imenovanju članova i zamenika članova biračkog odbora, u stalnom i proširenom sastavu.
+
+<a id="cl2-st3"></a>(3) Ukoliko materijal iz stava 1. tačka 10) ovog člana, koji Komisija dostavi lokalnoj izbornoj komisiji, ne bude dovoljan, lokalna izborna komisija ga umnožava u potrebnom broju primeraka.
+
+<a id="cl2-st4"></a>(4) Materijal iz stava 1. tačka 12) ovog člana, lokalna izborna komisija umnožava u potreban broj primeraka.
 
 ###### Član 3 – Izborni materijal koji obezbeđuje lokalna izborna komisija
 
@@ -68,9 +71,12 @@ o primopredaji izbornog materijala pre i posle glasanja (prečišćen tekst)
 - 2) pribor za pisanje (olovke, marker i dr.);
 - 3) koverte za pakovanje glasačkih listića i potvrda o izbornom pravu za glasanje van biračkog mesta, posle glasanja;
 - 4) ostali materijal (makaze, selotejp, jemstvenik, lenjir, papir za pisanje i dr.).
-  - (2) Za biračke odbore u inostranstvu materijal iz stava 1. tač. 2) do 4) ovog člana obezbeđuje ministarstvo nadležno za spoljne poslove.
-  - (3) Za biračke odbore na Kosovu i Metohiji materijal iz stava 1. tač. 2) do 4) ovog člana obezbeđuje Komisija.
-  - (4) Lokalne izborne komisije, opštinske/gradske uprave, ministarstvo nadležno za pravosuđe, ministarstvo nadležno za spoljne poslove dužni su da blagovremeno obezbede prostor za bezbedno čuvanje izbornog materijala.
+
+<a id="cl3-st2"></a>(2) Za biračke odbore u inostranstvu materijal iz stava 1. tač. 2) do 4) ovog člana obezbeđuje ministarstvo nadležno za spoljne poslove.
+
+<a id="cl3-st3"></a>(3) Za biračke odbore na Kosovu i Metohiji materijal iz stava 1. tač. 2) do 4) ovog člana obezbeđuje Komisija.
+
+<a id="cl3-st4"></a>(4) Lokalne izborne komisije, opštinske/gradske uprave, ministarstvo nadležno za pravosuđe, ministarstvo nadležno za spoljne poslove dužni su da blagovremeno obezbede prostor za bezbedno čuvanje izbornog materijala.
 
 ### III. PREDAJA IZBORNOG MATERIJALA PRE GLASANJA
 
@@ -106,8 +112,10 @@ o primopredaji izbornog materijala pre i posle glasanja (prečišćen tekst)
 - 2) da se koverat sa 100 glasačkih listića ne sme otvarati dok za glasanje ne budu iskorišćeni svi glasački listići iz prve otvorene koverte;
 - 3) da se sledeći koverat sa 100 glasačkih listića otvara tek pošto bude iskorišćeno svih 100 glasačkih listića iz prethodno otvorene koverte sa 100 glasačkih listića;
 - 4) da sve koverte za koje nije bilo potrebe da se otvaraju tokom sprovođenja glasanja, moraju da ostanu zapečaćene i tako budu predate lokalnoj izbornoj komisiji nakon glasanja.
-  - (4) Ako ne mogu da se obezbede koverte za pakovanje glasačkih listića većeg formata, ti glasački listići se pakuju obmotavanjem po sredini trakastim papirom (šlajfnom) koji se pečati nalepnicom.
-  - (5) Koverte za pakovanje glasačkih listića i šlajfne, kao i nalepnice za pečaćenje koverata, odnosno šlajfni sa glasačkim listićima obezbeđuje Komisija i lokalnim izbornim komisijama dostavlja uz materijal iz člana 2. ovog uputstva.
+
+<a id="cl6-st4"></a>(4) Ako ne mogu da se obezbede koverte za pakovanje glasačkih listića većeg formata, ti glasački listići se pakuju obmotavanjem po sredini trakastim papirom (šlajfnom) koji se pečati nalepnicom.
+
+<a id="cl6-st5"></a>(5) Koverte za pakovanje glasačkih listića i šlajfne, kao i nalepnice za pečaćenje koverata, odnosno šlajfni sa glasačkim listićima obezbeđuje Komisija i lokalnim izbornim komisijama dostavlja uz materijal iz člana 2. ovog uputstva.
 
 ###### Član 7 – Predaja izbornog materijala biračkim odborima u inostranstvu
 
@@ -142,12 +150,18 @@ o primopredaji izbornog materijala pre i posle glasanja (prečišćen tekst)
 - 9) koverat sa potvrdama o izbornom pravu birača koji su glasali van biračkog mesta zapečaćen nalepnicom;
 - 10) sigurnosnu zatvornicu koja je korišćena za pečaćenje vreće sa izbornim materijalom prilikom primopredaje izbornog materijala između lokalne izborne komisije i biračkog odbora pre glasanja;
 - 11) po jedan primerak evidencija o prisustvu članova biračkog odbora u stalnom, odnosno u proširenom sastavu na biračkom mestu.
-  - (2) U ime lokalne izborne komisije primopredaju obavljaju najmanje dva člana lokalne izborne komisije koji su imenovani na predlog različitih predlagača.
-  - (3) Na kovertama iz stava 1. tač. 5) do 9) ovog člana ispisuje se naziv opštine/grada, broj biračkog mesta i naziv materijala koji je u koverti.
-  - (4) Ako ne mogu da se obezbede koverte za pakovanje glasačkih listića većeg formata, ti glasački listići se pakuju obmotavanjem po sredini trakastim papirom (šlajfnom) koji se pečati nalepnicom.
-  - (5) Nalepnice za pečaćenje koverata iz stava 1. ovog člana, odnosno šlajfni sa glasačkim listićima obezbeđuje Komisija i lokalnim izbornim komisijama dostavlja uz materijal iz člana 2. ovog uputstva.
-  - (6) Prilikom primopredaje iz stava 1. ovog člana, birački odbor predaje opštinskoj/gradskoj upravi preostali materijal (glasačku kutiju, sprejove za obeležavanje prsta birača, paravane za glasanje, UV lampe, identifikacione kartice članova biračkog odbora sa štipaljkama, pribor za pisanje i dr) i po jedan primerak evidencija o prisustvu članova biračkog odbora u stalnom odnosno u proširenom sastavu na biračkom mestu.
-  - (7) O obavljenoj primopredaji iz st. 1. i 6. ovog člana sačinjava se zapisnik u četiri primerka, na obrascu koji propisuje Komisija za svake izbore i koji dostavlja lokalnim izbornim komisijama uz materijal iz člana 2. ovog uputstva. Jedan primerak ovog zapisnika čuva se u lokalnoj izbornoj komisiji, dok jedan primerak lokalna izborna komisija obavezno predaje koordinatoru Komisije.
+
+<a id="cl9-st2"></a>(2) U ime lokalne izborne komisije primopredaju obavljaju najmanje dva člana lokalne izborne komisije koji su imenovani na predlog različitih predlagača.
+
+<a id="cl9-st3"></a>(3) Na kovertama iz stava 1. tač. 5) do 9) ovog člana ispisuje se naziv opštine/grada, broj biračkog mesta i naziv materijala koji je u koverti.
+
+<a id="cl9-st4"></a>(4) Ako ne mogu da se obezbede koverte za pakovanje glasačkih listića većeg formata, ti glasački listići se pakuju obmotavanjem po sredini trakastim papirom (šlajfnom) koji se pečati nalepnicom.
+
+<a id="cl9-st5"></a>(5) Nalepnice za pečaćenje koverata iz stava 1. ovog člana, odnosno šlajfni sa glasačkim listićima obezbeđuje Komisija i lokalnim izbornim komisijama dostavlja uz materijal iz člana 2. ovog uputstva.
+
+<a id="cl9-st6"></a>(6) Prilikom primopredaje iz stava 1. ovog člana, birački odbor predaje opštinskoj/gradskoj upravi preostali materijal (glasačku kutiju, sprejove za obeležavanje prsta birača, paravane za glasanje, UV lampe, identifikacione kartice članova biračkog odbora sa štipaljkama, pribor za pisanje i dr) i po jedan primerak evidencija o prisustvu članova biračkog odbora u stalnom odnosno u proširenom sastavu na biračkom mestu.
+
+<a id="cl9-st7"></a>(7) O obavljenoj primopredaji iz st. 1. i 6. ovog člana sačinjava se zapisnik u četiri primerka, na obrascu koji propisuje Komisija za svake izbore i koji dostavlja lokalnim izbornim komisijama uz materijal iz člana 2. ovog uputstva. Jedan primerak ovog zapisnika čuva se u lokalnoj izbornoj komisiji, dok jedan primerak lokalna izborna komisija obavezno predaje koordinatoru Komisije.
 
 ###### Član 10 – Postupanje sa materijalom predatim lokalnoj izbornoj komisiji i opštinskoj/gradskoj upravi
 
@@ -157,9 +171,12 @@ o primopredaji izbornog materijala pre i posle glasanja (prečišćen tekst)
 
 - 1) Prvi (originalni) primerak zapisnika o radu biračkog odbora na srpskom jeziku i ćiriličkom pismu, kao i na svakom jeziku i pismu nacionalne manjine koji je u službenoj upotrebi u jedinici lokalne samouprave, zapisnik o posmatračima rada biračkog odbora, koje lokalna izborna komisija pakuje odvojeno od ostalog izbornog materijala, radi predaje koordinatoru Komisije;
 - 2) izvod iz biračkog spiska, poseban izvod iz biračkog spiska i koverat sa potvrdama o izbornom pravu za glasanje van biračkog mesta, koje lokalna izborna komisija pakuje odvojeno od ostalog izbornog materijala.
-  - (3) Zapečaćena vreća sa izbornom materijalom se može otvoriti samo na osnovu odluke lokalne izborne komisije, u svrhu pregledanja izbornog materijala u skladu sa zakonom.
-  - (4) Sigurnosne zatvornice za pečaćenje vreća sa izbornim materijalom, nakon otvaranja na osnovu odluke lokalne izborne komisije, obezbeđuje Komisija i lokalnim izbornim komisijama dostavlja uz materijal iz člana 2. ovog uputstva.
-  - (5) Ako na vreći sa izbornim materijalom nedostaje nalepnica sa nazivom opštine/grada i rednim brojem biračkog mesta, lokalna izborna komisija je dužna da tu vreću obeleži sa navedenim podacima.
+
+<a id="cl10-st3"></a>(3) Zapečaćena vreća sa izbornom materijalom se može otvoriti samo na osnovu odluke lokalne izborne komisije, u svrhu pregledanja izbornog materijala u skladu sa zakonom.
+
+<a id="cl10-st4"></a>(4) Sigurnosne zatvornice za pečaćenje vreća sa izbornim materijalom, nakon otvaranja na osnovu odluke lokalne izborne komisije, obezbeđuje Komisija i lokalnim izbornim komisijama dostavlja uz materijal iz člana 2. ovog uputstva.
+
+<a id="cl10-st5"></a>(5) Ako na vreći sa izbornim materijalom nedostaje nalepnica sa nazivom opštine/grada i rednim brojem biračkog mesta, lokalna izborna komisija je dužna da tu vreću obeleži sa navedenim podacima.
 
 ###### Član 11 – Predaja izbornog materijala sa biračkog mesta u inostranstvu koordinatoru Komisije
 

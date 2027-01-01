@@ -52,31 +52,31 @@ za praćenje izlaznosti glasača na republičkom referendumu
 
 <a id="cl5-st1"></a>(1) Glasački odbor dostavlja potkomisiji podatke o broju glasača koji su glasali na glasačkom mestu prema sledećim presecima:
 
-<a id="cl5-st2"></a>– prvo dostavljanje do 10.15 časova, sa stanjem izlaznosti do 10.00 časova;
+– prvo dostavljanje do 10.15 časova, sa stanjem izlaznosti do 10.00 časova;
 
-<a id="cl5-st3"></a>– drugo dostavljanje do 12.15 časova, sa stanjem izlaznosti do 12.00 časova;
+– drugo dostavljanje do 12.15 časova, sa stanjem izlaznosti do 12.00 časova;
 
-<a id="cl5-st4"></a>– treće dostavljanje do 14.15 časova, sa stanjem izlaznosti do 14.00 časova;
+– treće dostavljanje do 14.15 časova, sa stanjem izlaznosti do 14.00 časova;
 
-<a id="cl5-st5"></a>– četvrto dostavljanje do 16.15 časova, sa stanjem izlaznosti do 16.00 časova i
+– četvrto dostavljanje do 16.15 časova, sa stanjem izlaznosti do 16.00 časova i
 
-<a id="cl5-st6"></a>– peto dostavljanje do 18.15 časova, sa stanjem izlaznosti do 18.00 časova.
+– peto dostavljanje do 18.15 časova, sa stanjem izlaznosti do 18.00 časova.
 
-<a id="cl5-st7"></a>(2) Broj glasača koji su glasali na glasačkom mestu dobija se tako što glasački odbor prebroji zaokružene redne brojeve glasača u izvodu iz biračkog spiska, eventualnom spisku naknadnih promena u biračkom spisku i posebnom izvodu iz biračkog spiska, ako na glasačkom mestu glasaju i glasači koji se nalaze na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije.
+<a id="cl5-st2"></a>(2) Broj glasača koji su glasali na glasačkom mestu dobija se tako što glasački odbor prebroji zaokružene redne brojeve glasača u izvodu iz biračkog spiska, eventualnom spisku naknadnih promena u biračkom spisku i posebnom izvodu iz biračkog spiska, ako na glasačkom mestu glasaju i glasači koji se nalaze na odsluženju vojnog roka, na vojnoj vežbi ili na školovanju u jedinicama ili ustanovama Vojske Srbije.
 
-<a id="cl5-st8"></a>(3) Glasački odbor obaveštava potkomisiju o broju glasača koji su glasali na glasačkom mestu na broj telefona koji je dobio od potkomisije.
+<a id="cl5-st3"></a>(3) Glasački odbor obaveštava potkomisiju o broju glasača koji su glasali na glasačkom mestu na broj telefona koji je dobio od potkomisije.
 
-<a id="cl5-st9"></a>(4) Prilikom dostavljanja podataka, glasački odbor treba da vodi računa o sledećem:
+<a id="cl5-st4"></a>(4) Prilikom dostavljanja podataka, glasački odbor treba da vodi računa o sledećem:
 
-<a id="cl5-st10"></a>– za presek stanja do 10.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 10.00 časova;
+– za presek stanja do 10.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 10.00 časova;
 
-<a id="cl5-st11"></a>– za presek stanja do 12.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 12.00 časova;
+– za presek stanja do 12.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 12.00 časova;
 
-<a id="cl5-st12"></a>– za presek stanja do 14.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 14.00 časova;
+– za presek stanja do 14.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 14.00 časova;
 
-<a id="cl5-st13"></a>– za presek stanja do 16.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 16.00 časova i
+– za presek stanja do 16.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 16.00 časova i
 
-<a id="cl5-st14"></a>– za presek stanja do 18.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 18.00 časova.
+– za presek stanja do 18.00 časova, u broj glasača koji su glasali na glasačkom mestu računaju se svi glasači koji su glasali od 7.00 do 18.00 časova.
 
 ### III. ZAVRŠNA ODREDBA
 

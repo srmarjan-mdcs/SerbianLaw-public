@@ -62,8 +62,10 @@ o Fondu za zaštitu investitora
 - 4) način donošenja odluke o upravljanju sredstvima Fonda,
 - 5) način i postupci za isplatu odštetnih zahteva klijenata prema članu Fonda,
 - 6) način i postupak obavljanja nadzora nad izvršavanjem obaveza člana Fonda.
-  - (2) Komisija daje saglasnost na Pravila poslovanja Organizatora Fonda iz stava 1. ovog člana.
-  - (3) Pod dokazom o kadrovskoj osposobljenosti iz člana 3. stav 2. tačka 2) ovog pravilnika podrazumeva se spisak lica koja će obavljati poslove upravljanja Fondom, sa navođenjem njihovih ovlašćenja i dužnosti.
+
+<a id="cl4-st2"></a>(2) Komisija daje saglasnost na Pravila poslovanja Organizatora Fonda iz stava 1. ovog člana.
+
+<a id="cl4-st3"></a>(3) Pod dokazom o kadrovskoj osposobljenosti iz člana 3. stav 2. tačka 2) ovog pravilnika podrazumeva se spisak lica koja će obavljati poslove upravljanja Fondom, sa navođenjem njihovih ovlašćenja i dužnosti.
 
 ### III. SVRHA FONDA
 
@@ -83,7 +85,8 @@ o Fondu za zaštitu investitora
 - 1) investiciono društvo koje je ovlašćeno da drži novčana sredstva klijenata, odnosno kada obavlja investicione usluge i dodatne usluge,
 - 2) kreditna institucija koja obavlja dodatne usluge,
 - 3) društvo za upravljanje kada obavlja aktivnosti određene odredbom člana 210. stav 1. Zakona, odnosno kada pruža usluge upravljanja portfoliom klijentima koji nisu investicioni fondovi i kada je ovlašćeno da drži novčana sredstva, odnosno finansijske instrumente klijenta.
-  - (2) U situaciji kada kreditna institucija ima dozvolu za obavljanje delatnosti ovlašćene banke, a istovremeno obavlja i dodatne usluge, smatraće se jednim članom Fonda.
+
+<a id="cl6-st2"></a>(2) U situaciji kada kreditna institucija ima dozvolu za obavljanje delatnosti ovlašćene banke, a istovremeno obavlja i dodatne usluge, smatraće se jednim članom Fonda.
 
 ###### Član 7 – Prijem u članstvo
 
@@ -142,8 +145,10 @@ o Fondu za zaštitu investitora
 - 3) troškove u vezi sa ulaganjima sredstava Fonda,
 - 4) troškove zarada zaposlenih koji obavljaju poslove upravljanja Fondom,
 - 5) ostale troškove poslovanja Organizatora Fonda vezane za obavljanje delatnosti Organizatora Fonda.
-  - (4) Izuzetno od stava 3. ovog člana, naknada za upravljanje Fondom može se koristiti i u druge svrhe uz prethodnu saglasnost Komisije.
-  - (5) Komisija će dati saglasnost iz stava 4. ovog člana ukoliko proceni da u konkretnom slučaju neće biti ugrožena finansijska stabilnost Fonda, kao i da je to neophodno za nesmetano redovno poslovanje Fonda.
+
+<a id="cl14-st4"></a>(4) Izuzetno od stava 3. ovog člana, naknada za upravljanje Fondom može se koristiti i u druge svrhe uz prethodnu saglasnost Komisije.
+
+<a id="cl14-st5"></a>(5) Komisija će dati saglasnost iz stava 4. ovog člana ukoliko proceni da u konkretnom slučaju neće biti ugrožena finansijska stabilnost Fonda, kao i da je to neophodno za nesmetano redovno poslovanje Fonda.
 
 ### VII. SREDSTVA FONDA
 
@@ -212,10 +217,14 @@ o Fondu za zaštitu investitora
 - 3) obaveštenje o prijemu i prestanku članstva,
 - 4) obaveštenje o neplaćanju ili neurednom plaćanju doprinosa,
 - 5) druge relevantne informacije koje se tiču sredstava Fonda, kao i izveštaj o eventualno uočenim nepravilnostima ili nezakonitostima.
-  - (2) Godišnji izveštaj o poslovanju Fonda se dostavlja Komisiji najkasnije četiri meseca od završetka poslovne godine.
-  - (3) Kvartalni izveštaj se dostavlja Komisiji do 15. u mesecu sa podacima za prethodni kvartal.
-  - (4) Izveštaji iz stava 1. tač. 3) – 5) ovog člana se dostavljaju Komisiji bez odlaganja.
-  - (5) Komisija može da se obrati Organizatoru Fonda radi dostavljanja i drugih informacija koje smatra neophodnim da bi uspešno vršila nadzor nad upravljanjem Fondom.
+
+<a id="cl22-st2"></a>(2) Godišnji izveštaj o poslovanju Fonda se dostavlja Komisiji najkasnije četiri meseca od završetka poslovne godine.
+
+<a id="cl22-st3"></a>(3) Kvartalni izveštaj se dostavlja Komisiji do 15. u mesecu sa podacima za prethodni kvartal.
+
+<a id="cl22-st4"></a>(4) Izveštaji iz stava 1. tač. 3) – 5) ovog člana se dostavljaju Komisiji bez odlaganja.
+
+<a id="cl22-st5"></a>(5) Komisija može da se obrati Organizatoru Fonda radi dostavljanja i drugih informacija koje smatra neophodnim da bi uspešno vršila nadzor nad upravljanjem Fondom.
 
 ###### Član 23
 
@@ -225,7 +234,8 @@ o Fondu za zaštitu investitora
 - 2) preduzetim merama prema članu Fonda u situaciji kada ne plaća redovne doprinose,
 - 3) donetim rešenjima kojima su utvrđene okolnosti iz člana 5. tačka 2) ovog pravilnika,
 - 4) preduzetim merama prema članu Fonda zbog utvrđenih drugih nepravilnosti ili nezakonitosti, a koje bi mogle biti od značaja za sam Fond.
-  - (2) Organizator Fonda može da se obrati Komisiji radi dostavljanja i drugih informacija koje smatra neophodnim radi uspešnog upravljanja Fondom.
+
+<a id="cl23-st2"></a>(2) Organizator Fonda može da se obrati Komisiji radi dostavljanja i drugih informacija koje smatra neophodnim radi uspešnog upravljanja Fondom.
 
 ### X. OGLAŠAVANJE FONDA
 

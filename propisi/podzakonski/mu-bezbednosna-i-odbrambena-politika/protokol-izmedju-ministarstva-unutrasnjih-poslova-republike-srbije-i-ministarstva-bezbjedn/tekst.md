@@ -74,17 +74,17 @@ U cilju razmene stručnih iskustava na uspostavljanju i funkcionisanju različit
 
 <a id="cl6-st1"></a>(1) Pored aktivnosti navedenih u odredbama čl. 4. i 5. ovog protokola, Centar i Agencija će:
 
-<a id="cl6-st2"></a>a) se međusobno informisati o organizovanju stručnih usavršavanja iz određenih forenzičkih oblasti;
+a) se međusobno informisati o organizovanju stručnih usavršavanja iz određenih forenzičkih oblasti;
 
-<a id="cl6-st3"></a>b) organizovati periodične sastanke radi sagledavanja realizovanja saradnje i konkretizacije narednih aktivnosti;
+b) organizovati periodične sastanke radi sagledavanja realizovanja saradnje i konkretizacije narednih aktivnosti;
 
-<a id="cl6-st4"></a>c) obezbediti finansiranje stvarnih troškova koje iziskuju navedene aktivnosti;
+c) obezbediti finansiranje stvarnih troškova koje iziskuju navedene aktivnosti;
 
-<a id="cl6-st5"></a>d) u slučaju iskazane potrebe za dužim vremenskim angažovanjem afirmisanih stručnjaka, u skladu sa zakonom obezbediti sklapanje i pojedinačnih ugovora;
+d) u slučaju iskazane potrebe za dužim vremenskim angažovanjem afirmisanih stručnjaka, u skladu sa zakonom obezbediti sklapanje i pojedinačnih ugovora;
 
-<a id="cl6-st6"></a>e) kad je god to opravdano i moguće doprinositi definisanju radnih procedura i standarda, te razvoju projekata od zajedničkog interesa.
+e) kad je god to opravdano i moguće doprinositi definisanju radnih procedura i standarda, te razvoju projekata od zajedničkog interesa.
 
-<a id="cl6-st7"></a>(2) U cilju realizacije navedenih aktivnosti Centar i Agencija će koristiti radne prostorije i opremu u istima.
+<a id="cl6-st2"></a>(2) U cilju realizacije navedenih aktivnosti Centar i Agencija će koristiti radne prostorije i opremu u istima.
 
 ###### Član 7 – (Finansiranje)
 

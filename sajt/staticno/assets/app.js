@@ -324,8 +324,8 @@ function pokreniDatum() {
       const ranija = !!ver?.vazi_do, nema = !ver && nijePostojala(lista, datum);
       el.textContent = ranija ? ver.tekst : nema ? "(Ova odredba na izabrani dan nije postojala.)" : original.get(id);
       el.classList.toggle("raniji-tekst", ranija);
-      const tacke = el.parentElement.querySelector("ol.tacke");
-      if (tacke) tacke.hidden = ranija || nema;
+      // ostali pasusi važećeg stava (kazna, tekst iza tačaka) i tačke već su u ranijem tekstu
+      for (const d of el.parentElement.querySelectorAll(":scope > p, :scope > ol.tacke")) if (d !== el) d.hidden = ranija || nema;
       el.closest(".stav").classList.toggle("izmenjen", ranija || nema);
     }
   };

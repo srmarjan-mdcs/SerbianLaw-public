@@ -76,7 +76,7 @@ interface OdredbaRed {
   clan_id: string;
   nivo: "clan" | "stav" | "tacka";
   clan: string;
-  stav: number | null;
+  stav: number | string | null;
   tacka: number | null;
   samostalni_glasnik: string | null;
   naslov: string | null;
@@ -92,7 +92,7 @@ export interface Citat {
   akt: string;
   naziv_akta: string;
   clan: string;
-  stav: number | null;
+  stav: number | string | null;
   tacka: number | null;
   glasnik: string;
   verzija_teksta: string;
@@ -264,7 +264,7 @@ export interface AdresaOdredbe {
   id?: string;
   akt?: string;
   clan?: string;
-  stav?: number;
+  stav?: number | string;
   tacka?: number;
 }
 
@@ -285,6 +285,9 @@ export async function nadjiAkt(db: D1Database, upit: string): Promise<AktRed> {
   }
   throw new GreskaUpita("nije_pronadjeno", `Akt „${upit}“ nije u korpusu. Dostupni: ${[...akti.keys()].join(", ")}`);
 }
+
+/** Broj stava kao u aktu: „2“, „21a“. */
+export const OZNAKA_STAVA = /^[1-9]\d{0,2}[a-zčćđšž]?$/;
 
 export async function odrediId(db: D1Database, a: AdresaOdredbe): Promise<string> {
   if (a.id) return a.id.trim();
@@ -476,21 +479,26 @@ interface NaDan {
   /** Da li je tekst na traženi dan poznat iz verzija u korpusu. */
   poznato: boolean;
   tekst: string | null;
-  stavovi: { id: string; stav: number | null; tekst: string }[];
+  stavovi: { id: string; stav: number | string | null; tekst: string }[];
   /** Verzija (glasnik) po kojoj je tekst naveden, ako je ranija od važeće. */
   ranija: VerzijaRed | null;
   /** Od kog dana najkasnije važi današnji tekst (najkasniji datum među delovima). */
   vazi_od: string | null;
 }
 
-const brojStava = (id: string) => Number(id.match(/\/st-(\d+)$/)?.[1] ?? 0);
+/** Oznaka stava iz ID-ja: broj, a tekst samo za stav sa slovom („21a“), kao u koloni `stav`. */
+export const oznakaStava = (id: string): number | string | null => {
+  const o = id.match(/\/st-(\d+[a-zčćđšž]?)$/)?.[1];
+  return o === undefined ? null : /^\d+$/.test(o) ? Number(o) : o;
+};
+const brojStava = (id: string) => Number(id.match(/\/st-(\d+)[a-zčćđšž]?$/)?.[1] ?? 0);
 
 /** Tekst odredbe na dan, za odredbe koje imaju raniju verziju, a za dane pre poslednje izmene akta (`aktVaziOd`) i
  * za one čiji datum znamo po članu (izmena ih nije dirala); inače null (važi pravilo po aktu). */
 export function odredbaNaDan(o: Pick<OdredbaRed, "id" | "nivo">, sve: Map<string, VerzijaRed[]>, vazeci: Map<string, string>, datum: string,
   aktVaziOd: string | null = null): NaDan | null {
   const delovi = o.nivo === "clan"
-    ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
+    ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+[a-zčćđšž]?$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
     : [o.id];
   const liste = delovi.map((id) => sve.get(id) ?? []);
   const poClanu = (v: VerzijaRed) => v.vazi_od !== null && v.vazi_od !== aktVaziOd &&
@@ -500,7 +508,7 @@ export function odredbaNaDan(o: Pick<OdredbaRed, "id" | "nivo">, sve: Map<string
   const izbor = delovi.map((id, i) => ({ id, ...verzijaNaDan(liste[i], datum) }));
   const poznato = izbor.every((x) => x.poznato);
   const vaze = izbor.filter((x) => x.verzija);
-  const stavovi = vaze.map((x) => ({ id: x.id, stav: brojStava(x.id) || null, tekst: x.verzija!.tekst ?? vazeci.get(x.id) ?? "" }));
+  const stavovi = vaze.map((x) => ({ id: x.id, stav: oznakaStava(x.id), tekst: x.verzija!.tekst ?? vazeci.get(x.id) ?? "" }));
   return {
     poznato,
     tekst: poznato && stavovi.length ? stavovi.map((s) => s.tekst).join("\n") : null,
@@ -846,7 +854,7 @@ export async function procitajOdredbu(env: KorpusEnv, adresa: AdresaOdredbe & { 
   const id = await odrediId(db, adresa);
   const o = await odredba(db, id);
   let vazenje = await vazenjeAkta(db, o.akt_id, datum);
-  let delovi: { id: string; stav: number | null; tekst: string }[] = [];
+  let delovi: { id: string; stav: number | string | null; tekst: string }[] = [];
   if (o.nivo === "clan") {
     const stavovi = (await db.prepare("SELECT * FROM odredbe WHERE clan_id = ? AND nivo = 'stav' ORDER BY rb").bind(o.id).all<OdredbaRed>()).results;
     delovi = stavovi.map((s) => ({ id: s.id, stav: s.stav, tekst: s.tekst }));
@@ -886,7 +894,7 @@ export async function procitajOdredbe(env: KorpusEnv, ulaz: { ids: string[]; dat
 
   const poId = new Map(odredbeRedovi.results.map((o) => [o.id, o]));
   const clanIds = [...poId.values()].filter((o) => o.nivo === "clan").map((o) => o.id);
-  const stavoviPoClanu = new Map<string, { id: string; stav: number | null; tekst: string }[]>();
+  const stavoviPoClanu = new Map<string, { id: string; stav: number | string | null; tekst: string }[]>();
   if (clanIds.length) {
     const st = (await db.prepare(
       "SELECT id, clan_id, stav, tekst FROM odredbe WHERE clan_id IN (SELECT value FROM json_each(?1)) AND nivo = 'stav' ORDER BY rb",
@@ -1043,7 +1051,7 @@ export async function upucivanja(env: KorpusEnv, adresa: AdresaOdredbe & { smer?
   const o = await odredba(db, await odrediId(db, adresa));
   const smer = adresa.smer ?? "oba";
   const [od, doP] = opsegPrefiksa(o.id + "/");
-  type U = { izvor_id: string; cilj_id: string | null; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | null; cilj_tacka: number | null; izraz: string; nacin: string };
+  type U = { izvor_id: string; cilj_id: string | null; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | string | null; cilj_tacka: number | null; izraz: string; nacin: string };
   const odlazna = smer === "dolazna" ? [] : (await db
     .prepare("SELECT * FROM upucivanja WHERE izvor_id = ?1 OR (izvor_id >= ?2 AND izvor_id < ?3) LIMIT 200")
     .bind(o.id, od, doP).all<U>()).results;
@@ -1155,7 +1163,7 @@ export async function upucivanjaIzvodi(env: KorpusEnv, ulaz: IzvodiUlaz) {
       "WHERE (izvor_id = ?1 OR (izvor_id >= ?2 AND izvor_id < ?3)) AND nacin IN ('izricito', 'spoljni') AND (cilj_akt IS NULL OR cilj_akt != ?4) LIMIT 100",
     )
     .bind(stavPrefiks ?? akt.id, gOd, gDo, akt.id)
-    .all<{ izvor_id: string; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | null; cilj_tacka: number | null; cilj_id: string | null; izraz: string; nacin: string }>()))
+    .all<{ izvor_id: string; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | string | null; cilj_tacka: number | null; cilj_id: string | null; izraz: string; nacin: string }>()))
     .results.filter((u) => !filterCilj || normalizuj(u.izraz).includes(filterCilj));
 
   // „zakon o X“ koji je u korpusu: dodaj id akta da se može odmah čitati

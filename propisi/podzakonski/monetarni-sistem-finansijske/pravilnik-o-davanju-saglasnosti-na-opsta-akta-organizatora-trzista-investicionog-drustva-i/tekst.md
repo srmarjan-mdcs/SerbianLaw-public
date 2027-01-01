@@ -30,16 +30,15 @@ o davanju saglasnosti na opšta akta organizatora tržišta, investicionog druš
 - 6. Prethodna saglasnost podrazumeva da se ne može objaviti, stupiti na snagu i primenjivati opšti akt pre dobijanja saglasnosti Komisije na dati akt;
 - 7. Relevantno lice u odnosu na berzu, investiciono društvo i Centralni registar je:
 
-<a id="cl2-st2"></a>– lice sa vlasničkim učešćem u kapitalu berze, investicionog društva, odnosno Centralnog registra
+  – lice sa vlasničkim učešćem u kapitalu berze, investicionog društva, odnosno Centralnog registra
 
-<a id="cl2-st3"></a>– lice na rukovodećoj poziciji na berzi, u investicionom društvu, odnosno Centralnom registru (direktor, članovi upravnog odbora, članovi odbora direktora, nadzornog odbora),
+  – lice na rukovodećoj poziciji na berzi, u investicionom društvu, odnosno Centralnom registru (direktor, članovi upravnog odbora, članovi odbora direktora, nadzornog odbora),
 
-<a id="cl2-st4"></a>– zaposleno lice na berzi, u investicionom društvu, odnosno u Centralnom registru,
+  – zaposleno lice na berzi, u investicionom društvu, odnosno u Centralnom registru,
 
-<a id="cl2-st5"></a>– svako drugo fizičko lice koje je angažovano od strane berze, investicionog društva, odnosno Centralnog registra za pružanje usluga iz njegove nadležnosti;
+  – svako drugo fizičko lice koje je angažovano od strane berze, investicionog društva, odnosno Centralnog registra za pružanje usluga iz njegove nadležnosti;
 
-<a id="cl2-st6"></a>– lice sa kojim je relevantno lice u rodbinskoj vezi u skladu sa odredbama pravilnika kojim se propisuju organizacioni zahtevi za pružanje investicionih usluga;
-
+  – lice sa kojim je relevantno lice u rodbinskoj vezi u skladu sa odredbama pravilnika kojim se propisuju organizacioni zahtevi za pružanje investicionih usluga;
 - 8. Lična transakcija je transakcija s finansijskim instrumentom koju izvrši relevantno lice delujući van delokruga aktivnosti koje obavlja kao relevantno lice ili koja je izvršena za račun relevantnog lica, lica sa kojim je relevantno lice u rodbinskoj vezi ili s kojim je blisko povezano u smislu Zakona ili lica čiji je odnos s relevantnim licem takve prirode da relevantno lice ima neposredan ili posredan materijalni interes od rezultata transakcije.
 
 ###### Član 3
@@ -121,8 +120,7 @@ o davanju saglasnosti na opšta akta organizatora tržišta, investicionog druš
 - 5. način obavljanja tržišnog nadzora nad trgovanjem finansijskim instrumentima koji su uključeni na regulisano tržište u cilju sprečavanja i otkrivanja nepostupanja po pravilima u vezi sa regulisanim tržištem, a naročito pravila i postupci za otkrivanje i sprečavanje zloupotreba na tržištu;
 - 6. procedure za pokretanje disciplinskih postupaka protiv investicionih društava i ovlašćenih fizičkih lica u investicionom društvu koji se ponašaju suprotno odredbama opšteg akta berze, Zakona i akta Komisije;
 - 7. brisana je ranija tačka 7. (vidi član 1. Pravilnika - 44/2012-4)
-
-<a id="cl11-st2"></a>7.* druga pitanja od značaja za rad berze.
+- 7.* druga pitanja od značaja za rad berze.
 
 ###### Član 12 – Tarifa
 
@@ -203,7 +201,7 @@ o davanju saglasnosti na opšta akta organizatora tržišta, investicionog druš
 
 <a id="cl21-st3"></a>(3) Nakon postupanja po zaključku iz stava 2. ovog člana, Komisija donosi rešenje o davanju saglasnosti na izmene tog akta, a ukoliko podnosilac zahteva ne postupi po tom zaključku Komisija donosi rešenje o odbijanju zahteva.
 
-<a id="cl21-st4"></a>(5) Komisija može izdati nalog za izmenu, dopunu ili donošenje opšteg akta, odnosno povući datu saglasnost na opšti akt i naložiti usvajanje opštih akata.
+<a id="cl21-st5"></a>(5) Komisija može izdati nalog za izmenu, dopunu ili donošenje opšteg akta, odnosno povući datu saglasnost na opšti akt i naložiti usvajanje opštih akata.
 
 ###### Član 22 – Objavljivanje akata
 

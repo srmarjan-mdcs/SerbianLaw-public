@@ -32,23 +32,22 @@ o odobravanju statusa kvalifikovanog investitora i vođenju registra
 
 - 1. osnovne podatke o podnosiocu zahteva, i to:
 
-<a id="cl3-st3"></a>– poslovno ime, matični broj i sedište za domaće pravno lice, odnosno poslovno ime, broj registracije ili drugi identifikacioni broj i sedište za strano pravno lice,
+  – poslovno ime, matični broj i sedište za domaće pravno lice, odnosno poslovno ime, broj registracije ili drugi identifikacioni broj i sedište za strano pravno lice,
 
-<a id="cl3-st4"></a>– pretežna delatnost,
+  – pretežna delatnost,
 
-<a id="cl3-st5"></a>– ime i prezime zakonskog zastupnika,
+  – ime i prezime zakonskog zastupnika,
 
-<a id="cl3-st6"></a>– telefon i e-mail lica ovlašćenog za kontakt sa Komisijom.
-
+  – telefon i e-mail lica ovlašćenog za kontakt sa Komisijom.
 - 2. podatke, prema svom poslednjem godišnjem ili konsolidovanom finansijskom izveštaju o:
 
-<a id="cl3-st7"></a>– prosečnom broju zaposlenih,
+  – prosečnom broju zaposlenih,
 
-<a id="cl3-st8"></a>– ukupnoj vrednosti imovine,
+  – ukupnoj vrednosti imovine,
 
-<a id="cl3-st9"></a>– vrednosti poslovnog prihoda.
+  – vrednosti poslovnog prihoda.
 
-<a id="cl3-st10"></a>(3) Uz zahtev, pravno lice dostavlja sledeću dokumentaciju:
+<a id="cl3-st3"></a>(3) Uz zahtev, pravno lice dostavlja sledeću dokumentaciju:
 
 - 1. domaće pravno lice dostavlja izvod iz registra privrednih subjekata, sa imenima lica ovlašćenih za zastupanje,
 - 2. strano pravno lice dostavlja originalni izvod iz registra privrednih subjekata ili drugog odgovarajućeg registra, ne stariji od 60 dana, iz kojeg je vidljiv pravni oblik organizovanja, sedište, adresa, spisak osoba ovlašćenih za zastupanje, overeno punomoćje kojim se imenuje punomoćnik za prijem pismena, odnosno za preduzimanje drugih pravnih radnji u postupku (poslovno ime, sedište i adresa, odnosno ime, prezime i adresa punomoćnika) s tim da punomoćnik može biti advokat, banka ili investiciono društvo sa sedištem u RS,
@@ -64,19 +63,18 @@ o odobravanju statusa kvalifikovanog investitora i vođenju registra
 
 - 1. Osnovne podatke o podnosiocu zahteva, i to:
 
-<a id="cl4-st3"></a>– ime, prezime, jedinstveni matični broj i prebivalište za domaće fizičko lice, odnosno ime, prezime, broj pasoša ili drugi identifikacioni broj i prebivalište za strano fizičko lice,
+  – ime, prezime, jedinstveni matični broj i prebivalište za domaće fizičko lice, odnosno ime, prezime, broj pasoša ili drugi identifikacioni broj i prebivalište za strano fizičko lice,
 
-<a id="cl4-st4"></a>– telefon i e-mail lica ovlašćenog za kontakt sa Komisijom.
-
+  – telefon i e-mail lica ovlašćenog za kontakt sa Komisijom.
 - 2. podatke o:
 
-<a id="cl4-st5"></a>– broju i vrednosti ostvarenih transakcija hartija od vrednosti na finansijskom tržištu po kvartalima, u poslednjih godinu dana,
+  – broju i vrednosti ostvarenih transakcija hartija od vrednosti na finansijskom tržištu po kvartalima, u poslednjih godinu dana,
 
-<a id="cl4-st6"></a>– vrednosti portfolija hartija od vrednosti,
+  – vrednosti portfolija hartija od vrednosti,
 
-<a id="cl4-st7"></a>– periodu rada u finansijskom sektoru na poslovima koji zahtevaju poznavanje ulaganja u hartije od vrednosti.
+  – periodu rada u finansijskom sektoru na poslovima koji zahtevaju poznavanje ulaganja u hartije od vrednosti.
 
-<a id="cl4-st8"></a>(3) Uz zahtev, fizičko lice dostavlja sledeću dokumentaciju:
+<a id="cl4-st3"></a>(3) Uz zahtev, fizičko lice dostavlja sledeću dokumentaciju:
 
 - 1. domaće fizičko lice dostavlja overenu kopiju lične karte, a strano fizičko lice overenu kopiju pasoša ili drugog identifikacionog dokumenta i overeno punomoćje kojim se imenuje punomoćnik za prijem pismena, odnosno za preduzimanje drugih pravnih radnji u postupku (poslovno ime, sedište i adresa, odnosno ime, prezime i adresa punomoćnika) s tim da punomoćnik može biti advokat, banka ili investiciono društvo sa sedištem u RS,
 - 2. dokaze o vrednosti i broju ostvarenih transakcija u poslednjih godinu dana po kvartalima,
@@ -117,7 +115,8 @@ o odobravanju statusa kvalifikovanog investitora i vođenju registra
 
 - 1. za fizička lica: registarski broj, broj i datum rešenja Komisije, ime, prezime, prebivalište, e-mail i telefon za kontakt,
 - 2. za pravna lica: registarski broj, broj i datum rešenja Komisije, poslovno ime, sedište i adresa za prijem pismena.
-  - (3) Prilikom izdavanja potvrde naplaćuje se naknada u skladu sa Pravilnikom o tarifi Komisije.
+
+<a id="cl10-st3"></a>(3) Prilikom izdavanja potvrde naplaćuje se naknada u skladu sa Pravilnikom o tarifi Komisije.
 
 ###### Član 11
 

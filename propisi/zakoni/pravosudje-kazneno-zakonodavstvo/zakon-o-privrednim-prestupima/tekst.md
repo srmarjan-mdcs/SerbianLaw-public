@@ -794,8 +794,10 @@ Glava I.
 
 - 1) ako okrivljeno odgovorno lice nije dostižno državnim organima;
 - 2) ako je kod okrivljenog odgovornog lica nastupilo privremeno duševno oboljenje ili privremena duševna poremećenost.
-  - (2) Pre nego što se postupak prekine, prikupiće se svi dokazi o privrednom prestupu do kojih se može doći.
-  - (3) Kad prestanu smetnje koje su prouzrokovale prekid, nastaviće se postupak protiv okrivljenog odgovornog lica.
+
+<a id="cl107-st2"></a>(2) Pre nego što se postupak prekine, prikupiće se svi dokazi o privrednom prestupu do kojih se može doći.
+
+<a id="cl107-st3"></a>(3) Kad prestanu smetnje koje su prouzrokovale prekid, nastaviće se postupak protiv okrivljenog odgovornog lica.
 
 ### Glava XII: GLAVNI PRETRES I PRESUDA
 
@@ -869,16 +871,12 @@ Glava I.
 - 2) koji su propisi o privrednom prestupu primenjeni;
 - 3) na koju se kaznu osuđuje okrivljeno pravno lice i okrivljeno odgovorno lice;
 - 4) odluku o oslobođenju od kazne;*
-
-<a id="cl116-st2"></a>5)* odluku o uslovnoj osudi;
-
-<a id="cl116-st3"></a>6)* odluku o zaštitnim merama;
-
+- 5)* odluku o uslovnoj osudi;
+- 6)* odluku o zaštitnim merama;
 - 7) odluku o oduzimanju imovinske koristi;*
+- 8)* odluku o troškovima postupka i o imovinsko-pravnom zahtevu.
 
-<a id="cl116-st4"></a>8)* odluku o troškovima postupka i o imovinsko-pravnom zahtevu.
-
-<a id="cl116-st5"></a>(2) U presudi se naznačuje rok u kome se novčana kazna ima platiti.
+<a id="cl116-st2"></a>(2) U presudi se naznačuje rok u kome se novčana kazna ima platiti.
 
 ###### Član 117
 

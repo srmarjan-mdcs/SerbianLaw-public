@@ -170,7 +170,8 @@ o opštem upravnom postupku
 - 1) ako izostane saglasnost stranke da se ugovor izmeni zbog promenjenih okolnosti;
 - 2) ako stranka ne ispunjava ugovorne obaveze;
 - 3) ako je to neophodno da bi se otklonila teška i neposredna opasnost po život i zdravlje ljudi i javnu bezbednost, javni mir i javni poredak ili radi otklanjanja poremećaja u privredi, a to ne može uspešno da se otkloni drugim sredstvima kojima se manje dira u stečena prava.
-  - (2) Organ raskida upravni ugovor rešenjem u kome izričito navodi i jasno obrazlaže razloge za raskid.
+
+<a id="cl24-st2"></a>(2) Organ raskida upravni ugovor rešenjem u kome izričito navodi i jasno obrazlaže razloge za raskid.
 
 ###### Član 25 – Prigovor stranke zbog neispunjenja ugovornih obaveza
 
@@ -255,7 +256,8 @@ o opštem upravnom postupku
 - 3) u upravnim stvarima koje se tiču poslova iz nadležnosti organa – prema sedištu organa, odnosno sedištu njegove područne jedinice ako se stvar odnosi na poslove područne jedinice;
 - 4) u upravnim stvarima koje se tiču broda ili vazduhoplova ili u kojima je povod za vođenje postupka nastao na brodu ili vazduhoplovu – prema luci upisa broda ili matičnom aerodromu vazduhoplova;
 - 5) u ostalim upravnim stvarima – prema prebivalištu stranke, a ako stranka nema prebivalište u Republici Srbiji – prema njenom boravištu, a ako ona nema ni boravište u Republici Srbiji – prema njenom poslednjem prebivalištu ili boravištu u Republici Srbiji.
-  - (2) Ako mesna nadležnost ne može da se odredi prema izloženim pravilima određuje se prema mestu u kome je nastao povod za vođenje upravnog postupka.
+
+<a id="cl34-st2"></a>(2) Ako mesna nadležnost ne može da se odredi prema izloženim pravilima određuje se prema mestu u kome je nastao povod za vođenje upravnog postupka.
 
 ###### Član 35 – Mesna nadležnost više organa
 
@@ -315,10 +317,14 @@ o opštem upravnom postupku
 - 6) ako ostvaruje naknadu ili druga primanja od stranke ili je angažovano u upravnom odboru, nadzornom odboru ili radnom ili stručnom telu stranke;
 - 7) ako ishod postupka može da mu donese direktnu korist ili štetu;
 - 8) ako postoje druge činjenice koje dovode u sumnju njegovu nepristrasnost.
-  - (2) Čim sazna da postoji neki razlog za izuzeće iz stava (1) tač. 1)–7) ovog člana, ovlašćeno službeno lice zastaje s postupkom i o razlogu za izuzeće odmah obaveštava lice ili organ koji odlučuje o izuzeću. Kad sazna da postoji razlog za izuzeće iz tačke 8) ovog člana ono o tome samo obaveštava lice ili organ koji odlučuje o izuzeću.
-  - (3) Izuzeće ovlašćenog službenog lica može da zahteva stranka, u kom slučaju ovlašćeno službeno lice postupa kao da je ono saznalo da postoji neki razlog za izuzeće. Stranka je dužna da u zahtevu navede činjenice zbog kojih smatra da postoji razlog za izuzeće.
-  - (4) Odredbe ovog člana o razlozima za izuzeće ovlašćenog službenog lica shodno se primenjuju i na izuzeće zapisničara i veštaka.
-  - (5) O tome da li postoje razlozi za izuzeće zapisničara i veštaka odlučuje ovlašćeno službeno lice.
+
+<a id="cl40-st2"></a>(2) Čim sazna da postoji neki razlog za izuzeće iz stava (1) tač. 1)–7) ovog člana, ovlašćeno službeno lice zastaje s postupkom i o razlogu za izuzeće odmah obaveštava lice ili organ koji odlučuje o izuzeću. Kad sazna da postoji razlog za izuzeće iz tačke 8) ovog člana ono o tome samo obaveštava lice ili organ koji odlučuje o izuzeću.
+
+<a id="cl40-st3"></a>(3) Izuzeće ovlašćenog službenog lica može da zahteva stranka, u kom slučaju ovlašćeno službeno lice postupa kao da je ono saznalo da postoji neki razlog za izuzeće. Stranka je dužna da u zahtevu navede činjenice zbog kojih smatra da postoji razlog za izuzeće.
+
+<a id="cl40-st4"></a>(4) Odredbe ovog člana o razlozima za izuzeće ovlašćenog službenog lica shodno se primenjuju i na izuzeće zapisničara i veštaka.
+
+<a id="cl40-st5"></a>(5) O tome da li postoje razlozi za izuzeće zapisničara i veštaka odlučuje ovlašćeno službeno lice.
 
 ###### Član 41 – Odlučivanje o izuzeću ovlašćenog službenog lica
 
@@ -343,9 +349,12 @@ o opštem upravnom postupku
 - 1) poučavanje podnosioca zahteva, na način kako bi to činio nadležni organ, o tome šta je sve organima potrebno da bi postupili po zahtevu;
 - 2) primanje zahteva za priznavanje prava ili drugo postupanje u upravnoj stvari, mišljenja, objašnjenja, komentara, kao i dokumenata i pravnih sredstava, saglasno propisu, i njihovo dostavljanje nadležnim organima;
 - 3) obaveštavanje podnosioca zahteva o tome koje je radnje preduzeo nadležni organ i pravnim aktima koje je doneo.
-  - (4) Ove radnje mogu se vršiti elektronskim putem, putem pošte, ili na drugi pogodan način.
-  - (5) Rokovi za odlučivanje o zahtevu stranke pred nadležnim organima počinju da teku od kada je podnet uredan zahtev na jedinstvenom upravnom mestu.
-  - (6) Bliže uslove, kriterijume i merila koji se primenjuju u postupku određivanja jedinstvenog upravnog mesta, kao i način saradnje nadležnih organa u vezi sa postupanjem i obavljanjem poslova na jedinstvenom upravnom mestu propisuje Vlada.
+
+<a id="cl42-st4"></a>(4) Ove radnje mogu se vršiti elektronskim putem, putem pošte, ili na drugi pogodan način.
+
+<a id="cl42-st5"></a>(5) Rokovi za odlučivanje o zahtevu stranke pred nadležnim organima počinju da teku od kada je podnet uredan zahtev na jedinstvenom upravnom mestu.
+
+<a id="cl42-st6"></a>(6) Bliže uslove, kriterijume i merila koji se primenjuju u postupku određivanja jedinstvenog upravnog mesta, kao i način saradnje nadležnih organa u vezi sa postupanjem i obavljanjem poslova na jedinstvenom upravnom mestu propisuje Vlada.
 
 ###### Član 43 – Međunarodna pravna pomoć
 
@@ -688,8 +697,10 @@ o opštem upravnom postupku
 - 1) ako nijedan drugi način dostavljanja nije moguć;
 - 2) ako se dostavlja rešenje koje se tiče većeg broja lica koja nisu poznata organu, a dostavljanje na drugi način nije bilo moguće ili odgovarajuće;
 - 3) u drugim slučajevima određenim zakonom.
-  - (2) Javno dostavljanje sastoji se od objavljivanja pismena na veb prezentaciji i oglasnoj tabli organa. Pismeno može da se objavi i u službenom glasilu, dnevnim novinama ili na drugi pogodan način.
-  - (3) Smatra se da je javno dostavljanje izvršeno kada istekne 15 dana od kada je pismeno objavljeno na veb prezentaciji i oglasnoj tabli organa. Organ može iz opravdanih razloga da produži rok. Ako se javno dostavlja rešenje, njegovo obrazloženje može da bude izostavljeno. Uz rešenje se daju obaveštenja o mestu, prostoriji i načinu uvida u obrazloženje.
+
+<a id="cl78-st2"></a>(2) Javno dostavljanje sastoji se od objavljivanja pismena na veb prezentaciji i oglasnoj tabli organa. Pismeno može da se objavi i u službenom glasilu, dnevnim novinama ili na drugi pogodan način.
+
+<a id="cl78-st3"></a>(3) Smatra se da je javno dostavljanje izvršeno kada istekne 15 dana od kada je pismeno objavljeno na veb prezentaciji i oglasnoj tabli organa. Organ može iz opravdanih razloga da produži rok. Ako se javno dostavlja rešenje, njegovo obrazloženje može da bude izostavljeno. Uz rešenje se daju obaveštenja o mestu, prostoriji i načinu uvida u obrazloženje.
 
 ### IV. ROKOVI
 
@@ -849,7 +860,8 @@ o opštem upravnom postupku
 - 4) zahtev nije podnet u roku;
 - 5) u istoj upravnoj stvari već se vodi upravni ili sudski postupak ili je o njoj već pravnosnažno odlučeno rešenjem kojim je stranci priznato pravo ili naložena neka obaveza;
 - 6) zahtev ne bude uređen u roku koji je odredio organ (član 59. stav (2) ovog zakona).
-  - (2) Organ može u toku celog postupka da odbaci zahtev stranke.
+
+<a id="cl92-st2"></a>(2) Organ može u toku celog postupka da odbaci zahtev stranke.
 
 #### 4. Zahtev da se prizna svojstvo stranke
 
@@ -931,9 +943,12 @@ o opštem upravnom postupku
 - 2) ako zakonski zastupnik fizičkog lica ne pokazuje potrebnu pažnju u zastupanju – dok organ starateljstva ne odluči o tome koga će postaviti za novog zakonskog zastupnika;
 - 3) ako stranku zastupa zakonski zastupnik čiji su interesi suprotni interesima stranke ili ako protivne stranke zastupa isti zakonski zastupnik – dok organ starateljstva ne odluči o tome koga će postaviti za novog zakonskog zastupnika;
 - 4) ako nastupe pravne posledice stečaja – dok stečajni upravnik ne stupi u postupak.
-  - (2) Postupak se prekida i u drugim slučajevima određenim zakonom.
-  - (3) Žalba protiv rešenja o prekidu postupka ne odlaže izvršenje rešenja. O nastavku postupka organ obaveštava drugostepeni organ.
-  - (4) Dok je postupak prekinut ne teku rokovi za preduzimanje radnji u postupku, niti rok u kome je organ dužan da izda rešenje.
+
+<a id="cl100-st2"></a>(2) Postupak se prekida i u drugim slučajevima određenim zakonom.
+
+<a id="cl100-st3"></a>(3) Žalba protiv rešenja o prekidu postupka ne odlaže izvršenje rešenja. O nastavku postupka organ obaveštava drugostepeni organ.
+
+<a id="cl100-st4"></a>(4) Dok je postupak prekinut ne teku rokovi za preduzimanje radnji u postupku, niti rok u kome je organ dužan da izda rešenje.
 
 #### 2. Obustavljanje postupka
 
@@ -977,7 +992,8 @@ o opštem upravnom postupku
 - 2) ako činjenično stanje može da se utvrdi na osnovu podataka iz službenih evidencija, a stranka ne mora da se izjasni radi zaštite njenih prava i pravnih interesa;
 - 3) ako se donosi usmeno rešenje, a činjenice na kojima se ono zasniva su učinjene verovatnim (član 116. st. (5) i (6) ovog zakona);
 - 4) ako je to posebnim zakonom određeno.
-  - (2) U postupku neposrednog odlučivanja od stranke se ne uzima izjava i ne vodi ispitni postupak.
+
+<a id="cl104-st2"></a>(2) U postupku neposrednog odlučivanja od stranke se ne uzima izjava i ne vodi ispitni postupak.
 
 #### 3. Privremene mere
 
@@ -1180,8 +1196,10 @@ o opštem upravnom postupku
 - 1) pojedinim pitanjima – ako bi odgovorom izložio teškoj sramoti, znatnoj imovinskoj šteti ili krivičnom gonjenju sebe, krvnog srodnika u pravoj liniji, a u pobočnoj liniji do trećeg stepena zaključno, supružnika, vanbračnog partnera, tazbinskog srodnika do drugog stepena zaključno, pa i kada je bračna zajednica prestala, staratelja ili štićenika, usvojitelja ili usvojenika;
 - 2) pojedinim pitanjima – ako bi odgovorom povredio pravo ili obavezu da čuva tajnu utvrđenu saglasno zakonu i propisima koji uređuju tajnost podataka, odnosno poslovnu ili profesionalnu tajnu;
 - 3) činjenicama koje je saznao kao punomoćnik, verski ispovednik, lekar ili vršeći drugi poziv, ako je obavezan da kao tajnu čuva ono što je saznao.
-  - (3) Svedok može da uskrati svedočenje i o drugim činjenicama ako navede važne razloge i učini ih barem verovatnim.
-  - (4) Opasnost od imovinske štete ne daje svedoku pravo da uskrati svedočenje o pravnim poslovima kojima je prisustvovao kao svedok, posrednik ili zapisničar, o radnjama koje su u vezi sa spornim odnosom, a koje je preduzeo kao pravni prethodnik ili zastupnik stranke, kao i u slučaju kada posebni propisi obavezuju svedoka da podnese prijavu ili da izjavu o nekim radnjama.
+
+<a id="cl125-st3"></a>(3) Svedok može da uskrati svedočenje i o drugim činjenicama ako navede važne razloge i učini ih barem verovatnim.
+
+<a id="cl125-st4"></a>(4) Opasnost od imovinske štete ne daje svedoku pravo da uskrati svedočenje o pravnim poslovima kojima je prisustvovao kao svedok, posrednik ili zapisničar, o radnjama koje su u vezi sa spornim odnosom, a koje je preduzeo kao pravni prethodnik ili zastupnik stranke, kao i u slučaju kada posebni propisi obavezuju svedoka da podnese prijavu ili da izjavu o nekim radnjama.
 
 ###### Član 126 – Saslušavanje svedoka
 
@@ -1613,7 +1631,8 @@ o opštem upravnom postupku
 - 1) da je prvostepeni organ pravilno sproveo postupak i da je pobijano rešenje zakonito i pravilno;
 - 2) da je u prvostepenom postupku bilo nedostataka koji nisu uticali na zakonitost i pravilnost pobijanog rešenja;
 - 3) da je pobijano rešenje zasnovano na zakonu, ali iz drugih razloga, a ne onih koji su navedeni u obrazloženju rešenja.
-  - (2) Drugostepeni organ može u obrazloženju rešenja kojim odbija žalbu da se pozove na navode iz obrazloženja prvostepenog rešenja.
+
+<a id="cl170-st2"></a>(2) Drugostepeni organ može u obrazloženju rešenja kojim odbija žalbu da se pozove na navode iz obrazloženja prvostepenog rešenja.
 
 ###### Član 171 – Poništavanje pobijanog rešenja i odlučivanje o žalbenom zahtevu ili upravnoj stvari
 
@@ -1669,8 +1688,10 @@ o opštem upravnom postupku
 - 10) ako je nadležni organ naknadno i u bitnim tačkama drukčije pravnosnažno odlučio o prethodnom pitanju na kome je rešenje zasnovano;
 - 11) ako je Ustavni sud u istoj upravnoj stvari, u postupku po ustavnoj žalbi utvrdio povredu ili uskraćivanje ljudskog ili manjinskog prava i slobode zajemčene Ustavom, a istovremeno nije poništio osporeno rešenje;
 - 12) ako je Evropski sud za ljudska prava u istoj upravnoj stvari naknadno utvrdio da su prava ili slobode podnosioca predstavke povređena ili uskraćena.
-  - (2) Razlozi iz stava (1) tač. 1), 3), 5) i 7) ovog člana mogu biti razlog za ponavljanje postupka na zahtev stranke samo ako nije bez svoje krivice mogla da ih iznese u ranijem postupku.
-  - (3) Razlozi iz stava (1) tač. 3)–7) ovog člana ne mogu biti razlozi za ponavljanje postupka ako ih je stranka bez uspeha iznela u ranijem postupku.
+
+<a id="cl176-st2"></a>(2) Razlozi iz stava (1) tač. 1), 3), 5) i 7) ovog člana mogu biti razlog za ponavljanje postupka na zahtev stranke samo ako nije bez svoje krivice mogla da ih iznese u ranijem postupku.
+
+<a id="cl176-st3"></a>(3) Razlozi iz stava (1) tač. 3)–7) ovog člana ne mogu biti razlozi za ponavljanje postupka ako ih je stranka bez uspeha iznela u ranijem postupku.
 
 ###### Član 177 – Inicijativa za ponavljanje postupka
 
@@ -1733,9 +1754,12 @@ o opštem upravnom postupku
 - 9) ako prilikom donošenja rešenja nije pravilno sproveden postupak za davanje prethodne ili naknadne saglasnosti ili mišljenja drugog organa (član 138. ovog zakona);
 - 10) ako je rešenje doneo mesno nenadležni organ;
 - 11) ako rešenje uopšte ne sadrži ili sadrži pogrešno uputstvo o pravnom sredstvu.
-  - (2) Rešenje će se poništiti uvek zbog razloga navedenih u tač. 1)–6), u roku od pet godina od konačnosti rešenja zbog razloga navedenih u tač. 7)–9), i u roku od godinu dana od konačnosti rešenja zbog razloga navedenih u tač. 10) i 11).
-  - (3) Drugostepeni organ ili nadzorni organ će rešenjem, po službenoj dužnosti, u celini ili delimično poništiti konačno rešenje ako u njemu nije uopšte ili nije pravilno primenjen materijalni zakon, drugi propis ili opšti akt. Rešenje će se poništiti u roku od godinu dana od konačnosti rešenja.
-  - (4) Ako ne postoji drugostepeni organ i nadzorni organ rešenje će, saglasno st. (1)–(3) ovog člana, poništiti organ koji je doneo konačno prvostepeno rešenje.
+
+<a id="cl183-st2"></a>(2) Rešenje će se poništiti uvek zbog razloga navedenih u tač. 1)–6), u roku od pet godina od konačnosti rešenja zbog razloga navedenih u tač. 7)–9), i u roku od godinu dana od konačnosti rešenja zbog razloga navedenih u tač. 10) i 11).
+
+<a id="cl183-st3"></a>(3) Drugostepeni organ ili nadzorni organ će rešenjem, po službenoj dužnosti, u celini ili delimično poništiti konačno rešenje ako u njemu nije uopšte ili nije pravilno primenjen materijalni zakon, drugi propis ili opšti akt. Rešenje će se poništiti u roku od godinu dana od konačnosti rešenja.
+
+<a id="cl183-st4"></a>(4) Ako ne postoji drugostepeni organ i nadzorni organ rešenje će, saglasno st. (1)–(3) ovog člana, poništiti organ koji je doneo konačno prvostepeno rešenje.
 
 ### IV. UKIDANJE REŠENJA
 
@@ -1746,7 +1770,8 @@ o opštem upravnom postupku
 - 1) ako je ono postalo izvršno, a ukidanje je potrebno radi otklanjanja teške i neposredne opasnosti po život i zdravlje ljudi, javnu bezbednost, javni mir i javni poredak ili radi otklanjanja poremećaja u privredi, ako svrha ukidanja ne može uspešno da se otkloni drugim sredstvima kojima se manje dira u stečena prava;
 - 2) ako je ono postalo pravnosnažno, a to traži stranka na čiji je zahtev doneto, a ukidanje nije protivno javnom interesu, niti interesu trećih lica;
 - 3) kad je to posebnim zakonom određeno.
-  - (2) Ako ne postoji drugostepeni organ ili nadzorni organ, organ koji je doneo prvostepeno rešenje ukinuće, na zahtev stranke ili po službenoj dužnosti, rešenje u celini ili delimično.
+
+<a id="cl184-st2"></a>(2) Ako ne postoji drugostepeni organ ili nadzorni organ, organ koji je doneo prvostepeno rešenje ukinuće, na zahtev stranke ili po službenoj dužnosti, rešenje u celini ili delimično.
 
 ### V. PONIŠTAVANJE, UKIDANJE ILI MENJANJE PRAVNOSNAŽNOG REŠENJA NA PREPORUKU ZAŠTITNIKA GRAĐANA
 
@@ -1795,9 +1820,12 @@ o opštem upravnom postupku
 - 3) obaveštavanjem stranke, ako žalba ne odlaže izvršenje rešenja;
 - 4) kad se sve stranke odreknu prava na žalbu;
 - 5) obaveštavanjem stranke o rešenju, kojim se žalba odbacuje ili odbija.
-  - (3) Rešenje drugostepenog organa postaje izvršno kad stranka bude obaveštena o njemu.
-  - (4) Ako je u izvršnom rešenju određeno da stranka može preduzeti radnju koja se izvršava u određenom roku, rešenje se izvršava kada rok istekne. Ako u izvršnom rešenju nije određen rok, rešenje se izvršava kada istekne 15 dana od kada je postalo izvršno.
-  - (5) Izvršenje može da se sprovede i na osnovu poravnanja, ali samo protiv lica koje je zaključilo poravnanje.
+
+<a id="cl190-st3"></a>(3) Rešenje drugostepenog organa postaje izvršno kad stranka bude obaveštena o njemu.
+
+<a id="cl190-st4"></a>(4) Ako je u izvršnom rešenju određeno da stranka može preduzeti radnju koja se izvršava u određenom roku, rešenje se izvršava kada rok istekne. Ako u izvršnom rešenju nije određen rok, rešenje se izvršava kada istekne 15 dana od kada je postalo izvršno.
+
+<a id="cl190-st5"></a>(5) Izvršenje može da se sprovede i na osnovu poravnanja, ali samo protiv lica koje je zaključilo poravnanje.
 
 ###### Član 191 – Upravno i sudsko izvršenje
 

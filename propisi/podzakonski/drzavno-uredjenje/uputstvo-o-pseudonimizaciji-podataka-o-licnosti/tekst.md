@@ -33,7 +33,9 @@ o pseudonimizaciji podataka o ličnosti
 - 7) zastupnika pravnog lica koje daje saglasnost da se u nazivu koalicije ili nazivu grupe građana upotrebi naziv pravnog lica;
 - 8) predstavnika posmatrača i prevodioca u pratnji predstavnika stranog posmatrača;
 - 9) birača koji podnosi prigovor ili zahtev za poništavanje glasanja na biračkom mestu.
-  - (2) Pseudonimizaciji ne podležu ni sledeći podaci:
+
+<a id="cl3-st2"></a>(2) Pseudonimizaciji ne podležu ni sledeći podaci:
+
 - 1) podaci o kandidatima za narodne poslanike, predsednika Republike i odbornike (lično ime, godina rođenja, zanimanje i mesto prebivališta);
 - 2) podaci o službenim licima u državnim i drugim organima javne vlasti koji su od značaja za vršenje službene dužnosti (ime i prezime, funkcija, službena adresa i sl.);
 - 3) podaci o fizičkim i pravnim licima koji su objavljeni u javnim registrima.

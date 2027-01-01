@@ -70,8 +70,10 @@ KRIVIČNI ZAKONIK
 - 2) učinilac u inostranstvu pravnosnažnom presudom oslobođen ili mu je kazna zastarela ili oproštena;
 - 3) prema neuračunljivom učiniocu u inostranstvu izvršena odgovarajuća mera bezbednosti;
 - 4) za krivično delo po stranom zakonu za krivično gonjenje potreban zahtev oštećenog, a takav zahtev nije podnet.
-  - (2) U slučaju iz člana 8. i člana 9. stav 1. ovog zakonika krivično gonjenje se može preduzeti samo ako se za krivično delo kažnjava i po zakonu zemlje u kojoj je ono učinjeno, osim kada postoji odobrenje republičkog javnog tužioca ili kada je to predviđeno potvrđenim međunarodnim ugovorom.
-  - (3) U slučaju iz člana 9. stav 2. ovog zakonika, ako je u pitanju delo koje je u vreme kad je izvršeno smatrano krivičnim delom prema opštim pravnim načelima priznatim u međunarodnom pravu, gonjenje se može preduzeti u Srbiji po odobrenju republičkog javnog tužioca, bez obzira na zakon zemlje u kojoj je krivično delo učinjeno.
+
+<a id="cl10-st2"></a>(2) U slučaju iz člana 8. i člana 9. stav 1. ovog zakonika krivično gonjenje se može preduzeti samo ako se za krivično delo kažnjava i po zakonu zemlje u kojoj je ono učinjeno, osim kada postoji odobrenje republičkog javnog tužioca ili kada je to predviđeno potvrđenim međunarodnim ugovorom.
+
+<a id="cl10-st3"></a>(3) U slučaju iz člana 9. stav 2. ovog zakonika, ako je u pitanju delo koje je u vreme kad je izvršeno smatrano krivičnim delom prema opštim pravnim načelima priznatim u međunarodnom pravu, gonjenje se može preduzeti u Srbiji po odobrenju republičkog javnog tužioca, bez obzira na zakon zemlje u kojoj je krivično delo učinjeno.
 
 ###### Član 11 – Uračunavanje pritvora i kazne izdržane u inostranstvu
 
@@ -268,7 +270,8 @@ KRIVIČNI ZAKONIK
 - 1) ako je do završetka glavnog pretresa pred prvostepenim sudom autor ostao nepoznat;
 - 2) ako je informacija objavljena bez saglasnosti autora;
 - 3) ako su u vreme objavljivanja informacije postojale stvarne ili pravne smetnje za gonjenje autora, koje i dalje traju.
-  - (3) Isključena je krivica odgovornog urednika, odnosno lica koje ga zamenjuje ukoliko je bio u neotklonjivoj zabludi u pogledu neke od okolnosti navedenih u stavu 2. tač. 1. do 3. ovog člana.
+
+<a id="cl38-st3"></a>(3) Isključena je krivica odgovornog urednika, odnosno lica koje ga zamenjuje ukoliko je bio u neotklonjivoj zabludi u pogledu neke od okolnosti navedenih u stavu 2. tač. 1. do 3. ovog člana.
 
 ###### Član 39 – Odgovornost izdavača, štampara i proizvođača
 
@@ -276,7 +279,8 @@ KRIVIČNI ZAKONIK
 
 - 1) izdavač – za krivično delo izvršeno putem nepovremene štampane publikacije, a ako nema izdavača ili postoje stvarne ili pravne smetnje za njegovo gonjenje – štampar koji je za to znao;
 - 2) proizvođač – za krivično delo izvršeno putem kompakt diska, gramofonske ploče, magnetofonske trake i drugih auditivnih sredstava, filma za javno i privatno prikazivanje, dijapozitiva, video-sredstava ili sličnih sredstava namenjenih širem krugu lica.
-  - (2) Ako je izdavač, štampar ili proizvođač pravno lice ili državni organ, izvršilac je lice koje odgovara za izdavanje, štampanje ili proizvodnju.
+
+<a id="cl39-st2"></a>(2) Ako je izdavač, štampar ili proizvođač pravno lice ili državni organ, izvršilac je lice koje odgovara za izdavanje, štampanje ili proizvodnju.
 
 ###### Član 40 – Primenjivanje odredaba čl. 38. i 39
 
@@ -343,19 +347,19 @@ KRIVIČNI ZAKONIK
 
 <a id="cl46-st2"></a>(2) Ukoliko ispunjava uslove iz stava 1. ovog člana, sud može uslovno otpustiti osuđenog:
 
-<a id="cl46-st3"></a>– koji je osuđen na kaznu doživotnog zatvora, ako je izdržao dvadeset sedam godina;
+– koji je osuđen na kaznu doživotnog zatvora, ako je izdržao dvadeset sedam godina;
 
-<a id="cl46-st4"></a>– koji je osuđen za krivična dela protiv čovečnosti i drugih dobara zaštićenih međunarodnim pravom (čl. 370. do 393a), krivična dela protiv polne slobode (čl. 178. do 185b), krivično delo nasilje u porodici (član 194. st. 2. do 4), krivično delo neovlašćena proizvodnja i stavljanje u promet opojnih droga (član 246. stav 5), krivična dela protiv ustavnog uređenja i bezbednosti Republike Srbije (čl. 305. do 321), krivično delo primanje mita (član 367) i krivično delo davanje mita (član 368);
+– koji je osuđen za krivična dela protiv čovečnosti i drugih dobara zaštićenih međunarodnim pravom (čl. 370. do 393a), krivična dela protiv polne slobode (čl. 178. do 185b), krivično delo nasilje u porodici (član 194. st. 2. do 4), krivično delo neovlašćena proizvodnja i stavljanje u promet opojnih droga (član 246. stav 5), krivična dela protiv ustavnog uređenja i bezbednosti Republike Srbije (čl. 305. do 321), krivično delo primanje mita (član 367) i krivično delo davanje mita (član 368);
 
-<a id="cl46-st5"></a>– koji je osuđen od strane posebnih odeljenja nadležnih sudova, u postupcima vođenim u skladu sa nadležnošću određenom zakonom koji uređuje organizaciju i nadležnost državnih organa u suzbijanju organizovanog kriminala, korupcije i terorizma;
+– koji je osuđen od strane posebnih odeljenja nadležnih sudova, u postupcima vođenim u skladu sa nadležnošću određenom zakonom koji uređuje organizaciju i nadležnost državnih organa u suzbijanju organizovanog kriminala, korupcije i terorizma;
 
-<a id="cl46-st6"></a>– koji je više od tri puta pravnosnažno osuđen na kaznu zatvora, a nije izvršeno brisanje ili ne postoje uslovi za brisanje neke od osuda.
+– koji je više od tri puta pravnosnažno osuđen na kaznu zatvora, a nije izvršeno brisanje ili ne postoje uslovi za brisanje neke od osuda.
 
-<a id="cl46-st7"></a>(3) Sud može u odluci o uslovnom otpustu odrediti da je osuđeni dužan da ispuni neku od obaveza iz člana 73. ovog zakonika, kao i neku drugu obavezu predviđenu krivičnopravnim odredbama.
+<a id="cl46-st3"></a>(3) Sud može u odluci o uslovnom otpustu odrediti da je osuđeni dužan da ispuni neku od obaveza iz člana 73. ovog zakonika, kao i neku drugu obavezu predviđenu krivičnopravnim odredbama.
 
-<a id="cl46-st8"></a>(4) U slučaju iz st. 1. i 2. ovog člana, ako uslovni otpust ne bude opozvan, smatra se da je osuđeni izdržao kaznu.
+<a id="cl46-st4"></a>(4) U slučaju iz st. 1. i 2. ovog člana, ako uslovni otpust ne bude opozvan, smatra se da je osuđeni izdržao kaznu.
 
-<a id="cl46-st9"></a>(5) Sud ne može uslovno otpustiti osuđenog za krivična dela: teško ubistvo (član 114. stav 1. tačka 9), silovanje (član 178. stav 4), obljuba nad nemoćnim licem (179. stav 3), obljuba sa detetom (član 180. stav 3) i obljuba zloupotrebom položaja (član 181. stav 5).
+<a id="cl46-st5"></a>(5) Sud ne može uslovno otpustiti osuđenog za krivična dela: teško ubistvo (član 114. stav 1. tačka 9), silovanje (član 178. stav 4), obljuba nad nemoćnim licem (179. stav 3), obljuba sa detetom (član 180. stav 3) i obljuba zloupotrebom položaja (član 181. stav 5).
 
 ###### Član 47 – Opozivanje uslovnog otpusta
 
@@ -477,7 +481,8 @@ KRIVIČNI ZAKONIK
 
 - 1) ako je učinilac ranije dva puta osuđen za ista ili istovrsna krivična dela učinjena sa umišljajem na zatvor od najmanje jednu godinu;
 - 2) ako od dana otpuštanja učinioca sa izdržavanja izrečene kazne do izvršenja novog krivičnog dela nije proteklo pet godina.
-  - (2) Pod ranijom osudom podrazumeva se osuda za krivično delo koja je utvrđena pravnosnažnom presudom domaćeg suda, odnosno suda strane države.
+
+<a id="cl55a-st2"></a>(2) Pod ranijom osudom podrazumeva se osuda za krivično delo koja je utvrđena pravnosnažnom presudom domaćeg suda, odnosno suda strane države.
 
 ###### Član 56 – Ublažavanje kazne
 
@@ -499,9 +504,12 @@ KRIVIČNI ZAKONIK
 - 6) ako je za krivično delo kao najmanja mera kazne propisan zatvor ispod jedne godine, kazna se može ublažiti do trideset dana zatvora;
 - 7) ako je za krivično delo propisana kazna zatvora bez naznačenja najmanje mere, umesto zatvora može se izreći novčana kazna ili rad u javnom interesu;
 - 8) ako je za krivično delo propisana novčana kazna, kazna se može ublažiti do jedne polovine najmanje mere propisane kazne.
-  - (2) Izuzetno od stava 1. ovog člana, ne može se ublažiti kazna za krivična dela iz čl. 114, 134. st 2. i 3, 178, 179, 180, 214. st. 2. i 3, 246. st. 1, 3. i 4, 350. st. 3. i 4. i 388. ovog zakonika.
-  - (3) Izuzetno od stava 1. ovog člana ne može se ublažiti kazna učiniocu krivičnog dela koji je ranije osuđivan za isto ili istovrsno krivično delo.
-  - (4) Kad je sud ovlašćen da učinioca krivičnog dela oslobodi od kazne može mu kaznu ublažiti, bez ograničenja propisanih u st. 1. do 3. ovog člana.
+
+<a id="cl57-st2"></a>(2) Izuzetno od stava 1. ovog člana, ne može se ublažiti kazna za krivična dela iz čl. 114, 134. st 2. i 3, 178, 179, 180, 214. st. 2. i 3, 246. st. 1, 3. i 4, 350. st. 3. i 4. i 388. ovog zakonika.
+
+<a id="cl57-st3"></a>(3) Izuzetno od stava 1. ovog člana ne može se ublažiti kazna učiniocu krivičnog dela koji je ranije osuđivan za isto ili istovrsno krivično delo.
+
+<a id="cl57-st4"></a>(4) Kad je sud ovlašćen da učinioca krivičnog dela oslobodi od kazne može mu kaznu ublažiti, bez ograničenja propisanih u st. 1. do 3. ovog člana.
 
 ###### Član 58 – Oslobođenje od kazne
 
@@ -529,8 +537,10 @@ KRIVIČNI ZAKONIK
 - 4) ako je za krivična dela u sticaju utvrdio samo novčane kazne, izreći će jednu novčanu kaznu u visini zbira utvrđenih kazni, s tim da ona ne sme preći osamnaest miliona dinara, a ako je utvrdio samo novčane kazne u određenim iznosima (član 50), ona ne sme preći milion dinara odnosno deset miliona dinara kad su jedno ili više krivičnih dela izvršeni iz koristoljublja;
 - 5) ako je za krivična dela u sticaju utvrdio samo kazne rada u javnom interesu, izreći će jednu kaznu rada u javnom interesu u visini zbira utvrđenih časova rada, s tim da ona ne sme preći tristašezdeset časova, a vreme u kome se rad mora obaviti ne sme biti duže od šest meseci;
 - 6) ako je za neka krivična dela u sticaju utvrdio kazne zatvora, a za druga dela novčane kazne, izreći će jednu kaznu zatvora i jednu novčanu kaznu po odredbama tač. 2. do 4. ovog stava.
-  - (3) Novčanu kaznu kao sporednu kaznu sud će izreći ako je utvrđena makar i za jedno krivično delo u sticaju, a ako je utvrdio više novčanih kazni, izreći će jednu novčanu kaznu u skladu sa odredbom stava 2. tačka 4. ovog člana. Ako sud utvrdi novčanu kaznu kao glavnu kaznu, a utvrdi i novčanu kaznu kao sporednu kaznu, izreći će jednu novčanu kaznu primenjujući pravila iz stava 2. tačka 4. ovog člana.
-  - (4) Ako je sud za krivična dela u sticaju utvrdio kazne zatvora i maloletničkog zatvora, izreći će kaznu zatvora kao jedinstvenu kaznu primenom pravila predviđenih u stavu 2. tačka 2. ovog člana.
+
+<a id="cl60-st3"></a>(3) Novčanu kaznu kao sporednu kaznu sud će izreći ako je utvrđena makar i za jedno krivično delo u sticaju, a ako je utvrdio više novčanih kazni, izreći će jednu novčanu kaznu u skladu sa odredbom stava 2. tačka 4. ovog člana. Ako sud utvrdi novčanu kaznu kao glavnu kaznu, a utvrdi i novčanu kaznu kao sporednu kaznu, izreći će jednu novčanu kaznu primenjujući pravila iz stava 2. tačka 4. ovog člana.
+
+<a id="cl60-st4"></a>(4) Ako je sud za krivična dela u sticaju utvrdio kazne zatvora i maloletničkog zatvora, izreći će kaznu zatvora kao jedinstvenu kaznu primenom pravila predviđenih u stavu 2. tačka 2. ovog člana.
 
 ###### Član 61 – Produženo krivično delo
 
@@ -545,8 +555,6 @@ KRIVIČNI ZAKONIK
 <a id="cl61-st5"></a>(5) Ako produženo krivično delo obuhvata krivična dela čije je bitno obeležje određeni novčani iznos, smatraće se da je produženim krivičnim delom ostvaren zbir iznosa ostvarenih pojedinačnim delima ukoliko je to obuhvaćeno jedinstvenim umišljajem učinioca.
 
 <a id="cl61-st6"></a>(6) Krivično delo koje nije obuhvaćeno produženim krivičnim delom u pravnosnažnoj sudskoj presudi, predstavlja posebno krivično delo, odnosno ulazi u sastav posebnog produženog krivičnog dela.
-
-<a id="cl61-st7"></a>(7) Brisan je (vidi član 8. Zakona - 121/2012-3)
 
 ##### (8) Brisan je (vidi član 8. Zakona - 121/2012-3)
 
@@ -710,7 +718,8 @@ KRIVIČNI ZAKONIK
 - 9) javno objavljivanje presude;
 - 10) zabrana približavanja i komunikacije sa oštećenim;
 - 11) zabrana prisustvovanja određenim sportskim priredbama.
-  - (2) Pod uslovima predviđenim ovim zakonikom određene mere bezbednosti mogu se izreći i neuračunljivom licu koje je učinilo protivpravno delo u zakonu predviđeno kao krivično delo (član 80. stav 2).
+
+<a id="cl79-st2"></a>(2) Pod uslovima predviđenim ovim zakonikom određene mere bezbednosti mogu se izreći i neuračunljivom licu koje je učinilo protivpravno delo u zakonu predviđeno kao krivično delo (član 80. stav 2).
 
 ###### Član 80 – Izricanje mera bezbednosti
 
@@ -848,9 +857,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl89b-st4"></a>(4) Ako sud izrekne uslovnu osudu, sud će odrediti da će se ta osuda opozvati, ako učinilac prekrši zabranu prisustvovanja određenim sportskim priredbama, odnosno ako ne izvrši dužnost iz stava 2. ovog člana.
 
-<a id="cl89b-st5"></a>(5) Brisan je (vidi član 5. Zakona - 94/2016-7)
-
-<a id="cl89b-st6"></a>(5) Zakonom se može odrediti obavezna zabrana prisustvovanja određenim sportskim priredbama.
+<a id="cl89b-st5"></a>(5) Zakonom se može odrediti obavezna zabrana prisustvovanja određenim sportskim priredbama.
 
 ###### Član 90 – Prestanak mere bezbednosti na osnovu sudske odluke
 
@@ -901,7 +908,9 @@ KRIVIČNI ZAKONIK
 - 1) prestanak vršenja javnih funkcija;
 - 2) prestanak radnog odnosa ili prestanak vršenja određenog poziva ili zanimanja;
 - 3) gubitak određenih dozvola ili odobrenja koja se daju odlukom državnog organa ili organa lokalne samouprave.
-  - (2) Pravne posledice osude koje se sastoje u zabrani sticanja određenih prava su:
+
+<a id="cl95-st2"></a>(2) Pravne posledice osude koje se sastoje u zabrani sticanja određenih prava su:
+
 - 1) zabrana sticanja određenih javnih funkcija;
 - 2) zabrana sticanja određenog zvanja, poziva ili zanimanja ili unapređenja u službi;
 - 3) zabrana sticanja čina vojnog starešine;
@@ -940,7 +949,8 @@ KRIVIČNI ZAKONIK
 - 3) lice koje je osuđeno na novčanu kaznu, kaznu rada u javnom interesu, oduzimanja vozačke dozvole ili kaznu zatvora do šest meseci, u roku od tri godine od dana kad je ta kazna izvršena, zastarela ili oproštena, ne učini novo krivično delo;
 - 4) lice koje je osuđeno na kaznu zatvora preko šest meseci do jedne godine, u roku od pet godina od dana kad je ta kazna izvršena, zastarela ili oproštena, ne učini novo krivično delo;
 - 5) lice koje je osuđeno na kaznu zatvora preko jedne do tri godine, u roku od deset godina od dana kad je ta kazna izvršena, zastarela ili oproštena, ne učini novo krivično delo.
-  - (3) Zakonska rehabilitacija ne nastaje ako sporedna kazna još nije izvršena ili ako još traju mere bezbednosti.
+
+<a id="cl98-st3"></a>(3) Zakonska rehabilitacija ne nastaje ako sporedna kazna još nije izvršena ili ako još traju mere bezbednosti.
 
 ###### Član 99 – Sudska rehabilitacija
 
@@ -1075,56 +1085,74 @@ KRIVIČNI ZAKONIK
 - 3) javni beležnik, javni izvršitelj i arbitar, kao i lice u ustanovi, preduzeću ili drugom subjektu, kojem je povereno vršenje javnih ovlašćenja, koje odlučuje o pravima, obavezama ili interesima fizičkih ili pravnih lica ili o javnom interesu;
 - 4) službenim licem smatra se i lice kojem je faktički povereno vršenje pojedinih službenih dužnosti ili poslova;
 - 5) vojno lice .
-  - (4) Stranim službenim licem smatra se lice koje je član, funkcioner ili službenik zakonodavnog ili izvršnog organa strane države, lice koje je sudija, porotnik, član, funkcioner ili službenik suda strane države ili međunarodnog suda, lice koje je član, funkcioner ili službenik međunarodne organizacije i njenih organa, kao i lice koje je arbitar u stranoj ili međunarodnoj arbitraži.
-  - (5) Odgovornim licem u pravnom licu smatra se lice koje na osnovu zakona, propisa ili ovlašćenja vrši određene poslove upravljanja, nadzora ili druge poslove iz delatnosti pravnog lica, kao i lice kome je faktički povereno obavljanje tih poslova. Odgovornim licem smatra se i službeno lice kad su u pitanju krivična dela kod kojih je kao izvršilac označeno odgovorno lice, a u ovom zakoniku nisu predviđena u glavi o krivičnim delima protiv službene dužnosti, odnosno kao krivična dela službenog lica.
-  - (6) Vojnim licem smatra se profesionalni vojnik (profesionalni oficir, profesionalni podoficir, oficir po ugovoru, podoficir po ugovoru i vojnik po ugovoru), vojnik na odsluženju vojnog roka, student vojne akademije, učenik vojne škole, lice iz rezervnog sastava dok se kao vojni obveznik nalazi na vojnoj dužnosti i civilno lice koje vrši određenu vojnu dužnost.
-  - (7) Kad je kao izvršilac određenih krivičnih dela označeno službeno lice, odgovorno lice ili vojno lice, lica navedena u st. 3, 5. i 6. ovog člana mogu biti izvršioci tih dela, ako iz obeležja pojedinog dela ili iz pojedinog propisa ne proizilazi da izvršilac može biti samo neko od tih lica.
-  - (8) Detetom se smatra lice koje nije navršilo četrnaest godina.
-  - (9) Maloletnikom se smatra lice koje je navršilo četrnaest godina, a nije navršilo osamnaest godina.
-  - (10) Maloletnim licem smatra se lice koje nije navršilo osamnaest godina.
-  - (11) Učiniocem se smatraju izvršilac, saizvršilac, podstrekač i pomagač.
-  - (12) Silom se smatra i primena hipnoze ili omamljujućih sredstava, s ciljem da se neko protiv svoje volje dovede u nesvesno stanje ili onesposobi za otpor.
-  - (13) Izborima se smatraju izbori za narodne poslanike, predsednika Republike, organe autonomne pokrajine i jedinice lokalne samouprave i drugi izbori koji se raspisuju i vrše na osnovu Ustava i zakona.
-  - (14) Referendumom se smatra izjašnjavanje građana na kojem se odlučuje o pitanjima za koja je to utvrđeno Ustavom ili zakonom.
-  - (15) Opojnim drogama smatraju se supstance i preparati koji su zakonom i drugim propisom zasnovanim na zakonu proglašeni za opojne droge i ostale psihoaktivne kontrolisane supstance.
-  - (16) Pokretnom stvari se smatra i svaka proizvedena ili sakupljena energija za davanje svetlosti, toplote ili kretanja, telefonski impuls, kao i računarski podatak i računarski program.
-  - (17) Računarski podatak je svako predstavljanje činjenica, informacija ili koncepta u obliku koji je podesan za njihovu obradu u računarskom sistemu, uključujući i odgovarajući program na osnovu koga računarski sistem obavlja svoju funkciju.
-  - (18) Računarskom mrežom smatra se skup međusobno povezanih računara, odnosno računarskih sistema koji komuniciraju razmenjujući podatke.
-  - (19) Računarskim programom smatra se uređeni skup naredbi koji služe za upravljanje radom računara, kao i za rešavanje određenog zadatka pomoću računara.
-  - (20) Računarski virus je računarski program ili neki drugi skup naredbi unet u računar ili računarsku mrežu koji je napravljen da sam sebe umnožava i deluje na druge programe ili podatke u računaru ili računarskoj mreži dodavanjem tog programa ili skupa naredbi jednom ili više računarskih programa ili podataka.
-  - (21) Subjektom privrednog poslovanja smatra se privredno društvo, drugo pravno lice koje obavlja privrednu delatnost i preduzetnik. Pravno lice koje pored svoje osnovne delatnosti obavlja i privrednu delatnost smatra se subjektom privrednog poslovanja samo kada vrši tu delatnost.
 
-<a id="cl112-st4"></a>(21a) Privredna delatnost je svaka delatnost proizvodnje i prometa roba, vršenje usluga i obavljanje drugih delatnosti na tržištu, radi sticanja dobiti ili ostvarivanja nekog drugog ekonomskog interesa.
+<a id="cl112-st4"></a>(4) Stranim službenim licem smatra se lice koje je član, funkcioner ili službenik zakonodavnog ili izvršnog organa strane države, lice koje je sudija, porotnik, član, funkcioner ili službenik suda strane države ili međunarodnog suda, lice koje je član, funkcioner ili službenik međunarodne organizacije i njenih organa, kao i lice koje je arbitar u stranoj ili međunarodnoj arbitraži.
 
-<a id="cl112-st5"></a>(22) Grupa je najmanje tri lica povezanih radi trajnog ili povremenog vršenja krivičnih dela koja ne mora da ima definisane uloge svojih članova, kontinuitet članstva ili razvijenu strukturu.
+<a id="cl112-st5"></a>(5) Odgovornim licem u pravnom licu smatra se lice koje na osnovu zakona, propisa ili ovlašćenja vrši određene poslove upravljanja, nadzora ili druge poslove iz delatnosti pravnog lica, kao i lice kome je faktički povereno obavljanje tih poslova. Odgovornim licem smatra se i službeno lice kad su u pitanju krivična dela kod kojih je kao izvršilac označeno odgovorno lice, a u ovom zakoniku nisu predviđena u glavi o krivičnim delima protiv službene dužnosti, odnosno kao krivična dela službenog lica.
 
-<a id="cl112-st6"></a>(23) Novac je metalni i papirni novac ili novac izrađen od nekog drugog materijala koji je na osnovu zakona u opticaju u Srbiji ili u stranoj državi.
+<a id="cl112-st6"></a>(6) Vojnim licem smatra se profesionalni vojnik (profesionalni oficir, profesionalni podoficir, oficir po ugovoru, podoficir po ugovoru i vojnik po ugovoru), vojnik na odsluženju vojnog roka, student vojne akademije, učenik vojne škole, lice iz rezervnog sastava dok se kao vojni obveznik nalazi na vojnoj dužnosti i civilno lice koje vrši određenu vojnu dužnost.
 
-<a id="cl112-st7"></a>(24) Znacima za vrednost smatraju se i strani znaci za vrednost.
+<a id="cl112-st7"></a>(7) Kad je kao izvršilac određenih krivičnih dela označeno službeno lice, odgovorno lice ili vojno lice, lica navedena u st. 3, 5. i 6. ovog člana mogu biti izvršioci tih dela, ako iz obeležja pojedinog dela ili iz pojedinog propisa ne proizilazi da izvršilac može biti samo neko od tih lica.
 
-<a id="cl112-st8"></a>(25) Motornim vozilom smatra se svako saobraćajno sredstvo na motorni pogon u suvozemnom, vodenom i vazdušnom saobraćaju.
+<a id="cl112-st8"></a>(8) Detetom se smatra lice koje nije navršilo četrnaest godina.
 
-<a id="cl112-st9"></a>(26) Ispravom se smatra svaki predmet koji je podoban ili određen da služi kao dokaz kakve činjenice koja ima značaj za pravne odnose, kao i računarski podatak.
+<a id="cl112-st9"></a>(9) Maloletnikom se smatra lice koje je navršilo četrnaest godina, a nije navršilo osamnaest godina.
 
-<a id="cl112-st10"></a>(27) Spis, pismo, pošiljka i dokument mogu biti i u elektronskom obliku.
+<a id="cl112-st10"></a>(10) Maloletnim licem smatra se lice koje nije navršilo osamnaest godina.
 
-<a id="cl112-st11"></a>(28) Članom porodice smatraju se: supružnici, njihova deca, preci supružnika u pravoj liniji krvnog srodstva, vanbračni partneri i njihova deca, usvojilac i usvojenik, hranilac i hranjenik. Članovima porodice smatraju se i braća i sestre, njihovi supružnici i deca, bivši supružnici i njihova deca i roditelji bivših supružnika, ako žive u zajedničkom domaćinstvu, kao i lica koja imaju zajedničko dete ili je dete na putu da bude rođeno, iako nikada nisu živela u istom porodičnom domaćinstvu.
+<a id="cl112-st11"></a>(11) Učiniocem se smatraju izvršilac, saizvršilac, podstrekač i pomagač.
 
-<a id="cl112-st12"></a>(29) Izraz „neće se kazniti” znači da u tom slučaju nema krivičnog dela.
+<a id="cl112-st12"></a>(12) Silom se smatra i primena hipnoze ili omamljujućih sredstava, s ciljem da se neko protiv svoje volje dovede u nesvesno stanje ili onesposobi za otpor.
 
-<a id="cl112-st13"></a>(30) Kad je radnja krivičnog dela određena trajnim glagolom smatra se da je delo učinjeno, ako je radnja izvršena jednom ili više puta.
+<a id="cl112-st13"></a>(13) Izborima se smatraju izbori za narodne poslanike, predsednika Republike, organe autonomne pokrajine i jedinice lokalne samouprave i drugi izbori koji se raspisuju i vrše na osnovu Ustava i zakona.
 
-<a id="cl112-st14"></a>(31) Skraćenica „Srbija“ označava Republiku Srbiju.
+<a id="cl112-st14"></a>(14) Referendumom se smatra izjašnjavanje građana na kojem se odlučuje o pitanjima za koja je to utvrđeno Ustavom ili zakonom.
 
-<a id="cl112-st15"></a>(32) Poslom od javnog značaja smatra se obavljanje profesije ili dužnosti koja ima povećani rizik za bezbednost lica koje ga obavlja, a odnosi se na zanimanja koja su od značaja za javno informisanje, zdravlje ljudi, obrazovanje, javni prevoz, pravnu i stručnu pomoć pred sudskim i drugim državnim organima.
+<a id="cl112-st15"></a>(15) Opojnim drogama smatraju se supstance i preparati koji su zakonom i drugim propisom zasnovanim na zakonu proglašeni za opojne droge i ostale psihoaktivne kontrolisane supstance.
 
-<a id="cl112-st16"></a>(33) Računar je svaki elektronski uređaj koji na osnovu programa automatski obrađuje i razmenjuje podatke.
+<a id="cl112-st16"></a>(16) Pokretnom stvari se smatra i svaka proizvedena ili sakupljena energija za davanje svetlosti, toplote ili kretanja, telefonski impuls, kao i računarski podatak i računarski program.
 
-<a id="cl112-st17"></a>(34) Računarski sistem je svaki uređaj ili grupa međusobno povezanih ili zavisnih uređaja od kojih jedan ili više njih, na osnovu programa, vrši automatsku obradu podataka.
+<a id="cl112-st17"></a>(17) Računarski podatak je svako predstavljanje činjenica, informacija ili koncepta u obliku koji je podesan za njihovu obradu u računarskom sistemu, uključujući i odgovarajući program na osnovu koga računarski sistem obavlja svoju funkciju.
 
-<a id="cl112-st18"></a>(35) Organizovana kriminalna grupa je grupa od tri ili više lica, koja postoji određeno vreme i deluje sporazumno u cilju vršenja jednog ili više krivičnih dela za koja je propisana kazna zatvora od četiri godine ili teža kazna, radi neposrednog ili posrednog sticanja finansijske ili druge koristi .
+<a id="cl112-st18"></a>(18) Računarskom mrežom smatra se skup međusobno povezanih računara, odnosno računarskih sistema koji komuniciraju razmenjujući podatke.
 
-<a id="cl112-st19"></a>(36) Imovinska korist je dobro svake vrste, materijalno ili nematerijalno, pokretno ili nepokretno, procenjivo ili neprocenjivo i isprava u bilo kom obliku kojim se dokazuje pravo ili interes u odnosu na takvo dobro. Imovinom se smatra i prihod ili druga korist ostvarena, neposredno ili posredno, iz krivičnog dela, kao i dobro u koje je ona pretvorena ili sa kojim je pomešana.
+<a id="cl112-st19"></a>(19) Računarskim programom smatra se uređeni skup naredbi koji služe za upravljanje radom računara, kao i za rešavanje određenog zadatka pomoću računara.
+
+<a id="cl112-st20"></a>(20) Računarski virus je računarski program ili neki drugi skup naredbi unet u računar ili računarsku mrežu koji je napravljen da sam sebe umnožava i deluje na druge programe ili podatke u računaru ili računarskoj mreži dodavanjem tog programa ili skupa naredbi jednom ili više računarskih programa ili podataka.
+
+<a id="cl112-st21"></a>(21) Subjektom privrednog poslovanja smatra se privredno društvo, drugo pravno lice koje obavlja privrednu delatnost i preduzetnik. Pravno lice koje pored svoje osnovne delatnosti obavlja i privrednu delatnost smatra se subjektom privrednog poslovanja samo kada vrši tu delatnost.
+
+<a id="cl112-st21a"></a>(21a) Privredna delatnost je svaka delatnost proizvodnje i prometa roba, vršenje usluga i obavljanje drugih delatnosti na tržištu, radi sticanja dobiti ili ostvarivanja nekog drugog ekonomskog interesa.
+
+<a id="cl112-st22"></a>(22) Grupa je najmanje tri lica povezanih radi trajnog ili povremenog vršenja krivičnih dela koja ne mora da ima definisane uloge svojih članova, kontinuitet članstva ili razvijenu strukturu.
+
+<a id="cl112-st23"></a>(23) Novac je metalni i papirni novac ili novac izrađen od nekog drugog materijala koji je na osnovu zakona u opticaju u Srbiji ili u stranoj državi.
+
+<a id="cl112-st24"></a>(24) Znacima za vrednost smatraju se i strani znaci za vrednost.
+
+<a id="cl112-st25"></a>(25) Motornim vozilom smatra se svako saobraćajno sredstvo na motorni pogon u suvozemnom, vodenom i vazdušnom saobraćaju.
+
+<a id="cl112-st26"></a>(26) Ispravom se smatra svaki predmet koji je podoban ili određen da služi kao dokaz kakve činjenice koja ima značaj za pravne odnose, kao i računarski podatak.
+
+<a id="cl112-st27"></a>(27) Spis, pismo, pošiljka i dokument mogu biti i u elektronskom obliku.
+
+<a id="cl112-st28"></a>(28) Članom porodice smatraju se: supružnici, njihova deca, preci supružnika u pravoj liniji krvnog srodstva, vanbračni partneri i njihova deca, usvojilac i usvojenik, hranilac i hranjenik. Članovima porodice smatraju se i braća i sestre, njihovi supružnici i deca, bivši supružnici i njihova deca i roditelji bivših supružnika, ako žive u zajedničkom domaćinstvu, kao i lica koja imaju zajedničko dete ili je dete na putu da bude rođeno, iako nikada nisu živela u istom porodičnom domaćinstvu.
+
+<a id="cl112-st29"></a>(29) Izraz „neće se kazniti” znači da u tom slučaju nema krivičnog dela.
+
+<a id="cl112-st30"></a>(30) Kad je radnja krivičnog dela određena trajnim glagolom smatra se da je delo učinjeno, ako je radnja izvršena jednom ili više puta.
+
+<a id="cl112-st31"></a>(31) Skraćenica „Srbija“ označava Republiku Srbiju.
+
+<a id="cl112-st32"></a>(32) Poslom od javnog značaja smatra se obavljanje profesije ili dužnosti koja ima povećani rizik za bezbednost lica koje ga obavlja, a odnosi se na zanimanja koja su od značaja za javno informisanje, zdravlje ljudi, obrazovanje, javni prevoz, pravnu i stručnu pomoć pred sudskim i drugim državnim organima.
+
+<a id="cl112-st33"></a>(33) Računar je svaki elektronski uređaj koji na osnovu programa automatski obrađuje i razmenjuje podatke.
+
+<a id="cl112-st34"></a>(34) Računarski sistem je svaki uređaj ili grupa međusobno povezanih ili zavisnih uređaja od kojih jedan ili više njih, na osnovu programa, vrši automatsku obradu podataka.
+
+<a id="cl112-st35"></a>(35) Organizovana kriminalna grupa je grupa od tri ili više lica, koja postoji određeno vreme i deluje sporazumno u cilju vršenja jednog ili više krivičnih dela za koja je propisana kazna zatvora od četiri godine ili teža kazna, radi neposrednog ili posrednog sticanja finansijske ili druge koristi .
+
+<a id="cl112-st36"></a>(36) Imovinska korist je dobro svake vrste, materijalno ili nematerijalno, pokretno ili nepokretno, procenjivo ili neprocenjivo i isprava u bilo kom obliku kojim se dokazuje pravo ili interes u odnosu na takvo dobro. Imovinom se smatra i prihod ili druga korist ostvarena, neposredno ili posredno, iz krivičnog dela, kao i dobro u koje je ona pretvorena ili sa kojim je pomešana.
 
 ### POSEBNI DEO – GLAVA TRINAESTA: KRIVIČNA DELA PROTIV ŽIVOTA I TELA
 
@@ -1147,193 +1175,194 @@ KRIVIČNI ZAKONIK
 - 9) ko liši života dete ili bremenitu ženu;
 - 10) ko liši života člana svoje porodice kojeg je prethodno zlostavljao;
 - 11) ko sa umišljajem liši života više lica, a ne radi se o ubistvu na mah, ubistvu deteta pri porođaju ili lišenju života iz samilosti.
-  - (2) Ko nabavlja ili osposobljava sredstva za izvršenje krivičnog dela iz stava 1. ovog člana ili otklanja prepreke za njegovo izvršenje ili sa drugim dogovara, planira ili organizuje njegovo izvršenje ili preduzme drugu radnju kojom se stvaraju uslovi za njegovo neposredno izvršenje,
 
-<a id="cl114-st2"></a>kazniće se zatvorom od jedne do pet godina.
+<a id="cl114-st2"></a>(2) Ko nabavlja ili osposobljava sredstva za izvršenje krivičnog dela iz stava 1. ovog člana ili otklanja prepreke za njegovo izvršenje ili sa drugim dogovara, planira ili organizuje njegovo izvršenje ili preduzme drugu radnju kojom se stvaraju uslovi za njegovo neposredno izvršenje,
+
+kazniće se zatvorom od jedne do pet godina.
 
 ###### Član 115 – Ubistvo na mah
 
 <a id="cl115-st1"></a>Ko drugog liši života na mah doveden bez svoje krivice u jaku razdraženost napadom, zlostavljanjem ili teškim vređanjem od strane ubijenog,
 
-<a id="cl115-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
 ###### Član 116 – Ubistvo deteta pri porođaju
 
 <a id="cl116-st1"></a>Majka koja liši života svoje dete za vreme porođaja ili neposredno posle porođaja, dok kod nje traje poremećaj izazvan porođajem,
 
-<a id="cl116-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 117 – Lišenje života iz samilosti
 
 <a id="cl117-st1"></a>Ko liši života punoletno lice iz samilosti zbog teškog zdravstvenog stanja u kojem se to lice nalazi, a na njegov ozbiljan i izričit zahtev,
 
-<a id="cl117-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 118 – Nehatno lišenje života
 
 <a id="cl118-st1"></a>Ko drugog liši života iz nehata,
 
-<a id="cl118-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 119 – Navođenje na samoubistvo i pomaganje u samoubistvu
 
 <a id="cl119-st1"></a>(1) Ko navede drugog na samoubistvo ili mu pomogne u izvršenju samoubistva, pa ovo bude izvršeno ili pokušano,
 
-<a id="cl119-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl119-st3"></a>(2) Ko drugom pomogne u izvršenju samoubistva pod uslovima iz člana 117. ovog zakonika, pa ovo bude izvršeno ili pokušano,
+<a id="cl119-st2"></a>(2) Ko drugom pomogne u izvršenju samoubistva pod uslovima iz člana 117. ovog zakonika, pa ovo bude izvršeno ili pokušano,
 
-<a id="cl119-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl119-st5"></a>(3) Ko delo iz stava 1. ovog člana učini prema maloletniku ili prema licu koje se nalazi u stanju bitno smanjene uračunljivosti,
+<a id="cl119-st3"></a>(3) Ko delo iz stava 1. ovog člana učini prema maloletniku ili prema licu koje se nalazi u stanju bitno smanjene uračunljivosti,
 
-<a id="cl119-st6"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl119-st7"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno prema detetu ili prema neuračunljivom licu,
+<a id="cl119-st4"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno prema detetu ili prema neuračunljivom licu,
 
-<a id="cl119-st8"></a>učinilac će se kazniti po članu 114. ovog zakonika.
+učinilac će se kazniti po članu 114. ovog zakonika.
 
-<a id="cl119-st9"></a>(5) Ko surovo ili nečovečno postupa sa licem koje se prema njemu nalazi u odnosu kakve podređenosti ili zavisnosti, pa ono usled takvog postupanja izvrši ili pokuša samoubistvo koje se može pripisati nehatu učinioca,
+<a id="cl119-st5"></a>(5) Ko surovo ili nečovečno postupa sa licem koje se prema njemu nalazi u odnosu kakve podređenosti ili zavisnosti, pa ono usled takvog postupanja izvrši ili pokuša samoubistvo koje se može pripisati nehatu učinioca,
 
-<a id="cl119-st10"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 120 – Nedozvoljen prekid trudnoće
 
 <a id="cl120-st1"></a>(1) Ko protivno propisima o vršenju prekida trudnoće bremenitoj ženi sa njenim pristankom izvrši pobačaj, započne da vrši pobačaj ili joj pomogne da izvrši pobačaj,
 
-<a id="cl120-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl120-st3"></a>(2) Ko se bavi vršenjem dela iz stava 1. ovog člana,
+<a id="cl120-st2"></a>(2) Ko se bavi vršenjem dela iz stava 1. ovog člana,
 
-<a id="cl120-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl120-st5"></a>(3) Ko bremenitoj ženi bez njenog pristanka, a ako je mlađa od šesnaest godina bez njenog pristanka i bez pisane saglasnosti njenog roditelja, usvojioca ili staraoca, izvrši ili započne da vrši pobačaj,
+<a id="cl120-st3"></a>(3) Ko bremenitoj ženi bez njenog pristanka, a ako je mlađa od šesnaest godina bez njenog pristanka i bez pisane saglasnosti njenog roditelja, usvojioca ili staraoca, izvrši ili započne da vrši pobačaj,
 
-<a id="cl120-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl120-st7"></a>(4) Ako je usled dela iz st. 1. do 3. ovog člana nastupila smrt, teško narušavanje zdravlja ili druga teška telesna povreda žene nad kojom je vršen prekid trudnoće,
+<a id="cl120-st4"></a>(4) Ako je usled dela iz st. 1. do 3. ovog člana nastupila smrt, teško narušavanje zdravlja ili druga teška telesna povreda žene nad kojom je vršen prekid trudnoće,
 
-<a id="cl120-st8"></a>učinilac će se kazniti za delo iz st. 1. i 2. ovog člana zatvorom od jedne do sedam godina, a za delo iz stava 3. ovog člana zatvorom od dve do dvanaest godina.
+učinilac će se kazniti za delo iz st. 1. i 2. ovog člana zatvorom od jedne do sedam godina, a za delo iz stava 3. ovog člana zatvorom od dve do dvanaest godina.
 
 ###### Član 121 – Teška telesna povreda
 
 <a id="cl121-st1"></a>(1) Ko drugog teško telesno povredi ili mu zdravlje teško naruši,
 
-<a id="cl121-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl121-st3"></a>(2) Ko drugog teško telesno povredi ili mu zdravlje naruši tako teško da je usled toga doveden u opasnost život povređenog ili je uništen ili trajno i u znatnoj meri oštećen ili oslabljen neki važan deo njegovog tela ili važan organ ili je prouzrokovana trajna nesposobnost za rad povređenog ili trajno i teško narušenje njegovog zdravlja ili unakaženost,
+<a id="cl121-st2"></a>(2) Ko drugog teško telesno povredi ili mu zdravlje naruši tako teško da je usled toga doveden u opasnost život povređenog ili je uništen ili trajno i u znatnoj meri oštećen ili oslabljen neki važan deo njegovog tela ili važan organ ili je prouzrokovana trajna nesposobnost za rad povređenog ili trajno i teško narušenje njegovog zdravlja ili unakaženost,
 
-<a id="cl121-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl121-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt povređenog lica,
+<a id="cl121-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt povređenog lica,
 
-<a id="cl121-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl121-st7"></a>(4) Ko delo iz st. 1. i 2. ovog člana učini iz nehata,
+<a id="cl121-st4"></a>(4) Ko delo iz st. 1. i 2. ovog člana učini iz nehata,
 
-<a id="cl121-st8"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl121-st9"></a>(5) Ko delo iz st. 1. do 3. ovog člana učini na mah, doveden bez svoje krivice u jaku razdraženost napadom, zlostavljanjem ili teškim vređanjem od strane povređenog,
+<a id="cl121-st5"></a>(5) Ko delo iz st. 1. do 3. ovog člana učini na mah, doveden bez svoje krivice u jaku razdraženost napadom, zlostavljanjem ili teškim vređanjem od strane povređenog,
 
-<a id="cl121-st10"></a>kazniće se za delo iz stava 1. zatvorom do tri godine, za delo iz stava 2. zatvorom od tri meseca do četiri godine, a za delo iz stava 3. zatvorom od šest meseci do pet godina.
+kazniće se za delo iz stava 1. zatvorom do tri godine, za delo iz stava 2. zatvorom od tri meseca do četiri godine, a za delo iz stava 3. zatvorom od šest meseci do pet godina.
 
-<a id="cl121-st11"></a>(6) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu ili bremenitoj ženi ili licu koje obavlja poslove od javnog značaja,
+<a id="cl121-st6"></a>(6) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu ili bremenitoj ženi ili licu koje obavlja poslove od javnog značaja,
 
-<a id="cl121-st12"></a>učinilac će se kazniti zatvorom od jedne do osam godina, za delo iz stava 2. ovog člana zatvorom od dve do dvanaest godina, a za delo iz stava 3. ovog člana zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od jedne do osam godina, za delo iz stava 2. ovog člana zatvorom od dve do dvanaest godina, a za delo iz stava 3. ovog člana zatvorom od pet do petnaest godina.
 
 ###### Član 121a – Sakaćenje ženskog polnog organa
 
 <a id="cl121a-st1"></a>(1) Ko osakati spoljne delove ženskog polnog organa,
 
-<a id="cl121a-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl121a-st3"></a>(2) Ako postoje naročito olakšavajuće okolnosti pod kojima je učinjeno delo iz stava 1. ovog člana,
+<a id="cl121a-st2"></a>(2) Ako postoje naročito olakšavajuće okolnosti pod kojima je učinjeno delo iz stava 1. ovog člana,
 
-<a id="cl121a-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
-<a id="cl121a-st5"></a>(3) Ko žensko lice navede da se podvrgne radnji iz stava 1. ovog člana ili joj u tome pomogne,
+<a id="cl121a-st3"></a>(3) Ko žensko lice navede da se podvrgne radnji iz stava 1. ovog člana ili joj u tome pomogne,
 
-<a id="cl121a-st6"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl121a-st7"></a>(4) Ako je usled dela iz stava 1. ovog člana nastupila smrt ženskog lica,
+<a id="cl121a-st4"></a>(4) Ako je usled dela iz stava 1. ovog člana nastupila smrt ženskog lica,
 
-<a id="cl121a-st8"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
 ###### Član 122 – Laka telesna povreda
 
 <a id="cl122-st1"></a>(1) Ko drugog lako telesno povredi ili mu zdravlje lako naruši,
 
-<a id="cl122-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl122-st3"></a>(2) Ako je takva povreda nanesena oružjem, opasnim oruđem ili drugim sredstvom podobnim da telo teško povredi ili zdravlje teško naruši,
+<a id="cl122-st2"></a>(2) Ako je takva povreda nanesena oružjem, opasnim oruđem ili drugim sredstvom podobnim da telo teško povredi ili zdravlje teško naruši,
 
-<a id="cl122-st4"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl122-st5"></a>(3) Sud može učiniocu dela iz stava 2. ovog člana izreći sudsku opomenu, ako je učinilac bio izazvan nepristojnim ili grubim ponašanjem oštećenog.
+<a id="cl122-st3"></a>(3) Sud može učiniocu dela iz stava 2. ovog člana izreći sudsku opomenu, ako je učinilac bio izazvan nepristojnim ili grubim ponašanjem oštećenog.
 
-<a id="cl122-st6"></a>(4) Gonjenje za delo iz stava 1. ovog člana preduzima se po privatnoj tužbi.
+<a id="cl122-st4"></a>(4) Gonjenje za delo iz stava 1. ovog člana preduzima se po privatnoj tužbi.
 
 ###### Član 123 – Učestvovanje u tuči
 
 <a id="cl123-st1"></a>Ko učestvuje u tuči u kojoj je neko lišen života ili je drugom nanesena teška telesna povreda,
 
-<a id="cl123-st2"></a>kazniće se za samo učestvovanje novčanom kaznom ili zatvorom do tri godine.
+kazniće se za samo učestvovanje novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 124 – Ugrožavanje opasnim oruđem pri tuči i svađi
 
 <a id="cl124-st1"></a>(1) Ko se pri tuči ili svađi maši oružja, opasnog oruđa ili drugog sredstva podobnog da telo teško povredi ili zdravlje teško naruši,
 
-<a id="cl124-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl124-st3"></a>(2) Ko se pri tuči ili svađi maši vatrenog oružja,
+<a id="cl124-st2"></a>(2) Ko se pri tuči ili svađi maši vatrenog oružja,
 
-<a id="cl124-st4"></a>kazniće se zatvorom do dve godine i novčanom kaznom.
+kazniće se zatvorom do dve godine i novčanom kaznom.
 
 ###### Član 125 – Izlaganje opasnosti
 
 <a id="cl125-st1"></a>(1) Ko drugo lice ostavi bez pomoći u stanju ili prilikama opasnim za život ili zdravlje koje je sam prouzrokovao,
 
-<a id="cl125-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl125-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupilo teško narušenje zdravlja ili druga teška telesna povreda ostavljenog lica,
+<a id="cl125-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupilo teško narušenje zdravlja ili druga teška telesna povreda ostavljenog lica,
 
-<a id="cl125-st4"></a>učinilac će se kazniti zatvorom od jedne do pet godina.
+učinilac će se kazniti zatvorom od jedne do pet godina.
 
-<a id="cl125-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt ostavljenog lica,
+<a id="cl125-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt ostavljenog lica,
 
-<a id="cl125-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl125-st7"></a>(4) Ako je delo iz st. 1. do 3. ovog člana učinjeno prema maloletnom licu ili bremenitoj ženi,
+<a id="cl125-st4"></a>(4) Ako je delo iz st. 1. do 3. ovog člana učinjeno prema maloletnom licu ili bremenitoj ženi,
 
-<a id="cl125-st8"></a>učinilac će se za delo iz stava 1. kazniti zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od jedne do osam godina, a za delo iz stava 3. zatvorom od dve do dvanaest godina.
+učinilac će se za delo iz stava 1. kazniti zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od jedne do osam godina, a za delo iz stava 3. zatvorom od dve do dvanaest godina.
 
 ###### Član 126 – Napuštanje nemoćnog lica
 
 <a id="cl126-st1"></a>(1) Ko nemoćno lice koje mu je povereno ili o kojem je inače dužan da se stara ostavi bez pomoći u stanju ili prilikama opasnim za život ili zdravlje,
 
-<a id="cl126-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl126-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupilo teško narušenje zdravlja ili druga teška telesna povreda ostavljenog lica,
+<a id="cl126-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupilo teško narušenje zdravlja ili druga teška telesna povreda ostavljenog lica,
 
-<a id="cl126-st4"></a>učinilac će se kazniti zatvorom od jedne do pet godina.
+učinilac će se kazniti zatvorom od jedne do pet godina.
 
-<a id="cl126-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt ostavljenog lica,
+<a id="cl126-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt ostavljenog lica,
 
-<a id="cl126-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 127 – Nepružanje pomoći
 
 <a id="cl127-st1"></a>(1) Ko ne pruži pomoć licu koje se nalazi u neposrednoj opasnosti za život iako je to mogao učiniti bez opasnosti za sebe ili drugog,
 
-<a id="cl127-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl127-st3"></a>(2) Ako je usled nepružanja pomoći nastupilo teško narušenje zdravlja ili druga teška telesna povreda lica koje se nalazilo u neposrednoj opasnosti za život,
+<a id="cl127-st2"></a>(2) Ako je usled nepružanja pomoći nastupilo teško narušenje zdravlja ili druga teška telesna povreda lica koje se nalazilo u neposrednoj opasnosti za život,
 
-<a id="cl127-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl127-st5"></a>(3) Ako je usled nepružanja pomoći nastupila smrt lica koje se nalazilo u neposrednoj opasnosti za život,
+<a id="cl127-st3"></a>(3) Ako je usled nepružanja pomoći nastupila smrt lica koje se nalazilo u neposrednoj opasnosti za život,
 
-<a id="cl127-st6"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
 ### GLAVA ČETRNAESTA: KRIVIČNA DELA PROTIV SLOBODA I PRAVA ČOVEKA I GRAĐANINA
 
@@ -1341,157 +1370,157 @@ KRIVIČNI ZAKONIK
 
 <a id="cl128-st1"></a>(1) Ko zbog nacionalne ili etničke pripadnosti, rase ili veroispovesti ili zbog odsustva te pripadnosti ili zbog razlika u pogledu političkog ili drugog ubeđenja, pola, invaliditeta, seksualne orijentacije, rodnog identiteta, jezika, obrazovanja, društvenog položaja, socijalnog porekla, imovnog stanja ili nekog drugog ličnog svojstva, drugome uskrati ili ograniči prava čoveka i građanina utvrđena Ustavom, zakonima ili drugim propisima ili opštim aktima ili potvrđenim međunarodnim ugovorima ili mu na osnovu ove razlike daje povlastice ili pogodnosti,
 
-<a id="cl128-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl128-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl128-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl128-st4"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
 ###### Član 129 – Povreda prava upotrebe jezika i pisma
 
 <a id="cl129-st1"></a>Ko suprotno propisima o upotrebi jezika i pisma naroda ili pripadnika manjinskih nacionalnih i etničkih zajednica koji žive u Srbiji uskrati ili ograniči građaninu da pri ostvarivanju svojih prava ili pri obraćanju organima ili organizacijama upotrebi jezik ili pismo kojim se služi,
 
-<a id="cl129-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 130 – Povreda slobode izražavanja nacionalne ili etničke pripadnosti
 
 <a id="cl130-st1"></a>(1) Ko sprečava drugog da izražava svoju nacionalnu ili etničku pripadnost ili kulturu,
 
-<a id="cl130-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl130-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko prinuđava drugog da se izjašnjava o svojoj nacionalnoj ili etničkoj pripadnosti.
+<a id="cl130-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko prinuđava drugog da se izjašnjava o svojoj nacionalnoj ili etničkoj pripadnosti.
 
-<a id="cl130-st4"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini službeno lice u vršenju službe,
+<a id="cl130-st3"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl130-st5"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 131 – Povreda slobode ispovedanja vere i vršenja verskih obreda
 
 <a id="cl131-st1"></a>(1) Ko sprečava ili ograničava slobodu verovanja ili ispovedanja vere,
 
-<a id="cl131-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl131-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko sprečava ili ometa vršenje verskih obreda.
+<a id="cl131-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko sprečava ili ometa vršenje verskih obreda.
 
-<a id="cl131-st4"></a>(3) Ko prinuđava drugog da se izjašnjava o svom verskom uverenju,
+<a id="cl131-st3"></a>(3) Ko prinuđava drugog da se izjašnjava o svom verskom uverenju,
 
-<a id="cl131-st5"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl131-st6"></a>(4) Službeno lice koje učini delo iz st. 1. do 3. ovog člana,
+<a id="cl131-st4"></a>(4) Službeno lice koje učini delo iz st. 1. do 3. ovog člana,
 
-<a id="cl131-st7"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 132 – Protivpravno lišenje slobode
 
 <a id="cl132-st1"></a>(1) Ko drugog protivpravno zatvori, drži zatvorenog ili mu na drugi način protivpravno oduzme ili ograniči slobodu kretanja,
 
-<a id="cl132-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl132-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice zloupotrebom svog položaja ili ovlašćenja,
+<a id="cl132-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice zloupotrebom svog položaja ili ovlašćenja,
 
-<a id="cl132-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl132-st5"></a>(3) Ako je protivpravno lišenje slobode trajalo duže od trideset dana ili je vršeno na svirep način ili je licu koje je protivpravno lišeno slobode usled toga teško narušeno zdravlje ili su nastupile druge teške posledice,
+<a id="cl132-st3"></a>(3) Ako je protivpravno lišenje slobode trajalo duže od trideset dana ili je vršeno na svirep način ili je licu koje je protivpravno lišeno slobode usled toga teško narušeno zdravlje ili su nastupile druge teške posledice,
 
-<a id="cl132-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl132-st7"></a>(4) Ako je usled dela iz st. 1. i 3. ovog člana nastupila smrt lica koje je protivpravno lišeno slobode,
+<a id="cl132-st4"></a>(4) Ako je usled dela iz st. 1. i 3. ovog člana nastupila smrt lica koje je protivpravno lišeno slobode,
 
-<a id="cl132-st8"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl132-st9"></a>(5) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl132-st5"></a>(5) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 133 – Povreda slobode kretanja i nastanjivanja
 
 <a id="cl133-st1"></a>(1) Ko protivpravno uskrati ili ograniči građaninu Srbije slobodu kretanja ili nastanjivanja na teritoriji Srbije,
 
-<a id="cl133-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl133-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl133-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl133-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 134 – Otmica
 
 <a id="cl134-st1"></a>(1) Ko silom, pretnjom, obmanom ili na drugi način odvede ili zadrži neko lice u nameri da od njega ili drugog lica iznudi novac ili kakvu drugu imovinsku korist ili da njega ili koga drugog prinudi da nešto učini, ne učini ili trpi,
 
-<a id="cl134-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl134-st3"></a>(2) Ko radi ostvarenja cilja otmice preti ubistvom ili teškom telesnom povredom otetom licu,
+<a id="cl134-st2"></a>(2) Ko radi ostvarenja cilja otmice preti ubistvom ili teškom telesnom povredom otetom licu,
 
-<a id="cl134-st4"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl134-st5"></a>(3) Ako je oteto lice zadržano duže od deset dana ili je prema njemu postupano na svirep način ili mu je teško narušeno zdravlje ili su nastupile druge teške posledice ili ko delo iz stava 1. ovog člana učini prema maloletnom licu,
+<a id="cl134-st3"></a>(3) Ako je oteto lice zadržano duže od deset dana ili je prema njemu postupano na svirep način ili mu je teško narušeno zdravlje ili su nastupile druge teške posledice ili ko delo iz stava 1. ovog člana učini prema maloletnom licu,
 
-<a id="cl134-st6"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl134-st7"></a>(4) Ako je usled dela iz st. 1. do 3. ovog člana nastupila smrt otetog lica ili je delo izvršeno od strane grupe,
+<a id="cl134-st4"></a>(4) Ako je usled dela iz st. 1. do 3. ovog člana nastupila smrt otetog lica ili je delo izvršeno od strane grupe,
 
-<a id="cl134-st8"></a>učinilac će se kazniti zatvorom od pet do osamnaest godina.
+učinilac će se kazniti zatvorom od pet do osamnaest godina.
 
-<a id="cl134-st9"></a>(5) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl134-st5"></a>(5) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl134-st10"></a>učinilac će se kazniti zatvorom od najmanje pet godina.
+učinilac će se kazniti zatvorom od najmanje pet godina.
 
 ###### Član 135 – Prinuda
 
 <a id="cl135-st1"></a>(1) Ko drugog silom ili pretnjom prinudi da nešto učini ili ne učini ili trpi,
 
-<a id="cl135-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl135-st3"></a>(2) Ko delo iz stava 1. ovog člana učini na svirep način ili pretnjom ubistvom ili teškom telesnom povredom ili otmicom,
+<a id="cl135-st2"></a>(2) Ko delo iz stava 1. ovog člana učini na svirep način ili pretnjom ubistvom ili teškom telesnom povredom ili otmicom,
 
-<a id="cl135-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl135-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda ili druge teške posledice,
+<a id="cl135-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda ili druge teške posledice,
 
-<a id="cl135-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
-<a id="cl135-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt prinuđenog lica ili je delo izvršeno od strane grupe,
+<a id="cl135-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt prinuđenog lica ili je delo izvršeno od strane grupe,
 
-<a id="cl135-st8"></a>učinilac će se kazniti zatvorom od tri do dvanaest godina.
+učinilac će se kazniti zatvorom od tri do dvanaest godina.
 
-<a id="cl135-st9"></a>(5) Ako je delo iz st. 1. i 2. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl135-st5"></a>(5) Ako je delo iz st. 1. i 2. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl135-st10"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
 ###### Član 136 – Iznuđivanje iskaza
 
 <a id="cl136-st1"></a>(1) Službeno lice koje u vršenju službe upotrebi silu ili pretnju ili drugo nedopušteno sredstvo ili nedopušten način u nameri da iznudi iskaz ili neku drugu izjavu od okrivljenog, svedoka, veštaka ili drugog lica,
 
-<a id="cl136-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl136-st3"></a>(2) Ako je iznuđivanje iskaza ili izjave praćeno teškim nasiljem ili ako su usled iznuđenog iskaza nastupile naročito teške posledice za okrivljenog u krivičnom postupku,
+<a id="cl136-st2"></a>(2) Ako je iznuđivanje iskaza ili izjave praćeno teškim nasiljem ili ako su usled iznuđenog iskaza nastupile naročito teške posledice za okrivljenog u krivičnom postupku,
 
-<a id="cl136-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 137 – Zlostavljanje i mučenje
 
 <a id="cl137-st1"></a>(1) Ko zlostavlja drugog ili prema njemu postupa na način kojim se vređa ljudsko dostojanstvo,
 
-<a id="cl137-st2"></a>kazniće se zatvorom do jedne godine.
+kazniće se zatvorom do jedne godine.
 
-<a id="cl137-st3"></a>(2) Ko primenom sile, pretnje, ili na drugi nedozvoljeni način drugome nanese veliki bol ili teške patnje s ciljem da od njega ili od trećeg lica dobije priznanje, iskaz ili drugo obaveštenje ili da se on ili neko treće lice zastraši ili nezakonito kazni, ili to učini iz druge pobude zasnovane na bilo kakvom obliku diskriminacije,
+<a id="cl137-st2"></a>(2) Ko primenom sile, pretnje, ili na drugi nedozvoljeni način drugome nanese veliki bol ili teške patnje s ciljem da od njega ili od trećeg lica dobije priznanje, iskaz ili drugo obaveštenje ili da se on ili neko treće lice zastraši ili nezakonito kazni, ili to učini iz druge pobude zasnovane na bilo kakvom obliku diskriminacije,
 
-<a id="cl137-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl137-st5"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini službeno lice u vršenju službe,
+<a id="cl137-st3"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl137-st6"></a>kazniće se za delo iz stava 1. zatvorom od tri meseca do tri godine, a za delo iz stava 2. zatvorom od dve do deset godina.
+kazniće se za delo iz stava 1. zatvorom od tri meseca do tri godine, a za delo iz stava 2. zatvorom od dve do deset godina.
 
 ###### Član 138 – Ugrožavanje sigurnosti
 
 <a id="cl138-st1"></a>(1) Ko ugrozi sigurnost nekog lica pretnjom da će napasti na život ili telo tog lica ili njemu bliskog lica,
 
-<a id="cl138-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl138-st3"></a>(2) Ko delo iz stava 1. ovog člana učini prema više lica ili ako je delo izazvalo uznemirenost građana ili druge teške posledice,
+<a id="cl138-st2"></a>(2) Ko delo iz stava 1. ovog člana učini prema više lica ili ako je delo izazvalo uznemirenost građana ili druge teške posledice,
 
-<a id="cl138-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl138-st5"></a>(3) Ko delo iz stava 1. ovog člana učini prema predsedniku Republike, narodnom poslaniku, predsedniku Vlade, članovima Vlade, sudiji Ustavnog suda, sudiji, javnom tužiocu i zameniku javnog tužioca, advokatu, policijskom službeniku i licu koje obavlja poslove od javnog značaja u oblasti informisanja u vezi sa poslovima koje obavlja,
+<a id="cl138-st3"></a>(3) Ko delo iz stava 1. ovog člana učini prema predsedniku Republike, narodnom poslaniku, predsedniku Vlade, članovima Vlade, sudiji Ustavnog suda, sudiji, javnom tužiocu i zameniku javnog tužioca, advokatu, policijskom službeniku i licu koje obavlja poslove od javnog značaja u oblasti informisanja u vezi sa poslovima koje obavlja,
 
-<a id="cl138-st6"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 138a – Proganjanje
 
@@ -1503,155 +1532,155 @@ KRIVIČNI ZAKONIK
 - 4) preti napadom na život, telo ili slobodu drugog lica ili njemu bliskog lica;
 - 5) preduzima druge slične radnje na način koji može osetno da ugrozi lični život lica prema kome se radnje preduzimaju,
 
-<a id="cl138a-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl138a-st3"></a>(2) Ako je delom iz stava 1. ovog člana izazvana opasnost po život, zdravlje ili telo lica prema kome je delo izvršeno ili njemu bliskog lica,
+<a id="cl138a-st2"></a>(2) Ako je delom iz stava 1. ovog člana izazvana opasnost po život, zdravlje ili telo lica prema kome je delo izvršeno ili njemu bliskog lica,
 
-<a id="cl138a-st4"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
-<a id="cl138a-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt drugog lica ili njemu bliskog lica,
+<a id="cl138a-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt drugog lica ili njemu bliskog lica,
 
-<a id="cl138a-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
 ###### Član 139 – Narušavanje nepovredivosti stana
 
 <a id="cl139-st1"></a>(1) Ko neovlašćeno prodre u tuđ stan ili tuđe zatvorene prostore ili se na zahtev ovlašćenog lica iz tog stana ili prostora ne udalji,
 
-<a id="cl139-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl139-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinilo službeno lice u vršenju službe,
+<a id="cl139-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinilo službeno lice u vršenju službe,
 
-<a id="cl139-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl139-st5"></a>(3) Za pokušaj dela iz st. 1. i 2. ovog člana kazniće se.
+<a id="cl139-st3"></a>(3) Za pokušaj dela iz st. 1. i 2. ovog člana kazniće se.
 
 ###### Član 140 – Protivzakonito pretresanje
 
 <a id="cl140-st1"></a>Službeno lice koje u vršenju službe protivzakonito vrši pretresanje stana, prostorija ili lica,
 
-<a id="cl140-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 141 – Neovlašćeno otkrivanje tajne
 
 <a id="cl141-st1"></a>(1) Advokat, lekar ili drugo lice koje neovlašćeno otkrije tajnu koju je saznalo u vršenju svog poziva,
 
-<a id="cl141-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl141-st3"></a>(2) Neće se kazniti za delo iz stava 1. ovog člana ko otkrije tajnu u opštem interesu ili interesu drugog lica, koji je pretežniji od interesa čuvanja tajne.
+<a id="cl141-st2"></a>(2) Neće se kazniti za delo iz stava 1. ovog člana ko otkrije tajnu u opštem interesu ili interesu drugog lica, koji je pretežniji od interesa čuvanja tajne.
 
 ###### Član 142 – Povreda tajnosti pisma i drugih pošiljki
 
 <a id="cl142-st1"></a>(1) Ko neovlašćeno otvori tuđe pismo, telegram ili kakvo drugo zatvoreno pismeno ili pošiljku ili na drugi način povredi njihovu tajnost ili ko neovlašćeno zadrži, prikrije, uništi ili drugom preda tuđe pismo, telegram ili drugu pošiljku ili ko povredi tajnost elektronske pošte ili drugog sredstva za telekomunikaciju,
 
-<a id="cl142-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl142-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko saopšti drugom sadržinu koju je saznao povredom tajnosti tuđeg pisma, telegrama ili kakvog drugog zatvorenog pismena ili pošiljke ili se tom sadržinom posluži.
+<a id="cl142-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko saopšti drugom sadržinu koju je saznao povredom tajnosti tuđeg pisma, telegrama ili kakvog drugog zatvorenog pismena ili pošiljke ili se tom sadržinom posluži.
 
-<a id="cl142-st4"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini službeno lice u vršenju službe,
+<a id="cl142-st3"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl142-st5"></a>kazniće se zatvorom od šest meseci do tri godine.
+kazniće se zatvorom od šest meseci do tri godine.
 
 ###### Član 143 – Neovlašćeno prisluškivanje i snimanje
 
 <a id="cl143-st1"></a>(1) Ko posebnim uređajima neovlašćeno prisluškuje ili snima razgovor, izjavu ili kakvo saopštenje koji mu nisu namenjeni,
 
-<a id="cl143-st2"></a>kazniće se novčanom kaznom ili zatvorom od tri meseca do tri godine.
+kazniće se novčanom kaznom ili zatvorom od tri meseca do tri godine.
 
-<a id="cl143-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko omogući nepozvanom licu da se upozna sa razgovorom, izjavom ili saopštenjem koji su neovlašćeno prisluškivani, odnosno tonski snimani.
+<a id="cl143-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko omogući nepozvanom licu da se upozna sa razgovorom, izjavom ili saopštenjem koji su neovlašćeno prisluškivani, odnosno tonski snimani.
 
-<a id="cl143-st4"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinilo službeno lice u vršenju službe,
+<a id="cl143-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinilo službeno lice u vršenju službe,
 
-<a id="cl143-st5"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 144 – Neovlašćeno fotografisanje
 
 <a id="cl144-st1"></a>(1) Ko neovlašćeno načini fotografski, filmski, video ili drugi snimak nekog lica i time osetno zadre u njegov lični život ili ko takav snimak preda ili pokazuje trećem licu ili mu na drugi način omogući da se sa njim upozna,
 
-<a id="cl144-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl144-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl144-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl144-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 145 – Neovlašćeno objavljivanje i prikazivanje tuđeg spisa, portreta i snimka
 
 <a id="cl145-st1"></a>(1) Ko objavi ili prikaže spis, portret, fotografiju, film ili fonogram ličnog karaktera bez pristanka lica koje je spis sastavilo ili na koga se spis odnosi, odnosno bez pristanka lica koje je prikazano na portretu, fotografiji ili filmu ili čiji je glas snimljen na fonogramu ili bez pristanka drugog lica čiji se pristanak po zakonu traži i time osetno zadre u lični život tog lica,
 
-<a id="cl145-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl145-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl145-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl145-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 146 – Neovlašćeno prikupljanje ličnih podataka
 
 <a id="cl146-st1"></a>(1) Ko podatke o ličnosti koji se prikupljaju, obrađuju i koriste na osnovu zakona neovlašćeno pribavi, saopšti drugom ili upotrebi u svrhu za koju nisu namenjeni,
 
-<a id="cl146-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl146-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko protivno zakonu prikuplja podatke o ličnosti građana ili tako prikupljene podatke koristi.
+<a id="cl146-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko protivno zakonu prikuplja podatke o ličnosti građana ili tako prikupljene podatke koristi.
 
-<a id="cl146-st4"></a>(3) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl146-st3"></a>(3) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl146-st5"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 147 – Povreda prava na podnošenje pravnog sredstva
 
 <a id="cl147-st1"></a>(1) Ko spreči drugog da koristi pravo na podnošenje molbe, prijave, tužbe, žalbe, prigovora, drugog pravnog sredstva, kao i drugog podneska,
 
-<a id="cl147-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl147-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl147-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl147-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 148 – Povreda slobode govora i javnog istupanja
 
 <a id="cl148-st1"></a>(1) Ko drugom na protivpravan način uskrati ili ograniči slobodu govora ili javnog istupanja,
 
-<a id="cl148-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl148-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl148-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl148-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 149 – Sprečavanje štampanja i rasturanja štampanih stvari i emitovanje programa
 
 <a id="cl149-st1"></a>(1) Ko neovlašćeno spreči ili ometa štampanje, snimanje, prodaju ili rasturanje knjiga, časopisa, novina, audio i video kaseta ili drugih sličnih štampanih ili snimljenih stvari,
 
-<a id="cl149-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl149-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko neovlašćeno spreči ili ometa emitovanje radio i televizijskog programa.
+<a id="cl149-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko neovlašćeno spreči ili ometa emitovanje radio i televizijskog programa.
 
-<a id="cl149-st4"></a>(3) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl149-st3"></a>(3) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl149-st5"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 150 – Sprečavanje objavljivanja odgovora i ispravke
 
 <a id="cl150-st1"></a>Ko suprotno pravnosnažnoj odluci suda odbije ili spreči objavljivanje odgovora ili ispravke objavljenog netačnog podatka ili obaveštenja kojim se povređuje nečije pravo ili interes,
 
-<a id="cl150-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 151 – Sprečavanje javnog skupa
 
 <a id="cl151-st1"></a>(1) Ko silom, pretnjom, obmanom ili na drugi način spreči ili ometa javni skup koji je organizovan u skladu sa zakonom, ukoliko nisu ostvarena obeležja nekog drugog težeg krivičnog dela,
 
-<a id="cl151-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl151-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl151-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl151-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 152 – Sprečavanje političkog, sindikalnog i drugog udruživanja i delovanja
 
 <a id="cl152-st1"></a>(1) Ko svesnim kršenjem zakona ili na drugi protivpravan način spreči ili ometa političko, sindikalno ili drugo udruživanje ili delovanje građana ili delovanje njihovih političkih, sindikalnih ili drugih udruženja,
 
-<a id="cl152-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl152-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl152-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl152-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 153 – Gonjenje za krivična dela protiv sloboda i prava čoveka i građanina
 
@@ -1665,83 +1694,83 @@ KRIVIČNI ZAKONIK
 
 <a id="cl154-st1"></a>Ko kršenjem zakona ili na drugi protivpravan način spreči ili ometa kandidovanje na izborima,
 
-<a id="cl154-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 155 – Povreda prava glasanja
 
 <a id="cl155-st1"></a>(1) Ko drugog u nameri da mu onemogući vršenje prava glasanja, protivzakonito ne upiše u spisak glasača, izbriše iz tog spiska ili ga na drugi protivpravan način spreči ili omete da glasa,
 
-<a id="cl155-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl155-st3"></a>(2) Ko silom ili pretnjom prinudi drugog da na izborima, glasanju o opozivu ili na referendumu vrši ili ne vrši pravo glasanja ili da glasa za ili protiv određenog kandidata odnosno predloga,
+<a id="cl155-st2"></a>(2) Ko silom ili pretnjom prinudi drugog da na izborima, glasanju o opozivu ili na referendumu vrši ili ne vrši pravo glasanja ili da glasa za ili protiv određenog kandidata odnosno predloga,
 
-<a id="cl155-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 156 – Davanje i primanje mita u vezi sa glasanjem
 
 <a id="cl156-st1"></a>(1) Ko drugome nudi, daje, obeća nagradu, poklon ili kakvu drugu korist da na izborima ili referendumu glasa ili ne glasa ili da glasa u korist ili protiv određenog lica odnosno predloga,
 
-<a id="cl156-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl156-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko zahteva ili primi poklon ili kakvu drugu korist da na izborima ili referendumu glasa ili ne glasa ili da glasa u korist ili protiv određenog lica odnosno predloga.
+<a id="cl156-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko zahteva ili primi poklon ili kakvu drugu korist da na izborima ili referendumu glasa ili ne glasa ili da glasa u korist ili protiv određenog lica odnosno predloga.
 
-<a id="cl156-st4"></a>(3) Ako delo iz stava 1. ovog člana učini član biračkog odbora ili drugo lice u vršenju dužnosti u vezi sa glasanjem,
+<a id="cl156-st3"></a>(3) Ako delo iz stava 1. ovog člana učini član biračkog odbora ili drugo lice u vršenju dužnosti u vezi sa glasanjem,
 
-<a id="cl156-st5"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl156-st6"></a>(4) Poklon ili druga korist oduzeće se.
+<a id="cl156-st4"></a>(4) Poklon ili druga korist oduzeće se.
 
 ###### Član 157 – Zloupotreba prava glasanja
 
 <a id="cl157-st1"></a>(1) Ko na izborima ili na referendumu glasa umesto drugog lica pod njegovim imenom ili na istom glasanju glasa više od jedanput ili koristi više od jednog glasačkog listića,
 
-<a id="cl157-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl157-st3"></a>(2) Član biračkog odbora koji omogući drugome da izvrši delo iz stava 1. ovog člana,
+<a id="cl157-st2"></a>(2) Član biračkog odbora koji omogući drugome da izvrši delo iz stava 1. ovog člana,
 
-<a id="cl157-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 158 – Sastavljanje netačnih biračkih spiskova
 
 <a id="cl158-st1"></a>Ko u nameri uticanja na rezultate izbora ili na referendumu, sačini netačan birački spisak,
 
-<a id="cl158-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 159 – Sprečavanje održavanja glasanja
 
 <a id="cl159-st1"></a>(1) Ko silom, pretnjom ili na drugi protivpravan način spreči održavanje glasanja na biračkom mestu,
 
-<a id="cl159-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl159-st3"></a>(2) Ko ometa glasanje izazivanjem nereda na biračkom mestu usled čega glasanje bude prekinuto,
+<a id="cl159-st2"></a>(2) Ko ometa glasanje izazivanjem nereda na biračkom mestu usled čega glasanje bude prekinuto,
 
-<a id="cl159-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 160 – Povreda tajnosti glasanja
 
 <a id="cl160-st1"></a>(1) Ko na izborima ili referendumu povredi tajnost glasanja,
 
-<a id="cl160-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl160-st3"></a>(2) Ako delo iz stava 1. ovog člana učini član biračkog odbora ili drugo lice u vršenju dužnosti u vezi sa glasanjem,
+<a id="cl160-st2"></a>(2) Ako delo iz stava 1. ovog člana učini član biračkog odbora ili drugo lice u vršenju dužnosti u vezi sa glasanjem,
 
-<a id="cl160-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 161 – Falsifikovanje rezultata glasanja
 
 <a id="cl161-st1"></a>Član organa za sprovođenje izbora ili referenduma ili drugo lice koje vrši dužnosti u vezi sa glasanjem, koji dodavanjem ili oduzimanjem glasačkih listića ili glasova pri prebrojavanju ili na drugi način izmeni broj glasačkih listića ili glasova ili objavi neistinit rezultat glasanja,
 
-<a id="cl161-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 162 – Uništavanje dokumenata o glasanju
 
 <a id="cl162-st1"></a>(1) Ko uništi, ošteti, oduzme ili prikrije glasački listić ili neki drugi dokument o glasanju na izborima ili na referendumu,
 
-<a id="cl162-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl162-st3"></a>(2) Ako delo iz stava 1. ovog člana učini član biračkog odbora ili drugo lice u vršenju dužnosti u vezi sa glasanjem,
+<a id="cl162-st2"></a>(2) Ako delo iz stava 1. ovog člana učini član biračkog odbora ili drugo lice u vršenju dužnosti u vezi sa glasanjem,
 
-<a id="cl162-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ### GLAVA ŠESNAESTA: KRIVIČNA DELA PROTIV PRAVA PO OSNOVU RADA
 
@@ -1749,53 +1778,53 @@ KRIVIČNI ZAKONIK
 
 <a id="cl163-st1"></a>Ko se svesno ne pridržava zakona ili drugih propisa, kolektivnih ugovora i drugih opštih akata o pravima po osnovu rada i o posebnoj zaštiti na radu omladine, žena i invalida ili o pravima iz socijalnog osiguranja i time drugom uskrati ili ograniči pravo koje mu pripada,
 
-<a id="cl163-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 164 – Povreda prava pri zapošljavanju i za vreme nezaposlenosti
 
 <a id="cl164-st1"></a>(1) Ko svesnim kršenjem propisa ili na drugi protivpravan način uskrati ili ograniči pravo građana na slobodno zapošljavanje na teritoriji Srbije pod jednakim uslovima,
 
-<a id="cl164-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl164-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko se svesno ne pridržava zakona ili drugih propisa ili opštih akata o pravima građana za vreme nezaposlenosti i time nezaposlenom licu uskrati ili ograniči pravo koje mu pripada.
+<a id="cl164-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko se svesno ne pridržava zakona ili drugih propisa ili opštih akata o pravima građana za vreme nezaposlenosti i time nezaposlenom licu uskrati ili ograniči pravo koje mu pripada.
 
 ###### Član 165 – Povreda prava na upravljanje
 
 <a id="cl165-st1"></a>(1) Ko silom, pretnjom, svesnim kršenjem propisa ili na drugi protivpravan način spreči ili ometa odlučivanje organa upravljanja ili člana organa upravljanja da učestvuje u radu i odlučivanju u tom organu,
 
-<a id="cl165-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl165-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinilo službeno ili odgovorno lice zloupotrebom položaja ili ovlašćenja,
+<a id="cl165-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinilo službeno ili odgovorno lice zloupotrebom položaja ili ovlašćenja,
 
-<a id="cl165-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 166 – Povreda prava na štrajk
 
 <a id="cl166-st1"></a>(1) Ko silom, pretnjom ili na drugi protivpravan način spreči ili ometa zaposlene da, u skladu sa zakonom, organizuju štrajk, učestvuju u njemu ili na drugi način ostvaruju pravo na štrajk,
 
-<a id="cl166-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl166-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se poslodavac ili odgovorno lice koji otpusti jednog ili više zaposlenih sa posla zbog njihovog učešća u štrajku koji je organizovan u skladu sa zakonom ili prema njima primeni druge mere kojima se povređuju njihova prava iz rada.
+<a id="cl166-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se poslodavac ili odgovorno lice koji otpusti jednog ili više zaposlenih sa posla zbog njihovog učešća u štrajku koji je organizovan u skladu sa zakonom ili prema njima primeni druge mere kojima se povređuju njihova prava iz rada.
 
 ###### Član 167 – Zloupotreba prava na štrajk
 
 <a id="cl167-st1"></a>Ko organizuje ili vodi štrajk suprotno zakonu ili drugim propisima i time dovede u opasnost život ili zdravlje ljudi ili imovinu većeg obima ili ako su usled toga nastupile druge teške posledice, ukoliko time nisu ostvarena obeležja nekog drugog krivičnog dela,
 
-<a id="cl167-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 168 – Zloupotreba prava iz socijalnog osiguranja
 
 <a id="cl168-st1"></a>Ko simuliranjem ili prouzrokovanjem bolesti ili nesposobnosti za rad ili na drugi protivpravan način postigne da mu se prizna neko pravo iz socijalnog osiguranja koje mu po zakonu ili drugim propisima ili opštim aktima ne pripada,
 
-<a id="cl168-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 169 – Nepreduzimanje mera zaštite na radu
 
 <a id="cl169-st1"></a>(1) Lice odgovorno za preduzimanje mera zaštite na radu koje se svesno ne pridržava zakona ili drugih propisa ili opštih akata o merama zaštite na radu usled čega može nastupiti opasnost za život ili zdravlje zaposlenih,
 
-<a id="cl169-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl169-st3"></a>(2) Ako izrekne uslovnu osudu, sud može odrediti obavezu učiniocu da u određenom roku postupi po propisima o merama zaštite na radu.
+<a id="cl169-st2"></a>(2) Ako izrekne uslovnu osudu, sud može odrediti obavezu učiniocu da u određenom roku postupi po propisima o merama zaštite na radu.
 
 ### GLAVA SEDAMNAESTA: KRIVIČNA DELA PROTIV ČASTI I UGLEDA
 
@@ -1803,15 +1832,15 @@ KRIVIČNI ZAKONIK
 
 <a id="cl170-st1"></a>(1) Ko uvredi drugog,
 
-<a id="cl170-st2"></a>kazniće se novčanom kaznom od dvadeset do sto dnevnih iznosa ili novčanom kaznom od četrdeset hiljada do dvesta hiljada dinara.
+kazniće se novčanom kaznom od dvadeset do sto dnevnih iznosa ili novčanom kaznom od četrdeset hiljada do dvesta hiljada dinara.
 
-<a id="cl170-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno putem štampe, radija, televizije ili sličnih sredstava ili na javnom skupu,
+<a id="cl170-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno putem štampe, radija, televizije ili sličnih sredstava ili na javnom skupu,
 
-<a id="cl170-st4"></a>učinilac će se kazniti novčanom kaznom od osamdeset do dvestačetrdeset dnevnih iznosa ili novčanom kaznom od stopedeset hiljada do četristopedeset hiljada dinara.
+učinilac će se kazniti novčanom kaznom od osamdeset do dvestačetrdeset dnevnih iznosa ili novčanom kaznom od stopedeset hiljada do četristopedeset hiljada dinara.
 
-<a id="cl170-st5"></a>(3) Ako je uvređeni uvredu uzvratio, sud može obe ili jednu stranu kazniti ili osloboditi od kazne.
+<a id="cl170-st3"></a>(3) Ako je uvređeni uvredu uzvratio, sud može obe ili jednu stranu kazniti ili osloboditi od kazne.
 
-<a id="cl170-st6"></a>(4) Neće se kazniti za delo iz st. 1. do 3. ovog člana učinilac, ako je izlaganje dato u okviru ozbiljne kritike u naučnom, književnom ili umetničkom delu, u vršenju službene dužnosti, novinarskog poziva, političke delatnosti, u odbrani nekog prava ili zaštiti opravdanih interesa, ako se iz načina izražavanja ili iz drugih okolnosti vidi da to nije učinio u nameri omalovažavanja.
+<a id="cl170-st4"></a>(4) Neće se kazniti za delo iz st. 1. do 3. ovog člana učinilac, ako je izlaganje dato u okviru ozbiljne kritike u naučnom, književnom ili umetničkom delu, u vršenju službene dužnosti, novinarskog poziva, političke delatnosti, u odbrani nekog prava ili zaštiti opravdanih interesa, ako se iz načina izražavanja ili iz drugih okolnosti vidi da to nije učinio u nameri omalovažavanja.
 
 ###### Član 171 – Kleveta
 
@@ -1819,39 +1848,39 @@ KRIVIČNI ZAKONIK
 
 <a id="cl172-st1"></a>(1) Ko iznosi ili pronosi štogod iz ličnog ili porodičnog života nekog lica što može škoditi njegovoj časti ili ugledu,
 
-<a id="cl172-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl172-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno putem štampe, radija, televizije ili sličnih sredstava ili na javnom skupu,
+<a id="cl172-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno putem štampe, radija, televizije ili sličnih sredstava ili na javnom skupu,
 
-<a id="cl172-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl172-st5"></a>(3) Ako je ono što se iznosi ili pronosi dovelo ili moglo dovesti do teških posledica za oštećenog,
+<a id="cl172-st3"></a>(3) Ako je ono što se iznosi ili pronosi dovelo ili moglo dovesti do teških posledica za oštećenog,
 
-<a id="cl172-st6"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl172-st7"></a>(4) Za iznošenje ili pronošenje ličnih ili porodičnih prilika koje je učinjeno u vršenju službene dužnosti, novinarskog poziva, odbrani nekog prava ili pri zaštiti opravdanih interesa, učinilac se neće kazniti, ako dokaže istinitost svog tvrđenja ili ako dokaže da je imao osnovanog razloga da poveruje u istinitost onog što je iznosio ili pronosio.
+<a id="cl172-st4"></a>(4) Za iznošenje ili pronošenje ličnih ili porodičnih prilika koje je učinjeno u vršenju službene dužnosti, novinarskog poziva, odbrani nekog prava ili pri zaštiti opravdanih interesa, učinilac se neće kazniti, ako dokaže istinitost svog tvrđenja ili ako dokaže da je imao osnovanog razloga da poveruje u istinitost onog što je iznosio ili pronosio.
 
-<a id="cl172-st8"></a>(5) Istinitost ili neistinitost onog što se iznosi ili pronosi iz ličnog ili porodičnog života nekog lica ne može se dokazivati, osim u slučajevima iz stava 4. ovog člana.
+<a id="cl172-st5"></a>(5) Istinitost ili neistinitost onog što se iznosi ili pronosi iz ličnog ili porodičnog života nekog lica ne može se dokazivati, osim u slučajevima iz stava 4. ovog člana.
 
 ###### Član 173 – Povreda ugleda Srbije
 
 <a id="cl173-st1"></a>Ko javno izloži poruzi Srbiju, njenu zastavu, grb ili himnu,
 
-<a id="cl173-st2"></a>kazniće se novačnom kaznom ili zatvorom do tri meseca.
+kazniće se novačnom kaznom ili zatvorom do tri meseca.
 
 ###### Član 174 – Povreda ugleda zbog rasne, verske, nacionalne ili druge pripadnosti
 
 <a id="cl174-st1"></a>Ko javno izloži poruzi lice ili grupu zbog pripadnosti određenoj rasi, boji kože, veri, nacionalnosti, etničkog porekla ili nekog drugog ličnog svojstva,
 
-<a id="cl174-st2"></a>kazniće se novčanom kaznom ili zatvorom do godinu dana.
+kazniće se novčanom kaznom ili zatvorom do godinu dana.
 
 ###### Član 175 – Povreda ugleda strane države ili međunarodne organizacije
 
 <a id="cl175-st1"></a>(1) Ko javno izloži poruzi stranu državu, njenu zastavu, grb ili himnu,
 
-<a id="cl175-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri meseca.
+kazniće se novčanom kaznom ili zatvorom do tri meseca.
 
-<a id="cl175-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko javno izloži poruzi Organizaciju ujedinjenih nacija, Međunarodni crveni krst ili drugu međunarodnu organizaciju čija je Srbija član.
+<a id="cl175-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko javno izloži poruzi Organizaciju ujedinjenih nacija, Međunarodni crveni krst ili drugu međunarodnu organizaciju čija je Srbija član.
 
 ###### Član 176 – Nekažnjavanje za krivična dela iz čl. 173. do 175
 
@@ -1871,169 +1900,169 @@ KRIVIČNI ZAKONIK
 
 <a id="cl178-st1"></a>(1) Ko prinudi drugog na obljubu ili sa njom izjednačen čin upotrebom sile ili pretnjom da će neposredno napasti na život ili telo tog ili njemu bliskog lica,
 
-<a id="cl178-st2"></a>kazniće se zatvorom od pet do dvanaest godina.
+kazniće se zatvorom od pet do dvanaest godina.
 
-<a id="cl178-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno pretnjom da će se za to ili njemu blisko lice otkriti nešto što bi škodilo njegovoj časti ili ugledu ili pretnjom drugim teškim zlom,
+<a id="cl178-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno pretnjom da će se za to ili njemu blisko lice otkriti nešto što bi škodilo njegovoj časti ili ugledu ili pretnjom drugim teškim zlom,
 
-<a id="cl178-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl178-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda lica prema kojem je delo izvršeno ili ako je delo izvršeno od strane više lica ili na naročito svirep ili naročito ponižavajući način ili prema maloletniku ili je delo imalo za posledicu trudnoću,
+<a id="cl178-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda lica prema kojem je delo izvršeno ili ako je delo izvršeno od strane više lica ili na naročito svirep ili naročito ponižavajući način ili prema maloletniku ili je delo imalo za posledicu trudnoću,
 
-<a id="cl178-st6"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl178-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno ili je delo učinjeno prema detetu,
+<a id="cl178-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno ili je delo učinjeno prema detetu,
 
-<a id="cl178-st8"></a>učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
+učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 179 – Obljuba nad nemoćnim licem
 
 <a id="cl179-st1"></a>(1) Ko nad drugim izvrši obljubu ili sa njom izjednačen čin iskoristivši duševno oboljenje, zaostali duševni razvoj, drugu duševnu poremećenost, nemoć ili kakvo drugo stanje tog lica usled kojeg ono nije sposobno za otpor,
 
-<a id="cl179-st2"></a>kazniće se zatvorom od pet do dvanaest godina.
+kazniće se zatvorom od pet do dvanaest godina.
 
-<a id="cl179-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda nemoćnog lica ili ako je delo izvršeno od strane više lica ili na naročito svirep ili naročito ponižavajući način ili je učinjeno prema maloletniku ili je delo imalo za posledicu trudnoću,
+<a id="cl179-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda nemoćnog lica ili ako je delo izvršeno od strane više lica ili na naročito svirep ili naročito ponižavajući način ili je učinjeno prema maloletniku ili je delo imalo za posledicu trudnoću,
 
-<a id="cl179-st4"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl179-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno ili ako je delo učinjeno prema detetu,
+<a id="cl179-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno ili ako je delo učinjeno prema detetu,
 
-<a id="cl179-st6"></a>učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
+učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 180 – Obljuba sa detetom
 
 <a id="cl180-st1"></a>(1) Ko izvrši obljubu ili sa njom izjednačen čin sa detetom,
 
-<a id="cl180-st2"></a>kazniće se zatvorom od pet do dvanaest godina.
+kazniće se zatvorom od pet do dvanaest godina.
 
-<a id="cl180-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda deteta prema kojem je delo izvršeno ili je delo izvršeno od strane više lica ili je delo imalo za posledicu trudnoću,
+<a id="cl180-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda deteta prema kojem je delo izvršeno ili je delo izvršeno od strane više lica ili je delo imalo za posledicu trudnoću,
 
-<a id="cl180-st4"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl180-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt deteta,
+<a id="cl180-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt deteta,
 
-<a id="cl180-st6"></a>učinilac će se kazniti zatvorom od najmanje deset godina ili doživotnim zatvorom.
+učinilac će se kazniti zatvorom od najmanje deset godina ili doživotnim zatvorom.
 
-<a id="cl180-st7"></a>(4) Neće se kazniti za delo iz stava 1. ovog člana učinilac, ako između njega i deteta ne postoji značajnija razlika u njihovoj duševnoj i telesnoj zrelosti.
+<a id="cl180-st4"></a>(4) Neće se kazniti za delo iz stava 1. ovog člana učinilac, ako između njega i deteta ne postoji značajnija razlika u njihovoj duševnoj i telesnoj zrelosti.
 
 ###### Član 181 – Obljuba zloupotrebom položaja
 
 <a id="cl181-st1"></a>(1) Ko zloupotrebom svog položaja navede na obljubu ili sa njom izjednačen čin lice koje se prema njemu nalazi u odnosu kakve podređenosti ili zavisnosti,
 
-<a id="cl181-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl181-st3"></a>(2) Nastavnik, vaspitač, staralac, usvojilac, roditelj, očuh, maćeha ili drugo lice koje zloupotrebom svog položaja ili ovlašćenja izvrši obljubu ili sa njom izjednačen čin sa maloletnikom koji mu je poveren radi učenja, vaspitavanja, staranja ili nege,
+<a id="cl181-st2"></a>(2) Nastavnik, vaspitač, staralac, usvojilac, roditelj, očuh, maćeha ili drugo lice koje zloupotrebom svog položaja ili ovlašćenja izvrši obljubu ili sa njom izjednačen čin sa maloletnikom koji mu je poveren radi učenja, vaspitavanja, staranja ili nege,
 
-<a id="cl181-st4"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl181-st5"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno prema detetu,
+<a id="cl181-st3"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno prema detetu,
 
-<a id="cl181-st6"></a>učinilac će se kazniti zatvorom od pet do dvanaest godina.
+učinilac će se kazniti zatvorom od pet do dvanaest godina.
 
-<a id="cl181-st7"></a>(4) Ako je delo iz st. 1. do 3. ovog člana imalo za posledicu trudnoću,
+<a id="cl181-st4"></a>(4) Ako je delo iz st. 1. do 3. ovog člana imalo za posledicu trudnoću,
 
-<a id="cl181-st8"></a>učinilac će se kazniti za delo iz stava 1. zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od dve do dvanaest godina, a za delo iz stava 3. zatvorom od pet do petnaest godina.
+učinilac će se kazniti za delo iz stava 1. zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od dve do dvanaest godina, a za delo iz stava 3. zatvorom od pet do petnaest godina.
 
-<a id="cl181-st9"></a>(5) Ako je usled dela iz stava 3. ovog člana nastupila smrt deteta,
+<a id="cl181-st5"></a>(5) Ako je usled dela iz stava 3. ovog člana nastupila smrt deteta,
 
-<a id="cl181-st10"></a>učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
+učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 182 – Nedozvoljene polne radnje
 
 <a id="cl182-st1"></a>(1) Ko pod uslovima iz čl. 178. st. 1. i 2, 179. stav 1. i 181. st. 1. i 2. ovog zakonika izvrši neku drugu polnu radnju,
 
-<a id="cl182-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl182-st3"></a>(2) Ko pod uslovima iz člana 180. stav 1. i člana 181. stav 3. ovog zakonika izvrši neku drugu polnu radnju,
+<a id="cl182-st2"></a>(2) Ko pod uslovima iz člana 180. stav 1. i člana 181. stav 3. ovog zakonika izvrši neku drugu polnu radnju,
 
-<a id="cl182-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl182-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda lica prema kojem je delo izvršeno ili ako je delo izvršeno od strane više lica ili na naročito svirep ili naročito ponižavajući način,
+<a id="cl182-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda lica prema kojem je delo izvršeno ili ako je delo izvršeno od strane više lica ili na naročito svirep ili naročito ponižavajući način,
 
-<a id="cl182-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl182-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno,
+<a id="cl182-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno,
 
-<a id="cl182-st8"></a>učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom najmanje pet godina.
 
 ###### Član 182a – Polno uznemiravanje
 
 <a id="cl182a-st1"></a>(1) Ko polno uznemirava drugo lice,
 
-<a id="cl182a-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl182a-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu,
+<a id="cl182a-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu,
 
-<a id="cl182a-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
-<a id="cl182a-st5"></a>(3) Polno uznemiravanje jeste svako verbalno, neverbalno ili fizičko ponašanje koje ima za cilj ili predstavlja povredu dostojanstva lica u sferi polnog života, a koje izaziva strah ili stvara neprijateljsko, ponižavajuće ili uvredljivo okruženje.
+<a id="cl182a-st3"></a>(3) Polno uznemiravanje jeste svako verbalno, neverbalno ili fizičko ponašanje koje ima za cilj ili predstavlja povredu dostojanstva lica u sferi polnog života, a koje izaziva strah ili stvara neprijateljsko, ponižavajuće ili uvredljivo okruženje.
 
-<a id="cl182a-st6"></a>(4) Gonjenje za delo iz stava 1. ovog člana preduzima se po predlogu.
+<a id="cl182a-st4"></a>(4) Gonjenje za delo iz stava 1. ovog člana preduzima se po predlogu.
 
 ###### Član 183 – Podvođenje i omogućavanje vršenja polnog odnosa
 
 <a id="cl183-st1"></a>(1) Ko podvede maloletno lice radi vršenja obljube, sa njom izjednačenog čina ili druge polne radnje,
 
-<a id="cl183-st2"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl183-st3"></a>(2) Ko omogućava vršenje obljube, sa njom izjednačenog čina ili druge polne radnje sa maloletnim licem,
+<a id="cl183-st2"></a>(2) Ko omogućava vršenje obljube, sa njom izjednačenog čina ili druge polne radnje sa maloletnim licem,
 
-<a id="cl183-st4"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
 ###### Član 184 – Posredovanje u vršenju prostitucije
 
 <a id="cl184-st1"></a>(1) Ko navodi ili podstiče drugog na prostituciju ili učestvuje u predaji nekog lica drugome radi vršenja prostitucije ili ko putem sredstava javnog informisanja i drugih sličnih sredstava propagira ili reklamira prostituciju,
 
-<a id="cl184-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl184-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno prema maloletnom licu,
+<a id="cl184-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno prema maloletnom licu,
 
-<a id="cl184-st4"></a>učinilac će se kazniti zatvorom od jedne do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do deset godina i novčanom kaznom.
 
 ###### Član 185 – Prikazivanje, pribavljanje i posedovanje pornografskog materijala i iskorišćavanje maloletnog lica za pornografiju
 
 <a id="cl185-st1"></a>(1) Ko maloletniku proda, prikaže ili javnim izlaganjem ili na drugi način učini dostupnim tekstove, slike, audio-vizuelne ili druge predmete pornografske sadržine ili mu prikaže pornografsku predstavu,
 
-<a id="cl185-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl185-st3"></a>(2) Ko iskoristi maloletnika za proizvodnju slika, audio-vizuelnih ili drugih predmeta pornografske sadržine ili za pornografsku predstavu,
+<a id="cl185-st2"></a>(2) Ko iskoristi maloletnika za proizvodnju slika, audio-vizuelnih ili drugih predmeta pornografske sadržine ili za pornografsku predstavu,
 
-<a id="cl185-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl185-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana izvršeno prema detetu,
+<a id="cl185-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana izvršeno prema detetu,
 
-<a id="cl185-st6"></a>učinilac će se kazniti za delo iz stava 1. zatvorom od šest meseci do tri godine, a za delo iz stava 2. zatvorom od jedne do osam godina.
+učinilac će se kazniti za delo iz stava 1. zatvorom od šest meseci do tri godine, a za delo iz stava 2. zatvorom od jedne do osam godina.
 
-<a id="cl185-st7"></a>(4) Ko pribavlja za sebe ili drugog, poseduje, prodaje, prikazuje, javno izlaže ili elektronski ili na drugi način čini dostupnim slike, audio-vizuelne ili druge predmete pornografske sadržine nastale iskorišćavanjem maloletnog lica,
+<a id="cl185-st4"></a>(4) Ko pribavlja za sebe ili drugog, poseduje, prodaje, prikazuje, javno izlaže ili elektronski ili na drugi način čini dostupnim slike, audio-vizuelne ili druge predmete pornografske sadržine nastale iskorišćavanjem maloletnog lica,
 
-<a id="cl185-st8"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl185-st9"></a>(5) Ko pomoću sredstava informacionih tehnologija svesno pristupi slikama, audio-vizuelnim ili drugim predmetima pornografske sadržine nastalim iskorišćavanjem maloletnog lica,
+<a id="cl185-st5"></a>(5) Ko pomoću sredstava informacionih tehnologija svesno pristupi slikama, audio-vizuelnim ili drugim predmetima pornografske sadržine nastalim iskorišćavanjem maloletnog lica,
 
-<a id="cl185-st10"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl185-st11"></a>(6) Predmetima pornografske sadržine nastalim iskorišćavanjem maloletnog lica (dečija pornografija) smatra se svaki materijal koji vizuelno prikazuje maloletno lice koje se bavi stvarnim ili simuliranim seksualno eksplicitnim ponašanjem, kao i svako prikazivanje polnih organa deteta u seksualne svrhe.
+<a id="cl185-st6"></a>(6) Predmetima pornografske sadržine nastalim iskorišćavanjem maloletnog lica (dečija pornografija) smatra se svaki materijal koji vizuelno prikazuje maloletno lice koje se bavi stvarnim ili simuliranim seksualno eksplicitnim ponašanjem, kao i svako prikazivanje polnih organa deteta u seksualne svrhe.
 
-<a id="cl185-st12"></a>(7) Predmeti iz st. 1. do 4. ovog člana oduzeće se.
+<a id="cl185-st7"></a>(7) Predmeti iz st. 1. do 4. ovog člana oduzeće se.
 
 ###### Član 185a – Navođenje deteta na prisustvovanje polnim radnjama
 
 <a id="cl185a-st1"></a>(1) Ko navede dete da prisustvuje silovanju, obljubi ili sa njom izjednačenim činom ili drugoj polnoj radnji,
 
-<a id="cl185a-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl185a-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno upotrebom sile ili pretnje,
+<a id="cl185a-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno upotrebom sile ili pretnje,
 
-<a id="cl185a-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 185b – Iskorišćavanje računarske mreže ili komunikacije drugim tehničkim sredstvima za izvršenje krivičnih dela protiv polne slobode prema maloletnom licu
 
 <a id="cl185b-st1"></a>(1) Ko u nameri izvršenja krivičnog dela iz čl. 178. stav 4, 179. stav 3, 180. st. 1. i 2, 181. st. 2. i 3, 182. stav 1, 183. stav 2, 184. stav 3, 185. stav 2. i 185a ovog zakonika, koristeći računarsku mrežu ili komunikaciju drugim tehničkim sredstvima dogovori sa maloletnikom sastanak i pojavi se na dogovorenom mestu radi sastanka,
 
-<a id="cl185b-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl185b-st3"></a>(2) Ko delo iz stava 1. ovog člana izvrši prema detetu,
+<a id="cl185b-st2"></a>(2) Ko delo iz stava 1. ovog člana izvrši prema detetu,
 
-<a id="cl185b-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
 ###### Član 186 – Gonjenje za krivična dela protiv polne slobode
 
@@ -2043,19 +2072,19 @@ KRIVIČNI ZAKONIK
 
 <a id="cl187-st1"></a>(1) Ko zaključi novi brak iako se već nalazi u braku,
 
-<a id="cl187-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl187-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko zaključi brak sa licem za koje zna da se nalazi u braku.
+<a id="cl187-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko zaključi brak sa licem za koje zna da se nalazi u braku.
 
 ###### Član 187a – Prinudno zaključenje braka
 
 <a id="cl187a-st1"></a>(1) Ko upotrebom sile ili pretnje prinudi drugo lice da zaključi brak,
 
-<a id="cl187a-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl187a-st3"></a>(2) Ko radi izvršenja dela iz stava 1. ovog člana drugo lice odvede u inostranstvo ili ga u istom cilju navede da ode u inostranstvo,
+<a id="cl187a-st2"></a>(2) Ko radi izvršenja dela iz stava 1. ovog člana drugo lice odvede u inostranstvo ili ga u istom cilju navede da ode u inostranstvo,
 
-<a id="cl187a-st4"></a>kazniće se zatvorom do dve godine.
+kazniće se zatvorom do dve godine.
 
 ###### Član 188
 
@@ -2065,121 +2094,119 @@ KRIVIČNI ZAKONIK
 
 <a id="cl190-st1"></a>(1) Punoletno lice koje živi u vanbračnoj zajednici sa maloletnikom,
 
-<a id="cl190-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl190-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i roditelj, usvojilac ili staralac koji maloletniku omogući da živi u vanbračnoj zajednici sa punoletnim licem ili ga na to navede.
+<a id="cl190-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i roditelj, usvojilac ili staralac koji maloletniku omogući da živi u vanbračnoj zajednici sa punoletnim licem ili ga na to navede.
 
-<a id="cl190-st4"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno iz koristoljublja,
+<a id="cl190-st3"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno iz koristoljublja,
 
-<a id="cl190-st5"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl190-st6"></a>(4) Ako se brak zaključi, gonjenje se neće preduzeti, a ako je preduzeto, obustaviće se.
+<a id="cl190-st4"></a>(4) Ako se brak zaključi, gonjenje se neće preduzeti, a ako je preduzeto, obustaviće se.
 
 ###### Član 191 – Oduzimanje maloletnog lica
 
 <a id="cl191-st1"></a>(1) Ko maloletno lice protivpravno zadrži ili oduzme od roditelja, usvojioca, staraoca ili drugog lica, odnosno ustanove, kojima je ono povereno ili onemogućava izvršenje odluke kojom je maloletno lice povereno određenom licu,
 
-<a id="cl191-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl191-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema novorođenčetu,
+<a id="cl191-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema novorođenčetu,
 
-<a id="cl191-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl191-st5"></a>(3) Ko onemogućava izvršenje odluke nadležnog organa kojom je određen način održavanja ličnih odnosa maloletnog lica sa roditeljem ili drugim srodnikom,
+<a id="cl191-st3"></a>(3) Ko onemogućava izvršenje odluke nadležnog organa kojom je određen način održavanja ličnih odnosa maloletnog lica sa roditeljem ili drugim srodnikom,
 
-<a id="cl191-st6"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl191-st7"></a>(4) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz koristoljublja ili drugih niskih pobuda ili je usled dela teže ugroženo zdravlje, vaspitanje ili školovanje maloletnog lica ili je delo učinjeno od strane organizovane kriminalne grupe,
+<a id="cl191-st4"></a>(4) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz koristoljublja ili drugih niskih pobuda ili je usled dela teže ugroženo zdravlje, vaspitanje ili školovanje maloletnog lica ili je delo učinjeno od strane organizovane kriminalne grupe,
 
-<a id="cl191-st8"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
-<a id="cl191-st9"></a>(5) Učinioca dela iz st. 1, 2. i 4. ovog člana koji dobrovoljno preda maloletno lice, licu ili ustanovi kojoj je ono povereno ili omogući izvršenje odluke o poveravanju maloletnog lica, sud može osloboditi od kazne.
+<a id="cl191-st5"></a>(5) Učinioca dela iz st. 1, 2. i 4. ovog člana koji dobrovoljno preda maloletno lice, licu ili ustanovi kojoj je ono povereno ili omogući izvršenje odluke o poveravanju maloletnog lica, sud može osloboditi od kazne.
 
-<a id="cl191-st10"></a>(6) Ako izrekne uslovnu osudu za delo iz st. 1. do 4. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preda maloletno lice, licu ili ustanovi kojoj je maloletno lice povereno ili omogući izvršenje odluke kojom je maloletno lice povereno određenom licu ili ustanovi, odnosno odluke kojom je određen način održavanja ličnih odnosa maloletnog lica sa roditeljem ili drugim srodnikom.
+<a id="cl191-st6"></a>(6) Ako izrekne uslovnu osudu za delo iz st. 1. do 4. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preda maloletno lice, licu ili ustanovi kojoj je maloletno lice povereno ili omogući izvršenje odluke kojom je maloletno lice povereno određenom licu ili ustanovi, odnosno odluke kojom je određen način održavanja ličnih odnosa maloletnog lica sa roditeljem ili drugim srodnikom.
 
 ###### Član 192 – Promena porodičnog stanja
 
 <a id="cl192-st1"></a>(1) Ko podmetanjem, zamenom ili na drugi način promeni porodično stanje deteta,
 
-<a id="cl192-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl192-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i lekar zdravstvene ustanove koji proglasi umrlim živo novorođenče radi promene porodičnog stanja.
+<a id="cl192-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i lekar zdravstvene ustanove koji proglasi umrlim živo novorođenče radi promene porodičnog stanja.
 
-<a id="cl192-st4"></a>(3) Ko delo iz st. 1. i 2. ovog člana učini iz koristoljublja, zloupotrebom položaja, bavi se vršenjem dela ili je delo izvršeno od strane organizovane kriminalne grupe,
+<a id="cl192-st3"></a>(3) Ko delo iz st. 1. i 2. ovog člana učini iz koristoljublja, zloupotrebom položaja, bavi se vršenjem dela ili je delo izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl192-st5"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl192-st6"></a>(4) Ko zamenom ili na drugi način iz nehata promeni porodično stanje deteta,
+<a id="cl192-st4"></a>(4) Ko zamenom ili na drugi način iz nehata promeni porodično stanje deteta,
 
-<a id="cl192-st7"></a>kazniće se zatvorom do tri meseca.
-
-<a id="cl192-st8"></a>(3) Brisan je (vidi član 59. Zakona – 72/2009-53).
+kazniće se zatvorom do tri meseca.
 
 ###### Član 193 – Zapuštanje i zlostavljanje maloletnog lica
 
 <a id="cl193-st1"></a>(1) Roditelj, usvojilac, staralac ili drugo lice koje grubim zanemarivanjem svoje dužnosti zbrinjavanja i vaspitavanja zapusti maloletno lice o kojem je dužno da se stara,
 
-<a id="cl193-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl193-st3"></a>(2) Roditelj, usvojilac, staralac ili drugo lice koje zlostavlja maloletno lice ili ga prinuđava na preteran rad ili rad koji ne odgovara uzrastu maloletnog lica ili na prosjačenje ili ga iz koristoljublja navodi na vršenje drugih radnji koje su štetne za njegov razvoj,
+<a id="cl193-st2"></a>(2) Roditelj, usvojilac, staralac ili drugo lice koje zlostavlja maloletno lice ili ga prinuđava na preteran rad ili rad koji ne odgovara uzrastu maloletnog lica ili na prosjačenje ili ga iz koristoljublja navodi na vršenje drugih radnji koje su štetne za njegov razvoj,
 
-<a id="cl193-st4"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
 ###### Član 194 – Nasilje u porodici
 
 <a id="cl194-st1"></a>(1) Ko primenom nasilja, pretnjom da će napasti na život ili telo, drskim ili bezobzirnim ponašanjem ugrožava spokojstvo, telesni integritet ili duševno stanje člana svoje porodice,
 
-<a id="cl194-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl194-st3"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana korišćeno oružje, opasno oruđe ili drugo sredstvo podobno da telo teško povredi ili zdravlje teško naruši,
+<a id="cl194-st2"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana korišćeno oružje, opasno oruđe ili drugo sredstvo podobno da telo teško povredi ili zdravlje teško naruši,
 
-<a id="cl194-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl194-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda ili teško narušavanje zdravlja ili su učinjena prema maloletnom licu,
+<a id="cl194-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda ili teško narušavanje zdravlja ili su učinjena prema maloletnom licu,
 
-<a id="cl194-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl194-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt člana porodice, učinilac će se kazniti zatvorom od pet do petnaest godina, a ako je član porodice maloletno lice učinilac će se kazniti zatvorom najmanje deset godina.
+<a id="cl194-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt člana porodice, učinilac će se kazniti zatvorom od pet do petnaest godina, a ako je član porodice maloletno lice učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl194-st8"></a>(5) Ko prekrši mere zaštite od nasilja u porodici koje mu je sud odredio na osnovu zakona kojim se uređuju porodični odnosi,
+<a id="cl194-st5"></a>(5) Ko prekrši mere zaštite od nasilja u porodici koje mu je sud odredio na osnovu zakona kojim se uređuju porodični odnosi,
 
-<a id="cl194-st9"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
 ###### Član 195 – Nedavanje izdržavanja
 
 <a id="cl195-st1"></a>(1) Ko ne daje izdržavanje za lice koje je po zakonu dužan da izdržava, a ta dužnost je utvrđena izvršnom sudskom odlukom ili izvršnim poravnanjem pred sudom ili drugim nadležnim organom, u iznosu i na način kako je to odlukom odnosno poravnanjem utvrđeno,
 
-<a id="cl195-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl195-st3"></a>(2) Neće se kazniti učinilac dela iz stava 1. ovog člana, ako iz opravdanih razloga nije davao izdržavanje.
+<a id="cl195-st2"></a>(2) Neće se kazniti učinilac dela iz stava 1. ovog člana, ako iz opravdanih razloga nije davao izdržavanje.
 
-<a id="cl195-st4"></a>(3) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za izdržavano lice,
+<a id="cl195-st3"></a>(3) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za izdržavano lice,
 
-<a id="cl195-st5"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
-<a id="cl195-st6"></a>(4) Ako izrekne uslovnu osudu, sud može odrediti obavezu učiniocu da izmiri dospele obaveze i da uredno daje izdržavanje.
+<a id="cl195-st4"></a>(4) Ako izrekne uslovnu osudu, sud može odrediti obavezu učiniocu da izmiri dospele obaveze i da uredno daje izdržavanje.
 
 ###### Član 196 – Kršenje porodičnih obaveza
 
 <a id="cl196-st1"></a>(1) Ko kršenjem zakonom utvrđenih porodičnih obaveza ostavi u teškom položaju člana porodice koji nije u stanju da se sam o sebi stara,
 
-<a id="cl196-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl196-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupilo teško narušavanje zdravlja člana porodice,
+<a id="cl196-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupilo teško narušavanje zdravlja člana porodice,
 
-<a id="cl196-st4"></a>učinilac će se kazniti zatvorom od jedne do pet godina.
+učinilac će se kazniti zatvorom od jedne do pet godina.
 
-<a id="cl196-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt člana porodice,
+<a id="cl196-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt člana porodice,
 
-<a id="cl196-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl196-st7"></a>(4) Ako izrekne uslovnu osudu za delo iz st. 1. i 2. ovog člana, sud može odrediti obavezu učiniocu da izvršava svoje zakonom utvrđene porodične obaveze.
+<a id="cl196-st4"></a>(4) Ako izrekne uslovnu osudu za delo iz st. 1. i 2. ovog člana, sud može odrediti obavezu učiniocu da izvršava svoje zakonom utvrđene porodične obaveze.
 
 ###### Član 197 – Rodoskvrnuće
 
 <a id="cl197-st1"></a>Punoletno lice koje izvrši obljubu ili sa njom izjednačen polni čin sa maloletnim srodnikom po krvi u pravoj liniji ili sa maloletnim bratom, odnosno sestrom,
 
-<a id="cl197-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ### GLAVA DVADESETA: KRIVIČNA DELA PROTIV INTELEKTUALNE SVOJINE
 
@@ -2187,77 +2214,77 @@ KRIVIČNI ZAKONIK
 
 <a id="cl198-st1"></a>(1) Ko pod svojim imenom ili imenom drugog u celini ili delimično objavi, stavi u promet primerke tuđeg autorskog dela ili interpretacije, ili na drugi način javno saopšti tuđe autorsko delo ili interpretaciju,
 
-<a id="cl198-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl198-st3"></a>(2) Ko bez dozvole autora izmeni ili preradi tuđe autorsko delo ili izmeni tuđu snimljenu interpretaciju,
+<a id="cl198-st2"></a>(2) Ko bez dozvole autora izmeni ili preradi tuđe autorsko delo ili izmeni tuđu snimljenu interpretaciju,
 
-<a id="cl198-st4"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl198-st5"></a>(3) Ko stavlja u promet primerke tuđeg autorskog dela ili interpretacije na način kojim se vređa čast ili ugled autora ili izvođača,
+<a id="cl198-st3"></a>(3) Ko stavlja u promet primerke tuđeg autorskog dela ili interpretacije na način kojim se vređa čast ili ugled autora ili izvođača,
 
-<a id="cl198-st6"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl198-st7"></a>(4) Predmeti iz st. 1. do 3. ovog člana oduzeće se.
+<a id="cl198-st4"></a>(4) Predmeti iz st. 1. do 3. ovog člana oduzeće se.
 
-<a id="cl198-st8"></a>(5) Gonjenje za delo iz stava 2. ovog člana preduzima se po predlogu, a za delo iz stava 3. ovog člana po privatnoj tužbi.
+<a id="cl198-st5"></a>(5) Gonjenje za delo iz stava 2. ovog člana preduzima se po predlogu, a za delo iz stava 3. ovog člana po privatnoj tužbi.
 
 ###### Član 199 – Neovlašćeno iskorišćavanje autorskog dela ili predmeta srodnog prava
 
 <a id="cl199-st1"></a>(1) Ko neovlašćeno objavi, snimi, umnoži, ili na drugi način javno saopšti u celini ili delimično autorsko delo, interpretaciju, fonogram, videogram, emisiju, računarski program ili bazu podataka,
 
-<a id="cl199-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl199-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko stavi u promet ili u nameri stavljanja u promet drži neovlašćeno umnožene ili neovlašćeno stavljene u promet primerke autorskog dela, interpretacije, fonograma, videograma, emisije, računarskog programa ili baze podataka.
+<a id="cl199-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko stavi u promet ili u nameri stavljanja u promet drži neovlašćeno umnožene ili neovlašćeno stavljene u promet primerke autorskog dela, interpretacije, fonograma, videograma, emisije, računarskog programa ili baze podataka.
 
-<a id="cl199-st4"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno u nameri pribavljanja imovinske koristi za sebe ili drugog,
+<a id="cl199-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno u nameri pribavljanja imovinske koristi za sebe ili drugog,
 
-<a id="cl199-st5"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl199-st6"></a>(4) Ko proizvede, uveze, stavi u promet, proda, da u zakup, reklamira u cilju prodaje ili davanja u zakup ili drži u komercijalne svrhe uređaje ili sredstva čija je osnovna ili pretežna namena uklanjanje, zaobilaženje ili osujećivanje tehnoloških mera namenjenih sprečavanju povreda autorskih i srodnih prava, ili ko takve uređaje ili sredstva koristi u cilju povrede autorskog ili srodnog prava,
+<a id="cl199-st4"></a>(4) Ko proizvede, uveze, stavi u promet, proda, da u zakup, reklamira u cilju prodaje ili davanja u zakup ili drži u komercijalne svrhe uređaje ili sredstva čija je osnovna ili pretežna namena uklanjanje, zaobilaženje ili osujećivanje tehnoloških mera namenjenih sprečavanju povreda autorskih i srodnih prava, ili ko takve uređaje ili sredstva koristi u cilju povrede autorskog ili srodnog prava,
 
-<a id="cl199-st7"></a>kazniće se novčanom kaznom ili kaznom zatvora do tri godine.
+kazniće se novčanom kaznom ili kaznom zatvora do tri godine.
 
-<a id="cl199-st8"></a>(5) Predmeti iz st. 1. do 4. ovog člana oduzeće se i uništiti.
+<a id="cl199-st5"></a>(5) Predmeti iz st. 1. do 4. ovog člana oduzeće se i uništiti.
 
 ###### Član 200 – Neovlašćeno uklanjanje ili menjanje elektronske informacije o autorskom i srodnim pravima
 
 <a id="cl200-st1"></a>(1) Ko neovlašćeno ukloni ili izmeni elektronsku informaciju o autorskom ili srodnom pravu, ili stavi u promet, uveze, izveze, emituje ili na drugi način javno saopšti autorsko delo ili predmet srodnopravne zaštite sa kojeg je elektronska informacija o pravima neovlašćeno uklonjena ili izmenjena,
 
-<a id="cl200-st2"></a>kazniće se novčanom kaznom i zatvorom do tri godine.
+kazniće se novčanom kaznom i zatvorom do tri godine.
 
-<a id="cl200-st3"></a>(2) Predmeti iz stava 1. oduzeće se i uništiti.
+<a id="cl200-st2"></a>(2) Predmeti iz stava 1. oduzeće se i uništiti.
 
 ###### Član 201 – Povreda pronalazačkog prava
 
 <a id="cl201-st1"></a>(1) Ko neovlašćeno proizvodi, uvozi, izvozi, nudi radi stavljanja u promet, stavlja u promet, skladišti ili koristi u privrednom prometu proizvod ili postupak zaštićen patentom,
 
-<a id="cl201-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl201-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi milion dinara,
+<a id="cl201-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi milion dinara,
 
-<a id="cl201-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl201-st5"></a>(3) Ko neovlašćeno objavi ili na drugi način učini dostupnim suštinu tuđeg prijavljenog pronalaska pre nego što je ovaj pronalazak objavljen na način utvrđen zakonom,
+<a id="cl201-st3"></a>(3) Ko neovlašćeno objavi ili na drugi način učini dostupnim suštinu tuđeg prijavljenog pronalaska pre nego što je ovaj pronalazak objavljen na način utvrđen zakonom,
 
-<a id="cl201-st6"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl201-st7"></a>(4) Ko neovlašćeno podnese prijavu patenta ili u prijavi ne navede ili lažno navede pronalazača,
+<a id="cl201-st4"></a>(4) Ko neovlašćeno podnese prijavu patenta ili u prijavi ne navede ili lažno navede pronalazača,
 
-<a id="cl201-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl201-st9"></a>(5) Predmeti iz st. 1. i 2. oduzeće se i uništiti.
+<a id="cl201-st5"></a>(5) Predmeti iz st. 1. i 2. oduzeće se i uništiti.
 
 ###### Član 202 – Neovlašćeno korišćenje tuđeg dizajna
 
 <a id="cl202-st1"></a>(1) Ko na svom proizvodu u prometu neovlašćeno upotrebi, u celosti ili delimično, tuđi prijavljeni, odnosno zaštićeni dizajn proizvoda,
 
-<a id="cl202-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl202-st3"></a>(2) Ko neovlašćeno objavi ili na drugi način učini dostupnim javnosti predmet prijave tuđeg dizajna pre nego što je objavljen na način utvrđen zakonom,
+<a id="cl202-st2"></a>(2) Ko neovlašćeno objavi ili na drugi način učini dostupnim javnosti predmet prijave tuđeg dizajna pre nego što je objavljen na način utvrđen zakonom,
 
-<a id="cl202-st4"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl202-st5"></a>(3) Proizvodi iz stava 1. ovog člana oduzeće se.
+<a id="cl202-st3"></a>(3) Proizvodi iz stava 1. ovog člana oduzeće se.
 
 ### GLAVA DVADESET PRVA: KRIVIČNA DELA PROTIV IMOVINE
 
@@ -2265,9 +2292,9 @@ KRIVIČNI ZAKONIK
 
 <a id="cl203-st1"></a>(1) Ko tuđu pokretnu stvar oduzme drugom u nameri da njenim prisvajanjem sebi ili drugom pribavi protivpravnu imovinsku korist,
 
-<a id="cl203-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl203-st3"></a>(2) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl203-st2"></a>(2) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 204 – Teška krađa
 
@@ -2279,91 +2306,94 @@ KRIVIČNI ZAKONIK
 - 4) od strane lica koje je pri sebi imalo kakvo oružje ili opasno oruđe radi napada ili odbrane;
 - 5) za vreme požara, poplave, zemljotresa ili drugog udesa;
 - 6) iskorišćavanjem bespomoćnosti ili drugog teškog stanja nekog lica.
-  - (2) Kaznom iz stava 1. ovog člana kazniće se i učinilac dela krađe ako vrednost ukradenih stvari prelazi iznos od četristopedeset hiljada dinara.
-  - (3) Kaznom iz stava 1. ovog člana kazniće se i učinilac dela krađe, bez obzira na vrednost ukradene stvari, ako ukradena stvar predstavlja kulturno dobro, odnosno dobro koje uživa prethodnu zaštitu ili prirodno dobro ili ukradena stvar predstavlja javni uređaj za vodu, kanalizaciju, toplotu, gas, električnu ili drugu energiju ili uređaje sistema javnog saobraćaja i veza, odnosno delove tih uređaja.
-  - (4) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe ili ako vrednost ukradenih stvari prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl204-st2"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+<a id="cl204-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i učinilac dela krađe ako vrednost ukradenih stvari prelazi iznos od četristopedeset hiljada dinara.
+
+<a id="cl204-st3"></a>(3) Kaznom iz stava 1. ovog člana kazniće se i učinilac dela krađe, bez obzira na vrednost ukradene stvari, ako ukradena stvar predstavlja kulturno dobro, odnosno dobro koje uživa prethodnu zaštitu ili prirodno dobro ili ukradena stvar predstavlja javni uređaj za vodu, kanalizaciju, toplotu, gas, električnu ili drugu energiju ili uređaje sistema javnog saobraćaja i veza, odnosno delove tih uređaja.
+
+<a id="cl204-st4"></a>(4) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe ili ako vrednost ukradenih stvari prelazi iznos od milion i petsto hiljada dinara,
+
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 205 – Razbojnička krađa
 
 <a id="cl205-st1"></a>(1) Ko je na delu krađe (član 203) zatečen, pa u nameri da ukradenu stvar zadrži, upotrebi silu protiv nekog lica ili pretnju da će neposredno napasti na život ili telo,
 
-<a id="cl205-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl205-st3"></a>(2) Ako vrednost ukradenih stvari prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl205-st2"></a>(2) Ako vrednost ukradenih stvari prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl205-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl205-st5"></a>(3) Ako je delo iz st. 1. do 3. ovog člana učinjeno od strane grupe ili je nekom licu sa umišljajem nanesena teška telesna povreda,
+<a id="cl205-st3"></a>(3) Ako je delo iz st. 1. do 3. ovog člana učinjeno od strane grupe ili je nekom licu sa umišljajem nanesena teška telesna povreda,
 
-<a id="cl205-st6"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl205-st7"></a>(4) Ako je delo iz st. 1. do 3. ovog člana učinjeno od strane organizovane kriminalne grupe,
+<a id="cl205-st4"></a>(4) Ako je delo iz st. 1. do 3. ovog člana učinjeno od strane organizovane kriminalne grupe,
 
-<a id="cl205-st8"></a>učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom najmanje pet godina.
 
 ###### Član 206 – Razbojništvo
 
 <a id="cl206-st1"></a>(1) Ko upotrebom sile protiv nekog lica ili pretnjom da će neposredno napasti na život ili telo oduzme tuđu pokretnu stvar u nameri da njenim prisvajanjem sebi ili drugom pribavi protivpravnu imovinsku korist,
 
-<a id="cl206-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl206-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno od strane grupe, ili je nekom licu sa umišljajem nanesena teška telesna povreda ili ako vrednost oduzetih stvari prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl206-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno od strane grupe, ili je nekom licu sa umišljajem nanesena teška telesna povreda ili ako vrednost oduzetih stvari prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl206-st4"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl206-st5"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno od strane organizovane kriminalne grupe,
+<a id="cl206-st3"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno od strane organizovane kriminalne grupe,
 
-<a id="cl206-st6"></a>učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom najmanje pet godina.
 
-<a id="cl206-st7"></a>(4) Ako vrednost oduzetih stvari iz stava 1. ovog člana ne prelazi iznos od pet hiljada dinara, a učinilac je išao za tim da pribavi malu imovinsku korist,
+<a id="cl206-st4"></a>(4) Ako vrednost oduzetih stvari iz stava 1. ovog člana ne prelazi iznos od pet hiljada dinara, a učinilac je išao za tim da pribavi malu imovinsku korist,
 
-<a id="cl206-st8"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl206-st9"></a>(5) Za pokušaj dela iz stava 4. ovog člana kazniće se.
+<a id="cl206-st5"></a>(5) Za pokušaj dela iz stava 4. ovog člana kazniće se.
 
 ###### Član 207 – Utaja
 
 <a id="cl207-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, prisvoji tuđu pokretnu stvar koja mu je poverena,
 
-<a id="cl207-st2"></a>kazniće se zatvorom do dve godine i novčanom kaznom.
+kazniće se zatvorom do dve godine i novčanom kaznom.
 
-<a id="cl207-st3"></a>(2) Ako delo iz stava 1. ovog člana učini staralac,
+<a id="cl207-st2"></a>(2) Ako delo iz stava 1. ovog člana učini staralac,
 
-<a id="cl207-st4"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl207-st5"></a>(3) Ako vrednost utajenih stvari prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl207-st3"></a>(3) Ako vrednost utajenih stvari prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl207-st6"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl207-st7"></a>(4) Ako vrednost utajenih stvari prelazi iznos od milion i petsto hiljada dinara ili utajena stvar predstavlja kulturno dobro, odnosno dobro koje uživa prethodnu zaštitu,
+<a id="cl207-st4"></a>(4) Ako vrednost utajenih stvari prelazi iznos od milion i petsto hiljada dinara ili utajena stvar predstavlja kulturno dobro, odnosno dobro koje uživa prethodnu zaštitu,
 
-<a id="cl207-st8"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl207-st9"></a>(5) Ko tuđu pokretnu stvar koju je našao ili do koje je slučajno došao protivpravno prisvoji u nameri da sebi ili drugom pribavi imovinsku korist,
+<a id="cl207-st5"></a>(5) Ko tuđu pokretnu stvar koju je našao ili do koje je slučajno došao protivpravno prisvoji u nameri da sebi ili drugom pribavi imovinsku korist,
 
-<a id="cl207-st10"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl207-st11"></a>(6) Za dela iz st. 1. i 5. ovog člana, ako su utajene stvari u svojini građana, gonjenje se preduzima po predlogu.
+<a id="cl207-st6"></a>(6) Za dela iz st. 1. i 5. ovog člana, ako su utajene stvari u svojini građana, gonjenje se preduzima po predlogu.
 
 ###### Član 208 – Prevara
 
 <a id="cl208-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist dovede koga lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time ga navede da ovaj na štetu svoje ili tuđe imovine nešto učini ili ne učini,
 
-<a id="cl208-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl208-st3"></a>(2) Ko delo iz stava 1. ovog člana učini samo u nameri da drugog ošteti,
+<a id="cl208-st2"></a>(2) Ko delo iz stava 1. ovog člana učini samo u nameri da drugog ošteti,
 
-<a id="cl208-st4"></a>kazniće se zatvorom do šest meseci i novčanom kaznom.
+kazniće se zatvorom do šest meseci i novčanom kaznom.
 
-<a id="cl208-st5"></a>(3) Ako je delom iz st. 1. i 2. ovog člana pribavljena imovinska korist ili je naneta šteta u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl208-st3"></a>(3) Ako je delom iz st. 1. i 2. ovog člana pribavljena imovinska korist ili je naneta šteta u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl208-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl208-st7"></a>(4) Ako je delom iz st. 1. i 2. ovog člana pribavljena imovinska korist ili je naneta šteta u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl208-st4"></a>(4) Ako je delom iz st. 1. i 2. ovog člana pribavljena imovinska korist ili je naneta šteta u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl208-st8"></a>učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
 
 ###### Član 208a – Prevara u osiguranju
 
@@ -2371,241 +2401,241 @@ KRIVIČNI ZAKONIK
 
 <a id="cl208b-st1"></a>(1) Ko dogovori ishod sportskog ili drugog takmičenja u nameri da sebi ili drugom pribavi imovinsku korist,
 
-<a id="cl208b-st2"></a>kazniće se zatvorom od šest meseci do tri godine i novčanom kaznom.
+kazniće se zatvorom od šest meseci do tri godine i novčanom kaznom.
 
-<a id="cl208b-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četiristo pedeset hiljada dinara,
+<a id="cl208b-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četiristo pedeset hiljada dinara,
 
-<a id="cl208b-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl208b-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl208b-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl208b-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
 
-<a id="cl208b-st7"></a>(4) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl208b-st4"></a>(4) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 209 – Neosnovano dobijanje i korišćenje kredita i druge pogodnosti
 
 <a id="cl209-st1"></a>(1) Ko lažnim prikazivanjem činjenica ili njihovim prikrivanjem dobije za sebe ili drugog kredit, subvenciju ili drugu pogodnost iako za to ne ispunjava propisane uslove,
 
-<a id="cl209-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl209-st3"></a>(2) Ko dobijeni kredit, subvenciju ili drugu pogodnost iskoristi za drugu namenu od one za koju mu je kredit, subvencija ili druga pogodnost odobrena,
+<a id="cl209-st2"></a>(2) Ko dobijeni kredit, subvenciju ili drugu pogodnost iskoristi za drugu namenu od one za koju mu je kredit, subvencija ili druga pogodnost odobrena,
 
-<a id="cl209-st4"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl209-st5"></a>(3) Za delo iz st. 1. i 2. ovog člana, kazniće se propisanom kaznom i odgovorno lice u preduzeću ili drugom subjektu privrednog poslovanja ako su kredit, subvencija ili druga pogodnost pribavljeni za preduzeće ili drugi subjekt privrednog poslovanja ili ako su korišćeni za druge namene od strane tih subjekata.
+<a id="cl209-st3"></a>(3) Za delo iz st. 1. i 2. ovog člana, kazniće se propisanom kaznom i odgovorno lice u preduzeću ili drugom subjektu privrednog poslovanja ako su kredit, subvencija ili druga pogodnost pribavljeni za preduzeće ili drugi subjekt privrednog poslovanja ili ako su korišćeni za druge namene od strane tih subjekata.
 
 ###### Član 210 – Sitna krađa, utaja i prevara
 
 <a id="cl210-st1"></a>(1) Ko učini sitnu krađu, utaju ili prevaru,
 
-<a id="cl210-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl210-st3"></a>(2) Krađa, utaja i prevara smatraju se sitnom, ako vrednost ukradene ili utajene stvari, odnosno šteta prouzrokovana prevarom ne prelazi iznos od pet hiljada dinara, a učinilac je išao za tim da pribavi malu imovinsku korist, odnosno da prouzrokuje malu štetu.
+<a id="cl210-st2"></a>(2) Krađa, utaja i prevara smatraju se sitnom, ako vrednost ukradene ili utajene stvari, odnosno šteta prouzrokovana prevarom ne prelazi iznos od pet hiljada dinara, a učinilac je išao za tim da pribavi malu imovinsku korist, odnosno da prouzrokuje malu štetu.
 
-<a id="cl210-st4"></a>(3) Za delo iz stava 1. ovog člana, ako je izvršeno na štetu privatne imovine, gonjenje se preduzima po privatnoj tužbi.
+<a id="cl210-st3"></a>(3) Za delo iz stava 1. ovog člana, ako je izvršeno na štetu privatne imovine, gonjenje se preduzima po privatnoj tužbi.
 
 ###### Član 211 – Oduzimanje tuđe stvari
 
 <a id="cl211-st1"></a>(1) Ko bez namere pribavljanja imovinske koristi protivpravno oduzme tuđu pokretnu stvar,
 
-<a id="cl211-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl211-st3"></a>(2) Ako vrednost oduzete stvari prelazi iznos od milion i petsto hiljada dinara ili stvar predstavlja kulturno dobro,
+<a id="cl211-st2"></a>(2) Ako vrednost oduzete stvari prelazi iznos od milion i petsto hiljada dinara ili stvar predstavlja kulturno dobro,
 
-<a id="cl211-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine i novčanom kaznom.
+učinilac će se kazniti zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl211-st5"></a>(3) Za delo iz st. 1. i 2. ovog člana, ako je oduzeta stvar u privatnoj imovini, gonjenje se preduzima po privatnoj tužbi.
+<a id="cl211-st3"></a>(3) Za delo iz st. 1. i 2. ovog člana, ako je oduzeta stvar u privatnoj imovini, gonjenje se preduzima po privatnoj tužbi.
 
 ###### Član 212 – Uništenje i oštećenje tuđe stvari
 
 <a id="cl212-st1"></a>(1) Ko uništi, ošteti ili učini neupotrebljivom tuđu stvar,
 
-<a id="cl212-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl212-st3"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl212-st2"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl212-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl212-st5"></a>(3) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara ili je delo učinjeno prema kulturnom dobru, zaštićenoj okolini nepokretnog kulturnog dobra, odnosno prema dobru koje uživa prethodnu zaštitu,
+<a id="cl212-st3"></a>(3) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara ili je delo učinjeno prema kulturnom dobru, zaštićenoj okolini nepokretnog kulturnog dobra, odnosno prema dobru koje uživa prethodnu zaštitu,
 
-<a id="cl212-st6"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl212-st7"></a>(4) Za delo iz st. 1. do 3. ovog člana, ako je oštećena stvar u privatnoj imovini, gonjenje se preduzima po privatnoj tužbi.
+<a id="cl212-st4"></a>(4) Za delo iz st. 1. do 3. ovog člana, ako je oštećena stvar u privatnoj imovini, gonjenje se preduzima po privatnoj tužbi.
 
 ###### Član 213 – Neovlašćeno korišćenje tuđeg vozila
 
 <a id="cl213-st1"></a>(1) Ko bez pristanka ovlašćenog lica koristi tuđe motorno vozilo,
 
-<a id="cl213-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl213-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno provaljivanjem ili obijanjem motornog vozila, ili upotrebom sile ili pretnje,
+<a id="cl213-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno provaljivanjem ili obijanjem motornog vozila, ili upotrebom sile ili pretnje,
 
-<a id="cl213-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl213-st5"></a>(3) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl213-st3"></a>(3) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 214 – Iznuda
 
 <a id="cl214-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, silom ili pretnjom prinudi drugog da nešto učini ili ne učini na štetu svoje ili tuđe imovine,
 
-<a id="cl214-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl214-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl214-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl214-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl214-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl214-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl214-st6"></a>učinilac će se kazniti zatvorom od tri do dvanaest godina.
+učinilac će se kazniti zatvorom od tri do dvanaest godina.
 
-<a id="cl214-st7"></a>(4) Ko se bavi vršenjem dela iz st. 1. do 3. ovog člana ili je delo izvršeno od strane grupe,
+<a id="cl214-st4"></a>(4) Ko se bavi vršenjem dela iz st. 1. do 3. ovog člana ili je delo izvršeno od strane grupe,
 
-<a id="cl214-st8"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl214-st9"></a>(5) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl214-st5"></a>(5) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl214-st10"></a>učinilac će se kazniti zatvorom od najmanje pet godina.
+učinilac će se kazniti zatvorom od najmanje pet godina.
 
 ###### Član 215 – Ucena
 
 <a id="cl215-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist zapreti drugom da će protiv njega ili njemu bliskog lica otkriti nešto što bi njihovoj časti ili ugledu škodilo i time ga prinudi da nešto učini ili ne učini na štetu svoje ili tuđe imovine,
 
-<a id="cl215-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl215-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl215-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl215-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl215-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl215-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl215-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl215-st7"></a>(4) Ko se bavi vršenjem dela iz st. 1. do 3. ovog člana ili je delo izvršeno od strane grupe,
+<a id="cl215-st4"></a>(4) Ko se bavi vršenjem dela iz st. 1. do 3. ovog člana ili je delo izvršeno od strane grupe,
 
-<a id="cl215-st8"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl215-st9"></a>(5) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl215-st5"></a>(5) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl215-st10"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
 ###### Član 216 – Zloupotreba poverenja
 
 <a id="cl216-st1"></a>(1) Ko zastupajući imovinske interese nekog lica ili starajući se o njegovoj imovini zloupotrebi data mu ovlašćenja u nameri da time sebi ili drugom pribavi imovinsku korist ili da ošteti lice čije imovinske interese zastupa ili o čijoj se imovini stara,
 
-<a id="cl216-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl216-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl216-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl216-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl216-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl216-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl216-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl216-st7"></a>(4) Ako delo iz st. 1. do 3. ovog člana učini staralac ili advokat,
+<a id="cl216-st4"></a>(4) Ako delo iz st. 1. do 3. ovog člana učini staralac ili advokat,
 
-<a id="cl216-st8"></a>kazniće se za delo iz stava 1. zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od jedne do osam godina, a za delo iz stava 3. zatvorom od dve do deset godina.
+kazniće se za delo iz stava 1. zatvorom od šest meseci do pet godina, za delo iz stava 2. zatvorom od jedne do osam godina, a za delo iz stava 3. zatvorom od dve do deset godina.
 
 ###### Član 217 – Zelenaštvo
 
 <a id="cl217-st1"></a>(1) Ko za davanje novca ili drugih potrošnih stvari na zajam nekom licu primi ili ugovori za sebe ili drugog nesrazmernu imovinsku korist, iskorišćavajući teško imovinsko stanje, teške prilike, nuždu, lakomislenost ili nedovoljnu sposobnost za rasuđivanje oštećenog,
 
-<a id="cl217-st2"></a>kazniće se zatvorom do tri godine i novčanom kaznom.
+kazniće se zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl217-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za oštećenog ili je učinilac pribavio imovinsku korist u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl217-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za oštećenog ili je učinilac pribavio imovinsku korist u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl217-st4"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl217-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara ili je izvršeno od strane grupe,
+<a id="cl217-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara ili je izvršeno od strane grupe,
 
-<a id="cl217-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl217-st7"></a>(4) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
+<a id="cl217-st4"></a>(4) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
 
 ###### Član 218 – Protivpravno zauzimanje zemljišta
 
 <a id="cl218-st1"></a>(1) Ko protivpravno zauzme tuđe zemljište,
 
-<a id="cl218-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl218-st3"></a>(2) Ako je zauzeto zemljište deo zaštitne šume, nacionalnog parka ili drugog zemljišta sa posebnom namenom,
+<a id="cl218-st2"></a>(2) Ako je zauzeto zemljište deo zaštitne šume, nacionalnog parka ili drugog zemljišta sa posebnom namenom,
 
-<a id="cl218-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl218-st5"></a>(3) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
+<a id="cl218-st3"></a>(3) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
 
 ###### Član 219 – Protivpravno useljenje
 
 <a id="cl219-st1"></a>(1) Ko se neovlašćeno useli u tuđu zgradu, stan, poslovne ili druge prostorije,
 
-<a id="cl219-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl219-st3"></a>(2) Ako izrekne uslovnu osudu za delo iz stava 1. ovog člana, sud će naložiti obavezu učiniocu da u određenom roku napusti i isprazni prostorije u koje se neovlašćeno uselio.
+<a id="cl219-st2"></a>(2) Ako izrekne uslovnu osudu za delo iz stava 1. ovog člana, sud će naložiti obavezu učiniocu da u određenom roku napusti i isprazni prostorije u koje se neovlašćeno uselio.
 
-<a id="cl219-st4"></a>(3) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
+<a id="cl219-st3"></a>(3) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
 
 ###### Član 219a – Građenje bez građevinske dozvole
 
 <a id="cl219a-st1"></a>(1) Lice koje je izvođač radova ili odgovorno lice u pravnom licu koje je izvođač radova na objektu koji se gradi, odnosno koje izvodi radove na rekonstrukciji postojećeg objekta, bez građevinske dozvole,
 
-<a id="cl219a-st2"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl219a-st3"></a>(2) Lice koje je investitor ili odgovorno lice u pravnom licu koje je investitor objekta koji se gradi bez građevinske dozvole,
+<a id="cl219a-st2"></a>(2) Lice koje je investitor ili odgovorno lice u pravnom licu koje je investitor objekta koji se gradi bez građevinske dozvole,
 
-<a id="cl219a-st4"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl219a-st5"></a>(3) Kada je izdato rešenje o obustavi radova, a lice iz st. 1. i 2. ovog člana nastavi započetu gradnju,
+<a id="cl219a-st3"></a>(3) Kada je izdato rešenje o obustavi radova, a lice iz st. 1. i 2. ovog člana nastavi započetu gradnju,
 
-<a id="cl219a-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl219a-st7"></a>(4) Lice koje je kao odgovorni projektant, odnosno vršilac tehničke kontrole, suprotno propisima potpisalo konačan izveštaj o izvršenoj kontroli, kojim se konstatuje da na glavni projekat nema primedbi ili suprotno propisima stavilo pečat na glavni projekat da se projekat prihvata, ili suprotno propisima dalo izjavu kojom potvrđuje da je glavni projekat urađen u skladu sa lokacijskom dozvolom,
+<a id="cl219a-st4"></a>(4) Lice koje je kao odgovorni projektant, odnosno vršilac tehničke kontrole, suprotno propisima potpisalo konačan izveštaj o izvršenoj kontroli, kojim se konstatuje da na glavni projekat nema primedbi ili suprotno propisima stavilo pečat na glavni projekat da se projekat prihvata, ili suprotno propisima dalo izjavu kojom potvrđuje da je glavni projekat urađen u skladu sa lokacijskom dozvolom,
 
-<a id="cl219a-st8"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
 ###### Član 219b – Priključenje objekta koji je izgrađen bez građevinske dozvole
 
 <a id="cl219b-st1"></a>Lice koje priključi objekat ili odgovorno lice u pravnom licu koje dozvoli priključenje objekta, koji se gradi ili je izgrađen bez građevinske dozvole, na elektroenergetsku, termoenergetsku ili telekomunikacionu mrežu, vodovod i kanalizaciju,
 
-<a id="cl219b-st2"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
 ###### Član 220 – Oštećenje tuđih prava
 
 <a id="cl220-st1"></a>(1) Ko u nameri da osujeti ostvarenje prava na stvari otuđi, uništi, ošteti ili oduzme svoju stvar na kojoj drugi ima založno pravo ili pravo uživanja i time ga ošteti,
 
-<a id="cl220-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl220-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko u nameri da osujeti izmirenje poverioca u toku prinudnog izvršenja otuđi, uništi, ošteti ili sakrije delove svoje imovine i time ošteti poverioca.
+<a id="cl220-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko u nameri da osujeti izmirenje poverioca u toku prinudnog izvršenja otuđi, uništi, ošteti ili sakrije delove svoje imovine i time ošteti poverioca.
 
-<a id="cl220-st4"></a>(3) Za dela iz st. 1. i 2 ovog člana, ako su oštećeni građani, gonjenje se preduzima po privatnoj tužbi.
+<a id="cl220-st3"></a>(3) Za dela iz st. 1. i 2 ovog člana, ako su oštećeni građani, gonjenje se preduzima po privatnoj tužbi.
 
 ###### Član 221 – Prikrivanje
 
 <a id="cl221-st1"></a>(1) Ko stvar za koju zna da je pribavljena krivičnim delom ili ono što je za nju dobijeno prodajom ili zamenom prikriva, protura, kupuje, prima u zalogu ili na drugi način pribavlja,
 
-<a id="cl221-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine, s tim da kazna ne može biti veća od kazne propisane za delo kojim je stvar pribavljena.
+kazniće se novčanom kaznom ili zatvorom do tri godine, s tim da kazna ne može biti veća od kazne propisane za delo kojim je stvar pribavljena.
 
-<a id="cl221-st3"></a>(2) Ko delo iz stava 1. ovog člana učini, a mogao je i bio dužan da zna da je stvar pribavljena krivičnim delom,
+<a id="cl221-st2"></a>(2) Ko delo iz stava 1. ovog člana učini, a mogao je i bio dužan da zna da je stvar pribavljena krivičnim delom,
 
-<a id="cl221-st4"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl221-st5"></a>(3) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, zahteva naknadu za povraćaj stvari za koje zna ili je mogao ili bio dužan da zna da su pribavljene krivičnim delom, ukoliko time nisu ostvarena obeležja nekog drugog težeg krivičnog dela,
+<a id="cl221-st3"></a>(3) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, zahteva naknadu za povraćaj stvari za koje zna ili je mogao ili bio dužan da zna da su pribavljene krivičnim delom, ukoliko time nisu ostvarena obeležja nekog drugog težeg krivičnog dela,
 
-<a id="cl221-st6"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl221-st7"></a>(4) Ako se učinilac bavi vršenjem krivičnog dela iz st. 1. i 3. ovog člana ili je delo iz stava 1. ovog člana izvršeno od strane grupe ili prikrivena stvar predstavlja kulturno dobro od izuzetnog ili velikog značaja, odnosno dobro koje uživa prethodnu zaštitu ili prikrivena stvar predstavlja javni uređaj za vodu, kanalizaciju, toplotu, gas, električnu ili drugu energiju ili uređaje sistema javnog saobraćaja i veza, odnosno delove tih uređaja ili vrednost prikrivanih stvari prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl221-st4"></a>(4) Ako se učinilac bavi vršenjem krivičnog dela iz st. 1. i 3. ovog člana ili je delo iz stava 1. ovog člana izvršeno od strane grupe ili prikrivena stvar predstavlja kulturno dobro od izuzetnog ili velikog značaja, odnosno dobro koje uživa prethodnu zaštitu ili prikrivena stvar predstavlja javni uređaj za vodu, kanalizaciju, toplotu, gas, električnu ili drugu energiju ili uređaje sistema javnog saobraćaja i veza, odnosno delove tih uređaja ili vrednost prikrivanih stvari prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl221-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 221a – Neovlašćeno iznošenje i unošenje kulturnog dobra
 
 <a id="cl221a-st1"></a>(1) Ko iznese ili izveze u inostranstvo ili unese u Srbiju kulturno dobro ili dobro koje uživa prethodnu zaštitu, bez prethodnog odobrenja nadležnog organa,
 
-<a id="cl221a-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl221a-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno u odnosu na kulturno dobro od izuzetnog ili velikog značaja,
+<a id="cl221a-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno u odnosu na kulturno dobro od izuzetnog ili velikog značaja,
 
-<a id="cl221a-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 222 – Gonjenje u slučaju kada je učinilac u bliskom odnosu sa oštećenim
 
@@ -2617,163 +2647,163 @@ KRIVIČNI ZAKONIK
 
 <a id="cl223-st1"></a>(1) Ko u obavljanju privredne delatnosti, u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, dovede koga lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time ga navede da nešto učini ili ne učini na štetu imovine subjekta privrednog poslovanja za koje ili u kojem radi ili drugog pravnog lica,
 
-<a id="cl223-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl223-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili je naneta šteta koja prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl223-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili je naneta šteta koja prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl223-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl223-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili je naneta šteta koja prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl223-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili je naneta šteta koja prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl223-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
 
 ###### Član 223a – Prevara u osiguranju
 
 <a id="cl223a-st1"></a>(1) Ko u nameri da od društva za osiguranje naplati ugovorenu sumu, uništi, ošteti ili sakrije osiguranu stvar, pa zatim prijavi štetu,
 
-<a id="cl223a-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl223a-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko u nameri da od društva za osiguranje naplati ugovorenu sumu za slučaj telesnog oštećenja, telesne povrede ili narušenja zdravlja, prouzrokuje sebi takvo oštećenje, povredu ili narušenje zdravlja, pa zatim podnese zahtev osiguravajućem društvu.
+<a id="cl223a-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko u nameri da od društva za osiguranje naplati ugovorenu sumu za slučaj telesnog oštećenja, telesne povrede ili narušenja zdravlja, prouzrokuje sebi takvo oštećenje, povredu ili narušenje zdravlja, pa zatim podnese zahtev osiguravajućem društvu.
 
-<a id="cl223a-st4"></a>(3) Ako je delom iz st. 1. i 2. ovog člana pribavljenja imovinska korist ili je naneta šteta koja prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl223a-st3"></a>(3) Ako je delom iz st. 1. i 2. ovog člana pribavljenja imovinska korist ili je naneta šteta koja prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl223a-st5"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl223a-st6"></a>(4) Ako je delom iz st. 1. i 2. ovog člana pribavljenja imovinska korist ili je naneta šteta koja prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl223a-st4"></a>(4) Ako je delom iz st. 1. i 2. ovog člana pribavljenja imovinska korist ili je naneta šteta koja prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl223a-st7"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 224 – Pronevera u obavljanju privredne delatnosti
 
 <a id="cl224-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist prisvoji novac, hartije od vrednosti ili druge pokretne stvari koje su mu poverene na radu u subjektu privrednog poslovanja,
 
-<a id="cl224-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl224-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl224-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl224-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl224-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl224-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl224-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
 ###### Član 224a – Zloupotreba poverenja u obavljanju privredne delatnosti
 
 <a id="cl224a-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, prouzrokuje imovinsku štetu subjektu privrednog poslovanja čije imovinske interese zastupa ili o čijoj imovini se stara,
 
-<a id="cl224a-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl224a-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl224a-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl224a-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl224a-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl224a-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl224a-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 225 – Poreska utaja
 
 <a id="cl225-st1"></a>(1) Ko u nameri da on ili drugo lice potpuno ili delimično izbegne plaćanje poreza, doprinosa ili drugih propisanih dažbina, daje lažne podatke o stečenim prihodima, o predmetima ili drugim činjenicama koje su od uticaja na utvrđivanje ovakvih obaveza ili ko u istoj nameri, u slučaju obavezne prijave, ne prijavi stečeni prihod, odnosno predmete ili druge činjenice koje su od uticaja na utvrđivanje ovakvih obaveza ili ko u istoj nameri na drugi način prikriva podatke koji se odnose na utvrđivanje navedenih obaveza, a iznos obaveze čije se plaćanje izbegava prelazi milion dinara,
 
-<a id="cl225-st2"></a>kazniće se zatvorom od jedne do pet godina i novčanom kaznom.
+kazniće se zatvorom od jedne do pet godina i novčanom kaznom.
 
-<a id="cl225-st3"></a>(2) Ako iznos obaveze iz stava 1. ovog člana čije se plaćanje izbegava prelazi pet miliona dinara,
+<a id="cl225-st2"></a>(2) Ako iznos obaveze iz stava 1. ovog člana čije se plaćanje izbegava prelazi pet miliona dinara,
 
-<a id="cl225-st4"></a>učinilac će se kazniti zatvorom od dve do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do osam godina i novčanom kaznom.
 
-<a id="cl225-st5"></a>(3) Ako iznos obaveze iz stava 1. ovog člana čije se plaćanje izbegava prelazi petnaest miliona dinara,
+<a id="cl225-st3"></a>(3) Ako iznos obaveze iz stava 1. ovog člana čije se plaćanje izbegava prelazi petnaest miliona dinara,
 
-<a id="cl225-st6"></a>učinilac će se kazniti zatvorom od tri do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od tri do deset godina i novčanom kaznom.
 
 ###### Član 226 – Neuplaćivanje poreza po odbitku
 
 <a id="cl226-st1"></a>(1) Odgovorno lice u pravnom licu - poreskom placu, kao i preduzetnik – poreski platac koji, u nameri da izbegne plaćanje poreza po odbitku, doprinosa za obavezno socijalno osiguranje po odbitku ili drugih propisanih dažbina, ne uplati iznos koji je obračunat na ime poreza po odbitku, odnosno doprinosa za obavezno socijalno osiguranje po odbitku, na propisani uplatni račun javnih prihoda ili ne uplati druge propisane dažbine,
 
-<a id="cl226-st2"></a>kazniće se zatvorom do tri godine i novčanom kaznom.
+kazniće se zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl226-st3"></a>(2) Ako iznos obračunatog, a neuplaćenog poreza, odnosno doprinosa iz stava 1. ovog člana prelazi milion i petsto hiljada dinara,
+<a id="cl226-st2"></a>(2) Ako iznos obračunatog, a neuplaćenog poreza, odnosno doprinosa iz stava 1. ovog člana prelazi milion i petsto hiljada dinara,
 
-<a id="cl226-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl226-st5"></a>(3) Ako iznos obračunatog, a neuplaćenog poreza, odnosno doprinosa iz stava 1. ovog člana prelazi sedam miliona i petsto hiljada dinara,
+<a id="cl226-st3"></a>(3) Ako iznos obračunatog, a neuplaćenog poreza, odnosno doprinosa iz stava 1. ovog člana prelazi sedam miliona i petsto hiljada dinara,
 
-<a id="cl226-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do deset godina i novčanom kaznom.
 
 ###### Član 227 – Zloupotreba položaja odgovornog lica
 
 <a id="cl227-st1"></a>(1) Odgovorno lice koje iskorišćavanjem svog položaja ili ovlašćenja, prekoračenjem granica svog ovlašćenja ili nevršenjem svoje dužnosti pribavi sebi ili drugom fizičkom ili pravnom licu protivpravnu imovinsku korist ili drugom nanese imovinsku štetu, ukoliko time nisu ostvarena obeležja nekog drugog krivičnog dela,
 
-<a id="cl227-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl227-st3"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl227-st2"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl227-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl227-st5"></a>(3) Ako vrednost pribavljene imovinske koristi prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl227-st3"></a>(3) Ako vrednost pribavljene imovinske koristi prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl227-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 228 – Zloupotreba u vezi sa javnom nabavkom
 
 <a id="cl228-st1"></a>(1) Ko u vezi sa javnom nabavkom podnese ponudu zasnovanu na lažnim podacima, ili se protivno zakonu dogovara sa ostalim ponuđačima, ili preduzme druge protivpravne radnje u nameri da time utiče na donošenje odluka naručioca javne nabavke,
 
-<a id="cl228-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl228-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i lice koje u naručiocu javne nabavke iskorišćavanjem svog položaja ili ovlašćenja, prekoračenjem granice svog ovlašćenja, ili nevršenjem svoje dužnosti krši zakon ili druge propise o javnim nabavkama i time prouzrokuje štetu javnim sredstvima.
+<a id="cl228-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i lice koje u naručiocu javne nabavke iskorišćavanjem svog položaja ili ovlašćenja, prekoračenjem granice svog ovlašćenja, ili nevršenjem svoje dužnosti krši zakon ili druge propise o javnim nabavkama i time prouzrokuje štetu javnim sredstvima.
 
-<a id="cl228-st4"></a>(3) Ukoliko je delo iz st. 1. i 2. ovog člana učinjeno u vezi sa javnom nabavkom čija vrednost prelazi iznos od sto pedeset miliona dinara,
+<a id="cl228-st3"></a>(3) Ukoliko je delo iz st. 1. i 2. ovog člana učinjeno u vezi sa javnom nabavkom čija vrednost prelazi iznos od sto pedeset miliona dinara,
 
-<a id="cl228-st5"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
-<a id="cl228-st6"></a>(4) Učinilac iz stava 1. ovog člana koji dobrovoljno otkrije da se ponuda zasniva na lažnim podacima ili na nedozvoljenom dogovoru sa ostalim ponuđačima, ili da je preduzeo druge protivpravne radnje u nameri da utiče na donošenje odluka naručioca pre nego što on donese odluku o dodeli ugovora, može se osloboditi od kazne.
+<a id="cl228-st4"></a>(4) Učinilac iz stava 1. ovog člana koji dobrovoljno otkrije da se ponuda zasniva na lažnim podacima ili na nedozvoljenom dogovoru sa ostalim ponuđačima, ili da je preduzeo druge protivpravne radnje u nameri da utiče na donošenje odluka naručioca pre nego što on donese odluku o dodeli ugovora, može se osloboditi od kazne.
 
 ###### Član 228a – Zloupotreba u postupku privatizacije
 
 <a id="cl228a-st1"></a>(1) Ko u postupku privatizacije podnošenjem ponude zasnovane na lažnim podacima, ili dogovaranjem protivno zakonu sa drugim učesnicima u postupku privatizacije ili preduzimanjem druge protivpravne radnje utiče na tok postupka ili donošenje odluke organizacije nadležne za sprovođenje postupka privatizacije,
 
-<a id="cl228a-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl228a-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se službeno lice koje iskorišćavanjem svog položaja ili ovlašćenja, prekoračenjem granice svog ovlašćenja ili nevršenjem svoje dužnosti krši zakon ili druge propise o privatizaciji i time prouzrokuje štetu kapitalu ili umanji imovinu koja je predmet privatizacije.
+<a id="cl228a-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se službeno lice koje iskorišćavanjem svog položaja ili ovlašćenja, prekoračenjem granice svog ovlašćenja ili nevršenjem svoje dužnosti krši zakon ili druge propise o privatizaciji i time prouzrokuje štetu kapitalu ili umanji imovinu koja je predmet privatizacije.
 
-<a id="cl228a-st4"></a>(3) Ukoliko je delo iz st. 1. i 2. ovog člana učinjeno u vezi sa privatizacijom kapitala ili imovine čija procenjena vrednost prelazi iznos od trista miliona dinara,
+<a id="cl228a-st3"></a>(3) Ukoliko je delo iz st. 1. i 2. ovog člana učinjeno u vezi sa privatizacijom kapitala ili imovine čija procenjena vrednost prelazi iznos od trista miliona dinara,
 
-<a id="cl228a-st5"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
 ###### Član 229 – Zaključenje restriktivnog sporazuma
 
 <a id="cl229-st1"></a>(1) Ko u subjektu privrednog poslovanja zaključi restriktivni sporazum koji nije izuzet od zabrane u smislu zakona kojim se uređuje zaštita konkurencije, a kojim se određuju cene, ograničava proizvodnja ili prodaja, odnosno vrši podela tržišta,
 
-<a id="cl229-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl229-st3"></a>(2) Učinilac dela iz stava 1. ovog člana koji ispunjava uslove za oslobađanje od obaveze utvrđenom merom zaštite konkurencije u smislu zakona kojim se uređuje zaštita konkurencije, može se osloboditi od kazne.
+<a id="cl229-st2"></a>(2) Učinilac dela iz stava 1. ovog člana koji ispunjava uslove za oslobađanje od obaveze utvrđenom merom zaštite konkurencije u smislu zakona kojim se uređuje zaštita konkurencije, može se osloboditi od kazne.
 
 ###### Član 230 – Primanje mita u obavljanju privredne delatnosti
 
 <a id="cl230-st1"></a>(1) Ko pri obavljanju privredne delatnosti za sebe ili drugog, neposredno ili posredno, zahteva ili primi poklon ili drugu korist ili ko primi obećanje poklona ili druge koristi da zaključi ugovor ili postigne poslovni dogovor ili pruži uslugu ili da se uzdrži od takvog delovanja ili kršenjem drugih dužnosti u obavljanju privredne delatnosti na štetu ili u korist subjekta privrednog poslovanja ili drugog pravnog lica za koje ili u kojem radi ili drugog lica,
 
-<a id="cl230-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl230-st3"></a>(2) Učinilac dela iz stava 1. ovog člana koji, posle zaključenja ugovora ili postizanja poslovnog dogovora ili posle pružene usluge ili uzdržavanja od takvog delovanja, za sebe ili drugog zahteva ili primi poklon ili drugu korist ili prihvati obećanje poklona ili druge koristi,
+<a id="cl230-st2"></a>(2) Učinilac dela iz stava 1. ovog člana koji, posle zaključenja ugovora ili postizanja poslovnog dogovora ili posle pružene usluge ili uzdržavanja od takvog delovanja, za sebe ili drugog zahteva ili primi poklon ili drugu korist ili prihvati obećanje poklona ili druge koristi,
 
-<a id="cl230-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl230-st5"></a>(3) Primljeni poklon i imovinska korist oduzeće se.
+<a id="cl230-st3"></a>(3) Primljeni poklon i imovinska korist oduzeće se.
 
 ###### Član 231 – Davanje mita u obavljanju privredne delatnosti
 
 <a id="cl231-st1"></a>(1) Ko učini, ponudi ili obeća poklon ili drugu korist licu da ono pri obavljanju privredne delatnosti, zaključi ugovor ili postigne poslovni dogovor ili pruži uslugu ili se uzdrži od takvog delovanja ili krši druge dužnosti u obavljanju privredne delatnosti na štetu ili u korist subjekta privrednog poslovanja za koje ili u kojem radi ili na štetu ili u korist drugog pravnog ili fizičkog lica ili ko posreduje pri ovakvom davanju poklona ili druge koristi,
 
-<a id="cl231-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl231-st3"></a>(2) Učinilac dela iz stava 1. ovog člana koji je dao poklon ili drugu korist na zahtev lica da ono pri obavljanju privredne delatnosti zaključi ugovor, postigne poslovni dogovor, pruži uslugu ili krši dužnost, a delo je prijavio pre nego što je saznao da je ono otkriveno, može se osloboditi od kazne.
+<a id="cl231-st2"></a>(2) Učinilac dela iz stava 1. ovog člana koji je dao poklon ili drugu korist na zahtev lica da ono pri obavljanju privredne delatnosti zaključi ugovor, postigne poslovni dogovor, pruži uslugu ili krši dužnost, a delo je prijavio pre nego što je saznao da je ono otkriveno, može se osloboditi od kazne.
 
-<a id="cl231-st4"></a>(3) Dati poklon i imovinska korist oduzeće se.
+<a id="cl231-st3"></a>(3) Dati poklon i imovinska korist oduzeće se.
 
 ###### Član 232 – Prouzrokovanje stečaja
 
 <a id="cl232-st1"></a>Ko u subjektu privrednog poslovanja koji ima svojstvo pravnog lica, neracionalnim trošenjem sredstava ili njihovim otuđenjem u bescenje, prekomernim zaduživanjem, preuzimanjem nesrazmernih obaveza, lakomislenim zaključivanjem ugovora sa licima nesposobnim za plaćanje, propuštanjem blagovremenog ostvarivanja potraživanja, uništenjem ili prikrivanjem imovine ili drugim radnjama koje nisu u skladu sa savesnim poslovanjem prouzrokuje stečaj i time drugog ošteti,
 
-<a id="cl232-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 232a – Prouzrokovanje lažnog stečaja
 
@@ -2783,243 +2813,243 @@ KRIVIČNI ZAKONIK
 - 2) zaključi fiktivne ugovore o dugu ili prizna nepostojeća potraživanja;
 - 3) poslovne knjige koje je subjekt privrednog poslovanja obavezan da vodi po zakonu prikrije, uništi ili tako preinači da se iz njih ne mogu sagledati poslovni rezultati ili stanje sredstava ili obaveza ili ovo stanje sačinjavanjem lažnih isprava ili na drugi način prikaže takvim da se na osnovu njega može otvoriti stečaj,
 
-<a id="cl232a-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl232a-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za poverioca,
+<a id="cl232a-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za poverioca,
 
-<a id="cl232a-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 233 – Oštećenje poverilaca
 
 <a id="cl233-st1"></a>(1) Ko u subjektu privrednog poslovanja, znajući da je taj subjekt postao nesposoban za plaćanje, isplatom duga ili na drugi način stavi poverioca u povoljniji položaj i time znatno ošteti drugog poverioca,
 
-<a id="cl233-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl233-st3"></a>(2) Lice iz stava 1. ovog člana, koje znajući da je taj subjekt postao nesposoban za plaćanje, a u nameri da izigra ili ošteti poverioca prizna neistinito potraživanje, sastavi lažni ugovor ili nekom drugom prevarnom radnjom ošteti poverioca,
+<a id="cl233-st2"></a>(2) Lice iz stava 1. ovog člana, koje znajući da je taj subjekt postao nesposoban za plaćanje, a u nameri da izigra ili ošteti poverioca prizna neistinito potraživanje, sastavi lažni ugovor ili nekom drugom prevarnom radnjom ošteti poverioca,
 
-<a id="cl233-st4"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl233-st5"></a>(3) Ako je delom iz st. 1. i 2. ovog člana poveriocu prouzrokovana šteta velikih razmera ili ako je prema oštećenom zbog toga došlo do pokretanja postupka prinudnog poravnanja ili stečaja,
+<a id="cl233-st3"></a>(3) Ako je delom iz st. 1. i 2. ovog člana poveriocu prouzrokovana šteta velikih razmera ili ako je prema oštećenom zbog toga došlo do pokretanja postupka prinudnog poravnanja ili stečaja,
 
-<a id="cl233-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 234 – Nedozvoljena proizvodnja
 
 <a id="cl234-st1"></a>(1) Ko neovlašćeno proizvodi ili prerađuje robu za čiju je proizvodnju ili prerađivanje potrebno odobrenje nadležnog organa,
 
-<a id="cl234-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl234-st3"></a>(2) Ko proizvodi ili prerađuje robu čija je proizvodnja ili prerađivanje zabranjeno,
+<a id="cl234-st2"></a>(2) Ko proizvodi ili prerađuje robu čija je proizvodnja ili prerađivanje zabranjeno,
 
-<a id="cl234-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl234-st5"></a>(3) Roba i sredstva za proizvodnju ili prerađivanje oduzeće se.
+<a id="cl234-st3"></a>(3) Roba i sredstva za proizvodnju ili prerađivanje oduzeće se.
 
 ###### Član 235 – Nedozvoljena trgovina
 
 <a id="cl235-st1"></a>(1) Ko nemajući ovlašćenje za trgovinu, nabavi robu ili druge predmete u većoj vrednosti u svrhu prodaje, ili ko se neovlašćeno i u većem obimu bavi trgovinom ili posredovanjem u trgovini ili se bavi zastupanjem organizacija u unutrašnjem ili spoljnotrgovinskom prometu robe i usluga,
 
-<a id="cl235-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl235-st3"></a>(2) Ko se bavi prodajom robe čiju je proizvodnju neovlašćeno organizovao,
+<a id="cl235-st2"></a>(2) Ko se bavi prodajom robe čiju je proizvodnju neovlašćeno organizovao,
 
-<a id="cl235-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl235-st5"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko neovlašćeno prodaje, kupuje ili vrši razmenu robe ili predmeta čiji je promet zabranjen ili ograničen.
+<a id="cl235-st3"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko neovlašćeno prodaje, kupuje ili vrši razmenu robe ili predmeta čiji je promet zabranjen ili ograničen.
 
-<a id="cl235-st6"></a>(4) Ako je učinilac dela iz st. 1. do 3. ovog člana organizovao mrežu preprodavaca ili posrednika ili je pribavio imovinsku korist koja prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl235-st4"></a>(4) Ako je učinilac dela iz st. 1. do 3. ovog člana organizovao mrežu preprodavaca ili posrednika ili je pribavio imovinsku korist koja prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl235-st7"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl235-st8"></a>(5) Roba i predmeti nedozvoljene trgovine oduzeće se.
+<a id="cl235-st5"></a>(5) Roba i predmeti nedozvoljene trgovine oduzeće se.
 
 ###### Član 236 – Krijumčarenje
 
 <a id="cl236-st1"></a>(1) Ko se bavi prenošenjem robe preko carinske linije izbegavajući mere carinskog nadzora ili ko izbegavajući mere carinskog nadzora prenese robu preko carinske linije naoružan, u grupi ili uz upotrebu sile ili pretnje,
 
-<a id="cl236-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl236-st3"></a>(2) Ko se bavi prodajom, rasturanjem ili prikrivanjem neocarinjene robe ili organizuje mrežu preprodavaca ili posrednika za rasturanje takve robe,
+<a id="cl236-st2"></a>(2) Ko se bavi prodajom, rasturanjem ili prikrivanjem neocarinjene robe ili organizuje mrežu preprodavaca ili posrednika za rasturanje takve robe,
 
-<a id="cl236-st4"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl236-st5"></a>(3) Roba koja je predmet dela iz st. 1. i 2. ovog člana oduzeće se.
+<a id="cl236-st3"></a>(3) Roba koja je predmet dela iz st. 1. i 2. ovog člana oduzeće se.
 
-<a id="cl236-st6"></a>(4) Prevozno ili drugo sredstvo čija su tajna ili skrovita mesta iskorišćena za prenos robe koja je predmet dela iz stava 1. ovog člana ili koje je namenjeno za izvršenje tih krivičnih dela oduzeće se ako je vlasnik ili korisnik vozila to znao ili je mogao i bio dužan da zna.
+<a id="cl236-st4"></a>(4) Prevozno ili drugo sredstvo čija su tajna ili skrovita mesta iskorišćena za prenos robe koja je predmet dela iz stava 1. ovog člana ili koje je namenjeno za izvršenje tih krivičnih dela oduzeće se ako je vlasnik ili korisnik vozila to znao ili je mogao i bio dužan da zna.
 
 ###### Član 237 – Onemogućavanje vršenja kontrole
 
 <a id="cl237-st1"></a>Ko onemogući organu vršenja kontrole da izvrši uvid u poslovne knjige ili drugu dokumentaciju ili onemogući pregled predmeta, prostorija ili drugih objekata,
 
-<a id="cl237-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 238 – Neovlašćena upotreba tuđeg poslovnog imena i druge posebne oznake robe ili usluga
 
 <a id="cl238-st1"></a>(1) Ko se u nameri da obmane kupce ili korisnike usluga posluži tuđim poslovnim imenom, tuđom geografskom oznakom porekla, tuđim žigom ili tuđom drugom posebnom oznakom robe ili usluga ili unese pojedina obeležja ovih oznaka u svoje poslovno ime, svoju geografsku oznaku porekla, svoj žig ili u svoju drugu posebnu oznaku robe ili usluga,
 
-<a id="cl238-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl238-st3"></a>(2) Ko u svrhu prodaje u većoj količini ili vrednosti nabavlja, proizvodi, prerađuje, stavlja u promet, daje u zakup ili skladišti robu iz stava 1. ovog člana ili se bavi pružanjem usluga neovlašćeno koristeći tuđe oznake,
+<a id="cl238-st2"></a>(2) Ko u svrhu prodaje u većoj količini ili vrednosti nabavlja, proizvodi, prerađuje, stavlja u promet, daje u zakup ili skladišti robu iz stava 1. ovog člana ili se bavi pružanjem usluga neovlašćeno koristeći tuđe oznake,
 
-<a id="cl238-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl238-st5"></a>(3) Ako je učinilac iz stava 2. ovog člana organizovao mrežu preprodavaca ili posrednika ili je pribavio imovinsku korist koja prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl238-st3"></a>(3) Ako je učinilac iz stava 2. ovog člana organizovao mrežu preprodavaca ili posrednika ili je pribavio imovinsku korist koja prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl238-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl238-st7"></a>(4) Predmeti iz st. 1. do 3. ovog člana oduzeće se.
+<a id="cl238-st4"></a>(4) Predmeti iz st. 1. do 3. ovog člana oduzeće se.
 
 ###### Član 239 – Narušavanje poslovnog ugleda i kreditne sposobnosti
 
 <a id="cl239-st1"></a>(1) Ko u nameri narušavanja poslovnog ugleda ili kreditne sposobnosti drugog, iznosi o njemu neistinite podatke ili neistinito prikazuje njegovo poslovanje,
 
-<a id="cl239-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl239-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
+<a id="cl239-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
 
-<a id="cl239-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
-<a id="cl239-st5"></a>(3) Gonjenje za dela iz st. 1. i 2. ovog člana preduzima se po privatnoj tužbi.
+<a id="cl239-st3"></a>(3) Gonjenje za dela iz st. 1. i 2. ovog člana preduzima se po privatnoj tužbi.
 
 ###### Član 240 – Odavanje poslovne tajne
 
 <a id="cl240-st1"></a>(1) Ko neovlašćeno drugom saopšti, preda ili na drugi način učini dostupnim podatke koji predstavljaju poslovnu tajnu ili ko pribavlja takve podatke u nameri da ih preda nepozvanom licu,
 
-<a id="cl240-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl240-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz koristoljublja ili u pogledu naročito poverljivih podataka,
+<a id="cl240-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz koristoljublja ili u pogledu naročito poverljivih podataka,
 
-<a id="cl240-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
 
-<a id="cl240-st5"></a>(3) Ko delo iz stava 1. ovog člana učini iz nehata,
+<a id="cl240-st3"></a>(3) Ko delo iz stava 1. ovog člana učini iz nehata,
 
-<a id="cl240-st6"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl240-st7"></a>(4) Poslovnom tajnom smatraju se podaci i dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenom na osnovu zakona proglašeni poslovnom tajnom čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za subjekt privrednog poslovanja.
+<a id="cl240-st4"></a>(4) Poslovnom tajnom smatraju se podaci i dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenom na osnovu zakona proglašeni poslovnom tajnom čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za subjekt privrednog poslovanja.
 
 ###### Član 241 – Falsifikovanje novca
 
 <a id="cl241-st1"></a>(1) Ko napravi lažan novac u nameri da ga stavi u opticaj kao pravi ili ko u istoj nameri preinači pravi novac,
 
-<a id="cl241-st2"></a>kazniće se zatvorom od dve do dvanaest godina i novčanom kaznom.
+kazniće se zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-<a id="cl241-st3"></a>(2) Ko pribavlja lažan novac u nameri da ga stavi u opticaj kao pravi ili ko lažan novac stavlja u opticaj,
+<a id="cl241-st2"></a>(2) Ko pribavlja lažan novac u nameri da ga stavi u opticaj kao pravi ili ko lažan novac stavlja u opticaj,
 
-<a id="cl241-st4"></a>kazniće se zatvorom od jedne do deset godina i novčanom kaznom.
+kazniće se zatvorom od jedne do deset godina i novčanom kaznom.
 
-<a id="cl241-st5"></a>(3) Ako je delom iz st. 1. i 2. ovog člana napravljen, preinačen, stavljen u promet ili pribavljen lažan novac u iznosu koji prelazi milion i petsto hiljada dinara, odnosno odgovarajući iznos u stranom novcu,
+<a id="cl241-st3"></a>(3) Ako je delom iz st. 1. i 2. ovog člana napravljen, preinačen, stavljen u promet ili pribavljen lažan novac u iznosu koji prelazi milion i petsto hiljada dinara, odnosno odgovarajući iznos u stranom novcu,
 
-<a id="cl241-st6"></a>učinilac će se kazniti zatvorom od pet do petnaest godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od pet do petnaest godina i novčanom kaznom.
 
-<a id="cl241-st7"></a>(4) Ko lažan novac koji je primio kao pravi, pa saznavši da je lažan, stavi u opticaj ili ko zna da je načinjen lažan novac ili da je lažan novac stavljen u opticaj, pa to ne prijavi,
+<a id="cl241-st4"></a>(4) Ko lažan novac koji je primio kao pravi, pa saznavši da je lažan, stavi u opticaj ili ko zna da je načinjen lažan novac ili da je lažan novac stavljen u opticaj, pa to ne prijavi,
 
-<a id="cl241-st8"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl241-st9"></a>(5) Lažan novac oduzeće se.
+<a id="cl241-st5"></a>(5) Lažan novac oduzeće se.
 
 ###### Član 242 – Falsifikovanje hartija od vrednosti
 
 <a id="cl242-st1"></a>(1) Ko napravi lažne hartije od vrednosti ili preinači prave hartije od vrednosti u nameri da ih upotrebi kao prave ili da ih drugom da na upotrebu ili ko takve lažne hartije upotrebi kao prave ili ih u toj nameri pribavi,
 
-<a id="cl242-st2"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl242-st3"></a>(2) Ako ukupan iznos na koji glase falsifikovane hartije od vrednosti iz stava 1. ovog člana prelazi milion i petsto hiljada dinara,
+<a id="cl242-st2"></a>(2) Ako ukupan iznos na koji glase falsifikovane hartije od vrednosti iz stava 1. ovog člana prelazi milion i petsto hiljada dinara,
 
-<a id="cl242-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-<a id="cl242-st5"></a>(3) Ko lažne hartije od vrednosti koje je primio kao prave, pa saznavši da su lažne, stavi u promet,
+<a id="cl242-st3"></a>(3) Ko lažne hartije od vrednosti koje je primio kao prave, pa saznavši da su lažne, stavi u promet,
 
-<a id="cl242-st6"></a>kazniće se zatvorom do tri godine i novčanom kaznom.
+kazniće se zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl242-st7"></a>(4) Lažne hartije od vrednosti oduzeće se.
+<a id="cl242-st4"></a>(4) Lažne hartije od vrednosti oduzeće se.
 
 ###### Član 243 – Falsifikovanje i zloupotreba platnih kartica
 
 <a id="cl243-st1"></a>(1) Ko napravi lažnu platnu karticu ili ko preinači pravu platnu karticu u nameri da je upotrebi kao pravu ili ko takvu lažnu karticu upotrebi kao pravu,
 
-<a id="cl243-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl243-st3"></a>(2) Ako je učinilac dela iz stava 1. ovog člana upotrebom kartice pribavio protivpravnu imovinsku korist,
+<a id="cl243-st2"></a>(2) Ako je učinilac dela iz stava 1. ovog člana upotrebom kartice pribavio protivpravnu imovinsku korist,
 
-<a id="cl243-st4"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl243-st5"></a>(3) Ako je učinilac dela iz stava 1. ovog člana pribavio protivpravnu imovinsku korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl243-st3"></a>(3) Ako je učinilac dela iz stava 1. ovog člana pribavio protivpravnu imovinsku korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl243-st6"></a>kazniće se zatvorom od dve do dvanaest godina i novčanom kaznom.
+kazniće se zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-<a id="cl243-st7"></a>(4) Kaznom iz st. 2. i 3. ovog člana kazniće se i učinilac koji to delo učini neovlašćenom upotrebom tuđe kartice ili poverljivih podataka koji jedinstveno uređuju tu karticu u platnom prometu.
+<a id="cl243-st4"></a>(4) Kaznom iz st. 2. i 3. ovog člana kazniće se i učinilac koji to delo učini neovlašćenom upotrebom tuđe kartice ili poverljivih podataka koji jedinstveno uređuju tu karticu u platnom prometu.
 
-<a id="cl243-st8"></a>(5) Ko nabavi lažnu platnu karticu u nameri da je upotrebi kao pravu ili ko pribavlja podatke u nameri da ih iskoristi za pravljenje lažne platne kartice,
+<a id="cl243-st5"></a>(5) Ko nabavi lažnu platnu karticu u nameri da je upotrebi kao pravu ili ko pribavlja podatke u nameri da ih iskoristi za pravljenje lažne platne kartice,
 
-<a id="cl243-st9"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl243-st10"></a>(6) Lažne platne kartice oduzeće se.
+<a id="cl243-st6"></a>(6) Lažne platne kartice oduzeće se.
 
 ###### Član 244 – Falsifikovanje znakova za vrednost
 
 <a id="cl244-st1"></a>(1) Ko napravi lažne ili preinači prave znakove za vrednost u nameri da ih upotrebi kao prave ili da ih drugom da na upotrebu ili ko takve lažne znakove upotrebi kao prave ili ih u toj nameri pribavi,
 
-<a id="cl244-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl244-st3"></a>(2) Ako ukupna vrednost znakova iz stava 1. ovog člana prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl244-st2"></a>(2) Ako ukupna vrednost znakova iz stava 1. ovog člana prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl244-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl244-st5"></a>(3) Ko odstranjivanjem žiga kojim se znaci za vrednost poništavaju ili kojim drugim načinom ide za tim da radi ponovne upotrebe ovim znacima da izgled kao da nisu upotrebljeni ili ko upotrebljene znakove ponovo upotrebi ili proda kao da važe,
+<a id="cl244-st3"></a>(3) Ko odstranjivanjem žiga kojim se znaci za vrednost poništavaju ili kojim drugim načinom ide za tim da radi ponovne upotrebe ovim znacima da izgled kao da nisu upotrebljeni ili ko upotrebljene znakove ponovo upotrebi ili proda kao da važe,
 
-<a id="cl244-st6"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl244-st7"></a>(4) Lažni znakovi za vrednost oduzeće se.
+<a id="cl244-st4"></a>(4) Lažni znakovi za vrednost oduzeće se.
 
 ###### Član 244a – Falsifikovanje znakova, odnosno državnih žigova za obeležavanje robe, merila i predmeta od dragocenih metala
 
 <a id="cl244a-st1"></a>(1) Ko u nameri da ih upotrebi kao prave, napravi lažne pečate, žigove, marke ili druge znakove za obeležavanje domaće ili strane robe kojima se žigošu drvo, stoka ili kakva druga roba ili ko u istoj nameri takve prave znakove preinači ili ko takve lažne ili preinačene znakove upotrebi kao prave,
 
-<a id="cl244a-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl244a-st3"></a>(2) Ko u nameri da ih upotrebi kao prave napravi lažna uverenja o odobrenju tipa merila i uverenja o overavanju merila ili žigove i druge znakove usaglašenosti kojima se žigošu merila i predmeti od dragocenih metala u smislu propisa kojima se uređuju metrologija i kontrola predmeta od dragocenih metala ili ko u istoj nameri original uverenja ili prave državne žigove i druge znakove usaglašenosti preinači ili ko takva lažna ili preinačena uverenja ili državne žigove i druge znakove usaglašenosti upotrebi kao prave,
+<a id="cl244a-st2"></a>(2) Ko u nameri da ih upotrebi kao prave napravi lažna uverenja o odobrenju tipa merila i uverenja o overavanju merila ili žigove i druge znakove usaglašenosti kojima se žigošu merila i predmeti od dragocenih metala u smislu propisa kojima se uređuju metrologija i kontrola predmeta od dragocenih metala ili ko u istoj nameri original uverenja ili prave državne žigove i druge znakove usaglašenosti preinači ili ko takva lažna ili preinačena uverenja ili državne žigove i druge znakove usaglašenosti upotrebi kao prave,
 
-<a id="cl244a-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl244a-st5"></a>(3) Lažna uverenja, državni žigovi i znakovi, merila, kao i predmeti od dragocenih metala koji su lažno označeni, oduzeće se.
+<a id="cl244a-st3"></a>(3) Lažna uverenja, državni žigovi i znakovi, merila, kao i predmeti od dragocenih metala koji su lažno označeni, oduzeće se.
 
 ###### Član 244b – Pravljenje, nabavljanje i davanje drugom sredstava za falsifikovanje
 
 <a id="cl244b-st1"></a>(1) Ko pravi, nabavlja, prodaje ili daje drugom na upotrebu sredstva za pravljenje lažnog novca ili lažnih hartija od vrednosti,
 
-<a id="cl244b-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl244b-st3"></a>(2) Ko pravi, nabavlja, prodaje ili daje drugom na upotrebu sredstva za pravljenje lažnih platnih kartica ili lažnih znakova za vrednost,
+<a id="cl244b-st2"></a>(2) Ko pravi, nabavlja, prodaje ili daje drugom na upotrebu sredstva za pravljenje lažnih platnih kartica ili lažnih znakova za vrednost,
 
-<a id="cl244b-st4"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl244b-st5"></a>(3) Sredstva iz st. 1. i 2. ovog člana oduzeće se.
+<a id="cl244b-st3"></a>(3) Sredstva iz st. 1. i 2. ovog člana oduzeće se.
 
 ###### Član 245 – Pranje novca
 
 <a id="cl245-st1"></a>(1) Ko izvrši konverziju ili prenos imovine, sa znanjem da ta imovina potiče od kriminalne delatnosti, u nameri da se prikrije ili lažno prikaže nezakonito poreklo imovine, ili prikrije ili lažno prikaže činjenice o imovini sa znanjem da ta imovina potiče od kriminalne delatnosti, ili stekne, drži ili koristi imovinu sa znanjem, u trenutku prijema, da ta imovina potiče od kriminalne delatnosti,
 
-<a id="cl245-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl245-st3"></a>(2) Ako iznos novca ili imovine iz stava 1. ovog člana prelazi milion i petsto hiljada dinara,
+<a id="cl245-st2"></a>(2) Ako iznos novca ili imovine iz stava 1. ovog člana prelazi milion i petsto hiljada dinara,
 
-<a id="cl245-st4"></a>učinilac će se kazniti zatvorom od jedne do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do deset godina i novčanom kaznom.
 
-<a id="cl245-st5"></a>(3) Ko učini delo iz st. 1. i 2. ovog člana sa imovinom koju je sam pribavio kriminalnom delatnošću,
+<a id="cl245-st3"></a>(3) Ko učini delo iz st. 1. i 2. ovog člana sa imovinom koju je sam pribavio kriminalnom delatnošću,
 
-<a id="cl245-st6"></a>kazniće se kaznom propisanom u st. 1. i 2. ovog člana.
+kazniće se kaznom propisanom u st. 1. i 2. ovog člana.
 
-<a id="cl245-st7"></a>(4) Ko delo iz st. 1. i 2. ovog člana izvrši u grupi,
+<a id="cl245-st4"></a>(4) Ko delo iz st. 1. i 2. ovog člana izvrši u grupi,
 
-<a id="cl245-st8"></a>kazniće se zatvorom od dve do dvanaest godina i novčanom kaznom.
+kazniće se zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-<a id="cl245-st9"></a>(5) Ko učini delo iz st. 1. i 2. ovog člana, a mogao je i bio dužan da zna da novac ili imovina predstavljaju prihod ostvaren kriminalnom delatnošću,
+<a id="cl245-st5"></a>(5) Ko učini delo iz st. 1. i 2. ovog člana, a mogao je i bio dužan da zna da novac ili imovina predstavljaju prihod ostvaren kriminalnom delatnošću,
 
-<a id="cl245-st10"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl245-st11"></a>(6) Odgovorno lice u pravnom licu koje učini delo iz st. 1, 2. i 5. ovog člana, kazniće se kaznom propisanom za to delo, ako je znalo, odnosno moglo i bilo dužno da zna da novac ili imovina predstavljaju prihod ostvaren kriminalnom delatnošću.
+<a id="cl245-st6"></a>(6) Odgovorno lice u pravnom licu koje učini delo iz st. 1, 2. i 5. ovog člana, kazniće se kaznom propisanom za to delo, ako je znalo, odnosno moglo i bilo dužno da zna da novac ili imovina predstavljaju prihod ostvaren kriminalnom delatnošću.
 
-<a id="cl245-st12"></a>(7) Novac i imovina iz st. 1. do 6. ovog člana oduzeće se.
+<a id="cl245-st7"></a>(7) Novac i imovina iz st. 1. do 6. ovog člana oduzeće se.
 
 ### GLAVA DVADESET TREĆA: KRIVIČNA DELA PROTIV ZDRAVLJA LJUDI
 
@@ -3027,205 +3057,205 @@ KRIVIČNI ZAKONIK
 
 <a id="cl246-st1"></a>(1) Ko neovlašćeno proizvodi, prerađuje, prodaje ili nudi na prodaju ili ko radi prodaje kupuje, drži ili prenosi ili ko posreduje u prodaji ili kupovini ili na drugi način neovlašćeno stavlja u promet supstance ili preparate koji su proglašeni za opojne droge,
 
-<a id="cl246-st2"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl246-st3"></a>(2) Ko neovlašćeno uzgaja opijumski mak ili psihoaktivnu konoplju ili druge biljke iz kojih se dobija opojna droga ili koje same sadrže opojnu drogu,
+<a id="cl246-st2"></a>(2) Ko neovlašćeno uzgaja opijumski mak ili psihoaktivnu konoplju ili druge biljke iz kojih se dobija opojna droga ili koje same sadrže opojnu drogu,
 
-<a id="cl246-st4"></a>kazniće se zatvorom od dve do osam godina.
+kazniće se zatvorom od dve do osam godina.
 
-<a id="cl246-st5"></a>(3) Ako je delo iz stava 1. ovog člana izvršeno od strane grupe, ili je učinilac ovog dela organizovao mrežu preprodavaca ili posrednika,
+<a id="cl246-st3"></a>(3) Ako je delo iz stava 1. ovog člana izvršeno od strane grupe, ili je učinilac ovog dela organizovao mrežu preprodavaca ili posrednika,
 
-<a id="cl246-st6"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl246-st7"></a>(4) Kaznom iz stava 3. ovog člana kazniće se ko prodaje, nudi na prodaju ili bez naknade radi daljeg stavljanja u promet daje opojne droge maloletnom licu, duševno bolesnom licu, licu koje je privremeno duševno poremećeno, licu koje je teže duševno zaostalo ili licu koje se leči od zavisnosti od opojnih droga, ili ko stavlja u promet opojnu drogu pomešanu sa supstancom koja može dovesti do teškog narušavanja zdravlja, ili ko izvrši delo iz stava 1. ovog člana u ustanovi obrazovanja i vaspitanja ili u njenoj neposrednoj blizini ili ustanovi za izvršenje krivičnih sankcija ili u javnom lokalu ili na javnoj priredbi, ili ako delo iz st. 1. i 2. ovog člana učini službeno lice, lekar, socijalni radnik, sveštenik ili lice zaposleno u ustanovi obrazovanja i vaspitanja, iskorišćavanjem svog položaja ili ko za izvršenje tog dela koristi maloletno lice.
+<a id="cl246-st4"></a>(4) Kaznom iz stava 3. ovog člana kazniće se ko prodaje, nudi na prodaju ili bez naknade radi daljeg stavljanja u promet daje opojne droge maloletnom licu, duševno bolesnom licu, licu koje je privremeno duševno poremećeno, licu koje je teže duševno zaostalo ili licu koje se leči od zavisnosti od opojnih droga, ili ko stavlja u promet opojnu drogu pomešanu sa supstancom koja može dovesti do teškog narušavanja zdravlja, ili ko izvrši delo iz stava 1. ovog člana u ustanovi obrazovanja i vaspitanja ili u njenoj neposrednoj blizini ili ustanovi za izvršenje krivičnih sankcija ili u javnom lokalu ili na javnoj priredbi, ili ako delo iz st. 1. i 2. ovog člana učini službeno lice, lekar, socijalni radnik, sveštenik ili lice zaposleno u ustanovi obrazovanja i vaspitanja, iskorišćavanjem svog položaja ili ko za izvršenje tog dela koristi maloletno lice.
 
-<a id="cl246-st8"></a>(5) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl246-st5"></a>(5) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl246-st9"></a>učinilac će se kazniti zatvorom od najmanje deset godina.
+učinilac će se kazniti zatvorom od najmanje deset godina.
 
-<a id="cl246-st10"></a>(6) Učinilac dela iz st. 1. do 5. ovog člana koji otkrije od koga nabavlja opojnu drogu može se osloboditi od kazne.
+<a id="cl246-st6"></a>(6) Učinilac dela iz st. 1. do 5. ovog člana koji otkrije od koga nabavlja opojnu drogu može se osloboditi od kazne.
 
-<a id="cl246-st11"></a>(7) Ko neovlašćeno pravi, nabavlja, poseduje ili daje na upotrebu opremu, materijal ili supstance za koje zna da su namenjene za proizvodnju opojnih droga,
+<a id="cl246-st7"></a>(7) Ko neovlašćeno pravi, nabavlja, poseduje ili daje na upotrebu opremu, materijal ili supstance za koje zna da su namenjene za proizvodnju opojnih droga,
 
-<a id="cl246-st12"></a>kazniće se zatvorom od dve do osam godina.
+kazniće se zatvorom od dve do osam godina.
 
-<a id="cl246-st13"></a>(8) Opojne droge i sredstva za njihovu proizvodnju i preradu oduzeće se.
+<a id="cl246-st8"></a>(8) Opojne droge i sredstva za njihovu proizvodnju i preradu oduzeće se.
 
 ###### Član 246a – Neovlašćeno držanje opojnih droga
 
 <a id="cl246a-st1"></a>(1) Ko neovlašćeno drži u manjoj količini za sopstvenu upotrebu supstance ili preparate koji su proglašeni za opojne droge,
 
-<a id="cl246a-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine, a može se osloboditi od kazne.
+kazniće se novčanom kaznom ili zatvorom do tri godine, a može se osloboditi od kazne.
 
-<a id="cl246a-st3"></a>(2) Ko neovlašćeno drži u velikoj količini supstance ili preparate koji su proglašeni za opojne droge,
+<a id="cl246a-st2"></a>(2) Ko neovlašćeno drži u velikoj količini supstance ili preparate koji su proglašeni za opojne droge,
 
-<a id="cl246a-st4"></a>kazniće se zatvorom od tri do deset godina.
+kazniće se zatvorom od tri do deset godina.
 
-<a id="cl246a-st5"></a>(3) Učinilac dela iz st. 1. i 2. ovog člana koji otkrije od koga nabavlja opojnu drogu može se osloboditi od kazne.
+<a id="cl246a-st3"></a>(3) Učinilac dela iz st. 1. i 2. ovog člana koji otkrije od koga nabavlja opojnu drogu može se osloboditi od kazne.
 
-<a id="cl246a-st6"></a>(4) Ako je učiniocu krivičnog dela iz stava 2. ovog člana izrečena kazna zatvora, ta kazna ne može da se izvrši na način predviđen u članu 45. stav 3. ovog zakonika.
+<a id="cl246a-st4"></a>(4) Ako je učiniocu krivičnog dela iz stava 2. ovog člana izrečena kazna zatvora, ta kazna ne može da se izvrši na način predviđen u članu 45. stav 3. ovog zakonika.
 
-<a id="cl246a-st7"></a>(5) Opojne droge oduzeće se.
+<a id="cl246a-st5"></a>(5) Opojne droge oduzeće se.
 
 ###### Član 247 – Omogućavanje uživanja opojnih droga
 
 <a id="cl247-st1"></a>(1) Ko navodi drugog na uživanje opojne droge ili mu daje opojnu drogu da je uživa on ili drugo lice ili stavi na raspolaganje prostorije radi uživanja opojne droge ili na drugi način omogućuje drugom da uživa opojnu drogu,
 
-<a id="cl247-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl247-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu, duševno bolesnom licu, licu koje je privremeno duševno poremećeno, licu koje je teže duševno zaostalo ili licu koje se leči od zavisnosti od opojnih droga, ili prema više lica, ili ko to delo izvrši u ustanovi obrazovanja i vaspitanja ili u njenoj neposrednoj blizini ili ustanovi za izvršenje krivičnih sankcija ili u javnom lokalu ili na javnoj priredbi, ili ako to delo učini službeno lice, lekar, socijalni radnik, sveštenik ili lice zaposleno u ustanovi obrazovanja i vaspitanja, iskorišćavanjem svog položaja,
+<a id="cl247-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu, duševno bolesnom licu, licu koje je privremeno duševno poremećeno, licu koje je teže duševno zaostalo ili licu koje se leči od zavisnosti od opojnih droga, ili prema više lica, ili ko to delo izvrši u ustanovi obrazovanja i vaspitanja ili u njenoj neposrednoj blizini ili ustanovi za izvršenje krivičnih sankcija ili u javnom lokalu ili na javnoj priredbi, ili ako to delo učini službeno lice, lekar, socijalni radnik, sveštenik ili lice zaposleno u ustanovi obrazovanja i vaspitanja, iskorišćavanjem svog položaja,
 
-<a id="cl247-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl247-st5"></a>(3) Ako je usled izvršenja dela iz stava 1. ovog člana nastupila smrt nekog lica,
+<a id="cl247-st3"></a>(3) Ako je usled izvršenja dela iz stava 1. ovog člana nastupila smrt nekog lica,
 
-<a id="cl247-st6"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl247-st7"></a>(4) Opojne droge oduzeće se.
+<a id="cl247-st4"></a>(4) Opojne droge oduzeće se.
 
 ###### Član 248 – Nepostupanje po zdravstvenim propisima za vreme epidemije
 
 <a id="cl248-st1"></a>Ko za vreme epidemije kakve opasne zarazne bolesti ne postupa po propisima, odlukama ili naredbama kojima se određuju mere za njeno suzbijanje ili sprečavanje,
 
-<a id="cl248-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 249 – Prenošenje zarazne bolesti
 
 <a id="cl249-st1"></a>Ko ne postupa po propisima, odlukama ili naredbama za suzbijanje ili sprečavanje zaraznih bolesti, pa usled toga dođe do prenošenja zarazne bolesti,
 
-<a id="cl249-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 250 – Prenošenje infekcije HIV virusom
 
 <a id="cl250-st1"></a>(1) Ko svesno drugog dovede u opasnost od infekcije HIV virusom,
 
-<a id="cl250-st2"></a>kazniće se zatvorom do dve godine.
+kazniće se zatvorom do dve godine.
 
-<a id="cl250-st3"></a>(2) Ko se svesno ne pridržava propisa i mera koji se odnose na sprečavanje širenja HIV infekcije i time iz nehata dovede do prenošenja infekcije HIV virusom na drugo lice,
+<a id="cl250-st2"></a>(2) Ko se svesno ne pridržava propisa i mera koji se odnose na sprečavanje širenja HIV infekcije i time iz nehata dovede do prenošenja infekcije HIV virusom na drugo lice,
 
-<a id="cl250-st4"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl250-st5"></a>(3) Ko znajući da je zaražen HIV virusom svesno prenese na drugog tu infekciju,
+<a id="cl250-st3"></a>(3) Ko znajući da je zaražen HIV virusom svesno prenese na drugog tu infekciju,
 
-<a id="cl250-st6"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl250-st7"></a>(4) Ako je usled dela iz stav 3. ovog člana nastupila smrt zaraženog lica,
+<a id="cl250-st4"></a>(4) Ako je usled dela iz stav 3. ovog člana nastupila smrt zaraženog lica,
 
-<a id="cl250-st8"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl250-st9"></a>(5) Ako je delo iz st. 3. i 4. ovog člana učinjeno iz nehata,
+<a id="cl250-st5"></a>(5) Ako je delo iz st. 3. i 4. ovog člana učinjeno iz nehata,
 
-<a id="cl250-st10"></a>učinilac će se kazniti za delo iz stava 3. zatvorom do tri godine, a za delo iz stava 4. zatvorom od šest meseci do pet godina.
+učinilac će se kazniti za delo iz stava 3. zatvorom do tri godine, a za delo iz stava 4. zatvorom od šest meseci do pet godina.
 
 ###### Član 251 – Nesavesno pružanje lekarske pomoći
 
 <a id="cl251-st1"></a>(1) Lekar koji pri pružanju lekarske pomoći primeni očigledno nepodobno sredstvo ili očigledno nepodoban način lečenja ili ne primeni odgovarajuće higijenske mere ili uopšte očigledno nesavesno postupa i time prouzrokuje pogoršanje zdravstvenog stanja nekog lica,
 
-<a id="cl251-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl251-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i drugi zdravstveni radnik koji pri pružanju medicinske pomoći ili nege ili pri vršenju druge zdravstvene delatnosti očigledno nesavesno postupa i time prouzrokuje pogoršanje zdravstvenog stanja nekog lica.
+<a id="cl251-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i drugi zdravstveni radnik koji pri pružanju medicinske pomoći ili nege ili pri vršenju druge zdravstvene delatnosti očigledno nesavesno postupa i time prouzrokuje pogoršanje zdravstvenog stanja nekog lica.
 
-<a id="cl251-st4"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl251-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl251-st5"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 252 – Protivpravno vršenje medicinskih eksperimenata i ispitivanje leka
 
 <a id="cl252-st1"></a>(1) Ko protivno propisima na ljudima vrši medicinske ili druge slične eksperimente,
 
-<a id="cl252-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl252-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko vrši kloniranje ljudi ili vrši eksperimente u tom cilju.
+<a id="cl252-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko vrši kloniranje ljudi ili vrši eksperimente u tom cilju.
 
-<a id="cl252-st4"></a>(3) Ko protivno propisima vrši kliničko ispitivanje leka,
+<a id="cl252-st3"></a>(3) Ko protivno propisima vrši kliničko ispitivanje leka,
 
-<a id="cl252-st5"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 253 – Neukazivanje lekarske pomoći
 
 <a id="cl253-st1"></a>(1) Lekar koji protivno svojoj dužnosti odbije da ukaže lekarsku pomoć licu kojem je takva pomoć potrebna, a koje se nalazi u neposrednoj opasnosti za život ili opasnosti nastupanja teške telesne povrede ili teškog narušavanja zdravlja,
 
-<a id="cl253-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl253-st3"></a>(2) Ako usled dela iz stava 1. ovog člana lice kojem nije ukazana lekarska pomoć bude teško telesno povređeno ili mu zdravlje bude teško narušeno,
+<a id="cl253-st2"></a>(2) Ako usled dela iz stava 1. ovog člana lice kojem nije ukazana lekarska pomoć bude teško telesno povređeno ili mu zdravlje bude teško narušeno,
 
-<a id="cl253-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl253-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt lica kome nije ukazana lekarska pomoć,
+<a id="cl253-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt lica kome nije ukazana lekarska pomoć,
 
-<a id="cl253-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 254 – Nadrilekarstvo i nadriapotekarstvo
 
 <a id="cl254-st1"></a>(1) Ko se bez odgovarajuće stručne spreme bavi lečenjem ili pružanjem drugih medicinskih usluga,
 
-<a id="cl254-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl254-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko se bez odgovarajuće stručne spreme bavi spravljanjem ili izdavanjem lekova.
+<a id="cl254-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko se bez odgovarajuće stručne spreme bavi spravljanjem ili izdavanjem lekova.
 
 ###### Član 255 – Nesavesno postupanje pri spravljanju i izdavanju lekova
 
 <a id="cl255-st1"></a>(1) Lice ovlašćeno za izdavanje lekova za upotrebu u medicini koje izda drugi lek umesto propisanog ili zahtevanog leka, ako zamena nije dozvoljena ili koje ne napravi lek u propisanoj razmeri ili količini ili koje očigledno nesavesno postupa pri izdavanju lekova i time prouzrokuje pogoršanje zdravstvenog stanja nekog lica,
 
-<a id="cl255-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl255-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl255-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl255-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 256 – Proizvodnja i stavljanje u promet škodljivih proizvoda
 
 <a id="cl256-st1"></a>(1) Ko proizvodi radi prodaje, prodaje ili stavlja u promet škodljive životne namirnice, jelo ili piće, lek ili medicinsko sredstvo ili druge škodljive proizvode,
 
-<a id="cl256-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl256-st3"></a>(2) Ko životne namirnice, jelo ili piće, lek ili medicinsko sredstvo stavlja u promet bez izvršenog pregleda od strane ovlašćenog lica kad je taj pregled propisima predviđen, ili ih stavlja u promet pošto im je istekao rok upotrebe,
+<a id="cl256-st2"></a>(2) Ko životne namirnice, jelo ili piće, lek ili medicinsko sredstvo stavlja u promet bez izvršenog pregleda od strane ovlašćenog lica kad je taj pregled propisima predviđen, ili ih stavlja u promet pošto im je istekao rok upotrebe,
 
-<a id="cl256-st4"></a>kazniće se zatvorom do tri godine i novčanom kaznom.
+kazniće se zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl256-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl256-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl256-st6"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl256-st7"></a>(4) Proizvodi iz st. 1. i 2. ovog člana oduzeće se.
+<a id="cl256-st4"></a>(4) Proizvodi iz st. 1. i 2. ovog člana oduzeće se.
 
 ###### Član 257 – Nesavesno vršenje pregleda životnih namirnica
 
 <a id="cl257-st1"></a>(1) Ovlašćeno lice koje nesavesno izvrši pregled stoke za klanje, mesa namenjenog za ishranu i drugih životnih namirnica ili protivno propisima ne izvrši pregled i time omogući da se stavi u promet meso ili druga životna namirnica škodljiva za zdravlje ljudi,
 
-<a id="cl257-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl257-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl257-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl257-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 258 – Zagađivanje vode za piće i životnih namirnica
 
 <a id="cl258-st1"></a>(1) Ko kakvom škodljivom materijom zagadi vodu koja ljudima služi za piće ili životne namirnice,
 
-<a id="cl258-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl258-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl258-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl258-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 259 – Teška dela protiv zdravlja ljudi
 
 <a id="cl259-st1"></a>(1) Ako usled dela iz čl. 249, 251. st. 1. i 2, 252, 254, 255. stav 1, 256. st. 1. i 2, 257. stav 1. i 258. stav 1. ovog zakonika, neko lice bude teško telesno povređeno ili mu zdravlje bude teško narušeno,
 
-<a id="cl259-st2"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl259-st3"></a>(2) Ako je usled dela iz čl. 249, 251. st. 1. i 2, 252, 254, 255. stav 1, 256. st. 1. i 2, 257. stav 1. i 258. stav 1. ovog zakonika nastupila smrt jednog ili više lica,
+<a id="cl259-st2"></a>(2) Ako je usled dela iz čl. 249, 251. st. 1. i 2, 252, 254, 255. stav 1, 256. st. 1. i 2, 257. stav 1. i 258. stav 1. ovog zakonika nastupila smrt jednog ili više lica,
 
-<a id="cl259-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl259-st5"></a>(3) Ako usled dela iz čl. 251. stav 3, 255. stav 2, 256. stav 3, 257. stav 2. i 258. stav 2. ovog zakonika neko lice bude teško telesno povređeno ili mu zdravlje bude teško narušeno,
+<a id="cl259-st3"></a>(3) Ako usled dela iz čl. 251. stav 3, 255. stav 2, 256. stav 3, 257. stav 2. i 258. stav 2. ovog zakonika neko lice bude teško telesno povređeno ili mu zdravlje bude teško narušeno,
 
-<a id="cl259-st6"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl259-st7"></a>(4) Ako je usled dela iz čl. 251. stav 3, 255. stav 2, 256. stav 3, 257. stav 2. i 258. stav 2. ovog zakonika nastupila smrt,
+<a id="cl259-st4"></a>(4) Ako je usled dela iz čl. 251. stav 3, 255. stav 2, 256. stav 3, 257. stav 2. i 258. stav 2. ovog zakonika nastupila smrt,
 
-<a id="cl259-st8"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ### GLAVA DVADESET ČETVRTA: KRIVIČNA DELA PROTIV ŽIVOTNE SREDINE
 
@@ -3233,263 +3263,263 @@ KRIVIČNI ZAKONIK
 
 <a id="cl260-st1"></a>(1) Ko kršeći propise o zaštiti, očuvanju i unapređenju životne sredine zagadi vazduh, vodu ili zemljište u većoj meri ili na širem prostoru,
 
-<a id="cl260-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl260-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl260-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl260-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl260-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
+<a id="cl260-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
 
-<a id="cl260-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl260-st7"></a>(4) Ako je usled dela iz stava 2. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
+<a id="cl260-st4"></a>(4) Ako je usled dela iz stava 2. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
 
-<a id="cl260-st8"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl260-st9"></a>(5) Ako izrekne uslovnu osudu za dela iz st. 1. i 4. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
+<a id="cl260-st5"></a>(5) Ako izrekne uslovnu osudu za dela iz st. 1. i 4. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
 
 ###### Član 261 – Nepreduzimanje mera zaštite životne sredine
 
 <a id="cl261-st1"></a>(1) Službeno ili odgovorno lice koje ne preduzme propisane mere zaštite životne sredine, ili ne postupi po odluci nadležnog organa o preduzimanju mera zaštite životne sredine,
 
-<a id="cl261-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl261-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl261-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl261-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl261-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana došlo do zagađenja životne sredine, učinilac će se kazniti za krivično delo iz člana 260. ovog zakonika.
+<a id="cl261-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana došlo do zagađenja životne sredine, učinilac će se kazniti za krivično delo iz člana 260. ovog zakonika.
 
-<a id="cl261-st6"></a>(4) Ako izrekne uslovnu osudu za dela iz st. 1. i 2. ovog člana, sud može naložiti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
+<a id="cl261-st4"></a>(4) Ako izrekne uslovnu osudu za dela iz st. 1. i 2. ovog člana, sud može naložiti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
 
 ###### Član 262 – Protivpravna izgradnja i stavljanje u pogon objekata i postrojenja koja zagađuju životnu sredinu
 
 <a id="cl262-st1"></a>(1) Službeno ili odgovorno lice koje protivno propisima o zaštiti, očuvanju i unapređenju životne sredine dozvoli izgradnju, stavljanje u pogon ili upotrebu objekata ili postrojenja ili primenu tehnologije kojima se u većoj meri ili na širem prostoru zagađuje životna sredina,
 
-<a id="cl262-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl262-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do uništenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
+<a id="cl262-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do uništenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
 
-<a id="cl262-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl262-st5"></a>(3) Ako izrekne uslovnu osudu za dela iz st. 1. i 2. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
+<a id="cl262-st3"></a>(3) Ako izrekne uslovnu osudu za dela iz st. 1. i 2. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
 
 ###### Član 263 – Oštećenje objekata i uređaja za zaštitu životne sredine
 
 <a id="cl263-st1"></a>(1) Ko ošteti, uništi, ukloni ili na drugi način učini neupotrebljivim objekte ili uređaje za zaštitu životne sredine,
 
-<a id="cl263-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl263-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl263-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl263-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl263-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana došlo do zagađenja vazduha, vode ili zemljišta u većoj meri ili na širem prostoru,
+<a id="cl263-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana došlo do zagađenja vazduha, vode ili zemljišta u većoj meri ili na širem prostoru,
 
-<a id="cl263-st6"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl263-st7"></a>(4) Ako je usled dela iz stava 2. ovog člana došlo do zagađenja vazduha, vode ili zemljišta u većoj meri ili na širem prostoru,
+<a id="cl263-st4"></a>(4) Ako je usled dela iz stava 2. ovog člana došlo do zagađenja vazduha, vode ili zemljišta u većoj meri ili na širem prostoru,
 
-<a id="cl263-st8"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl263-st9"></a>(5) Ako je usled dela iz st. 1. i 3. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
+<a id="cl263-st5"></a>(5) Ako je usled dela iz st. 1. i 3. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
 
-<a id="cl263-st10"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl263-st11"></a>(6) Ako je usled dela iz st. 2. i 4. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
+<a id="cl263-st6"></a>(6) Ako je usled dela iz st. 2. i 4. ovog člana došlo do uništenja ili oštećenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
 
-<a id="cl263-st12"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl263-st13"></a>(7) Ako izrekne uslovnu osudu za dela iz st. 1. do 6. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
+<a id="cl263-st7"></a>(7) Ako izrekne uslovnu osudu za dela iz st. 1. do 6. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite, očuvanja i unapređenja životne sredine.
 
 ###### Član 264 – Oštećenje životne sredine
 
 <a id="cl264-st1"></a>(1) Ko kršeći propise, iskorišćavanjem prirodnih bogatstava, izgradnjom objekata, izvođenjem kakvih radova ili na drugi način izazove oštećenje životne sredine u većoj meri ili na širem prostoru,
 
-<a id="cl264-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl264-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl264-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl264-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl264-st5"></a>(3) Ako izrekne uslovnu osudu za dela iz st. 1. i 2. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene mere u cilju otklanjanja štetnih posledica po životnu sredinu.
+<a id="cl264-st3"></a>(3) Ako izrekne uslovnu osudu za dela iz st. 1. i 2. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene mere u cilju otklanjanja štetnih posledica po životnu sredinu.
 
 ###### Član 265 – Uništenje, oštećenje, iznošenje u inostranstvo i unošenje u Srbiju zaštićenog prirodnog dobra
 
 <a id="cl265-st1"></a>(1) Ko uništi ili ošteti posebno zaštićeno prirodno dobro,
 
-<a id="cl265-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl265-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl265-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl265-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
+učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl265-st5"></a>(3) Ko protivno propisima izveze ili iznese u inostranstvo strogo zaštićenu, odnosno zaštićenu vrstu biljaka ili životinja ili uveze ili unese u Srbiju stranu vrstu biljaka ili životinja zaštićenu međunarodnim ugovorima i dokumentima,
+<a id="cl265-st3"></a>(3) Ko protivno propisima izveze ili iznese u inostranstvo strogo zaštićenu, odnosno zaštićenu vrstu biljaka ili životinja ili uveze ili unese u Srbiju stranu vrstu biljaka ili životinja zaštićenu međunarodnim ugovorima i dokumentima,
 
-<a id="cl265-st6"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl265-st7"></a>(4) Za pokušaj dela iz stava 3. ovog člana će se kazniti.
+<a id="cl265-st4"></a>(4) Za pokušaj dela iz stava 3. ovog člana će se kazniti.
 
-<a id="cl265-st8"></a>(5) Strogo zaštićena ili zaštićena vrsta biljaka ili životinja iz stava 3. ovog člana oduzeće se.
+<a id="cl265-st5"></a>(5) Strogo zaštićena ili zaštićena vrsta biljaka ili životinja iz stava 3. ovog člana oduzeće se.
 
 ###### Član 266 – Unošenje opasnih materija u Srbiju i nedozvoljeno prerađivanje, odlaganje i skladištenje opasnih materija
 
 <a id="cl266-st1"></a>(1) Ko protivno propisima unese u Srbiju radioaktivne ili druge opasne materije ili opasne otpatke, ili ko prevozi, prerađuje, odlaže, sakuplja ili skladišti takve materije ili otpatke,
 
-<a id="cl266-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl266-st3"></a>(2) Ko zloupotrebom svog službenog položaja ili ovlašćenja dozvoli ili omogući da se u Srbiju unesu materije ili otpatci iz stava 1. ovog člana, ili omogući da se takve materije ili otpatci prevoze, prerađuju, odlažu, sakupljaju ili skladište,
+<a id="cl266-st2"></a>(2) Ko zloupotrebom svog službenog položaja ili ovlašćenja dozvoli ili omogući da se u Srbiju unesu materije ili otpatci iz stava 1. ovog člana, ili omogući da se takve materije ili otpatci prevoze, prerađuju, odlažu, sakupljaju ili skladište,
 
-<a id="cl266-st4"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl266-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana došlo do uništenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
+<a id="cl266-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana došlo do uništenja životinjskog ili biljnog sveta velikih razmera ili do zagađenja životne sredine u toj meri da su za njegovo otklanjanje potrebni duže vreme ili veliki troškovi,
 
-<a id="cl266-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do deset godina i novčanom kaznom.
 
-<a id="cl266-st7"></a>(4) Ako izrekne uslovnu osudu za dela iz st. 1. do 3. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite od jonizujućih zračenja ili druge propisane mere zaštite.
+<a id="cl266-st4"></a>(4) Ako izrekne uslovnu osudu za dela iz st. 1. do 3. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku preduzme određene propisane mere zaštite od jonizujućih zračenja ili druge propisane mere zaštite.
 
-<a id="cl266-st8"></a>(5) Ko organizuje vršenje dela iz stava 1. ovog člana,
+<a id="cl266-st5"></a>(5) Ko organizuje vršenje dela iz stava 1. ovog člana,
 
-<a id="cl266-st9"></a>kazniće se zatvorom od tri do deset godina i novčanom kaznom.
+kazniće se zatvorom od tri do deset godina i novčanom kaznom.
 
 ###### Član 267 – Nedozvoljena izgradnja nuklearnih postrojenja
 
 <a id="cl267-st1"></a>Ko protivno propisima odobri ili pristupi izgradnji nuklearne elektrane, postrojenja za proizvodnju nuklearnog goriva ili postrojenja za preradu isluženog nuklearnog otpada,
 
-<a id="cl267-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 268 – Povreda prava na informisanje o stanju životne sredine
 
 <a id="cl268-st1"></a>Ko protivno propisima uskrati podatke ili da neistinite podatke o stanju životne sredine i pojavama koji su neophodni za procenu opasnosti po životnu sredinu i preduzimanje mera zaštite života i zdravlja ljudi,
 
-<a id="cl268-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 269 – Ubijanje i zlostavljanje životinja
 
 <a id="cl269-st1"></a>(1) Ko kršeći propise ubije, povredi, muči ili na drugi način zlostavlja životinju,
 
-<a id="cl269-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl269-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do ubijanja, mučenja ili povređivanja većeg broja životinja, ili je delo učinjeno u odnosu na životinju koja pripada posebno zaštićenim životinjskim vrstama,
+<a id="cl269-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do ubijanja, mučenja ili povređivanja većeg broja životinja, ili je delo učinjeno u odnosu na životinju koja pripada posebno zaštićenim životinjskim vrstama,
 
-<a id="cl269-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl269-st5"></a>(3) Ko iz koristoljublja organizuje, finansira ili je domaćin borbe između životinja iste ili različite vrste ili ko organizuje ili učestvuje u klađenju na ovakvim borbama,
+<a id="cl269-st3"></a>(3) Ko iz koristoljublja organizuje, finansira ili je domaćin borbe između životinja iste ili različite vrste ili ko organizuje ili učestvuje u klađenju na ovakvim borbama,
 
-<a id="cl269-st6"></a>kazniće se zatvorom od šest meseci do tri godine i novčanom kaznom.
+kazniće se zatvorom od šest meseci do tri godine i novčanom kaznom.
 
 ###### Član 270 – Prenošenje zaraznih bolesti kod životinja i biljaka
 
 <a id="cl270-st1"></a>(1) Ko za vreme epidemije neke bolesti životinja koja može ugroziti stočarstvo ne postupa po propisima, odlukama ili naredbama kojima se određuju mere za suzbijanje ili sprečavanje bolesti,
 
-<a id="cl270-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl270-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko za vreme postojanja opasnosti od bolesti i štetočina koje mogu ugroziti biljni svet ne postupa po propisima, odlukama ili naredbama kojima se određuju mere za suzbijanje ili sprečavanje bolesti odnosno štetočina.
+<a id="cl270-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko za vreme postojanja opasnosti od bolesti i štetočina koje mogu ugroziti biljni svet ne postupa po propisima, odlukama ili naredbama kojima se određuju mere za suzbijanje ili sprečavanje bolesti odnosno štetočina.
 
-<a id="cl270-st4"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupilo uginuće životinja, uništenje biljaka ili druga znatna šteta,
+<a id="cl270-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupilo uginuće životinja, uništenje biljaka ili druga znatna šteta,
 
-<a id="cl270-st5"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl270-st6"></a>(4) Ako je delo iz st. 1. do 3. ovog člana učinjeno iz nehata,
+<a id="cl270-st4"></a>(4) Ako je delo iz st. 1. do 3. ovog člana učinjeno iz nehata,
 
-<a id="cl270-st7"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 271 – Nesavesno pružanje veterinarske pomoći
 
 <a id="cl271-st1"></a>(1) Veterinar ili ovlašćeni veterinarski radnik koji pri pružanju veterinarske pomoći prepiše ili primeni očigledno nepodobno sredstvo ili očigledno nepodoban način lečenja ili uopšte nesavesno postupa pri lečenju životinja i time prouzrokuje uginuće životinja ili drugu znatnu štetu,
 
-<a id="cl271-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl271-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl271-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl271-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
+učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
 
 ###### Član 272 – Proizvodnja štetnih sredstava za lečenje životinja
 
 <a id="cl272-st1"></a>(1) Ko proizvodi radi prodaje ili stavlja u promet sredstva za lečenje ili za sprečavanje zaraze kod životinja koja su opasna za njihov život ili zdravlje,
 
-<a id="cl272-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl272-st3"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovano uginuće životinja ili druga znatna šteta,
+<a id="cl272-st2"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovano uginuće životinja ili druga znatna šteta,
 
-<a id="cl272-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl272-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl272-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl272-st6"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
+učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
 
 ###### Član 273 – Zagađivanje hrane i vode za ishranu, odnosno napajanje životinja
 
 <a id="cl273-st1"></a>(1) Ko kakvom škodljivom materijom zagadi hranu ili vodu koje služe za ishranu ili napajanje životinja i time dovede u opasnost njihov život ili zdravlje,
 
-<a id="cl273-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl273-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko kakvom škodljivom materijom zagadi vodu u ribnjaku, jezeru, reci ili kanalu ili poribljavanjem iz zaraženih voda prouzrokuje opasnost za opstanak riba ili drugih vodenih životinja.
+<a id="cl273-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko kakvom škodljivom materijom zagadi vodu u ribnjaku, jezeru, reci ili kanalu ili poribljavanjem iz zaraženih voda prouzrokuje opasnost za opstanak riba ili drugih vodenih životinja.
 
-<a id="cl273-st4"></a>(3) Ako je delom iz st. 1. i 2. ovog člana prouzrokovano uginuće životinja ili druga znatna šteta,
+<a id="cl273-st3"></a>(3) Ako je delom iz st. 1. i 2. ovog člana prouzrokovano uginuće životinja ili druga znatna šteta,
 
-<a id="cl273-st5"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl273-st6"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl273-st4"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl273-st7"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
+učinilac će se kazniti novčanom kaznom ili zatvorom do šest meseci.
 
 ###### Član 274 – Pustošenje šuma
 
 <a id="cl274-st1"></a>(1) Ko protivno propisima ili naredbama nadležnih organa vrši seču ili krčenje šume, ili ko oštećuje stabla ili na drugi način pustoši šume ili obori jedno ili više stabala u parku, drvoredu ili na drugom mestu gde seča nije dozvoljena,
 
-<a id="cl274-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl274-st3"></a>(2) Ko delo iz stava 1. ovog člana izvrši u zaštićenoj šumi, nacionalnom parku ili u drugoj šumi sa posebnom namenom,
+<a id="cl274-st2"></a>(2) Ko delo iz stava 1. ovog člana izvrši u zaštićenoj šumi, nacionalnom parku ili u drugoj šumi sa posebnom namenom,
 
-<a id="cl274-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 275 – Šumska krađa
 
 <a id="cl275-st1"></a>(1) Ko radi krađe obori u šumi, parku ili drvoredu jedno ili više stabala, a količina oborenog drveta je veća od jednog kubnog metra,
 
-<a id="cl275-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl275-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno u nameri da se oboreno drvo proda, ili ako je količina oborenog drveta veća od pet kubnih metara ili ako je delo izvršeno u zaštićenoj šumi, nacionalnom parku ili drugoj šumi sa posebnom namenom,
+<a id="cl275-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno u nameri da se oboreno drvo proda, ili ako je količina oborenog drveta veća od pet kubnih metara ili ako je delo izvršeno u zaštićenoj šumi, nacionalnom parku ili drugoj šumi sa posebnom namenom,
 
-<a id="cl275-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl275-st5"></a>(3) Za pokušaj dela iz st. 1. i 2. ovog člana kazniće se.
+<a id="cl275-st3"></a>(3) Za pokušaj dela iz st. 1. i 2. ovog člana kazniće se.
 
 ###### Član 276 – Nezakonit lov
 
 <a id="cl276-st1"></a>(1) Ko lovi divljač za vreme lovostaja ili na području gde je lov zabranjen,
 
-<a id="cl276-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl276-st3"></a>(2) Ko neovlašćeno lovi na tuđem lovištu i ubije ili rani divljač ili je uhvati živu,
+<a id="cl276-st2"></a>(2) Ko neovlašćeno lovi na tuđem lovištu i ubije ili rani divljač ili je uhvati živu,
 
-<a id="cl276-st4"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl276-st5"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno u odnosu na krupnu divljač,
+<a id="cl276-st3"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno u odnosu na krupnu divljač,
 
-<a id="cl276-st6"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl276-st7"></a>(4) Ko lovi divljač čiji je lov zabranjen ili ko lovi bez posebne dozvole određenu vrstu divljači za čiji je lov potrebna takva dozvola ili ko lovi na način ili sredstvima kojima se divljač masovno uništava,
+<a id="cl276-st4"></a>(4) Ko lovi divljač čiji je lov zabranjen ili ko lovi bez posebne dozvole određenu vrstu divljači za čiji je lov potrebna takva dozvola ili ko lovi na način ili sredstvima kojima se divljač masovno uništava,
 
-<a id="cl276-st8"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl276-st9"></a>(5) Ulovljena divljač i sredstva za lov oduzeće se.
+<a id="cl276-st5"></a>(5) Ulovljena divljač i sredstva za lov oduzeće se.
 
 ###### Član 277 – Nezakonit ribolov
 
 <a id="cl277-st1"></a>(1) Ko lovi ribu ili druge vodene životinje za vreme lovostaja ili u vodama u kojima je lov zabranjen,
 
-<a id="cl277-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl277-st3"></a>(2) Ko lovi ribu ili druge vodene životinje eksplozivom, električnom strujom, otrovom, sredstvima za omamljivanje ili na način štetan za razmnožavanje tih životinja ili kojim se te životinje masovno uništavaju,
+<a id="cl277-st2"></a>(2) Ko lovi ribu ili druge vodene životinje eksplozivom, električnom strujom, otrovom, sredstvima za omamljivanje ili na način štetan za razmnožavanje tih životinja ili kojim se te životinje masovno uništavaju,
 
-<a id="cl277-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl277-st5"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko lovi ribu ili druge vodene životinje veće biološke vrednosti ili u većoj količini ili pri lovu uništi veću količinu riba ili drugih vodenih životinja.
+<a id="cl277-st3"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko lovi ribu ili druge vodene životinje veće biološke vrednosti ili u većoj količini ili pri lovu uništi veću količinu riba ili drugih vodenih životinja.
 
-<a id="cl277-st6"></a>(4) Ulov i sredstva za ribolov oduzeće se.
+<a id="cl277-st4"></a>(4) Ulov i sredstva za ribolov oduzeće se.
 
 ### GLAVA DVADESET PETA: KRIVIČNA DELA PROTIV OPŠTE SIGURNOSTI LJUDI I IMOVINE
 
@@ -3497,149 +3527,149 @@ KRIVIČNI ZAKONIK
 
 <a id="cl278-st1"></a>(1) Ko požarom, poplavom, eksplozijom, otrovom ili otrovnim gasom, radioaktivnim ili drugim jonizujućim zračenjem, električnom energijom, motornom silom ili kakvom drugom opšteopasnom radnjom ili opšteopasnim sredstvom izazove opasnost za život ili telo ljudi ili za imovinu većeg obima,
 
-<a id="cl278-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl278-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se službeno ili odgovorno lice koje ne postavi propisane uređaje za zaštitu od požara, poplave, eksplozije, otrova ili otrovnog gasa, radio-aktivnih ili drugih jonizujućih zračenja, električne energije ili drugih opasnih sredstava ili ove uređaje ne održava u ispravnom stanju ili ih u slučaju potrebe ne stavi u dejstvo ili uopšte ne postupa po propisima ili tehničkim pravilima o merama zaštite i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima.
+<a id="cl278-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se službeno ili odgovorno lice koje ne postavi propisane uređaje za zaštitu od požara, poplave, eksplozije, otrova ili otrovnog gasa, radio-aktivnih ili drugih jonizujućih zračenja, električne energije ili drugih opasnih sredstava ili ove uređaje ne održava u ispravnom stanju ili ih u slučaju potrebe ne stavi u dejstvo ili uopšte ne postupa po propisima ili tehničkim pravilima o merama zaštite i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima.
 
-<a id="cl278-st4"></a>(3) Ako su dela iz st. 1. i 2. ovog člana učinjena na mestu gde je okupljen veći broj ljudi,
+<a id="cl278-st3"></a>(3) Ako su dela iz st. 1. i 2. ovog člana učinjena na mestu gde je okupljen veći broj ljudi,
 
-<a id="cl278-st5"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl278-st6"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno upotrebom vatrenog oružja,
+<a id="cl278-st4"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno upotrebom vatrenog oružja,
 
-<a id="cl278-st7"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl278-st8"></a>(5) Ako je delo iz st. 1, 3. i 4. ovog člana učinjeno iz nehata,
+<a id="cl278-st5"></a>(5) Ako je delo iz st. 1, 3. i 4. ovog člana učinjeno iz nehata,
 
-<a id="cl278-st9"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
 ###### Član 279 – Uništenje i oštećenje javnih uređaja
 
 <a id="cl279-st1"></a>(1) Ko uništi, ošteti, izmeni, učini neupotrebljivim ili ukloni javni uređaj za vodu, kanalizaciju, toplotu, gas, električnu ili drugu energiju ili uređaje sistema javnog saobraćaja i veza, odnosno delove tih uređaja,
 
-<a id="cl279-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl279-st3"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovan poremećaj u životu građana ili u funkcionisanju privrede, odnosno javnog saobraćaja,
+<a id="cl279-st2"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovan poremećaj u životu građana ili u funkcionisanju privrede, odnosno javnog saobraćaja,
 
-<a id="cl279-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 280 – Izazivanje opasnosti neobezbeđenjem mera zaštite na radu
 
 <a id="cl280-st1"></a>(1) Ko u rudnicima, fabrikama, radionicama, na gradilištima ili na drugom mestu rada ošteti ili ukloni zaštitne uređaje i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima,
 
-<a id="cl280-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl280-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i odgovorno lice u rudniku, fabrici, radionici, na gradilištu ili na drugom mestu rada koje ne postavi zaštitne uređaje ili ih ne održava u ispravnom stanju ili ih u slučaju potrebe ne stavi u dejstvo ili uopšte ne postupa po propisima ili tehničkim pravilima o merama zaštite na radu i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima.
+<a id="cl280-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i odgovorno lice u rudniku, fabrici, radionici, na gradilištu ili na drugom mestu rada koje ne postavi zaštitne uređaje ili ih ne održava u ispravnom stanju ili ih u slučaju potrebe ne stavi u dejstvo ili uopšte ne postupa po propisima ili tehničkim pravilima o merama zaštite na radu i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima.
 
-<a id="cl280-st4"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl280-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl280-st5"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl280-st6"></a>(4) Ako izrekne uslovnu osudu za delo iz stava 2. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku obezbedi postavljanje, održavanje ili korišćenje zaštitnih uređaja.
+<a id="cl280-st4"></a>(4) Ako izrekne uslovnu osudu za delo iz stava 2. ovog člana, sud može odrediti obavezu učiniocu da u određenom roku obezbedi postavljanje, održavanje ili korišćenje zaštitnih uređaja.
 
 ###### Član 281 – Nepropisno i nepravilno izvođenje građevinskih radova
 
 <a id="cl281-st1"></a>(1) Lice odgovorno za projektovanje, rukovođenje ili izvođenje gradnje ili građevinskih radova, koje pri izvođenju tih radova ne postupi po propisima ili opštepriznatim tehničkim pravilima i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima,
 
-<a id="cl281-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl281-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl281-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl281-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 282 – Oštećenje brana, nasipa i vodoprivrednih objekata
 
 <a id="cl282-st1"></a>(1) Ko ošteti, uništi ili učini neupotrebljivim branu, nasip ili drugi vodoprivredni objekat ili uređaj za zaštitu od prirodnih nepogoda,
 
-<a id="cl282-st2"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl282-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema objektu ili uređaju većeg značaja,
+<a id="cl282-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prema objektu ili uređaju većeg značaja,
 
-<a id="cl282-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl282-st5"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno iz nehata,
+<a id="cl282-st3"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno iz nehata,
 
-<a id="cl282-st6"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 283 – Uništenje, oštećenje i uklanjanje znakova kojima se upozorava na opasnost
 
 <a id="cl283-st1"></a>Ko uništi, ošteti ili ukloni znak kojim se upozorava na kakvu opasnost,
 
-<a id="cl283-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 284 – Zloupotreba telekomunikacionih znakova
 
 <a id="cl284-st1"></a>(1) Ko zloupotrebi ili bez potrebe otpravi međunarodno ugovoreni znak za pozivanje u pomoć ili znak da preti opasnost ili ko telekomunikacionim znakom obmane da postoji sigurnost ili ko zloupotrebi međunarodno ugovoreni komunikacioni znak,
 
-<a id="cl284-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl284-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila opasnost za život ljudi ili za imovinu većeg obima,
+<a id="cl284-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila opasnost za život ljudi ili za imovinu većeg obima,
 
-<a id="cl284-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
 ###### Član 285 – Neotklanjanje opasnosti
 
 <a id="cl285-st1"></a>(1) Ko ne prijavi nadležnom organu, odnosno drugom nadležnom subjektu da postoji požar, poplava, eksplozija, saobraćajna nezgoda ili neka druga opasnost za život ili telo ljudi ili za imovinu većeg obima ili ne preduzme mere da se ta opasnost otkloni, iako je to mogao da učini bez opasnosti za sebe ili drugog,
 
-<a id="cl285-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl285-st3"></a>(2) Ko spreči drugog u preduzimanju mera za otklanjanje požara, poplave, eksplozije, saobraćajne nezgode ili druge opasnosti za život ili telo ljudi ili za imovinu većeg obima,
+<a id="cl285-st2"></a>(2) Ko spreči drugog u preduzimanju mera za otklanjanje požara, poplave, eksplozije, saobraćajne nezgode ili druge opasnosti za život ili telo ljudi ili za imovinu većeg obima,
 
-<a id="cl285-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 286 – Nedozvoljeno postupanje sa eksplozivnim i zapaljivim materijalom
 
 <a id="cl286-st1"></a>(1) Ko protivno propisima skladišti, drži, prevozi ili preda na prevoz javnim saobraćajnim sredstvom eksplozivni ili lako zapaljivi materijal ili takav materijal sam prenosi koristeći se javnim saobraćajnim sredstvom,
 
-<a id="cl286-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl286-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko nedozvoljeno u prostoriju ili drugi objekat gde se okuplja veći broj ljudi unese eksplozivni ili lako zapaljivi materijal ili ko takav materijal donese na mesto gde je okupljen veći broj ljudi ili gde takvo okupljanje predstoji.
+<a id="cl286-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko nedozvoljeno u prostoriju ili drugi objekat gde se okuplja veći broj ljudi unese eksplozivni ili lako zapaljivi materijal ili ko takav materijal donese na mesto gde je okupljen veći broj ljudi ili gde takvo okupljanje predstoji.
 
-<a id="cl286-st4"></a>(3) Ko u jamu sa metanom ili drugim zapaljivim gasom ili opasnom ugljenom prašinom ili u objekat na naftnom ili gasnom polju unese ili pokuša da unese lako zapaljivu materiju ili druge stvari čije je unošenje u takvu jamu, odnosno objekat zabranjeno,
+<a id="cl286-st3"></a>(3) Ko u jamu sa metanom ili drugim zapaljivim gasom ili opasnom ugljenom prašinom ili u objekat na naftnom ili gasnom polju unese ili pokuša da unese lako zapaljivu materiju ili druge stvari čije je unošenje u takvu jamu, odnosno objekat zabranjeno,
 
-<a id="cl286-st5"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl286-st6"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko se pri ulasku u magacin, skladište ili spremište eksplozivnih sredstava ne pridržava propisanih mera zaštite.
+<a id="cl286-st4"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko se pri ulasku u magacin, skladište ili spremište eksplozivnih sredstava ne pridržava propisanih mera zaštite.
 
-<a id="cl286-st7"></a>(5) Ako je delo iz st. 3. i 4. ovog člana učinjeno iz nehata,
+<a id="cl286-st5"></a>(5) Ako je delo iz st. 3. i 4. ovog člana učinjeno iz nehata,
 
-<a id="cl286-st8"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 287 – Neovlašćeno pribavljanje i ugrožavanje bezbednosti nuklearnim materijama
 
 <a id="cl287-st1"></a>(1) Ko silom ili pretnjom, izvršenjem krivičnog dela ili na drugi protivpravan način pribavi, poseduje, koristi, prevozi, daje drugom nuklearne materije ili omogućava drugom da do njih dođe,
 
-<a id="cl287-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl287-st3"></a>(2) Ko preti da će upotrebiti nuklearnu materiju u nameri da se neko prinudi da nešto učini ili ne učini i time ugrozi bezbednost ljudi,
+<a id="cl287-st2"></a>(2) Ko preti da će upotrebiti nuklearnu materiju u nameri da se neko prinudi da nešto učini ili ne učini i time ugrozi bezbednost ljudi,
 
-<a id="cl287-st4"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl287-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda ili imovinska šteta velikih razmera,
+<a id="cl287-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda ili imovinska šteta velikih razmera,
 
-<a id="cl287-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl287-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl287-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl287-st8"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
 ###### Član 288 – Teška dela protiv opšte sigurnosti
 
 <a id="cl288-st1"></a>(1) Ako je usled dela iz čl. 278. st. 1. do 3, 279. stav 1, 280. st. 1. i 2, 281. stav 1. i 284. ovog zakonika, nastupila teška telesna povreda nekog lica ili imovinska šteta velikih razmera,
 
-<a id="cl288-st2"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl288-st3"></a>(2) Ako je usled dela iz čl. 278. st. 1. do 4, 279. st. 1. i 2, 280. st. 1. i 2, 281. stav 1. i 284. ovog zakonika nastupila smrt jednog ili više lica,
+<a id="cl288-st2"></a>(2) Ako je usled dela iz čl. 278. st. 1. do 4, 279. st. 1. i 2, 280. st. 1. i 2, 281. stav 1. i 284. ovog zakonika nastupila smrt jednog ili više lica,
 
-<a id="cl288-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl288-st5"></a>(3) Ako je usled dela iz čl. 278. stav 5, 280. stav 3. i 281. stav 2. ovog zakonika nastupila teška telesna povreda nekog lica ili imovinska šteta velikih razmera,
+<a id="cl288-st3"></a>(3) Ako je usled dela iz čl. 278. stav 5, 280. stav 3. i 281. stav 2. ovog zakonika nastupila teška telesna povreda nekog lica ili imovinska šteta velikih razmera,
 
-<a id="cl288-st6"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl288-st7"></a>(4) Ako je usled dela iz čl. 278. stav 5, 280. stav 3. i 281. stav 2. ovog zakonika nastupila smrt jednog ili više lica,
+<a id="cl288-st4"></a>(4) Ako je usled dela iz čl. 278. stav 5, 280. stav 3. i 281. stav 2. ovog zakonika nastupila smrt jednog ili više lica,
 
-<a id="cl288-st8"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ### GLAVA DVADESET ŠESTA: KRIVIČNA DELA PROTIV BEZBEDNOSTI JAVNOG SAOBRAĆAJA
 
@@ -3647,129 +3677,129 @@ KRIVIČNI ZAKONIK
 
 <a id="cl289-st1"></a>(1) Učesnik u saobraćaju na putevima koji se ne pridržava saobraćajnih propisa i time tako ugrozi javni saobraćaj da dovede u opasnost život ili telo ljudi ili imovinu većeg obima, pa usled toga kod drugog nastupi laka telesna povreda ili prouzrokuje imovinsku štetu koja prelazi iznos od dvesta hiljada dinara,
 
-<a id="cl289-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl289-st3"></a>(2) Ko se ne pridržava saobraćajnih propisa i time ugrozi železnički, brodski, tramvajski, trolejbuski, autobuski saobraćaj ili saobraćaj žičarom tako da dovede u opasnost život ili telo ljudi ili imovinu većeg obima,
+<a id="cl289-st2"></a>(2) Ko se ne pridržava saobraćajnih propisa i time ugrozi železnički, brodski, tramvajski, trolejbuski, autobuski saobraćaj ili saobraćaj žičarom tako da dovede u opasnost život ili telo ljudi ili imovinu većeg obima,
 
-<a id="cl289-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl289-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl289-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl289-st6"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 290 – Ugrožavanje saobraćaja opasnom radnjom i opasnim sredstvom
 
 <a id="cl290-st1"></a>(1) Ko uništenjem, uklanjanjem ili težim oštećenjem saobraćajnih uređaja, sredstava, znakova ili uređaja za signalizaciju ili zaštitnih i odbojnih ograda koji služe bezbednosti javnog saobraćaja na putevima, davanjem pogrešnih znakova ili signala, postavljanjem prepreka na saobraćajnicama, zaustavljanjem prevoznog sredstva u železničkom saobraćaju protivno propisima ili drugi sličan način tako ugrozi javni saobraćaj da time dovede u opasnost život ili telo ljudi ili imovinu većeg obima,
 
-<a id="cl290-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl290-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl290-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl290-st4"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 291 – Ugrožavanje bezbednosti vazdušnog saobraćaja
 
 <a id="cl291-st1"></a>(1) Ko nepropisnim ili nepravilnim upravljanjem letom vazduhoplova, propuštanjem dužnosti ili nadzora u vezi sa bezbednošću vazdušnog saobraćaja, davanjem netačnih obaveštenja od značaja za bezbedan let vazduhoplova ili na drugi način dovede u opasnost bezbednost vazdušnog saobraćaja,
 
-<a id="cl291-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl291-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata ili nehatnim uništenjem ili oštećenjem uređaja za navigaciju ili nehatnim nanošenjem druge štete na vazduhoplovu,
+<a id="cl291-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz nehata ili nehatnim uništenjem ili oštećenjem uređaja za navigaciju ili nehatnim nanošenjem druge štete na vazduhoplovu,
 
-<a id="cl291-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl291-st5"></a>(3) Ko izvrši akt nasilja uperen protiv lica na aerodromu za međunarodni civilni vazdušni saobraćaj koji prouzrokuje ili bi mogao da prouzrokuje tešku telesnu povredu ili smrt nekog lica,
+<a id="cl291-st3"></a>(3) Ko izvrši akt nasilja uperen protiv lica na aerodromu za međunarodni civilni vazdušni saobraćaj koji prouzrokuje ili bi mogao da prouzrokuje tešku telesnu povredu ili smrt nekog lica,
 
-<a id="cl291-st6"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl291-st7"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko uništi ili ošteti uređaje na aerodromu za međunarodni civilni vazdušni saobraćaj ili vazduhoplovu koji nije u saobraćaju a nalazi se na tom aerodromu ili prekine rad službi na tom aerodromu, ako takav akt ugrožava ili bi mogao da ugrozi bezbednost na tom aerodromu.
+<a id="cl291-st4"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko uništi ili ošteti uređaje na aerodromu za međunarodni civilni vazdušni saobraćaj ili vazduhoplovu koji nije u saobraćaju a nalazi se na tom aerodromu ili prekine rad službi na tom aerodromu, ako takav akt ugrožava ili bi mogao da ugrozi bezbednost na tom aerodromu.
 
 ###### Član 292 – Ugrožavanje bezbednosti vazdušnog ili pomorskog saobraćaja ili nepokretne platforme
 
 <a id="cl292-st1"></a>(1) Ko nasiljem prema licu u vazduhoplovu, na brodu ili nepokretnoj platformi koja se nalazi u epikontinentalnom pojasu, odnosno njihovom teretu, postavljanjem ili unošenjem u vazduhoplov, na brod ili nepokretnu platformu eksplozivne ili druge opasne naprave ili supstance ili uništenjem ili oštećenjem ili ometanjem uređaja za navigaciju ili prouzrokovanjem druge štete vazduhoplovu, brodu ili nepokretnoj platformi dovede u opasnost bezbednost vazdušnog saobraćaja ili pomorske plovidbe ili bezbednost nepokretne platforme,
 
-<a id="cl292-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl292-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda nekog lica ili prouzrokovana šteta velikih razmera,
+<a id="cl292-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda nekog lica ili prouzrokovana šteta velikih razmera,
 
-<a id="cl292-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl292-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl292-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl292-st6"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl292-st7"></a>(4) Ko preti izvršenjem dela iz stava 1. ovog člana,
+<a id="cl292-st4"></a>(4) Ko preti izvršenjem dela iz stava 1. ovog člana,
 
-<a id="cl292-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 293 – Otmica vazduhoplova, broda i drugog prevoznog sredstva
 
 <a id="cl293-st1"></a>(1) Ko silom ili pretnjom da će upotrebiti silu preuzme kontrolu nad vazduhoplovom koji se nalazi u letu ili nad brodom u toku plovidbe ili nad drugim javnim prevoznim sredstvom u toku vožnje ili nad nepokretnom platformom u epikontinetalnom pojasu,
 
-<a id="cl293-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl293-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda nekog lica ili prouzrokovana šteta velikih razmera,
+<a id="cl293-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda nekog lica ili prouzrokovana šteta velikih razmera,
 
-<a id="cl293-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl293-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl293-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl293-st6"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
 ###### Član 294 – Piratstvo
 
 <a id="cl294-st1"></a>(1) Član posade ili putnik broda koji na otvorenom moru ili na mestu koje ne potpada pod vlast nijedne države učini nasilje ili razbojništvo prema licima na drugom brodu, zadrži, oduzme, ošteti ili uništi drugi brod ili dobra koja se nalaze na njemu ili prouzrokuje štetu velikih razmera,
 
-<a id="cl294-st2"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl294-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl294-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl294-st4"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
 ###### Član 295 – Nesavesno vršenje nadzora nad javnim saobraćajem
 
 <a id="cl295-st1"></a>(1) Službeno ili odgovorno lice kojem je poveren nadzor nad stanjem i održavanjem saobraćajnica i objekata na njima, prevoznim sredstvima ili javnim saobraćajem ili nad ispunjavanjem propisanih uslova rada vozača, ili kojem je povereno rukovođenje vožnjom, koje nesavesnim vršenjem svoje dužnosti izazove opasnost za život ili telo ljudi ili za imovinu većeg obima,
 
-<a id="cl295-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl295-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i odgovorno lice koje izda nalog za vožnju ili dopusti vožnju, iako zna da vozač zbog umora, uticaja alkohola ili drugih razloga nije u stanju da bezbedno upravlja vozilom ili da vozilo nije ispravno i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima.
+<a id="cl295-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i odgovorno lice koje izda nalog za vožnju ili dopusti vožnju, iako zna da vozač zbog umora, uticaja alkohola ili drugih razloga nije u stanju da bezbedno upravlja vozilom ili da vozilo nije ispravno i time izazove opasnost za život ili telo ljudi ili za imovinu većeg obima.
 
-<a id="cl295-st4"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl295-st3"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl295-st5"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
 ###### Član 296 – Nepružanje pomoći licu povređenom u saobraćajnoj nezgodi
 
 <a id="cl296-st1"></a>(1) Vozač motornog vozila ili drugog prevoznog sredstva koji ostavi bez pomoći lice koje je tim prevoznim sredstvom povređeno ili čiju je povredu tim sredstvom prouzrokovao,
 
-<a id="cl296-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl296-st3"></a>(2) Ako je usled nepružanja pomoći nastupila teška telesna povreda povređenog lica,
+<a id="cl296-st2"></a>(2) Ako je usled nepružanja pomoći nastupila teška telesna povreda povređenog lica,
 
-<a id="cl296-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl296-st5"></a>(3) Ako je usled nepružanja pomoći nastupila smrt povređenog lica,
+<a id="cl296-st3"></a>(3) Ako je usled nepružanja pomoći nastupila smrt povređenog lica,
 
-<a id="cl296-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 297 – Teška dela protiv bezbednosti javnog saobraćaja
 
 <a id="cl297-st1"></a>(1) Ako je usled dela iz čl. 289. st. 1. i 2, 290. st. 1. i 2, 291. st. 1, 3. i 4. i 295. st. 1. i 2. ovog zakonika nastupila teška telesna povreda nekog lica ili imovinska šteta velikih razmera,
 
-<a id="cl297-st2"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl297-st3"></a>(2) Ako je usled dela iz čl. 289. st. 1. i 2, 290. st. 1. i 2, 291. st. 1, 3. i 4. i 295. st. 1. i 2. ovog zakonika nastupila smrt jednog ili više lica,
+<a id="cl297-st2"></a>(2) Ako je usled dela iz čl. 289. st. 1. i 2, 290. st. 1. i 2, 291. st. 1, 3. i 4. i 295. st. 1. i 2. ovog zakonika nastupila smrt jednog ili više lica,
 
-<a id="cl297-st4"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl297-st5"></a>(3) Ako je usled dela iz čl. 289. stav 3, 290. stav 3, 291. stav 2. i 295. stav 3. ovog zakonika nastupila teška telesna povreda nekog lica ili imovinska šteta velikih razmera,
+<a id="cl297-st3"></a>(3) Ako je usled dela iz čl. 289. stav 3, 290. stav 3, 291. stav 2. i 295. stav 3. ovog zakonika nastupila teška telesna povreda nekog lica ili imovinska šteta velikih razmera,
 
-<a id="cl297-st6"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl297-st7"></a>(4) Ako je usled dela iz čl. 289. stav 3, 290. stav 2, 291. stav 2. i 295. stav 3. ovog zakonika nastupila smrt jednog ili više lica,
+<a id="cl297-st4"></a>(4) Ako je usled dela iz čl. 289. stav 3, 290. stav 2, 291. stav 2. i 295. stav 3. ovog zakonika nastupila smrt jednog ili više lica,
 
-<a id="cl297-st8"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl297-st9"></a>(5) U slučajevima iz st. 1. do 4. ovog člana izricanje mere bezbednosti zabrane upravljanja motornim vozilom obavezno je.
+<a id="cl297-st5"></a>(5) U slučajevima iz st. 1. do 4. ovog člana izricanje mere bezbednosti zabrane upravljanja motornim vozilom obavezno je.
 
 ### GLAVA DVADESET SEDMA: KRIVIČNA DELA PROTIV BEZBEDNOSTI RAČUNARSKIH PODATAKA
 
@@ -3777,85 +3807,85 @@ KRIVIČNI ZAKONIK
 
 <a id="cl298-st1"></a>(1) Ko neovlašćeno izbriše, izmeni, ošteti, prikrije ili na drugi način učini neupotrebljivim računarski podatak ili program,
 
-<a id="cl298-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl298-st3"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl298-st2"></a>(2) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl298-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
-<a id="cl298-st5"></a>(3) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl298-st3"></a>(3) Ako je delom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl298-st6"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
-<a id="cl298-st7"></a>(4) Uređaji i sredstva kojima je učinjeno krivično delo iz st. 1. i 2. ovog člana, ako su u svojini učinioca, oduzeće se.
+<a id="cl298-st4"></a>(4) Uređaji i sredstva kojima je učinjeno krivično delo iz st. 1. i 2. ovog člana, ako su u svojini učinioca, oduzeće se.
 
 ###### Član 299 – Računarska sabotaža
 
 <a id="cl299-st1"></a>Ko unese, uništi, izbriše, izmeni, ošteti, prikrije ili na drugi način učini neupotrebljivim računarski podatak ili program ili uništi ili ošteti računar ili drugi uređaj za elektronsku obradu i prenos podataka sa namerom da onemogući ili znatno omete postupak elektronske obrade i prenosa podataka koji su od značaja za državne organe, javne službe, ustanove, preduzeća ili druge subjekte,
 
-<a id="cl299-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 300 – Pravljenje i unošenje računarskih virusa
 
 <a id="cl300-st1"></a>(1) Ko napravi računarski virus u nameri njegovog unošenja u tuđ računar ili računarsku mrežu,
 
-<a id="cl300-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl300-st3"></a>(2) Ko unese računarski virus u tuđ računar ili računarsku mrežu i time prouzrokuje štetu,
+<a id="cl300-st2"></a>(2) Ko unese računarski virus u tuđ računar ili računarsku mrežu i time prouzrokuje štetu,
 
-<a id="cl300-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl300-st5"></a>(3) Uređaj i sredstva kojima je učinjeno krivično delo iz st. 1. i 2. ovog člana oduzeće se.
+<a id="cl300-st3"></a>(3) Uređaj i sredstva kojima je učinjeno krivično delo iz st. 1. i 2. ovog člana oduzeće se.
 
 ###### Član 301 – Računarska prevara
 
 <a id="cl301-st1"></a>(1) Ko unese netačan podatak, propusti unošenje tačnog podatka ili na drugi način prikrije ili lažno prikaže podatak i time utiče na rezultat elektronske obrade i prenosa podataka u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu,
 
-<a id="cl301-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl301-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl301-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl301-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl301-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl301-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl301-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl301-st7"></a>(4) Ko delo iz stava 1. ovog člana učini samo u nameri da drugog ošteti,
+<a id="cl301-st4"></a>(4) Ko delo iz stava 1. ovog člana učini samo u nameri da drugog ošteti,
 
-<a id="cl301-st8"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
 ###### Član 302 – Neovlašćeni pristup zaštićenom računaru, računarskoj mreži i elektronskoj obradi podataka
 
 <a id="cl302-st1"></a>(1) Ko se, kršeći mere zaštite, neovlašćeno uključi u računar ili računarsku mrežu, ili neovlašćeno pristupi elektronskoj obradi podataka,
 
-<a id="cl302-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
-<a id="cl302-st3"></a>(2) Ko snimi ili upotrebi podatak dobijen na način predviđen u stavu 1. ovog člana,
+<a id="cl302-st2"></a>(2) Ko snimi ili upotrebi podatak dobijen na način predviđen u stavu 1. ovog člana,
 
-<a id="cl302-st4"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl302-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana došlo do zastoja ili ozbiljnog poremećaja funkcionisanja elektronske obrade i prenosa podataka ili mreže ili su nastupile druge teške posledice,
+<a id="cl302-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana došlo do zastoja ili ozbiljnog poremećaja funkcionisanja elektronske obrade i prenosa podataka ili mreže ili su nastupile druge teške posledice,
 
-<a id="cl302-st6"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
 ###### Član 303 – Sprečavanje i ograničavanje pristupa javnoj računarskoj mreži
 
 <a id="cl303-st1"></a>(1) Ko neovlašćeno sprečava ili ometa pristup javnoj računarskoj mreži,
 
-<a id="cl303-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl303-st3"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
+<a id="cl303-st2"></a>(2) Ako delo iz stava 1. ovog člana učini službeno lice u vršenju službe,
 
-<a id="cl303-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 304 – Neovlašćeno korišćenje računara ili računarske mreže
 
 <a id="cl304-st1"></a>(1) Ko neovlašćeno koristi računarske usluge ili računarsku mrežu u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist,
 
-<a id="cl304-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri meseca.
+kazniće se novčanom kaznom ili zatvorom do tri meseca.
 
-<a id="cl304-st3"></a>(2) Gonjenje za delo iz stava 1. ovog člana preduzima se po privatnoj tužbi.
+<a id="cl304-st2"></a>(2) Gonjenje za delo iz stava 1. ovog člana preduzima se po privatnoj tužbi.
 
 ###### Član 304a – Pravljenje, nabavljanje i davanje drugom sredstava za izvršenje krivičnih dela protiv bezbednosti računarskih podataka
 
@@ -3864,13 +3894,13 @@ KRIVIČNI ZAKONIK
 - 1) uređaje i računarske programe projektovane ili prvenstveno u svrhe izvršenja nekog krivičnog dela iz čl. 298. do 303. ovog zakonika;
 - 2) računarske šifre ili slične podatke putem kojih se može pristupiti računarskom sistemu kao celini ili nekom njegovom delu sa namerom da bude upotrebljen u izvršenju nekog od krivičnih dela iz čl. 298. do 303. ovog zakonika;
 
-<a id="cl304a-st2"></a>kazniće se zatvorom od šest meseci do tri godine.
+kazniće se zatvorom od šest meseci do tri godine.
 
-<a id="cl304a-st3"></a>(2) Ko poseduje neka od sredstava iz stava 1. ovog člana, u nameri da ih upotrebi u svrhu izvršenja nekog od krivičnih dela iz čl. 298. do 303. ovog zakonika,
+<a id="cl304a-st2"></a>(2) Ko poseduje neka od sredstava iz stava 1. ovog člana, u nameri da ih upotrebi u svrhu izvršenja nekog od krivičnih dela iz čl. 298. do 303. ovog zakonika,
 
-<a id="cl304a-st4"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl304a-st5"></a>(3) Predmeti iz st. 1. i 2. ovog člana oduzeće se.
+<a id="cl304a-st3"></a>(3) Predmeti iz st. 1. i 2. ovog člana oduzeće se.
 
 ### GLAVA DVADESET OSMA: KRIVIČNA DELA PROTIV USTAVNOG UREĐENJA I BEZBEDNOSTI REPUBLIKE SRBIJE
 
@@ -3878,19 +3908,19 @@ KRIVIČNI ZAKONIK
 
 <a id="cl305-st1"></a>Ko na protivustavan način pokuša da dovede Srbiju u položaj potčinjenosti ili zavisnosti prema nekoj drugoj državi,
 
-<a id="cl305-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
 ###### Član 306 – Priznavanje kapitulacije ili okupacije
 
 <a id="cl306-st1"></a>Građanin Srbije koji potpiše ili prizna kapitulaciju ili prihvati ili prizna okupaciju Srbije ili pojedinog njenog dela,
 
-<a id="cl306-st2"></a>kazniće se zatvorom najmanje deset godina.
+kazniće se zatvorom najmanje deset godina.
 
 ###### Član 307 – Ugrožavanje teritorijalne celine
 
 <a id="cl307-st1"></a>(1) Ko silom ili na drugi protivustavan način pokuša da otcepi neki deo teritorije Srbije ili da deo te teritorije pripoji drugoj državi,
 
-<a id="cl307-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
 #### (2) Brisan je (vidi član 123. Zakona – 72/2009-53)
 
@@ -3898,37 +3928,37 @@ KRIVIČNI ZAKONIK
 
 <a id="cl308-st1"></a>Ko silom ili pretnjom upotrebe sile pokuša da promeni ustavno uređenje Srbije ili da svrgne najviše državne organe,
 
-<a id="cl308-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
 ###### Član 309 – Pozivanje na nasilnu promenu ustavnog uređenja
 
 <a id="cl309-st1"></a>(1) Ko u nameri ugrožavanja ustavnog uređenja ili bezbednosti Srbije poziva ili podstiče da se silom promeni njeno ustavno uređenje, svrgnu najviši državni organi ili predstavnici tih organa,
 
-<a id="cl309-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl309-st3"></a>(2) Ko delo iz stava 1. ovog člana učini uz pomoć iz inostranstva,
+<a id="cl309-st2"></a>(2) Ko delo iz stava 1. ovog člana učini uz pomoć iz inostranstva,
 
-<a id="cl309-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl309-st5"></a>(3) Ko u nameri rasturanja izrađuje ili umnožava materijal koji je po svom sadržaju takav da poziva ili podstiče na vršenje dela iz stava 1. ovog člana ili ko upućuje ili prebacuje na teritoriju Srbije takav materijal ili drži veću količinu tog materijala u nameri da ga on ili neko drugi rastura,
+<a id="cl309-st3"></a>(3) Ko u nameri rasturanja izrađuje ili umnožava materijal koji je po svom sadržaju takav da poziva ili podstiče na vršenje dela iz stava 1. ovog člana ili ko upućuje ili prebacuje na teritoriju Srbije takav materijal ili drži veću količinu tog materijala u nameri da ga on ili neko drugi rastura,
 
-<a id="cl309-st6"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 310 – Ubistvo predstavnika najviših državnih organa
 
 <a id="cl310-st1"></a>Ko u nameri ugrožavanja ustavnog uređenja ili bezbednosti Srbije liši života predsednika Republike, narodnog poslanika, predsednika Vlade, člana Vlade, predsednika Ustavnog suda, predsednika najvišeg suda u Republici Srbiji ili Republičkog javnog tužioca,
 
-<a id="cl310-st2"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 311 – Oružana pobuna
 
 <a id="cl311-st1"></a>(1) Ko učestvuje u oružanoj pobuni koja je upravljena na ugrožavanje ustavnog uređenja, bezbednosti ili teritorijalne celine Srbije ,
 
-<a id="cl311-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
-<a id="cl311-st3"></a>(2) Organizator pobune,
+<a id="cl311-st2"></a>(2) Organizator pobune,
 
-<a id="cl311-st4"></a>kazniće se zatvorom najmanje pet godina.
+kazniće se zatvorom najmanje pet godina.
 
 ###### Član 312 – Terorizam
 
@@ -3936,121 +3966,121 @@ KRIVIČNI ZAKONIK
 
 <a id="cl313-st1"></a>Ko u nameri ugrožavanja ustavnog uređenja ili bezbednosti Srbije rušenjem, paljenjem ili na drugi način uništi ili ošteti industrijski, poljoprivredni ili drugi privredni objekat, saobraćajno sredstvo, uređaj ili postrojenje, uređaj sistema veze, uređaj javne upotrebe za vodu, toplotu, gas ili energiju, branu, skladište, zgradu ili kakav drugi objekat koji ima veći značaj za bezbednost ili snabdevanje građana ili za privredu ili za funkcionisanje javnih službi,
 
-<a id="cl313-st2"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
 ###### Član 314 – Sabotaža
 
 <a id="cl314-st1"></a>Ko u nameri ugrožavanja ustavnog uređenja ili bezbednosti Srbije na prikriven, podmukao ili drugi sličan način u vršenju svoje službene dužnosti ili radne obaveze prouzrokuje štetu koja prelazi iznos od milion i petsto hiljada dinara za državni organ ili organizaciju u kojoj radi ili za drugi državni organ ili drugu organizaciju,
 
-<a id="cl314-st2"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
 ###### Član 315 – Špijunaža
 
 <a id="cl315-st1"></a>(1) Ko tajne vojne, ekonomske ili službene podatke ili dokumente saopšti, preda ili učini dostupnim stranoj državi, stranoj organizaciji ili licu koje im služi,
 
-<a id="cl315-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
-<a id="cl315-st3"></a>(2) Ko za stranu državu ili organizaciju stvara obaveštajnu službu u Srbiji ili njom rukovodi,
+<a id="cl315-st2"></a>(2) Ko za stranu državu ili organizaciju stvara obaveštajnu službu u Srbiji ili njom rukovodi,
 
-<a id="cl315-st4"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl315-st5"></a>(3) Ko stupi u stranu obaveštajnu službu, prikuplja za nju podatke ili na drugi način pomaže njen rad,
+<a id="cl315-st3"></a>(3) Ko stupi u stranu obaveštajnu službu, prikuplja za nju podatke ili na drugi način pomaže njen rad,
 
-<a id="cl315-st6"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl315-st7"></a>(4) Ko pribavlja tajne podatke ili dokumente u nameri da ih saopšti ili preda stranoj državi, stranoj organizaciji ili licu koje im služi,
+<a id="cl315-st4"></a>(4) Ko pribavlja tajne podatke ili dokumente u nameri da ih saopšti ili preda stranoj državi, stranoj organizaciji ili licu koje im služi,
 
-<a id="cl315-st8"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl315-st9"></a>(5) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice za bezbednost, ekonomsku ili vojnu moć zemlje,
+<a id="cl315-st5"></a>(5) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice za bezbednost, ekonomsku ili vojnu moć zemlje,
 
-<a id="cl315-st10"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl315-st11"></a>(6) Tajnim se smatraju oni vojni, ekonomski ili službeni podaci ili dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni tajnim, a čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za bezbednost, odbranu ili za političke, vojne ili ekonomske interese zemlje.
+<a id="cl315-st6"></a>(6) Tajnim se smatraju oni vojni, ekonomski ili službeni podaci ili dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni tajnim, a čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za bezbednost, odbranu ili za političke, vojne ili ekonomske interese zemlje.
 
 ###### Član 316 – Odavanje državne tajne
 
 <a id="cl316-st1"></a>(1) Ko neovlašćeno nepozvanom licu saopšti, preda ili učini dostupnim podatke ili dokumente koji su mu povereni ili do kojih je na drugi način došao, a koji predstavljaju državnu tajnu,
 
-<a id="cl316-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl316-st3"></a>(2) Ko drugom licu saopšti podatke ili dokumente za koje zna da su državna tajna, a do kojih je protivpravno došao,
+<a id="cl316-st2"></a>(2) Ko drugom licu saopšti podatke ili dokumente za koje zna da su državna tajna, a do kojih je protivpravno došao,
 
-<a id="cl316-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl316-st5"></a>(3) Ako je delo iz stava 1. ovog člana izvršeno za vreme ratnog stanja, ili vanrednog stanja ili je dovelo do ugrožavanja bezbednosti, ekonomske ili vojne moći Srbije ,
+<a id="cl316-st3"></a>(3) Ako je delo iz stava 1. ovog člana izvršeno za vreme ratnog stanja, ili vanrednog stanja ili je dovelo do ugrožavanja bezbednosti, ekonomske ili vojne moći Srbije ,
 
-<a id="cl316-st6"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl316-st7"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl316-st4"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl316-st8"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl316-st9"></a>(5) Državnom tajnom smatraju se podaci ili dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni državnom tajnom i čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za bezbednost, odbranu ili za političke, vojne ili ekonomske interese Srbije .
+<a id="cl316-st5"></a>(5) Državnom tajnom smatraju se podaci ili dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni državnom tajnom i čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za bezbednost, odbranu ili za političke, vojne ili ekonomske interese Srbije .
 
-<a id="cl316-st10"></a>(6) Državnom tajnom, u smislu stava 5. ovog člana, ne smatraju se podaci ili dokumenti koji su upravljeni na teške povrede osnovnih prava čoveka, ili na ugrožavanje ustavnog uređenja i bezbednosti Srbije , kao i podaci ili dokumenti koji za cilj imaju prikrivanje učinjenog krivičnog dela za koje se po zakonu može izreći zatvor od pet godina ili teža kazna.
+<a id="cl316-st6"></a>(6) Državnom tajnom, u smislu stava 5. ovog člana, ne smatraju se podaci ili dokumenti koji su upravljeni na teške povrede osnovnih prava čoveka, ili na ugrožavanje ustavnog uređenja i bezbednosti Srbije , kao i podaci ili dokumenti koji za cilj imaju prikrivanje učinjenog krivičnog dela za koje se po zakonu može izreći zatvor od pet godina ili teža kazna.
 
 ###### Član 317 – Izazivanje nacionalne, rasne i verske mržnje i netrpeljivosti
 
 <a id="cl317-st1"></a>(1) Ko izaziva ili raspiruje nacionalnu, rasnu ili versku mržnju, ili netrpeljivost među narodima ili etničkim zajednicama koje žive u Srbiji,
 
-<a id="cl317-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl317-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prinudom, zlostavljanjem, ugrožavanjem sigurnosti, izlaganjem poruzi nacionalnih, etničkih ili verskih simbola, oštećenjem tuđih stvari, skrnavljenjem spomenika, spomen-obeležja ili grobova,
+<a id="cl317-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno prinudom, zlostavljanjem, ugrožavanjem sigurnosti, izlaganjem poruzi nacionalnih, etničkih ili verskih simbola, oštećenjem tuđih stvari, skrnavljenjem spomenika, spomen-obeležja ili grobova,
 
-<a id="cl317-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl317-st5"></a>(3) Ko delo iz st. 1. i 2. ovog člana vrši zloupotrebom položaja ili ovlašćenja ili ako je usled tih dela došlo do nereda, nasilja ili drugih teških posledica za zajednički život naroda, nacionalnih manjina ili etničkih grupa koje žive u Srbiji,
+<a id="cl317-st3"></a>(3) Ko delo iz st. 1. i 2. ovog člana vrši zloupotrebom položaja ili ovlašćenja ili ako je usled tih dela došlo do nereda, nasilja ili drugih teških posledica za zajednički život naroda, nacionalnih manjina ili etničkih grupa koje žive u Srbiji,
 
-<a id="cl317-st6"></a>kazniće se za delo iz stava 1. zatvorom od jedne do osam godina, a za delo iz stava 2. zatvorom od dve do deset godina.
+kazniće se za delo iz stava 1. zatvorom od jedne do osam godina, a za delo iz stava 2. zatvorom od dve do deset godina.
 
 ###### Član 318 – Povreda teritorijalnog suvereniteta
 
 <a id="cl318-st1"></a>Ko kršeći pravila međunarodnog prava prodre na teritoriju Srbije ,
 
-<a id="cl318-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
 ###### Član 319 – Udruživanje radi protivustavne delatnosti
 
 <a id="cl319-st1"></a>(1) Ko stvara grupu ili organizovanu kriminalnu grupu radi vršenja krivičnih dela iz čl. 305. do 310, člana 313. i člana 314. ovog zakonika,
 
-<a id="cl319-st2"></a>kazniće se kaznom propisanom za delo za čije vršenje je grupa ili organizovana kriminalna grupa organizovana.
+kazniće se kaznom propisanom za delo za čije vršenje je grupa ili organizovana kriminalna grupa organizovana.
 
-<a id="cl319-st3"></a>(2) Ko postane pripadnik grupe ili organizovane kriminalne grupe iz stava 1. ovog člana,
+<a id="cl319-st2"></a>(2) Ko postane pripadnik grupe ili organizovane kriminalne grupe iz stava 1. ovog člana,
 
-<a id="cl319-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl319-st5"></a>(3) Učinilac dela iz stava 1. ovog člana koji otkrivanjem grupe ili organizovane kriminalne grupe ili na drugi način spreči izvršenje krivičnih dela predviđenih u stavu 1. ovog člana,
+<a id="cl319-st3"></a>(3) Učinilac dela iz stava 1. ovog člana koji otkrivanjem grupe ili organizovane kriminalne grupe ili na drugi način spreči izvršenje krivičnih dela predviđenih u stavu 1. ovog člana,
 
-<a id="cl319-st6"></a>kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
+kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
 
-<a id="cl319-st7"></a>(4) Pripadnik grupe ili organizovane kriminalne grupe iz stava 1. ovog člana koji je otkrije pre nego što je u njenom sastavu ili za nju učinio neko krivično delo predviđeno u stavu 1. ovog člana,
+<a id="cl319-st4"></a>(4) Pripadnik grupe ili organizovane kriminalne grupe iz stava 1. ovog člana koji je otkrije pre nego što je u njenom sastavu ili za nju učinio neko krivično delo predviđeno u stavu 1. ovog člana,
 
-<a id="cl319-st8"></a>kazniće se zatvorom do jedne godine, a može se i osloboditi od kazne.
+kazniće se zatvorom do jedne godine, a može se i osloboditi od kazne.
 
 ###### Član 320 – Pripremanje dela protiv ustavnog uređenja i bezbednosti Srbije
 
 <a id="cl320-st1"></a>(1) Ko priprema izvršenje krivičnog dela iz čl. 305. do 314. i člana 315. st. 1. i 2. ovog zakonika,
 
-<a id="cl320-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl320-st3"></a>(2) Pripremanje iz stava 1. ovog člana sastoji se u nabavljanju ili osposobljavanju sredstava za izvršenje krivičnog dela, u otklanjanju prepreka za izvršenje krivičnog dela, u dogovaranju, planiranju ili organizovanju sa drugim izvršenje krivičnog dela ili u drugim radnjama kojima se stvaraju uslovi za neposredno izvršenje krivičnog dela.
+<a id="cl320-st2"></a>(2) Pripremanje iz stava 1. ovog člana sastoji se u nabavljanju ili osposobljavanju sredstava za izvršenje krivičnog dela, u otklanjanju prepreka za izvršenje krivičnog dela, u dogovaranju, planiranju ili organizovanju sa drugim izvršenje krivičnog dela ili u drugim radnjama kojima se stvaraju uslovi za neposredno izvršenje krivičnog dela.
 
-<a id="cl320-st4"></a>(3) Ko upućuje ili prebacuje na teritoriju Srbije lica ili oružje, eksploziv, otrove, opremu, municiju ili drugi materijal radi izvršenja jednog ili više krivičnih dela iz ove glave,
+<a id="cl320-st3"></a>(3) Ko upućuje ili prebacuje na teritoriju Srbije lica ili oružje, eksploziv, otrove, opremu, municiju ili drugi materijal radi izvršenja jednog ili više krivičnih dela iz ove glave,
 
-<a id="cl320-st5"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
 ###### Član 321 – Teška dela protiv ustavnog uređenja i bezbednosti Srbije
 
 <a id="cl321-st1"></a>(1) Za krivično delo iz čl. 307. do 309. i čl. 313. do 315. ovog zakonika koje je imalo za posledicu smrt jednog ili više lica ili je izazvalo opasnost za život ljudi ili je praćeno teškim nasiljima ili velikim razaranjima ili je dovelo do ugrožavanja bezbednosti ekonomske ili vojne snage zemlje,
 
-<a id="cl321-st2"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl321-st3"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
+<a id="cl321-st2"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
 
-<a id="cl321-st4"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
-<a id="cl321-st5"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko učini krivično delo iz člana 307, čl. 309. do 311, čl. 314. do 319. i člana 320. stav 2. ovog zakonika za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja.
+<a id="cl321-st3"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko učini krivično delo iz člana 307, čl. 309. do 311, čl. 314. do 319. i člana 320. stav 2. ovog zakonika za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja.
 
 ### GLAVA DVADESET DEVETA: KRIVIČNA DELA PROTIV DRŽAVNIH ORGANA
 
@@ -4058,57 +4088,57 @@ KRIVIČNI ZAKONIK
 
 <a id="cl322-st1"></a>(1) Ko silom ili pretnjom da će neposredno upotrebiti silu spreči službeno lice u vršenju službene radnje koju preduzima u okviru svojih ovlašćenja ili ga na isti način prinudi na vršenje službene radnje,
 
-<a id="cl322-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl322-st3"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac uvredi ili zlostavi službeno lice ili mu nanese laku telesnu povredu ili preti upotrebom oružja,
+<a id="cl322-st2"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac uvredi ili zlostavi službeno lice ili mu nanese laku telesnu povredu ili preti upotrebom oružja,
 
-<a id="cl322-st4"></a>kazniće se zatvorom od dve do osam godina.
+kazniće se zatvorom od dve do osam godina.
 
-<a id="cl322-st5"></a>(3) Ko delo iz st. 1. i 2. ovog člana učini prema službenom licu u vršenju poslova javne ili državne bezbednosti ili dužnosti čuvanja javnog reda i mira, sprečavanja ili otkrivanja krivičnog dela, hvatanja učinioca krivičnog dela ili čuvanja lica lišenog slobode,
+<a id="cl322-st3"></a>(3) Ko delo iz st. 1. i 2. ovog člana učini prema službenom licu u vršenju poslova javne ili državne bezbednosti ili dužnosti čuvanja javnog reda i mira, sprečavanja ili otkrivanja krivičnog dela, hvatanja učinioca krivičnog dela ili čuvanja lica lišenog slobode,
 
-<a id="cl322-st6"></a>kazniće se zatvorom od tri do deset godina.
+kazniće se zatvorom od tri do deset godina.
 
-<a id="cl322-st7"></a>(4) Ako prilikom izvršenja dela iz st. 1. i 3. ovog člana učinilac službenom licu nanese tešku telesnu povredu,
+<a id="cl322-st4"></a>(4) Ako prilikom izvršenja dela iz st. 1. i 3. ovog člana učinilac službenom licu nanese tešku telesnu povredu,
 
-<a id="cl322-st8"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl322-st9"></a>(5) Za pokušaj dela iz stav 1. ovog člana kazniće se.
+<a id="cl322-st5"></a>(5) Za pokušaj dela iz stav 1. ovog člana kazniće se.
 
-<a id="cl322-st10"></a>(6) Ako je učinilac dela iz st. 1. do 3. ovog člana bio izazvan nezakonitim ili grubim postupanjem službenog lica, može se osloboditi od kazne.
+<a id="cl322-st6"></a>(6) Ako je učinilac dela iz st. 1. do 3. ovog člana bio izazvan nezakonitim ili grubim postupanjem službenog lica, može se osloboditi od kazne.
 
 ###### Član 323 – Napad na službeno lice u vršenju službene dužnosti
 
 <a id="cl323-st1"></a>(1) Ko napadne ili preti da će napasti službeno lice u vršenju službene dužnosti,
 
-<a id="cl323-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl323-st3"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana službenom licu nanesena laka telesna povreda ili je prećeno upotrebom oružja,
+<a id="cl323-st2"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana službenom licu nanesena laka telesna povreda ili je prećeno upotrebom oružja,
 
-<a id="cl323-st4"></a>učinilac će se kazniti zatvorom od dve do osam godina.
+učinilac će se kazniti zatvorom od dve do osam godina.
 
-<a id="cl323-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno prema službenom licu u vršenju poslova javne ili državne bezbednosti,
+<a id="cl323-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno prema službenom licu u vršenju poslova javne ili državne bezbednosti,
 
-<a id="cl323-st6"></a>učinilac će se kazniti zatvorom od tri do deset godina.
+učinilac će se kazniti zatvorom od tri do deset godina.
 
-<a id="cl323-st7"></a>(4) Ako prilikom izvršenja dela iz st. 1. i 3. ovog člana učinilac službenom licu nanese tešku telesnu povredu,
+<a id="cl323-st4"></a>(4) Ako prilikom izvršenja dela iz st. 1. i 3. ovog člana učinilac službenom licu nanese tešku telesnu povredu,
 
-<a id="cl323-st8"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl323-st9"></a>(5) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl323-st5"></a>(5) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
-<a id="cl323-st10"></a>(6) Učinilac dela iz st. 1. do 3. ovog člana koji je bio izazvan nezakonitim ili grubim postupanjem službenog lica može se osloboditi od kazne.
+<a id="cl323-st6"></a>(6) Učinilac dela iz st. 1. do 3. ovog člana koji je bio izazvan nezakonitim ili grubim postupanjem službenog lica može se osloboditi od kazne.
 
 ###### Član 324 – Učestvovanje u grupi koja spreči službeno lice u vršenju službene radnje
 
 <a id="cl324-st1"></a>(1) Ko učestvuje u grupi koja zajedničkim delovanjem spreči službeno lice u vršenju službene radnje ili ga na isti način prinudi na vršenje službene radnje,
 
-<a id="cl324-st2"></a>kazniće se za samo učestvovanje zatvorom od šest meseci do tri godine.
+kazniće se za samo učestvovanje zatvorom od šest meseci do tri godine.
 
-<a id="cl324-st3"></a>(2) Za pokušaj će se kazniti.
+<a id="cl324-st2"></a>(2) Za pokušaj će se kazniti.
 
-<a id="cl324-st4"></a>(3) Kolovođa grupe koja izvrši delo iz stava 1. ovog člana,
+<a id="cl324-st3"></a>(3) Kolovođa grupe koja izvrši delo iz stava 1. ovog člana,
 
-<a id="cl324-st5"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
 ###### Član 325 – Pozivanje na otpor
 
@@ -4116,43 +4146,43 @@ KRIVIČNI ZAKONIK
 
 <a id="cl326-st1"></a>Ko protivno naređenju nadležnog organa, odnosno drugog nadležnog subjekta, bez opravdanog razloga, odbije da učestvuje u otklanjanju opasnosti nastale usled požara, poplave, zemljotresa ili drugog udesa,
 
-<a id="cl326-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri meseca.
+kazniće se novčanom kaznom ili zatvorom do tri meseca.
 
 ###### Član 327 – Skidanje i povreda službenog pečata i znaka
 
 <a id="cl327-st1"></a>(1) Ko skine ili povredi službeni pečat ili znak koji je ovlašćeno službeno lice stavilo radi osiguranja predmeta ili prostora ili ko, bez skidanja ili povrede pečata ili znaka, uđe u takvu prostoriju ili otvori predmet na koji je bio stavljen službeni pečat ili znak,
 
-<a id="cl327-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl327-st3"></a>(2) Za pokušaj će se kazniti.
+<a id="cl327-st2"></a>(2) Za pokušaj će se kazniti.
 
 ###### Član 328 – Oduzimanje i uništenje službenog pečata i službenog spisa
 
 <a id="cl328-st1"></a>(1) Ko protivpravno oduzme, sakrije, uništi, ošteti ili na drugi način učini neupotrebljivim službeni pečat, knjigu, spis ili ispravu koja pripadaju državnom organu, preduzeću, ustanovi ili drugom subjektu koji vrši javna ovlašćenja ili se kod njih nalazi,
 
-<a id="cl328-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl328-st3"></a>(2) Za pokušaj će se kazniti.
+<a id="cl328-st2"></a>(2) Za pokušaj će se kazniti.
 
 ###### Član 329 – Lažno predstavljanje
 
 <a id="cl329-st1"></a>(1) Ko se u nameri da sebi ili drugom pribavi kakvu korist ili da drugom nanese kakvu štetu, lažno predstavlja kao službeno ili vojno lice ili neovlašćeno nosi kakve znake službenog ili vojnog lica,
 
-<a id="cl329-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl329-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko izvrši kakvu radnju za koju je ovlašćeno da izvrši samo određeno službeno ili vojno lice.
+<a id="cl329-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko izvrši kakvu radnju za koju je ovlašćeno da izvrši samo određeno službeno ili vojno lice.
 
 ###### Član 330 – Samovlašće
 
 <a id="cl330-st1"></a>(1) Ko samovlasno pribavlja neko svoje pravo ili pravo za koje smatra da mu pripada,
 
-<a id="cl330-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl330-st3"></a>(2) Ko delo iz stava 1. ovog člana učini za drugog,
+<a id="cl330-st2"></a>(2) Ko delo iz stava 1. ovog člana učini za drugog,
 
-<a id="cl330-st4"></a>kazniće se kaznom propisanom za to delo.
+kazniće se kaznom propisanom za to delo.
 
-<a id="cl330-st5"></a>(3) Ako je delo iz st. 1. i 2. učinjeno na štetu građana, gonjenje se preduzima po privatnoj tužbi.
+<a id="cl330-st3"></a>(3) Ako je delo iz st. 1. i 2. učinjeno na štetu građana, gonjenje se preduzima po privatnoj tužbi.
 
 #### GLAVA TRIDESETA – KRIVIČNA DELA PROTIV PRAVOSUĐA
 
@@ -4160,97 +4190,97 @@ KRIVIČNI ZAKONIK
 
 <a id="cl331-st1"></a>(1) Ko zna da se priprema izvršenje krivičnog dela za koje se po zakonu može izreći pet godina zatvora ili teža kazna, pa u vremenu kad je još bilo moguće sprečiti njegovo izvršenje to ne prijavi, a delo bude pokušano ili izvršeno,
 
-<a id="cl331-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl331-st3"></a>(2) Ako nije prijavljeno pripremanje krivičnog dela za koje se po zakonu može izreći doživotni zatvor,
+<a id="cl331-st2"></a>(2) Ako nije prijavljeno pripremanje krivičnog dela za koje se po zakonu može izreći doživotni zatvor,
 
-<a id="cl331-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
-<a id="cl331-st5"></a>(3) Za delo iz stava 1. ovog člana neće se kazniti lice kojem je učinilac bračni drug, lice sa kojim učinilac živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i bračni drug nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici.
+<a id="cl331-st3"></a>(3) Za delo iz stava 1. ovog člana neće se kazniti lice kojem je učinilac bračni drug, lice sa kojim učinilac živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i bračni drug nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici.
 
 ###### Član 332 – Neprijavljivanje krivičnog dela i učinioca
 
 <a id="cl332-st1"></a>(1) Ko zna da je neko lice učinilo krivično delo za koje se po zakonu može izreći doživotni zatvor ili zna samo da je takvo delo učinjeno pa to ne prijavi pre nego što su delo, odnosno učinilac otkriveni,
 
-<a id="cl332-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl332-st3"></a>(2) Službeno ili odgovorno lice koje svesno propusti da prijavi krivično delo za koje je saznalo u vršenju svoje dužnosti, ako se za to delo po zakonu može izreći pet godina zatvora ili teža kazna,
+<a id="cl332-st2"></a>(2) Službeno ili odgovorno lice koje svesno propusti da prijavi krivično delo za koje je saznalo u vršenju svoje dužnosti, ako se za to delo po zakonu može izreći pet godina zatvora ili teža kazna,
 
-<a id="cl332-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl332-st5"></a>(3) Službeno ili odgovorno lice koje svesno propusti da prijavi krivično delo svog podređenog koje je on učinio pri vršenju svoje službene, vojne ili radne obaveze, ako se za to delo po zakonu može izreći doživotni zatvor,
+<a id="cl332-st3"></a>(3) Službeno ili odgovorno lice koje svesno propusti da prijavi krivično delo svog podređenog koje je on učinio pri vršenju svoje službene, vojne ili radne obaveze, ako se za to delo po zakonu može izreći doživotni zatvor,
 
-<a id="cl332-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl332-st7"></a>(4) Za neprijavljivanje krivičnog dela ili učinioca iz st. 1. i 2. ovog člana neće se kazniti lice kojem je učinilac supružnik ili sa kojim živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i supružnik nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici, kao i branilac, lekar ili verski ispovednik učinioca.
+<a id="cl332-st4"></a>(4) Za neprijavljivanje krivičnog dela ili učinioca iz st. 1. i 2. ovog člana neće se kazniti lice kojem je učinilac supružnik ili sa kojim živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i supružnik nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici, kao i branilac, lekar ili verski ispovednik učinioca.
 
 ###### Član 333 – Pomoć učiniocu posle izvršenog krivičnog dela
 
 <a id="cl333-st1"></a>(1) Ko krije učinioca krivičnog dela ili mu prikrivanjem sredstava kojima je delo učinjeno, tragova ili na drugi način pomaže da ne bude otkriven ili ko krije osuđeno lice ili preduzima druge radnje kojima se ide za tim da se ne izvrši izrečena kazna, mera bezbednosti ili da se ne primene vaspitne mere upućivanja u vaspitnu ustanovu ili vaspitno-popravni dom,
 
-<a id="cl333-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl333-st3"></a>(2) Ko pruži pomoć učiniocu krivičnog dela za koje je propisana kazna zatvora preko pet godina,
+<a id="cl333-st2"></a>(2) Ko pruži pomoć učiniocu krivičnog dela za koje je propisana kazna zatvora preko pet godina,
 
-<a id="cl333-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl333-st5"></a>(3) Ko pruži pomoć učiniocu krivičnog dela za koje je propisan doživotni zatvor,
+<a id="cl333-st3"></a>(3) Ko pruži pomoć učiniocu krivičnog dela za koje je propisan doživotni zatvor,
 
-<a id="cl333-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl333-st7"></a>(4) Kazna za delo iz stava 1. ovog člana ne može biti teža ni po vrsti ni po visini od kazne propisane za krivično delo koje je izvršilo lice kojem je pružena pomoć.
+<a id="cl333-st4"></a>(4) Kazna za delo iz stava 1. ovog člana ne može biti teža ni po vrsti ni po visini od kazne propisane za krivično delo koje je izvršilo lice kojem je pružena pomoć.
 
-<a id="cl333-st8"></a>(5) Za delo iz st. 1. do 3. ovog člana neće se kazniti lice kojem je učinilac supružnik , lice sa kojim učinilac živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i supružnik nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici.
+<a id="cl333-st5"></a>(5) Za delo iz st. 1. do 3. ovog člana neće se kazniti lice kojem je učinilac supružnik , lice sa kojim učinilac živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i supružnik nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici.
 
 ###### Član 334 – Lažno prijavljivanje
 
 <a id="cl334-st1"></a>(1) Ko prijavi određeno lice da je učinilo krivično delo za koje se goni po službenoj dužnosti, a zna da to lice nije učinilac tog dela,
 
-<a id="cl334-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl334-st3"></a>(2) Ko podmetanjem tragova krivičnog dela ili na drugi način izazove pokretanje krivičnog postupka zbog krivičnog dela za koje se goni po službenoj dužnosti protiv lica za koje zna da nije učinilac tog dela,
+<a id="cl334-st2"></a>(2) Ko podmetanjem tragova krivičnog dela ili na drugi način izazove pokretanje krivičnog postupka zbog krivičnog dela za koje se goni po službenoj dužnosti protiv lica za koje zna da nije učinilac tog dela,
 
-<a id="cl334-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl334-st5"></a>(3) Ko sam sebe prijavi da je učinio krivično delo za koje se goni po službenoj dužnosti, iako zna da ga nije učinio,
+<a id="cl334-st3"></a>(3) Ko sam sebe prijavi da je učinio krivično delo za koje se goni po službenoj dužnosti, iako zna da ga nije učinio,
 
-<a id="cl334-st6"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl334-st7"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko prijavi da je učinjeno krivično delo za koje se goni po službenoj dužnosti, iako zna da to delo nije učinjeno.
+<a id="cl334-st4"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko prijavi da je učinjeno krivično delo za koje se goni po službenoj dužnosti, iako zna da to delo nije učinjeno.
 
 ###### Član 335 – Davanje lažnog iskaza
 
 <a id="cl335-st1"></a>(1) Svedok, veštak, prevodilac ili tumač, koji da lažan iskaz pred sudom, u disciplinskom, prekršajnom ili upravnom postupku ili u drugom zakonom propisanom postupku,
 
-<a id="cl335-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl335-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i stranka koja prilikom izvođenja dokaza saslušanjem stranaka u sudskom ili upravnom postupku da lažan iskaz, a na ovom iskazu bude zasnovana odluka donesena u tom postupku.
+<a id="cl335-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i stranka koja prilikom izvođenja dokaza saslušanjem stranaka u sudskom ili upravnom postupku da lažan iskaz, a na ovom iskazu bude zasnovana odluka donesena u tom postupku.
 
-<a id="cl335-st4"></a>(3) Ako je lažan iskaz dat u krivičnom postupku ,
+<a id="cl335-st3"></a>(3) Ako je lažan iskaz dat u krivičnom postupku ,
 
-<a id="cl335-st5"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
-<a id="cl335-st6"></a>(4) Ako su usled dela iz stava 3. ovog člana nastupile naročito teške posledice za okrivljenog,
+<a id="cl335-st4"></a>(4) Ako su usled dela iz stava 3. ovog člana nastupile naročito teške posledice za okrivljenog,
 
-<a id="cl335-st7"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl335-st8"></a>(5) Učinilac koji dobrovoljno opozove lažan iskaz pre nego što se donese konačna odluka, može se osloboditi od kazne.
+<a id="cl335-st5"></a>(5) Učinilac koji dobrovoljno opozove lažan iskaz pre nego što se donese konačna odluka, može se osloboditi od kazne.
 
 ###### Član 336 – Sprečavanje i ometanje dokazivanja
 
 <a id="cl336-st1"></a>(1) Ko svedoku ili veštaku ili drugom učesniku u postupku pred sudom ili drugim državnim organom učini ili obeća poklon ili drugu korist, ili primeni silu ili pretnju u nameri da to lice davanjem lažnog iskaza ili nedavanjem iskaza utiče na ishod postupka,
 
-<a id="cl336-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl336-st3"></a>(2) Ko u nameri da spreči ili oteža dokazivanje sakrije, uništi, ošteti ili delimično ili potpuno učini neupotrebljivom ispravu, odnosno druge predmete koji služe za dokazivanje,
+<a id="cl336-st2"></a>(2) Ko u nameri da spreči ili oteža dokazivanje sakrije, uništi, ošteti ili delimično ili potpuno učini neupotrebljivom ispravu, odnosno druge predmete koji služe za dokazivanje,
 
-<a id="cl336-st4"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl336-st5"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko ukloni, uništi, pokvari, pomeri ili premesti kakav granični kamen, zemljomerski znak ili uopšte kakav znak o svojini na nepokretnosti ili o pravu na upotrebu vode ili ko u istoj nameri ovakav znak lažno postavi.
+<a id="cl336-st3"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko ukloni, uništi, pokvari, pomeri ili premesti kakav granični kamen, zemljomerski znak ili uopšte kakav znak o svojini na nepokretnosti ili o pravu na upotrebu vode ili ko u istoj nameri ovakav znak lažno postavi.
 
-<a id="cl336-st6"></a>(4) Ako je delo iz stava 2. ovog člana učinjeno u krivičnom postupku,
+<a id="cl336-st4"></a>(4) Ako je delo iz stava 2. ovog člana učinjeno u krivičnom postupku,
 
-<a id="cl336-st7"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
 
 ###### Član 336a – Nedozvoljeno javno komentarisanje sudskih postupaka
 
@@ -4258,109 +4288,109 @@ KRIVIČNI ZAKONIK
 
 <a id="cl336b-st1"></a>(1) Ko druge poziva na otpor ili na neizvršenje sudskih odluka ili na drugi način ometa vođenje sudskog postupka,
 
-<a id="cl336b-st2"></a>kazniće se zatvorom do tri godine i novčanom kaznom.
+kazniće se zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl336b-st3"></a>(2) Ko uvredom, silom, pretnjom ili na drugi način ometa ili spreči sudiju, javnog tužioca, zamenika javnog tužioca ili advokata u vršenju sudijske ili tužilačke funkcije, ili advokatske službe,
+<a id="cl336b-st2"></a>(2) Ko uvredom, silom, pretnjom ili na drugi način ometa ili spreči sudiju, javnog tužioca, zamenika javnog tužioca ili advokata u vršenju sudijske ili tužilačke funkcije, ili advokatske službe,
 
-<a id="cl336b-st4"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl336b-st5"></a>(3) Ako prilikom izvršenja dela iz stava 2. ovog člana učinilac nanese laku telesnu povredu sudiji, javnom tužiocu ili zameniku javnog tužioca ili advokatu ili preti upotrebom oružja,
+<a id="cl336b-st3"></a>(3) Ako prilikom izvršenja dela iz stava 2. ovog člana učinilac nanese laku telesnu povredu sudiji, javnom tužiocu ili zameniku javnog tužioca ili advokatu ili preti upotrebom oružja,
 
-<a id="cl336b-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl336b-st7"></a>(4) Ako prilikom izvršenja dela iz stava 2. ovog člana učinilac nanese tešku telesnu povredu sudiji, javnom tužiocu ili zameniku javnog tužioca ili advokatu,
+<a id="cl336b-st4"></a>(4) Ako prilikom izvršenja dela iz stava 2. ovog člana učinilac nanese tešku telesnu povredu sudiji, javnom tužiocu ili zameniku javnog tužioca ili advokatu,
 
-<a id="cl336b-st8"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
 ###### Član 336v – Napad na advokata
 
 <a id="cl336v-st1"></a>(1) Ko napadne advokata ili člana njegove porodice, a u vezi sa obavljanjem advokatske službe,
 
-<a id="cl336v-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl336v-st3"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu advokatu ili članu njegove porodice ili preti upotrebom oružja,
+<a id="cl336v-st2"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu advokatu ili članu njegove porodice ili preti upotrebom oružja,
 
-<a id="cl336v-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl336v-st5"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu advokatu ili članu njegove porodice,
+<a id="cl336v-st3"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu advokatu ili članu njegove porodice,
 
-<a id="cl336v-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl336v-st7"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini advokata ili člana njegove porodice,
+<a id="cl336v-st4"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini advokata ili člana njegove porodice,
 
-<a id="cl336v-st8"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl336v-st9"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
+<a id="cl336v-st5"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
 
-<a id="cl336v-st10"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl336v-st11"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema advokatu ili članu njegove porodice, u vezi sa obavljanjem advokatske službe.
+<a id="cl336v-st6"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema advokatu ili članu njegove porodice, u vezi sa obavljanjem advokatske službe.
 
 ###### Član 337 – Povreda tajnosti postupka
 
 <a id="cl337-st1"></a>(1) Ko neovlašćeno otkrije ono što je saznao u sudskom, prekršajnom, upravnom ili drugom zakonom propisanom postupku, a što se po zakonu ne može objaviti ili je odlukom suda ili drugog nadležnog organa proglašeno kao tajna,
 
-<a id="cl337-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl337-st3"></a>(2) Ko bez odluke suda objavi tok krivičnog postupka u kojem je isključena javnost ili odluku koja je u krivičnom postupku prema maloletniku donesena ili ko objavi ime maloletnika prema kojem je postupak vođen ili podatke iz kojih se može saznati o kom se maloletniku radi,
+<a id="cl337-st2"></a>(2) Ko bez odluke suda objavi tok krivičnog postupka u kojem je isključena javnost ili odluku koja je u krivičnom postupku prema maloletniku donesena ili ko objavi ime maloletnika prema kojem je postupak vođen ili podatke iz kojih se može saznati o kom se maloletniku radi,
 
-<a id="cl337-st4"></a>kazniće se zatvorom do dve godine.
+kazniće se zatvorom do dve godine.
 
-<a id="cl337-st5"></a>(3) Ko neovlašćeno otkrije podatke o identitetu ili lične podatke lica zaštićenog u krivičnom postupku ili podatke u vezi sa programom zaštite,
+<a id="cl337-st3"></a>(3) Ko neovlašćeno otkrije podatke o identitetu ili lične podatke lica zaštićenog u krivičnom postupku ili podatke u vezi sa programom zaštite,
 
-<a id="cl337-st6"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl337-st7"></a>(4) Ako su usled dela iz stava 3. ovog člana nastupile teške posledice po zaštićeno lice ili je krivični postupak bio onemogućen ili u znatnoj meri otežan,
+<a id="cl337-st4"></a>(4) Ako su usled dela iz stava 3. ovog člana nastupile teške posledice po zaštićeno lice ili je krivični postupak bio onemogućen ili u znatnoj meri otežan,
 
-<a id="cl337-st8"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
 ###### Član 338 – Pobuna lica lišenih slobode
 
 <a id="cl338-st1"></a>(1) Lica koja su na osnovu zakona lišena slobode, koja se skupe u nameri da se nasilno oslobode ili da zajednički napadnu lica čijem su nadzoru poverena ili da ih silom ili pretnjom da će neposredno upotrebiti silu prinude da učine ili propuste nešto što je protivno njihovoj dužnosti,
 
-<a id="cl338-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl338-st3"></a>(2) Učinilac dela iz stava 1. ovog člana koji upotrebi silu ili pretnju,
+<a id="cl338-st2"></a>(2) Učinilac dela iz stava 1. ovog člana koji upotrebi silu ili pretnju,
 
-<a id="cl338-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 339 – Bekstvo i omogućavanje bekstva lica lišenog slobode
 
 <a id="cl339-st1"></a>(1) Lice lišeno slobode na osnovu zakona koje upotrebom sile protiv nekog lica ili pretnjom da će neposredno napasti na život ili telo pobegne,
 
-<a id="cl339-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl339-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se ko silom, pretnjom, obmanom ili na drugi način omogući bekstvo licu koje je na osnovu zakona lišeno slobode.
+<a id="cl339-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se ko silom, pretnjom, obmanom ili na drugi način omogući bekstvo licu koje je na osnovu zakona lišeno slobode.
 
-<a id="cl339-st4"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini grupa ili je omogućeno bekstvo grupe,
+<a id="cl339-st3"></a>(3) Ako delo iz st. 1. i 2. ovog člana učini grupa ili je omogućeno bekstvo grupe,
 
-<a id="cl339-st5"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 340 – Neizvršenje sudske odluke
 
 <a id="cl340-st1"></a>(1) Službeno ili odgovorno lice koje odbije da izvrši pravnosnažnu sudsku odluku ili je ne izvrši u zakonskom ili odlukom određenom roku,
 
-<a id="cl340-st2"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl340-st3"></a>(2) Ako lice iz stava 1. ovog člana izvrši pravnosnažnu sudsku odluku, može se osloboditi od kazne.
+<a id="cl340-st2"></a>(2) Ako lice iz stava 1. ovog člana izvrši pravnosnažnu sudsku odluku, može se osloboditi od kazne.
 
 ###### Član 340a – Kršenje zabrane utvrđene merom bezbednosti
 
 <a id="cl340a-st1"></a>Ko prekrši zabranu utvrđenu izrečenom merom bezbednosti,
 
-<a id="cl340a-st2"></a>kazniće se novčanom kaznom ili zatvorom do šest meseci.
+kazniće se novčanom kaznom ili zatvorom do šest meseci.
 
 ###### Član 341 – Protivzakonito omogućavanje vršenja određenih poziva, funkcija, dužnosti, poslova i delatnosti
 
 <a id="cl341-st1"></a>Ko omogući nekom licu vršenje određenih poziva, funkcija, dužnosti, poslova ili delatnosti iako je znao da je vršenje istih tom licu zabranjeno pravnosnažnom odlukom kojom mu je izrečena odgovarajuća mera bezbednosti ili zaštitna mera ili je takva zabrana nastupila kao pravna posledica osude,
 
-<a id="cl341-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 342 – Nadripisarstvo
 
 <a id="cl342-st1"></a>Ko se neovlašćeno i uz naknadu bavi pružanjem pravne pomoći,
 
-<a id="cl342-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 #### GLAVA TRIDESET PRVA – KRIVIČNA DELA PROTIV JAVNOG REDA I MIRA
 
@@ -4368,329 +4398,329 @@ KRIVIČNI ZAKONIK
 
 <a id="cl343-st1"></a>(1) Ko iznošenjem ili pronošenjem lažnih vesti ili tvrđenja izazove paniku, ili teže narušavanje javnog reda ili mira ili osujeti ili značajnije omete sprovođenje odluka i mera državnih organa ili organizacija koje vrše javna ovlašćenja,
 
-<a id="cl343-st2"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl343-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno putem sredstava javnog informisanja ili sličnih sredstava ili na javnom skupu,
+<a id="cl343-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno putem sredstava javnog informisanja ili sličnih sredstava ili na javnom skupu,
 
-<a id="cl343-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
 ###### Član 344 – Nasilničko ponašanje
 
 <a id="cl344-st1"></a>(1) Ko grubim vređanjem ili zlostavljanjem drugog, vršenjem nasilja prema drugom, izazivanjem tuče ili drskim ili bezobzirnim ponašanjem značajnije ugrožava spokojstvo građana ili teže remeti javni red i mir,
 
-<a id="cl344-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl344-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno u grupi ili je pri izvršenju dela nekom licu nanesena laka telesna povreda ili je došlo do teškog ponižavanja građana,
+<a id="cl344-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno u grupi ili je pri izvršenju dela nekom licu nanesena laka telesna povreda ili je došlo do teškog ponižavanja građana,
 
-<a id="cl344-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
 ###### Član 344a – Nasilničko ponašanje na sportskoj priredbi ili javnom skupu
 
 <a id="cl344a-st1"></a>(1) Ko fizički napadne ili se fizički obračunava sa učesnicima sportske priredbe ili javnog skupa, vrši nasilje ili oštećuje imovinu veće vrednosti prilikom dolaska ili odlaska sa sportske priredbe ili javnog skupa, unese u sportski objekat ili baca na sportski teren, među gledaoce ili učesnike javnog skupa predmete, pirotehnička sredstva ili druge eksplozivne, zapaljive ili škodljive supstance koje mogu da izazovu telesne povrede ili ugroze zdravlje učesnika sportske priredbe ili javnog skupa, neovlašćeno uđe na sportski teren ili deo gledališta namenjen protivničkim navijačima i izazove nasilje, oštećuje sportski objekat, njegovu opremu, uređaje i instalacije, svojim ponašanjem ili parolama na sportskoj priredbi ili javnom skupu izaziva nacionalnu, rasnu, versku ili drugu mržnju ili netrpeljivost zasnovanu na nekom diskriminatornom osnovu usled čega dođe do nasilja ili fizičkog obračuna sa učesnicima,
 
-<a id="cl344a-st2"></a>kazniće se zatvorom od jedne do pet godina i novčanom kaznom.
+kazniće se zatvorom od jedne do pet godina i novčanom kaznom.
 
-<a id="cl344a-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno od strane grupe,
+<a id="cl344a-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno od strane grupe,
 
-<a id="cl344a-st4"></a>učinilac će se kazniti zatvorom od dve do osam godina.
+učinilac će se kazniti zatvorom od dve do osam godina.
 
-<a id="cl344a-st5"></a>(3) Kolovođa grupe koja izvrši delo iz stava 1. ovog člana,
+<a id="cl344a-st3"></a>(3) Kolovođa grupe koja izvrši delo iz stava 1. ovog člana,
 
-<a id="cl344a-st6"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl344a-st7"></a>(4) Ako je izvršenjem dela iz stava 1. ovog člana došlo do nereda u kome je nekom licu naneta teška telesna povreda ili je oštećena imovina veće vrednosti,
+<a id="cl344a-st4"></a>(4) Ako je izvršenjem dela iz stava 1. ovog člana došlo do nereda u kome je nekom licu naneta teška telesna povreda ili je oštećena imovina veće vrednosti,
 
-<a id="cl344a-st8"></a>učinilac će se kazniti zatvorom od tri do dvanaest godina.
+učinilac će se kazniti zatvorom od tri do dvanaest godina.
 
-<a id="cl344a-st9"></a>(5) Službeno ili odgovorno lice koje pri organizovanju sportske priredbe ili javnog skupa ne preduzme mere obezbeđenja kako bi se onemogućio ili sprečio nered, pa usled toga budu ugroženi život ili telo većeg broja ljudi ili imovina veće vrednosti,
+<a id="cl344a-st5"></a>(5) Službeno ili odgovorno lice koje pri organizovanju sportske priredbe ili javnog skupa ne preduzme mere obezbeđenja kako bi se onemogućio ili sprečio nered, pa usled toga budu ugroženi život ili telo većeg broja ljudi ili imovina veće vrednosti,
 
-<a id="cl344a-st10"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl344a-st11"></a>(6) Učiniocu dela iz st. 1. do 4. ovog člana koje je izvršeno na sportskoj priredbi obavezno se izriče mera bezbednosti zabrane prisustvovanja određenim sportskim priredbama.
+<a id="cl344a-st6"></a>(6) Učiniocu dela iz st. 1. do 4. ovog člana koje je izvršeno na sportskoj priredbi obavezno se izriče mera bezbednosti zabrane prisustvovanja određenim sportskim priredbama.
 
 ###### Član 344b – Napad na lice zaposleno u ustanovi u oblasti obrazovanja i vaspitanja
 
 <a id="cl344b-st1"></a>(1) Ko napadne lice zaposleno u ustanovi u oblasti obrazovanja i vaspitanja ili člana njegove porodice, a u vezi sa poslovima koji se obavljaju u ustanovi,
 
-<a id="cl344b-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl344b-st3"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu licu zaposlenom u ustanovi u oblasti obrazovanja i vaspitanja ili članu njegove porodice ili preti upotrebom oružja,
+<a id="cl344b-st2"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu licu zaposlenom u ustanovi u oblasti obrazovanja i vaspitanja ili članu njegove porodice ili preti upotrebom oružja,
 
-<a id="cl344b-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl344b-st5"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu licu zaposlenom u ustanovi u oblasti obrazovanja i vaspitanja ili članu njegove porodice,
+<a id="cl344b-st3"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu licu zaposlenom u ustanovi u oblasti obrazovanja i vaspitanja ili članu njegove porodice,
 
-<a id="cl344b-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl344b-st7"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini lica zaposlenog u ustanovi u oblasti obrazovanja i vaspitanja ili člana njegove porodice,
+<a id="cl344b-st4"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini lica zaposlenog u ustanovi u oblasti obrazovanja i vaspitanja ili člana njegove porodice,
 
-<a id="cl344b-st8"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl344b-st9"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
+<a id="cl344b-st5"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
 
-<a id="cl344b-st10"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl344b-st11"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema licu zaposlenom u ustanovi u oblasti obrazovanja i vaspitanja ili članu njegove porodice, u vezi sa poslovima koji se obavljaju u ustanovi.
+<a id="cl344b-st6"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema licu zaposlenom u ustanovi u oblasti obrazovanja i vaspitanja ili članu njegove porodice, u vezi sa poslovima koji se obavljaju u ustanovi.
 
 ###### Član 344v – Napad na lice zaposleno u zdravstvenoj ustanovi
 
 <a id="cl344v-st1"></a>(1) Ko napadne lice zaposleno u zdravstvenoj ustanovi ili člana njegove porodice, a u vezi sa poslovima koji se obavljaju u ustanovi,
 
-<a id="cl344v-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl344v-st3"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu licu zaposlenom u zdravstvenoj ustanovi ili članu njegove porodice ili preti upotrebom oružja,
+<a id="cl344v-st2"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu licu zaposlenom u zdravstvenoj ustanovi ili članu njegove porodice ili preti upotrebom oružja,
 
-<a id="cl344v-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl344v-st5"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu licu zaposlenom u zdravstvenoj ustanovi ili članu njegove porodice,
+<a id="cl344v-st3"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu licu zaposlenom u zdravstvenoj ustanovi ili članu njegove porodice,
 
-<a id="cl344v-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl344v-st7"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini lica zaposlenog u zdravstvenoj ustanovi ili člana njegove porodice,
+<a id="cl344v-st4"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini lica zaposlenog u zdravstvenoj ustanovi ili člana njegove porodice,
 
-<a id="cl344v-st8"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl344v-st9"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
+<a id="cl344v-st5"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
 
-<a id="cl344v-st10"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl344v-st11"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema licu zaposlenom u zdravstvenoj ustanovi ili članu njegove porodice, u vezi sa poslovima koji se obavljaju u ustanovi.
+<a id="cl344v-st6"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema licu zaposlenom u zdravstvenoj ustanovi ili članu njegove porodice, u vezi sa poslovima koji se obavljaju u ustanovi.
 
 ###### Član 344g – Napad na lice zaposleno u ustanovi socijalne zaštite
 
 <a id="cl344g-st1"></a>(1) Ko napadne lice zaposleno u ustanovi socijalne zaštite ili člana njegove porodice, a u vezi sa poslovima koji se obavljaju u ustanovi,
 
-<a id="cl344g-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl344g-st3"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu licu zaposlenom u ustanovi socijalne zaštite ili članu njegove porodice ili preti upotrebom oružja,
+<a id="cl344g-st2"></a>(2) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese laku telesnu povredu licu zaposlenom u ustanovi socijalne zaštite ili članu njegove porodice ili preti upotrebom oružja,
 
-<a id="cl344g-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl344g-st5"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu licu zaposlenom u ustanovi socijalne zaštite ili članu njegove porodice,
+<a id="cl344g-st3"></a>(3) Ako prilikom izvršenja dela iz stava 1. ovog člana učinilac nanese tešku telesnu povredu licu zaposlenom u ustanovi socijalne zaštite ili članu njegove porodice,
 
-<a id="cl344g-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl344g-st7"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini lica zaposlenog u ustanovi socijalne zaštite ili člana njegove porodice,
+<a id="cl344g-st4"></a>(4) Ko uništi, ošteti ili učini neupotrebljivom stvar u imovini lica zaposlenog u ustanovi socijalne zaštite ili člana njegove porodice,
 
-<a id="cl344g-st8"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl344g-st9"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
+<a id="cl344g-st5"></a>(5) Ako je delom iz stava 4. ovog člana prouzrokovana šteta koja prelazi četiristo pedeset hiljada dinara,
 
-<a id="cl344g-st10"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl344g-st11"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema licu zaposlenom u ustanovi socijalne zaštite ili članu njegove porodice, u vezi sa poslovima koji se obavljaju u ustanovi.
+<a id="cl344g-st6"></a>(6) Delo iz st. 4. i 5. ovog člana postoji ako je učinjeno prema licu zaposlenom u ustanovi socijalne zaštite ili članu njegove porodice, u vezi sa poslovima koji se obavljaju u ustanovi.
 
 ###### Član 345 – Dogovor za izvršenje krivičnog dela
 
 <a id="cl345-st1"></a>(1) Ko se sa drugim dogovori da izvrši određeno krivično delo za koje se može izreći pet godina zatvora ili teža kazna,
 
-<a id="cl345-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl345-st3"></a>(2) Ako se dogovor iz stava 1. ovog člana odnosi na izvršenje određenog krivičnog dela za koje se može izreći kazna doživotnog zatvora,
+<a id="cl345-st2"></a>(2) Ako se dogovor iz stava 1. ovog člana odnosi na izvršenje određenog krivičnog dela za koje se može izreći kazna doživotnog zatvora,
 
-<a id="cl345-st4"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
 ###### Član 346 – Udruživanje radi vršenja krivičnih dela
 
 <a id="cl346-st1"></a>(1) Ko organizuje grupu koja ima za cilj vršenje krivičnih dela za koje se može izreći kazna zatvora od tri godine ili teža kazna, ako zakonom za takvo organizovanje nije predviđena teža kazna,
 
-<a id="cl346-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl346-st3"></a>(2) Ko organizuje organizovanu kriminalnu grupu, ako zakonom za takvo organizovanje nije predviđena teža kazna,
+<a id="cl346-st2"></a>(2) Ko organizuje organizovanu kriminalnu grupu, ako zakonom za takvo organizovanje nije predviđena teža kazna,
 
-<a id="cl346-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl346-st5"></a>(3) Pripadnik grupe iz stava 1. ovog člana,
+<a id="cl346-st3"></a>(3) Pripadnik grupe iz stava 1. ovog člana,
 
-<a id="cl346-st6"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl346-st7"></a>(4) Pripadnik organizovane kriminalne grupe iz stava 2. ovog člana,
+<a id="cl346-st4"></a>(4) Pripadnik organizovane kriminalne grupe iz stava 2. ovog člana,
 
-<a id="cl346-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl346-st9"></a>(5) Ako se delo iz st. 1. i 2. ovog člana odnosi na grupu ili organizovanu kriminalnu grupu, koja ima za cilj vršenje krivičnih dela za koje se može izreći kazna zatvora od dvadeset godina ili doživotni zatvor,
+<a id="cl346-st5"></a>(5) Ako se delo iz st. 1. i 2. ovog člana odnosi na grupu ili organizovanu kriminalnu grupu, koja ima za cilj vršenje krivičnih dela za koje se može izreći kazna zatvora od dvadeset godina ili doživotni zatvor,
 
-<a id="cl346-st10"></a>organizator grupe ili organizovane kriminalne grupe će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom, a pripadnik grupe ili organizovane kriminalne grupe zatvorom od šest meseci do pet godina.
+organizator grupe ili organizovane kriminalne grupe će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom, a pripadnik grupe ili organizovane kriminalne grupe zatvorom od šest meseci do pet godina.
 
-<a id="cl346-st11"></a>(6) Organizator grupe ili organizovane kriminalne grupe iz st. 1, 2. i 5. ovog člana koji otkrivanjem grupe ili organizovane kriminalne grupe ili na drugi način spreči izvršenje krivičnih dela radi čijeg vršenja je grupa ili organizovana kriminalna grupa organizovana,
+<a id="cl346-st6"></a>(6) Organizator grupe ili organizovane kriminalne grupe iz st. 1, 2. i 5. ovog člana koji otkrivanjem grupe ili organizovane kriminalne grupe ili na drugi način spreči izvršenje krivičnih dela radi čijeg vršenja je grupa ili organizovana kriminalna grupa organizovana,
 
-<a id="cl346-st12"></a>kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
+kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
 
-<a id="cl346-st13"></a>(7) Pripadnik grupe ili organizovane kriminalne grupe iz st. 3. do 5. ovog člana koji otkrije grupu ili organizovanu kriminalnu grupu pre nego što je u njenom sastavu ili za nju učinio neko krivično delo, predviđenim st. 3. do 5. ovog člana radi čijeg vršenja je grupa ili organizovana kriminalna grupa organizovana,
+<a id="cl346-st7"></a>(7) Pripadnik grupe ili organizovane kriminalne grupe iz st. 3. do 5. ovog člana koji otkrije grupu ili organizovanu kriminalnu grupu pre nego što je u njenom sastavu ili za nju učinio neko krivično delo, predviđenim st. 3. do 5. ovog člana radi čijeg vršenja je grupa ili organizovana kriminalna grupa organizovana,
 
-<a id="cl346-st14"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine, a može se i osloboditi od kazne.
+kazniće se novčanom kaznom ili zatvorom do jedne godine, a može se i osloboditi od kazne.
 
 ###### Član 347 – Izrađivanje i nabavljanje oružja i sredstava namenjenih za izvršenje krivičnog dela
 
 <a id="cl347-st1"></a>Ko radi izvršenja krivičnog dela izrađuje, nabavlja ili drugom omogućava da dođe do oružja, municije, eksplozivnih materija ili minsko-eksplozivnih sredstava, kao i sredstava potrebnih za njihovo pravljenje ili otrova,
 
-<a id="cl347-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
 ###### Član 348 – Nedozvoljeno držanje i nošenje vatrenog oružja, municije i eksplozivnih materija
 
 <a id="cl348-st1"></a>(1) Ko neovlašćeno drži vatreno oružje, njegove delove, municiju ili eksplozivne materije,
 
-<a id="cl348-st2"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl348-st3"></a>(2) Ako je predmet dela iz stava 1. ovog člana vatreno oružje, municija, eksplozivne materije ili sredstva na bazi eksplozivnih materija, 3D štampano vatreno oružje ili gasno oružje, čija izrada, prodaja, nabavka, razmena ili držanje nije dozvoljeno građanima ili je u pitanju veća količina oružja, municije ili sredstava ili se radi o drugim sredstvima velike razorne moći,
+<a id="cl348-st2"></a>(2) Ako je predmet dela iz stava 1. ovog člana vatreno oružje, municija, eksplozivne materije ili sredstva na bazi eksplozivnih materija, 3D štampano vatreno oružje ili gasno oružje, čija izrada, prodaja, nabavka, razmena ili držanje nije dozvoljeno građanima ili je u pitanju veća količina oružja, municije ili sredstava ili se radi o drugim sredstvima velike razorne moći,
 
-<a id="cl348-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-<a id="cl348-st5"></a>(3) Ko neovlašćeno nosi predmete iz st. 1. i 2. ovog člana,
+<a id="cl348-st3"></a>(3) Ko neovlašćeno nosi predmete iz st. 1. i 2. ovog člana,
 
-<a id="cl348-st6"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl348-st7"></a>(4) Ko neovlašćeno nosi predmete dela iz stava 1. ovog člana za čije nabavljanje i držanje ima odobrenje nadležnog organa,
+<a id="cl348-st4"></a>(4) Ko neovlašćeno nosi predmete dela iz stava 1. ovog člana za čije nabavljanje i držanje ima odobrenje nadležnog organa,
 
-<a id="cl348-st8"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl348-st9"></a>(5) Oružje, njegovi delovi, municija, eksplozivne materije ili sredstva iz st. 1–4. ovog člana oduzeće se.
+<a id="cl348-st5"></a>(5) Oružje, njegovi delovi, municija, eksplozivne materije ili sredstva iz st. 1–4. ovog člana oduzeće se.
 
 ###### Član 348a – Nedozvoljena proizvodnja vatrenog oružja, municije i eksplozivnih materija
 
 <a id="cl348a-st1"></a>(1) Ko neovlašćeno izrađuje vatreno oružje, njegove delove, municiju ili eksplozivne materije ili vrši 3D štampanje vatrenog oružja, njegovih delova i municije ili ponovo aktivira onesposobljeno vatreno oružje,
 
-<a id="cl348a-st2"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl348a-st3"></a>(2) Ako je predmet dela iz stava 1. ovog člana vatreno oružje, municija, eksplozivne materije ili sredstva na bazi eksplozivne materije ili gasno oružje, čija izrada, prodaja, nabavka, razmena ili držanje nije dozvoljeno građanima ili su u pitanju veće količine oružja, municije ili sredstava ili se radi o drugim sredstvima velike razorne moći,
+<a id="cl348a-st2"></a>(2) Ako je predmet dela iz stava 1. ovog člana vatreno oružje, municija, eksplozivne materije ili sredstva na bazi eksplozivne materije ili gasno oružje, čija izrada, prodaja, nabavka, razmena ili držanje nije dozvoljeno građanima ili su u pitanju veće količine oružja, municije ili sredstava ili se radi o drugim sredstvima velike razorne moći,
 
-<a id="cl348a-st4"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-<a id="cl348a-st5"></a>(3) Ko poseduje 3D nacrte za proizvodnju vatrenog oružja iz st. 1. i 2. ovog člana,
+<a id="cl348a-st3"></a>(3) Ko poseduje 3D nacrte za proizvodnju vatrenog oružja iz st. 1. i 2. ovog člana,
 
-<a id="cl348a-st6"></a>kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
+kazniće se zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl348a-st7"></a>(4) Vatreno oružje, njegovi delovi, municija, eksplozivne materije, sredstva ili 3D nacrti za proizvodnju vatrenog oružja oduzeće se.
+<a id="cl348a-st4"></a>(4) Vatreno oružje, njegovi delovi, municija, eksplozivne materije, sredstva ili 3D nacrti za proizvodnju vatrenog oružja oduzeće se.
 
 ###### Član 348b – Nedozvoljen promet i krijumčarenje vatrenog oružja, municije i eksplozivnih materija
 
 <a id="cl348b-st1"></a>(1) Ko bez ovlašćenja uvozi, izvozi, ili na drugi način stiče, prodaje, isporučuje, premešta ili vrši prenos vatrenog oružja, njegovih delova, municije ili eksplozivnih materija na teritoriji Srbije ili iz ili preko teritorije Srbije u drugu državu i iz druge države na teritoriju Srbije,
 
-<a id="cl348b-st2"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl348b-st3"></a>(2) Ako je predmet dela iz stava 1. ovog člana vatreno oružje, municija, eksplozivne materije ili sredstva na bazi eksplozivnih materija ili gasno oružje, čija izrada, prodaja, nabavka, razmena ili držanje nije dozvoljeno građanima ili su u pitanju veće količine oružja, municije ili se radi o drugim sredstvima velike razorne moći ili oružje nije označeno ili je nepravilno označeno,
+<a id="cl348b-st2"></a>(2) Ako je predmet dela iz stava 1. ovog člana vatreno oružje, municija, eksplozivne materije ili sredstva na bazi eksplozivnih materija ili gasno oružje, čija izrada, prodaja, nabavka, razmena ili držanje nije dozvoljeno građanima ili su u pitanju veće količine oružja, municije ili se radi o drugim sredstvima velike razorne moći ili oružje nije označeno ili je nepravilno označeno,
 
-<a id="cl348b-st4"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
-<a id="cl348b-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana izvršeno od strane grupe, ili je učinilac ovog dela organizovao mrežu preprodavaca ili posrednika,
+<a id="cl348b-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana izvršeno od strane grupe, ili je učinilac ovog dela organizovao mrežu preprodavaca ili posrednika,
 
-<a id="cl348b-st6"></a>učinilac će se kazniti zatvorom od najmanje pet godina.
+učinilac će se kazniti zatvorom od najmanje pet godina.
 
-<a id="cl348b-st7"></a>(4) Ako je delo iz st. 1. i 2. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl348b-st4"></a>(4) Ako je delo iz st. 1. i 2. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl348b-st8"></a>učinilac će se kazniti zatvorom od najmanje deset godina.
+učinilac će se kazniti zatvorom od najmanje deset godina.
 
-<a id="cl348b-st9"></a>(5) Vatreno oružje, njegovi delovi, municija i eksplozivne materije oduzeće se.
+<a id="cl348b-st5"></a>(5) Vatreno oružje, njegovi delovi, municija i eksplozivne materije oduzeće se.
 
 ###### Član 348v – Neovlašćeno ispitivanje, žigosanje i obeležavanje oružja, naprava ili municije
 
 <a id="cl348v-st1"></a>(1) Ko neovlašćeno ispituje, žigoše i obeležava oružje, naprave ili municiju,
 
-<a id="cl348v-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl348v-st3"></a>(2) Oružje, njegovi delovi, naprave, municija i sredstva namenjena za izvršenje dela iz stava 1. ovog člana oduzeće se.
+<a id="cl348v-st2"></a>(2) Oružje, njegovi delovi, naprave, municija i sredstva namenjena za izvršenje dela iz stava 1. ovog člana oduzeće se.
 
-<a id="cl348v-st4"></a>(3) Pod oružjem, napravom ili municijom iz stava 1. ovog člana podrazumevaju se oružje, naprave i municija, određeni u smislu zakona koji uređuje ispitivanje, žigosanje i obeležavanje oružja, naprava ili municije.
+<a id="cl348v-st3"></a>(3) Pod oružjem, napravom ili municijom iz stava 1. ovog člana podrazumevaju se oružje, naprave i municija, određeni u smislu zakona koji uređuje ispitivanje, žigosanje i obeležavanje oružja, naprava ili municije.
 
 ###### Član 348g – Falsifikovanje žigova ili oznaka za ispitivanje, žigosanje i obeležavanje oružja, naprava i municije
 
 <a id="cl348g-st1"></a>(1) Ko u nameri da ih upotrebi kao prave, napravi lažne žigove ili oznake za ispitivanje, žigosanje i obeležavanje oružja, naprava i municije ili ko u istoj nameri takve prave žigove ili oznake uništi, ukloni ili preinači ili ko takve lažne ili preinačene žigove ili oznake upotrebi kao prave,
 
-<a id="cl348g-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl348g-st3"></a>(2) Žigovi ili oznake iz stava 1. ovog člana oduzeće se.
+<a id="cl348g-st2"></a>(2) Žigovi ili oznake iz stava 1. ovog člana oduzeće se.
 
-<a id="cl348g-st4"></a>((3) Pod oružjem, napravom ili municijom iz stava 1. ovog člana podrazumevaju se oružje, naprave i municija, određeni u smislu člana 348v stav 3. ovog zakonika.
+<a id="cl348g-st3"></a>((3) Pod oružjem, napravom ili municijom iz stava 1. ovog člana podrazumevaju se oružje, naprave i municija, određeni u smislu člana 348v stav 3. ovog zakonika.
 
 ###### Član 349 – Učestvovanje u grupi koja izvrši krivično delo
 
 <a id="cl349-st1"></a>(1) Ko učestvuje u grupi ljudi koja zajedničkim delovanjem liši života neko lice ili mu nanese tešku telesnu povredu, ošteti imovinu u većem obimu ili učini drugo krivično delo za koje se može izreći pet godina zatvora ili teža kazna ili koja pokuša da izvrši neko od tih dela,
 
-<a id="cl349-st2"></a>kazniće se za samo učestvovanje zatvorom od tri meseca do pet godina.
+kazniće se za samo učestvovanje zatvorom od tri meseca do pet godina.
 
-<a id="cl349-st3"></a>(2) Kolovođa grupe koja izvrši delo iz stava 1. ovog člana,
+<a id="cl349-st2"></a>(2) Kolovođa grupe koja izvrši delo iz stava 1. ovog člana,
 
-<a id="cl349-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
 ###### Član 350 – Nedozvoljen prelaz državne granice i krijumčarenje ljudi
 
 <a id="cl350-st1"></a>(1) Ko bez propisane dozvole pređe ili pokuša da pređe granicu Srbije, naoružan ili upotrebom nasilja,
 
-<a id="cl350-st2"></a>kazniće se zatvorom do jedne godine.
+kazniće se zatvorom do jedne godine.
 
-<a id="cl350-st3"></a>(2) Ko u nameri da sebi ili drugom pribavi kakvu korist, omogućava drugom nedozvoljeni prelaz granice Srbije ili nedozvoljeni boravak ili tranzit kroz Srbiju,
+<a id="cl350-st2"></a>(2) Ko u nameri da sebi ili drugom pribavi kakvu korist, omogućava drugom nedozvoljeni prelaz granice Srbije ili nedozvoljeni boravak ili tranzit kroz Srbiju,
 
-<a id="cl350-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl350-st5"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno od strane grupe, zloupotrebom službenog položaja, ili na način kojim se ugrožava život ili zdravlje lica čiji se nedozvoljeni prelaz granice Srbije, boravak ili tranzit omogućava ili je krijumčaren veći broj lica,
+<a id="cl350-st3"></a>(3) Ako je delo iz stava 2. ovog člana učinjeno od strane grupe, zloupotrebom službenog položaja, ili na način kojim se ugrožava život ili zdravlje lica čiji se nedozvoljeni prelaz granice Srbije, boravak ili tranzit omogućava ili je krijumčaren veći broj lica,
 
-<a id="cl350-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl350-st7"></a>(4) Ako je delo iz stava 2. ovog člana učinjeno od strane organizovane kriminalne grupe,
+<a id="cl350-st4"></a>(4) Ako je delo iz stava 2. ovog člana učinjeno od strane organizovane kriminalne grupe,
 
-<a id="cl350-st8"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl350-st9"></a>(5) Sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. do 3. ovog člana oduzeće se.
+<a id="cl350-st5"></a>(5) Sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. do 3. ovog člana oduzeće se.
 
 ###### Član 350a – Omogućavanje zloupotrebe ostvarivanja prava azila u stranoj državi
 
 <a id="cl350a-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi kakvu korist, vrši ili organizuje transport, prebacivanje, prihvat, smeštaj, skrivanje ili na drugi način omogućava da državljanin Srbije lažnim prikazivanjem ugroženosti njegovih ljudskih prava i sloboda, u stranoj državi zatraži azil,
 
-<a id="cl350a-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl350a-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno od strane grupe ili zloupotrebom ovlašćenja,
+<a id="cl350a-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno od strane grupe ili zloupotrebom ovlašćenja,
 
-<a id="cl350a-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl350a-st5"></a>(3) Za delo iz stava 2. ovog člana organizator će se kazniti zatvorom od jedne do osam godina.
+<a id="cl350a-st3"></a>(3) Za delo iz stava 2. ovog člana organizator će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl350a-st6"></a>(4) Predmeti, prevozna i druga sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. do 3. ovog člana, oduzeće se.
+<a id="cl350a-st4"></a>(4) Predmeti, prevozna i druga sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. do 3. ovog člana, oduzeće se.
 
 ###### Član 351 – Zloupotreba znaka za pomoć i znaka za opasnost
 
 <a id="cl351-st1"></a>Ko zloupotrebi znak za pomoć ili znak za opasnost ili neosnovano pozove u pomoć i time izazove preduzimanje nepotrebnih mera državnih organa, protivpožarne ili druge nadležne organizacije ili izazove poremećaj u saobraćaju,
 
-<a id="cl351-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 352 – Neovlašćeno organizovanje igara na sreću
 
 <a id="cl352-st1"></a>(1) Ko bez odobrenja nadležnog organa priređuje igre na sreću,
 
-<a id="cl352-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl352-st3"></a>(2) Organizator igre na sreću ili učesnik u igri iz stava 1. ovog člana koji se posluži obmanom,
+<a id="cl352-st2"></a>(2) Organizator igre na sreću ili učesnik u igri iz stava 1. ovog člana koji se posluži obmanom,
 
-<a id="cl352-st4"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl352-st5"></a>(3) Sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. i 2. ovog člana, kao i novac i drugi predmeti koji služe u igri na sreću, oduzeće se.
+<a id="cl352-st3"></a>(3) Sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. i 2. ovog člana, kao i novac i drugi predmeti koji služe u igri na sreću, oduzeće se.
 
 ###### Član 353 – Neovlašćeno bavljenje određenom delatnošću
 
 <a id="cl353-st1"></a>Ko se neovlašćeno i za nagradu bavi određenom delatnošću za čije obavljanje je po zakonu ili drugim propisima donetim na osnovu zakona potrebna dozvola nadležnog organa, odnosno nadležnog subjekta,
 
-<a id="cl353-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
+kazniće se novčanom kaznom ili zatvorom do dve godine.
 
 ###### Član 353a – Neovlašćeno izvođenje arheoloških radova
 
 <a id="cl353a-st1"></a>(1) Ko neovlašćeno vrši arheološka iskopavanja i istraživanja,
 
-<a id="cl353a-st2"></a>kazniće se zatvorom do tri godine i novčanom kaznom.
+kazniće se zatvorom do tri godine i novčanom kaznom.
 
-<a id="cl353a-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno na arheološkom nalazištu ili drugom nepokretnom kulturnom dobru, odnosno dobru koje uživa prethodnu zaštitu ili ako je tom prilikom devastirano arheološko nalazište ili nepokretno kulturno dobro, odnosno dobro koje uživa prethodnu zaštitu ili ako je prilikom izvođenja ovih radova korišćena oprema ili uređaj za otkrivanje i pronalaženje arheoloških predmeta,
+<a id="cl353a-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno na arheološkom nalazištu ili drugom nepokretnom kulturnom dobru, odnosno dobru koje uživa prethodnu zaštitu ili ako je tom prilikom devastirano arheološko nalazište ili nepokretno kulturno dobro, odnosno dobro koje uživa prethodnu zaštitu ili ako je prilikom izvođenja ovih radova korišćena oprema ili uređaj za otkrivanje i pronalaženje arheoloških predmeta,
 
-<a id="cl353a-st4"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl353a-st5"></a>(3) Predmeti nađeni prilikom izvršenja dela iz st. 1. i 2. ovog člana, oduzeće se.
+<a id="cl353a-st3"></a>(3) Predmeti nađeni prilikom izvršenja dela iz st. 1. i 2. ovog člana, oduzeće se.
 
 ###### Član 354 – Povreda groba
 
 <a id="cl354-st1"></a>(1) Ko neovlašćeno prekopa, razruši, ošteti ili grubo povredi grob ili drugo mesto u kojem se umrli sahranjuje,
 
-<a id="cl354-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl354-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko neovlašćeno uništi, ošteti ili ukloni ili grubo povredi spomenik ili drugo spomen-obeležje umrlom licu.
+<a id="cl354-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko neovlašćeno uništi, ošteti ili ukloni ili grubo povredi spomenik ili drugo spomen-obeležje umrlom licu.
 
-<a id="cl354-st4"></a>(3) Ako su delom iz st. 1. i 2. ovog člana ostvarena obeležja nekog težeg krivičnog dela, učinilac će se kazniti za to delo.
+<a id="cl354-st3"></a>(3) Ako su delom iz st. 1. i 2. ovog člana ostvarena obeležja nekog težeg krivičnog dela, učinilac će se kazniti za to delo.
 
 #### GLAVA TRIDESET DRUGA – KRIVIČNA DELA PROTIV PRAVNOG SAOBRAĆAJA
 
@@ -4698,13 +4728,13 @@ KRIVIČNI ZAKONIK
 
 <a id="cl355-st1"></a>(1) Ko napravi lažnu ili preinači pravu ispravu u nameri da se takva isprava upotrebi kao prava ili ko lažnu ili preinačenu ispravu upotrebi kao pravu ili je nabavi radi upotrebe,
 
-<a id="cl355-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl355-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno u pogledu javne isprave, testamenta, menice, čeka, javne ili službene knjige ili druge knjige koja se mora voditi na osnovu zakona,
+<a id="cl355-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno u pogledu javne isprave, testamenta, menice, čeka, javne ili službene knjige ili druge knjige koja se mora voditi na osnovu zakona,
 
-<a id="cl355-st4"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
-<a id="cl355-st5"></a>(3) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl355-st3"></a>(3) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 356 – Posebni slučajevi falsifikovanja isprave
 
@@ -4720,19 +4750,19 @@ KRIVIČNI ZAKONIK
 
 <a id="cl357-st1"></a>(1) Službeno lice koje u službenu ispravu, knjigu ili spis unese neistinite podatke ili ne unese važan podatak ili svojim potpisom, odnosno službenim pečatom overi službenu ispravu, knjigu ili spis sa neistinitom sadržinom ili koje svojim potpisom, odnosno službenim pečatom omogući pravljenje službene isprave, knjige ili spisa sa neistinitom sadržinom,
 
-<a id="cl357-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl357-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i službeno lice koje neistinitu službenu ispravu, knjigu ili spis upotrebi u službi kao da su istiniti ili koje službenu ispravu, knjigu ili spis uništi, prikrije, u većoj meri ošteti ili na drugi način učini neupotrebljivom.
+<a id="cl357-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i službeno lice koje neistinitu službenu ispravu, knjigu ili spis upotrebi u službi kao da su istiniti ili koje službenu ispravu, knjigu ili spis uništi, prikrije, u većoj meri ošteti ili na drugi način učini neupotrebljivom.
 
-<a id="cl357-st4"></a>(3) Odgovorno lice u preduzeću, ustanovi ili drugom subjektu koje učini delo iz st. 1. i 2. ovog člana kazniće se kaznom propisanom za to delo.
+<a id="cl357-st3"></a>(3) Odgovorno lice u preduzeću, ustanovi ili drugom subjektu koje učini delo iz st. 1. i 2. ovog člana kazniće se kaznom propisanom za to delo.
 
 ###### Član 358 – Navođenje na overavanje neistinitog sadržaja
 
 <a id="cl358-st1"></a>(1) Ko dovođenjem u zabludu navede nadležni organ da u javnoj ispravi, zapisniku ili knjizi overi štogod neistinito što može da služi kao dokaz u pravnom saobraćaju,
 
-<a id="cl358-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl358-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko ovakvu ispravu, zapisnik ili knjigu upotrebi iako zna da su neistiniti.
+<a id="cl358-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko ovakvu ispravu, zapisnik ili knjigu upotrebi iako zna da su neistiniti.
 
 #### GLAVA TRIDESET TREĆA – KRIVIČNA DELA PROTIV SLUŽBENE DUŽNOSTI
 
@@ -4740,15 +4770,15 @@ KRIVIČNI ZAKONIK
 
 <a id="cl359-st1"></a>(1) Službeno lice koje iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračenjem granice svog službenog ovlašćenja ili nevršenjem svoje službene dužnosti pribavi sebi ili drugom fizičkom ili pravnom licu kakvu korist, drugom nanese kakvu štetu ili teže povredi prava drugog,
 
-<a id="cl359-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl359-st3"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana pribavljena imovinska korist u iznosu preko četristopedeset hiljada dinara,
+<a id="cl359-st2"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana pribavljena imovinska korist u iznosu preko četristopedeset hiljada dinara,
 
-<a id="cl359-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl359-st5"></a>(3) Ako vrednost pribavljene imovinske koristi prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl359-st3"></a>(3) Ako vrednost pribavljene imovinske koristi prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl359-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
 #### (4) Brisan je (vidi član 160. Zakona – 72/2009-53)
 
@@ -4756,55 +4786,55 @@ KRIVIČNI ZAKONIK
 
 <a id="cl360-st1"></a>(1) Sudija ili sudija porotnik, javni tužilac ili njegov zamenik koji u sudskom postupku u nameri da drugom pribavi kakvu korist ili da mu nanese kakvu štetu, donese nezakonit akt ili na drugi način prekrši zakon,
 
-<a id="cl360-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl360-st3"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana pribavljena imovinska korist ili je naneta šteta u iznosu preko četristopedeset hiljada dinara,
+<a id="cl360-st2"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana pribavljena imovinska korist ili je naneta šteta u iznosu preko četristopedeset hiljada dinara,
 
-<a id="cl360-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl360-st5"></a>(3) Ako vrednost pribavljene imovinske koristi ili nanete štete prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl360-st3"></a>(3) Ako vrednost pribavljene imovinske koristi ili nanete štete prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl360-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
 ###### Član 361 – Nesavestan rad u službi
 
 <a id="cl361-st1"></a>(1) Službeno lice koje kršenjem zakona ili drugih propisa ili opštih akata, propuštanjem dužnosti nadzora ili na drugi način očigledno nesavesno postupa u vršenju službe, iako je bilo svesno ili je bilo dužno i moglo biti svesno da usled toga može nastupiti teža povreda prava drugog ili imovinska šteta, pa takva povreda, odnosno šteta u iznosu koji prelazi četristopedeset hiljada dinara i nastupi,
 
-<a id="cl361-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
-<a id="cl361-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do teške povrede prava drugog ili je nastupila imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl361-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do teške povrede prava drugog ili je nastupila imovinska šteta u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl361-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl361-st5"></a>(3) Odgovorno lice u ustanovi ili drugom subjektu, osim onih koje se bave privrednom delatnošću, koje učini delo iz st. 1. i 2. ovog člana,
+<a id="cl361-st3"></a>(3) Odgovorno lice u ustanovi ili drugom subjektu, osim onih koje se bave privrednom delatnošću, koje učini delo iz st. 1. i 2. ovog člana,
 
-<a id="cl361-st6"></a>kazniće se kaznom propisanom za to delo.
+kazniće se kaznom propisanom za to delo.
 
 ###### Član 362 – Protivzakonita naplata i isplata
 
 <a id="cl362-st1"></a>Službeno lice koje od nekog naplati nešto što ovaj nije dužan da plati ili naplati više nego što je dužan da plati ili koje pri isplati ili predaji kakvih stvari ne isplati, manje isplati, odnosno ne preda ili manje preda,
 
-<a id="cl362-st2"></a>kazniće se novčanom kaznom ili zatvorom do tri godine.
+kazniće se novčanom kaznom ili zatvorom do tri godine.
 
 ###### Član 362a – Nenamensko korišćenje budžetskih sredstava
 
 <a id="cl362a-st1"></a>Odgovorno lice korisnika budžetskih sredstava ili odgovorno lice u organizaciji obaveznog socijalnog osiguranja, koje stvori obaveze ili na teret računa budžeta odobri plaćanje rashoda i izdataka preko iznosa od milion dinara u odnosu na iznos utvrđen budžetom, finansijskim planom ili aktom Vlade kojim se utvrđuje iznos sredstava pozajmice,
 
-<a id="cl362a-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 363 – Prevara u službi
 
 <a id="cl363-st1"></a>(1) Službeno ili odgovorno lice koje u vršenju službe u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćeno lice da izvrši nezakonitu isplatu,
 
-<a id="cl363-st2"></a>kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
+kazniće se zatvorom od šest meseci do pet godina i novčanom kaznom.
 
-<a id="cl363-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl363-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl363-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
-<a id="cl363-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl363-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl363-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
 
 #### (4) Brisan je (vidi član 163. Zakona – 72/2009-53)
 
@@ -4812,91 +4842,91 @@ KRIVIČNI ZAKONIK
 
 <a id="cl364-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist prisvoji novac, hartije od vrednosti ili druge pokretne stvari koje su mu poverene u službi ili na radu u državnom organu, ustanovi ili drugom subjektu koji ne obavlja privrednu delatnost,
 
-<a id="cl364-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl364-st3"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
+<a id="cl364-st2"></a>(2) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi četristopedeset hiljada dinara,
 
-<a id="cl364-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl364-st5"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
+<a id="cl364-st3"></a>(3) Ako je delom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi milion i petsto hiljada dinara,
 
-<a id="cl364-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
 ###### Član 365 – Posluga
 
 <a id="cl365-st1"></a>Ko se neovlašćeno posluži novcem, hartijom od vrednosti ili drugim stvarima koje su mu poverene u službi ili na radu u državnom organu, preduzeću, ustanovi ili drugom subjektu ili radnji ili ove stvari drugom neovlašćeno da na poslugu,
 
-<a id="cl365-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 366 – Trgovina uticajem
 
 <a id="cl366-st1"></a>(1) Ko zahteva ili primi poklon ili kakvu drugu korist za sebe ili drugog, neposredno ili preko trećeg lica, da korišćenjem svog službenog ili društvenog položaja ili stvarnog ili pretpostavljenog uticaja, posreduje da se izvrši ili ne izvrši neka službena radnja,
 
-<a id="cl366-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl366-st3"></a>(2) Ko drugom neposredno ili preko trećeg lica obeća, ponudi ili da poklon ili kakvu drugu korist da korišćenjem svog službenog ili društvenog položaja ili stvarnog ili pretpostavljenog uticaja posreduje da se izvrši ili ne izvrši neka službena radnja,
+<a id="cl366-st2"></a>(2) Ko drugom neposredno ili preko trećeg lica obeća, ponudi ili da poklon ili kakvu drugu korist da korišćenjem svog službenog ili društvenog položaja ili stvarnog ili pretpostavljenog uticaja posreduje da se izvrši ili ne izvrši neka službena radnja,
 
-<a id="cl366-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl366-st5"></a>(3) Ko koristeći svoj službeni ili društveni položaj ili stvarni ili pretpostavljeni uticaj posreduje da se izvrši službena radnja koja se ne bi smela izvršiti ili da se ne izvrši službena radnja koja bi se morala izvršiti,
+<a id="cl366-st3"></a>(3) Ko koristeći svoj službeni ili društveni položaj ili stvarni ili pretpostavljeni uticaj posreduje da se izvrši službena radnja koja se ne bi smela izvršiti ili da se ne izvrši službena radnja koja bi se morala izvršiti,
 
-<a id="cl366-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl366-st7"></a>(4) Ko drugom neposredno ili preko trećeg lica obeća, ponudi ili da poklon ili kakvu drugu korist da koristeći svoj službeni ili društveni položaj ili stvarni ili pretpostavljen uticaj posreduje da se izvrši službena radnja koja se ne bi smela izvršiti ili da se ne izvrši službena radnja koja bi se morala izvršiti,
+<a id="cl366-st4"></a>(4) Ko drugom neposredno ili preko trećeg lica obeća, ponudi ili da poklon ili kakvu drugu korist da koristeći svoj službeni ili društveni položaj ili stvarni ili pretpostavljen uticaj posreduje da se izvrši službena radnja koja se ne bi smela izvršiti ili da se ne izvrši službena radnja koja bi se morala izvršiti,
 
-<a id="cl366-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl366-st9"></a>(5) Ako je za posredovanje iz stava 3. ovog člana zahtevan ili primljen poklon ili kakva druga korist,
+<a id="cl366-st5"></a>(5) Ako je za posredovanje iz stava 3. ovog člana zahtevan ili primljen poklon ili kakva druga korist,
 
-<a id="cl366-st10"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl366-st11"></a>(6) Strano službeno lice koje učini delo iz st. 1. do 4. ovog člana,
+<a id="cl366-st6"></a>(6) Strano službeno lice koje učini delo iz st. 1. do 4. ovog člana,
 
-<a id="cl366-st12"></a>kazniće se kaznom propisanom za to delo.
+kazniće se kaznom propisanom za to delo.
 
-<a id="cl366-st13"></a>(7) Poklon i imovinska korist oduzeće se.
+<a id="cl366-st7"></a>(7) Poklon i imovinska korist oduzeće se.
 
 ###### Član 367 – Primanje mita
 
 <a id="cl367-st1"></a>(1) Službeno lice koje neposredno ili posredno zahteva ili primi poklon ili drugu korist ili koje primi obećanje poklona ili druge koristi za sebe ili drugog da u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju ne bi smelo izvršiti ili da ne izvrši službenu radnju koju bi moralo izvršiti,
 
-<a id="cl367-st2"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl367-st3"></a>(2) Službeno lice koje neposredno ili posredno zahteva ili primi poklon ili drugu korist ili koje primi obećanje poklona ili druge koristi za sebe ili drugog da u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju bi moralo izvršiti ili da ne izvrši službenu radnju koju ne bi smelo izvršiti,
+<a id="cl367-st2"></a>(2) Službeno lice koje neposredno ili posredno zahteva ili primi poklon ili drugu korist ili koje primi obećanje poklona ili druge koristi za sebe ili drugog da u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju bi moralo izvršiti ili da ne izvrši službenu radnju koju ne bi smelo izvršiti,
 
-<a id="cl367-st4"></a>kazniće se zatvorom od dve do osam godina.
+kazniće se zatvorom od dve do osam godina.
 
-<a id="cl367-st5"></a>(3) Službeno lice koje izvrši delo iz st. 1. ili 2. ovog člana u vezi sa otkrivanjem krivičnog dela, pokretanjem ili vođenjem krivičnog postupka, izricanjem ili izvršenjem krivične sankcije,
+<a id="cl367-st3"></a>(3) Službeno lice koje izvrši delo iz st. 1. ili 2. ovog člana u vezi sa otkrivanjem krivičnog dela, pokretanjem ili vođenjem krivičnog postupka, izricanjem ili izvršenjem krivične sankcije,
 
-<a id="cl367-st6"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
-<a id="cl367-st7"></a>(4) Službeno lice koje posle izvršenja, odnosno neizvršenja službene radnje, navedene u st. 1. do 3. ovog člana, a u vezi s njom, zahteva ili primi poklon ili drugu korist,
+<a id="cl367-st4"></a>(4) Službeno lice koje posle izvršenja, odnosno neizvršenja službene radnje, navedene u st. 1. do 3. ovog člana, a u vezi s njom, zahteva ili primi poklon ili drugu korist,
 
-<a id="cl367-st8"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl367-st9"></a>(5) Strano službeno lice koje učini delo iz st. 1. do 4. ovog člana, kazniće se kaznom propisanom za to delo.
+<a id="cl367-st5"></a>(5) Strano službeno lice koje učini delo iz st. 1. do 4. ovog člana, kazniće se kaznom propisanom za to delo.
 
-<a id="cl367-st10"></a>(6) Odgovorno lice u ustanovi ili drugom subjektu koji ne obavlja privrednu delatnost, a koje učini delo iz st. 1, 2. i 4. ovog člana,
+<a id="cl367-st6"></a>(6) Odgovorno lice u ustanovi ili drugom subjektu koji ne obavlja privrednu delatnost, a koje učini delo iz st. 1, 2. i 4. ovog člana,
 
-<a id="cl367-st11"></a>kazniće se kaznom propisanom za to delo.
+kazniće se kaznom propisanom za to delo.
 
-<a id="cl367-st12"></a>(7) Primljeni poklon i imovinska korist oduzeće se.
+<a id="cl367-st7"></a>(7) Primljeni poklon i imovinska korist oduzeće se.
 
 ###### Član 368 – Davanje mita
 
 <a id="cl368-st1"></a>(1) Ko službenom ili drugom licu učini, ponudi ili obeća poklon ili drugu korist da službeno lice u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju ne bi smelo izvršiti ili da ne izvrši službenu radnju koju bi moralo izvršiti ili ko posreduje pri ovakvom podmićivanju službenog lica,
 
-<a id="cl368-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl368-st3"></a>(2) Ko službenom ili drugom licu učini, ponudi ili obeća poklon ili drugu korist da službeno lice u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju bi moralo izvršiti ili da ne izvrši službenu radnju koju ne bi smelo izvršiti ili ko posreduje pri ovakvom podmićivanju službenog lica,
+<a id="cl368-st2"></a>(2) Ko službenom ili drugom licu učini, ponudi ili obeća poklon ili drugu korist da službeno lice u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju bi moralo izvršiti ili da ne izvrši službenu radnju koju ne bi smelo izvršiti ili ko posreduje pri ovakvom podmićivanju službenog lica,
 
-<a id="cl368-st4"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl368-st5"></a>(3) Odredbe st. 1. i 2. ovog člana primenjuju se i kada je mito dato, ponuđeno ili obećano stranom službenom licu.
+<a id="cl368-st3"></a>(3) Odredbe st. 1. i 2. ovog člana primenjuju se i kada je mito dato, ponuđeno ili obećano stranom službenom licu.
 
-<a id="cl368-st6"></a>(4) Učinilac dela iz st. 1. do 3. ovog člana koji je prijavio delo pre nego što je saznao da je ono otkriveno može se osloboditi od kazne.
+<a id="cl368-st4"></a>(4) Učinilac dela iz st. 1. do 3. ovog člana koji je prijavio delo pre nego što je saznao da je ono otkriveno može se osloboditi od kazne.
 
-<a id="cl368-st7"></a>(5) Odredbe st. 1, 2. i 4. ovog člana primenjuju se i kad je mito dato, ponuđeno ili obećano odgovornom licu u ustanovi ili drugom subjektu koji ne obavlja privrednu delatnost.
+<a id="cl368-st5"></a>(5) Odredbe st. 1, 2. i 4. ovog člana primenjuju se i kad je mito dato, ponuđeno ili obećano odgovornom licu u ustanovi ili drugom subjektu koji ne obavlja privrednu delatnost.
 
 #### (6) Brisan je (vidi član 37. Zakona - 121/2012-3)
 
@@ -4904,21 +4934,21 @@ KRIVIČNI ZAKONIK
 
 <a id="cl369-st1"></a>(1) Službeno lice koje neovlašćeno drugom saopšti, preda ili na drugi način učini dostupnim podatke koji predstavljaju službenu tajnu ili koje pribavlja takve podatke u nameri da ih preda nepozvanom licu,
 
-<a id="cl369-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl369-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz koristoljublja ili u pogledu naročito poverljivih podataka ili radi objavljivanja ili korišćenja podataka u inostranstvu,
+<a id="cl369-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz koristoljublja ili u pogledu naročito poverljivih podataka ili radi objavljivanja ili korišćenja podataka u inostranstvu,
 
-<a id="cl369-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl369-st5"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl369-st3"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl369-st6"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl369-st7"></a>(4) Službenom tajnom smatraju se podaci ili dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni službenom tajnom i čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za službu.
+<a id="cl369-st4"></a>(4) Službenom tajnom smatraju se podaci ili dokumenti koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni službenom tajnom i čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za službu.
 
-<a id="cl369-st8"></a>(5) Službenom tajnom, u smislu stava 4. ovog člana, ne smatraju se podaci ili dokumenti koji su upravljeni na teške povrede osnovnih prava čoveka, ili na ugrožavanje ustavnog uređenja i bezbednosti Srbije , kao i podaci ili dokumenti koji za cilj imaju prikrivanje učinjenog krivičnog dela za koje se po zakonu može izreći zatvor od pet godina ili teža kazna.
+<a id="cl369-st5"></a>(5) Službenom tajnom, u smislu stava 4. ovog člana, ne smatraju se podaci ili dokumenti koji su upravljeni na teške povrede osnovnih prava čoveka, ili na ugrožavanje ustavnog uređenja i bezbednosti Srbije , kao i podaci ili dokumenti koji za cilj imaju prikrivanje učinjenog krivičnog dela za koje se po zakonu može izreći zatvor od pet godina ili teža kazna.
 
-<a id="cl369-st9"></a>(6) Odredbe st. 1. do 4. ovog člana primeniće se i prema licu koje je odalo službenu tajnu pošto mu je prestalo svojstvo službenog lica.
+<a id="cl369-st6"></a>(6) Odredbe st. 1. do 4. ovog člana primeniće se i prema licu koje je odalo službenu tajnu pošto mu je prestalo svojstvo službenog lica.
 
 #### GLAVA TRIDESET ČETVRTA – KRIVIČNA DELA PROTIV ČOVEČNOSTI I DRUGIH DOBARA ZAŠTIĆENIH MEĐUNARODNIM PRAVOM
 
@@ -4926,315 +4956,315 @@ KRIVIČNI ZAKONIK
 
 <a id="cl370-st1"></a>Ko u nameri da potpuno ili delimično uništi neku nacionalnu, etničku, rasnu ili versku grupu kao takvu naredi da se vrše ubistva ili teške povrede tela ili teško narušavanje fizičkog ili duševnog zdravlja članova grupe ili da se grupa stavi u takve životne uslove koji dovode do potpunog ili delimičnog istrebljenja grupe ili da se primene mere kojima se sprečava rađanje između pripadnika grupe ili da se vrši prinudno preseljavanje dece u drugu grupu ili ko u istoj nameri izvrši neko od navedenih dela,
 
-<a id="cl370-st2"></a>kazniće se zatvorom najmanje pet godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje pet godina ili doživotnim zatvorom.
 
 ###### Član 371 – Zločin protiv čovečnosti
 
 <a id="cl371-st1"></a>Ko kršeći pravila međunarodnog prava, u okviru šireg ili sistematskog napada uperenog protiv civilnog stanovništva, naredi: vršenje ubistava; stavljanje stanovništva ili jednog njegovog dela u takve životne uslove koji vode njihovom potpunom ili delimičnom istrebljenju; porobljavanje; prinudno preseljavanje; mučenje; silovanje; prinuđavanje na prostituciju; prisiljavanje na trudnoću ili sterilisanje radi promene etničkog sastava stanovništva; proganjanje ili proterivanje na političkoj, verskoj, rasnoj, nacionalnoj, etničkoj, kulturnoj, polnoj ili kakvoj drugoj osnovi; prisilni nestanak; zatvaranje ili otmicu lica bez davanja informacija o tome kako bi im se uskratila pravna zaštita; ugnjetavanje rasne grupe ili uspostavljanje dominacije jedne takve grupe nad drugom; ili druge slične nehumane postupke kojima se namerno prouzrokuju teške patnje ili ozbiljno ugrožava zdravlje ili ko izvrši neko od navedenih dela,
 
-<a id="cl371-st2"></a>kazniće se zatvorom najmanje pet godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje pet godina ili doživotnim zatvorom.
 
 ###### Član 372 – Ratni zločin protiv civilnog stanovništva
 
 <a id="cl372-st1"></a>(1) Ko kršeći pravila međunarodnog prava za vreme rata, oružanog sukoba ili okupacije naredi: da se izvrši napad na civilno stanovništvo, naselje, pojedina civilna lica, lica onesposobljena za borbu ili na pripadnike ili objekte humanitarnih organizacija ili mirovnih misija; napad bez izbora cilja kojima se pogađa civilno stanovništvo ili civilni objekti koji su pod posebnom zaštitom međunarodnog prava; napad na vojne ciljeve za koji se znalo da će prouzrokovati stradanje civilnog stanovništva ili nanošenje štete civilnim objektima koje je u očiglednoj nesrazmeri sa očekivanim vojnim učinkom; da se prema civilnom stanovništvu vrše telesne povrede, mučenja, nečovečna postupanja, biološki, medicinski ili drugi naučni eksperimenti, prisilna sterilizacija, uzimanje tkiva ili organa radi transplantacije ili da se vrše druge radnje kojima se narušava zdravlje ili nanose velike patnje ili naredi raseljavanje ili preseljavanje ili prisilno odnarodnjavanje ili prevođenje u drugu veru; prisiljavanje na trudnoću, prostituciju ili silovanja; primenjivanje mera zastrašivanja i terora, uzimanje talaca, kolektivno kažnjavanje, protivpravna lišavanja slobode i zatvaranja; lišavanje prava na pravilno i nepristrasno suđenje; proglašenje prava i radnji državljana neprijateljske strane zabranjenim, suspendovanim ili nedopuštenim u sudskom postupku; prisiljavanje na službu u oružanim snagama neprijateljske sile ili u njenoj obaveštajnoj službi ili administraciji; prisiljavanje na službu u oružanim snagama lica mlađeg od osamnaest godina; prisiljavanje na prinudni rad; izgladnjavanje stanovništva; protivpravno oduzimanje, prisvajanje ili uništavanje imovine u velikim razmerama koje nije opravdano vojnim potrebama; uzimanje protivpravne i nesrazmerno velike kontribucije i rekvizicije; smanjenje vrednosti domaćeg novca ili protivpravno izdavanje novca ili ko izvrši neko od navedenih dela,
 
-<a id="cl372-st2"></a>kazniće se zatvorom najmanje pet godina.
+kazniće se zatvorom najmanje pet godina.
 
-<a id="cl372-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko, kršeći pravila međunarodnog prava za vreme rata, oružanog sukoba ili okupacije, naredi: da se izvrši napad na objekte posebno zaštićene međunarodnim pravom i objekte i postrojenja sa opasnom snagom kao što su brane, nasipi i nuklearne elektrane; da se gađaju civilni objekti koji su pod posebnom zaštitom međunarodnog prava, nebranjena mesta i demilitarizovane zone; dugotrajno i velikih razmera oštećenje životne sredine koje može da šteti zdravlju ili opstanku stanovništva ili ko izvrši neko od navedenih dela.
+<a id="cl372-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko, kršeći pravila međunarodnog prava za vreme rata, oružanog sukoba ili okupacije, naredi: da se izvrši napad na objekte posebno zaštićene međunarodnim pravom i objekte i postrojenja sa opasnom snagom kao što su brane, nasipi i nuklearne elektrane; da se gađaju civilni objekti koji su pod posebnom zaštitom međunarodnog prava, nebranjena mesta i demilitarizovane zone; dugotrajno i velikih razmera oštećenje životne sredine koje može da šteti zdravlju ili opstanku stanovništva ili ko izvrši neko od navedenih dela.
 
-<a id="cl372-st4"></a>(3) Ko za vreme rata, oružanog sukoba ili okupacije naredi da se prema civilnom stanovništvu vrše ubistva ili ko takvo delo izvrši,
+<a id="cl372-st3"></a>(3) Ko za vreme rata, oružanog sukoba ili okupacije naredi da se prema civilnom stanovništvu vrše ubistva ili ko takvo delo izvrši,
 
-<a id="cl372-st5"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
-<a id="cl372-st6"></a>(4) Ko, kršeći pravila međunarodnog prava za vreme rata, oružanog sukoba ili okupacije, kao okupator, naredi ili izvrši preseljenje delova svog civilnog stanovništva na okupiranu teritoriju,
+<a id="cl372-st4"></a>(4) Ko, kršeći pravila međunarodnog prava za vreme rata, oružanog sukoba ili okupacije, kao okupator, naredi ili izvrši preseljenje delova svog civilnog stanovništva na okupiranu teritoriju,
 
-<a id="cl372-st7"></a>kazniće se zatvorom najmanje pet godina.
+kazniće se zatvorom najmanje pet godina.
 
-<a id="cl372-st8"></a>(5) Ko preti izvršenjem jednog ili više dela iz st. 1. i 2. ovog člana,
+<a id="cl372-st5"></a>(5) Ko preti izvršenjem jednog ili više dela iz st. 1. i 2. ovog člana,
 
-<a id="cl372-st9"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 373 – Ratni zločin protiv ranjenika i bolesnika
 
 <a id="cl373-st1"></a>(1) Ko, kršeći pravila međunarodnog prava za vreme rata ili oružanog sukoba, naredi da se prema ranjenicima, bolesnicima, brodolomnicima ili sanitetskom ili verskom osoblju vrše telesne povrede, mučenja, nečovečna postupanja, biološki, medicinski ili drugi naučni eksperimenti, uzimanje tkiva ili organa radi transplantacije ili druge radnje kojima se narušava zdravlje ili nanose velike patnje ili naredi protivzakonito uništavanje ili prisvajanje u velikim razmerama materijala, sredstava sanitetskog transporta i zaliha sanitetskih ustanova ili jedinica koje nije opravdano vojnim potrebama ili ko izvrši neko od navedenih dela,
 
-<a id="cl373-st2"></a>kazniće se zatvorom najmanje pet godina.
+kazniće se zatvorom najmanje pet godina.
 
-<a id="cl373-st3"></a>(2) Ko za vreme rata, oružanog sukoba ili okupacije naredi da se prema ranjenicima i bolesnicima vrše ubistva ili ko takvo delo izvrši,
+<a id="cl373-st2"></a>(2) Ko za vreme rata, oružanog sukoba ili okupacije naredi da se prema ranjenicima i bolesnicima vrše ubistva ili ko takvo delo izvrši,
 
-<a id="cl373-st4"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 374 – Ratni zločin protiv ratnih zarobljenika
 
 <a id="cl374-st1"></a>(1) Ko, kršeći pravila međunarodnog prava, naredi da se prema ratnim zarobljenicima vrše telesne povrede, mučenja, nečovečna postupanja, biološki, medicinski ili drugi naučni eksperimenti, uzimanje tkiva ili organa radi transplantacije ili da se vrše druge radnje kojima se narušava zdravlje ili nanose velike patnje ili naredi prisiljavanje na vršenje službe u oružanim snagama neprijatelja ili lišavanje prava na pravilno i nepristrasno suđenje ili ko izvrši neko od navedenih dela,
 
-<a id="cl374-st2"></a>kazniće se zatvorom najmanje pet godina.
+kazniće se zatvorom najmanje pet godina.
 
-<a id="cl374-st3"></a>(2) Ko naredi da se prema ratnim zarobljenicima vrše ubistva ili ko takvo delo izvrši,
+<a id="cl374-st2"></a>(2) Ko naredi da se prema ratnim zarobljenicima vrše ubistva ili ko takvo delo izvrši,
 
-<a id="cl374-st4"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 375 – Organizovanje i podsticanje na izvršenje genocida i ratnih zločina
 
 <a id="cl375-st1"></a>(1) Ko se sa drugim dogovori da izvrši neko od krivičnih dela iz čl. 370. do 374. ovog zakonika,
 
-<a id="cl375-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl375-st3"></a>(2) Ko organizuje grupu radi vršenja krivičnih dela iz stava 1. ovog člana,
+<a id="cl375-st2"></a>(2) Ko organizuje grupu radi vršenja krivičnih dela iz stava 1. ovog člana,
 
-<a id="cl375-st4"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl375-st5"></a>(3) Ko organizuje organizovanu kriminalnu grupu radi vršenja krivičnih dela iz stava 1. ovog člana,
+<a id="cl375-st3"></a>(3) Ko organizuje organizovanu kriminalnu grupu radi vršenja krivičnih dela iz stava 1. ovog člana,
 
-<a id="cl375-st6"></a>kazniće se zatvorom od najmanje pet godina.
+kazniće se zatvorom od najmanje pet godina.
 
-<a id="cl375-st7"></a>(4) Ko postane pripadnik grupe iz stava 2. ovog člana,
+<a id="cl375-st4"></a>(4) Ko postane pripadnik grupe iz stava 2. ovog člana,
 
-<a id="cl375-st8"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl375-st9"></a>(5) Ko postane pripadnik organizovane kriminalne grupe iz stava 3. ovog člana,
+<a id="cl375-st5"></a>(5) Ko postane pripadnik organizovane kriminalne grupe iz stava 3. ovog člana,
 
-<a id="cl375-st10"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl375-st11"></a>(6) Učiniocu dela iz st. 1, 4. i 5. ovog člana koji otkrije dogovor, grupu ili organizovanu kriminalnu grupu pre nego što je u njenom sastavu ili za nju učinio krivično delo, odnosno učiniocu dela iz st. 2. i 3. ovog člana koji spreči izvršenje krivičnih dela iz stava 1. ovog člana, kazna se može ublažiti.
+<a id="cl375-st6"></a>(6) Učiniocu dela iz st. 1, 4. i 5. ovog člana koji otkrije dogovor, grupu ili organizovanu kriminalnu grupu pre nego što je u njenom sastavu ili za nju učinio krivično delo, odnosno učiniocu dela iz st. 2. i 3. ovog člana koji spreči izvršenje krivičnih dela iz stava 1. ovog člana, kazna se može ublažiti.
 
-<a id="cl375-st12"></a>(7) Ko poziva ili podstiče na izvršenje krivičnih dela iz čl. 370. do 374. ovog zakonika,
+<a id="cl375-st7"></a>(7) Ko poziva ili podstiče na izvršenje krivičnih dela iz čl. 370. do 374. ovog zakonika,
 
-<a id="cl375-st13"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
 ###### Član 376 – Upotreba nedozvoljenih sredstava borbe
 
 <a id="cl376-st1"></a>(1) Ko za vreme rata ili oružanog sukoba naredi da se upotrebe borbena sredstva ili način borbe koji su zabranjeni pravilima međunarodnog prava ili ih sam upotrebi,
 
-<a id="cl376-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl376-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana poginulo više lica,
+<a id="cl376-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana poginulo više lica,
 
-<a id="cl376-st4"></a>učinilac će se kazniti zatvorom najmanje pet godina ili doživotnim zatvorom.
+učinilac će se kazniti zatvorom najmanje pet godina ili doživotnim zatvorom.
 
-<a id="cl376-st5"></a>(3) Ko poziva na upotrebu ili priprema upotrebu oružja iz stava 1. ovog člana,
+<a id="cl376-st3"></a>(3) Ko poziva na upotrebu ili priprema upotrebu oružja iz stava 1. ovog člana,
 
-<a id="cl376-st6"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 377 – Nedozvoljena proizvodnja, promet i držanje oružja čija je upotreba zabranjena
 
 <a id="cl377-st1"></a>(1) Ko protivno zakonu, drugim propisima ili pravilima međunarodnog prava proizvodi, kupuje, prodaje, uvozi, izvozi ili na drugi način nabavlja ili daje drugom, drži ili prevozi oružje čija je proizvodnja ili upotreba zabranjena ili sredstava za njegovu proizvodnju,
 
-<a id="cl377-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl377-st3"></a>(2) Službeno ili odgovorno lice koje naredi ili omogući da pravno lice vrši delatnosti predviđene u stavu 1. ovog člana,
+<a id="cl377-st2"></a>(2) Službeno ili odgovorno lice koje naredi ili omogući da pravno lice vrši delatnosti predviđene u stavu 1. ovog člana,
 
-<a id="cl377-st4"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
 ###### Član 378 – Protivpravno ubijanje i ranjavanje neprijatelja
 
 <a id="cl378-st1"></a>(1) Ko, kršeći pravila međunarodnog prava za vreme rata ili oružanog sukoba, ubije ili rani neprijatelja koji je odložio oružje ili se bezuslovno predao ili nema sredstava za odbranu,
 
-<a id="cl378-st2"></a>kazniće se zatvorom od jedne do petnaest godina.
+kazniće se zatvorom od jedne do petnaest godina.
 
-<a id="cl378-st3"></a>(2) Ako je ubistvo iz stava 1. ovog člana izvršeno na podmukao način ili iz niskih pobuda,
+<a id="cl378-st2"></a>(2) Ako je ubistvo iz stava 1. ovog člana izvršeno na podmukao način ili iz niskih pobuda,
 
-<a id="cl378-st4"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl378-st5"></a>(3) Ako je ubistvo iz stava 1. ovog člana izvršeno na svirep način ili iz koristoljublja ili ako je ubijeno više lica,
+<a id="cl378-st3"></a>(3) Ako je ubistvo iz stava 1. ovog člana izvršeno na svirep način ili iz koristoljublja ili ako je ubijeno više lica,
 
-<a id="cl378-st6"></a>učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
+učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
 
-<a id="cl378-st7"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko kršeći pravila međunarodnog prava za vreme rata ili oružanog sukoba naredi da u borbi ne sme biti preživelih pripadnika neprijatelja ili vodi borbu protiv neprijatelja na toj osnovi.
+<a id="cl378-st4"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko kršeći pravila međunarodnog prava za vreme rata ili oružanog sukoba naredi da u borbi ne sme biti preživelih pripadnika neprijatelja ili vodi borbu protiv neprijatelja na toj osnovi.
 
 ###### Član 379 – Protivpravno oduzimanje stvari od ubijenih
 
 <a id="cl379-st1"></a>(1) Ko naredi da se protivpravno oduzimaju stvari od ubijenih ili ranjenih na bojištu ili ko vrši takvo oduzimanje,
 
-<a id="cl379-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl379-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno na svirep način ili ako vrednost oduzetih stvari prelazi iznos od četristopedeset hiljada dinara,
+<a id="cl379-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno na svirep način ili ako vrednost oduzetih stvari prelazi iznos od četristopedeset hiljada dinara,
 
-<a id="cl379-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl379-st5"></a>(3) Ako vrednost stvari iz stava 1. ovog člana prelazi iznos od milion dinara,
+<a id="cl379-st3"></a>(3) Ako vrednost stvari iz stava 1. ovog člana prelazi iznos od milion dinara,
 
-<a id="cl379-st6"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 380 – Povreda parlamentara
 
 <a id="cl380-st1"></a>Ko kršeći pravila međunarodnog prava za vreme rata ili oružanog sukoba vređa, zlostavlja ili zadrži parlamentara ili njegovu pratnju ili im spreči povratak ili na drugi način povredi njihovu neprikosnovenost ili naredi da se takva dela vrše,
 
-<a id="cl380-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 381 – Surovo postupanje s ranjenicima, bolesnicima i ratnim zarobljenicima
 
 <a id="cl381-st1"></a>Ko, kršeći pravila međunarodnog prava, surovo postupa s ranjenicima, bolesnicima ili ratnim zarobljenicima ili onemogućava ili sprečava da koriste prava koja im po tim pravilima pripadaju ili naredi da se takva dela vrše,
 
-<a id="cl381-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 382 – Neopravdano odlaganje repatrijacije ratnih zarobljenika
 
 <a id="cl382-st1"></a>Ko, kršeći pravila međunarodnog prava, posle završenog rata ili oružanog sukoba, neopravdano odlaže repatrijaciju ratnih zarobljenika ili civilnih lica ili naredi takvo odlaganje,
 
-<a id="cl382-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 383 – Uništavanje kulturnih dobara
 
 <a id="cl383-st1"></a>(1) Ko, kršeći pravila međunarodnog prava za vreme rata ili oružanog sukoba, uništava kulturne ili istorijske spomenike ili druga kulturna dobra ili verske objekte ili ustanove ili objekte koji su namenjeni nauci, umetnosti, vaspitanju ili humanitarnim ciljevima ili naredi da se takva dela vrše,
 
-<a id="cl383-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
-<a id="cl383-st3"></a>(2) Ako je radnjom iz stava 1. ovog člana uništen objekat koji je kao kulturno dobro pod posebnom zaštitom međunarodnog prava,
+<a id="cl383-st2"></a>(2) Ako je radnjom iz stava 1. ovog člana uništen objekat koji je kao kulturno dobro pod posebnom zaštitom međunarodnog prava,
 
-<a id="cl383-st4"></a>učinilac će se kazniti zatvorom od pet do petnaest godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina.
 
 ###### Član 384 – Nesprečavanje vršenja krivičnih dela protiv čovečnosti i drugih dobara zaštićenih međunarodnim pravom
 
 <a id="cl384-st1"></a>(1) Vojni zapovednik ili lice koje faktički vrši ovu funkciju, koje znajući da snage kojima komanduje ili koje kontroliše pripremaju ili su započele vršenje krivičnog dela iz čl. 370. do 374, člana 376, čl. 378. do 381. i člana 383. ovog zakonika ne preduzme mere koje je mogao i bio dužan da preduzme za sprečavanje izvršenja dela, pa usled toga dođe do izvršenja tog dela,
 
-<a id="cl384-st2"></a>kazniće se kaznom propisanom za to krivično delo.
+kazniće se kaznom propisanom za to krivično delo.
 
-<a id="cl384-st3"></a>(2) Drugi pretpostavljeni koji, znajući da lica koja su mu potčinjena, pripremaju ili su započela vršenje krivičnih dela iz čl. 370. do 374, člana 376, čl. 378. do 381. i člana 383. ovog zakonika, u vršenju poslova u kojima im je on pretpostavljeni, ne preduzme mere koje je mogao i bio dužan da preduzme za sprečavanje izvršenja dela, pa usled toga dođe do izvršenja tog dela,
+<a id="cl384-st2"></a>(2) Drugi pretpostavljeni koji, znajući da lica koja su mu potčinjena, pripremaju ili su započela vršenje krivičnih dela iz čl. 370. do 374, člana 376, čl. 378. do 381. i člana 383. ovog zakonika, u vršenju poslova u kojima im je on pretpostavljeni, ne preduzme mere koje je mogao i bio dužan da preduzme za sprečavanje izvršenja dela, pa usled toga dođe do izvršenja tog dela,
 
-<a id="cl384-st4"></a>kazniće se kaznom propisanom za to krivično delo.
+kazniće se kaznom propisanom za to krivično delo.
 
-<a id="cl384-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl384-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl384-st6"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
 ###### Član 384a – Kršenje sankcija uvedenih od strane međunarodnih organizacija
 
 <a id="cl384a-st1"></a>(1) Ko suprotno odlukama međunarodnih organizacija kojih je Srbija član i koje su obavezujuće za Srbiju, njene državljane i pravna lica registrovana na njenoj teritoriji, a kojima su uvedene određene zabrane u pogledu privrednog poslovanja sa pojedinim državama ili teritorijama, uvozi, izvozi, prevozi ili posreduje u prevozu dobara, pruža tehničku podršku, vrši transfer tehnologije i znanja ili na drugi način postupa suprotno uspostavljenim zabranama,
 
-<a id="cl384a-st2"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
+kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
-<a id="cl384a-st3"></a>(2) Ukoliko je izvršenjem dela iz stava 1. ovog člana nastala materijalna šteta za Srbiju ili su nastale štetne posledice po ugled i interese Srbije,
+<a id="cl384a-st2"></a>(2) Ukoliko je izvršenjem dela iz stava 1. ovog člana nastala materijalna šteta za Srbiju ili su nastale štetne posledice po ugled i interese Srbije,
 
-<a id="cl384a-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
+učinilac će se kazniti zatvorom od jedne do osam godina i novčanom kaznom.
 
 ###### Član 385 – Zloupotreba međunarodnih znakova
 
 <a id="cl385-st1"></a>(1) Ko zloupotrebi ili neovlašćeno nosi zastavu ili znak Organizacije ujedinjenih nacija ili zastavu ili znak Crvenog krsta ili znake koji njima odgovaraju ili druge međunarodno priznate znake kojima se obeležavaju određeni objekti radi zaštite od vojnih operacija ili naredi da se takva dela vrše,
 
-<a id="cl385-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl385-st3"></a>(2) Ko delo iz stava 1. ovog člana učini u zoni ratnih operacija,
+<a id="cl385-st2"></a>(2) Ko delo iz stava 1. ovog člana učini u zoni ratnih operacija,
 
-<a id="cl385-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 386 – Agresivan rat
 
 <a id="cl386-st1"></a>(1) Ko poziva ili podstiče na agresivan rat,
 
-<a id="cl386-st2"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl386-st3"></a>(2) Ko naredi vođenje agresivnog rata,
+<a id="cl386-st2"></a>(2) Ko naredi vođenje agresivnog rata,
 
-<a id="cl386-st4"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 386a – Učestvovanje u ratu ili oružanom sukobu u stranoj državi
 
 <a id="cl386a-st1"></a>(1) Državljanin Srbije koji učestvuje u ratu ili oružanom sukobu u stranoj državi, kao pripadnik vojnih ili paravojnih formacija strana u sukobu, a nije državljanin te strane države, kao ni pripadnik zvanične misije međunarodne organizacije čiji je Srbija član,
 
-<a id="cl386a-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl386a-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno u sastavu grupe,
+<a id="cl386a-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno u sastavu grupe,
 
-<a id="cl386a-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 386b – Organizovanje učestvovanja u ratu ili oružanom sukobu u stranoj državi
 
 <a id="cl386b-st1"></a>(1) Ko u nameri izvršenja krivičnog dela iz člana 386a ovog zakonika na teritoriji Srbije vrbuje ili podstiče drugo lice na izvršenje tog dela, organizuje grupu ili vrši obuku drugog lica ili grupe za izvršenje tog dela, opremi ili stavi na raspolaganje opremu radi izvršenja tog dela ili daje ili prikuplja sredstva za izvršenje tog dela,
 
-<a id="cl386b-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl386b-st3"></a>(2) Za delo iz stava 1. ovog člana učinilac će se kazniti kaznom propisanom za to delo i kada lica koja organizuje nisu državljani Srbije.
+<a id="cl386b-st2"></a>(2) Za delo iz stava 1. ovog člana učinilac će se kazniti kaznom propisanom za to delo i kada lica koja organizuje nisu državljani Srbije.
 
 ###### Član 387 – Rasna i druga diskriminacija
 
 <a id="cl387-st1"></a>(1) Ko na osnovu razlike u rasi, boji kože, verskoj pripadnosti, nacionalnosti, etničkom poreklu ili nekom drugom ličnom svojstvu krši osnovna ljudska prava i slobode zajamčena opšteprihvaćenim pravilima međunarodnog prava i ratifikovanim međunarodnim ugovorima od strane Srbije,
 
-<a id="cl387-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl387-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se ko vrši proganjanje organizacija ili pojedinaca zbog njihovog zalaganja za ravnopravnost ljudi.
+<a id="cl387-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se ko vrši proganjanje organizacija ili pojedinaca zbog njihovog zalaganja za ravnopravnost ljudi.
 
-<a id="cl387-st4"></a>(3) Ko širi ideje o superiornosti jedne rase nad drugom ili propagira rasnu mržnju ili podstiče na rasnu diskriminaciju,
+<a id="cl387-st3"></a>(3) Ko širi ideje o superiornosti jedne rase nad drugom ili propagira rasnu mržnju ili podstiče na rasnu diskriminaciju,
 
-<a id="cl387-st5"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl387-st6"></a>(4) Ko širi ili na drugi način učini javno dostupnim tekstove, slike ili svako drugo predstavljanje ideja ili teorija koje zagovaraju ili podstrekavaju mržnju, diskriminaciju ili nasilje, protiv bilo kojeg lica ili grupe lica, zasnovanih na rasi, boji kože, verskoj pripadnosti, nacionalnosti, etničkom poreklu ili nekom drugom ličnom svojstvu,
+<a id="cl387-st4"></a>(4) Ko širi ili na drugi način učini javno dostupnim tekstove, slike ili svako drugo predstavljanje ideja ili teorija koje zagovaraju ili podstrekavaju mržnju, diskriminaciju ili nasilje, protiv bilo kojeg lica ili grupe lica, zasnovanih na rasi, boji kože, verskoj pripadnosti, nacionalnosti, etničkom poreklu ili nekom drugom ličnom svojstvu,
 
-<a id="cl387-st7"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl387-st8"></a>(5) Ko javno odobrava, negira postojanje ili značajno umanjuje težinu genocida, zločina protiv čovečnosti i ratnih zločina učinjenih protiv grupe lica ili člana grupe koja je određena na osnovu rase, boje kože, vere, porekla, državne, nacionalne ili etničke pripadnosti, na način koji može dovesti do nasilja ili izazivanja mržnje prema takvoj grupi lica ili članu te grupe, ukoliko su ta krivična dela utvrđena pravnosnažnom presudom suda u Srbiji ili Međunarodnog krivičnog suda,
+<a id="cl387-st5"></a>(5) Ko javno odobrava, negira postojanje ili značajno umanjuje težinu genocida, zločina protiv čovečnosti i ratnih zločina učinjenih protiv grupe lica ili člana grupe koja je određena na osnovu rase, boje kože, vere, porekla, državne, nacionalne ili etničke pripadnosti, na način koji može dovesti do nasilja ili izazivanja mržnje prema takvoj grupi lica ili članu te grupe, ukoliko su ta krivična dela utvrđena pravnosnažnom presudom suda u Srbiji ili Međunarodnog krivičnog suda,
 
-<a id="cl387-st9"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl387-st10"></a>(6) Ko javno preti da će, protiv lica ili grupe lice zbog pripadnosti određenoj rasi, boji kože, veri, nacionalnosti, etničkom poreklu ili zbog nekog drugog ličnog svojstva, izvršiti krivično delo za koje je zaprećena kazna zatvora veća od četiri godine zatvora,
+<a id="cl387-st6"></a>(6) Ko javno preti da će, protiv lica ili grupe lice zbog pripadnosti određenoj rasi, boji kože, veri, nacionalnosti, etničkom poreklu ili zbog nekog drugog ličnog svojstva, izvršiti krivično delo za koje je zaprećena kazna zatvora veća od četiri godine zatvora,
 
-<a id="cl387-st11"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 388 – Trgovina ljudima
 
 <a id="cl388-st1"></a>(1) Ko silom ili pretnjom, dovođenjem u zabludu ili održavanjem u zabludi, zloupotrebom ovlašćenja, poverenja, odnosa zavisnosti, teških prilika drugog, zadržavanjem ličnih isprava ili davanjem ili primanjem novca ili druge koristi, vrbuje, prevozi, prebacuje, predaje, prodaje, kupuje, posreduje u prodaji, sakriva ili drži drugo lice, a u cilju eksploatacije njegovog rada, prinudnog rada, vršenja krivičnih dela, prostitucije ili druge vrste seksualne eksploatacije, prosjačenja, upotrebe u pornografske svrhe, uspostavljanja ropskog ili njemu sličnog odnosa, radi oduzimanja organa ili dela tela ili radi korišćenja u oružanim sukobima,
 
-<a id="cl388-st2"></a>kazniće se zatvorom od tri do dvanaest godina.
+kazniće se zatvorom od tri do dvanaest godina.
 
-<a id="cl388-st3"></a>(2) Za delo iz stava 1. ovog člana učinjeno prema maloletnom licu učinilac će se kazniti kaznom propisanom za to delo i kad nije upotrebio silu, pretnju ili neki drugi od navedenih načina izvršenja.
+<a id="cl388-st2"></a>(2) Za delo iz stava 1. ovog člana učinjeno prema maloletnom licu učinilac će se kazniti kaznom propisanom za to delo i kad nije upotrebio silu, pretnju ili neki drugi od navedenih načina izvršenja.
 
-<a id="cl388-st4"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu,
+<a id="cl388-st3"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno prema maloletnom licu,
 
-<a id="cl388-st5"></a>učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom najmanje pet godina.
 
-<a id="cl388-st6"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda nekog lica,
+<a id="cl388-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda nekog lica,
 
-<a id="cl388-st7"></a>učinilac će se kazniti zatvorom od pet do petnaest godina, a ako je nastupila teška telesna povreda maloletnog lica usled dela iz stava 3. ovog člana, učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom od pet do petnaest godina, a ako je nastupila teška telesna povreda maloletnog lica usled dela iz stava 3. ovog člana, učinilac će se kazniti zatvorom najmanje pet godina.
 
-<a id="cl388-st8"></a>(5) Ako je usled dela iz st. 1. i 3. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl388-st5"></a>(5) Ako je usled dela iz st. 1. i 3. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl388-st9"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl388-st10"></a>(6) Ko se bavi vršenjem krivičnog dela iz st. 1. do 3. ovog člana ili je delo izvršeno od strane grupe,
+<a id="cl388-st6"></a>(6) Ko se bavi vršenjem krivičnog dela iz st. 1. do 3. ovog člana ili je delo izvršeno od strane grupe,
 
-<a id="cl388-st11"></a>kazniće se zatvorom najmanje pet godina.
+kazniće se zatvorom najmanje pet godina.
 
-<a id="cl388-st12"></a>(7) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl388-st7"></a>(7) Ako je delo iz st. 1. do 3. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl388-st13"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl388-st14"></a>(8) Ko zna ili je mogao znati da je lice žrtva trgovine ljudima, pa iskoristi njen položaj ili drugome omogući iskorišćavanje njenog položaja radi eksploatacije predviđene stavom 1. ovog člana,
+<a id="cl388-st8"></a>(8) Ko zna ili je mogao znati da je lice žrtva trgovine ljudima, pa iskoristi njen položaj ili drugome omogući iskorišćavanje njenog položaja radi eksploatacije predviđene stavom 1. ovog člana,
 
-<a id="cl388-st15"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl388-st16"></a>(9) Ako je delo iz stava 8. ovog člana učinjeno prema licu za koje je učinilac znao ili je mogao znati da je maloletno,
+<a id="cl388-st9"></a>(9) Ako je delo iz stava 8. ovog člana učinjeno prema licu za koje je učinilac znao ili je mogao znati da je maloletno,
 
-<a id="cl388-st17"></a>učinilac će se kazniti kaznom zatvora od jedne do osam godina.
+učinilac će se kazniti kaznom zatvora od jedne do osam godina.
 
-<a id="cl388-st18"></a>(10) Pristanak lica na eksploataciju ili na uspostavljanje ropskog ili njemu sličnog odnosa iz stava 1. ovog člana ne utiče na postojanje krivičnog dela iz st. 1, 2. i 6. ovog člana.
+<a id="cl388-st10"></a>(10) Pristanak lica na eksploataciju ili na uspostavljanje ropskog ili njemu sličnog odnosa iz stava 1. ovog člana ne utiče na postojanje krivičnog dela iz st. 1, 2. i 6. ovog člana.
 
 ###### Član 389 – Trgovina maloletnim licima radi usvojenja
 
 <a id="cl389-st1"></a>(1) Ko oduzme lice koje nije navršilo šesnaest godina radi njegovog usvojenja protivno važećim propisima ili ko usvoji takvo lice ili posreduje u takvom usvojenju ili ko u tom cilju kupi, proda ili preda drugo lice koje nije navršilo šesnaest godina ili ga prevozi, obezbeđuje mu smeštaj ili ga prikriva,
 
-<a id="cl389-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl389-st3"></a>(2) Ko se bavi vršenjem delatnosti iz stava 1. ovog člana ili je delo izvršeno od strane grupe,
+<a id="cl389-st2"></a>(2) Ko se bavi vršenjem delatnosti iz stava 1. ovog člana ili je delo izvršeno od strane grupe,
 
-<a id="cl389-st4"></a>kazniće se zatvorom najmanje tri godine.
+kazniće se zatvorom najmanje tri godine.
 
-<a id="cl389-st5"></a>(3) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe,
+<a id="cl389-st3"></a>(3) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe,
 
-<a id="cl389-st6"></a>učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom najmanje pet godina.
 
 ###### Član 390 – Zasnivanje ropskog odnosa i prevoz lica u ropskom odnosu
 
 <a id="cl390-st1"></a>(1) Ko, kršeći pravila međunarodnog prava, stavi drugog u ropski ili njemu sličan odnos ili ga drži u takvom odnosu, kupi, proda, preda drugom licu ili posreduje u kupovini, prodaji ili predaji ovakvog lica ili podstiče drugog da proda svoju slobodu ili slobodu lica koje izdržava ili o kojem se stara,
 
-<a id="cl390-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl390-st3"></a>(2) Ko prevozi lica koja se nalaze u ropskom ili njemu sličnom odnosu iz jedne zemlje u drugu,
+<a id="cl390-st2"></a>(2) Ko prevozi lica koja se nalaze u ropskom ili njemu sličnom odnosu iz jedne zemlje u drugu,
 
-<a id="cl390-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl390-st5"></a>(3) Ko delo iz st. 1. i 2. ovog člana učini prema maloletnom licu,
+<a id="cl390-st3"></a>(3) Ko delo iz st. 1. i 2. ovog člana učini prema maloletnom licu,
 
-<a id="cl390-st6"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
 ###### Član 390a – Ugrožavanje lica pod međunarodnopravnom zaštitom
 
@@ -5250,111 +5280,111 @@ KRIVIČNI ZAKONIK
 - 6) ispusti opasne materije ili prouzrokuje požar, eksploziju ili poplavu ili preduzima druge opšteopasne radnje koje mogu da ugroze život ljudi;
 - 7) ometa ili obustavi snabdevanje vodom, električnom energijom ili drugim osnovnim prirodnim resursom koje može da ugrozi život ljudi,
 
-<a id="cl391-st2"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl391-st3"></a>(2) Ko preti izvršenjem krivičnog dela iz stava 1. ovog člana,
+<a id="cl391-st2"></a>(2) Ko preti izvršenjem krivičnog dela iz stava 1. ovog člana,
 
-<a id="cl391-st4"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl391-st5"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana nastupila smrt jednog ili više lica ili su prouzrokovana velika razaranja,
+<a id="cl391-st3"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana nastupila smrt jednog ili više lica ili su prouzrokovana velika razaranja,
 
-<a id="cl391-st6"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl391-st7"></a>(4) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
+<a id="cl391-st4"></a>(4) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
 
-<a id="cl391-st8"></a>kazniće se zatvorom najmanje dvanaest godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje dvanaest godina ili doživotnim zatvorom.
 
-<a id="cl391-st9"></a>(5) Ko nabavlja ili osposobljava sredstva za izvršenje krivičnog dela iz stava 1. ovog člana ili otklanja prepreke za njegovo izvršenje ili sa drugim dogovara, planira ili organizuje njegovo izvršenje ili preduzme drugu radnju kojom se stvaraju uslovi za njegovo neposredno izvršenje,
+<a id="cl391-st5"></a>(5) Ko nabavlja ili osposobljava sredstva za izvršenje krivičnog dela iz stava 1. ovog člana ili otklanja prepreke za njegovo izvršenje ili sa drugim dogovara, planira ili organizuje njegovo izvršenje ili preduzme drugu radnju kojom se stvaraju uslovi za njegovo neposredno izvršenje,
 
-<a id="cl391-st10"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl391-st11"></a>(6) Ko radi izvršenja dela iz stava 1. ovog člana upućuje ili prebacuje na teritoriju Srbije lica ili oružje, eksploziv, otrove, opremu, municiju ili drugi materijal,
+<a id="cl391-st6"></a>(6) Ko radi izvršenja dela iz stava 1. ovog člana upućuje ili prebacuje na teritoriju Srbije lica ili oružje, eksploziv, otrove, opremu, municiju ili drugi materijal,
 
-<a id="cl391-st12"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
 ###### Član 391a – Javno podsticanje na izvršenje terorističkih dela
 
 <a id="cl391a-st1"></a>Ko javno iznosi ili pronosi ideje kojima se neposredno ili posredno podstiče na vršenje krivičnog dela iz člana 391. ovog zakonika,
 
-<a id="cl391a-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
 ###### Član 391b – Vrbovanje i obučavanje za vršenje terorističkih dela
 
 <a id="cl391b-st1"></a>(1) Ko u nameri izvršenja krivičnog dela iz člana 391. ovog zakonika, vrbuje drugo lice da izvrši ili učestvuje u izvršenju tog dela ili da se pridruži terorističkom udruženju radi učestvovanja u izvršenju tog krivičnog dela,
 
-<a id="cl391b-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl391b-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko u nameri izvršenja krivičnog dela iz člana 391. ovog zakonika, daje uputstva o izradi i korišćenju eksplozivnih naprava, vatrenog ili drugog oružja ili štetnih ili opasnih materija ili obučava drugog za izvršenje ili učestvovanje u izvršenju tog krivičnog dela.
+<a id="cl391b-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko u nameri izvršenja krivičnog dela iz člana 391. ovog zakonika, daje uputstva o izradi i korišćenju eksplozivnih naprava, vatrenog ili drugog oružja ili štetnih ili opasnih materija ili obučava drugog za izvršenje ili učestvovanje u izvršenju tog krivičnog dela.
 
-<a id="cl391b-st4"></a>(3) Ko u nameri izvršenja krivičnog dela iz člana 391. ovog zakonika otputuje u inostranstvo radi pripreme, obučavanja, planiranja ili učestvovanja u izvršenju tog dela,
+<a id="cl391b-st3"></a>(3) Ko u nameri izvršenja krivičnog dela iz člana 391. ovog zakonika otputuje u inostranstvo radi pripreme, obučavanja, planiranja ili učestvovanja u izvršenju tog dela,
 
-<a id="cl391b-st5"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 391v – Upotreba smrtonosne naprave
 
 <a id="cl391v-st1"></a>(1) Ko u nameri da drugog liši života, nanese tešku telesnu povredu ili uništi ili znatno ošteti državni ili javni objekat, sistem javnog saobraćaja ili drugi objekat koji ima veći značaj za bezbednost ili snabdevanje građana ili za privredu ili za funkcionisanje javnih službi napravi, prenese, drži, da drugom, postavi ili aktivira smrtonosnu napravu (eksploziv, hemijska sredstva, biološka sredstva ili otrove ili radioaktivna sredstva) na javnom mestu ili u objektu ili pored tog objekta,
 
-<a id="cl391v-st2"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl391v-st3"></a>(2) Ako je prilikom izvršenja dela iz stava 1. ovog člana, učinilac sa umišljajem naneo nekom licu tešku telesnu povredu ili je uništio ili znatno oštetio javni objekat,
+<a id="cl391v-st2"></a>(2) Ako je prilikom izvršenja dela iz stava 1. ovog člana, učinilac sa umišljajem naneo nekom licu tešku telesnu povredu ili je uništio ili znatno oštetio javni objekat,
 
-<a id="cl391v-st4"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl391v-st5"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
+<a id="cl391v-st3"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
 
-<a id="cl391v-st6"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 391g – Uništenje i oštećenje nuklearnog objekta
 
 <a id="cl391g-st1"></a>(1) Ko u nameri da drugog liši života, nanese tešku telesnu povredu, ugrozi životnu sredinu ili nanese znatnu imovinsku štetu, uništi ili ošteti nuklearni objekat na način kojim se oslobađa ili postoji mogućnost da se oslobodi radioaktivni materijal,
 
-<a id="cl391g-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl391g-st3"></a>(2) Ako je prilikom izvršenja dela iz stava 1. ovog člana, učinilac sa umišljajem naneo nekom licu tešku telesnu povredu ili je uništio ili znatno oštetio nuklearni objekat,
+<a id="cl391g-st2"></a>(2) Ako je prilikom izvršenja dela iz stava 1. ovog člana, učinilac sa umišljajem naneo nekom licu tešku telesnu povredu ili je uništio ili znatno oštetio nuklearni objekat,
 
-<a id="cl391g-st4"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl391g-st5"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
+<a id="cl391g-st3"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac sa umišljajem lišio života jedno ili više lica,
 
-<a id="cl391g-st6"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
 ###### Član 392 – Ugrožavanje lica pod međunarodnom zaštitom
 
 <a id="cl392-st1"></a>(1) Ko prema licu pod međunarodnom zaštitom ili članu njegove porodice izvrši otmicu ili neko drugo nasilje, ili napadne na njegove službene prostorije, privatan stan ili prevozno sredstvo,
 
-<a id="cl392-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl392-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl392-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl392-st4"></a>učinilac će se kazniti zatvorom najmanje pet godina.
+učinilac će se kazniti zatvorom najmanje pet godina.
 
-<a id="cl392-st5"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac neko lice sa umišljajem lišio života,
+<a id="cl392-st3"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac neko lice sa umišljajem lišio života,
 
-<a id="cl392-st6"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
+kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
 
-<a id="cl392-st7"></a>(4) Ko ugrozi sigurnost lica iz stava 1. ovog člana ozbiljnom pretnjom da će napasti njega, njegove službene prostorije, privatan stan ili prevozno sredstvo,
+<a id="cl392-st4"></a>(4) Ko ugrozi sigurnost lica iz stava 1. ovog člana ozbiljnom pretnjom da će napasti njega, njegove službene prostorije, privatan stan ili prevozno sredstvo,
 
-<a id="cl392-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 393 – Finansiranje terorizma
 
 <a id="cl393-st1"></a>(1) Ko neposredno ili posredno obezbeđuje ili prikuplja sredstva s ciljem da se ona koriste ili sa znanjem da će se koristiti u potpunosti ili delimično za finansiranje vršenja krivičnih dela iz čl. 134, 287, 290, 291, 292, 293. i čl. 391. do 392. ovog zakonika ili za finansiranje organizacija koje za cilj imaju vršenje tih dela ili pripadnika tih organizacija ili lica koje za cilj ima vršenje tih dela,
 
-<a id="cl393-st2"></a>kazniće se zatvorom od jedne do deset godina.
+kazniće se zatvorom od jedne do deset godina.
 
-<a id="cl393-st3"></a>(2) Sredstvima iz stava 1. ovog člana smatraju se sva sredstva, materijalna ili nematerijalna, pokretna ili nepokretna, bez obzira na način sticanja i formu dokumenta ili isprave, uključujući elektronsku ili digitalnu, kojima se dokazuje svojina ili interes u odnosu na ta sredstva, uključujući bankarske kredite, putne čekove, novčane naloge, hartije od vrednosti, akreditive i druga sredstva.
+<a id="cl393-st2"></a>(2) Sredstvima iz stava 1. ovog člana smatraju se sva sredstva, materijalna ili nematerijalna, pokretna ili nepokretna, bez obzira na način sticanja i formu dokumenta ili isprave, uključujući elektronsku ili digitalnu, kojima se dokazuje svojina ili interes u odnosu na ta sredstva, uključujući bankarske kredite, putne čekove, novčane naloge, hartije od vrednosti, akreditive i druga sredstva.
 
-<a id="cl393-st4"></a>(3) Sredstva iz stava 1. ovog člana oduzeće se.
+<a id="cl393-st3"></a>(3) Sredstva iz stava 1. ovog člana oduzeće se.
 
 ###### Član 393a – Terorističko udruživanje
 
 <a id="cl393a-st1"></a>(1) Ako se dva ili više lica udruže na duže vreme radi vršenja krivičnih dela iz člana 391. do 393. ovog zakonika,
 
-<a id="cl393a-st2"></a>kazniće se kaznom propisanom za delo za čije vršenje je udruženje organizovano.
+kazniće se kaznom propisanom za delo za čije vršenje je udruženje organizovano.
 
-<a id="cl393a-st3"></a>(2) Učinilac dela iz stava 1. ovog člana koji otkrivanjem udruženja ili na drugi način spreči izvršenje krivičnih dela iz stava 1. ovog člana, ili koji doprinese njegovom otkrivanju,
+<a id="cl393a-st2"></a>(2) Učinilac dela iz stava 1. ovog člana koji otkrivanjem udruženja ili na drugi način spreči izvršenje krivičnih dela iz stava 1. ovog člana, ili koji doprinese njegovom otkrivanju,
 
-<a id="cl393a-st4"></a>kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
+kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
 
 #### GLAVA TRIDESET PETA – KRIVIČNA DELA PROTIV VOJSKE SRBIJE
 
@@ -5362,165 +5392,165 @@ KRIVIČNI ZAKONIK
 
 <a id="cl394-st1"></a>(1) Ko se, bez opravdanog razloga, ne odazove pozivu za izvršenje regrutne obaveze, obaveze služenja vojnog roka ili obaveze lica u rezervnom sastavu ili izbegava prijem poziva za izvršenje te obaveze,
 
-<a id="cl394-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl394-st3"></a>(2) Ko se krije da bi izbegao obavezu iz stava 1. ovog člana,
+<a id="cl394-st2"></a>(2) Ko se krije da bi izbegao obavezu iz stava 1. ovog člana,
 
-<a id="cl394-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl394-st5"></a>(3) Ko napusti zemlju ili ostane u inostranstvu da bi izbegao izvršenje vojne obaveze iz stava 1. ovog člana,
+<a id="cl394-st3"></a>(3) Ko napusti zemlju ili ostane u inostranstvu da bi izbegao izvršenje vojne obaveze iz stava 1. ovog člana,
 
-<a id="cl394-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl394-st7"></a>(4) Ko poziva ili podstiče više lica na izvršenje dela iz st. 1. do 3. ovog člana,
+<a id="cl394-st4"></a>(4) Ko poziva ili podstiče više lica na izvršenje dela iz st. 1. do 3. ovog člana,
 
-<a id="cl394-st8"></a>kazniće se za delo iz stava 1. zatvorom do tri godine, a za delo iz st. 2. i 3. zatvorom od dve do dvanaest godina.
+kazniće se za delo iz stava 1. zatvorom do tri godine, a za delo iz st. 2. i 3. zatvorom od dve do dvanaest godina.
 
-<a id="cl394-st9"></a>(5) Učinilac dela iz st. 1. do 3. ovog člana koji se dobrovoljno prijavi nadležnom državnom organu može se osloboditi od kazne.
+<a id="cl394-st5"></a>(5) Učinilac dela iz st. 1. do 3. ovog člana koji se dobrovoljno prijavi nadležnom državnom organu može se osloboditi od kazne.
 
 ###### Član 395 – Izbegavanje popisa i pregleda
 
 <a id="cl395-st1"></a>Ko se protivno zakonom utvrđenoj obavezi, bez opravdanog razloga, ne odazove pozivu nadležnog organa za popis ili pregled ili se protivi popisu ili pregledu ljudstva ili materijalnih sredstava potrebnih za odbranu zemlje ili ko pri ovakvom popisu ili pregledu da netačne podatke,
 
-<a id="cl395-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
 ###### Član 396 – Neizvršavanje materijalne obaveze
 
 <a id="cl396-st1"></a>(1) Ko protivno zakonom utvrđenoj obavezi, bez opravdanog razloga, ne dopremi na određeno mesto, u određeno vreme i u stanju koje omogućava njihovu namensku upotrebu materijalna sredstva ili ne privede stoku,
 
-<a id="cl396-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl396-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
+<a id="cl396-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
 
-<a id="cl396-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
 ###### Član 397 – Izbegavanje vojne službe onesposobljenjem i obmanom
 
 <a id="cl397-st1"></a>(1) Ko u nameri da izbegne vojnu službu ili da bude raspoređen na lakšu dužnost sebe ozledi ili na drugi način privremeno onesposobi za vojnu službu ili dozvoli drugom da ga privremeno onesposobi, kao i onaj ko drugog sa njegovim odobrenjem ili bez odobrenja u istoj nameri privremeno onesposobi,
 
-<a id="cl397-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl397-st3"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana nastupila trajna nesposobnost za vojnu službu,
+<a id="cl397-st2"></a>(2) Ako je izvršenjem dela iz stava 1. ovog člana nastupila trajna nesposobnost za vojnu službu,
 
-<a id="cl397-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl397-st5"></a>(3) Ko u nameri iz stava 1. ovog člana simulira bolest ili za sebe ili drugog upotrebi lažnu ispravu ili postupi na drugi prevaran način,
+<a id="cl397-st3"></a>(3) Ko u nameri iz stava 1. ovog člana simulira bolest ili za sebe ili drugog upotrebi lažnu ispravu ili postupi na drugi prevaran način,
 
-<a id="cl397-st6"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
 ###### Član 398 – Protivpravno oslobođenje od vojne službe
 
 <a id="cl398-st1"></a>Ko zloupotrebom svog položaja ili ovlašćenja učini da se oslobodi od dužnosti ili da se rasporedi na lakšu dužnost vojno lice ili lice koje podleže vojnoj obavezi,
 
-<a id="cl398-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
 ###### Član 399 – Samovoljno odsustvovanje i bekstvo iz Vojske Srbije
 
 <a id="cl399-st1"></a>(1) Vojno lice koje samovoljno odsustvuje iz svoje jedinice ili službe najmanje pet dana ili kraće vreme ukoliko odsustvuje više puta u toku jedne godine ili samovoljno napusti svoju jedinicu ili službu za vreme izvršenja važnog zadatka ili povećanog stepena borbene gotovosti jedinice,
 
-<a id="cl399-st2"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine.
+kazniće se novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl399-st3"></a>(2) Vojno lice koje se krije da bi izbeglo službu u vojsci ili koje samovoljno odsustvuje iz svoje jedinice ili službe duže od trideset dana,
+<a id="cl399-st2"></a>(2) Vojno lice koje se krije da bi izbeglo službu u vojsci ili koje samovoljno odsustvuje iz svoje jedinice ili službe duže od trideset dana,
 
-<a id="cl399-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl399-st5"></a>(3) Vojno lice koje napusti zemlju ili ostane u inostranstvu da bi izbeglo službu u vojsci,
+<a id="cl399-st3"></a>(3) Vojno lice koje napusti zemlju ili ostane u inostranstvu da bi izbeglo službu u vojsci,
 
-<a id="cl399-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl399-st7"></a>(4) Vojno lice koje priprema bekstvo u inostranstvo da bi izbeglo službu u vojsci,
+<a id="cl399-st4"></a>(4) Vojno lice koje priprema bekstvo u inostranstvo da bi izbeglo službu u vojsci,
 
-<a id="cl399-st8"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl399-st9"></a>(5) Ko poziva ili podstiče više lica na izvršenje dela iz stava 1. ovog člana,
+<a id="cl399-st5"></a>(5) Ko poziva ili podstiče više lica na izvršenje dela iz stava 1. ovog člana,
 
-<a id="cl399-st10"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl399-st11"></a>(6) Ko poziva i podstiče više lica na izvršenje dela iz st. 2. i 3. ovog člana,
+<a id="cl399-st6"></a>(6) Ko poziva i podstiče više lica na izvršenje dela iz st. 2. i 3. ovog člana,
 
-<a id="cl399-st12"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl399-st13"></a>(7) Učinilac dela iz st. 2. i 3. ovog člana koji se dobrovoljno javi nadležnom državnom organu radi vršenja vojne službe može se osloboditi od kazne.
+<a id="cl399-st7"></a>(7) Učinilac dela iz st. 2. i 3. ovog člana koji se dobrovoljno javi nadležnom državnom organu radi vršenja vojne službe može se osloboditi od kazne.
 
 ###### Član 400 – Neizvršenje i odbijanje izvršenja naređenja
 
 <a id="cl400-st1"></a>(1) Vojno lice koje ne izvrši ili odbije da izvrši naređenje pretpostavljenog u vezi sa službom, pa usled toga nastupe teže štetne posledice za službu ili je služba bila teže ugrožena,
 
-<a id="cl400-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl400-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za vojnu službu ili se naređenje odnosi na prijem ili upotrebu oružja,
+<a id="cl400-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice za vojnu službu ili se naređenje odnosi na prijem ili upotrebu oružja,
 
-<a id="cl400-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl400-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl400-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl400-st6"></a>učinilac će se kazniti za delo iz stava 1. novčanom kaznom ili zatvorom do jedne godine, a za delo iz stava 2. zatvorom od tri meseca do tri godine.
+učinilac će se kazniti za delo iz stava 1. novčanom kaznom ili zatvorom do jedne godine, a za delo iz stava 2. zatvorom od tri meseca do tri godine.
 
 ###### Član 401 – Protivljenje pretpostavljenom
 
 <a id="cl401-st1"></a>(1) Vojno lice koje se zajedno sa drugim vojnim licima usprotivi naređenju pretpostavljenog u vezi sa službom i neće da ga izvrši ili odbije da vrši svoju dužnost,
 
-<a id="cl401-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl401-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno organizovano,
+<a id="cl401-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno organizovano,
 
-<a id="cl401-st4"></a>učinilac će se kazniti zatvorom od jedne do pet godina.
+učinilac će se kazniti zatvorom od jedne do pet godina.
 
-<a id="cl401-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana izvršeno upotrebom oružja,
+<a id="cl401-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana izvršeno upotrebom oružja,
 
-<a id="cl401-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl401-st7"></a>(4) Vojno lice koje pri izvršenju dela iz st. 1. do 3. ovog člana liši života drugog iz nehata,
+<a id="cl401-st4"></a>(4) Vojno lice koje pri izvršenju dela iz st. 1. do 3. ovog člana liši života drugog iz nehata,
 
-<a id="cl401-st8"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl401-st9"></a>(5) Organizator i kolovođa dela iz stava 2. ovog člana,
+<a id="cl401-st5"></a>(5) Organizator i kolovođa dela iz stava 2. ovog člana,
 
-<a id="cl401-st10"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl401-st11"></a>(6) Ko vrši pripreme za delo iz stava 2. ovog člana,
+<a id="cl401-st6"></a>(6) Ko vrši pripreme za delo iz stava 2. ovog člana,
 
-<a id="cl401-st12"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl401-st13"></a>(7) Vojni starešina koji, u okviru svoje nadležnosti, u slučaju dela iz st. 1. do 4. ovog člana ne preduzme propisane, naređene ili očigledno potrebne mere da se uspostavi red,
+<a id="cl401-st7"></a>(7) Vojni starešina koji, u okviru svoje nadležnosti, u slučaju dela iz st. 1. do 4. ovog člana ne preduzme propisane, naređene ili očigledno potrebne mere da se uspostavi red,
 
-<a id="cl401-st14"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
 ###### Član 402 – Protivljenje vojnom licu koje vrši posebnu vojnu službu
 
 <a id="cl402-st1"></a>Ko se protivi vojnom licu koje vrši stražarsku, patrolnu, dežurnu, čuvarsku ili drugu sličnu službu ili ne posluša njegov poziv ili ne izvrši ili odbije da izvrši njegovo naređenje, pa usled toga nastupe teže štetne posledice za službu ili je služba bila teže ugrožena,
 
-<a id="cl402-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
 ###### Član 403 – Prinuda prema vojnom licu u vršenju službene dužnosti
 
 <a id="cl403-st1"></a>(1) Ko silom ili pretnjom da će neposredno upotrebiti silu spreči vojno lice u vršenju službene dužnosti ili ga na isti način prinudi da postupi protivno službenoj dužnosti,
 
-<a id="cl403-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl403-st3"></a>(2) Ako su usled izvršenja dela iz stava 1. ovog člana nastupile teške posledice za službu,
+<a id="cl403-st2"></a>(2) Ako su usled izvršenja dela iz stava 1. ovog člana nastupile teške posledice za službu,
 
-<a id="cl403-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl403-st5"></a>(3) Za pokušaj dela iz stava 1. ovog člana kazniće se.
+<a id="cl403-st3"></a>(3) Za pokušaj dela iz stava 1. ovog člana kazniće se.
 
 ###### Član 404 – Napad na vojno lice u vršenju vojne službe
 
 <a id="cl404-st1"></a>(1) Ko napadne ili preti da će napasti vojno lice koje vrši službu,
 
-<a id="cl404-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl404-st3"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac naneo vojnom licu laku telesnu povredu ili preti upotrebom oružja,
+<a id="cl404-st2"></a>(2) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac naneo vojnom licu laku telesnu povredu ili preti upotrebom oružja,
 
-<a id="cl404-st4"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl404-st5"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac naneo vojnom licu tešku telesnu povredu ili je izazvao teške posledice za službu iz nehata,
+<a id="cl404-st3"></a>(3) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac naneo vojnom licu tešku telesnu povredu ili je izazvao teške posledice za službu iz nehata,
 
-<a id="cl404-st6"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl404-st7"></a>(4) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac lišio života vojno lice iz nehata,
+<a id="cl404-st4"></a>(4) Ako je pri izvršenju dela iz stava 1. ovog člana učinilac lišio života vojno lice iz nehata,
 
-<a id="cl404-st8"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
 ###### Član 405 – Oslobođenje od kazne za dela iz čl. 400. do 404
 
@@ -5530,333 +5560,333 @@ KRIVIČNI ZAKONIK
 
 <a id="cl406-st1"></a>(1) Vojni starešina koji u službi ili u vezi sa službom zlostavlja potčinjenog ili mlađeg ili sa njima postupa na način kojim se vređa ljudsko dostojanstvo,
 
-<a id="cl406-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl406-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do teške telesne povrede ili teškog narušavanja zdravlja potčinjenog ili mlađeg ili ako je delo izvršeno prema više lica,
+<a id="cl406-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana došlo do teške telesne povrede ili teškog narušavanja zdravlja potčinjenog ili mlađeg ili ako je delo izvršeno prema više lica,
 
-<a id="cl406-st4"></a>učinilac će se kazniti zatvorom od jedne do pet godina.
+učinilac će se kazniti zatvorom od jedne do pet godina.
 
 ###### Član 407 – Povreda posebne vojne službe
 
 <a id="cl407-st1"></a>(1) Vojno lice koje postupi protivno propisima o stražarskoj, patrolnoj, dežurnoj, čuvarskoj ili drugoj sličnoj službi, pa usled toga nastupe teže štetne posledice za službu ili je služba bila teže ugrožena,
 
-<a id="cl407-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl407-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno kod skladišta oružja, municije ili eksplozivnog materijala ili kod drugog objekta važnog značaja,
+<a id="cl407-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno kod skladišta oružja, municije ili eksplozivnog materijala ili kod drugog objekta važnog značaja,
 
-<a id="cl407-st4"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
-<a id="cl407-st5"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda, ili imovinska šteta velikih razmera ili su nastupile druge teške posledice,
+<a id="cl407-st3"></a>(3) Ako je usled dela iz st. 1. i 2. ovog člana nastupila teška telesna povreda, ili imovinska šteta velikih razmera ili su nastupile druge teške posledice,
 
-<a id="cl407-st6"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl407-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl407-st4"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl407-st8"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl407-st9"></a>(5) Ako su dela iz st. 1. do 4. ovog člana učinjena iz nehata,
+<a id="cl407-st5"></a>(5) Ako su dela iz st. 1. do 4. ovog člana učinjena iz nehata,
 
-<a id="cl407-st10"></a>učinilac će se kazniti, za delo iz stava 1. novčanom kaznom ili zatvorom do jedne godine, za delo iz stava 2. novčanom kaznom ili zatvorom do dve godine, za delo iz stava 3. zatvorom od tri meseca do tri godine, a za delo iz stava 4. zatvorom od jedne do osam godina.
+učinilac će se kazniti, za delo iz stava 1. novčanom kaznom ili zatvorom do jedne godine, za delo iz stava 2. novčanom kaznom ili zatvorom do dve godine, za delo iz stava 3. zatvorom od tri meseca do tri godine, a za delo iz stava 4. zatvorom od jedne do osam godina.
 
 ###### Član 408 – Povreda obezbeđenja državne granice
 
 <a id="cl408-st1"></a>(1) Službeno lice koje vršeći službu na granici postupi protivno propisima o čuvanju državne granice, pa usled toga nastupe teže štetne posledice ili je služba bila teže ugrožena,
 
-<a id="cl408-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl408-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno za vreme vršenja dužnosti u naročitim okolnostima ili je usled dela nastupila teška telesna povreda ili imovinska šteta velikih razmera ili su nastupile druge teške posledice,
+<a id="cl408-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno za vreme vršenja dužnosti u naročitim okolnostima ili je usled dela nastupila teška telesna povreda ili imovinska šteta velikih razmera ili su nastupile druge teške posledice,
 
-<a id="cl408-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl408-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl408-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl408-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-<a id="cl408-st7"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl408-st4"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl408-st8"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl408-st9"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 2. ovog člana,
+<a id="cl408-st5"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 2. ovog člana,
 
-<a id="cl408-st10"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine, a ako je nastupila posledica iz stava 3. ovog člana, učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od tri meseca do tri godine, a ako je nastupila posledica iz stava 3. ovog člana, učinilac će se kazniti zatvorom od jedne do osam godina.
 
 ###### Član 409 – Neistinito službeno izveštavanje
 
 <a id="cl409-st1"></a>(1) Vojno lice koje pretpostavljenom starešini, usmeno ili pisano, u službenom izveštaju iznese neistinite podatke od značaja za službu ili prećuti neku važnu činjenicu ili prosledi takav izveštaj iako zna da su podaci u njemu neistiniti, pa usled toga nastupe teže štetne posledice za službu ili je služba bila teže ugrožena,
 
-<a id="cl409-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl409-st3"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno podnošenjem izveštaja od naročite važnosti ili su nastupile teške posledice,
+<a id="cl409-st2"></a>(2) Ako je delo iz stava 1. ovog člana izvršeno podnošenjem izveštaja od naročite važnosti ili su nastupile teške posledice,
 
-<a id="cl409-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl409-st5"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl409-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl409-st6"></a>učinilac će se kazniti za delo iz stava 1. novčanom kaznom ili zatvorom do jedne godine, a za delo iz stava 2. zatvorom od tri meseca do tri godine.
+učinilac će se kazniti za delo iz stava 1. novčanom kaznom ili zatvorom do jedne godine, a za delo iz stava 2. zatvorom od tri meseca do tri godine.
 
 ###### Član 410 – Nepreduzimanje mera za obezbeđenje vojne jedinice
 
 <a id="cl410-st1"></a>(1) Vojni starešina koji u okviru svoje nadležnosti propusti da preduzme propisane, naređene ili druge očigledno potrebne mere za obezbeđenje jedinice, čuvanje života i zdravlja ljudi koji su mu povereni, za osiguranje i održavanje u ispravnom stanju objekata, predmeta i sredstava koji služe borbenoj gotovosti, za uredno snabdevanje hranom ili vojnom opremom ili za čuvanje i negu stoke, ili da se na vreme i uredno izvrše osiguravajući radovi ili obezbeđenje objekata koji su mu povereni, pa time dovede u opasnost život ljudi ili teško ugrozi zdravlje ljudi ili imovinu velike vrednosti,
 
-<a id="cl410-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl410-st3"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda ili imovinska šteta velikih razmera ili su nastupile druge teške posledice,
+<a id="cl410-st2"></a>(2) Ako je usled dela iz stava 1. ovog člana nastupila teška telesna povreda ili imovinska šteta velikih razmera ili su nastupile druge teške posledice,
 
-<a id="cl410-st4"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
-<a id="cl410-st5"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
+<a id="cl410-st3"></a>(3) Ako je usled dela iz stava 1. ovog člana nastupila smrt jednog ili više lica,
 
-<a id="cl410-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
-<a id="cl410-st7"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl410-st4"></a>(4) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl410-st8"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl410-st9"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 2. ovog člana,
+<a id="cl410-st5"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 2. ovog člana,
 
-<a id="cl410-st10"></a>učinilac će se kazniti zatvorom do tri godine, a ako je nastupila posledica iz stava 3. ovog člana, učinilac će se kazniti zatvorom do pet godina.
+učinilac će se kazniti zatvorom do tri godine, a ako je nastupila posledica iz stava 3. ovog člana, učinilac će se kazniti zatvorom do pet godina.
 
 ###### Član 411 – Nesavesna izrada i preuzimanje naoružanja i druge vojne opreme
 
 <a id="cl411-st1"></a>(1) Vojno ili drugo lice kojem je u preduzeću ili drugom pravnom licu koje radi za potrebe odbrane, povereno rukovođenje proizvodnim ili drugim tehnološkim procesom ili nadzor nad njima, koje nesavesno vrši službu ili obavezu koja mu je poverena, pa usled toga oružje, municija ili druga vojna oprema ne bude izrađena na vreme ili ne odgovaraju određenom kvalitetu,
 
-<a id="cl411-st2"></a>kazniće se zatvorom od tri meseca do tri godine.
+kazniće se zatvorom od tri meseca do tri godine.
 
-<a id="cl411-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i vojno ili drugo lice koje nesavesno vršeći službu primi predmete naoružanja ili drugu vojnu opremu koji ne odgovaraju uslovima ili ugovoru.
+<a id="cl411-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i vojno ili drugo lice koje nesavesno vršeći službu primi predmete naoružanja ili drugu vojnu opremu koji ne odgovaraju uslovima ili ugovoru.
 
-<a id="cl411-st4"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
+<a id="cl411-st3"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
 
-<a id="cl411-st5"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl411-st6"></a>(4) Ako su dela iz st. 1. i 2. ovog člana učinjena iz nehata,
+<a id="cl411-st4"></a>(4) Ako su dela iz st. 1. i 2. ovog člana učinjena iz nehata,
 
-<a id="cl411-st7"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do jedne godine.
 
-<a id="cl411-st8"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 3. ovog člana,
+<a id="cl411-st5"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 3. ovog člana,
 
-<a id="cl411-st9"></a>učinilac će se kazniti zatvorom od tri meseca do tri godine.
+učinilac će se kazniti zatvorom od tri meseca do tri godine.
 
 ###### Član 412 – Nepropisno staranje o poverenom oružju
 
 <a id="cl412-st1"></a>(1) Ko nepropisno drži, čuva ili rukuje poverenim oružjem, municijom ili eksplozivom koji pripadaju vojnoj jedinici ili vojnoj ustanovi, pa time prouzrokuje njihovo oštećenje u većoj meri, uništenje ili nestanak,
 
-<a id="cl412-st2"></a>kazniće se zatvorom do jedne godine.
+kazniće se zatvorom do jedne godine.
 
-<a id="cl412-st3"></a>(2) Rukovalac skladišta oružja, municije, eksploziva i drugih borbenih sredstava koji ne preduzme mere za njihovo obezbeđenje ili održavanje, pa usled toga nastupi oštećenje u većoj meri, uništenje ili nestanak tih borbenih sredstava,
+<a id="cl412-st2"></a>(2) Rukovalac skladišta oružja, municije, eksploziva i drugih borbenih sredstava koji ne preduzme mere za njihovo obezbeđenje ili održavanje, pa usled toga nastupi oštećenje u većoj meri, uništenje ili nestanak tih borbenih sredstava,
 
-<a id="cl412-st4"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
-<a id="cl412-st5"></a>(3) Ako je usled dela iz stava 2. ovog člana nastupila imovinska šteta velikih razmera,
+<a id="cl412-st3"></a>(3) Ako je usled dela iz stava 2. ovog člana nastupila imovinska šteta velikih razmera,
 
-<a id="cl412-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
+učinilac će se kazniti zatvorom od jedne do deset godina.
 
-<a id="cl412-st7"></a>(4) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
+<a id="cl412-st4"></a>(4) Ako je delo iz st. 1. i 2. ovog člana učinjeno iz nehata,
 
-<a id="cl412-st8"></a>učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
+učinilac će se kazniti novčanom kaznom ili zatvorom do dve godine.
 
-<a id="cl412-st9"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 3. ovog člana,
+<a id="cl412-st5"></a>(5) Ako je usled dela iz stava 4. ovog člana nastupila posledica iz stava 3. ovog člana,
 
-<a id="cl412-st10"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
+učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
 ###### Član 413 – Protivpravno raspolaganje poverenim oružjem
 
 <a id="cl413-st1"></a>Ko prisvoji, otuđi, založi, preda drugom na korišćenje, ošteti ili uništi oružje, municiju ili eksploziv koji su mu dati na upotrebu i služe potrebama odbrane,
 
-<a id="cl413-st2"></a>kazniće se zatvorom od tri meseca do pet godina.
+kazniće se zatvorom od tri meseca do pet godina.
 
 ###### Član 414 – Krađa oružja i dela borbenog sredstva
 
 <a id="cl414-st1"></a>(1) Ko ukrade oružje, municiju, eksploziv, borbeno sredstvo ili deo borbenog sredstva koji služe potrebama odbrane,
 
-<a id="cl414-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl414-st3"></a>(2) Ako vrednost stvari iz stava 1. ovog člana prelazi iznos od četristopedeset hiljada dinara ili ako je krađa učinjena obijanjem ili provaljivanjem zatvorenih zgrada, soba, kasa, ormana ili drugih zatvorenih prostorija ili je učinjena od strane grupe ili na naročito opasan ili drzak način ili od strane lica koje je pri sebi imalo kakvo oružje ili opasno oruđe radi napada ili odbrane ili za vreme požara, poplave, zemljotresa ili drugog udesa,
+<a id="cl414-st2"></a>(2) Ako vrednost stvari iz stava 1. ovog člana prelazi iznos od četristopedeset hiljada dinara ili ako je krađa učinjena obijanjem ili provaljivanjem zatvorenih zgrada, soba, kasa, ormana ili drugih zatvorenih prostorija ili je učinjena od strane grupe ili na naročito opasan ili drzak način ili od strane lica koje je pri sebi imalo kakvo oružje ili opasno oruđe radi napada ili odbrane ili za vreme požara, poplave, zemljotresa ili drugog udesa,
 
-<a id="cl414-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl414-st5"></a>(3) Ako vrednost stvari iz stava 1. ovog člana prelazi iznos od milion i petsto hiljada dinara,
+<a id="cl414-st3"></a>(3) Ako vrednost stvari iz stava 1. ovog člana prelazi iznos od milion i petsto hiljada dinara,
 
-<a id="cl414-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
+učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
 ###### Član 415 – Odavanje vojne tajne
 
 <a id="cl415-st1"></a>(1) Ko neovlašćeno drugom saopšti, preda ili na drugi način učini dostupnim podatke koji predstavljaju vojnu tajnu ili pribavlja takve podatke u nameri da ih preda nepozvanom licu,
 
-<a id="cl415-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
+kazniće se zatvorom od šest meseci do pet godina.
 
-<a id="cl415-st3"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz koristoljublja ili u pogledu naročito poverljivih podatka ili radi objavljivanja ili korišćenja podataka u inostranstvu,
+<a id="cl415-st2"></a>(2) Ako je delo iz stava 1. ovog člana učinjeno iz koristoljublja ili u pogledu naročito poverljivih podatka ili radi objavljivanja ili korišćenja podataka u inostranstvu,
 
-<a id="cl415-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl415-st5"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl415-st3"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl415-st6"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl415-st7"></a>(4) Vojnom tajnom smatraju se podaci koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni vojnom tajnom i čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za Vojsku Srbije ili odbranu ili bezbednost zemlje.
+<a id="cl415-st4"></a>(4) Vojnom tajnom smatraju se podaci koji su zakonom, drugim propisom ili odlukom nadležnog organa donesenim na osnovu zakona proglašeni vojnom tajnom i čije bi odavanje prouzrokovalo ili bi moglo da prouzrokuje štetne posledice za Vojsku Srbije ili odbranu ili bezbednost zemlje.
 
-<a id="cl415-st8"></a>(5) Vojnom tajnom, u smislu stava 4. ovog člana, ne smatraju se podaci ili dokumenti koji su upravljeni na teške povrede osnovnih prava čoveka, ili na ugrožavanje ustavnog uređenja i bezbednosti Srbije , kao i podaci ili dokumenti koji za cilj imaju prikrivanje učinjenog krivičnog dela za koje se po zakonu može izreći zatvor od pet godina ili teža kazna.
+<a id="cl415-st5"></a>(5) Vojnom tajnom, u smislu stava 4. ovog člana, ne smatraju se podaci ili dokumenti koji su upravljeni na teške povrede osnovnih prava čoveka, ili na ugrožavanje ustavnog uređenja i bezbednosti Srbije , kao i podaci ili dokumenti koji za cilj imaju prikrivanje učinjenog krivičnog dela za koje se po zakonu može izreći zatvor od pet godina ili teža kazna.
 
 ###### Član 416 – Neovlašćen pristup vojnom objektu
 
 <a id="cl416-st1"></a>Ko neovlašćeno uđe u vojni objekat ili pravi skice ili crteže vojnih objekata ili borbenih sredstava ili ih fotografiše ili na drugi način snima, iako zna da je to zabranjeno,
 
-<a id="cl416-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
 ###### Član 417 – Kažnjavanje za krivična dela koja su izvršena za vreme ratnog stanja, oružanog sukoba i vanrednog stanja
 
 <a id="cl417-st1"></a>(1) Za krivično delo iz čl. 394. stav 1, 399. st. 1. i 4, 400. st. 1. i 3, 401. st. 1, 6. i 7, 402, 403, 404. st. 1. i 2, 406, 407. st. 1, 2. i 5, 408. st. 1, 4. i 5, 409, 410. st. 1. i 4, 411. st.1, 2, 4. i 5, 412. st. 1, 2, 4. i 5, 413, 414. stav 1, 415. st. 1. i 3. i 416. ovog zakonika, ako je izvršeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
 
-<a id="cl417-st2"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
-<a id="cl417-st3"></a>(2) Za krivično delo iz čl. 394. st. 2. do 4, 397, 398, 399. st. 2, 3, 5. i 6, 400. stav 2, 401. st. 2. do 5, 404. st. 3. i 4, 407. stav 3, 408. stav 2, 410. st. 2. i 5, 411. stav 3, 412. stav 3, 414. st. 2. i 3. i 415. stav 2. ovog zakonika, ako je izvršeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
+<a id="cl417-st2"></a>(2) Za krivično delo iz čl. 394. st. 2. do 4, 397, 398, 399. st. 2, 3, 5. i 6, 400. stav 2, 401. st. 2. do 5, 404. st. 3. i 4, 407. stav 3, 408. stav 2, 410. st. 2. i 5, 411. stav 3, 412. stav 3, 414. st. 2. i 3. i 415. stav 2. ovog zakonika, ako je izvršeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
 
-<a id="cl417-st4"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
+učinilac će se kazniti zatvorom od tri do petnaest godina.
 
-<a id="cl417-st5"></a>(3) Za krivično delo iz čl. 407. stav 4, 408. stav 3. i 410. stav 3. ovog zakonika, ako je izvršeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
+<a id="cl417-st3"></a>(3) Za krivično delo iz čl. 407. stav 4, 408. stav 3. i 410. stav 3. ovog zakonika, ako je izvršeno za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja,
 
-<a id="cl417-st6"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
 ###### Član 418 – Neispunjavanje dužnosti pri sprovođenju mobilizacije
 
 <a id="cl418-st1"></a>(1) Vojno ili službeno lice koje pri sprovođenju mobilizacije za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja, protivno svojoj dužnosti, ne obezbedi prihvat, raspored i smeštaj mobilisanog ljudstva, prevoznih i drugih sredstava i stoke ili ne obezbedi snabdevanje mobilisanih ljudi i stoke ili u vezi sa mobilizacijom ne izvrši kakvu drugu dužnost, usled čega su nastupile ili su mogle da nastupe štetne posledice,
 
-<a id="cl418-st2"></a>kazniće se zatvorom od jedne do pet godina.
+kazniće se zatvorom od jedne do pet godina.
 
-<a id="cl418-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
+<a id="cl418-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
 
-<a id="cl418-st4"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
-<a id="cl418-st5"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
+<a id="cl418-st3"></a>(3) Ako je delo iz stava 1. ovog člana učinjeno iz nehata,
 
-<a id="cl418-st6"></a>učinilac će se kazniti zatvorom do tri godine.
+učinilac će se kazniti zatvorom do tri godine.
 
-<a id="cl418-st7"></a>(4) Ako je usled dela iz stava 3. ovog člana nastupila posledica iz stava 2. ovog člana,
+<a id="cl418-st4"></a>(4) Ako je usled dela iz stava 3. ovog člana nastupila posledica iz stava 2. ovog člana,
 
-<a id="cl418-st8"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina.
+učinilac će se kazniti zatvorom od šest meseci do pet godina.
 
 ###### Član 419 – Podrivanje vojne i odbrambene moći
 
 <a id="cl419-st1"></a>(1) Ko uništi, učini neupotrebljivim ili omogući da pređu u ruke neprijatelja odbrambena postrojenja, odbrambeni objekti, položaj, naoružanje i druga vojna i odbrambena sredstva, brod ili vazduhoplov ili preda jedinicu neprijatelju bez borbe ili pre nego što su iscrpljena sva sredstva za odbranu ili na drugi način omete ili dovede u opasnost vojne ili odbrambene mere,
 
-<a id="cl419-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
-<a id="cl419-st3"></a>(2) Ko učini delo iz stava 1. ovog člana u nameri da pomogne neprijatelju,
+<a id="cl419-st2"></a>(2) Ko učini delo iz stava 1. ovog člana u nameri da pomogne neprijatelju,
 
-<a id="cl419-st4"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl419-st5"></a>(3) Ko priprema izvršenje dela iz st. 1. i 2. ovog člana,
+<a id="cl419-st3"></a>(3) Ko priprema izvršenje dela iz st. 1. i 2. ovog člana,
 
-<a id="cl419-st6"></a>kazniće se zatvorom od jedne do šest godina.
+kazniće se zatvorom od jedne do šest godina.
 
-<a id="cl419-st7"></a>(4) Ako su dela iz stava 1. ovog člana učinjena iz nehata,
+<a id="cl419-st4"></a>(4) Ako su dela iz stava 1. ovog člana učinjena iz nehata,
 
-<a id="cl419-st8"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
+učinilac će se kazniti zatvorom od jedne do osam godina.
 
-<a id="cl419-st9"></a>(5) Ako je delo iz st. 1. i 2. ovog člana imalo za posledicu smrt jednog ili više lica ili je izazvalo opasnost za život ljudi ili je praćeno teškim nasiljima ili velikim razaranjima ili je dovelo do ugrožavanja bezbednosti, ekonomske ili vojne snage zemlje,
+<a id="cl419-st5"></a>(5) Ako je delo iz st. 1. i 2. ovog člana imalo za posledicu smrt jednog ili više lica ili je izazvalo opasnost za život ljudi ili je praćeno teškim nasiljima ili velikim razaranjima ili je dovelo do ugrožavanja bezbednosti, ekonomske ili vojne snage zemlje,
 
-<a id="cl419-st10"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
 ###### Član 420 – Sprečavanje borbe protiv neprijatelja
 
 <a id="cl420-st1"></a>(1) Ko za vreme rata ili oružanog sukoba sprečava građane Srbije ili građane njenih saveznika da vode borbu protiv neprijatelja,
 
-<a id="cl420-st2"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
-<a id="cl420-st3"></a>(2) Ko za vreme rata ili oružanog sukoba propagandom ili na drugi način odvraća građane Srbije ili građane njenih saveznika da vode borbu protiv neprijatelja,
+<a id="cl420-st2"></a>(2) Ko za vreme rata ili oružanog sukoba propagandom ili na drugi način odvraća građane Srbije ili građane njenih saveznika da vode borbu protiv neprijatelja,
 
-<a id="cl420-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
 ###### Član 421 – Prelazak i predaja neprijatelju
 
 <a id="cl421-st1"></a>(1) Vojno lice koje za vreme rata ili oružanog sukoba pređe u redove neprijateljske vojske,
 
-<a id="cl421-st2"></a>kazniće se zatvorom najmanje deset godina.
+kazniće se zatvorom najmanje deset godina.
 
-<a id="cl421-st3"></a>(2) Vojno lice koje se za vreme rata ili oružanog sukoba preda neprijatelju pre nego što je iscrpelo sve mogućnosti odbrane,
+<a id="cl421-st2"></a>(2) Vojno lice koje se za vreme rata ili oružanog sukoba preda neprijatelju pre nego što je iscrpelo sve mogućnosti odbrane,
 
-<a id="cl421-st4"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
 ###### Član 422 – Služba u neprijateljskoj vojsci
 
 <a id="cl422-st1"></a>(1) Građanin Srbije koji za vreme rata ili oružanog sukoba služi neprijateljskoj vojsci ili drugim neprijateljskim oružanim formacijama ili učestvuje u ratu ili oružanom sukobu kao borac protiv Srbije i njenih saveznika,
 
-<a id="cl422-st2"></a>kazniće se zatvorom od tri do petnaest godina.
+kazniće se zatvorom od tri do petnaest godina.
 
-<a id="cl422-st3"></a>(2) Ko vrbuje građane Srbije za službu u neprijateljskoj vojsci ili drugim neprijateljskim oružanim formacijama ili za učestvovanje u ratu ili oružanom sukobu protiv Srbije ili njenih saveznika,
+<a id="cl422-st2"></a>(2) Ko vrbuje građane Srbije za službu u neprijateljskoj vojsci ili drugim neprijateljskim oružanim formacijama ili za učestvovanje u ratu ili oružanom sukobu protiv Srbije ili njenih saveznika,
 
-<a id="cl422-st4"></a>kazniće se zatvorom od pet do petnaest godina.
+kazniće se zatvorom od pet do petnaest godina.
 
 ###### Član 423 – Pomaganje neprijatelju
 
 <a id="cl423-st1"></a>(1) Građanin Srbije koji za vreme rata ili oružanog sukoba pomaže neprijatelju u sprovođenju rekvizicije, oduzimanju hrane ili drugih dobara ili u sprovođenju kakvih prinudnih mera prema stanovništvu,
 
-<a id="cl423-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl423-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i građanin Srbije koji za vreme rata politički ili privredno sarađuje sa neprijateljem.
+<a id="cl423-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i građanin Srbije koji za vreme rata politički ili privredno sarađuje sa neprijateljem.
 
-<a id="cl423-st4"></a>(3) Ako je delo iz st. 1. i 2. ovog člana imalo za posledicu smrt jednog ili više lica ili je izazvalo opasnost za život ljudi ili je praćeno teškim nasiljima ili velikim razaranjima ili je dovelo do ugrožavanja bezbednosti ekonomske ili vojne snage zemlje,
+<a id="cl423-st3"></a>(3) Ako je delo iz st. 1. i 2. ovog člana imalo za posledicu smrt jednog ili više lica ili je izazvalo opasnost za život ljudi ili je praćeno teškim nasiljima ili velikim razaranjima ili je dovelo do ugrožavanja bezbednosti ekonomske ili vojne snage zemlje,
 
-<a id="cl423-st5"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
 ###### Član 424 – Neispunjenje i napuštanje dužnosti za vreme borbe
 
 <a id="cl424-st1"></a>(1) Vojno lice koje za vreme borbe ili neposredno pred borbu ne izvrši svoju dužnost pa usled toga nastupe štetne posledice za vojnu jedinicu ili za borbenu situaciju,
 
-<a id="cl424-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl424-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i vojno lice koje za vreme borbe ili neposredno pred borbu samovoljno ili na prevaran način napusti svoju dužnost.
+<a id="cl424-st2"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i vojno lice koje za vreme borbe ili neposredno pred borbu samovoljno ili na prevaran način napusti svoju dužnost.
 
-<a id="cl424-st4"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
+<a id="cl424-st3"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
 
-<a id="cl424-st5"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
 ###### Član 425 – Napuštanje položaja protivno naređenju
 
 <a id="cl425-st1"></a>(1) Vojni starešina koji protivno naređenju napusti položaj sa jedinicom koja mu je poverena, pre nego što je iscrpio sve mogućnosti odbrane,
 
-<a id="cl425-st2"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl425-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
+<a id="cl425-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
 
-<a id="cl425-st4"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
 ###### Član 426 – Napuštanje oštećenog broda i vazduhoplova pre vremena
 
 <a id="cl426-st1"></a>(1) Komandant ratnog broda koji za vreme rata ili oružanog sukoba napusti oštećeni brod pre nego što je izvršio svoju dužnost po propisima o brodskoj službi,
 
-<a id="cl426-st2"></a>kazniće se zatvorom od dve do deset godina.
+kazniće se zatvorom od dve do deset godina.
 
-<a id="cl426-st3"></a>(2) Član posade ratnog broda koji za vreme rata ili oružanog sukoba napusti oštećeni brod pre nego što je komandant broda izdao naređenje za napuštanje ili član posade vojnog vazduhoplova koji za vreme rata ili oružanog sukoba napusti oštećeni vojni vazduhoplov pre nego što je izvršio svoju dužnost po propisima o letenju i korišćenju vazduhoplova,
+<a id="cl426-st2"></a>(2) Član posade ratnog broda koji za vreme rata ili oružanog sukoba napusti oštećeni brod pre nego što je komandant broda izdao naređenje za napuštanje ili član posade vojnog vazduhoplova koji za vreme rata ili oružanog sukoba napusti oštećeni vojni vazduhoplov pre nego što je izvršio svoju dužnost po propisima o letenju i korišćenju vazduhoplova,
 
-<a id="cl426-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl426-st5"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
+<a id="cl426-st3"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
 
-<a id="cl426-st6"></a>učinilac će se za delo iz stava 1. kazniti zatvorom najmanje deset godina, a za delo iz stava 2. zatvorom od dve do deset godina.
+učinilac će se za delo iz stava 1. kazniti zatvorom najmanje deset godina, a za delo iz stava 2. zatvorom od dve do deset godina.
 
 ###### Član 427 – Slabljenje borbenog morala
 
 <a id="cl427-st1"></a>(1) Ko neposredno pred borbu ili u toku borbe izazivanjem nezadovoljstva među vojnim licima, širenjem uznemiravajućih vesti, bežanjem, bacanjem oružja ili municije, izazivanjem ili širenjem straha ili na drugi način slabi borbeni moral u jedinici ili nanosi štetu borbenoj situaciji,
 
-<a id="cl427-st2"></a>kazniće se zatvorom od dve do dvanaest godina.
+kazniće se zatvorom od dve do dvanaest godina.
 
-<a id="cl427-st3"></a>(2) Vojni starešina koji ne preduzme potrebne mere prema potčinjenom ili mlađem koji za vreme borbe ili neposredno pred borbu širi strah među vojnicima ili na drugi način slabi borbeni moral jedinice ili nanosi štetu borbenoj situaciji,
+<a id="cl427-st2"></a>(2) Vojni starešina koji ne preduzme potrebne mere prema potčinjenom ili mlađem koji za vreme borbe ili neposredno pred borbu širi strah među vojnicima ili na drugi način slabi borbeni moral jedinice ili nanosi štetu borbenoj situaciji,
 
-<a id="cl427-st4"></a>kazniće se zatvorom od jedne do osam godina.
+kazniće se zatvorom od jedne do osam godina.
 
-<a id="cl427-st5"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
+<a id="cl427-st3"></a>(3) Ako su usled dela iz st. 1. i 2. ovog člana nastupile teške posledice,
 
-<a id="cl427-st6"></a>učinilac će se kazniti zatvorom najmanje deset godina.
+učinilac će se kazniti zatvorom najmanje deset godina.
 
 ###### Član 428 – Neizveštavanje vojnih organa
 
 <a id="cl428-st1"></a>(1) Ko za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja ne izvesti pretpostavljenog, starijeg ili vojnu komandu o događaju koji očigledno zahteva neodložno preduzimanje vojnih mera,
 
-<a id="cl428-st2"></a>kazniće se zatvorom do tri godine.
+kazniće se zatvorom do tri godine.
 
-<a id="cl428-st3"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
+<a id="cl428-st2"></a>(2) Ako su usled dela iz stava 1. ovog člana nastupile teške posledice,
 
-<a id="cl428-st4"></a>učinilac će se kazniti zatvorom od dve do deset godina.
+učinilac će se kazniti zatvorom od dve do deset godina.
 
 ###### Član 429 – Uslovi za izricanje disciplinske kazne, odnosno mere
 
@@ -5874,43 +5904,43 @@ KRIVIČNI ZAKONIK
 
 <a id="cl431-st2"></a>(2) Danom stupanja na snagu ovog zakonika prestaju da važe krivičnopravne odredbe sadržane u:
 
-<a id="cl431-st3"></a>– čl. 105. i 107. Zakona o izboru narodnih poslanika („Službeni glasnik RS”, br. 35/00, 57/03 i 18/04);
+– čl. 105. i 107. Zakona o izboru narodnih poslanika („Službeni glasnik RS”, br. 35/00, 57/03 i 18/04);
 
-<a id="cl431-st4"></a>– članu 45. Zakona o zaštiti od jonizujućih zračenja („Službeni list SRJ”, broj 46/96);
+– članu 45. Zakona o zaštiti od jonizujućih zračenja („Službeni list SRJ”, broj 46/96);
 
-<a id="cl431-st5"></a>– članu 3. Zakona o zabrani izgradnje nuklearnih elektrana u SRJ („Službeni list SRJ”, broj 12/95);
+– članu 3. Zakona o zabrani izgradnje nuklearnih elektrana u SRJ („Službeni list SRJ”, broj 12/95);
 
-<a id="cl431-st6"></a>– članu 92. Zakona o rudarstvu („Službeni glasnik RS”, broj 44/95);
+– članu 92. Zakona o rudarstvu („Službeni glasnik RS”, broj 44/95);
 
-<a id="cl431-st7"></a>– članu 12. Antimonopolskog zakona („Službeni list SRJ”, broj 29/96);
+– članu 12. Antimonopolskog zakona („Službeni list SRJ”, broj 29/96);
 
-<a id="cl431-st8"></a>– čl. 172. i 174. Zakona o poreskom postupku i poreskoj administraciji („Službeni glasnik RS”, br. 80/02, 84/02, 23/03, 70/03, 55/04 i 61/05);
+– čl. 172. i 174. Zakona o poreskom postupku i poreskoj administraciji („Službeni glasnik RS”, br. 80/02, 84/02, 23/03, 70/03, 55/04 i 61/05);
 
-<a id="cl431-st9"></a>– članu 27. Zakona o sprečavanju pranja novca („Službeni list SRJ”, broj 53/01);
+– članu 27. Zakona o sprečavanju pranja novca („Službeni list SRJ”, broj 53/01);
 
-<a id="cl431-st10"></a>– članu 87. Zakona o Narodnoj banci Srbije („Službeni glasnik RS”, br. 72/03 i 55/04);
+– članu 87. Zakona o Narodnoj banci Srbije („Službeni glasnik RS”, br. 72/03 i 55/04);
 
-<a id="cl431-st11"></a>– članu 330. Carinskog zakona („Službeni glasnik RS”, br. 73/03 i 61/05);
+– članu 330. Carinskog zakona („Službeni glasnik RS”, br. 73/03 i 61/05);
 
-<a id="cl431-st12"></a>– čl. 179, 181. i 182. Zakona o stečajnom postupku („Službeni glasnik RS”, broj 84/04);
+– čl. 179, 181. i 182. Zakona o stečajnom postupku („Službeni glasnik RS”, broj 84/04);
 
-<a id="cl431-st13"></a>– članu 141. Zakona o lekovima i medicinskim sredstvima („Službeni glasnik RS”, broj 84/04);
+– članu 141. Zakona o lekovima i medicinskim sredstvima („Službeni glasnik RS”, broj 84/04);
 
-<a id="cl431-st14"></a>– članu 24. Zakona o javnom redu i miru („Službeni glasnik RS”, br. 5/92, 53/93, 67/93 i 48/94);
+– članu 24. Zakona o javnom redu i miru („Službeni glasnik RS”, br. 5/92, 53/93, 67/93 i 48/94);
 
-<a id="cl431-st15"></a>– članu 33. Zakona o oružju i municiji („Službeni glasnik RS”, br. 9/92, 53/93, 67/93, 48/94, 44/98 i 39/03);
+– članu 33. Zakona o oružju i municiji („Službeni glasnik RS”, br. 9/92, 53/93, 67/93, 48/94, 44/98 i 39/03);
 
-<a id="cl431-st16"></a>– članu 97. Zakona o igrama na sreću („Službeni glasnik RS”, broj 84/04);
+– članu 97. Zakona o igrama na sreću („Službeni glasnik RS”, broj 84/04);
 
-<a id="cl431-st17"></a>– članu 1052. Zakona o pomorskoj i unutrašnjoj plovidbi („Službeni list SRJ”, br. 12/98, 44/99, 74/99 i 73/00);
+– članu 1052. Zakona o pomorskoj i unutrašnjoj plovidbi („Službeni list SRJ”, br. 12/98, 44/99, 74/99 i 73/00);
 
-<a id="cl431-st18"></a>– članu 46a Zakona o trgovini („Službeni list SRJ”, br. 32/93, 41/93, 50/93, 41/94, 29/96 i 37/02);
+– članu 46a Zakona o trgovini („Službeni list SRJ”, br. 32/93, 41/93, 50/93, 41/94, 29/96 i 37/02);
 
-<a id="cl431-st19"></a>– članu 244. Zakona o tržištu hartija od vrednosti i drugih finansijskih instrumenata („Službeni list SRJ”, broj 65/02 i „Službeni glasnik RS”, br. 57/03, 55/04 i 45/05);
+– članu 244. Zakona o tržištu hartija od vrednosti i drugih finansijskih instrumenata („Službeni list SRJ”, broj 65/02 i „Službeni glasnik RS”, br. 57/03, 55/04 i 45/05);
 
-<a id="cl431-st20"></a>– članu 31. Zakona o proizvodnji i prometu naoružanja i vojne opreme („Službeni list SRJ”, broj 41/96);
+– članu 31. Zakona o proizvodnji i prometu naoružanja i vojne opreme („Službeni list SRJ”, broj 41/96);
 
-<a id="cl431-st21"></a>– članu 221. Zakona o osiguranju („Službeni glasnik RS”, br. 55/04, 70/04 i 61/05).
+– članu 221. Zakona o osiguranju („Službeni glasnik RS”, br. 55/04, 70/04 i 61/05).
 
 ###### Član 432
 

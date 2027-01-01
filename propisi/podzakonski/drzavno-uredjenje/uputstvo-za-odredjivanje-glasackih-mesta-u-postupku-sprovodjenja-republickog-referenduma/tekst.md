@@ -50,7 +50,8 @@ za određivanje glasačkih mesta u postupku sprovođenja republičkog referendum
 - 2) naziv glasačkog mesta;
 - 3) adresa glasačkog mesta i
 - 4) područje s kojeg glasaju glasači na tom glasačkom mestu (naselje, ulica, kućni broj).
-  - (6) Rešenje se donosi prema Obrascu GM-1, koji je sastavni deo ovog uputstva.
+
+<a id="cl4-st6"></a>(6) Rešenje se donosi prema Obrascu GM-1, koji je sastavni deo ovog uputstva.
 
 ###### Član 5 – Objekti u kojima se nalaze glasačka mesta
 

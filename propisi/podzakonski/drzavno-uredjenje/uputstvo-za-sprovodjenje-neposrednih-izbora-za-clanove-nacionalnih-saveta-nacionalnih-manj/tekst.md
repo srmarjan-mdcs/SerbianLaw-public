@@ -144,9 +144,12 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 4) naziv grupe birača, koji na početku mora da sadrži oznaku „Grupa birača”;
 - 5) naziv izborne liste koja se podnosi (koji obuhvata i nosioca izborne liste, ako je određen);
 - 6) datum zaključenja sporazuma.
-  - (4) Sporazum o obrazovanju grupe birača mora da bude zaključen i overen nakon stupanja na snagu odluke o raspisivanju izbora, a pre početka prikupljanja potpisa birača za podršku izbornoj listi.
-  - (5) Sporazum o obrazovanju grupe birača sačinjava se na srpskom jeziku, ćiriličkim pismom, a može da se sačini i na jeziku i pismu nacionalne manjine, tako što bi svaki član sporazuma sadržao prvo tekst na srpskom jeziku i ćiriličkim pismom, a ispod taj tekst naveden na jeziku i pismu nacionalne manjine.
-  - (6) Izbornu listu u ime grupe birača podnosi lice određeno da zastupa grupu birača, ili lice koje on za to ovlasti, na obrascu koji propisuje Komisija.
+
+<a id="cl14-st4"></a>(4) Sporazum o obrazovanju grupe birača mora da bude zaključen i overen nakon stupanja na snagu odluke o raspisivanju izbora, a pre početka prikupljanja potpisa birača za podršku izbornoj listi.
+
+<a id="cl14-st5"></a>(5) Sporazum o obrazovanju grupe birača sačinjava se na srpskom jeziku, ćiriličkim pismom, a može da se sačini i na jeziku i pismu nacionalne manjine, tako što bi svaki član sporazuma sadržao prvo tekst na srpskom jeziku i ćiriličkim pismom, a ispod taj tekst naveden na jeziku i pismu nacionalne manjine.
+
+<a id="cl14-st6"></a>(6) Izbornu listu u ime grupe birača podnosi lice određeno da zastupa grupu birača, ili lice koje on za to ovlasti, na obrascu koji propisuje Komisija.
 
 ###### Član 15 – Udruženje kao predlagač izborne liste
 
@@ -184,11 +187,16 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 2) naziv izborne liste, koji može da sadrži i ime i prezime nekog lica (nosilac izborne liste);
 - 3) podatke o svim kandidatima za članove nacionalnog saveta (redni broj na izbornoj listi, ime i prezime, JMBG, zanimanje, mesto i adresu prebivališta kandidata);
 - 4) ime, prezime, JMBG, mesto i adresu prebivališta, broj telefona, adresu za prijem elektronske pošte i potpis lica koje podnosi izbornu listu.
-  - (4) Na izbornoj listi mora da se nalazi najmanje jedna trećina kandidata od broja članova nacionalnog saveta koji se bira, a najviše onoliko kandidata koliko se članova nacionalnog saveta bira.
-  - (5) Kandidat može biti samo ono lice koje je upisano u poseban birački spisak nacionalne manjine čiji se nacionalni savet bira.
-  - (6) Ime i prezime kandidata navode se u izbornoj listi prema srpskom pravopisu i ćiriličkim pismom, a mogu da budu navedeni i prema pravopisu i pismu nacionalne manjine, pri čemu redosled određuje predlagač izborne liste.
-  - (7) Na izbornoj listi među svaka tri kandidata po redosledu na izbornoj listi (prva tri mesta, druga tri mesta i tako do kraja liste) mora da bude najmanje po jedan kandidat – pripadnik onog pola koji je manje zastupljen na izbornoj listi.
-  - (8) Ako izborna lista ne ispunjava sadržinske uslove iz ovog člana, smatraće se da sadrži nedostatke za proglašenje.
+
+<a id="cl20-st4"></a>(4) Na izbornoj listi mora da se nalazi najmanje jedna trećina kandidata od broja članova nacionalnog saveta koji se bira, a najviše onoliko kandidata koliko se članova nacionalnog saveta bira.
+
+<a id="cl20-st5"></a>(5) Kandidat može biti samo ono lice koje je upisano u poseban birački spisak nacionalne manjine čiji se nacionalni savet bira.
+
+<a id="cl20-st6"></a>(6) Ime i prezime kandidata navode se u izbornoj listi prema srpskom pravopisu i ćiriličkim pismom, a mogu da budu navedeni i prema pravopisu i pismu nacionalne manjine, pri čemu redosled određuje predlagač izborne liste.
+
+<a id="cl20-st7"></a>(7) Na izbornoj listi među svaka tri kandidata po redosledu na izbornoj listi (prva tri mesta, druga tri mesta i tako do kraja liste) mora da bude najmanje po jedan kandidat – pripadnik onog pola koji je manje zastupljen na izbornoj listi.
+
+<a id="cl20-st8"></a>(8) Ako izborna lista ne ispunjava sadržinske uslove iz ovog člana, smatraće se da sadrži nedostatke za proglašenje.
 
 ###### Član 21 – Naziv predlagača izborne liste
 
@@ -235,8 +243,10 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 5) spisak birača koji podržavaju izbornu listu, izrađen u pismenom i elektronskom obliku (CD, DVD ili USB), tako da spisak u oba oblika bude istovetan, a koji potpisuje lice koje podnosi izbornu listu, na obrascu koji propisuje Komisija, a koji sadrži prezime i ime birača, njegov JMBG i podatke o overitelju koji je overio potpis na izjavi;
 - 6) overen sporazum o obrazovanju grupe birača, ako izbornu listu predlaže grupa birača;
 - 7) overena kopija statuta udruženja dostavljenog Agenciji za privredne registre, ako izbornu listu predlaže udruženje.
-  - (2) Izjave birača da podržavaju izbornu listu i spisak tih birača moraju biti složeni po azbučnom redu opštine/grada na čijoj teritoriji su izjave overene, a u okviru opštine/grada moraju biti složene po ovlašćenom overitelju.
-  - (3) Obrasce za podnošenje izborne liste propisuje Komisija posebnim aktom i objavljuje ih u roku od pet dana od donošenja odluke o raspisivanju izbora.
+
+<a id="cl23-st2"></a>(2) Izjave birača da podržavaju izbornu listu i spisak tih birača moraju biti složeni po azbučnom redu opštine/grada na čijoj teritoriji su izjave overene, a u okviru opštine/grada moraju biti složene po ovlašćenom overitelju.
+
+<a id="cl23-st3"></a>(3) Obrasce za podnošenje izborne liste propisuje Komisija posebnim aktom i objavljuje ih u roku od pet dana od donošenja odluke o raspisivanju izbora.
 
 ###### Član 24 – Prikupljanje potpisa birača koji podržavaju izbornu listu
 
@@ -473,8 +483,10 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 19) dve UV lampe;
 - 20) vreću za odlaganje izbornog materijala, sigurnosne zatvornice za pečaćenje vreće i nalepnicu za obeležavanje vreće;
 - 21) koverte za pakovanje glasačkih listića i nalepnice za pečaćenje koverti.
-  - (2) Ukoliko materijal iz stava 1. tačka 9) ovog člana, koji Komisija dostavi radnom telu, ne bude dovoljan, radno telo ga umnožava u potrebnom broju primeraka.
-  - (3) Materijal iz stava 1. tač. 13) i 14) ovog člana, radno telo umnožava u potreban broj primeraka.
+
+<a id="cl49-st2"></a>(2) Ukoliko materijal iz stava 1. tačka 9) ovog člana, koji Komisija dostavi radnom telu, ne bude dovoljan, radno telo ga umnožava u potrebnom broju primeraka.
+
+<a id="cl49-st3"></a>(3) Materijal iz stava 1. tač. 13) i 14) ovog člana, radno telo umnožava u potreban broj primeraka.
 
 ###### Član 50 – Izborni materijal koji obezbeđuju opštinske/gradske uprave
 
@@ -484,7 +496,8 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 2) pribor za pisanje (olovke, marker i dr.);
 - 3) koverte za odlaganje glasačkih listića i potvrda o izbornom pravu za glasanje van biračkog mesta, posle glasanja;
 - 4) ostali materijal (makaze, selotejp, jemstvenik, lenjir, papir za pisanje i dr).
-  - (2) Opštinske/gradske uprave dužne su da blagovremeno obezbede prostor za bezbedno čuvanje izbornog materijala.
+
+<a id="cl50-st2"></a>(2) Opštinske/gradske uprave dužne su da blagovremeno obezbede prostor za bezbedno čuvanje izbornog materijala.
 
 ###### Član 51 – Predaja izbornog materijala preko radnog tela
 
@@ -514,7 +527,8 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 2) da se koverat sa 100 glasačkih listića ne sme otvarati dok za glasanje ne budu iskorišćeni svi glasački listići iz prve otvorene koverte;
 - 3) da se sledeći koverat sa 100 glasačkih listića otvara tek pošto bude iskorišćeno svih 100 glasačkih listića iz prethodno otvorene koverte sa 100 glasačkih listića;
 - 4) da sve koverte za koje nije bilo potrebe da se otvaraju tokom sprovođenja glasanja, moraju da ostanu zapečaćene i tako budu predate radnom telu nakon glasanja.
-  - (4) Koverte za pakovanje glasačkih listića i nalepnice za pečaćenje koverata obezbeđuje Komisija i radnim telima dostavlja uz materijal iz člana 49. ovog uputstva.
+
+<a id="cl52-st4"></a>(4) Koverte za pakovanje glasačkih listića i nalepnice za pečaćenje koverata obezbeđuje Komisija i radnim telima dostavlja uz materijal iz člana 49. ovog uputstva.
 
 ### X. PREDAJA IZBORNOG MATERIJALA KOMISIJI POSLE GLASANJA
 
@@ -532,9 +546,12 @@ za sprovođenje neposrednih izbora za članove nacionalnih saveta nacionalnih ma
 - 8) koverat u koje su stavljene potpisane potvrde o izbornom pravu za glasanje van biračkog mesta za glasanje na izborima za članove svakog nacionalnog saveta posebno zapečaćene nalepnicom;
 - 9) sigurnosnu zatvornicu koja je korišćena za pečaćenje vreće sa izbornim materijalom prilikom primopredaje izbornog materijala između radnog tela i biračkog odbora pre glasanja;
 - 10) jedan primerak evidencije o prisustvu članova biračkog odbora na biračkom mestu.
-  - (2) Izborni materijal predaje predsednik biračkog odbora ili njegov zamenik, a primopredaji mogu da prisustvuju svi članovi biračkog odbora.
-  - (3) O primopredaji iz stava 1. ovog člana sastavlja se zapisnik u četiri primerka, na obrascu koji propisuje Komisija.
-  - (4) Prilikom primopredaje iz stava 1. ovog člana, birački odbor predaje opštinskoj/gradskoj upravi preostali materijal (glasačku kutiju, sprejove za obeležavanje prsta birača, paravane za glasanje, UV lampe, identifikacione kartice članova biračkog odbora, pribor za pisanje i dr) i drugi primerak evidencije o prisustvu članova biračkog odbora na biračkom mestu.
+
+<a id="cl53-st2"></a>(2) Izborni materijal predaje predsednik biračkog odbora ili njegov zamenik, a primopredaji mogu da prisustvuju svi članovi biračkog odbora.
+
+<a id="cl53-st3"></a>(3) O primopredaji iz stava 1. ovog člana sastavlja se zapisnik u četiri primerka, na obrascu koji propisuje Komisija.
+
+<a id="cl53-st4"></a>(4) Prilikom primopredaje iz stava 1. ovog člana, birački odbor predaje opštinskoj/gradskoj upravi preostali materijal (glasačku kutiju, sprejove za obeležavanje prsta birača, paravane za glasanje, UV lampe, identifikacione kartice članova biračkog odbora, pribor za pisanje i dr) i drugi primerak evidencije o prisustvu članova biračkog odbora na biračkom mestu.
 
 ###### Član 54 – Postupanje sa materijalom predatim radnom telu i opštinskoj/gradskoj upravi
 

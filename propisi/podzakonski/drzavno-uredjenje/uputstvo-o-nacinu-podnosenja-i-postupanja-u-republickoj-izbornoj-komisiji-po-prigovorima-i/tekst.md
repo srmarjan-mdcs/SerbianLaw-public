@@ -50,125 +50,126 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 - 12) ministarstvo nadležno za spoljne poslove;
 - 13) ministarstvo nadležno za pravosuđe;
 - 14) posmatrač rada organa za sprovođenje izbora.
-  - (2) Prigovor se ne može podneti protiv odluke, radnje ili propuštanja da se donese odluka, odnosno preduzme radnja za koje je predviđeno drugo pravno sredstvo u postupku sprovođenja izbora.
+
+<a id="cl2-st2"></a>(2) Prigovor se ne može podneti protiv odluke, radnje ili propuštanja da se donese odluka, odnosno preduzme radnja za koje je predviđeno drugo pravno sredstvo u postupku sprovođenja izbora.
 
 ###### Član 3 – Prigovor podnosioca proglašene izborne liste kandidata za narodne poslanike
 
 <a id="cl3-st1"></a>(1) Podnosilac proglašene izborne liste kandidata za narodne poslanike ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl3-st2"></a>– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl3-st3"></a>– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl3-st4"></a>– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana lokalne izborne komisije u proširenom sastavu;
+– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana lokalne izborne komisije u proširenom sastavu;
 
-<a id="cl3-st5"></a>– rešenja o imenovanju člana, odnosno zamenika člana lokalne izborne komisije u proširenom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana lokalne izborne komisije u proširenom sastavu;
 
-<a id="cl3-st6"></a>– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
+– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
 
-<a id="cl3-st7"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
 
-<a id="cl3-st8"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
 
-<a id="cl3-st9"></a>– odluke da se njegovom predstavniku uskrati pravo nadzora nad štampanjem glasačkih listića, odnosno pravo na posmatranje primopredaje glasačkih listića;
+– odluke da se njegovom predstavniku uskrati pravo nadzora nad štampanjem glasačkih listića, odnosno pravo na posmatranje primopredaje glasačkih listića;
 
-<a id="cl3-st10"></a>– rešenja o proglašenju izborne liste kandidata za narodne poslanike;
+– rešenja o proglašenju izborne liste kandidata za narodne poslanike;
 
-<a id="cl3-st11"></a>– odluke o utvrđivanju zbirne izborne liste kandidata za narodne poslanike;
+– odluke o utvrđivanju zbirne izborne liste kandidata za narodne poslanike;
 
-<a id="cl3-st12"></a>– rešenja kojim je usvojen zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku;
+– rešenja kojim je usvojen zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku;
 
-<a id="cl3-st13"></a>– rešenja kojim se po službenoj dužnosti konstatuje da se na biračkom mestu ne mogu utvrditi rezultati glasanja;
+– rešenja kojim se po službenoj dužnosti konstatuje da se na biračkom mestu ne mogu utvrditi rezultati glasanja;
 
-<a id="cl3-st14"></a>– rešenja kojim se po službenoj dužnosti poništava glasanje na biračkom mestu;
+– rešenja kojim se po službenoj dužnosti poništava glasanje na biračkom mestu;
 
-<a id="cl3-st15"></a>– rešenja kojim je odbačen ili odbijen zahtev za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
+– rešenja kojim je odbačen ili odbijen zahtev za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
 
-<a id="cl3-st16"></a>– rešenja kojim je usvojen zahtev za poništavanje glasanja na biračkom mestu;
+– rešenja kojim je usvojen zahtev za poništavanje glasanja na biračkom mestu;
 
-<a id="cl3-st17"></a>– propuštanja da se u propisanom roku donese odluka o zahtevu za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
+– propuštanja da se u propisanom roku donese odluka o zahtevu za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
 
-<a id="cl3-st18"></a>– zbirnog izveštaja o rezultatima glasanja;
+– zbirnog izveštaja o rezultatima glasanja;
 
-<a id="cl3-st19"></a>– zbirnog izveštaja o rezultatima glasanja u inostranstvu;
+– zbirnog izveštaja o rezultatima glasanja u inostranstvu;
 
-<a id="cl3-st20"></a>– ukupnog izveštaja o rezultatima izbora.
+– ukupnog izveštaja o rezultatima izbora.
 
-<a id="cl3-st21"></a>(2) Podnosilac proglašene opozicione izborne liste kandidata za narodne poslanike koja je prema preliminarnim rezultatima izbora osvojila više od 2% glasova i proglašene opozicione manjinske izborne liste kandidata za narodne poslanike koja je prema preliminarnim rezultatima izbora osvojila više od 1% glasova, ima pravo da podnese prigovor Komisiji protiv rešenja kojim je odbijen ili odbačen njegov zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku.
+<a id="cl3-st2"></a>(2) Podnosilac proglašene opozicione izborne liste kandidata za narodne poslanike koja je prema preliminarnim rezultatima izbora osvojila više od 2% glasova i proglašene opozicione manjinske izborne liste kandidata za narodne poslanike koja je prema preliminarnim rezultatima izbora osvojila više od 1% glasova, ima pravo da podnese prigovor Komisiji protiv rešenja kojim je odbijen ili odbačen njegov zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku.
 
-<a id="cl3-st22"></a>(3) Pored prava na podnošenje prigovora iz st. 1. i 2. ovog člana, podnosilac proglašene izborne liste kandidata za narodne poslanike ima pravo da podnese prigovor protiv donete odluke, protiv preduzete radnje i zbog propuštanja da se donese odluka, odnosno preduzme radnja u sprovođenju izbora.
+<a id="cl3-st3"></a>(3) Pored prava na podnošenje prigovora iz st. 1. i 2. ovog člana, podnosilac proglašene izborne liste kandidata za narodne poslanike ima pravo da podnese prigovor protiv donete odluke, protiv preduzete radnje i zbog propuštanja da se donese odluka, odnosno preduzme radnja u sprovođenju izbora.
 
 ###### Član 4 – Prigovor predlagača proglašenog kandidata za predsednika Republike
 
 <a id="cl4-st1"></a>(1) Predlagač proglašenog kandidata za predsednika Republike ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl4-st2"></a>– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl4-st3"></a>– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl4-st4"></a>– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana lokalne izborne komisije u proširenom sastavu;
+– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana i zamenika člana lokalne izborne komisije u proširenom sastavu;
 
-<a id="cl4-st5"></a>– rešenja o imenovanju člana, odnosno zamenika člana lokalne izborne komisije u proširenom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana lokalne izborne komisije u proširenom sastavu;
 
-<a id="cl4-st6"></a>– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
+– rešenja kojim je odbijen ili odbačen njegov predlog za imenovanje člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
 
-<a id="cl4-st7"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
 
-<a id="cl4-st8"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
 
-<a id="cl4-st9"></a>– odluke da se njegovom predstavniku uskrati pravo nadzora nad štampanjem glasačkih listića, odnosno pravo na posmatranje primopredaje glasačkih listića;
+– odluke da se njegovom predstavniku uskrati pravo nadzora nad štampanjem glasačkih listića, odnosno pravo na posmatranje primopredaje glasačkih listića;
 
-<a id="cl4-st10"></a>– rešenja o proglašenju kandidata za predsednika Republike;
+– rešenja o proglašenju kandidata za predsednika Republike;
 
-<a id="cl4-st11"></a>– odluke o utvrđivanju liste kandidata za izbor predsednika Republike;
+– odluke o utvrđivanju liste kandidata za izbor predsednika Republike;
 
-<a id="cl4-st12"></a>– rešenja kojim je usvojen zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku;
+– rešenja kojim je usvojen zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku;
 
-<a id="cl4-st13"></a>– rešenja kojim se po službenoj dužnosti konstatuje da se na biračkom mestu ne mogu utvrditi rezultati glasanja;
+– rešenja kojim se po službenoj dužnosti konstatuje da se na biračkom mestu ne mogu utvrditi rezultati glasanja;
 
-<a id="cl4-st14"></a>– rešenja kojim se po službenoj dužnosti poništava glasanje na biračkom mestu;
+– rešenja kojim se po službenoj dužnosti poništava glasanje na biračkom mestu;
 
-<a id="cl4-st15"></a>– rešenja kojim je odbačen ili odbijen zahtev za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
+– rešenja kojim je odbačen ili odbijen zahtev za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
 
-<a id="cl4-st16"></a>– rešenja kojim je usvojen zahtev za poništavanje glasanja na biračkom mestu;
+– rešenja kojim je usvojen zahtev za poništavanje glasanja na biračkom mestu;
 
-<a id="cl4-st17"></a>– propuštanja da se u propisanom roku donese odluka o zahtevu za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
+– propuštanja da se u propisanom roku donese odluka o zahtevu za poništavanje glasanja na biračkom mestu zbog nepravilnosti tokom sprovođenja glasanja;
 
-<a id="cl4-st18"></a>– zbirnog izveštaja o rezultatima glasanja;
+– zbirnog izveštaja o rezultatima glasanja;
 
-<a id="cl4-st19"></a>– zbirnog izveštaja o rezultatima glasanja u inostranstvu;
+– zbirnog izveštaja o rezultatima glasanja u inostranstvu;
 
-<a id="cl4-st20"></a>– ukupnog izveštaja o rezultatima izbora.
+– ukupnog izveštaja o rezultatima izbora.
 
-<a id="cl4-st21"></a>(2) Predlagač proglašenog opozicionog kandidata za predsednika Republike koji je prema preliminarnim rezultatima izbora osvojio više od 2% glasova ima pravo da podnese prigovor Komisiji protiv rešenja kojim je odbijen ili odbačen njegov zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku.
+<a id="cl4-st2"></a>(2) Predlagač proglašenog opozicionog kandidata za predsednika Republike koji je prema preliminarnim rezultatima izbora osvojio više od 2% glasova ima pravo da podnese prigovor Komisiji protiv rešenja kojim je odbijen ili odbačen njegov zahtev za kontrolu zapisnika o radu biračkog odbora po uzorku.
 
-<a id="cl4-st22"></a>(3) Pored prava na podnošenje prigovora iz st. 1. i 2. ovog člana, predlagač proglašenog kandidata za predsednika Republike ima pravo da podnese prigovor protiv donete odluke, protiv preduzete radnje i zbog propuštanja da se donese odluka, odnosno preduzme radnja u sprovođenju izbora.
+<a id="cl4-st3"></a>(3) Pored prava na podnošenje prigovora iz st. 1. i 2. ovog člana, predlagač proglašenog kandidata za predsednika Republike ima pravo da podnese prigovor protiv donete odluke, protiv preduzete radnje i zbog propuštanja da se donese odluka, odnosno preduzme radnja u sprovođenju izbora.
 
-<a id="cl4-st23"></a>(4) Protiv rezultata žreba nije dozvoljen prigovor, već se rezultat žreba može pobijati prigovorom protiv odluke o utvrđivanju liste kandidata za izbor predsednika Republike.
+<a id="cl4-st4"></a>(4) Protiv rezultata žreba nije dozvoljen prigovor, već se rezultat žreba može pobijati prigovorom protiv odluke o utvrđivanju liste kandidata za izbor predsednika Republike.
 
 ###### Član 5 – Prigovor podnosioca izborne liste kandidata za narodne poslanike
 
 <a id="cl5-st1"></a>(1) Podnosilac izborne liste kandidata za narodne poslanike ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl5-st2"></a>– rešenja o odbijanju da se proglasi njegova izborna lista kandidata za narodne poslanike;
+– rešenja o odbijanju da se proglasi njegova izborna lista kandidata za narodne poslanike;
 
-<a id="cl5-st3"></a>– rešenja o odbacivanju njegove izborne liste kandidata za narodne poslanike.
+– rešenja o odbacivanju njegove izborne liste kandidata za narodne poslanike.
 
-<a id="cl5-st4"></a>(2) Podnosilac izborne liste kandidata za narodne poslanike ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
+<a id="cl5-st2"></a>(2) Podnosilac izborne liste kandidata za narodne poslanike ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
 
-<a id="cl5-st5"></a>(3) Podnosiocu izborne liste kandidata za narodne poslanike nije dozvoljeno da podnese prigovor protiv zaključka kojim mu se nalaže da otkloni nedostatke izborne liste, već se taj zaključak može pobijati prigovorom protiv rešenja kojim je odlučeno o izbornoj listi.
+<a id="cl5-st3"></a>(3) Podnosiocu izborne liste kandidata za narodne poslanike nije dozvoljeno da podnese prigovor protiv zaključka kojim mu se nalaže da otkloni nedostatke izborne liste, već se taj zaključak može pobijati prigovorom protiv rešenja kojim je odlučeno o izbornoj listi.
 
 ###### Član 6 – Prigovor predlagača kandidata za predsednika Republike
 
 <a id="cl6-st1"></a>(1) Predlagač kandidata za predsednika Republike ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl6-st2"></a>– rešenja o odbijanju da se proglasi njegov predlog kandidata za predsednika Republike;
+– rešenja o odbijanju da se proglasi njegov predlog kandidata za predsednika Republike;
 
-<a id="cl6-st3"></a>– rešenja o odbacivanju njegovog predloga kandidata za predsednika Republike.
+– rešenja o odbacivanju njegovog predloga kandidata za predsednika Republike.
 
-<a id="cl6-st4"></a>(2) Predlagač kandidata za predsednika Republike ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
+<a id="cl6-st2"></a>(2) Predlagač kandidata za predsednika Republike ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
 
-<a id="cl6-st5"></a>(3) Predlagaču kandidata za predsednika Republike nije dozvoljeno da podnese prigovor protiv zaključka kojim mu se nalaže da otkloni nedostatke predloga kandidata, već se taj zaključak može pobijati prigovorom protiv rešenja kojim je odlučeno o predlogu kandidata.
+<a id="cl6-st3"></a>(3) Predlagaču kandidata za predsednika Republike nije dozvoljeno da podnese prigovor protiv zaključka kojim mu se nalaže da otkloni nedostatke predloga kandidata, već se taj zaključak može pobijati prigovorom protiv rešenja kojim je odlučeno o predlogu kandidata.
 
 ###### Član 7 – Prigovor kandidata za narodnog poslanika
 
@@ -198,53 +199,53 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 
 <a id="cl11-st1"></a>(1) Birač ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl11-st2"></a>– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl11-st3"></a>– rešenja o imenovanju člana, odnosno zamenika člana lokalne izborne komisije u proširenom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana lokalne izborne komisije u proširenom sastavu;
 
-<a id="cl11-st4"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
 
-<a id="cl11-st5"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u proširenom sastavu;
 
-<a id="cl11-st6"></a>– rešenja o proglašenju izborne liste kandidata za narodne poslanike;
+– rešenja o proglašenju izborne liste kandidata za narodne poslanike;
 
-<a id="cl11-st7"></a>– rešenja o proglašenju kandidata za predsednika Republike;
+– rešenja o proglašenju kandidata za predsednika Republike;
 
-<a id="cl11-st8"></a>– rešenja kojim se po službenoj dužnosti konstatuje da se ne mogu utvrditi rezultati glasanja na biračkom mestu na kojem je birač upisan u izvod iz biračkog spiska;
+– rešenja kojim se po službenoj dužnosti konstatuje da se ne mogu utvrditi rezultati glasanja na biračkom mestu na kojem je birač upisan u izvod iz biračkog spiska;
 
-<a id="cl11-st9"></a>– rešenja kojim se po službenoj dužnosti poništava glasanje na biračkom mestu na kojem je birač upisan u izvod iz biračkog spiska;
+– rešenja kojim se po službenoj dužnosti poništava glasanje na biračkom mestu na kojem je birač upisan u izvod iz biračkog spiska;
 
-<a id="cl11-st10"></a>– rešenja kojim je odbačen ili odbijen zahtev tog birača za poništavanje glasanja na biračkom mestu;
+– rešenja kojim je odbačen ili odbijen zahtev tog birača za poništavanje glasanja na biračkom mestu;
 
-<a id="cl11-st11"></a>– zbirnog izveštaja o rezultatima glasanja lokalne izborne komisije na čijoj teritoriji je biračko mesto na kojem je birač upisan u birački spisak;
+– zbirnog izveštaja o rezultatima glasanja lokalne izborne komisije na čijoj teritoriji je biračko mesto na kojem je birač upisan u birački spisak;
 
-<a id="cl11-st12"></a>– zbirnog izveštaja o rezultatima glasanja u inostranstvu ako je birač upisan u birački spisak na biračkom mestu u inostranstvu;
+– zbirnog izveštaja o rezultatima glasanja u inostranstvu ako je birač upisan u birački spisak na biračkom mestu u inostranstvu;
 
-<a id="cl11-st13"></a>– ukupnog izveštaja o rezultatima izbora.
+– ukupnog izveštaja o rezultatima izbora.
 
-<a id="cl11-st14"></a>(2) Birač ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
+<a id="cl11-st2"></a>(2) Birač ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
 
 ###### Član 12 – Prigovor registrovane političke stranke
 
 <a id="cl12-st1"></a>(1) Registrovana politička stranka ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl12-st2"></a>– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja o imenovanju člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl12-st3"></a>– rešenja o proglašenju izborne liste kandidata za narodne poslanike;
+– rešenja o proglašenju izborne liste kandidata za narodne poslanike;
 
-<a id="cl12-st4"></a>– rešenja o proglašenju kandidata za predsednika Republike.
+– rešenja o proglašenju kandidata za predsednika Republike.
 
-<a id="cl12-st5"></a>(2) Registrovana politička stranka ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
+<a id="cl12-st2"></a>(2) Registrovana politička stranka ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
 
 ###### Član 13 – Prigovor poslaničke grupe
 
 <a id="cl13-st1"></a>(1) Poslanička grupa ima pravo da podnese prigovor Komisiji protiv:
 
-<a id="cl13-st2"></a>– rešenja kojim je odbijen ili odbačen njen predlog za imenovanje člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
+– rešenja kojim je odbijen ili odbačen njen predlog za imenovanje člana, odnosno zamenika člana biračkog odbora u stalnom sastavu;
 
-<a id="cl13-st3"></a>– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu.
+– rešenja o imenovanju člana, odnosno zamenika člana biračkog odbora u stalnom sastavu.
 
-<a id="cl13-st4"></a>(2) Poslanička grupa ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
+<a id="cl13-st2"></a>(2) Poslanička grupa ima pravo da podnese prigovor zbog toga što u propisanom roku nisu donete odluke iz stava 1. ovog člana.
 
 ###### Član 14 – Prigovor načelnika uprave
 
@@ -276,11 +277,11 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 
 <a id="cl19-st1"></a>(1) Prigovor se podnosi Komisiji:
 
-<a id="cl19-st2"></a>– neposrednom predajom Pisarnici Narodne skupštine u sedištu Komisije u Beogradu, Ulica kralja Milana 14;
+– neposrednom predajom Pisarnici Narodne skupštine u sedištu Komisije u Beogradu, Ulica kralja Milana 14;
 
-<a id="cl19-st3"></a>– putem pošte, na adresu Kralja Milana 14, 11000 Beograd, sa naznakom na koverti: „Prigovor Republičkoj izbornoj komisiji”.
+– putem pošte, na adresu Kralja Milana 14, 11000 Beograd, sa naznakom na koverti: „Prigovor Republičkoj izbornoj komisiji”.
 
-<a id="cl19-st4"></a>(2) Ako je prigovor podnet lokalnoj izbornoj komisiji, ona je dužna da ga primi, da evidentira datum i vreme prijema prigovora i da ga u roku od 24 časa od prijema, preporučenom brzom poštom, prosledi Komisiji.
+<a id="cl19-st2"></a>(2) Ako je prigovor podnet lokalnoj izbornoj komisiji, ona je dužna da ga primi, da evidentira datum i vreme prijema prigovora i da ga u roku od 24 časa od prijema, preporučenom brzom poštom, prosledi Komisiji.
 
 ###### Član 20 – Način podnošenja prigovora protiv rešenja kojim je odlučeno o zahtevu za poništavanje glasanja na biračkom mestu
 
@@ -304,19 +305,19 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 
 <a id="cl22-st3"></a>(3) Izuzetno od st. 1. i 2. ovog člana, prigovor se može podneti u roku od 48 časova od objavljivanja odluke na veb-prezentaciji Komisije, odnosno preduzimanja radnje, ukoliko se prigovor podnosi protiv:
 
-<a id="cl22-st4"></a>– rešenja o predlogu za imenovanje člana i zamenika člana Komisije u proširenom sastavu;
+– rešenja o predlogu za imenovanje člana i zamenika člana Komisije u proširenom sastavu;
 
-<a id="cl22-st5"></a>– rešenja o predlogu za imenovanje člana i zamenika člana lokalne izborne komisije u proširenom sastavu;
+– rešenja o predlogu za imenovanje člana i zamenika člana lokalne izborne komisije u proširenom sastavu;
 
-<a id="cl22-st6"></a>– rešenja o predlogu za imenovanje člana i zamenika člana biračkog odbora;
+– rešenja o predlogu za imenovanje člana i zamenika člana biračkog odbora;
 
-<a id="cl22-st7"></a>– odluke da se predstavniku proglašene izborne liste, odnosno predlagača proglašenog kandidata za predsednika Republike i predstavniku posmatrača uskrati pravo na nadzor nad štampanjem glasačkih listića, odnosno pravo na posmatranje primopredaje glasačkih listića;
+– odluke da se predstavniku proglašene izborne liste, odnosno predlagača proglašenog kandidata za predsednika Republike i predstavniku posmatrača uskrati pravo na nadzor nad štampanjem glasačkih listića, odnosno pravo na posmatranje primopredaje glasačkih listića;
 
-<a id="cl22-st8"></a>– odluka o izbornoj listi, odnosno predlogu kandidata za predsednika Republike;
+– odluka o izbornoj listi, odnosno predlogu kandidata za predsednika Republike;
 
-<a id="cl22-st9"></a>– odluke o utvrđivanju zbirne izborne liste, odnosno liste kandidata za izbor predsednika Republike;
+– odluke o utvrđivanju zbirne izborne liste, odnosno liste kandidata za izbor predsednika Republike;
 
-<a id="cl22-st10"></a>– rešenja kojim je odlučeno o zahtevu za kontrolu zapisnika o radu biračkog odbora po uzorku.
+– rešenja kojim je odlučeno o zahtevu za kontrolu zapisnika o radu biračkog odbora po uzorku.
 
 ###### Član 23 – Sadržina prigovora
 
@@ -331,14 +332,18 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 - 7) predmet prigovora, a naročito tačan naziv odluke uz označenje donosioca, datum donošenja i broj pod kojim je zavedena odluka ako se prigovorom osporava odluka, odnosno tačan opis radnje uz naznačenje ko je i kada tu radnju preduzeo ako se prigovorom osporava radnja u izbornom postupku;
 - 8) činjenice na kojima se zasniva prigovor;
 - 9) dokaze.
-  - (2) Prigovor se podnosi na jednom od sledećih obrazaca:
+
+<a id="cl23-st2"></a>(2) Prigovor se podnosi na jednom od sledećih obrazaca:
+
 - 1) Obrazac PR-1 – za prigovor koji podnosi fizičko lice;
 - 2) Obrazac PR-2 – za prigovor koji podnosi pravno lice;
 - 3) Obrazac PR-3 – za prigovor koji podnose podnosilac proglašene izborne liste i podnosilac izborne liste;
 - 4) Obrazac PR-4 – za prigovor koji podnose predlagač proglašenog kandidata za predsednika Republike i predlagač kandidata za predsednika Republike;
 - 5) Obrazac PR-5 – za prigovor koji podnosi poslanička grupa.
-  - (3) Obrasci prigovora iz stava 2. ovog člana sastavni su deo ovog uputstva i mogu se preuzeti na veb-prezentaciji Komisije.
-  - (4) Komisija je dužna da postupi po prigovoru koji nije podnet na propisanom obrascu, ako taj prigovor sadrži sve podatke iz stava 1. ovog člana.
+
+<a id="cl23-st3"></a>(3) Obrasci prigovora iz stava 2. ovog člana sastavni su deo ovog uputstva i mogu se preuzeti na veb-prezentaciji Komisije.
+
+<a id="cl23-st4"></a>(4) Komisija je dužna da postupi po prigovoru koji nije podnet na propisanom obrascu, ako taj prigovor sadrži sve podatke iz stava 1. ovog člana.
 
 ###### Član 24 – Evidentiranje prigovora
 
@@ -465,12 +470,16 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 - 5) predmet zahteva, a naročito tačno označenje biračkog mesta (naziv strane države i grada u kojem se nalazi biračko mesto) i tačan opis radnje uz naznačenje ko je i kada tu radnju preduzeo;
 - 6) činjenice na kojima se zasniva zahtev;
 - 7) dokaze.
-  - (2) Zahtev se podnosi na jednom od sledećih obrazaca:
+
+<a id="cl38-st2"></a>(2) Zahtev se podnosi na jednom od sledećih obrazaca:
+
 - 1) Obrazac ZP-1 – za zahtev koji podnosi birač;
 - 2) Obrazac ZP-2 – za zahtev koji podnosi podnosilac proglašene izborne liste;
 - 3) Obrazac ZP-3 – za zahtev koji podnosi predlagač proglašenog kandidata za predsednika Republike.
-  - (3) Obrasci zahteva iz stava 2. ovog člana sastavni su deo ovog uputstva i mogu se preuzeti na veb-prezentaciji Komisije.
-  - (4) Komisija je dužna da postupi po zahtevu koji nije podnet na propisanom obrascu, ako taj zahtev sadrži sve podatke iz stava 1. ovog člana.
+
+<a id="cl38-st3"></a>(3) Obrasci zahteva iz stava 2. ovog člana sastavni su deo ovog uputstva i mogu se preuzeti na veb-prezentaciji Komisije.
+
+<a id="cl38-st4"></a>(4) Komisija je dužna da postupi po zahtevu koji nije podnet na propisanom obrascu, ako taj zahtev sadrži sve podatke iz stava 1. ovog člana.
 
 ###### Član 39 – Shodna primena odredaba Uputstva
 
@@ -483,8 +492,10 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 - 1) Obrazac ZP-4 – za zahtev koji podnosi birač;
 - 2) Obrazac ZP-5 – za zahtev koji podnosi podnosilac proglašene izborne liste;
 - 3) Obrazac ZP-6 – za zahtev koji podnosi predlagač proglašenog kandidata za predsednika Republike.
-  - (4) Obrasci zahteva iz stava 3. ovog člana sastavni su deo ovog uputstva i mogu se preuzeti na veb-prezentaciji Komisije.
-  - (5) Lokalna izborna komisija je dužna da postupi po zahtevu koji nije podnet na propisanom obrascu, ako taj zahtev sadrži podatke iz člana 38. ovog uputstva.
+
+<a id="cl39-st4"></a>(4) Obrasci zahteva iz stava 3. ovog člana sastavni su deo ovog uputstva i mogu se preuzeti na veb-prezentaciji Komisije.
+
+<a id="cl39-st5"></a>(5) Lokalna izborna komisija je dužna da postupi po zahtevu koji nije podnet na propisanom obrascu, ako taj zahtev sadrži podatke iz člana 38. ovog uputstva.
 
 ### V. REGISTAR PRIGOVORA
 
@@ -504,7 +515,8 @@ o načinu podnošenja i postupanja u Republičkoj izbornoj komisiji po prigovori
 - 8) vrsta odluke po žalbi;
 - 9) vrsta odluke po prigovoru u ponovnom postupku po presudi Upravnog suda;
 - 10) status rešavanja po prigovoru.
-  - (3) Registar prigovora obuhvata i zahteve za poništavanje glasanja na biračkom mestu.
+
+<a id="cl40-st3"></a>(3) Registar prigovora obuhvata i zahteve za poništavanje glasanja na biračkom mestu.
 
 ### VI. ZAVRŠNE ODREDBE
 
