@@ -493,7 +493,9 @@ export function odredbaNaDan(o: Pick<OdredbaRed, "id" | "nivo">, sve: Map<string
     ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
     : [o.id];
   const liste = delovi.map((id) => sve.get(id) ?? []);
-  const poClanu = (v: VerzijaRed) => v.vazi_od !== null && v.vazi_od !== aktVaziOd && (aktVaziOd === null || datum < aktVaziOd);
+  const poClanu = (v: VerzijaRed) => v.vazi_od !== null && v.vazi_od !== aktVaziOd &&
+    // drugi uslov: član menjan i posle poslednje izmene akta (usklađeni iznosi), dan između te dve izmene
+    (aktVaziOd === null || datum < aktVaziOd || datum < v.vazi_od);
   if (!liste.some((l) => l.some((v) => v.tekst !== null || v.vazi_od_tacno === 1 || poClanu(v)))) return null;
   const izbor = delovi.map((id, i) => ({ id, ...verzijaNaDan(liste[i], datum) }));
   const poznato = izbor.every((x) => x.poznato);

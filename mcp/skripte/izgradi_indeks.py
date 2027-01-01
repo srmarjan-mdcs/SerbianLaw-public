@@ -505,7 +505,10 @@ def vazece_po_oznakama(akt_id: str, verzija: str, clanovi: dict, glasnici: list[
         if all(b in datumi for b in moguce):
             # ranije objavljena izmena može da stupi na snagu kasnije, pa odlučuje datum, a ne redosled
             od = max(datumi[b] for b in moguce)
-            if objava := (objave or {}).get(z.get("kasnije", {}).get(c["broj"])):
+            if kasnija := z.get("kasnije", {}).get(c["broj"]):
+                objava = (objave or {}).get(kasnija)
+                if not objava:
+                    continue  # od kada važi poslednja promena člana ne znamo
                 od = max(od, (dt.date.fromisoformat(objava) + dt.timedelta(days=8)).isoformat())
             out[c["id"]] = {"vazi_od": od, "tacno": 0}
     return out

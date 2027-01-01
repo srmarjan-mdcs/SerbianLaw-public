@@ -58,6 +58,7 @@ def oznake(telo: str) -> dict:
     delovi: dict[str, int] = {}    # član → najveći broj zvezdica među izmenjenim delovima
     zvezdice: dict[str, int] = {}  # član → najveći broj zvezdica među napomenama
     clan, ceka, pre_je_naslov, ceka_deo, bez_broja = None, set(), False, 0, False
+    nedovrseni: set[str] = set()   # napomena bez broja glasnika; broj može da bude u sledećem redu
     for atributi, sadrzaj in pis_tekst._pasusi(telo):
         t = _tekst(sadrzaj)
         if not t:
@@ -65,7 +66,7 @@ def oznake(telo: str) -> dict:
         if ingest.NEUNETE_RE.match(t) or ingest.SAMOSTALNI_RE.match(t):
             break
         if bez_broja and pis_tekst.SAMO_BROJ_GLASNIKA_RE.fullmatch(t) and BROJ_RE.search(t):
-            nejasni.discard(clan)
+            nedovrseni.discard(clan)
             clanovi.setdefault(clan, set()).update(BROJ_RE.findall(t))
             bez_broja = False
             continue
@@ -79,8 +80,8 @@ def oznake(telo: str) -> dict:
                     clanovi[clan] |= brojevi
                     zvezdice[clan] = max(zvezdice.get(clan, 0), len(n[1]) if n[1] else int(n[2]))
                     if not brojevi:
-                        nejasni.add(clan)
-                        bez_broja = True
+                        bez_broja = clan not in nedovrseni
+                        nedovrseni.add(clan)
             continue
         m = ingest.CLAN_RE.match(re.sub(r"\*+$", "", t).strip())
         if m:
@@ -108,7 +109,7 @@ def oznake(telo: str) -> dict:
                 nejasni.add(clan)
         if deo:
             delovi[clan] = max(delovi.get(clan, 0), deo)
-    nejasni |= {c for c, n in delovi.items() if n > zvezdice.get(c, 0)}
+    nejasni |= nedovrseni | {c for c, n in delovi.items() if n > zvezdice.get(c, 0)}
     return {"clanovi": {c: sorted(b, key=_red) for c, b in clanovi.items()}, "nejasni": sorted(nejasni),
             "ponovljeni": sorted(ponovljeni)}
 

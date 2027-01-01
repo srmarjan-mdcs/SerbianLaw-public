@@ -119,6 +119,9 @@ describe("verzija odredbe na dan", () => {
     // na dan posle poslednje izmene i kad je datum isti kao za akt važi pravilo po aktu
     expect(naDan("2026-06-01", "2026-01-01")).toBeNull();
     expect(naDan("2010-01-01", "2014-07-29")).toBeNull();
+    // član menjan posle poslednje izmene akta (usklađeni iznosi): između te dve izmene tekst nije poznat
+    expect(naDan("2013-01-01", "2012-01-01")).toMatchObject({ poznato: false, tekst: null, vazi_od: "2014-07-29" });
+    expect(naDan("2015-01-01", "2012-01-01")).toBeNull();
   });
 });
 

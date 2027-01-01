@@ -65,6 +65,16 @@ class TestOznake(unittest.TestCase):
         gl = [{"akt_id": "z", "broj": b, "stupanje_na_snagu": "2017-12-25"} for b in GLASNICI]
         r = vazece_po_oznakama("z", "113/2017", CLANOVI, gl, {"z": z}, {"118/2025": "2025-12-26"})
         self.assertEqual((r["z/cl-1"]["vazi_od"], r["z/cl-2"]["vazi_od"]), ("2026-01-03", "2017-12-25"))
+        # broj čiji datum objave ne znamo: član se izostavlja
+        self.assertNotIn("z/cl-1", vazece_po_oznakama("z", "113/2017", CLANOVI, gl, {"z": z}, {}))
+
+    def test_broj_glasnika_u_sledecem_redu(self):
+        """Napomena prelomljena u dva reda je potpuna, ali ne uklanja drugi razlog zašto je član nejasan."""
+        napomena = ('<p class="hide-change">*Службени гласник РС, број</p><p class="hide-change">75/2014</p>')
+        o = izmene_clanova.oznake('<p class="clan">Члан 1.</p><p>Став.</p>' + napomena
+                                  + '<p class="v2-italik-1">Наслов</p><p class="clan">Члан 2.</p><p>Став.</p>' + napomena)
+        self.assertEqual(o["clanovi"], {"1": ["75/2014"], "2": ["75/2014"]})
+        self.assertEqual(o["nejasni"], ["2"])
 
     def test_amandmani_na_ustav(self):
         """Amandmani I–XXIX menjaju 29 članova; ostali imaju isti tekst od 2006. godine."""
