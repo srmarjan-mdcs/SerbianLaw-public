@@ -4,6 +4,10 @@ o naknadama za korišćenje javnih dobara
 
 "Službeni glasnik RS", br. 95 od 8. decembra 2018, 49 od 8. jula 2019, 92 od 27. oktobra 2023, 109 od 4. decembra 2025, 35 od 23. aprila 2026.
 
+Vlada Republike Srbije ovlašćena je da objavljuje usklađene dinarske iznose poreza utvrđene zakonom. Usklađeni iznosi poreza objavljeni su u „Službenom glasniku RS“, br. 86 od 6. decembra 2019, 156 od 25. decembra 2020, 15 od 19. februara 2021 - dopuna, 15 od 24. februara 2023, 120 od 29. decembra 2023, 99 od 13. decembra 2024, 118 od 26. decembra 2025 i 120 od 27. novembra 2026.
+
+Usklađeni dinarski iznosi naknada, objavvljeni u "Službenom glasniku RS", broj 120/2026, primenjuju se od 1. januara 2027. godine (vidi tačku 4. Usklađenih dinarskih iznosa - 120/2026-18).
+
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
@@ -3367,13 +3371,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st12"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st13"></a>4.252.084
+<a id="izm-109-2025-cl47-st13"></a>4.426.419
 
 <a id="izm-109-2025-cl47-st14"></a>(2)
 
 <a id="izm-109-2025-cl47-st15"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st16"></a>911.161
+<a id="izm-109-2025-cl47-st16"></a>948.519
 
 <a id="izm-109-2025-cl47-st17"></a>2)
 
@@ -3383,13 +3387,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st20"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st21"></a>3.037.204
+<a id="izm-109-2025-cl47-st21"></a>3.161.729
 
 <a id="izm-109-2025-cl47-st22"></a>(2)
 
 <a id="izm-109-2025-cl47-st23"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st24"></a>607.440
+<a id="izm-109-2025-cl47-st24"></a>632.345
 
 <a id="izm-109-2025-cl47-st25"></a>3)
 
@@ -3399,13 +3403,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st28"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st29"></a>9.719.050
+<a id="izm-109-2025-cl47-st29"></a>10.117.531
 
 <a id="izm-109-2025-cl47-st30"></a>(2)
 
 <a id="izm-109-2025-cl47-st31"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st32"></a>911.161
+<a id="izm-109-2025-cl47-st32"></a>948.519
 
 <a id="izm-109-2025-cl47-st33"></a>4)
 
@@ -3415,13 +3419,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st36"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st37"></a>6.681.848
+<a id="izm-109-2025-cl47-st37"></a>6.955.804
 
 <a id="izm-109-2025-cl47-st38"></a>(2)
 
 <a id="izm-109-2025-cl47-st39"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st40"></a>607.440
+<a id="izm-109-2025-cl47-st40"></a>632.345
 
 <a id="izm-109-2025-cl47-st41"></a>5)
 
@@ -3431,13 +3435,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st44"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st45"></a>1.822.322
+<a id="izm-109-2025-cl47-st45"></a>1.897.037
 
 <a id="izm-109-2025-cl47-st46"></a>(2)
 
 <a id="izm-109-2025-cl47-st47"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st48"></a>364.464
+<a id="izm-109-2025-cl47-st48"></a>379.407
 
 <a id="izm-109-2025-cl47-st49"></a>6)
 
@@ -3447,13 +3451,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st52"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st53"></a>3.037.204
+<a id="izm-109-2025-cl47-st53"></a>3.161.729
 
 <a id="izm-109-2025-cl47-st54"></a>(2)
 
 <a id="izm-109-2025-cl47-st55"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st56"></a>607.440
+<a id="izm-109-2025-cl47-st56"></a>632.345
 
 <a id="izm-109-2025-cl47-st57"></a>7)
 
@@ -3463,19 +3467,19 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st60"></a>za elaborate
 
-<a id="izm-109-2025-cl47-st61"></a>2.429.763
+<a id="izm-109-2025-cl47-st61"></a>2.529.383
 
 <a id="izm-109-2025-cl47-st62"></a>(2)
 
 <a id="izm-109-2025-cl47-st63"></a>za godišnje izveštaje
 
-<a id="izm-109-2025-cl47-st64"></a>607.440
+<a id="izm-109-2025-cl47-st64"></a>632.345
 
 <a id="izm-109-2025-cl47-st65"></a>8)
 
 <a id="izm-109-2025-cl47-st66"></a>Za godišnje izveštaje o izradi geoloških karata – pregledne, osnovne, tematske
 
-<a id="izm-109-2025-cl47-st67"></a>303.721
+<a id="izm-109-2025-cl47-st67"></a>316.174
 
 <a id="izm-109-2025-cl47-st68"></a>9)
 
@@ -3485,13 +3489,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st71"></a>za studije
 
-<a id="izm-109-2025-cl47-st72"></a>1.214.881
+<a id="izm-109-2025-cl47-st72"></a>1.264.691
 
 <a id="izm-109-2025-cl47-st73"></a>(2)
 
 <a id="izm-109-2025-cl47-st74"></a>za ekspertize
 
-<a id="izm-109-2025-cl47-st75"></a>303.721
+<a id="izm-109-2025-cl47-st75"></a>316.174
 
 <a id="izm-109-2025-cl47-st76"></a>2.
 
@@ -3505,19 +3509,19 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st81"></a>za list osnovne geološke, hidrogeološke i inženjersko-geološke karte razmere 1:100.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st82"></a>8.504
+<a id="izm-109-2025-cl47-st82"></a>8.853
 
 <a id="izm-109-2025-cl47-st83"></a>(2)
 
 <a id="izm-109-2025-cl47-st84"></a>za list tematske geološke karte razmere 1:50.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st85"></a>6.074
+<a id="izm-109-2025-cl47-st85"></a>6.323
 
 <a id="izm-109-2025-cl47-st86"></a>(3)
 
 <a id="izm-109-2025-cl47-st87"></a>za list pregledne geološke karte razmere 1:200.000 i sitnije, sa tumačem
 
-<a id="izm-109-2025-cl47-st88"></a>10.934
+<a id="izm-109-2025-cl47-st88"></a>11.382
 
 <a id="izm-109-2025-cl47-st89"></a>2)
 
@@ -3527,19 +3531,19 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st92"></a>za list osnovne geološke, hidrogeološke i inženjerskogeološke karte razmere 1:100.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st93"></a>12.149
+<a id="izm-109-2025-cl47-st93"></a>12.647
 
 <a id="izm-109-2025-cl47-st94"></a>(2)
 
 <a id="izm-109-2025-cl47-st95"></a>za list tematske geološke karte razmere 1:50.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st96"></a>9.719
+<a id="izm-109-2025-cl47-st96"></a>10.117
 
 <a id="izm-109-2025-cl47-st97"></a>(3)
 
 <a id="izm-109-2025-cl47-st98"></a>za list pregledne geološke, hidrogeološke i inženjersko-geološke karte razmere 1:200.000 i sitnije, sa tumačem
 
-<a id="izm-109-2025-cl47-st99"></a>19.438
+<a id="izm-109-2025-cl47-st99"></a>20.235
 
 <a id="izm-109-2025-cl47-st100"></a>3)
 
@@ -3549,19 +3553,19 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st103"></a>za list osnovne geološke, hidrogeološke i inženjersko-geološke karte razmere 1:100.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st104"></a>6.074
+<a id="izm-109-2025-cl47-st104"></a>6.323
 
 <a id="izm-109-2025-cl47-st105"></a>(2)
 
 <a id="izm-109-2025-cl47-st106"></a>za list tematske geološke karte razmere 1:50.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st107"></a>4.860
+<a id="izm-109-2025-cl47-st107"></a>5.059
 
 <a id="izm-109-2025-cl47-st108"></a>(3)
 
 <a id="izm-109-2025-cl47-st109"></a>za list pregledne geološke, hidrogeološke i inženjersko-geološke karte razmere 1:200.000, sa tumačem
 
-<a id="izm-109-2025-cl47-st110"></a>9.719
+<a id="izm-109-2025-cl47-st110"></a>10.117
 
 <a id="izm-109-2025-cl47-st111"></a>TABELA 2. VISINA NAKNADE ZA PRIMENJENA GEOLOŠKA ISTRAŽIVANJA I NAKNADE ZA ZADRŽAVANJE ISTRAŽNOG PROSTORA
 
@@ -3577,13 +3581,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st117"></a>za istražni prostor manji ili jednak 0,5 km²
 
-<a id="izm-109-2025-cl47-st118"></a>6.378
+<a id="izm-109-2025-cl47-st118"></a>6.639
 
 <a id="izm-109-2025-cl47-st119"></a>2.
 
 <a id="izm-109-2025-cl47-st120"></a>za istražni prostor veći od 0,5 km²
 
-<a id="izm-109-2025-cl47-st121"></a>12.755
+<a id="izm-109-2025-cl47-st121"></a>13.278
 
 <a id="izm-109-2025-cl47-st122"></a>TABELA 3. VISINA NAKNADE ZA KORIŠĆENJE NEMETALIČNIH MINERALNIH SIROVINA ZA DOBIJANJE GRAĐEVINSKOG MATERIJALA I ZA MAGNEZIT
 
@@ -3603,37 +3607,37 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st130"></a>krečnjak
 
-<a id="izm-109-2025-cl47-st131"></a>29,16
+<a id="izm-109-2025-cl47-st131"></a>30,36
 
 <a id="izm-109-2025-cl47-st132"></a>2)
 
 <a id="izm-109-2025-cl47-st133"></a>dolomit
 
-<a id="izm-109-2025-cl47-st134"></a>29,16
+<a id="izm-109-2025-cl47-st134"></a>30,36
 
 <a id="izm-109-2025-cl47-st135"></a>3)
 
 <a id="izm-109-2025-cl47-st136"></a>dolomitisani krečnjak
 
-<a id="izm-109-2025-cl47-st137"></a>29,16
+<a id="izm-109-2025-cl47-st137"></a>30,36
 
 <a id="izm-109-2025-cl47-st138"></a>4)
 
 <a id="izm-109-2025-cl47-st139"></a>mermerisani krečnjak
 
-<a id="izm-109-2025-cl47-st140"></a>29,16
+<a id="izm-109-2025-cl47-st140"></a>30,36
 
 <a id="izm-109-2025-cl47-st141"></a>5)
 
 <a id="izm-109-2025-cl47-st142"></a>mermerisani dolomit
 
-<a id="izm-109-2025-cl47-st143"></a>29,16
+<a id="izm-109-2025-cl47-st143"></a>30,36
 
 <a id="izm-109-2025-cl47-st144"></a>6)
 
 <a id="izm-109-2025-cl47-st145"></a>mermer
 
-<a id="izm-109-2025-cl47-st146"></a>29,16
+<a id="izm-109-2025-cl47-st146"></a>30,36
 
 <a id="izm-109-2025-cl47-st147"></a>2.
 
@@ -3643,61 +3647,61 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st150"></a>granit
 
-<a id="izm-109-2025-cl47-st151"></a>41,92
+<a id="izm-109-2025-cl47-st151"></a>43,64
 
 <a id="izm-109-2025-cl47-st152"></a>2)
 
 <a id="izm-109-2025-cl47-st153"></a>granodiorit
 
-<a id="izm-109-2025-cl47-st154"></a>41,92
+<a id="izm-109-2025-cl47-st154"></a>43,64
 
 <a id="izm-109-2025-cl47-st155"></a>3)
 
 <a id="izm-109-2025-cl47-st156"></a>trahit
 
-<a id="izm-109-2025-cl47-st157"></a>41,92
+<a id="izm-109-2025-cl47-st157"></a>43,64
 
 <a id="izm-109-2025-cl47-st158"></a>4)
 
 <a id="izm-109-2025-cl47-st159"></a>dacit
 
-<a id="izm-109-2025-cl47-st160"></a>41,92
+<a id="izm-109-2025-cl47-st160"></a>43,64
 
 <a id="izm-109-2025-cl47-st161"></a>5)
 
 <a id="izm-109-2025-cl47-st162"></a>andezit
 
-<a id="izm-109-2025-cl47-st163"></a>41,92
+<a id="izm-109-2025-cl47-st163"></a>43,64
 
 <a id="izm-109-2025-cl47-st164"></a>6)
 
 <a id="izm-109-2025-cl47-st165"></a>andezit – bazalt
 
-<a id="izm-109-2025-cl47-st166"></a>41,92
+<a id="izm-109-2025-cl47-st166"></a>43,64
 
 <a id="izm-109-2025-cl47-st167"></a>7)
 
 <a id="izm-109-2025-cl47-st168"></a>bazalt
 
-<a id="izm-109-2025-cl47-st169"></a>41,92
+<a id="izm-109-2025-cl47-st169"></a>43,64
 
 <a id="izm-109-2025-cl47-st170"></a>8)
 
 <a id="izm-109-2025-cl47-st171"></a>dijabaz
 
-<a id="izm-109-2025-cl47-st172"></a>41,92
+<a id="izm-109-2025-cl47-st172"></a>43,64
 
 <a id="izm-109-2025-cl47-st173"></a>9)
 
 <a id="izm-109-2025-cl47-st174"></a>amfibolit
 
-<a id="izm-109-2025-cl47-st175"></a>41,92
+<a id="izm-109-2025-cl47-st175"></a>43,64
 
 <a id="izm-109-2025-cl47-st176"></a>10)
 
 <a id="izm-109-2025-cl47-st177"></a>gabro
 
-<a id="izm-109-2025-cl47-st178"></a>41,92
+<a id="izm-109-2025-cl47-st178"></a>43,64
 
 <a id="izm-109-2025-cl47-st179"></a>3.
 
@@ -3707,61 +3711,61 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st182"></a>granit
 
-<a id="izm-109-2025-cl47-st183"></a>71,07
+<a id="izm-109-2025-cl47-st183"></a>73,98
 
 <a id="izm-109-2025-cl47-st184"></a>2)
 
 <a id="izm-109-2025-cl47-st185"></a>granodiorit
 
-<a id="izm-109-2025-cl47-st186"></a>71,07
+<a id="izm-109-2025-cl47-st186"></a>73,98
 
 <a id="izm-109-2025-cl47-st187"></a>3)
 
 <a id="izm-109-2025-cl47-st188"></a>bazalt
 
-<a id="izm-109-2025-cl47-st189"></a>71,07
+<a id="izm-109-2025-cl47-st189"></a>73,98
 
 <a id="izm-109-2025-cl47-st190"></a>4)
 
 <a id="izm-109-2025-cl47-st191"></a>mermer
 
-<a id="izm-109-2025-cl47-st192"></a>71,07
+<a id="izm-109-2025-cl47-st192"></a>73,98
 
 <a id="izm-109-2025-cl47-st193"></a>5)
 
 <a id="izm-109-2025-cl47-st194"></a>krečnjačka breča
 
-<a id="izm-109-2025-cl47-st195"></a>71,07
+<a id="izm-109-2025-cl47-st195"></a>73,98
 
 <a id="izm-109-2025-cl47-st196"></a>6)
 
 <a id="izm-109-2025-cl47-st197"></a>mermerna breča
 
-<a id="izm-109-2025-cl47-st198"></a>71,07
+<a id="izm-109-2025-cl47-st198"></a>73,98
 
 <a id="izm-109-2025-cl47-st199"></a>7)
 
 <a id="izm-109-2025-cl47-st200"></a>travertin
 
-<a id="izm-109-2025-cl47-st201"></a>71,07
+<a id="izm-109-2025-cl47-st201"></a>73,98
 
 <a id="izm-109-2025-cl47-st202"></a>8)
 
 <a id="izm-109-2025-cl47-st203"></a>bigar – siga
 
-<a id="izm-109-2025-cl47-st204"></a>71,07
+<a id="izm-109-2025-cl47-st204"></a>73,98
 
 <a id="izm-109-2025-cl47-st205"></a>9)
 
 <a id="izm-109-2025-cl47-st206"></a>mermerni oniks
 
-<a id="izm-109-2025-cl47-st207"></a>71,07
+<a id="izm-109-2025-cl47-st207"></a>73,98
 
 <a id="izm-109-2025-cl47-st208"></a>10)
 
 <a id="izm-109-2025-cl47-st209"></a>krečnjak
 
-<a id="izm-109-2025-cl47-st210"></a>63,79
+<a id="izm-109-2025-cl47-st210"></a>66,41
 
 <a id="izm-109-2025-cl47-st211"></a>4.
 
@@ -3771,37 +3775,37 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st214"></a>keramička glina
 
-<a id="izm-109-2025-cl47-st215"></a>34,02
+<a id="izm-109-2025-cl47-st215"></a>35,41
 
 <a id="izm-109-2025-cl47-st216"></a>2)
 
 <a id="izm-109-2025-cl47-st217"></a>opekarska glina
 
-<a id="izm-109-2025-cl47-st218"></a>20,65
+<a id="izm-109-2025-cl47-st218"></a>21,50
 
 <a id="izm-109-2025-cl47-st219"></a>3)
 
 <a id="izm-109-2025-cl47-st220"></a>les
 
-<a id="izm-109-2025-cl47-st221"></a>20,65
+<a id="izm-109-2025-cl47-st221"></a>21,50
 
 <a id="izm-109-2025-cl47-st222"></a>4)
 
 <a id="izm-109-2025-cl47-st223"></a>vatrostalna glina
 
-<a id="izm-109-2025-cl47-st224"></a>27,94
+<a id="izm-109-2025-cl47-st224"></a>29,09
 
 <a id="izm-109-2025-cl47-st225"></a>5)
 
 <a id="izm-109-2025-cl47-st226"></a>kaolinitisani granit
 
-<a id="izm-109-2025-cl47-st227"></a>34,02
+<a id="izm-109-2025-cl47-st227"></a>35,41
 
 <a id="izm-109-2025-cl47-st228"></a>6)
 
 <a id="izm-109-2025-cl47-st229"></a>feldspat
 
-<a id="izm-109-2025-cl47-st230"></a>34,02
+<a id="izm-109-2025-cl47-st230"></a>35,41
 
 <a id="izm-109-2025-cl47-st231"></a>5.
 
@@ -3811,31 +3815,31 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st234"></a>laporac
 
-<a id="izm-109-2025-cl47-st235"></a>41,92
+<a id="izm-109-2025-cl47-st235"></a>43,64
 
 <a id="izm-109-2025-cl47-st236"></a>2)
 
 <a id="izm-109-2025-cl47-st237"></a>laporoviti krečnjak
 
-<a id="izm-109-2025-cl47-st238"></a>29,16
+<a id="izm-109-2025-cl47-st238"></a>30,36
 
 <a id="izm-109-2025-cl47-st239"></a>3)
 
 <a id="izm-109-2025-cl47-st240"></a>krečnjak
 
-<a id="izm-109-2025-cl47-st241"></a>29,16
+<a id="izm-109-2025-cl47-st241"></a>30,36
 
 <a id="izm-109-2025-cl47-st242"></a>4)
 
 <a id="izm-109-2025-cl47-st243"></a>gips
 
-<a id="izm-109-2025-cl47-st244"></a>27,94
+<a id="izm-109-2025-cl47-st244"></a>29,09
 
 <a id="izm-109-2025-cl47-st245"></a>5)
 
 <a id="izm-109-2025-cl47-st246"></a>sve vrste tufova
 
-<a id="izm-109-2025-cl47-st247"></a>27,94
+<a id="izm-109-2025-cl47-st247"></a>29,09
 
 <a id="izm-109-2025-cl47-st248"></a>6.
 
@@ -3845,37 +3849,37 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st251"></a>mermer
 
-<a id="izm-109-2025-cl47-st252"></a>71,07
+<a id="izm-109-2025-cl47-st252"></a>73,98
 
 <a id="izm-109-2025-cl47-st253"></a>2)
 
 <a id="izm-109-2025-cl47-st254"></a>kalcit
 
-<a id="izm-109-2025-cl47-st255"></a>71,07
+<a id="izm-109-2025-cl47-st255"></a>73,98
 
 <a id="izm-109-2025-cl47-st256"></a>3)
 
 <a id="izm-109-2025-cl47-st257"></a>dolomit
 
-<a id="izm-109-2025-cl47-st258"></a>71,07
+<a id="izm-109-2025-cl47-st258"></a>73,98
 
 <a id="izm-109-2025-cl47-st259"></a>4)
 
 <a id="izm-109-2025-cl47-st260"></a>dolomitisani krečnjak
 
-<a id="izm-109-2025-cl47-st261"></a>71,07
+<a id="izm-109-2025-cl47-st261"></a>73,98
 
 <a id="izm-109-2025-cl47-st262"></a>5)
 
 <a id="izm-109-2025-cl47-st263"></a>mermerisani krečnjak
 
-<a id="izm-109-2025-cl47-st264"></a>71,07
+<a id="izm-109-2025-cl47-st264"></a>73,98
 
 <a id="izm-109-2025-cl47-st265"></a>6)
 
 <a id="izm-109-2025-cl47-st266"></a>krečnjak
 
-<a id="izm-109-2025-cl47-st267"></a>71,07
+<a id="izm-109-2025-cl47-st267"></a>73,98
 
 <a id="izm-109-2025-cl47-st268"></a>7.
 
@@ -3885,25 +3889,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st271"></a>kvarcni pesak
 
-<a id="izm-109-2025-cl47-st272"></a>62,72
+<a id="izm-109-2025-cl47-st272"></a>65,29
 
 <a id="izm-109-2025-cl47-st273"></a>2)
 
 <a id="izm-109-2025-cl47-st274"></a>građevinski pesak
 
-<a id="izm-109-2025-cl47-st275"></a>24,29
+<a id="izm-109-2025-cl47-st275"></a>25,29
 
 <a id="izm-109-2025-cl47-st276"></a>3)
 
 <a id="izm-109-2025-cl47-st277"></a>građevinski šljunak
 
-<a id="izm-109-2025-cl47-st278"></a>24,29
+<a id="izm-109-2025-cl47-st278"></a>25,29
 
 <a id="izm-109-2025-cl47-st279"></a>4)
 
 <a id="izm-109-2025-cl47-st280"></a>kvarcni peščar
 
-<a id="izm-109-2025-cl47-st281"></a>27,94
+<a id="izm-109-2025-cl47-st281"></a>29,09
 
 <a id="izm-109-2025-cl47-st282"></a>8.
 
@@ -3913,13 +3917,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st285"></a>magnezit
 
-<a id="izm-109-2025-cl47-st286"></a>71,07
+<a id="izm-109-2025-cl47-st286"></a>73,98
 
 <a id="izm-109-2025-cl47-st287"></a>2)
 
 <a id="izm-109-2025-cl47-st288"></a>bentonitska glina
 
-<a id="izm-109-2025-cl47-st289"></a>36,48
+<a id="izm-109-2025-cl47-st289"></a>37,98
 
 <a id="izm-109-2025-cl47-st290"></a>NAPOMENA:
 
@@ -3939,7 +3943,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st298"></a>za iskorišćeni ugljendioksid
 
-<a id="izm-109-2025-cl47-st299"></a>108,13
+<a id="izm-109-2025-cl47-st299"></a>112,56
 
 <a id="izm-109-2025-cl47-st300"></a>Prilog 2
 
@@ -4097,7 +4101,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st376"></a>m²
 
-<a id="izm-109-2025-cl47-st377"></a>87
+<a id="izm-109-2025-cl47-st377"></a>91
 
 <a id="izm-109-2025-cl47-st378"></a>2.
 
@@ -4105,7 +4109,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st380"></a>m²
 
-<a id="izm-109-2025-cl47-st381"></a>87
+<a id="izm-109-2025-cl47-st381"></a>91
 
 <a id="izm-109-2025-cl47-st382"></a>3.
 
@@ -4113,7 +4117,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st384"></a>m²
 
-<a id="izm-109-2025-cl47-st385"></a>87
+<a id="izm-109-2025-cl47-st385"></a>91
 
 <a id="izm-109-2025-cl47-st386"></a>4.
 
@@ -4121,7 +4125,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st388"></a>m²
 
-<a id="izm-109-2025-cl47-st389"></a>44
+<a id="izm-109-2025-cl47-st389"></a>46
 
 <a id="izm-109-2025-cl47-st390"></a>Tabela 2. Visina naknade za korišćenje šumskog zemljišta u državnoj svojini za postavljanje podzemnih i nadzemnih objekata i vodova komunalne i energetske infrastrukture, kao i infrastrukture za elektronske komunikacije
 
@@ -4147,7 +4151,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st401"></a>* Za nadzemne elektroenergetske vodove utvrđivanje naknade vrši se na osnovicu koju čini površina koridora, a za podzemne elektroenergetske vodove površina iskopa potrebnog da se postavi podzemni vod
 
-<a id="izm-109-2025-cl47-st402"></a>1Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st402"></a>1Službeni glasnik RS, broj 120/2026
 
 <a id="izm-109-2025-cl47-st403"></a>Tabela 3. Visina naknade za korišćenje šumskog zemljišta u državnoj svojini za postavljanje objekata za obavljanje delatnosti, odnosno na drugi način korišćenje šumskog zemljišta u svrhu obavljanja delatnosti
 
@@ -4165,7 +4169,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st410"></a>m²
 
-<a id="izm-109-2025-cl47-st411"></a>14
+<a id="izm-109-2025-cl47-st411"></a>15
 
 <a id="izm-109-2025-cl47-st412"></a>2.
 
@@ -4173,7 +4177,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st414"></a>m²
 
-<a id="izm-109-2025-cl47-st415"></a>14
+<a id="izm-109-2025-cl47-st415"></a>15
 
 <a id="izm-109-2025-cl47-st416"></a>3.
 
@@ -4181,7 +4185,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st418"></a>m²
 
-<a id="izm-109-2025-cl47-st419"></a>14
+<a id="izm-109-2025-cl47-st419"></a>15
 
 <a id="izm-109-2025-cl47-st420"></a>4.
 
@@ -4189,7 +4193,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st422"></a>m²
 
-<a id="izm-109-2025-cl47-st423"></a>22
+<a id="izm-109-2025-cl47-st423"></a>23
 
 <a id="izm-109-2025-cl47-st424"></a>5.
 
@@ -4197,7 +4201,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st426"></a>m²
 
-<a id="izm-109-2025-cl47-st427"></a>22
+<a id="izm-109-2025-cl47-st427"></a>23
 
 <a id="izm-109-2025-cl47-st428"></a>6.
 
@@ -4205,7 +4209,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st430"></a>m²
 
-<a id="izm-109-2025-cl47-st431"></a>14
+<a id="izm-109-2025-cl47-st431"></a>15
 
 <a id="izm-109-2025-cl47-st432"></a>7.
 
@@ -4213,7 +4217,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st434"></a>m²
 
-<a id="izm-109-2025-cl47-st435"></a>22
+<a id="izm-109-2025-cl47-st435"></a>23
 
 <a id="izm-109-2025-cl47-st436"></a>8.
 
@@ -4221,7 +4225,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st438"></a>m²
 
-<a id="izm-109-2025-cl47-st439"></a>44
+<a id="izm-109-2025-cl47-st439"></a>46
 
 <a id="izm-109-2025-cl47-st440"></a>9.
 
@@ -4229,7 +4233,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st442"></a>m²
 
-<a id="izm-109-2025-cl47-st443"></a>44
+<a id="izm-109-2025-cl47-st443"></a>46
 
 <a id="izm-109-2025-cl47-st444"></a>10.
 
@@ -4245,7 +4249,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st450"></a>m²
 
-<a id="izm-109-2025-cl47-st451"></a>22
+<a id="izm-109-2025-cl47-st451"></a>23
 
 <a id="izm-109-2025-cl47-st452"></a>11a
 
@@ -4261,7 +4265,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st458"></a>m²
 
-<a id="izm-109-2025-cl47-st459"></a>36
+<a id="izm-109-2025-cl47-st459"></a>37
 
 <a id="izm-109-2025-cl47-st460"></a>13.
 
@@ -4277,7 +4281,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st466"></a>m²
 
-<a id="izm-109-2025-cl47-st467"></a>44
+<a id="izm-109-2025-cl47-st467"></a>46
 
 <a id="izm-109-2025-cl47-st468"></a>Tabela 4. Visina naknade za korišćenje šumskog zemljišta u državnoj svojini za objekte i zemljište koje fizička lica koriste za sopstvene potrebe (vikend kuće i zemljište za redovnu upotrebu istih)
 
@@ -4297,7 +4301,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st476"></a>m²
 
-<a id="izm-109-2025-cl47-st477"></a>22
+<a id="izm-109-2025-cl47-st477"></a>23
 
 <a id="izm-109-2025-cl47-st478"></a>Tabela 5. Visina naknade za korišćenje šumskog zemljišta u državnoj svojini za privez plovnih objekata
 
@@ -4315,7 +4319,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st485"></a>broj priveza
 
-<a id="izm-109-2025-cl47-st486"></a>425
+<a id="izm-109-2025-cl47-st486"></a>442
 
 <a id="izm-109-2025-cl47-st487"></a>Tabela 6. Visina naknade za korišćenje šumskih puteva u nešumske namene
 
@@ -4339,11 +4343,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st497"></a>m³
 
-<a id="izm-109-2025-cl47-st498"></a>67
+<a id="izm-109-2025-cl47-st498"></a>70
 
-<a id="izm-109-2025-cl47-st499"></a>103
+<a id="izm-109-2025-cl47-st499"></a>107
 
-<a id="izm-109-2025-cl47-st500"></a>136
+<a id="izm-109-2025-cl47-st500"></a>142
 
 <a id="izm-109-2025-cl47-st501"></a>2.
 
@@ -4351,11 +4355,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st503"></a>t
 
-<a id="izm-109-2025-cl47-st504"></a>67
+<a id="izm-109-2025-cl47-st504"></a>70
 
-<a id="izm-109-2025-cl47-st505"></a>103
+<a id="izm-109-2025-cl47-st505"></a>107
 
-<a id="izm-109-2025-cl47-st506"></a>136
+<a id="izm-109-2025-cl47-st506"></a>142
 
 <a id="izm-109-2025-cl47-st507"></a>3.
 
@@ -4363,7 +4367,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st509"></a>vozilo
 
-<a id="izm-109-2025-cl47-st510"></a>7.289
+<a id="izm-109-2025-cl47-st510"></a>7.588
 
 <a id="izm-109-2025-cl47-st511"></a>4.
 
@@ -4371,7 +4375,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st513"></a>vozilo
 
-<a id="izm-109-2025-cl47-st514"></a>607
+<a id="izm-109-2025-cl47-st514"></a>632
 
 <a id="izm-109-2025-cl47-st515"></a>Prilog 4
 
@@ -4393,7 +4397,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st524"></a>m3 1
 
-<a id="izm-109-2025-cl47-st525"></a>0,30192
+<a id="izm-109-2025-cl47-st525"></a>0,31432
 
 <a id="izm-109-2025-cl47-st526"></a>2.1
 
@@ -4401,7 +4405,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st528"></a>m3 1
 
-<a id="izm-109-2025-cl47-st529"></a>0,41332
+<a id="izm-109-2025-cl47-st529"></a>0,43022
 
 <a id="izm-109-2025-cl47-st530"></a>3.1
 
@@ -4411,13 +4415,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st533"></a>m3 1
 
-<a id="izm-109-2025-cl47-st534"></a>0,12372
+<a id="izm-109-2025-cl47-st534"></a>0,12882
 
 <a id="izm-109-2025-cl47-st535"></a>ako ne postoji uređaj za merenje količine isporučene vode1
 
 <a id="izm-109-2025-cl47-st536"></a>ha1
 
-<a id="izm-109-2025-cl47-st537"></a>742,27012
+<a id="izm-109-2025-cl47-st537"></a>772,70322
 
 <a id="izm-109-2025-cl47-st538"></a>4.1
 
@@ -4427,31 +4431,31 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st541"></a>m3 1
 
-<a id="izm-109-2025-cl47-st542"></a>0,02482
+<a id="izm-109-2025-cl47-st542"></a>0,02582
 
 <a id="izm-109-2025-cl47-st543"></a>u hladnovodnim ribnjacima, ako ne postoji uređaj za merenje količine isporučene vode1
 
 <a id="izm-109-2025-cl47-st544"></a>m3 vode prema projektovanom kapacitetu zahvaćene vode na vodozahvatu1
 
-<a id="izm-109-2025-cl47-st545"></a>0,02482
+<a id="izm-109-2025-cl47-st545"></a>0,02582
 
 <a id="izm-109-2025-cl47-st546"></a>u toplovodnim ribnjacima ako postoji uređaj za merenje količina isporučene vode1
 
 <a id="izm-109-2025-cl47-st547"></a>m3 1
 
-<a id="izm-109-2025-cl47-st548"></a>0,12372
+<a id="izm-109-2025-cl47-st548"></a>0,12882
 
 <a id="izm-109-2025-cl47-st549"></a>u toplovodnim ribnjacima ako ne postoji uređaj za merenje količina isporučene vode1
 
 <a id="izm-109-2025-cl47-st550"></a>ha1
 
-<a id="izm-109-2025-cl47-st551"></a>6.185,58422
+<a id="izm-109-2025-cl47-st551"></a>6.439,19322
 
 <a id="izm-109-2025-cl47-st552"></a>u ribnjacima za sportski ribolov1
 
 <a id="izm-109-2025-cl47-st553"></a>ha1
 
-<a id="izm-109-2025-cl47-st554"></a>3.092,7922 2
+<a id="izm-109-2025-cl47-st554"></a>3.219,5967 2
 
 <a id="izm-109-2025-cl47-st555"></a>5.1
 
@@ -4461,11 +4465,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st558"></a>m3 1
 
-<a id="izm-109-2025-cl47-st559"></a>0,49432
+<a id="izm-109-2025-cl47-st559"></a>0,51462
 
 <a id="izm-109-2025-cl47-st560"></a>građanima1
 
-<a id="izm-109-2025-cl47-st561"></a>0,25582
+<a id="izm-109-2025-cl47-st561"></a>0,26632
 
 <a id="izm-109-2025-cl47-st562"></a>6.1
 
@@ -4473,7 +4477,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st564"></a>m3 1
 
-<a id="izm-109-2025-cl47-st565"></a>4,7012
+<a id="izm-109-2025-cl47-st565"></a>4,89372
 
 <a id="izm-109-2025-cl47-st566"></a>7.1
 
@@ -4481,7 +4485,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st568"></a>l prodate vode1
 
-<a id="izm-109-2025-cl47-st569"></a>1,32752
+<a id="izm-109-2025-cl47-st569"></a>1,38192
 
 <a id="izm-109-2025-cl47-st570"></a>8.1
 
@@ -4489,7 +4493,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st572"></a>1 l vode u proizvodu1
 
-<a id="izm-109-2025-cl47-st573"></a>0,61862
+<a id="izm-109-2025-cl47-st573"></a>0,64402
 
 <a id="izm-109-2025-cl47-st574"></a>9.1
 
@@ -4497,7 +4501,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st576"></a>kWh1
 
-<a id="izm-109-2025-cl47-st577"></a>0,0905*2
+<a id="izm-109-2025-cl47-st577"></a>0,0942*2
 
 <a id="izm-109-2025-cl47-st578"></a>10.1
 
@@ -4507,21 +4511,21 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st581"></a>kWh1
 
-<a id="izm-109-2025-cl47-st582"></a>0,0986**2
+<a id="izm-109-2025-cl47-st582"></a>0,1026**2
 
 <a id="izm-109-2025-cl47-st583"></a>u termoelektranama sa recirkulacionim sistemom hlađenja 1
 
-<a id="izm-109-2025-cl47-st584"></a>0,0536***2
+<a id="izm-109-2025-cl47-st584"></a>0,0557***2
 
-<a id="izm-109-2025-cl47-st585"></a>* visina naknade utvrđena je primenom procenta od 2,3% na cenu jednog obračunskog kilovat časa koji iznosi 3,7009 za vodu koja se koristi za proizvodnju električne za prodaju ili za sopstvene potrebe u malim hidroelektranama (do 10 MW)1
+<a id="izm-109-2025-cl47-st585"></a>* visina naknade utvrđena je primenom procenta od 2,3% na cenu jednog obračunskog kilovat časa koji iznosi1 4,0952 za vodu koja se koristi za proizvodnju električne za prodaju ili za sopstvene potrebe u malim hidroelektranama (do 10 MW)1
 
-<a id="izm-109-2025-cl47-st586"></a>** visina naknade utvrđena je primenom procenta od 2,3% na cenu jednog obračunskog kilovat časa koji iznosi 4,0335 za vodu u hidroelektranama1
+<a id="izm-109-2025-cl47-st586"></a>** visina naknade utvrđena je primenom procenta od 2,3% na cenu jednog obračunskog kilovat časa koji iznosi1 4,46252 za vodu u hidroelektranama1
 
-<a id="izm-109-2025-cl47-st587"></a>*** visina naknade utvrđena je primenom procenta od 1,25% na cenu jednog obračunskog kilovat časa koji iznosi 4,0335 za vodu u termoelektranama sa recirkulacionim sistemom hlađenja1
+<a id="izm-109-2025-cl47-st587"></a>*** visina naknade utvrđena je primenom procenta od 1,25% na cenu jednog obračunskog kilovat časa koji iznosi1 4,46252 za vodu u termoelektranama sa recirkulacionim sistemom hlađenja1
 
 <a id="izm-109-2025-cl47-st588"></a>1 Službeni glasnik RS, broj 92/2023
 
-<a id="izm-109-2025-cl47-st589"></a>2Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st589"></a>2Službeni glasnik RS, broj 120/2026
 
 <a id="izm-109-2025-cl47-st590"></a>Tabela 2. Visina naknade za izvađeni rečni nanos
 
@@ -4541,7 +4545,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st598"></a>m³ izvađenog materijala
 
-<a id="izm-109-2025-cl47-st599"></a>70,6955
+<a id="izm-109-2025-cl47-st599"></a>73,594
 
 <a id="izm-109-2025-cl47-st600"></a>2.
 
@@ -4549,7 +4553,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st602"></a>m³ izvađenog materijala
 
-<a id="izm-109-2025-cl47-st603"></a>88,3584
+<a id="izm-109-2025-cl47-st603"></a>91,9811
 
 <a id="izm-109-2025-cl47-st604"></a>3.
 
@@ -4557,7 +4561,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st606"></a>m³ izvađenog materijala
 
-<a id="izm-109-2025-cl47-st607"></a>137,841
+<a id="izm-109-2025-cl47-st607"></a>143,4925
 
 <a id="izm-109-2025-cl47-st608"></a>VISINA NAKNADE ZA ODVODNJAVANJE
 
@@ -4588,67 +4592,67 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st618"></a>ha
 
-<a id="izm-109-2025-cl47-st619"></a>1.792,49
+<a id="izm-109-2025-cl47-st619"></a>1.865,98
 
 <a id="izm-109-2025-cl47-st620"></a>njiva 2. klase
 
 <a id="izm-109-2025-cl47-st621"></a>ha
 
-<a id="izm-109-2025-cl47-st622"></a>1.614,86
+<a id="izm-109-2025-cl47-st622"></a>1.681,07
 
 <a id="izm-109-2025-cl47-st623"></a>njiva 3. klase
 
 <a id="izm-109-2025-cl47-st624"></a>ha
 
-<a id="izm-109-2025-cl47-st625"></a>1.399,56
+<a id="izm-109-2025-cl47-st625"></a>1.456,94
 
 <a id="izm-109-2025-cl47-st626"></a>njiva 4. klase
 
 <a id="izm-109-2025-cl47-st627"></a>ha
 
-<a id="izm-109-2025-cl47-st628"></a>1.095,52
+<a id="izm-109-2025-cl47-st628"></a>1.140,44
 
 <a id="izm-109-2025-cl47-st629"></a>njiva 5. klase
 
 <a id="izm-109-2025-cl47-st630"></a>ha
 
-<a id="izm-109-2025-cl47-st631"></a>675,09
+<a id="izm-109-2025-cl47-st631"></a>702,77
 
 <a id="izm-109-2025-cl47-st632"></a>njiva 6. klase
 
 <a id="izm-109-2025-cl47-st633"></a>ha
 
-<a id="izm-109-2025-cl47-st634"></a>406,96
+<a id="izm-109-2025-cl47-st634"></a>423,65
 
 <a id="izm-109-2025-cl47-st635"></a>njiva 7. klase
 
 <a id="izm-109-2025-cl47-st636"></a>ha
 
-<a id="izm-109-2025-cl47-st637"></a>322,08
+<a id="izm-109-2025-cl47-st637"></a>335,29
 
 <a id="izm-109-2025-cl47-st638"></a>njiva 8. klase
 
 <a id="izm-109-2025-cl47-st639"></a>ha
 
-<a id="izm-109-2025-cl47-st640"></a>186,58
+<a id="izm-109-2025-cl47-st640"></a>194,23
 
 <a id="izm-109-2025-cl47-st641"></a>vrt, voćnjak, vinograd, od 1. do 4. klase i ribnjak
 
 <a id="izm-109-2025-cl47-st642"></a>ha
 
-<a id="izm-109-2025-cl47-st643"></a>1.390,29
+<a id="izm-109-2025-cl47-st643"></a>1.447,29
 
 <a id="izm-109-2025-cl47-st644"></a>vrt, voćnjak, vinograd, od 5. do 8. klase
 
 <a id="izm-109-2025-cl47-st645"></a>ha
 
-<a id="izm-109-2025-cl47-st646"></a>515,25
+<a id="izm-109-2025-cl47-st646"></a>536,38
 
 <a id="izm-109-2025-cl47-st647"></a>livada i pašnjak, od 1. do 8. klase
 
 <a id="izm-109-2025-cl47-st648"></a>ha
 
-<a id="izm-109-2025-cl47-st649"></a>210,25
+<a id="izm-109-2025-cl47-st649"></a>218,87
 
 <a id="izm-109-2025-cl47-st650"></a>šumsko zemljište
 
@@ -4656,7 +4660,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st652"></a>ha
 
-<a id="izm-109-2025-cl47-st653"></a>245,17
+<a id="izm-109-2025-cl47-st653"></a>255,22
 
 <a id="izm-109-2025-cl47-st654"></a>građevinsko zemljište za pravna lica
 
@@ -4664,25 +4668,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st656"></a>ha
 
-<a id="izm-109-2025-cl47-st657"></a>1.313,34
+<a id="izm-109-2025-cl47-st657"></a>1.367,19
 
 <a id="izm-109-2025-cl47-st658"></a>građevinsko zemljište pod stambenim objektima i objektima namenjenim za obavljanje delatnosti
 
 <a id="izm-109-2025-cl47-st659"></a>m2
 
-<a id="izm-109-2025-cl47-st660"></a>1,84
+<a id="izm-109-2025-cl47-st660"></a>1,92
 
 <a id="izm-109-2025-cl47-st661"></a>građevinsko zemljište pod javnim putem
 
 <a id="izm-109-2025-cl47-st662"></a>ha
 
-<a id="izm-109-2025-cl47-st663"></a>14.251,63
+<a id="izm-109-2025-cl47-st663"></a>14.835,95
 
 <a id="izm-109-2025-cl47-st664"></a>građevinsko zemljište pod železničkom infrastrukturom
 
 <a id="izm-109-2025-cl47-st665"></a>ha
 
-<a id="izm-109-2025-cl47-st666"></a>10.055,1
+<a id="izm-109-2025-cl47-st666"></a>10.467,36
 
 <a id="izm-109-2025-cl47-st667"></a>građevinsko zemljište za fizička lica
 
@@ -4690,7 +4694,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st669"></a>ha
 
-<a id="izm-109-2025-cl47-st670"></a>18.386,77
+<a id="izm-109-2025-cl47-st670"></a>19.140,63
 
 <a id="izm-109-2025-cl47-st671"></a>Naknada za odvodnjavanje poljoprivrednog zemljišta, osim trstika i močvare, neobraslog šumskog zemljišta i građevinskog zemljišta za:
 
@@ -4717,67 +4721,67 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st679"></a>ha
 
-<a id="izm-109-2025-cl47-st680"></a>608,87
+<a id="izm-109-2025-cl47-st680"></a>633,83
 
 <a id="izm-109-2025-cl47-st681"></a>njiva 2. klase
 
 <a id="izm-109-2025-cl47-st682"></a>ha
 
-<a id="izm-109-2025-cl47-st683"></a>498,49
+<a id="izm-109-2025-cl47-st683"></a>518,93
 
 <a id="izm-109-2025-cl47-st684"></a>njiva 3. klase
 
 <a id="izm-109-2025-cl47-st685"></a>ha
 
-<a id="izm-109-2025-cl47-st686"></a>421,2
+<a id="izm-109-2025-cl47-st686"></a>438,47
 
 <a id="izm-109-2025-cl47-st687"></a>njiva 4. klase
 
 <a id="izm-109-2025-cl47-st688"></a>ha
 
-<a id="izm-109-2025-cl47-st689"></a>314,33
+<a id="izm-109-2025-cl47-st689"></a>327,22
 
 <a id="izm-109-2025-cl47-st690"></a>njiva 5. klase
 
 <a id="izm-109-2025-cl47-st691"></a>ha
 
-<a id="izm-109-2025-cl47-st692"></a>256,87
+<a id="izm-109-2025-cl47-st692"></a>267,4
 
 <a id="izm-109-2025-cl47-st693"></a>njiva 6. klase
 
 <a id="izm-109-2025-cl47-st694"></a>ha
 
-<a id="izm-109-2025-cl47-st695"></a>172,5
+<a id="izm-109-2025-cl47-st695"></a>179,57
 
 <a id="izm-109-2025-cl47-st696"></a>njiva 7. klase
 
 <a id="izm-109-2025-cl47-st697"></a>ha
 
-<a id="izm-109-2025-cl47-st698"></a>113,69
+<a id="izm-109-2025-cl47-st698"></a>118,35
 
 <a id="izm-109-2025-cl47-st699"></a>njiva 8. klase
 
 <a id="izm-109-2025-cl47-st700"></a>ha
 
-<a id="izm-109-2025-cl47-st701"></a>62,12
+<a id="izm-109-2025-cl47-st701"></a>64,67
 
 <a id="izm-109-2025-cl47-st702"></a>vrt, voćnjak, vinograd, od 1. do 4. klase i ribnjak
 
 <a id="izm-109-2025-cl47-st703"></a>ha
 
-<a id="izm-109-2025-cl47-st704"></a>695,14
+<a id="izm-109-2025-cl47-st704"></a>723,64
 
 <a id="izm-109-2025-cl47-st705"></a>vrt, voćnjak, vinograd, od 5. do 8. klase
 
 <a id="izm-109-2025-cl47-st706"></a>ha
 
-<a id="izm-109-2025-cl47-st707"></a>187,8
+<a id="izm-109-2025-cl47-st707"></a>195,50
 
 <a id="izm-109-2025-cl47-st708"></a>livada i pašnjak, od 1. do 8. klase
 
 <a id="izm-109-2025-cl47-st709"></a>ha
 
-<a id="izm-109-2025-cl47-st710"></a>87,88
+<a id="izm-109-2025-cl47-st710"></a>91,48
 
 <a id="izm-109-2025-cl47-st711"></a>šumsko zemljište
 
@@ -4785,7 +4789,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st713"></a>ha
 
-<a id="izm-109-2025-cl47-st714"></a>172,5
+<a id="izm-109-2025-cl47-st714"></a>179,57
 
 <a id="izm-109-2025-cl47-st715"></a>građevinsko zemljište za pravna lica
 
@@ -4793,25 +4797,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st717"></a>ha
 
-<a id="izm-109-2025-cl47-st718"></a>617,02
+<a id="izm-109-2025-cl47-st718"></a>642,32
 
 <a id="izm-109-2025-cl47-st719"></a>građevinsko zemljište pod stambenim objektima i objektima namenjenim za obavljanje delatnosti
 
 <a id="izm-109-2025-cl47-st720"></a>m2
 
-<a id="izm-109-2025-cl47-st721"></a>0,93
+<a id="izm-109-2025-cl47-st721"></a>0,97
 
 <a id="izm-109-2025-cl47-st722"></a>građevinsko zamljište pod javnim putem
 
 <a id="izm-109-2025-cl47-st723"></a>ha
 
-<a id="izm-109-2025-cl47-st724"></a>7.125,8
+<a id="izm-109-2025-cl47-st724"></a>7.417,96
 
 <a id="izm-109-2025-cl47-st725"></a>građevinsko zemljište pod železničkom infrastrukturom
 
 <a id="izm-109-2025-cl47-st726"></a>ha
 
-<a id="izm-109-2025-cl47-st727"></a>5.027,55
+<a id="izm-109-2025-cl47-st727"></a>5.233,68
 
 <a id="izm-109-2025-cl47-st728"></a>građevinsko zemljište za fizička lica
 
@@ -4819,7 +4823,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st730"></a>ha
 
-<a id="izm-109-2025-cl47-st731"></a>9.193,38
+<a id="izm-109-2025-cl47-st731"></a>9.570,31
 
 <a id="izm-109-2025-cl47-st732"></a>Naknada za odvodnjavanje poljoprivrednog zemljišta, osim trstika i močvare, neobraslog šumskog zemljišta i građevinskog zemljišta za:
 
@@ -4846,67 +4850,67 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st740"></a>ha
 
-<a id="izm-109-2025-cl47-st741"></a>219,38
+<a id="izm-109-2025-cl47-st741"></a>228,37
 
 <a id="izm-109-2025-cl47-st742"></a>njiva 2. klase
 
 <a id="izm-109-2025-cl47-st743"></a>ha
 
-<a id="izm-109-2025-cl47-st744"></a>177,26
+<a id="izm-109-2025-cl47-st744"></a>184,53
 
 <a id="izm-109-2025-cl47-st745"></a>njiva 3. klase
 
 <a id="izm-109-2025-cl47-st746"></a>ha
 
-<a id="izm-109-2025-cl47-st747"></a>150,42
+<a id="izm-109-2025-cl47-st747"></a>156,59
 
 <a id="izm-109-2025-cl47-st748"></a>njiva 4. klase
 
 <a id="izm-109-2025-cl47-st749"></a>ha
 
-<a id="izm-109-2025-cl47-st750"></a>110,7
+<a id="izm-109-2025-cl47-st750"></a>115,24
 
 <a id="izm-109-2025-cl47-st751"></a>njiva 5. klase
 
 <a id="izm-109-2025-cl47-st752"></a>ha
 
-<a id="izm-109-2025-cl47-st753"></a>88,05
+<a id="izm-109-2025-cl47-st753"></a>91,66
 
 <a id="izm-109-2025-cl47-st754"></a>njiva 6. klase
 
 <a id="izm-109-2025-cl47-st755"></a>ha
 
-<a id="izm-109-2025-cl47-st756"></a>62,54
+<a id="izm-109-2025-cl47-st756"></a>65,1
 
 <a id="izm-109-2025-cl47-st757"></a>njiva 7. klase
 
 <a id="izm-109-2025-cl47-st758"></a>ha
 
-<a id="izm-109-2025-cl47-st759"></a>41,67
+<a id="izm-109-2025-cl47-st759"></a>43,38
 
 <a id="izm-109-2025-cl47-st760"></a>njiva 8. klase
 
 <a id="izm-109-2025-cl47-st761"></a>ha
 
-<a id="izm-109-2025-cl47-st762"></a>22,16
+<a id="izm-109-2025-cl47-st762"></a>23,07
 
 <a id="izm-109-2025-cl47-st763"></a>vrt, voćnjak, vinograd, od 1. do 4. klase i ribnjak
 
 <a id="izm-109-2025-cl47-st764"></a>ha
 
-<a id="izm-109-2025-cl47-st765"></a>188,18
+<a id="izm-109-2025-cl47-st765"></a>195,9
 
 <a id="izm-109-2025-cl47-st766"></a>vrt, voćnjak, vinograd, od 5. do 8. klase
 
 <a id="izm-109-2025-cl47-st767"></a>ha
 
-<a id="izm-109-2025-cl47-st768"></a>22,09
+<a id="izm-109-2025-cl47-st768"></a>23
 
 <a id="izm-109-2025-cl47-st769"></a>livada i pašnjak, od 1. do 8. klase
 
 <a id="izm-109-2025-cl47-st770"></a>ha
 
-<a id="izm-109-2025-cl47-st771"></a>31,14
+<a id="izm-109-2025-cl47-st771"></a>32,42
 
 <a id="izm-109-2025-cl47-st772"></a>šumsko zemljište
 
@@ -4914,7 +4918,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st774"></a>ha
 
-<a id="izm-109-2025-cl47-st775"></a>31,34
+<a id="izm-109-2025-cl47-st775"></a>32,62
 
 <a id="izm-109-2025-cl47-st776"></a>građevinsko zemljište za pravna lica
 
@@ -4922,25 +4926,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st778"></a>ha
 
-<a id="izm-109-2025-cl47-st779"></a>222,31
+<a id="izm-109-2025-cl47-st779"></a>231,42
 
 <a id="izm-109-2025-cl47-st780"></a>građevinsko zemljište pod stambenim objektima i objektima namenjenim za obavljanje delatnosti
 
 <a id="izm-109-2025-cl47-st781"></a>m2
 
-<a id="izm-109-2025-cl47-st782"></a>0,33
+<a id="izm-109-2025-cl47-st782"></a>0,34
 
 <a id="izm-109-2025-cl47-st783"></a>građevinsko zamljište pod javnim putem
 
 <a id="izm-109-2025-cl47-st784"></a>ha
 
-<a id="izm-109-2025-cl47-st785"></a>2.447,26
+<a id="izm-109-2025-cl47-st785"></a>2.547,6
 
 <a id="izm-109-2025-cl47-st786"></a>građevinsko zemljište pod železničkom infrastrukturom
 
 <a id="izm-109-2025-cl47-st787"></a>ha
 
-<a id="izm-109-2025-cl47-st788"></a>1.811,45
+<a id="izm-109-2025-cl47-st788"></a>1.885,72
 
 <a id="izm-109-2025-cl47-st789"></a>građevinsko zemljište za fizička lica
 
@@ -4948,7 +4952,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st791"></a>ha
 
-<a id="izm-109-2025-cl47-st792"></a>3.312,43
+<a id="izm-109-2025-cl47-st792"></a>3.448,24
 
 <a id="izm-109-2025-cl47-st793"></a>4.2. Visina naknada za odavanje poljoprivrednog zemljišta, osim trstika i močvare, neobraslog šumskog zemljišta i građevinskog zemljišta na teritoriji AP Vojvodine
 
@@ -4972,67 +4976,67 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st802"></a>ha
 
-<a id="izm-109-2025-cl47-st803"></a>896,24
+<a id="izm-109-2025-cl47-st803"></a>932,99
 
 <a id="izm-109-2025-cl47-st804"></a>njiva 2. klase
 
 <a id="izm-109-2025-cl47-st805"></a>ha
 
-<a id="izm-109-2025-cl47-st806"></a>807,31
+<a id="izm-109-2025-cl47-st806"></a>840,41
 
 <a id="izm-109-2025-cl47-st807"></a>njiva 3. klase
 
 <a id="izm-109-2025-cl47-st808"></a>ha
 
-<a id="izm-109-2025-cl47-st809"></a>699,77
+<a id="izm-109-2025-cl47-st809"></a>728,46
 
 <a id="izm-109-2025-cl47-st810"></a>njiva 4. klase
 
 <a id="izm-109-2025-cl47-st811"></a>ha
 
-<a id="izm-109-2025-cl47-st812"></a>547,77
+<a id="izm-109-2025-cl47-st812"></a>570,23
 
 <a id="izm-109-2025-cl47-st813"></a>njiva 5. klase
 
 <a id="izm-109-2025-cl47-st814"></a>ha
 
-<a id="izm-109-2025-cl47-st815"></a>433,13
+<a id="izm-109-2025-cl47-st815"></a>450,89
 
 <a id="izm-109-2025-cl47-st816"></a>njiva 6. klase
 
 <a id="izm-109-2025-cl47-st817"></a>ha
 
-<a id="izm-109-2025-cl47-st818"></a>307,21
+<a id="izm-109-2025-cl47-st818"></a>319,81
 
 <a id="izm-109-2025-cl47-st819"></a>njiva 7. klase
 
 <a id="izm-109-2025-cl47-st820"></a>ha
 
-<a id="izm-109-2025-cl47-st821"></a>241,12
+<a id="izm-109-2025-cl47-st821"></a>251,01
 
 <a id="izm-109-2025-cl47-st822"></a>njiva 8. klase
 
 <a id="izm-109-2025-cl47-st823"></a>ha
 
-<a id="izm-109-2025-cl47-st824"></a>164,29
+<a id="izm-109-2025-cl47-st824"></a>171,03
 
 <a id="izm-109-2025-cl47-st825"></a>vrt, voćnjak, vinograd od 1. do 4. klase i ribnjak
 
 <a id="izm-109-2025-cl47-st826"></a>ha
 
-<a id="izm-109-2025-cl47-st827"></a>695,14
+<a id="izm-109-2025-cl47-st827"></a>723,64
 
 <a id="izm-109-2025-cl47-st828"></a>vrt, voćnjak, vinograd od 5. do 8. klase
 
 <a id="izm-109-2025-cl47-st829"></a>ha
 
-<a id="izm-109-2025-cl47-st830"></a>257,64
+<a id="izm-109-2025-cl47-st830"></a>268,20
 
 <a id="izm-109-2025-cl47-st831"></a>livada i pašnjak od 1. do 8. klase
 
 <a id="izm-109-2025-cl47-st832"></a>ha
 
-<a id="izm-109-2025-cl47-st833"></a>147,89
+<a id="izm-109-2025-cl47-st833"></a>153,95
 
 <a id="izm-109-2025-cl47-st834"></a>šumsko zemljište
 
@@ -5040,7 +5044,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st836"></a>ha
 
-<a id="izm-109-2025-cl47-st837"></a>214,54
+<a id="izm-109-2025-cl47-st837"></a>223,34
 
 <a id="izm-109-2025-cl47-st838"></a>građevinsko zemljište – pravna lica
 
@@ -5048,25 +5052,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st840"></a>ha
 
-<a id="izm-109-2025-cl47-st841"></a>656,68
+<a id="izm-109-2025-cl47-st841"></a>683,60
 
 <a id="izm-109-2025-cl47-st842"></a>građevinsko zemljište pod stambenim objektima i objektima namenjenim za obavljanje delatnosti
 
 <a id="izm-109-2025-cl47-st843"></a>m2
 
-<a id="izm-109-2025-cl47-st844"></a>0,71
+<a id="izm-109-2025-cl47-st844"></a>0,74
 
 <a id="izm-109-2025-cl47-st845"></a>građevinsko zemljište pod javnim putem
 
 <a id="izm-109-2025-cl47-st846"></a>ha
 
-<a id="izm-109-2025-cl47-st847"></a>7.125,8
+<a id="izm-109-2025-cl47-st847"></a>7.417,96
 
 <a id="izm-109-2025-cl47-st848"></a>građevinsko zemljište pod železničkom infrastrukturom
 
 <a id="izm-109-2025-cl47-st849"></a>ha
 
-<a id="izm-109-2025-cl47-st850"></a>5.027,55
+<a id="izm-109-2025-cl47-st850"></a>5.233,68
 
 <a id="izm-109-2025-cl47-st851"></a>građevinsko zemljište – fizička lica
 
@@ -5074,7 +5078,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st853"></a>ha
 
-<a id="izm-109-2025-cl47-st854"></a>9.247,73
+<a id="izm-109-2025-cl47-st854"></a>9.626,89
 
 <a id="izm-109-2025-cl47-st855"></a>Naknada za odvodnjavanje poljoprivrednog zemljišta, osim trstika i močvare, neobraslog šumskog zemljišta i građevinskog zemljišta za:
 
@@ -5097,67 +5101,67 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st863"></a>ha
 
-<a id="izm-109-2025-cl47-st864"></a>1.792,49
+<a id="izm-109-2025-cl47-st864"></a>1.865,98
 
 <a id="izm-109-2025-cl47-st865"></a>njiva 2. klase
 
 <a id="izm-109-2025-cl47-st866"></a>ha
 
-<a id="izm-109-2025-cl47-st867"></a>1.614,61
+<a id="izm-109-2025-cl47-st867"></a>1.680,81
 
 <a id="izm-109-2025-cl47-st868"></a>njiva 3. klase
 
 <a id="izm-109-2025-cl47-st869"></a>ha
 
-<a id="izm-109-2025-cl47-st870"></a>1.399,56
+<a id="izm-109-2025-cl47-st870"></a>1.456,94
 
 <a id="izm-109-2025-cl47-st871"></a>njiva 4. klase
 
 <a id="izm-109-2025-cl47-st872"></a>ha
 
-<a id="izm-109-2025-cl47-st873"></a>1.095,52
+<a id="izm-109-2025-cl47-st873"></a>1.140,44
 
 <a id="izm-109-2025-cl47-st874"></a>njiva 5. klase
 
 <a id="izm-109-2025-cl47-st875"></a>ha
 
-<a id="izm-109-2025-cl47-st876"></a>866,25
+<a id="izm-109-2025-cl47-st876"></a>901,77
 
 <a id="izm-109-2025-cl47-st877"></a>njiva 6. klase
 
 <a id="izm-109-2025-cl47-st878"></a>ha
 
-<a id="izm-109-2025-cl47-st879"></a>614,4
+<a id="izm-109-2025-cl47-st879"></a>639,59
 
 <a id="izm-109-2025-cl47-st880"></a>njiva 7. klase
 
 <a id="izm-109-2025-cl47-st881"></a>ha
 
-<a id="izm-109-2025-cl47-st882"></a>482,2
+<a id="izm-109-2025-cl47-st882"></a>501,97
 
 <a id="izm-109-2025-cl47-st883"></a>njiva 8. klase
 
 <a id="izm-109-2025-cl47-st884"></a>ha
 
-<a id="izm-109-2025-cl47-st885"></a>328,59
+<a id="izm-109-2025-cl47-st885"></a>342,06
 
 <a id="izm-109-2025-cl47-st886"></a>vrt, voćnjak, vinograd, od 1. do 4. klase i ribnjak
 
 <a id="izm-109-2025-cl47-st887"></a>ha
 
-<a id="izm-109-2025-cl47-st888"></a>1.390,29
+<a id="izm-109-2025-cl47-st888"></a>1.447,29
 
 <a id="izm-109-2025-cl47-st889"></a>vrt, voćnjak, vinograd, od 5. do 8. klase
 
 <a id="izm-109-2025-cl47-st890"></a>ha
 
-<a id="izm-109-2025-cl47-st891"></a>515,25
+<a id="izm-109-2025-cl47-st891"></a>536,38
 
 <a id="izm-109-2025-cl47-st892"></a>livada i pašnjak, od 1. do 8. klase
 
 <a id="izm-109-2025-cl47-st893"></a>ha
 
-<a id="izm-109-2025-cl47-st894"></a>295,78
+<a id="izm-109-2025-cl47-st894"></a>307,91
 
 <a id="izm-109-2025-cl47-st895"></a>šumsko zemljište
 
@@ -5165,7 +5169,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st897"></a>ha
 
-<a id="izm-109-2025-cl47-st898"></a>429,07
+<a id="izm-109-2025-cl47-st898"></a>446,66
 
 <a id="izm-109-2025-cl47-st899"></a>građevinsko zemljište – pravna lica
 
@@ -5173,25 +5177,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st901"></a>ha
 
-<a id="izm-109-2025-cl47-st902"></a>1.313,334
+<a id="izm-109-2025-cl47-st902"></a>1.367,19
 
 <a id="izm-109-2025-cl47-st903"></a>građevinsko zemljište pod stambenim objektima i objektima namenjenim za obavljanje delatnosti
 
 <a id="izm-109-2025-cl47-st904"></a>m2
 
-<a id="izm-109-2025-cl47-st905"></a>1,84
+<a id="izm-109-2025-cl47-st905"></a>1,92
 
 <a id="izm-109-2025-cl47-st906"></a>građevinsko zemljište pod javnim putem
 
 <a id="izm-109-2025-cl47-st907"></a>ha
 
-<a id="izm-109-2025-cl47-st908"></a>14.251,63
+<a id="izm-109-2025-cl47-st908"></a>14.835,95
 
 <a id="izm-109-2025-cl47-st909"></a>građevinsko zemljište pod železničkom infrastrukturom
 
 <a id="izm-109-2025-cl47-st910"></a>ha
 
-<a id="izm-109-2025-cl47-st911"></a>10.055,1
+<a id="izm-109-2025-cl47-st911"></a>10.467,36
 
 <a id="izm-109-2025-cl47-st912"></a>građevinsko zemljište – fizička lica
 
@@ -5199,7 +5203,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st914"></a>ha
 
-<a id="izm-109-2025-cl47-st915"></a>18.386,77
+<a id="izm-109-2025-cl47-st915"></a>19.140,63
 
 <a id="izm-109-2025-cl47-st916"></a>VISINA NAKNADE ZA KORIŠĆENJE VODNIH OBJEKATA I SISTEMA
 
@@ -5231,9 +5235,9 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st930"></a>svaki l/s instalisanog kapaciteta
 
-<a id="izm-109-2025-cl47-st931"></a>143,51
+<a id="izm-109-2025-cl47-st931"></a>149,39
 
-<a id="izm-109-2025-cl47-st932"></a>132,91
+<a id="izm-109-2025-cl47-st932"></a>138,36
 
 <a id="izm-109-2025-cl47-st933"></a>-
 
@@ -5241,21 +5245,21 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st935"></a>svaki l/s instalisanog kapaciteta
 
-<a id="izm-109-2025-cl47-st936"></a>143,51
+<a id="izm-109-2025-cl47-st936"></a>149,39
 
-<a id="izm-109-2025-cl47-st937"></a>132,91
+<a id="izm-109-2025-cl47-st937"></a>138,36
 
-<a id="izm-109-2025-cl47-st938"></a>341,83
+<a id="izm-109-2025-cl47-st938"></a>355,85
 
 <a id="izm-109-2025-cl47-st939"></a>za snabdevanje vodom ribnjaka
 
 <a id="izm-109-2025-cl47-st940"></a>ha
 
-<a id="izm-109-2025-cl47-st941"></a>1.480,71
+<a id="izm-109-2025-cl47-st941"></a>1.541,42
 
-<a id="izm-109-2025-cl47-st942"></a>1.371,03
+<a id="izm-109-2025-cl47-st942"></a>1.427,24
 
-<a id="izm-109-2025-cl47-st943"></a>1.497,00
+<a id="izm-109-2025-cl47-st943"></a>1.558,38
 
 <a id="izm-109-2025-cl47-st944"></a>2.
 
@@ -5265,9 +5269,9 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st947"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st948"></a>1.397,89
+<a id="izm-109-2025-cl47-st948"></a>1.455,2
 
-<a id="izm-109-2025-cl47-st949"></a>1.294,34
+<a id="izm-109-2025-cl47-st949"></a>1.347,41
 
 <a id="izm-109-2025-cl47-st950"></a>-
 
@@ -5275,21 +5279,21 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st952"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st953"></a>1.397,89
+<a id="izm-109-2025-cl47-st953"></a>1.455,2
 
-<a id="izm-109-2025-cl47-st954"></a>1.294,34
+<a id="izm-109-2025-cl47-st954"></a>1.347,41
 
-<a id="izm-109-2025-cl47-st955"></a>1.413,35
+<a id="izm-109-2025-cl47-st955"></a>1.471,3
 
 <a id="izm-109-2025-cl47-st956"></a>za snabdevanje vodom ribnjaka i drugih korisnika
 
 <a id="izm-109-2025-cl47-st957"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st958"></a>1.029,58
+<a id="izm-109-2025-cl47-st958"></a>1.071,79
 
-<a id="izm-109-2025-cl47-st959"></a>953,31
+<a id="izm-109-2025-cl47-st959"></a>992,4
 
-<a id="izm-109-2025-cl47-st960"></a>628,35
+<a id="izm-109-2025-cl47-st960"></a>654,11
 
 <a id="izm-109-2025-cl47-st961"></a>3.
 
@@ -5299,11 +5303,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st964"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st965"></a>1.397,89
+<a id="izm-109-2025-cl47-st965"></a>1.455,2
 
-<a id="izm-109-2025-cl47-st966"></a>1.294,34
+<a id="izm-109-2025-cl47-st966"></a>1.347,41
 
-<a id="izm-109-2025-cl47-st967"></a>1.413,35
+<a id="izm-109-2025-cl47-st967"></a>1.471,3
 
 <a id="izm-109-2025-cl47-st968"></a>4.
 
@@ -5317,7 +5321,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st973"></a>-
 
-<a id="izm-109-2025-cl47-st974"></a>10.408,48
+<a id="izm-109-2025-cl47-st974"></a>10.835,23
 
 - 1) Visina naknade za korišćenje crpne stanice visokog pritiska za isporuku vode
 
@@ -5345,11 +5349,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st986"></a>svaki l/s instalisanog kapaciteta u crpnoj stanici za svoju površinu
 
-<a id="izm-109-2025-cl47-st987"></a>1.306,14
+<a id="izm-109-2025-cl47-st987"></a>1.359,69
 
-<a id="izm-109-2025-cl47-st988"></a>1.209,39
+<a id="izm-109-2025-cl47-st988"></a>1.258,97
 
-<a id="izm-109-2025-cl47-st989"></a>1.320,44
+<a id="izm-109-2025-cl47-st989"></a>1.374,58
 
 <a id="izm-109-2025-cl47-st990"></a>b) Visina naknada za korišćenje vodnih objekata melioracionih sistema za navodnjavanje
 
@@ -5377,11 +5381,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1002"></a>ha
 
-<a id="izm-109-2025-cl47-st1003"></a>1.306,14
+<a id="izm-109-2025-cl47-st1003"></a>1.359,69
 
-<a id="izm-109-2025-cl47-st1004"></a>1.209,39
+<a id="izm-109-2025-cl47-st1004"></a>1.258,97
 
-<a id="izm-109-2025-cl47-st1005"></a>1.320,44
+<a id="izm-109-2025-cl47-st1005"></a>1.374,58
 
 <a id="izm-109-2025-cl47-st1006"></a>2.
 
@@ -5391,21 +5395,21 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1009"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1010"></a>871,92
+<a id="izm-109-2025-cl47-st1010"></a>907,67
 
-<a id="izm-109-2025-cl47-st1011"></a>807,34
+<a id="izm-109-2025-cl47-st1011"></a>840,44
 
-<a id="izm-109-2025-cl47-st1012"></a>880,24
+<a id="izm-109-2025-cl47-st1012"></a>916,33
 
 <a id="izm-109-2025-cl47-st1013"></a>ako obveznik naknade nema merni uređaj
 
 <a id="izm-109-2025-cl47-st1014"></a>ha
 
-<a id="izm-109-2025-cl47-st1015"></a>1.306,14
+<a id="izm-109-2025-cl47-st1015"></a>1.359,69
 
-<a id="izm-109-2025-cl47-st1016"></a>1.209,39
+<a id="izm-109-2025-cl47-st1016"></a>1.258,97
 
-<a id="izm-109-2025-cl47-st1017"></a>1.320,44
+<a id="izm-109-2025-cl47-st1017"></a>1.374,58
 
 - 1. Visina naknade za korišćenje crpne stanice visokog pritiska za isporuku vode
 
@@ -5433,11 +5437,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1029"></a>svaki l/s instalisanog kapaciteta u crpnoj stanici za svoju površinu
 
-<a id="izm-109-2025-cl47-st1030"></a>1.306,14
+<a id="izm-109-2025-cl47-st1030"></a>1.359,69
 
-<a id="izm-109-2025-cl47-st1031"></a>1.209,39
+<a id="izm-109-2025-cl47-st1031"></a>1.258,97
 
-<a id="izm-109-2025-cl47-st1032"></a>1.320,44
+<a id="izm-109-2025-cl47-st1032"></a>1.374,58
 
 <a id="izm-109-2025-cl47-st1033"></a>v) Visina naknade za korišćenje vodnih objekata melioracionih sistema za uzgoj ribe
 
@@ -5463,9 +5467,9 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1044"></a>ha
 
-<a id="izm-109-2025-cl47-st1045"></a>14.707,69
+<a id="izm-109-2025-cl47-st1045"></a>15.310,71
 
-<a id="izm-109-2025-cl47-st1046"></a>13.618,25
+<a id="izm-109-2025-cl47-st1046"></a>14.176,60
 
 <a id="izm-109-2025-cl47-st1047"></a>g) Visina naknade za korišćenje vodnih objekata melioracionih sistema za odvođenje otpadnih voda
 
@@ -5493,25 +5497,25 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1059"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1060"></a>1.482,26
+<a id="izm-109-2025-cl47-st1060"></a>1.543,03
 
-<a id="izm-109-2025-cl47-st1061"></a>1.372,48
+<a id="izm-109-2025-cl47-st1061"></a>1.428,75
 
 <a id="izm-109-2025-cl47-st1062"></a>2.
 
 <a id="izm-109-2025-cl47-st1063"></a>Odvođenje crpljenjem ili kombinovano
 
-<a id="izm-109-2025-cl47-st1064"></a>3.693,83
+<a id="izm-109-2025-cl47-st1064"></a>3.845,28
 
-<a id="izm-109-2025-cl47-st1065"></a>3.420,23
+<a id="izm-109-2025-cl47-st1065"></a>3.560,46
 
 <a id="izm-109-2025-cl47-st1066"></a>3.
 
 <a id="izm-109-2025-cl47-st1067"></a>Odvođenje crpljenjem uz razblaživanje
 
-<a id="izm-109-2025-cl47-st1068"></a>5.009,83
+<a id="izm-109-2025-cl47-st1068"></a>5.215,23
 
-<a id="izm-109-2025-cl47-st1069"></a>4.638,69
+<a id="izm-109-2025-cl47-st1069"></a>4.828,88
 
 <a id="izm-109-2025-cl47-st1070"></a>Vrsta zagađenja
 
@@ -5521,65 +5525,65 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1073"></a>kg/1.000 m³
 
-<a id="izm-109-2025-cl47-st1074"></a>2.344,53
+<a id="izm-109-2025-cl47-st1074"></a>2.440,66
 
-<a id="izm-109-2025-cl47-st1075"></a>2.170,84
+<a id="izm-109-2025-cl47-st1075"></a>2.259,84
 
 <a id="izm-109-2025-cl47-st1076"></a>5.
 
 <a id="izm-109-2025-cl47-st1077"></a>Suspendovane materije
 
-<a id="izm-109-2025-cl47-st1078"></a>2.344,53
+<a id="izm-109-2025-cl47-st1078"></a>2.440,66
 
-<a id="izm-109-2025-cl47-st1079"></a>2.170,84
+<a id="izm-109-2025-cl47-st1079"></a>2.259,84
 
 <a id="izm-109-2025-cl47-st1080"></a>6.
 
 <a id="izm-109-2025-cl47-st1081"></a>Amonijum jon
 
-<a id="izm-109-2025-cl47-st1082"></a>7.139,53
+<a id="izm-109-2025-cl47-st1082"></a>7.432,25
 
-<a id="izm-109-2025-cl47-st1083"></a>6.610,67
+<a id="izm-109-2025-cl47-st1083"></a>6.881,71
 
 <a id="izm-109-2025-cl47-st1084"></a>7.
 
 <a id="izm-109-2025-cl47-st1085"></a>Ulja, masti (etarski ekstrakt) i belančevine
 
-<a id="izm-109-2025-cl47-st1086"></a>33.971,21
+<a id="izm-109-2025-cl47-st1086"></a>35.364,03
 
-<a id="izm-109-2025-cl47-st1087"></a>31.454,81
+<a id="izm-109-2025-cl47-st1087"></a>32.744,46
 
 <a id="izm-109-2025-cl47-st1088"></a>8.
 
 <a id="izm-109-2025-cl47-st1089"></a>Sulfidi
 
-<a id="izm-109-2025-cl47-st1090"></a>42.562,34
+<a id="izm-109-2025-cl47-st1090"></a>44.307,40
 
-<a id="izm-109-2025-cl47-st1091"></a>39.409,58
+<a id="izm-109-2025-cl47-st1091"></a>41.025,37
 
 <a id="izm-109-2025-cl47-st1092"></a>9.
 
 <a id="izm-109-2025-cl47-st1093"></a>Nitrati
 
-<a id="izm-109-2025-cl47-st1094"></a>1.558,62
+<a id="izm-109-2025-cl47-st1094"></a>1.622,52
 
-<a id="izm-109-2025-cl47-st1095"></a>1.443,16
+<a id="izm-109-2025-cl47-st1095"></a>1.502,33
 
 <a id="izm-109-2025-cl47-st1096"></a>10.
 
 <a id="izm-109-2025-cl47-st1097"></a>Fosfati
 
-<a id="izm-109-2025-cl47-st1098"></a>13.567,56
+<a id="izm-109-2025-cl47-st1098"></a>14.123,83
 
-<a id="izm-109-2025-cl47-st1099"></a>12.562,56
+<a id="izm-109-2025-cl47-st1099"></a>13.077,62
 
 <a id="izm-109-2025-cl47-st1100"></a>11.
 
 <a id="izm-109-2025-cl47-st1101"></a>Natrijum
 
-<a id="izm-109-2025-cl47-st1102"></a>7.622,98
+<a id="izm-109-2025-cl47-st1102"></a>7.935,52
 
-<a id="izm-109-2025-cl47-st1103"></a>7.058,31
+<a id="izm-109-2025-cl47-st1103"></a>7.347,70
 
 <a id="izm-109-2025-cl47-st1104"></a>12.
 
@@ -5587,7 +5591,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1106"></a>-
 
-<a id="izm-109-2025-cl47-st1107"></a>25.071,73
+<a id="izm-109-2025-cl47-st1107"></a>26.099,67
 
 <a id="izm-109-2025-cl47-st1108"></a>13.
 
@@ -5595,7 +5599,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1110"></a>-
 
-<a id="izm-109-2025-cl47-st1111"></a>44.635,90
+<a id="izm-109-2025-cl47-st1111"></a>46.465,97
 
 <a id="izm-109-2025-cl47-st1112"></a>14.
 
@@ -5603,7 +5607,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1114"></a>-
 
-<a id="izm-109-2025-cl47-st1115"></a>7.210,49
+<a id="izm-109-2025-cl47-st1115"></a>7.506,12
 
 <a id="izm-109-2025-cl47-st1116"></a>15.
 
@@ -5611,7 +5615,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1118"></a>-
 
-<a id="izm-109-2025-cl47-st1119"></a>6.767,93
+<a id="izm-109-2025-cl47-st1119"></a>7.045,42
 
 <a id="izm-109-2025-cl47-st1120"></a>Svojstvo vode prijemnika
 
@@ -5621,17 +5625,17 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1123"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1124"></a>746,07
+<a id="izm-109-2025-cl47-st1124"></a>776,66
 
-<a id="izm-109-2025-cl47-st1125"></a>690,81
+<a id="izm-109-2025-cl47-st1125"></a>719,13
 
 <a id="izm-109-2025-cl47-st1126"></a>17.
 
 <a id="izm-109-2025-cl47-st1127"></a>Temperatura preko 30 °C
 
-<a id="izm-109-2025-cl47-st1128"></a>746,07
+<a id="izm-109-2025-cl47-st1128"></a>776,66
 
-<a id="izm-109-2025-cl47-st1129"></a>690,81
+<a id="izm-109-2025-cl47-st1129"></a>719,13
 
 <a id="izm-109-2025-cl47-st1130"></a>18.
 
@@ -5641,17 +5645,17 @@ o naknadama za korišćenje javnih dobara
 - 2) od 5,0 do 4,0 i 9,5 do 10,5
 - 3) ispod 4,0 i iznad 10,5
 
-<a id="izm-109-2025-cl47-st1132"></a>1.189,11
+<a id="izm-109-2025-cl47-st1132"></a>1.237,86
 
-<a id="izm-109-2025-cl47-st1133"></a>1.672,72
+<a id="izm-109-2025-cl47-st1133"></a>1.741,30
 
-<a id="izm-109-2025-cl47-st1134"></a>2.344,66
+<a id="izm-109-2025-cl47-st1134"></a>2.440,79
 
-<a id="izm-109-2025-cl47-st1135"></a>1.101,05
+<a id="izm-109-2025-cl47-st1135"></a>1.146,19
 
-<a id="izm-109-2025-cl47-st1136"></a>1.548,80
+<a id="izm-109-2025-cl47-st1136"></a>1.612,30
 
-<a id="izm-109-2025-cl47-st1137"></a>2.170,98
+<a id="izm-109-2025-cl47-st1137"></a>2.259,99
 
 <a id="izm-109-2025-cl47-st1138"></a>Pored naknade iz tač. 1. do 3. ove tabele, za odvođenje otpadnih voda čiji kvalitet na mestu uliva ne odgovara propisanoj kategoriji prijemnika obveznik naknade plaća i naknadu za svaki m³ upuštene vode u zavisnosti od stepena zagađenosti iznad vrednosti propisanih za odgovarajuću kategoriju prijemnika prema sadržaju zagađujućih materija u efluentu, u visini datoj u tač. 4. do 15. ove tabele i za svaki m³ upuštene vode u slučaju promenjenih svojstava vode prijemnika iznad propisanih vrednosti, u visini datoj u tač. 16. i 17. ove tabele.
 
@@ -5693,19 +5697,19 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1157"></a>m³
 
-<a id="izm-109-2025-cl47-st1158"></a>2,38
+<a id="izm-109-2025-cl47-st1158"></a>2,48
 
 <a id="izm-109-2025-cl47-st1159"></a>za objekte Hidrosistema „Dunav–Tisa–Dunav”, za obveznike naknade koji prečišćavaju otpadne vode
 
 <a id="izm-109-2025-cl47-st1160"></a>m³
 
-<a id="izm-109-2025-cl47-st1161"></a>0,78
+<a id="izm-109-2025-cl47-st1161"></a>0,81
 
 <a id="izm-109-2025-cl47-st1162"></a>za objekte melioracionih sistema, za obveznike naknade koji prečišćavaju otpadne vode
 
 <a id="izm-109-2025-cl47-st1163"></a>m³
 
-<a id="izm-109-2025-cl47-st1164"></a>1,63
+<a id="izm-109-2025-cl47-st1164"></a>1,70
 
 <a id="izm-109-2025-cl47-st1165"></a>2.
 
@@ -5715,13 +5719,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1168"></a>m³
 
-<a id="izm-109-2025-cl47-st1169"></a>0,78
+<a id="izm-109-2025-cl47-st1169"></a>0,81
 
 <a id="izm-109-2025-cl47-st1170"></a>za objekte melioracionih sistema
 
 <a id="izm-109-2025-cl47-st1171"></a>m³
 
-<a id="izm-109-2025-cl47-st1172"></a>1,63
+<a id="izm-109-2025-cl47-st1172"></a>1,70
 
 <a id="izm-109-2025-cl47-st1173"></a>3.
 
@@ -5731,13 +5735,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1176"></a>m³
 
-<a id="izm-109-2025-cl47-st1177"></a>264,94
+<a id="izm-109-2025-cl47-st1177"></a>275,80
 
 <a id="izm-109-2025-cl47-st1178"></a>za Hidrosistem „Dunav–Tisa–Dunav”
 
 <a id="izm-109-2025-cl47-st1179"></a>m³
 
-<a id="izm-109-2025-cl47-st1180"></a>493,11
+<a id="izm-109-2025-cl47-st1180"></a>513,33
 
 <a id="izm-109-2025-cl47-st1181"></a>4.
 
@@ -5745,7 +5749,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1183"></a>m³
 
-<a id="izm-109-2025-cl47-st1184"></a>1.701,92
+<a id="izm-109-2025-cl47-st1184"></a>1.771,70
 
 <a id="izm-109-2025-cl47-st1185"></a>5.
 
@@ -5755,13 +5759,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1188"></a>m³
 
-<a id="izm-109-2025-cl47-st1189"></a>0,37
+<a id="izm-109-2025-cl47-st1189"></a>0,39
 
 <a id="izm-109-2025-cl47-st1190"></a>za objekte melioracionih sistema
 
 <a id="izm-109-2025-cl47-st1191"></a>m³
 
-<a id="izm-109-2025-cl47-st1192"></a>3,68
+<a id="izm-109-2025-cl47-st1192"></a>3,83
 
 <a id="izm-109-2025-cl47-st1193"></a>6.
 
@@ -5769,7 +5773,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1195"></a>m³
 
-<a id="izm-109-2025-cl47-st1196"></a>0,0687
+<a id="izm-109-2025-cl47-st1196"></a>0,0715
 
 <a id="izm-109-2025-cl47-st1197"></a>Tabela 15
 
@@ -5791,43 +5795,43 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1206"></a>1.000
 
-<a id="izm-109-2025-cl47-st1207"></a>0,2347
+<a id="izm-109-2025-cl47-st1207"></a>0,2443
 
-<a id="izm-109-2025-cl47-st1208"></a>0,4819
+<a id="izm-109-2025-cl47-st1208"></a>0,5017
 
-<a id="izm-109-2025-cl47-st1209"></a>0,4202
+<a id="izm-109-2025-cl47-st1209"></a>0,4374
 
 <a id="izm-109-2025-cl47-st1210"></a>1.000–5.000
 
-<a id="izm-109-2025-cl47-st1211"></a>0,1854
+<a id="izm-109-2025-cl47-st1211"></a>0,1930
 
-<a id="izm-109-2025-cl47-st1212"></a>0,3831
+<a id="izm-109-2025-cl47-st1212"></a>0,3988
 
-<a id="izm-109-2025-cl47-st1213"></a>0,3089
+<a id="izm-109-2025-cl47-st1213"></a>0,3216
 
 <a id="izm-109-2025-cl47-st1214"></a>5.000–25.000
 
-<a id="izm-109-2025-cl47-st1215"></a>0,1606
+<a id="izm-109-2025-cl47-st1215"></a>0,1672
 
-<a id="izm-109-2025-cl47-st1216"></a>0,2965
+<a id="izm-109-2025-cl47-st1216"></a>0,3087
 
-<a id="izm-109-2025-cl47-st1217"></a>0,2595
+<a id="izm-109-2025-cl47-st1217"></a>0,2701
 
 <a id="izm-109-2025-cl47-st1218"></a>25.000–50.000
 
-<a id="izm-109-2025-cl47-st1219"></a>0,0865
+<a id="izm-109-2025-cl47-st1219"></a>0,0900
 
-<a id="izm-109-2025-cl47-st1220"></a>0,2595
+<a id="izm-109-2025-cl47-st1220"></a>0,2701
 
-<a id="izm-109-2025-cl47-st1221"></a>0,2099
+<a id="izm-109-2025-cl47-st1221"></a>0,2185
 
 <a id="izm-109-2025-cl47-st1222"></a>> 50.000
 
-<a id="izm-109-2025-cl47-st1223"></a>0,0652
+<a id="izm-109-2025-cl47-st1223"></a>0,0679
 
-<a id="izm-109-2025-cl47-st1224"></a>0,2345
+<a id="izm-109-2025-cl47-st1224"></a>0,2441
 
-<a id="izm-109-2025-cl47-st1225"></a>0,1956
+<a id="izm-109-2025-cl47-st1225"></a>0,2036
 
 <a id="izm-109-2025-cl47-st1226"></a>Radi stimulisanja izgradnje postrojenja za prečišćavanje otpadnih voda „faktor vremenskog perioda” iznosi 0,25.
 
@@ -5855,3067 +5859,3067 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st1237"></a>za svaki l/s instalisanog kapaciteta
 
-<a id="izm-109-2025-cl47-st1238"></a>119,40
+<a id="izm-109-2025-cl47-st1238"></a>151,00
 
-<a id="izm-109-2025-cl47-st1239"></a>145,05
+<a id="izm-109-2025-cl47-st1239"></a>za snabdevanje vodom ribnjaka i drugih korisnika
 
-<a id="izm-109-2025-cl47-st1240"></a>za snabdevanje vodom ribnjaka i drugih korisnika
+<a id="izm-109-2025-cl47-st1240"></a>ha za projektovanu površinu
 
-<a id="izm-109-2025-cl47-st1241"></a>ha za projektovanu površinu
+<a id="izm-109-2025-cl47-st1241"></a>648,75
 
-<a id="izm-109-2025-cl47-st1242"></a>512,97
+<a id="izm-109-2025-cl47-st1242"></a>2.
 
-<a id="izm-109-2025-cl47-st1243"></a>623,20
+<a id="izm-109-2025-cl47-st1243"></a>Angažovani kapacitet
 
-<a id="izm-109-2025-cl47-st1244"></a>2.
+<a id="izm-109-2025-cl47-st1244"></a>za snabdevanje vodom industrije
 
-<a id="izm-109-2025-cl47-st1245"></a>Angažovani kapacitet
+<a id="izm-109-2025-cl47-st1245"></a>ako obveznik naknade ima merni uređaj
 
-<a id="izm-109-2025-cl47-st1246"></a>za snabdevanje vodom industrije
+<a id="izm-109-2025-cl47-st1246"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1247"></a>ako obveznik naknade ima merni uređaj
+<a id="izm-109-2025-cl47-st1247"></a>1.471,30
 
-<a id="izm-109-2025-cl47-st1248"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1248"></a>ako obveznik naknade nema merni uređaj
 
-<a id="izm-109-2025-cl47-st1249"></a>1.413,35
+<a id="izm-109-2025-cl47-st1249"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1250"></a>ako obveznik naknade nema merni uređaj
+<a id="izm-109-2025-cl47-st1250"></a>1.471,30
 
-<a id="izm-109-2025-cl47-st1251"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1251"></a>za snabdevanje vodom ribnjaka i drugih korisnika
 
-<a id="izm-109-2025-cl47-st1252"></a>1.413,35
+<a id="izm-109-2025-cl47-st1252"></a>ako obveznik naknade ima merni uređaj
 
-<a id="izm-109-2025-cl47-st1253"></a>za snabdevanje vodom ribnjaka i drugih korisnika
+<a id="izm-109-2025-cl47-st1253"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1254"></a>ako obveznik naknade ima merni uređaj
+<a id="izm-109-2025-cl47-st1254"></a>1.083,60
 
-<a id="izm-109-2025-cl47-st1255"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1255"></a>ako obveznik naknade nema merni uređaj
 
-<a id="izm-109-2025-cl47-st1256"></a>1.040,92
+<a id="izm-109-2025-cl47-st1256"></a>ha
 
-<a id="izm-109-2025-cl47-st1257"></a>ako obveznik naknade nema merni uređaj
-
-<a id="izm-109-2025-cl47-st1258"></a>ha
-
-<a id="izm-109-2025-cl47-st1259"></a>10.408,55
+<a id="izm-109-2025-cl47-st1257"></a>10.835,30
 
 - 2) Naknada za korišćenje objekata Hidrosistema „Dunav–Tisa–Dunav” za navodnjavanje
 
-<a id="izm-109-2025-cl47-st1260"></a>Tabela 17
+<a id="izm-109-2025-cl47-st1258"></a>Tabela 17
 
-<a id="izm-109-2025-cl47-st1261"></a>Redni broj
+<a id="izm-109-2025-cl47-st1259"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st1262"></a>Korišćenje vodnog objekta
+<a id="izm-109-2025-cl47-st1260"></a>Korišćenje vodnog objekta
 
-<a id="izm-109-2025-cl47-st1263"></a>Osnovica
+<a id="izm-109-2025-cl47-st1261"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1264"></a>Visina naknade
+<a id="izm-109-2025-cl47-st1262"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st1265"></a>dinara
+<a id="izm-109-2025-cl47-st1263"></a>dinara
 
-<a id="izm-109-2025-cl47-st1266"></a>1.
+<a id="izm-109-2025-cl47-st1264"></a>1.
 
-<a id="izm-109-2025-cl47-st1267"></a>Instalisani kapacitet
+<a id="izm-109-2025-cl47-st1265"></a>Instalisani kapacitet
 
-<a id="izm-109-2025-cl47-st1268"></a>za navodnjavanje zemljišta pod ratarskim kulturama
+<a id="izm-109-2025-cl47-st1266"></a>za navodnjavanje zemljišta pod ratarskim kulturama
 
-<a id="izm-109-2025-cl47-st1269"></a>ha
+<a id="izm-109-2025-cl47-st1267"></a>ha
 
-<a id="izm-109-2025-cl47-st1270"></a>286,04
+<a id="izm-109-2025-cl47-st1268"></a>297,77
 
-<a id="izm-109-2025-cl47-st1271"></a>za navodnjavanje zemljišta pod povrtarskim kulturama, voćnjacima i drugim višegodišnjim zasadima
+<a id="izm-109-2025-cl47-st1269"></a>za navodnjavanje zemljišta pod povrtarskim kulturama, voćnjacima i drugim višegodišnjim zasadima
 
-<a id="izm-109-2025-cl47-st1272"></a>ha
+<a id="izm-109-2025-cl47-st1270"></a>ha
 
-<a id="izm-109-2025-cl47-st1273"></a>397,92
+<a id="izm-109-2025-cl47-st1271"></a>414,23
 
-<a id="izm-109-2025-cl47-st1274"></a>2.
+<a id="izm-109-2025-cl47-st1272"></a>2.
 
-<a id="izm-109-2025-cl47-st1275"></a>Angažovani kapacitet
+<a id="izm-109-2025-cl47-st1273"></a>Angažovani kapacitet
 
-<a id="izm-109-2025-cl47-st1276"></a>ako obveznik naknade ima merni uređaj
+<a id="izm-109-2025-cl47-st1274"></a>ako obveznik naknade ima merni uređaj
 
-<a id="izm-109-2025-cl47-st1277"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1275"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1278"></a>880,24
+<a id="izm-109-2025-cl47-st1276"></a>916,33
 
-<a id="izm-109-2025-cl47-st1279"></a>ako obveznik naknade nema merni uređaj
+<a id="izm-109-2025-cl47-st1277"></a>ako obveznik naknade nema merni uređaj
 
-<a id="izm-109-2025-cl47-st1280"></a>za navodnjavanje zemljišta pod ratarskim kulturama
+<a id="izm-109-2025-cl47-st1278"></a>za navodnjavanje zemljišta pod ratarskim kulturama
 
-<a id="izm-109-2025-cl47-st1281"></a>ha
+<a id="izm-109-2025-cl47-st1279"></a>ha
 
-<a id="izm-109-2025-cl47-st1282"></a>1.012,24
+<a id="izm-109-2025-cl47-st1280"></a>1.053,74
 
-<a id="izm-109-2025-cl47-st1283"></a>za navodnjavanje zemljišta pod povrtarskim kulturama, voćnjacima i drugim višegodišnjim zasadima
+<a id="izm-109-2025-cl47-st1281"></a>za navodnjavanje zemljišta pod povrtarskim kulturama, voćnjacima i drugim višegodišnjim zasadima
 
-<a id="izm-109-2025-cl47-st1284"></a>ha
+<a id="izm-109-2025-cl47-st1282"></a>ha
 
-<a id="izm-109-2025-cl47-st1285"></a>1.629,66
+<a id="izm-109-2025-cl47-st1283"></a>1.696,48
 
-<a id="izm-109-2025-cl47-st1286"></a>e) Naknada za korišćenje objekata regionalnih sistema za navodnjavanje i drugih vodnih objekata na teritoriji AP Vojvodine
+<a id="izm-109-2025-cl47-st1284"></a>e) Naknada za korišćenje objekata regionalnih sistema za navodnjavanje i drugih vodnih objekata na teritoriji AP Vojvodine
 
 - 1) Naknada za korišćenje objekata regionalnih sistema za navodnjavanje i drugih vodnih objekata za navodnjavanje
 
-<a id="izm-109-2025-cl47-st1287"></a>Tabela 18
+<a id="izm-109-2025-cl47-st1285"></a>Tabela 18
 
-<a id="izm-109-2025-cl47-st1288"></a>Redni broj
+<a id="izm-109-2025-cl47-st1286"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st1289"></a>Korišćenje vodnog objekta
+<a id="izm-109-2025-cl47-st1287"></a>Korišćenje vodnog objekta
 
-<a id="izm-109-2025-cl47-st1290"></a>Osnovica
+<a id="izm-109-2025-cl47-st1288"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1291"></a>Visina naknade
+<a id="izm-109-2025-cl47-st1289"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st1292"></a>dinara
+<a id="izm-109-2025-cl47-st1290"></a>dinara
 
-<a id="izm-109-2025-cl47-st1293"></a>1.
+<a id="izm-109-2025-cl47-st1291"></a>1.
 
-<a id="izm-109-2025-cl47-st1294"></a>Instalisani kapacitet
+<a id="izm-109-2025-cl47-st1292"></a>Instalisani kapacitet
 
-<a id="izm-109-2025-cl47-st1295"></a>ha
+<a id="izm-109-2025-cl47-st1293"></a>ha
 
-<a id="izm-109-2025-cl47-st1296"></a>3.519,28
+<a id="izm-109-2025-cl47-st1294"></a>3.663,57
 
-<a id="izm-109-2025-cl47-st1297"></a>2.
+<a id="izm-109-2025-cl47-st1295"></a>2.
 
-<a id="izm-109-2025-cl47-st1298"></a>Angažovani kapacitet
+<a id="izm-109-2025-cl47-st1296"></a>Angažovani kapacitet
 
-<a id="izm-109-2025-cl47-st1299"></a>ako obveznik naknade ima merni uređaj
+<a id="izm-109-2025-cl47-st1297"></a>ako obveznik naknade ima merni uređaj
 
-<a id="izm-109-2025-cl47-st1300"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1298"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1301"></a>261,38
+<a id="izm-109-2025-cl47-st1299"></a>272,10
 
-<a id="izm-109-2025-cl47-st1302"></a>ako obveznik naknade nema merni uređaj
+<a id="izm-109-2025-cl47-st1300"></a>ako obveznik naknade nema merni uređaj
 
-<a id="izm-109-2025-cl47-st1303"></a>ha
+<a id="izm-109-2025-cl47-st1301"></a>ha
 
-<a id="izm-109-2025-cl47-st1304"></a>442,41
+<a id="izm-109-2025-cl47-st1302"></a>460,55
 
 - 2) Naknada za korišćenje objekata regionalnih sistema za navodnjavanje i drugih vodnih objekata za snabdevanje vodom industrije, ribnjaka i drugih korisnika
 
-<a id="izm-109-2025-cl47-st1305"></a>Tabela 19
+<a id="izm-109-2025-cl47-st1303"></a>Tabela 19
 
-<a id="izm-109-2025-cl47-st1306"></a>Redni broj
+<a id="izm-109-2025-cl47-st1304"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st1307"></a>Korišćenje vodnog objekta
+<a id="izm-109-2025-cl47-st1305"></a>Korišćenje vodnog objekta
 
-<a id="izm-109-2025-cl47-st1308"></a>Osnovica
+<a id="izm-109-2025-cl47-st1306"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1309"></a>Visina naknade
+<a id="izm-109-2025-cl47-st1307"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st1310"></a>dinara
+<a id="izm-109-2025-cl47-st1308"></a>dinara
 
-<a id="izm-109-2025-cl47-st1311"></a>1.
+<a id="izm-109-2025-cl47-st1309"></a>1.
 
-<a id="izm-109-2025-cl47-st1312"></a>Instalisani kapacitet
+<a id="izm-109-2025-cl47-st1310"></a>Instalisani kapacitet
 
-<a id="izm-109-2025-cl47-st1313"></a>za snabdevanje vodom industrije
+<a id="izm-109-2025-cl47-st1311"></a>za snabdevanje vodom industrije
 
-<a id="izm-109-2025-cl47-st1314"></a>za svaki l/s instalisanog kapaciteta
+<a id="izm-109-2025-cl47-st1312"></a>za svaki l/s instalisanog kapaciteta
 
-<a id="izm-109-2025-cl47-st1315"></a>683,76
+<a id="izm-109-2025-cl47-st1313"></a>711,79
 
-<a id="izm-109-2025-cl47-st1316"></a>za snabdevanje vodom ribnjaka i drugih korisnika
+<a id="izm-109-2025-cl47-st1314"></a>za snabdevanje vodom ribnjaka i drugih korisnika
 
-<a id="izm-109-2025-cl47-st1317"></a>ha
+<a id="izm-109-2025-cl47-st1315"></a>ha
 
-<a id="izm-109-2025-cl47-st1318"></a>20.713,75
+<a id="izm-109-2025-cl47-st1316"></a>21.563,01
 
-<a id="izm-109-2025-cl47-st1319"></a>2.
+<a id="izm-109-2025-cl47-st1317"></a>2.
 
-<a id="izm-109-2025-cl47-st1320"></a>Angažovani kapacitet
+<a id="izm-109-2025-cl47-st1318"></a>Angažovani kapacitet
 
-<a id="izm-109-2025-cl47-st1321"></a>za snabdevanje vodom industrije
+<a id="izm-109-2025-cl47-st1319"></a>za snabdevanje vodom industrije
 
-<a id="izm-109-2025-cl47-st1322"></a>ako obveznik naknade ima merni uređaj
+<a id="izm-109-2025-cl47-st1320"></a>ako obveznik naknade ima merni uređaj
 
-<a id="izm-109-2025-cl47-st1323"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1321"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1324"></a>1.413,35
+<a id="izm-109-2025-cl47-st1322"></a>1.471,30
 
-<a id="izm-109-2025-cl47-st1325"></a>ako obveznik naknade nema merni uređaj
+<a id="izm-109-2025-cl47-st1323"></a>ako obveznik naknade nema merni uređaj
 
-<a id="izm-109-2025-cl47-st1326"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1324"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1327"></a>1.413,35
+<a id="izm-109-2025-cl47-st1325"></a>1.471,30
 
-<a id="izm-109-2025-cl47-st1328"></a>za snabdevanje vodom ribnjaka i drugih korisnika
+<a id="izm-109-2025-cl47-st1326"></a>za snabdevanje vodom ribnjaka i drugih korisnika
 
-<a id="izm-109-2025-cl47-st1329"></a>ako obveznik naknade ima merni uređaj
+<a id="izm-109-2025-cl47-st1327"></a>ako obveznik naknade ima merni uređaj
 
-<a id="izm-109-2025-cl47-st1330"></a>1.000 m³
+<a id="izm-109-2025-cl47-st1328"></a>1.000 m³
 
-<a id="izm-109-2025-cl47-st1331"></a>723,96
+<a id="izm-109-2025-cl47-st1329"></a>753,64
 
-<a id="izm-109-2025-cl47-st1332"></a>ako obveznik naknade nema merni uređaj
+<a id="izm-109-2025-cl47-st1330"></a>ako obveznik naknade nema merni uređaj
 
-<a id="izm-109-2025-cl47-st1333"></a>ha
+<a id="izm-109-2025-cl47-st1331"></a>ha
 
-<a id="izm-109-2025-cl47-st1334"></a>7.239,75
+<a id="izm-109-2025-cl47-st1332"></a>7.536,58
 
 - 3) Naknada za korišćenje akumulacija i kanala koji nisu ribolovne vode
 
-<a id="izm-109-2025-cl47-st1335"></a>Tabela 20
+<a id="izm-109-2025-cl47-st1333"></a>Tabela 20
 
-<a id="izm-109-2025-cl47-st1336"></a>Redni broj
+<a id="izm-109-2025-cl47-st1334"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st1337"></a>Visina naknade pri normalnom nivou vode u akumulaciji, odnosno kanalu
+<a id="izm-109-2025-cl47-st1335"></a>Visina naknade pri normalnom nivou vode u akumulaciji, odnosno kanalu
 
-<a id="izm-109-2025-cl47-st1338"></a>Osnovica
+<a id="izm-109-2025-cl47-st1336"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1339"></a>Visina naknade
+<a id="izm-109-2025-cl47-st1337"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st1340"></a>dinara
+<a id="izm-109-2025-cl47-st1338"></a>dinara
 
-<a id="izm-109-2025-cl47-st1341"></a>na teritoriji AP Vojvodine
+<a id="izm-109-2025-cl47-st1339"></a>na teritoriji AP Vojvodine
 
-<a id="izm-109-2025-cl47-st1342"></a>1.
+<a id="izm-109-2025-cl47-st1340"></a>1.
 
-<a id="izm-109-2025-cl47-st1343"></a>za uzgoj ribe
+<a id="izm-109-2025-cl47-st1341"></a>za uzgoj ribe
 
-<a id="izm-109-2025-cl47-st1344"></a>ha površine vodnog ogledala
+<a id="izm-109-2025-cl47-st1342"></a>ha površine vodnog ogledala
 
-<a id="izm-109-2025-cl47-st1345"></a>14.883,20
+<a id="izm-109-2025-cl47-st1343"></a>15.493,41
 
-<a id="izm-109-2025-cl47-st1346"></a>2.
+<a id="izm-109-2025-cl47-st1344"></a>2.
 
-<a id="izm-109-2025-cl47-st1347"></a>za sportski ribolov
+<a id="izm-109-2025-cl47-st1345"></a>za sportski ribolov
 
-<a id="izm-109-2025-cl47-st1348"></a>7.441,58
+<a id="izm-109-2025-cl47-st1346"></a>7.746,68
 
-<a id="izm-109-2025-cl47-st1349"></a>VISINA NAKNADE ZA ISPUŠTENU VODU
+<a id="izm-109-2025-cl47-st1347"></a>VISINA NAKNADE ZA ISPUŠTENU VODU
 
-<a id="izm-109-2025-cl47-st1350"></a>Tabela 21
+<a id="izm-109-2025-cl47-st1348"></a>Tabela 21
 
-<a id="izm-109-2025-cl47-st1351"></a>Redni broj
+<a id="izm-109-2025-cl47-st1349"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st1352"></a>Vrsta otpadne vode
+<a id="izm-109-2025-cl47-st1350"></a>Vrsta otpadne vode
 
-<a id="izm-109-2025-cl47-st1353"></a>Osnovica
+<a id="izm-109-2025-cl47-st1351"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1354"></a>Visina naknade u dinarima
+<a id="izm-109-2025-cl47-st1352"></a>Visina naknade u dinarima
 
-<a id="izm-109-2025-cl47-st1355"></a>1.
+<a id="izm-109-2025-cl47-st1353"></a>1.
 
-<a id="izm-109-2025-cl47-st1356"></a>Otpadne vode iz procesa proizvodnje, prerade i prometa nafte i naftnih derivata, crne metalurgije, obojene metalurgije, tekstilne industrije, hemijske industrije, industrije papira, celuloze, kože i tekstila, svinjogojskih farmi, klanične industrije i servisa vozila i mašina
+<a id="izm-109-2025-cl47-st1354"></a>Otpadne vode iz procesa proizvodnje, prerade i prometa nafte i naftnih derivata, crne metalurgije, obojene metalurgije, tekstilne industrije, hemijske industrije, industrije papira, celuloze, kože i tekstila, svinjogojskih farmi, klanične industrije i servisa vozila i mašina
 
-<a id="izm-109-2025-cl47-st1357"></a>m³
+<a id="izm-109-2025-cl47-st1355"></a>m³
 
-<a id="izm-109-2025-cl47-st1358"></a>6,2738
+<a id="izm-109-2025-cl47-st1356"></a>6,5310
 
-<a id="izm-109-2025-cl47-st1359"></a>2.
+<a id="izm-109-2025-cl47-st1357"></a>2.
 
-<a id="izm-109-2025-cl47-st1360"></a>Otpadne vode iz brodogradnje, elektroindustrije, industrije gume, termoelektrana sa recirkulacijom, prehrambene industrije, metaloprerađivačke i građevinske industrije
+<a id="izm-109-2025-cl47-st1358"></a>Otpadne vode iz brodogradnje, elektroindustrije, industrije gume, termoelektrana sa recirkulacijom, prehrambene industrije, metaloprerađivačke i građevinske industrije
 
-<a id="izm-109-2025-cl47-st1361"></a>m³
+<a id="izm-109-2025-cl47-st1359"></a>m³
 
-<a id="izm-109-2025-cl47-st1362"></a>3,6656
+<a id="izm-109-2025-cl47-st1360"></a>3,8159
 
-<a id="izm-109-2025-cl47-st1363"></a>3.
+<a id="izm-109-2025-cl47-st1361"></a>3.
 
-<a id="izm-109-2025-cl47-st1364"></a>Otpadne vode iz drvne i drvnoprerađivačke industrije, proizvodnje i prerade nemetala, proizvodnje i prerade građevinskih materijala i prerade duvana
+<a id="izm-109-2025-cl47-st1362"></a>Otpadne vode iz drvne i drvnoprerađivačke industrije, proizvodnje i prerade nemetala, proizvodnje i prerade građevinskih materijala i prerade duvana
 
-<a id="izm-109-2025-cl47-st1365"></a>m³
+<a id="izm-109-2025-cl47-st1363"></a>m³
 
-<a id="izm-109-2025-cl47-st1366"></a>3,5171
+<a id="izm-109-2025-cl47-st1364"></a>3,6613
 
-<a id="izm-109-2025-cl47-st1367"></a>4.
+<a id="izm-109-2025-cl47-st1365"></a>4.
 
-<a id="izm-109-2025-cl47-st1368"></a>Komunalne otpadne vode koje se sakupljaju u sistemima javne kanalizacije
+<a id="izm-109-2025-cl47-st1366"></a>Komunalne otpadne vode koje se sakupljaju u sistemima javne kanalizacije
 
-<a id="izm-109-2025-cl47-st1369"></a>m³
+<a id="izm-109-2025-cl47-st1367"></a>m³
 
-<a id="izm-109-2025-cl47-st1370"></a>0,2560
+<a id="izm-109-2025-cl47-st1368"></a>0,2665
 
-<a id="izm-109-2025-cl47-st1371"></a>5.
+<a id="izm-109-2025-cl47-st1369"></a>5.
 
-<a id="izm-109-2025-cl47-st1372"></a>Ostale vrste otpadnih voda
+<a id="izm-109-2025-cl47-st1370"></a>Ostale vrste otpadnih voda
 
-<a id="izm-109-2025-cl47-st1373"></a>m³
+<a id="izm-109-2025-cl47-st1371"></a>m³
 
-<a id="izm-109-2025-cl47-st1374"></a>1,7495
+<a id="izm-109-2025-cl47-st1372"></a>1,8212
 
-<a id="izm-109-2025-cl47-st1375"></a>6.
+<a id="izm-109-2025-cl47-st1373"></a>6.
 
-<a id="izm-109-2025-cl47-st1376"></a>Termoelektrane sa otvorenim – protočnim sistemom za hlađenje za svaki kilovat čas proizvedene električne energije i to 1,25% na cenu jednog kilovat časa
+<a id="izm-109-2025-cl47-st1374"></a>Termoelektrane sa otvorenim – protočnim sistemom za hlađenje za svaki kilovat čas proizvedene električne energije i to 1,25% na cenu jednog kilovat časa
 
-<a id="izm-109-2025-cl47-st1377"></a>kWh
+<a id="izm-109-2025-cl47-st1375"></a>kWh
 
-<a id="izm-109-2025-cl47-st1378"></a>4,7659
+<a id="izm-109-2025-cl47-st1376"></a>4,9613
 
-<a id="izm-109-2025-cl47-st1379"></a>Ako se otpadne vode pod rednim br. 1, 2, 3. i 5. iz ove tabele ispuštaju u javnu kanalizaciju obveznik plaćanja naknada za ispuštenu vodu plaća naknadu u visini određenoj za kategoriju kojoj pripada.
+<a id="izm-109-2025-cl47-st1377"></a>Ako se otpadne vode pod rednim br. 1, 2, 3. i 5. iz ove tabele ispuštaju u javnu kanalizaciju obveznik plaćanja naknada za ispuštenu vodu plaća naknadu u visini određenoj za kategoriju kojoj pripada.
 
-<a id="izm-109-2025-cl47-st1380"></a>Prilog 5
+<a id="izm-109-2025-cl47-st1378"></a>Prilog 5
 
-<a id="izm-109-2025-cl47-st1381"></a>VISINA NAKNADE ZA KORIŠĆENJE ZAŠTIĆENOG PODRUČJA
+<a id="izm-109-2025-cl47-st1379"></a>VISINA NAKNADE ZA KORIŠĆENJE ZAŠTIĆENOG PODRUČJA
 
-<a id="izm-109-2025-cl47-st1382"></a>Tabela 1. Visina naknade za korišćenje zaštićenog područja za obavljanje delatnosti, odnosno na drugi način korišćenje zaštićenog područja
+<a id="izm-109-2025-cl47-st1380"></a>Tabela 1. Visina naknade za korišćenje zaštićenog područja za obavljanje delatnosti, odnosno na drugi način korišćenje zaštićenog područja
 
-<a id="izm-109-2025-cl47-st1383"></a>Red. br.
+<a id="izm-109-2025-cl47-st1381"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1384"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1382"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1385"></a>Osnovica
+<a id="izm-109-2025-cl47-st1383"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1386"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1384"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1387"></a>najviši iznos naknade
+<a id="izm-109-2025-cl47-st1385"></a>najviši iznos naknade
 
-<a id="izm-109-2025-cl47-st1388"></a>1.
+<a id="izm-109-2025-cl47-st1386"></a>1.
 
-<a id="izm-109-2025-cl47-st1389"></a>Obavljanje delatnosti turističkih agencija, pružaoci nautičkoturističkih, lovnoturističkih i vazduhoplovnih usluga
+<a id="izm-109-2025-cl47-st1387"></a>Obavljanje delatnosti turističkih agencija, pružaoci nautičkoturističkih, lovnoturističkih i vazduhoplovnih usluga
 
-<a id="izm-109-2025-cl47-st1390"></a>1.1.
+<a id="izm-109-2025-cl47-st1388"></a>1.1.
 
-<a id="izm-109-2025-cl47-st1391"></a>Objekat, odnosno deo objekta agencija i pružaoca usluga (Turističke agencije, pružaoci nautičkoturističkih, vazduhoplovnih i lovnoturističkih usluga sa sedištem, ogrankom ili posebnim prostorom za obavljanje delatnosti na zaštićenom području) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1389"></a>Objekat, odnosno deo objekta agencija i pružaoca usluga (Turističke agencije, pružaoci nautičkoturističkih, vazduhoplovnih i lovnoturističkih usluga sa sedištem, ogrankom ili posebnim prostorom za obavljanje delatnosti na zaštićenom području) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1392"></a>objekat po sedištu ili dr. registrovanoj jedinici
+<a id="izm-109-2025-cl47-st1390"></a>objekat po sedištu ili dr. registrovanoj jedinici
 
-<a id="izm-109-2025-cl47-st1393"></a>12.149
+<a id="izm-109-2025-cl47-st1391"></a>12.647
 
-<a id="izm-109-2025-cl47-st1394"></a>1.2.
+<a id="izm-109-2025-cl47-st1392"></a>1.2.
 
-<a id="izm-109-2025-cl47-st1395"></a>Marine i sidrišta (godišnja naknada)
+<a id="izm-109-2025-cl47-st1393"></a>Marine i sidrišta (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1396"></a>objekat
+<a id="izm-109-2025-cl47-st1394"></a>objekat
 
-<a id="izm-109-2025-cl47-st1397"></a>12.149
+<a id="izm-109-2025-cl47-st1395"></a>12.647
 
-<a id="izm-109-2025-cl47-st1398"></a>1.3.
+<a id="izm-109-2025-cl47-st1396"></a>1.3.
 
-<a id="izm-109-2025-cl47-st1399"></a>Izletničko plovni objekti za panoramsko razgledanje, katamarani, gliseri i drugi plovni objekti preko 9 m za sopstvene potrebe (godišnja naknada)
+<a id="izm-109-2025-cl47-st1397"></a>Izletničko plovni objekti za panoramsko razgledanje, katamarani, gliseri i drugi plovni objekti preko 9 m za sopstvene potrebe (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1400"></a>plovni objekat
+<a id="izm-109-2025-cl47-st1398"></a>plovni objekat
 
-<a id="izm-109-2025-cl47-st1401"></a>36.446
+<a id="izm-109-2025-cl47-st1399"></a>37.940
 
-<a id="izm-109-2025-cl47-st1402"></a>1.4.
+<a id="izm-109-2025-cl47-st1400"></a>1.4.
 
-<a id="izm-109-2025-cl47-st1403"></a>Katamarani i gliseri i drugi plovni objekti do 9 m za sopstvene potrebe (godišnja naknada)
+<a id="izm-109-2025-cl47-st1401"></a>Katamarani i gliseri i drugi plovni objekti do 9 m za sopstvene potrebe (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1404"></a>plovni objekat
+<a id="izm-109-2025-cl47-st1402"></a>plovni objekat
 
-<a id="izm-109-2025-cl47-st1405"></a>30.373
+<a id="izm-109-2025-cl47-st1403"></a>31.618
 
-<a id="izm-109-2025-cl47-st1406"></a>2.
+<a id="izm-109-2025-cl47-st1404"></a>2.
 
-<a id="izm-109-2025-cl47-st1407"></a>Postavljanje ugostiteljskih objekata za usluge smeštaja, ishrane i pića
+<a id="izm-109-2025-cl47-st1405"></a>Postavljanje ugostiteljskih objekata za usluge smeštaja, ishrane i pića
 
-<a id="izm-109-2025-cl47-st1408"></a>2.1.
+<a id="izm-109-2025-cl47-st1406"></a>2.1.
 
-<a id="izm-109-2025-cl47-st1409"></a>Hoteli, moteli, turistička naselja (godišnja naknada)
+<a id="izm-109-2025-cl47-st1407"></a>Hoteli, moteli, turistička naselja (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1410"></a>ležaj
+<a id="izm-109-2025-cl47-st1408"></a>ležaj
 
-<a id="izm-109-2025-cl47-st1411"></a>1.458
+<a id="izm-109-2025-cl47-st1409"></a>1.518
 
-<a id="izm-109-2025-cl47-st1412"></a>2.2.
+<a id="izm-109-2025-cl47-st1410"></a>2.2.
 
-<a id="izm-109-2025-cl47-st1413"></a>Hosteli, pansioni i prenoćišta (godišnja naknada)
+<a id="izm-109-2025-cl47-st1411"></a>Hosteli, pansioni i prenoćišta (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1414"></a>ležaj
+<a id="izm-109-2025-cl47-st1412"></a>ležaj
 
-<a id="izm-109-2025-cl47-st1415"></a>1.403
+<a id="izm-109-2025-cl47-st1413"></a>1.461
 
-<a id="izm-109-2025-cl47-st1416"></a>2.3.
+<a id="izm-109-2025-cl47-st1414"></a>2.3.
 
-<a id="izm-109-2025-cl47-st1417"></a>Odmarališta, planinarski domovi, lovnoturistički objekti za smeštaj, objekti domaće radinosti (godišnja naknada)
+<a id="izm-109-2025-cl47-st1415"></a>Odmarališta, planinarski domovi, lovnoturistički objekti za smeštaj, objekti domaće radinosti (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1418"></a>ležaj
+<a id="izm-109-2025-cl47-st1416"></a>ležaj
 
-<a id="izm-109-2025-cl47-st1419"></a>607
+<a id="izm-109-2025-cl47-st1417"></a>632
 
-<a id="izm-109-2025-cl47-st1420"></a>2.4.
+<a id="izm-109-2025-cl47-st1418"></a>2.4.
 
-<a id="izm-109-2025-cl47-st1421"></a>Hoteli i drugi ugostiteljski objekti, naučno-obrazovni i rekreativni centri – reprezentativni objekti (godišnja naknada)
+<a id="izm-109-2025-cl47-st1419"></a>Hoteli i drugi ugostiteljski objekti, naučno-obrazovni i rekreativni centri – reprezentativni objekti (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1422"></a>m²
+<a id="izm-109-2025-cl47-st1420"></a>m²
 
-<a id="izm-109-2025-cl47-st1423"></a>545
+<a id="izm-109-2025-cl47-st1421"></a>567
 
-<a id="izm-109-2025-cl47-st1424"></a>2.5.
+<a id="izm-109-2025-cl47-st1422"></a>2.5.
 
-<a id="izm-109-2025-cl47-st1425"></a>Kampovi (godišnja naknada)
+<a id="izm-109-2025-cl47-st1423"></a>Kampovi (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1426"></a>m²
+<a id="izm-109-2025-cl47-st1424"></a>m²
 
-<a id="izm-109-2025-cl47-st1427"></a>26
+<a id="izm-109-2025-cl47-st1425"></a>27
 
-<a id="izm-109-2025-cl47-st1428"></a>2.6.
+<a id="izm-109-2025-cl47-st1426"></a>2.6.
 
-<a id="izm-109-2025-cl47-st1429"></a>Stalni i stacionarni objekti za pružanje usluga ishrane i pića (restoran, kafana, bar,
+<a id="izm-109-2025-cl47-st1427"></a>Stalni i stacionarni objekti za pružanje usluga ishrane i pića (restoran, kafana, bar,
 
-<a id="izm-109-2025-cl47-st1430"></a>bife, objekat brze hrane, pečenjara i dr.) uključujući i površinu pripadajuće terase, odnosno bašte (godišnja naknada)
+<a id="izm-109-2025-cl47-st1428"></a>bife, objekat brze hrane, pečenjara i dr.) uključujući i površinu pripadajuće terase, odnosno bašte (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1431"></a>m²
+<a id="izm-109-2025-cl47-st1429"></a>m²
 
-<a id="izm-109-2025-cl47-st1432"></a>1.220
+<a id="izm-109-2025-cl47-st1430"></a>1.270
 
-<a id="izm-109-2025-cl47-st1433"></a>3.
+<a id="izm-109-2025-cl47-st1431"></a>3.
 
-<a id="izm-109-2025-cl47-st1434"></a>Postavljanje objekata za obavljanje trgovine, zanatstva, usluga i industrije
+<a id="izm-109-2025-cl47-st1432"></a>Postavljanje objekata za obavljanje trgovine, zanatstva, usluga i industrije
 
-<a id="izm-109-2025-cl47-st1435"></a>3.1.
+<a id="izm-109-2025-cl47-st1433"></a>3.1.
 
-<a id="izm-109-2025-cl47-st1436"></a>Postavljanje objekata za promet prehrambenih i drugih proizvoda (tekstil, kozmetička, sanitarna i hemijska sredstva za domaćinstvo i poljoprivredu, lekovi, semena i dr.) i pijačna prodaja prehrambenih proizvoda suvenira i druge robe
+<a id="izm-109-2025-cl47-st1434"></a>Postavljanje objekata za promet prehrambenih i drugih proizvoda (tekstil, kozmetička, sanitarna i hemijska sredstva za domaćinstvo i poljoprivredu, lekovi, semena i dr.) i pijačna prodaja prehrambenih proizvoda suvenira i druge robe
 
-<a id="izm-109-2025-cl47-st1437"></a>3.1.1.
+<a id="izm-109-2025-cl47-st1435"></a>3.1.1.
 
-<a id="izm-109-2025-cl47-st1438"></a>Prodajni objekti mešovite specijalizovane robe (godišnja naknada)
+<a id="izm-109-2025-cl47-st1436"></a>Prodajni objekti mešovite specijalizovane robe (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1439"></a>m²
+<a id="izm-109-2025-cl47-st1437"></a>m²
 
-<a id="izm-109-2025-cl47-st1440"></a>789
+<a id="izm-109-2025-cl47-st1438"></a>821
 
-<a id="izm-109-2025-cl47-st1441"></a>3.1.2.
+<a id="izm-109-2025-cl47-st1439"></a>3.1.2.
 
-<a id="izm-109-2025-cl47-st1442"></a>Kiosci za prodaju štampe, duvana i sl. robe (godišnja naknada)
+<a id="izm-109-2025-cl47-st1440"></a>Kiosci za prodaju štampe, duvana i sl. robe (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1443"></a>objekat
+<a id="izm-109-2025-cl47-st1441"></a>objekat
 
-<a id="izm-109-2025-cl47-st1444"></a>5.467
+<a id="izm-109-2025-cl47-st1442"></a>5.691
 
-<a id="izm-109-2025-cl47-st1445"></a>3.1.3.
+<a id="izm-109-2025-cl47-st1443"></a>3.1.3.
 
-<a id="izm-109-2025-cl47-st1446"></a>Stanice za otkup poljoprivrednih proizvoda,
+<a id="izm-109-2025-cl47-st1444"></a>Stanice za otkup poljoprivrednih proizvoda,
 
-<a id="izm-109-2025-cl47-st1447"></a>stoke, gljiva i šumskih plodova (godišnja naknada)
+<a id="izm-109-2025-cl47-st1445"></a>stoke, gljiva i šumskih plodova (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1448"></a>objekat, otkupno
+<a id="izm-109-2025-cl47-st1446"></a>objekat, otkupno
 
-<a id="izm-109-2025-cl47-st1449"></a>mesto
+<a id="izm-109-2025-cl47-st1447"></a>mesto
 
-<a id="izm-109-2025-cl47-st1450"></a>7.897
+<a id="izm-109-2025-cl47-st1448"></a>8.221
 
-<a id="izm-109-2025-cl47-st1451"></a>3.1.4.
+<a id="izm-109-2025-cl47-st1449"></a>3.1.4.
 
-<a id="izm-109-2025-cl47-st1452"></a>Suvenirnice (godišnja naknada)
+<a id="izm-109-2025-cl47-st1450"></a>Suvenirnice (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1453"></a>Površina prodajnog prostora u m²
+<a id="izm-109-2025-cl47-st1451"></a>Površina prodajnog prostora u m²
 
-<a id="izm-109-2025-cl47-st1454"></a>303
+<a id="izm-109-2025-cl47-st1452"></a>315
 
-<a id="izm-109-2025-cl47-st1455"></a>3.1.5.
+<a id="izm-109-2025-cl47-st1453"></a>3.1.5.
 
-<a id="izm-109-2025-cl47-st1456"></a>Banke, pošte i menjačnice (godišnja naknada)
+<a id="izm-109-2025-cl47-st1454"></a>Banke, pošte i menjačnice (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1457"></a>m²
+<a id="izm-109-2025-cl47-st1455"></a>m²
 
-<a id="izm-109-2025-cl47-st1458"></a>363
+<a id="izm-109-2025-cl47-st1456"></a>378
 
-<a id="izm-109-2025-cl47-st1459"></a>3.1.6.
+<a id="izm-109-2025-cl47-st1457"></a>3.1.6.
 
-<a id="izm-109-2025-cl47-st1460"></a>Pokretne tezge za prodaju raznih roba (dnevna naknada)
+<a id="izm-109-2025-cl47-st1458"></a>Pokretne tezge za prodaju raznih roba (dnevna naknada)
 
-<a id="izm-109-2025-cl47-st1461"></a>m²
+<a id="izm-109-2025-cl47-st1459"></a>m²
 
-<a id="izm-109-2025-cl47-st1462"></a>401
+<a id="izm-109-2025-cl47-st1460"></a>417
 
-<a id="izm-109-2025-cl47-st1463"></a>3.2.
+<a id="izm-109-2025-cl47-st1461"></a>3.2.
 
-<a id="izm-109-2025-cl47-st1464"></a>Postavljanje objekata za promet građevinskog materijala, rezane građe, mašina i opreme, automobila, veštačkih đubriva, otkup, skladištenje, čuvanje poljoprivrednih proizvoda i dr.
+<a id="izm-109-2025-cl47-st1462"></a>Postavljanje objekata za promet građevinskog materijala, rezane građe, mašina i opreme, automobila, veštačkih đubriva, otkup, skladištenje, čuvanje poljoprivrednih proizvoda i dr.
 
-<a id="izm-109-2025-cl47-st1465"></a>3.2.1.
+<a id="izm-109-2025-cl47-st1463"></a>3.2.1.
 
-<a id="izm-109-2025-cl47-st1466"></a>Stovarišta, hladnjače, silosi, sušare i magacini (godišnja naknada)
+<a id="izm-109-2025-cl47-st1464"></a>Stovarišta, hladnjače, silosi, sušare i magacini (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1467"></a>m²
+<a id="izm-109-2025-cl47-st1465"></a>m²
 
-<a id="izm-109-2025-cl47-st1468"></a>303
+<a id="izm-109-2025-cl47-st1466"></a>315
 
-<a id="izm-109-2025-cl47-st1469"></a>3.2.2.
+<a id="izm-109-2025-cl47-st1467"></a>3.2.2.
 
-<a id="izm-109-2025-cl47-st1470"></a>Prodajni objekat građevinskog materijala,
+<a id="izm-109-2025-cl47-st1468"></a>Prodajni objekat građevinskog materijala,
 
-<a id="izm-109-2025-cl47-st1471"></a>mašina, opreme, automobila i dr. (godišnja naknada)
+<a id="izm-109-2025-cl47-st1469"></a>mašina, opreme, automobila i dr. (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1472"></a>m² površine objekta
+<a id="izm-109-2025-cl47-st1470"></a>m² površine objekta
 
-<a id="izm-109-2025-cl47-st1473"></a>363
+<a id="izm-109-2025-cl47-st1471"></a>378
 
-<a id="izm-109-2025-cl47-st1474"></a>3.3.
+<a id="izm-109-2025-cl47-st1472"></a>3.3.
 
-<a id="izm-109-2025-cl47-st1475"></a>Postavljanje objekata za obavljanje zanatskih i servisnih uslužnih poslova (popravka i održavanje mašina, motornih vozila, popravka aparata, uređaja, skijaške i druge opreme i dr.)
+<a id="izm-109-2025-cl47-st1473"></a>Postavljanje objekata za obavljanje zanatskih i servisnih uslužnih poslova (popravka i održavanje mašina, motornih vozila, popravka aparata, uređaja, skijaške i druge opreme i dr.)
 
-<a id="izm-109-2025-cl47-st1476"></a>3.3.1.
+<a id="izm-109-2025-cl47-st1474"></a>3.3.1.
 
-<a id="izm-109-2025-cl47-st1477"></a>Zanatske i servisne radnje (godišnja naknada)
+<a id="izm-109-2025-cl47-st1475"></a>Zanatske i servisne radnje (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1478"></a>m² površine objekta
+<a id="izm-109-2025-cl47-st1476"></a>m² površine objekta
 
-<a id="izm-109-2025-cl47-st1479"></a>303
+<a id="izm-109-2025-cl47-st1477"></a>315
 
-<a id="izm-109-2025-cl47-st1480"></a>3.3.2.
+<a id="izm-109-2025-cl47-st1478"></a>3.3.2.
 
-<a id="izm-109-2025-cl47-st1481"></a>Pumpe za tečna goriva i gas (godišnja naknada)
+<a id="izm-109-2025-cl47-st1479"></a>Pumpe za tečna goriva i gas (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1482"></a>m²
+<a id="izm-109-2025-cl47-st1480"></a>m²
 
-<a id="izm-109-2025-cl47-st1483"></a>4.253
+<a id="izm-109-2025-cl47-st1481"></a>4.427
 
-<a id="izm-109-2025-cl47-st1484"></a>3.3.3.
+<a id="izm-109-2025-cl47-st1482"></a>3.3.3.
 
-<a id="izm-109-2025-cl47-st1485"></a>Krečane i ćumurane (godišnja naknada)
+<a id="izm-109-2025-cl47-st1483"></a>Krečane i ćumurane (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1486"></a>m²
+<a id="izm-109-2025-cl47-st1484"></a>m²
 
-<a id="izm-109-2025-cl47-st1487"></a>545
+<a id="izm-109-2025-cl47-st1485"></a>567
 
-<a id="izm-109-2025-cl47-st1488"></a>3.4.
+<a id="izm-109-2025-cl47-st1486"></a>3.4.
 
-<a id="izm-109-2025-cl47-st1489"></a>Postavljanje objekata za obavljanje ostalih uslužnih poslova
+<a id="izm-109-2025-cl47-st1487"></a>Postavljanje objekata za obavljanje ostalih uslužnih poslova
 
-<a id="izm-109-2025-cl47-st1490"></a>3.4.1.
+<a id="izm-109-2025-cl47-st1488"></a>3.4.1.
 
-<a id="izm-109-2025-cl47-st1491"></a>Radnje za iznajmljivanje sportske opreme, škole skijanja, tenisa, fudbala, jahanja i dr. (godišnja naknada)
+<a id="izm-109-2025-cl47-st1489"></a>Radnje za iznajmljivanje sportske opreme, škole skijanja, tenisa, fudbala, jahanja i dr. (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1492"></a>m²
+<a id="izm-109-2025-cl47-st1490"></a>m²
 
-<a id="izm-109-2025-cl47-st1493"></a>363
+<a id="izm-109-2025-cl47-st1491"></a>378
 
-<a id="izm-109-2025-cl47-st1494"></a>3.4.2.
+<a id="izm-109-2025-cl47-st1492"></a>3.4.2.
 
-<a id="izm-109-2025-cl47-st1495"></a>Frizerske radnje, kozmetičarske, fotografske i slične (godišnja naknada)
+<a id="izm-109-2025-cl47-st1493"></a>Frizerske radnje, kozmetičarske, fotografske i slične (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1496"></a>m²
+<a id="izm-109-2025-cl47-st1494"></a>m²
 
-<a id="izm-109-2025-cl47-st1497"></a>363
+<a id="izm-109-2025-cl47-st1495"></a>378
 
-<a id="izm-109-2025-cl47-st1498"></a>3.4.3.
+<a id="izm-109-2025-cl47-st1496"></a>3.4.3.
 
-<a id="izm-109-2025-cl47-st1499"></a>Stalni i pokretni objekti za zabavu (video igre, zabavni parkovi, autodromi i sl.) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1497"></a>Stalni i pokretni objekti za zabavu (video igre, zabavni parkovi, autodromi i sl.) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1500"></a>m² površine objekta
+<a id="izm-109-2025-cl47-st1498"></a>m² površine objekta
 
-<a id="izm-109-2025-cl47-st1501"></a>363
+<a id="izm-109-2025-cl47-st1499"></a>378
 
-<a id="izm-109-2025-cl47-st1502"></a>3.4.4.
+<a id="izm-109-2025-cl47-st1500"></a>3.4.4.
 
-<a id="izm-109-2025-cl47-st1503"></a>Kladionice i kockarnice (godišnja naknada)
+<a id="izm-109-2025-cl47-st1501"></a>Kladionice i kockarnice (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1504"></a>objekat
+<a id="izm-109-2025-cl47-st1502"></a>objekat
 
-<a id="izm-109-2025-cl47-st1505"></a>91.117
+<a id="izm-109-2025-cl47-st1503"></a>94.853
 
-<a id="izm-109-2025-cl47-st1506"></a>3.5.
+<a id="izm-109-2025-cl47-st1504"></a>3.5.
 
-<a id="izm-109-2025-cl47-st1507"></a>Postavljanje objekata za obavljanje zanatsko-industrijske i industrijske delatnosti (rezanje i obrada drveta, briketiranje, asfaltne baze i druga proizvodnja građevinskih materijala, mlinovi za žito, pakovanje i prerada ambalažnog otpada, prerada poljoprivrednih proizvoda, prehrambena i druga industrijska proizvodnja)
+<a id="izm-109-2025-cl47-st1505"></a>Postavljanje objekata za obavljanje zanatsko-industrijske i industrijske delatnosti (rezanje i obrada drveta, briketiranje, asfaltne baze i druga proizvodnja građevinskih materijala, mlinovi za žito, pakovanje i prerada ambalažnog otpada, prerada poljoprivrednih proizvoda, prehrambena i druga industrijska proizvodnja)
 
-<a id="izm-109-2025-cl47-st1508"></a>3.5.1.
+<a id="izm-109-2025-cl47-st1506"></a>3.5.1.
 
-<a id="izm-109-2025-cl47-st1509"></a>Zanatska delatnost (godišnja naknada)
+<a id="izm-109-2025-cl47-st1507"></a>Zanatska delatnost (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1510"></a>m²
+<a id="izm-109-2025-cl47-st1508"></a>m²
 
-<a id="izm-109-2025-cl47-st1511"></a>456
+<a id="izm-109-2025-cl47-st1509"></a>475
 
-<a id="izm-109-2025-cl47-st1512"></a>3.5.2
+<a id="izm-109-2025-cl47-st1510"></a>3.5.2
 
-<a id="izm-109-2025-cl47-st1513"></a>Industrijska delatnost (godišnja naknada)
+<a id="izm-109-2025-cl47-st1511"></a>Industrijska delatnost (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1514"></a>m²
+<a id="izm-109-2025-cl47-st1512"></a>m²
 
-<a id="izm-109-2025-cl47-st1515"></a>4.253
+<a id="izm-109-2025-cl47-st1513"></a>4.427
 
-<a id="izm-109-2025-cl47-st1516"></a>3.5.3.
+<a id="izm-109-2025-cl47-st1514"></a>3.5.3.
 
-<a id="izm-109-2025-cl47-st1517"></a>Korišćenje zemljišta postavljanjem mašine za rezanje građe (banseka) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1515"></a>Korišćenje zemljišta postavljanjem mašine za rezanje građe (banseka) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1518"></a>po banseku
+<a id="izm-109-2025-cl47-st1516"></a>po banseku
 
-<a id="izm-109-2025-cl47-st1519"></a>63.781
+<a id="izm-109-2025-cl47-st1517"></a>66.396
 
-<a id="izm-109-2025-cl47-st1520"></a>3.5.4.
+<a id="izm-109-2025-cl47-st1518"></a>3.5.4.
 
-<a id="izm-109-2025-cl47-st1521"></a>Korišćenje zemljišta postavljanjem mašine za rezanje građe (brenta) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1519"></a>Korišćenje zemljišta postavljanjem mašine za rezanje građe (brenta) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1522"></a>po brentu
+<a id="izm-109-2025-cl47-st1520"></a>po brentu
 
-<a id="izm-109-2025-cl47-st1523"></a>– gater
+<a id="izm-109-2025-cl47-st1521"></a>– gater
 
-<a id="izm-109-2025-cl47-st1524"></a>121.488
+<a id="izm-109-2025-cl47-st1522"></a>126.469
 
-<a id="izm-109-2025-cl47-st1525"></a>4.
+<a id="izm-109-2025-cl47-st1523"></a>4.
 
-<a id="izm-109-2025-cl47-st1526"></a>Obavljanje delatnosti eksploatacije mineralnih sirovina
+<a id="izm-109-2025-cl47-st1524"></a>Obavljanje delatnosti eksploatacije mineralnih sirovina
 
-<a id="izm-109-2025-cl47-st1527"></a>4.1.
+<a id="izm-109-2025-cl47-st1525"></a>4.1.
 
-<a id="izm-109-2025-cl47-st1528"></a>Građevinski, tehnički i
+<a id="izm-109-2025-cl47-st1526"></a>Građevinski, tehnički i
 
-<a id="izm-109-2025-cl47-st1529"></a>ukrasni kamen (godišnja naknada)
+<a id="izm-109-2025-cl47-st1527"></a>ukrasni kamen (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1530"></a>m³
+<a id="izm-109-2025-cl47-st1528"></a>m³
 
-<a id="izm-109-2025-cl47-st1531"></a>244
+<a id="izm-109-2025-cl47-st1529"></a>254
 
-<a id="izm-109-2025-cl47-st1532"></a>4.2.
+<a id="izm-109-2025-cl47-st1530"></a>4.2.
 
-<a id="izm-109-2025-cl47-st1533"></a>Eksploatacija kamena laporca (godišnja naknada)
+<a id="izm-109-2025-cl47-st1531"></a>Eksploatacija kamena laporca (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1534"></a>m³
+<a id="izm-109-2025-cl47-st1532"></a>m³
 
-<a id="izm-109-2025-cl47-st1535"></a>122
+<a id="izm-109-2025-cl47-st1533"></a>127
 
-<a id="izm-109-2025-cl47-st1536"></a>4.3.
+<a id="izm-109-2025-cl47-st1534"></a>4.3.
 
-<a id="izm-109-2025-cl47-st1537"></a>Eksploatacija drugog kamena, peska, šljunka, gline i dr. (godišnja naknada)
+<a id="izm-109-2025-cl47-st1535"></a>Eksploatacija drugog kamena, peska, šljunka, gline i dr. (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1538"></a>m³
+<a id="izm-109-2025-cl47-st1536"></a>m³
 
-<a id="izm-109-2025-cl47-st1539"></a>146
+<a id="izm-109-2025-cl47-st1537"></a>152
 
-<a id="izm-109-2025-cl47-st1540"></a>4.4.
+<a id="izm-109-2025-cl47-st1538"></a>4.4.
 
-<a id="izm-109-2025-cl47-st1541"></a>Eksploatacija jalovine, otkrivke (godišnja naknada)
+<a id="izm-109-2025-cl47-st1539"></a>Eksploatacija jalovine, otkrivke (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1542"></a>m³
+<a id="izm-109-2025-cl47-st1540"></a>m³
 
-<a id="izm-109-2025-cl47-st1543"></a>122
+<a id="izm-109-2025-cl47-st1541"></a>127
 
-<a id="izm-109-2025-cl47-st1544"></a>4.5.
+<a id="izm-109-2025-cl47-st1542"></a>4.5.
 
-<a id="izm-109-2025-cl47-st1545"></a>Eksploatacija nafte (godišnja naknada)
+<a id="izm-109-2025-cl47-st1543"></a>Eksploatacija nafte (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1546"></a>m³
+<a id="izm-109-2025-cl47-st1544"></a>m³
 
-<a id="izm-109-2025-cl47-st1547"></a>19
+<a id="izm-109-2025-cl47-st1545"></a>20
 
-<a id="izm-109-2025-cl47-st1548"></a>4.6.
+<a id="izm-109-2025-cl47-st1546"></a>4.6.
 
-<a id="izm-109-2025-cl47-st1549"></a>Naftovod (godišnja naknada)
+<a id="izm-109-2025-cl47-st1547"></a>Naftovod (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1550"></a>m
+<a id="izm-109-2025-cl47-st1548"></a>m
 
-<a id="izm-109-2025-cl47-st1551"></a>128
+<a id="izm-109-2025-cl47-st1549"></a>133
 
-<a id="izm-109-2025-cl47-st1552"></a>5.
+<a id="izm-109-2025-cl47-st1550"></a>5.
 
-<a id="izm-109-2025-cl47-st1553"></a>Korišćenje voda i vodoprivreda
+<a id="izm-109-2025-cl47-st1551"></a>Korišćenje voda i vodoprivreda
 
-<a id="izm-109-2025-cl47-st1554"></a>5.1.
+<a id="izm-109-2025-cl47-st1552"></a>5.1.
 
-<a id="izm-109-2025-cl47-st1555"></a>Korišćenje peska i šljunka iz korita vodotoka, sprudova i napuštenih korita (godišnja naknada)
+<a id="izm-109-2025-cl47-st1553"></a>Korišćenje peska i šljunka iz korita vodotoka, sprudova i napuštenih korita (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1556"></a>m³
+<a id="izm-109-2025-cl47-st1554"></a>m³
 
-<a id="izm-109-2025-cl47-st1557"></a>122
+<a id="izm-109-2025-cl47-st1555"></a>127
 
-<a id="izm-109-2025-cl47-st1558"></a>5.2.
+<a id="izm-109-2025-cl47-st1556"></a>5.2.
 
-<a id="izm-109-2025-cl47-st1559"></a>Korišćenje objekata / postrojenja za
+<a id="izm-109-2025-cl47-st1557"></a>Korišćenje objekata / postrojenja za
 
-<a id="izm-109-2025-cl47-st1560"></a>flaširanje vode poreklom sa zaštićenog područja
+<a id="izm-109-2025-cl47-st1558"></a>flaširanje vode poreklom sa zaštićenog područja
 
-<a id="izm-109-2025-cl47-st1561"></a>l proizvedene vode
+<a id="izm-109-2025-cl47-st1559"></a>l proizvedene vode
 
-<a id="izm-109-2025-cl47-st1562"></a>1
+<a id="izm-109-2025-cl47-st1560"></a>1
 
-<a id="izm-109-2025-cl47-st1563"></a>5.3.
+<a id="izm-109-2025-cl47-st1561"></a>5.3.
 
-<a id="izm-109-2025-cl47-st1564"></a>Korišćenje termalnih i termomineralnih voda (godišnja naknada)
+<a id="izm-109-2025-cl47-st1562"></a>Korišćenje termalnih i termomineralnih voda (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1565"></a>m³
+<a id="izm-109-2025-cl47-st1563"></a>m³
 
-<a id="izm-109-2025-cl47-st1566"></a>1
+<a id="izm-109-2025-cl47-st1564"></a>1
 
-<a id="izm-109-2025-cl47-st1567"></a>5.4.
+<a id="izm-109-2025-cl47-st1565"></a>5.4.
 
-<a id="izm-109-2025-cl47-st1568"></a>Pastrmski ribnjak koji koristi vodu sa zaštićenog područja (godišnja naknada)
+<a id="izm-109-2025-cl47-st1566"></a>Pastrmski ribnjak koji koristi vodu sa zaštićenog područja (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1569"></a>površina ribnjaka u m²
+<a id="izm-109-2025-cl47-st1567"></a>površina ribnjaka u m²
 
-<a id="izm-109-2025-cl47-st1570"></a>48
+<a id="izm-109-2025-cl47-st1568"></a>50
 
-<a id="izm-109-2025-cl47-st1571"></a>5.6.
+<a id="izm-109-2025-cl47-st1569"></a>5.6.
 
-<a id="izm-109-2025-cl47-st1572"></a>Šaranski ribnjak koji koristi vodu sa zaštićenog područja (godišnja naknada)
+<a id="izm-109-2025-cl47-st1570"></a>Šaranski ribnjak koji koristi vodu sa zaštićenog područja (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1573"></a>površina ribnjaka u ha
+<a id="izm-109-2025-cl47-st1571"></a>površina ribnjaka u ha
 
-<a id="izm-109-2025-cl47-st1574"></a>1.215
+<a id="izm-109-2025-cl47-st1572"></a>1.265
 
-<a id="izm-109-2025-cl47-st1575"></a>5.7.
+<a id="izm-109-2025-cl47-st1573"></a>5.7.
 
-<a id="izm-109-2025-cl47-st1576"></a>Vodoprivredne akumulacije (godišnja naknada)
+<a id="izm-109-2025-cl47-st1574"></a>Vodoprivredne akumulacije (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1577"></a>ha
+<a id="izm-109-2025-cl47-st1575"></a>ha
 
-<a id="izm-109-2025-cl47-st1578"></a>4.373
+<a id="izm-109-2025-cl47-st1576"></a>4.552
 
-<a id="izm-109-2025-cl47-st1579"></a>5.8.
+<a id="izm-109-2025-cl47-st1577"></a>5.8.
 
-<a id="izm-109-2025-cl47-st1580"></a>Plovne kanalske mreže (godišnja naknada)
+<a id="izm-109-2025-cl47-st1578"></a>Plovne kanalske mreže (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1581"></a>m
+<a id="izm-109-2025-cl47-st1579"></a>m
 
-<a id="izm-109-2025-cl47-st1582"></a>182
+<a id="izm-109-2025-cl47-st1580"></a>189
 
-<a id="izm-109-2025-cl47-st1583"></a>5.9.
+<a id="izm-109-2025-cl47-st1581"></a>5.9.
 
-<a id="izm-109-2025-cl47-st1584"></a>Kanalske mreže za navodnjavanje i odvodnjavanje (godišnja naknada)
+<a id="izm-109-2025-cl47-st1582"></a>Kanalske mreže za navodnjavanje i odvodnjavanje (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1585"></a>m
+<a id="izm-109-2025-cl47-st1583"></a>m
 
-<a id="izm-109-2025-cl47-st1586"></a>73
+<a id="izm-109-2025-cl47-st1584"></a>76
 
-<a id="izm-109-2025-cl47-st1587"></a>6.
+<a id="izm-109-2025-cl47-st1585"></a>6.
 
-<a id="izm-109-2025-cl47-st1588"></a>Korišćenje zemljišta zaštićenog područja za obavljanje energetske delatnosti
+<a id="izm-109-2025-cl47-st1586"></a>Korišćenje zemljišta zaštićenog područja za obavljanje energetske delatnosti
 
-<a id="izm-109-2025-cl47-st1589"></a>6.1.
+<a id="izm-109-2025-cl47-st1587"></a>6.1.
 
-<a id="izm-109-2025-cl47-st1590"></a>Proizvodnja električne energije u hidroelektranama
+<a id="izm-109-2025-cl47-st1588"></a>Proizvodnja električne energije u hidroelektranama
 
-<a id="izm-109-2025-cl47-st1591"></a>6.1.1.
+<a id="izm-109-2025-cl47-st1589"></a>6.1.1.
 
-<a id="izm-109-2025-cl47-st1592"></a>vodoakumulacija hidroelektrana na zaštićenom području (godišnja naknada)
+<a id="izm-109-2025-cl47-st1590"></a>vodoakumulacija hidroelektrana na zaštićenom području (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1593"></a>ha
+<a id="izm-109-2025-cl47-st1591"></a>ha
 
-<a id="izm-109-2025-cl47-st1594"></a>4.373
+<a id="izm-109-2025-cl47-st1592"></a>4.552
 
-<a id="izm-109-2025-cl47-st1595"></a>6.1.2.
+<a id="izm-109-2025-cl47-st1593"></a>6.1.2.
 
-<a id="izm-109-2025-cl47-st1596"></a>Vodoakumulacije za veštačko osnežavanje (godišnja naknada)
+<a id="izm-109-2025-cl47-st1594"></a>Vodoakumulacije za veštačko osnežavanje (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1597"></a>m²
+<a id="izm-109-2025-cl47-st1595"></a>m²
 
-<a id="izm-109-2025-cl47-st1598"></a>60
+<a id="izm-109-2025-cl47-st1596"></a>62
 
-<a id="izm-109-2025-cl47-st1599"></a>6.1.3.
+<a id="izm-109-2025-cl47-st1597"></a>6.1.3.
 
-<a id="izm-109-2025-cl47-st1600"></a>Mini – hidroelektrane (godišnja naknada)
+<a id="izm-109-2025-cl47-st1598"></a>Mini – hidroelektrane (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1601"></a>objekat
+<a id="izm-109-2025-cl47-st1599"></a>objekat
 
-<a id="izm-109-2025-cl47-st1602"></a>182.232
+<a id="izm-109-2025-cl47-st1600"></a>189.704
 
-<a id="izm-109-2025-cl47-st1603"></a>6.2.1.
+<a id="izm-109-2025-cl47-st1601"></a>6.2.1.
 
-<a id="izm-109-2025-cl47-st1604"></a>Proizvodnja električne energije u vetroelektranama (godišnja naknada)
+<a id="izm-109-2025-cl47-st1602"></a>Proizvodnja električne energije u vetroelektranama (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1605"></a>objekat
+<a id="izm-109-2025-cl47-st1603"></a>objekat
 
-<a id="izm-109-2025-cl47-st1606"></a>242.977
+<a id="izm-109-2025-cl47-st1604"></a>252.939
 
-<a id="izm-109-2025-cl47-st1607"></a>6.2.2.
+<a id="izm-109-2025-cl47-st1605"></a>6.2.2.
 
-<a id="izm-109-2025-cl47-st1608"></a>Proizvodnja električne energije u ostalim elektranama (solarnim elektranama, elektranama na biogas i biomasu, geotermalne, geosolarne, na otpad) – (godišnja naknada)
+<a id="izm-109-2025-cl47-st1606"></a>Proizvodnja električne energije u ostalim elektranama (solarnim elektranama, elektranama na biogas i biomasu, geotermalne, geosolarne, na otpad) – (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1609"></a>objekat
+<a id="izm-109-2025-cl47-st1607"></a>objekat
 
-<a id="izm-109-2025-cl47-st1610"></a>182.232
+<a id="izm-109-2025-cl47-st1608"></a>189.704
 
-<a id="izm-109-2025-cl47-st1611"></a>6.3.
+<a id="izm-109-2025-cl47-st1609"></a>6.3.
 
-<a id="izm-109-2025-cl47-st1612"></a>Prenos i distribucija električne energije
+<a id="izm-109-2025-cl47-st1610"></a>Prenos i distribucija električne energije
 
-<a id="izm-109-2025-cl47-st1613"></a>6.3.1.
+<a id="izm-109-2025-cl47-st1611"></a>6.3.1.
 
-<a id="izm-109-2025-cl47-st1614"></a>Nadzemni elektroenergetski vod 400 kV, širina koridora 25 m (godišnja naknada)
+<a id="izm-109-2025-cl47-st1612"></a>Nadzemni elektroenergetski vod 400 kV, širina koridora 25 m (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1615"></a>m²
+<a id="izm-109-2025-cl47-st1613"></a>m²
 
-<a id="izm-109-2025-cl47-st1616"></a>48
+<a id="izm-109-2025-cl47-st1614"></a>50
 
-<a id="izm-109-2025-cl47-st1617"></a>6.3.2.
+<a id="izm-109-2025-cl47-st1615"></a>6.3.2.
 
-<a id="izm-109-2025-cl47-st1618"></a>Nadzemni elektroenergetski vod 220 kV, širina koridora 20 m (godišnja naknada)
+<a id="izm-109-2025-cl47-st1616"></a>Nadzemni elektroenergetski vod 220 kV, širina koridora 20 m (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1619"></a>m²
+<a id="izm-109-2025-cl47-st1617"></a>m²
 
-<a id="izm-109-2025-cl47-st1620"></a>48
+<a id="izm-109-2025-cl47-st1618"></a>50
 
-<a id="izm-109-2025-cl47-st1621"></a>6.3.3.
+<a id="izm-109-2025-cl47-st1619"></a>6.3.3.
 
-<a id="izm-109-2025-cl47-st1622"></a>Nadzemni elektroenergetski vod 110 kV, širina koridora 15 m (godišnja naknada)
+<a id="izm-109-2025-cl47-st1620"></a>Nadzemni elektroenergetski vod 110 kV, širina koridora 15 m (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1623"></a>m²
+<a id="izm-109-2025-cl47-st1621"></a>m²
 
-<a id="izm-109-2025-cl47-st1624"></a>55
+<a id="izm-109-2025-cl47-st1622"></a>57
 
-<a id="izm-109-2025-cl47-st1625"></a>6.3.4.
+<a id="izm-109-2025-cl47-st1623"></a>6.3.4.
 
-<a id="izm-109-2025-cl47-st1626"></a>Nadzemni elektroenergetski vod 35 kV, širina koridora 10 m (godišnja naknada)
+<a id="izm-109-2025-cl47-st1624"></a>Nadzemni elektroenergetski vod 35 kV, širina koridora 10 m (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1627"></a>m²
+<a id="izm-109-2025-cl47-st1625"></a>m²
 
-<a id="izm-109-2025-cl47-st1628"></a>48
+<a id="izm-109-2025-cl47-st1626"></a>50
 
-<a id="izm-109-2025-cl47-st1629"></a>6.3.5.
+<a id="izm-109-2025-cl47-st1627"></a>6.3.5.
 
-<a id="izm-109-2025-cl47-st1630"></a>Nadzemni elektroenergetski vod 20 ili 10 kV, širina koridora 5 m (godišnja naknada)
+<a id="izm-109-2025-cl47-st1628"></a>Nadzemni elektroenergetski vod 20 ili 10 kV, širina koridora 5 m (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1631"></a>m²
+<a id="izm-109-2025-cl47-st1629"></a>m²
 
-<a id="izm-109-2025-cl47-st1632"></a>48
+<a id="izm-109-2025-cl47-st1630"></a>50
 
-<a id="izm-109-2025-cl47-st1633"></a>6.3.6.
+<a id="izm-109-2025-cl47-st1631"></a>6.3.6.
 
-<a id="izm-109-2025-cl47-st1634"></a>Podzemni elektroenergetski vodovi – kablovi (godišnja naknada)
+<a id="izm-109-2025-cl47-st1632"></a>Podzemni elektroenergetski vodovi – kablovi (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1635"></a>m
+<a id="izm-109-2025-cl47-st1633"></a>m
 
-<a id="izm-109-2025-cl47-st1636"></a>104
+<a id="izm-109-2025-cl47-st1634"></a>108
 
-<a id="izm-109-2025-cl47-st1637"></a>6.3.7.
+<a id="izm-109-2025-cl47-st1635"></a>6.3.7.
 
-<a id="izm-109-2025-cl47-st1638"></a>Trafostanica višeg (ulaznog) napona 35 i 110 kV
+<a id="izm-109-2025-cl47-st1636"></a>Trafostanica višeg (ulaznog) napona 35 i 110 kV
 
-<a id="izm-109-2025-cl47-st1639"></a>m²
+<a id="izm-109-2025-cl47-st1637"></a>m²
 
-<a id="izm-109-2025-cl47-st1640"></a>486
+<a id="izm-109-2025-cl47-st1638"></a>506
 
-<a id="izm-109-2025-cl47-st1641"></a>6.3.8.
+<a id="izm-109-2025-cl47-st1639"></a>6.3.8.
 
-<a id="izm-109-2025-cl47-st1642"></a>MBTS 10 (20)/0,4 kV i stubna trafostanica (godišnja naknada)
+<a id="izm-109-2025-cl47-st1640"></a>MBTS 10 (20)/0,4 kV i stubna trafostanica (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1643"></a>objekat
+<a id="izm-109-2025-cl47-st1641"></a>objekat
 
-<a id="izm-109-2025-cl47-st1644"></a>1.701
+<a id="izm-109-2025-cl47-st1642"></a>1.771
 
-<a id="izm-109-2025-cl47-st1645"></a>6.3.9.
+<a id="izm-109-2025-cl47-st1643"></a>6.3.9.
 
-<a id="izm-109-2025-cl47-st1646"></a>Razvodno postrojenje (godišnja naknada)
+<a id="izm-109-2025-cl47-st1644"></a>Razvodno postrojenje (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1647"></a>m²
+<a id="izm-109-2025-cl47-st1645"></a>m²
 
-<a id="izm-109-2025-cl47-st1648"></a>290
+<a id="izm-109-2025-cl47-st1646"></a>302
 
-<a id="izm-109-2025-cl47-st1649"></a>6.4.
+<a id="izm-109-2025-cl47-st1647"></a>6.4.
 
-<a id="izm-109-2025-cl47-st1650"></a>Cevovodni transport vode i gasa
+<a id="izm-109-2025-cl47-st1648"></a>Cevovodni transport vode i gasa
 
-<a id="izm-109-2025-cl47-st1651"></a>6.4.1.
+<a id="izm-109-2025-cl47-st1649"></a>6.4.1.
 
-<a id="izm-109-2025-cl47-st1652"></a>Primarna mreža gasovoda (godišnja naknada)
+<a id="izm-109-2025-cl47-st1650"></a>Primarna mreža gasovoda (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1653"></a>m
+<a id="izm-109-2025-cl47-st1651"></a>m
 
-<a id="izm-109-2025-cl47-st1654"></a>122
+<a id="izm-109-2025-cl47-st1652"></a>127
 
-<a id="izm-109-2025-cl47-st1655"></a>6.4.2.
+<a id="izm-109-2025-cl47-st1653"></a>6.4.2.
 
-<a id="izm-109-2025-cl47-st1656"></a>transport vode iz i kroz zaštićeno područje (godišnja naknada)
+<a id="izm-109-2025-cl47-st1654"></a>transport vode iz i kroz zaštićeno područje (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1657"></a>m
+<a id="izm-109-2025-cl47-st1655"></a>m
 
-<a id="izm-109-2025-cl47-st1658"></a>425
+<a id="izm-109-2025-cl47-st1656"></a>442
 
-<a id="izm-109-2025-cl47-st1659"></a>6.5.
+<a id="izm-109-2025-cl47-st1657"></a>6.5.
 
-<a id="izm-109-2025-cl47-st1660"></a>Naftna postrojenja, crpne pumpe za naftu i gas
+<a id="izm-109-2025-cl47-st1658"></a>Naftna postrojenja, crpne pumpe za naftu i gas
 
-<a id="izm-109-2025-cl47-st1661"></a>6.5.1.
+<a id="izm-109-2025-cl47-st1659"></a>6.5.1.
 
-<a id="izm-109-2025-cl47-st1662"></a>Naftna postrojenja i crpna pumpa (mesečna naknada)
+<a id="izm-109-2025-cl47-st1660"></a>Naftna postrojenja i crpna pumpa (mesečna naknada)
 
-<a id="izm-109-2025-cl47-st1663"></a>m²
+<a id="izm-109-2025-cl47-st1661"></a>m²
 
-<a id="izm-109-2025-cl47-st1664"></a>244
+<a id="izm-109-2025-cl47-st1662"></a>254
 
-<a id="izm-109-2025-cl47-st1665"></a>7.
+<a id="izm-109-2025-cl47-st1663"></a>7.
 
-<a id="izm-109-2025-cl47-st1666"></a>Saobraćaj, transport, građevinarstvo i telekomunikacije
+<a id="izm-109-2025-cl47-st1664"></a>Saobraćaj, transport, građevinarstvo i telekomunikacije
 
-<a id="izm-109-2025-cl47-st1667"></a>7.1.
+<a id="izm-109-2025-cl47-st1665"></a>7.1.
 
-<a id="izm-109-2025-cl47-st1668"></a>Drumski saobraćaj i transport
+<a id="izm-109-2025-cl47-st1666"></a>Drumski saobraćaj i transport
 
-<a id="izm-109-2025-cl47-st1669"></a>7.1.1.
+<a id="izm-109-2025-cl47-st1667"></a>7.1.1.
 
-<a id="izm-109-2025-cl47-st1670"></a>Autoput (godišnja naknada)
+<a id="izm-109-2025-cl47-st1668"></a>Autoput (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1671"></a>km
+<a id="izm-109-2025-cl47-st1669"></a>km
 
-<a id="izm-109-2025-cl47-st1672"></a>91.117
+<a id="izm-109-2025-cl47-st1670"></a>94.853
 
-<a id="izm-109-2025-cl47-st1673"></a>7.1.2.
+<a id="izm-109-2025-cl47-st1671"></a>7.1.2.
 
-<a id="izm-109-2025-cl47-st1674"></a>Državni put I i II reda (godišnja naknada)
+<a id="izm-109-2025-cl47-st1672"></a>Državni put I i II reda (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1675"></a>km
+<a id="izm-109-2025-cl47-st1673"></a>km
 
-<a id="izm-109-2025-cl47-st1676"></a>60.744
+<a id="izm-109-2025-cl47-st1674"></a>63.235
 
-<a id="izm-109-2025-cl47-st1677"></a>7.1.3.
+<a id="izm-109-2025-cl47-st1675"></a>7.1.3.
 
-<a id="izm-109-2025-cl47-st1678"></a>Opštinski put (godišnja naknada)
+<a id="izm-109-2025-cl47-st1676"></a>Opštinski put (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1679"></a>km
+<a id="izm-109-2025-cl47-st1677"></a>km
 
-<a id="izm-109-2025-cl47-st1680"></a>48.596
+<a id="izm-109-2025-cl47-st1678"></a>50.588
 
-<a id="izm-109-2025-cl47-st1681"></a>7.1.4.
+<a id="izm-109-2025-cl47-st1679"></a>7.1.4.
 
-<a id="izm-109-2025-cl47-st1682"></a>Nekategorisani šumski put (godišnja naknada)
+<a id="izm-109-2025-cl47-st1680"></a>Nekategorisani šumski put (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1683"></a>km
+<a id="izm-109-2025-cl47-st1681"></a>km
 
-<a id="izm-109-2025-cl47-st1684"></a>36.446
+<a id="izm-109-2025-cl47-st1682"></a>37.940
 
-<a id="izm-109-2025-cl47-st1685"></a>7.1.5.
+<a id="izm-109-2025-cl47-st1683"></a>7.1.5.
 
-<a id="izm-109-2025-cl47-st1686"></a>Prevoz građe i ostalog materijala (tura)
+<a id="izm-109-2025-cl47-st1684"></a>Prevoz građe i ostalog materijala (tura)
 
-<a id="izm-109-2025-cl47-st1687"></a>m³
+<a id="izm-109-2025-cl47-st1685"></a>m³
 
-<a id="izm-109-2025-cl47-st1688"></a>32
+<a id="izm-109-2025-cl47-st1686"></a>33
 
-<a id="izm-109-2025-cl47-st1689"></a>7.2.
+<a id="izm-109-2025-cl47-st1687"></a>7.2.
 
-<a id="izm-109-2025-cl47-st1690"></a>Železnički saobraćaj i transport
+<a id="izm-109-2025-cl47-st1688"></a>Železnički saobraćaj i transport
 
-<a id="izm-109-2025-cl47-st1691"></a>7.2.1.
+<a id="izm-109-2025-cl47-st1689"></a>7.2.1.
 
-<a id="izm-109-2025-cl47-st1692"></a>Turistička pruga (godišnja naknada)
+<a id="izm-109-2025-cl47-st1690"></a>Turistička pruga (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1693"></a>m
+<a id="izm-109-2025-cl47-st1691"></a>m
 
-<a id="izm-109-2025-cl47-st1694"></a>255
+<a id="izm-109-2025-cl47-st1692"></a>265
 
-<a id="izm-109-2025-cl47-st1695"></a>7.3.
+<a id="izm-109-2025-cl47-st1693"></a>7.3.
 
-<a id="izm-109-2025-cl47-st1696"></a>Vazdušni saobraćaj
+<a id="izm-109-2025-cl47-st1694"></a>Vazdušni saobraćaj
 
-<a id="izm-109-2025-cl47-st1697"></a>7.3.1.
+<a id="izm-109-2025-cl47-st1695"></a>7.3.1.
 
-<a id="izm-109-2025-cl47-st1698"></a>Aerodrom (godišnja naknada)
+<a id="izm-109-2025-cl47-st1696"></a>Aerodrom (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1699"></a>ha
+<a id="izm-109-2025-cl47-st1697"></a>ha
 
-<a id="izm-109-2025-cl47-st1700"></a>3.646
+<a id="izm-109-2025-cl47-st1698"></a>3.795
 
-<a id="izm-109-2025-cl47-st1701"></a>7.3.2.
+<a id="izm-109-2025-cl47-st1699"></a>7.3.2.
 
-<a id="izm-109-2025-cl47-st1702"></a>Heliodroma (godišnja naknada)
+<a id="izm-109-2025-cl47-st1700"></a>Heliodroma (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1703"></a>objekat
+<a id="izm-109-2025-cl47-st1701"></a>objekat
 
-<a id="izm-109-2025-cl47-st1704"></a>242.977
+<a id="izm-109-2025-cl47-st1702"></a>252.939
 
-<a id="izm-109-2025-cl47-st1705"></a>7.4.
+<a id="izm-109-2025-cl47-st1703"></a>7.4.
 
-<a id="izm-109-2025-cl47-st1706"></a>Transport žičarom i pokretnom trakom
+<a id="izm-109-2025-cl47-st1704"></a>Transport žičarom i pokretnom trakom
 
-<a id="izm-109-2025-cl47-st1707"></a>7.4.1.
+<a id="izm-109-2025-cl47-st1705"></a>7.4.1.
 
-<a id="izm-109-2025-cl47-st1708"></a>Žičara za prevoz ljudi (trasa žičare čini pojas širine: osmosed i šestosed – 30 m, četvorosed – 20 m, a ski lift – 10 m (godišnja naknada)
+<a id="izm-109-2025-cl47-st1706"></a>Žičara za prevoz ljudi (trasa žičare čini pojas širine: osmosed i šestosed – 30 m, četvorosed – 20 m, a ski lift – 10 m (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1709"></a>ha
+<a id="izm-109-2025-cl47-st1707"></a>ha
 
-<a id="izm-109-2025-cl47-st1710"></a>32.802
+<a id="izm-109-2025-cl47-st1708"></a>34.147
 
-<a id="izm-109-2025-cl47-st1711"></a>7.4.2.
+<a id="izm-109-2025-cl47-st1709"></a>7.4.2.
 
-<a id="izm-109-2025-cl47-st1712"></a>Pokretna traka za transport materijala (godišnja naknada)
+<a id="izm-109-2025-cl47-st1710"></a>Pokretna traka za transport materijala (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1713"></a>ha
+<a id="izm-109-2025-cl47-st1711"></a>ha
 
-<a id="izm-109-2025-cl47-st1714"></a>65.604
+<a id="izm-109-2025-cl47-st1712"></a>68.294
 
-<a id="izm-109-2025-cl47-st1715"></a>7.4.3.
+<a id="izm-109-2025-cl47-st1713"></a>7.4.3.
 
-<a id="izm-109-2025-cl47-st1716"></a>Uređaj za veštačko osneživanje ski staza (godišnja naknada)
+<a id="izm-109-2025-cl47-st1714"></a>Uređaj za veštačko osneživanje ski staza (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1717"></a>m² površine ispod stuba snežnog topa
+<a id="izm-109-2025-cl47-st1715"></a>m² površine ispod stuba snežnog topa
 
-<a id="izm-109-2025-cl47-st1718"></a>607
+<a id="izm-109-2025-cl47-st1716"></a>632
 
-<a id="izm-109-2025-cl47-st1719"></a>7.4.4.
+<a id="izm-109-2025-cl47-st1717"></a>7.4.4.
 
-<a id="izm-109-2025-cl47-st1720"></a>Stub žičare (godišnja naknada)
+<a id="izm-109-2025-cl47-st1718"></a>Stub žičare (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1721"></a>m² površine ispod stuba žičare
+<a id="izm-109-2025-cl47-st1719"></a>m² površine ispod stuba žičare
 
-<a id="izm-109-2025-cl47-st1722"></a>607
+<a id="izm-109-2025-cl47-st1720"></a>632
 
-<a id="izm-109-2025-cl47-st1723"></a>7.4.5.
+<a id="izm-109-2025-cl47-st1721"></a>7.4.5.
 
-<a id="izm-109-2025-cl47-st1724"></a>Stanica žičare i ski lift (godišnja naknada)
+<a id="izm-109-2025-cl47-st1722"></a>Stanica žičare i ski lift (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1725"></a>m² površine ispod stanice
+<a id="izm-109-2025-cl47-st1723"></a>m² površine ispod stanice
 
-<a id="izm-109-2025-cl47-st1726"></a>607
+<a id="izm-109-2025-cl47-st1724"></a>632
 
-<a id="izm-109-2025-cl47-st1727"></a>7.5.
+<a id="izm-109-2025-cl47-st1725"></a>7.5.
 
-<a id="izm-109-2025-cl47-st1728"></a>Korišćenje zaštićenog područja za elektronske komunikacije
+<a id="izm-109-2025-cl47-st1726"></a>Korišćenje zaštićenog područja za elektronske komunikacije
 
-<a id="izm-109-2025-cl47-st1729"></a>7.5.1.
+<a id="izm-109-2025-cl47-st1727"></a>7.5.1.
 
-<a id="izm-109-2025-cl47-st1730"></a>Postavljanje primarne telefonske mreže nadzemni vod (godišnja naknada)
+<a id="izm-109-2025-cl47-st1728"></a>Postavljanje primarne telefonske mreže nadzemni vod (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1731"></a>m
+<a id="izm-109-2025-cl47-st1729"></a>m
 
-<a id="izm-109-2025-cl47-st1732"></a>122
+<a id="izm-109-2025-cl47-st1730"></a>127
 
-<a id="izm-109-2025-cl47-st1733"></a>7.5.2.
+<a id="izm-109-2025-cl47-st1731"></a>7.5.2.
 
-<a id="izm-109-2025-cl47-st1734"></a>Postavljanje primarne telefonske mreže podzemni vod (godišnja naknada)
+<a id="izm-109-2025-cl47-st1732"></a>Postavljanje primarne telefonske mreže podzemni vod (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1735"></a>m
+<a id="izm-109-2025-cl47-st1733"></a>m
 
-<a id="izm-109-2025-cl47-st1736"></a>61
+<a id="izm-109-2025-cl47-st1734"></a>64
 
-<a id="izm-109-2025-cl47-st1737"></a>7.5.3.
+<a id="izm-109-2025-cl47-st1735"></a>7.5.3.
 
-<a id="izm-109-2025-cl47-st1738"></a>Postavljanje elektronske komunikacione opreme (koje su u statusu zakupa ili službenosti) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1736"></a>Postavljanje elektronske komunikacione opreme (koje su u statusu zakupa ili službenosti) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1739"></a>m² površine zauzeća
+<a id="izm-109-2025-cl47-st1737"></a>m² površine zauzeća
 
-<a id="izm-109-2025-cl47-st1740"></a>3.646
+<a id="izm-109-2025-cl47-st1738"></a>3.795
 
-<a id="izm-109-2025-cl47-st1741"></a>7.6.
+<a id="izm-109-2025-cl47-st1739"></a>7.6.
 
-<a id="izm-109-2025-cl47-st1742"></a>Korišćenje zaštićenog područja za radio i televizijske komunikacije
+<a id="izm-109-2025-cl47-st1740"></a>Korišćenje zaštićenog područja za radio i televizijske komunikacije
 
-<a id="izm-109-2025-cl47-st1743"></a>7.6.1.
+<a id="izm-109-2025-cl47-st1741"></a>7.6.1.
 
-<a id="izm-109-2025-cl47-st1744"></a>Televizijski releji, repetitori, predajnici sa objektima i opremom (koji su u statusu zakupa ili službenosti) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1742"></a>Televizijski releji, repetitori, predajnici sa objektima i opremom (koji su u statusu zakupa ili službenosti) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1745"></a>m²
+<a id="izm-109-2025-cl47-st1743"></a>m²
 
-<a id="izm-109-2025-cl47-st1746"></a>5.467
+<a id="izm-109-2025-cl47-st1744"></a>5.691
 
-<a id="izm-109-2025-cl47-st1747"></a>7.6.2.
+<a id="izm-109-2025-cl47-st1745"></a>7.6.2.
 
-<a id="izm-109-2025-cl47-st1748"></a>Radio komunikacije (korisnici radio releja i odašiljača) osim radioamatera, SUP i vojske (koji su u statusu zakupa ili službenosti) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1746"></a>Radio komunikacije (korisnici radio releja i odašiljača) osim radioamatera, SUP i vojske (koji su u statusu zakupa ili službenosti) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1749"></a>m²
+<a id="izm-109-2025-cl47-st1747"></a>m²
 
-<a id="izm-109-2025-cl47-st1750"></a>730
+<a id="izm-109-2025-cl47-st1748"></a>760
 
-<a id="izm-109-2025-cl47-st1751"></a>7.6.3.
+<a id="izm-109-2025-cl47-st1749"></a>7.6.3.
 
-<a id="izm-109-2025-cl47-st1752"></a>Mreža za telekomunikaciju (optički vodovi) (godišnja naknada)
+<a id="izm-109-2025-cl47-st1750"></a>Mreža za telekomunikaciju (optički vodovi) (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1753"></a>m
+<a id="izm-109-2025-cl47-st1751"></a>m
 
-<a id="izm-109-2025-cl47-st1754"></a>92
+<a id="izm-109-2025-cl47-st1752"></a>96
 
-<a id="izm-109-2025-cl47-st1755"></a>7.7.
+<a id="izm-109-2025-cl47-st1753"></a>7.7.
 
-<a id="izm-109-2025-cl47-st1756"></a>Vodeni saobraćaj
+<a id="izm-109-2025-cl47-st1754"></a>Vodeni saobraćaj
 
-<a id="izm-109-2025-cl47-st1757"></a>7.7.1.
+<a id="izm-109-2025-cl47-st1755"></a>7.7.1.
 
-<a id="izm-109-2025-cl47-st1758"></a>Čamci (godišnja naknada)
+<a id="izm-109-2025-cl47-st1756"></a>Čamci (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1759"></a>plovilo
+<a id="izm-109-2025-cl47-st1757"></a>plovilo
 
-<a id="izm-109-2025-cl47-st1760"></a>3.646
+<a id="izm-109-2025-cl47-st1758"></a>3.795
 
-<a id="izm-109-2025-cl47-st1761"></a>7.7.2.
+<a id="izm-109-2025-cl47-st1759"></a>7.7.2.
 
-<a id="izm-109-2025-cl47-st1762"></a>Pontoni (godišnja naknada)
+<a id="izm-109-2025-cl47-st1760"></a>Pontoni (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1763"></a>plovilo
+<a id="izm-109-2025-cl47-st1761"></a>plovilo
 
-<a id="izm-109-2025-cl47-st1764"></a>12.757
+<a id="izm-109-2025-cl47-st1762"></a>13.280
 
-<a id="izm-109-2025-cl47-st1765"></a>7.7.3.
+<a id="izm-109-2025-cl47-st1763"></a>7.7.3.
 
-<a id="izm-109-2025-cl47-st1766"></a>Splavovi (godišnja naknada)
+<a id="izm-109-2025-cl47-st1764"></a>Splavovi (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1767"></a>plovilo
+<a id="izm-109-2025-cl47-st1765"></a>plovilo
 
-<a id="izm-109-2025-cl47-st1768"></a>27.335
+<a id="izm-109-2025-cl47-st1766"></a>28.456
 
-<a id="izm-109-2025-cl47-st1769"></a>8.
+<a id="izm-109-2025-cl47-st1767"></a>8.
 
-<a id="izm-109-2025-cl47-st1770"></a>Snimanje
+<a id="izm-109-2025-cl47-st1768"></a>Snimanje
 
-<a id="izm-109-2025-cl47-st1771"></a>8.1.1.
+<a id="izm-109-2025-cl47-st1769"></a>8.1.1.
 
-<a id="izm-109-2025-cl47-st1772"></a>Igrani filmovi
+<a id="izm-109-2025-cl47-st1770"></a>Igrani filmovi
 
-<a id="izm-109-2025-cl47-st1773"></a>dan
+<a id="izm-109-2025-cl47-st1771"></a>dan
 
-<a id="izm-109-2025-cl47-st1774"></a>14.883
+<a id="izm-109-2025-cl47-st1772"></a>15.493
 
-<a id="izm-109-2025-cl47-st1775"></a>8.1.2.
+<a id="izm-109-2025-cl47-st1773"></a>8.1.2.
 
-<a id="izm-109-2025-cl47-st1776"></a>Dokumentarni filmovi
+<a id="izm-109-2025-cl47-st1774"></a>Dokumentarni filmovi
 
-<a id="izm-109-2025-cl47-st1777"></a>dan
+<a id="izm-109-2025-cl47-st1775"></a>dan
 
-<a id="izm-109-2025-cl47-st1778"></a>6.074
+<a id="izm-109-2025-cl47-st1776"></a>6.323
 
-<a id="izm-109-2025-cl47-st1779"></a>8.1.3.
+<a id="izm-109-2025-cl47-st1777"></a>8.1.3.
 
-<a id="izm-109-2025-cl47-st1780"></a>Reklamni filmovi i drugi komercijalni video materijali (spotovi)
+<a id="izm-109-2025-cl47-st1778"></a>Reklamni filmovi i drugi komercijalni video materijali (spotovi)
 
-<a id="izm-109-2025-cl47-st1781"></a>dan
+<a id="izm-109-2025-cl47-st1779"></a>dan
 
-<a id="izm-109-2025-cl47-st1782"></a>24.299
+<a id="izm-109-2025-cl47-st1780"></a>25.295
 
-<a id="izm-109-2025-cl47-st1783"></a>8.1.4.
+<a id="izm-109-2025-cl47-st1781"></a>8.1.4.
 
-<a id="izm-109-2025-cl47-st1784"></a>Fotografisanje
+<a id="izm-109-2025-cl47-st1782"></a>Fotografisanje
 
-<a id="izm-109-2025-cl47-st1785"></a>dan
+<a id="izm-109-2025-cl47-st1783"></a>dan
 
-<a id="izm-109-2025-cl47-st1786"></a>2.429
+<a id="izm-109-2025-cl47-st1784"></a>2.529
 
-<a id="izm-109-2025-cl47-st1787"></a>8.1.5.
+<a id="izm-109-2025-cl47-st1785"></a>8.1.5.
 
-<a id="izm-109-2025-cl47-st1788"></a>Snimanje zvučnih zapisa
+<a id="izm-109-2025-cl47-st1786"></a>Snimanje zvučnih zapisa
 
-<a id="izm-109-2025-cl47-st1789"></a>dan
+<a id="izm-109-2025-cl47-st1787"></a>dan
 
-<a id="izm-109-2025-cl47-st1790"></a>2.429
+<a id="izm-109-2025-cl47-st1788"></a>2.529
 
-<a id="izm-109-2025-cl47-st1791"></a>9.
+<a id="izm-109-2025-cl47-st1789"></a>9.
 
-<a id="izm-109-2025-cl47-st1792"></a>Korišćenje flore i faune i druge delatnosti
+<a id="izm-109-2025-cl47-st1790"></a>Korišćenje flore i faune i druge delatnosti
 
-<a id="izm-109-2025-cl47-st1793"></a>9.1.
+<a id="izm-109-2025-cl47-st1791"></a>9.1.
 
-<a id="izm-109-2025-cl47-st1794"></a>Sakupljanje gljiva, lekovitog i jestivog bilja, drugih šumskih plodova i životinja (puževa i dr.)
+<a id="izm-109-2025-cl47-st1792"></a>Sakupljanje gljiva, lekovitog i jestivog bilja, drugih šumskih plodova i životinja (puževa i dr.)
 
-<a id="izm-109-2025-cl47-st1795"></a>9.1.1.
+<a id="izm-109-2025-cl47-st1793"></a>9.1.1.
 
-<a id="izm-109-2025-cl47-st1796"></a>Sakupljanje, odnosno branje na zaštićenom području od strane fizičkih lica – godišnja naknada po sakupljaču
+<a id="izm-109-2025-cl47-st1794"></a>Sakupljanje, odnosno branje na zaštićenom području od strane fizičkih lica – godišnja naknada po sakupljaču
 
-<a id="izm-109-2025-cl47-st1797"></a>period korišćenja
+<a id="izm-109-2025-cl47-st1795"></a>period korišćenja
 
-<a id="izm-109-2025-cl47-st1798"></a>2.188
+<a id="izm-109-2025-cl47-st1796"></a>2.278
 
-<a id="izm-109-2025-cl47-st1799"></a>9.1.2.
+<a id="izm-109-2025-cl47-st1797"></a>9.1.2.
 
-<a id="izm-109-2025-cl47-st1800"></a>Sakupljanje, odnosno branje na zaštićenom području od strane fizičkih lica – sedmična naknada po sakupljaču
+<a id="izm-109-2025-cl47-st1798"></a>Sakupljanje, odnosno branje na zaštićenom području od strane fizičkih lica – sedmična naknada po sakupljaču
 
-<a id="izm-109-2025-cl47-st1801"></a>period korišćenja
+<a id="izm-109-2025-cl47-st1799"></a>period korišćenja
 
-<a id="izm-109-2025-cl47-st1802"></a>546
+<a id="izm-109-2025-cl47-st1800"></a>568
 
-<a id="izm-109-2025-cl47-st1803"></a>9.1.3.
+<a id="izm-109-2025-cl47-st1801"></a>9.1.3.
 
-<a id="izm-109-2025-cl47-st1804"></a>Sakupljanje, odnosno branje na zaštićenom području od strane fizičkih lica – dnevna naknada po sakupljaču
+<a id="izm-109-2025-cl47-st1802"></a>Sakupljanje, odnosno branje na zaštićenom području od strane fizičkih lica – dnevna naknada po sakupljaču
 
-<a id="izm-109-2025-cl47-st1805"></a>period korišćenja
+<a id="izm-109-2025-cl47-st1803"></a>period korišćenja
 
-<a id="izm-109-2025-cl47-st1806"></a>146
+<a id="izm-109-2025-cl47-st1804"></a>152
 
-<a id="izm-109-2025-cl47-st1807"></a>9.1.4.
+<a id="izm-109-2025-cl47-st1805"></a>9.1.4.
 
-<a id="izm-109-2025-cl47-st1808"></a>Otkup na zaštićenom području od strane pravnih i fizičkih lica
+<a id="izm-109-2025-cl47-st1806"></a>Otkup na zaštićenom području od strane pravnih i fizičkih lica
 
-<a id="izm-109-2025-cl47-st1809"></a>kg
+<a id="izm-109-2025-cl47-st1807"></a>kg
 
-<a id="izm-109-2025-cl47-st1810"></a>27
+<a id="izm-109-2025-cl47-st1808"></a>28
 
-<a id="izm-109-2025-cl47-st1811"></a>9.2.
+<a id="izm-109-2025-cl47-st1809"></a>9.2.
 
-<a id="izm-109-2025-cl47-st1812"></a>Korišćenje šuma i livada
+<a id="izm-109-2025-cl47-st1810"></a>Korišćenje šuma i livada
 
-<a id="izm-109-2025-cl47-st1813"></a>9.2.1.
+<a id="izm-109-2025-cl47-st1811"></a>9.2.1.
 
-<a id="izm-109-2025-cl47-st1814"></a>Seča šume
+<a id="izm-109-2025-cl47-st1812"></a>Seča šume
 
-<a id="izm-109-2025-cl47-st1815"></a>m³
+<a id="izm-109-2025-cl47-st1813"></a>m³
 
-<a id="izm-109-2025-cl47-st1816"></a>60
+<a id="izm-109-2025-cl47-st1814"></a>62
 
-<a id="izm-109-2025-cl47-st1817"></a>9.2.2.
+<a id="izm-109-2025-cl47-st1815"></a>9.2.2.
 
-<a id="izm-109-2025-cl47-st1818"></a>Korišćenje trske – ugovoreni period
+<a id="izm-109-2025-cl47-st1816"></a>Korišćenje trske – ugovoreni period
 
-<a id="izm-109-2025-cl47-st1819"></a>snop
+<a id="izm-109-2025-cl47-st1817"></a>snop
 
-<a id="izm-109-2025-cl47-st1820"></a>24
+<a id="izm-109-2025-cl47-st1818"></a>25
 
-<a id="izm-109-2025-cl47-st1821"></a>9.2.3.
+<a id="izm-109-2025-cl47-st1819"></a>9.2.3.
 
-<a id="izm-109-2025-cl47-st1822"></a>Korišćenje trske (dnevna naknada)
+<a id="izm-109-2025-cl47-st1820"></a>Korišćenje trske (dnevna naknada)
 
-<a id="izm-109-2025-cl47-st1823"></a>dan
+<a id="izm-109-2025-cl47-st1821"></a>dan
 
-<a id="izm-109-2025-cl47-st1824"></a>290
+<a id="izm-109-2025-cl47-st1822"></a>302
 
-<a id="izm-109-2025-cl47-st1825"></a>9.2.4.
+<a id="izm-109-2025-cl47-st1823"></a>9.2.4.
 
-<a id="izm-109-2025-cl47-st1826"></a>Korišćenje rogoza (dnevna naknada)
+<a id="izm-109-2025-cl47-st1824"></a>Korišćenje rogoza (dnevna naknada)
 
-<a id="izm-109-2025-cl47-st1827"></a>period
+<a id="izm-109-2025-cl47-st1825"></a>period
 
-<a id="izm-109-2025-cl47-st1828"></a>244
+<a id="izm-109-2025-cl47-st1826"></a>254
 
-<a id="izm-109-2025-cl47-st1829"></a>9.2.5.
+<a id="izm-109-2025-cl47-st1827"></a>9.2.5.
 
-<a id="izm-109-2025-cl47-st1830"></a>Košenje livada (godišnja naknada)
+<a id="izm-109-2025-cl47-st1828"></a>Košenje livada (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1831"></a>ar
+<a id="izm-109-2025-cl47-st1829"></a>ar
 
-<a id="izm-109-2025-cl47-st1832"></a>244
+<a id="izm-109-2025-cl47-st1830"></a>254
 
-<a id="izm-109-2025-cl47-st1833"></a>9.3.
+<a id="izm-109-2025-cl47-st1831"></a>9.3.
 
-<a id="izm-109-2025-cl47-st1834"></a>Lov divljači
+<a id="izm-109-2025-cl47-st1832"></a>Lov divljači
 
-<a id="izm-109-2025-cl47-st1835"></a>9.3.1.
+<a id="izm-109-2025-cl47-st1833"></a>9.3.1.
 
-<a id="izm-109-2025-cl47-st1836"></a>Lov divljači – godišnja naknada
+<a id="izm-109-2025-cl47-st1834"></a>Lov divljači – godišnja naknada
 
-<a id="izm-109-2025-cl47-st1837"></a>godišnje po lovcu
+<a id="izm-109-2025-cl47-st1835"></a>godišnje po lovcu
 
-<a id="izm-109-2025-cl47-st1838"></a>3.888
+<a id="izm-109-2025-cl47-st1836"></a>4.047
 
-<a id="izm-109-2025-cl47-st1839"></a>9.3.2.
+<a id="izm-109-2025-cl47-st1837"></a>9.3.2.
 
-<a id="izm-109-2025-cl47-st1840"></a>Lov divljači – dnevna naknada
+<a id="izm-109-2025-cl47-st1838"></a>Lov divljači – dnevna naknada
 
-<a id="izm-109-2025-cl47-st1841"></a>dnevno po lovcu
+<a id="izm-109-2025-cl47-st1839"></a>dnevno po lovcu
 
-<a id="izm-109-2025-cl47-st1842"></a>274
+<a id="izm-109-2025-cl47-st1840"></a>285
 
-<a id="izm-109-2025-cl47-st1843"></a>10.
+<a id="izm-109-2025-cl47-st1841"></a>10.
 
-<a id="izm-109-2025-cl47-st1844"></a>Korišćenje zemljišta izvan javnog puta za izgradnju uređenih parkinga (godišnja naknada)
+<a id="izm-109-2025-cl47-st1842"></a>Korišćenje zemljišta izvan javnog puta za izgradnju uređenih parkinga (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1845"></a>m²
+<a id="izm-109-2025-cl47-st1843"></a>m²
 
-<a id="izm-109-2025-cl47-st1846"></a>36
+<a id="izm-109-2025-cl47-st1844"></a>37
 
-<a id="izm-109-2025-cl47-st1847"></a>11.
+<a id="izm-109-2025-cl47-st1845"></a>11.
 
-<a id="izm-109-2025-cl47-st1848"></a>Postavljanje reklama
+<a id="izm-109-2025-cl47-st1846"></a>Postavljanje reklama
 
-<a id="izm-109-2025-cl47-st1849"></a>11.1.
+<a id="izm-109-2025-cl47-st1847"></a>11.1.
 
-<a id="izm-109-2025-cl47-st1850"></a>Postavljanje reklamnih i informativnih oznaka na zaštićenom području, osim oznaka saobraćajne i turističke signalizacije
+<a id="izm-109-2025-cl47-st1848"></a>Postavljanje reklamnih i informativnih oznaka na zaštićenom području, osim oznaka saobraćajne i turističke signalizacije
 
-<a id="izm-109-2025-cl47-st1851"></a>m²
+<a id="izm-109-2025-cl47-st1849"></a>m²
 
-<a id="izm-109-2025-cl47-st1852"></a>19.135
+<a id="izm-109-2025-cl47-st1850"></a>19.920
 
-<a id="izm-109-2025-cl47-st1853"></a>11.2.
+<a id="izm-109-2025-cl47-st1851"></a>11.2.
 
-<a id="izm-109-2025-cl47-st1854"></a>Postavljanje bilborda
+<a id="izm-109-2025-cl47-st1852"></a>Postavljanje bilborda
 
-<a id="izm-109-2025-cl47-st1855"></a>m²
+<a id="izm-109-2025-cl47-st1853"></a>m²
 
-<a id="izm-109-2025-cl47-st1856"></a>42.521
+<a id="izm-109-2025-cl47-st1854"></a>44.264
 
-<a id="izm-109-2025-cl47-st1857"></a>Tabela 2. Korišćenje zemljišta zaštićenog područja za vikendice i druge nekomercijalne objekte za odmor u zaštićenom području
+<a id="izm-109-2025-cl47-st1855"></a>Tabela 2. Korišćenje zemljišta zaštićenog područja za vikendice i druge nekomercijalne objekte za odmor u zaštićenom području
 
-<a id="izm-109-2025-cl47-st1858"></a>Red. br.
+<a id="izm-109-2025-cl47-st1856"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1859"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1857"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1860"></a>Osnovica
+<a id="izm-109-2025-cl47-st1858"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1861"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1859"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1862"></a>1.
+<a id="izm-109-2025-cl47-st1860"></a>1.
 
-<a id="izm-109-2025-cl47-st1863"></a>Vikendice, vile i drugi porodični objekti za odmor (godišnja naknada)
+<a id="izm-109-2025-cl47-st1861"></a>Vikendice, vile i drugi porodični objekti za odmor (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1864"></a>m²
+<a id="izm-109-2025-cl47-st1862"></a>m²
 
-<a id="izm-109-2025-cl47-st1865"></a>146
+<a id="izm-109-2025-cl47-st1863"></a>152
 
-<a id="izm-109-2025-cl47-st1866"></a>2.
+<a id="izm-109-2025-cl47-st1864"></a>2.
 
-<a id="izm-109-2025-cl47-st1867"></a>Bačije (godišnja naknada)
+<a id="izm-109-2025-cl47-st1865"></a>Bačije (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1868"></a>m²
+<a id="izm-109-2025-cl47-st1866"></a>m²
 
-<a id="izm-109-2025-cl47-st1869"></a>60
+<a id="izm-109-2025-cl47-st1867"></a>62
 
-<a id="izm-109-2025-cl47-st1870"></a>3.
+<a id="izm-109-2025-cl47-st1868"></a>3.
 
-<a id="izm-109-2025-cl47-st1871"></a>Kuće za odmor na vodi, na obalama reka i jezera, ploveće instalacije bez sopstvenog pogona (godišnja naknada)
+<a id="izm-109-2025-cl47-st1869"></a>Kuće za odmor na vodi, na obalama reka i jezera, ploveće instalacije bez sopstvenog pogona (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1872"></a>m² podne površine objekta
+<a id="izm-109-2025-cl47-st1870"></a>m² podne površine objekta
 
-<a id="izm-109-2025-cl47-st1873"></a>1.215
+<a id="izm-109-2025-cl47-st1871"></a>1.265
 
-<a id="izm-109-2025-cl47-st1874"></a>4.
+<a id="izm-109-2025-cl47-st1872"></a>4.
 
-<a id="izm-109-2025-cl47-st1875"></a>Rezidencijalni objekti (godišnja naknada)
+<a id="izm-109-2025-cl47-st1873"></a>Rezidencijalni objekti (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1876"></a>m²
+<a id="izm-109-2025-cl47-st1874"></a>m²
 
-<a id="izm-109-2025-cl47-st1877"></a>303
+<a id="izm-109-2025-cl47-st1875"></a>315
 
-<a id="izm-109-2025-cl47-st1878"></a>5.
+<a id="izm-109-2025-cl47-st1876"></a>5.
 
-<a id="izm-109-2025-cl47-st1879"></a>Kamperi, kamp prikolice (godišnja naknada)
+<a id="izm-109-2025-cl47-st1877"></a>Kamperi, kamp prikolice (godišnja naknada)
 
-<a id="izm-109-2025-cl47-st1880"></a>objekat
+<a id="izm-109-2025-cl47-st1878"></a>objekat
 
-<a id="izm-109-2025-cl47-st1881"></a>4.617
+<a id="izm-109-2025-cl47-st1879"></a>4.806
 
-<a id="izm-109-2025-cl47-st1882"></a>6.
+<a id="izm-109-2025-cl47-st1880"></a>6.
 
-<a id="izm-109-2025-cl47-st1883"></a>Šatori (dnevna naknada)
+<a id="izm-109-2025-cl47-st1881"></a>Šatori (dnevna naknada)
 
-<a id="izm-109-2025-cl47-st1884"></a>m² površine šatora
+<a id="izm-109-2025-cl47-st1882"></a>m² površine šatora
 
-<a id="izm-109-2025-cl47-st1885"></a>36
+<a id="izm-109-2025-cl47-st1883"></a>37
 
-<a id="izm-109-2025-cl47-st1886"></a>Tabela 3. Korišćenje vozila na motorni pogon u zaštićenom području
+<a id="izm-109-2025-cl47-st1884"></a>Tabela 3. Korišćenje vozila na motorni pogon u zaštićenom području
 
-<a id="izm-109-2025-cl47-st1887"></a>Red. br.
+<a id="izm-109-2025-cl47-st1885"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1888"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1886"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1889"></a>Osnovica
+<a id="izm-109-2025-cl47-st1887"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1890"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1888"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1891"></a>1.
+<a id="izm-109-2025-cl47-st1889"></a>1.
 
-<a id="izm-109-2025-cl47-st1892"></a>I kategorija motornih vozila do 1,3 m visine (kod prednje osovine vozila) – motocikli i putnička vozila
+<a id="izm-109-2025-cl47-st1890"></a>I kategorija motornih vozila do 1,3 m visine (kod prednje osovine vozila) – motocikli i putnička vozila
 
-<a id="izm-109-2025-cl47-st1893"></a>dan
+<a id="izm-109-2025-cl47-st1891"></a>dan
 
-<a id="izm-109-2025-cl47-st1894"></a>363
+<a id="izm-109-2025-cl47-st1892"></a>378
 
-<a id="izm-109-2025-cl47-st1895"></a>2.
+<a id="izm-109-2025-cl47-st1893"></a>2.
 
-<a id="izm-109-2025-cl47-st1896"></a>II kategorija motornih vozila sa prikolicom visine do 1,3 m i kombi vozila
+<a id="izm-109-2025-cl47-st1894"></a>II kategorija motornih vozila sa prikolicom visine do 1,3 m i kombi vozila
 
-<a id="izm-109-2025-cl47-st1897"></a>dan
+<a id="izm-109-2025-cl47-st1895"></a>dan
 
-<a id="izm-109-2025-cl47-st1898"></a>607
+<a id="izm-109-2025-cl47-st1896"></a>632
 
-<a id="izm-109-2025-cl47-st1899"></a>3.
+<a id="izm-109-2025-cl47-st1897"></a>3.
 
-<a id="izm-109-2025-cl47-st1900"></a>III kategorija motornih vozila visine veće od 1,3 m (autobusi i kamioni)
+<a id="izm-109-2025-cl47-st1898"></a>III kategorija motornih vozila visine veće od 1,3 m (autobusi i kamioni)
 
-<a id="izm-109-2025-cl47-st1901"></a>dan
+<a id="izm-109-2025-cl47-st1899"></a>dan
 
-<a id="izm-109-2025-cl47-st1902"></a>850
+<a id="izm-109-2025-cl47-st1900"></a>885
 
-<a id="izm-109-2025-cl47-st1903"></a>4.
+<a id="izm-109-2025-cl47-st1901"></a>4.
 
-<a id="izm-109-2025-cl47-st1904"></a>IV kategorija motornih vozila visine veće od 1,3 m (kod prednje osovine vučnog vozila) sa više od 3 osovine – sva vozila sa više od 3 osovine
+<a id="izm-109-2025-cl47-st1902"></a>IV kategorija motornih vozila visine veće od 1,3 m (kod prednje osovine vučnog vozila) sa više od 3 osovine – sva vozila sa više od 3 osovine
 
-<a id="izm-109-2025-cl47-st1905"></a>dan
+<a id="izm-109-2025-cl47-st1903"></a>dan
 
-<a id="izm-109-2025-cl47-st1906"></a>2.065
+<a id="izm-109-2025-cl47-st1904"></a>2.150
 
-<a id="izm-109-2025-cl47-st1907"></a>Tabela 4. Korišćenje zaštićenog područja za sportsko rekreativne aktivnosti, održavanje manifestacija
+<a id="izm-109-2025-cl47-st1905"></a>Tabela 4. Korišćenje zaštićenog područja za sportsko rekreativne aktivnosti, održavanje manifestacija
 
-<a id="izm-109-2025-cl47-st1908"></a>Red. br.
+<a id="izm-109-2025-cl47-st1906"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1909"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1907"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1910"></a>Osnovica
+<a id="izm-109-2025-cl47-st1908"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1911"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1909"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1912"></a>1.
+<a id="izm-109-2025-cl47-st1910"></a>1.
 
-<a id="izm-109-2025-cl47-st1913"></a>Korišćenje zemljišta za sport
+<a id="izm-109-2025-cl47-st1911"></a>Korišćenje zemljišta za sport
 
-<a id="izm-109-2025-cl47-st1914"></a>1.1.
+<a id="izm-109-2025-cl47-st1912"></a>1.1.
 
-<a id="izm-109-2025-cl47-st1915"></a>Ski staza (površinu ski staze čini prostor širine 40 m)
+<a id="izm-109-2025-cl47-st1913"></a>Ski staza (površinu ski staze čini prostor širine 40 m)
 
-<a id="izm-109-2025-cl47-st1916"></a>m²
+<a id="izm-109-2025-cl47-st1914"></a>m²
 
-<a id="izm-109-2025-cl47-st1917"></a>3
+<a id="izm-109-2025-cl47-st1915"></a>3
 
-<a id="izm-109-2025-cl47-st1918"></a>1.2.
+<a id="izm-109-2025-cl47-st1916"></a>1.2.
 
-<a id="izm-109-2025-cl47-st1919"></a>Igrališta, otvorenih bazena, hipodroma, terena za obuku, plaža i sl.
+<a id="izm-109-2025-cl47-st1917"></a>Igrališta, otvorenih bazena, hipodroma, terena za obuku, plaža i sl.
 
-<a id="izm-109-2025-cl47-st1920"></a>po m² površine / godišnje
+<a id="izm-109-2025-cl47-st1918"></a>po m² površine / godišnje
 
-<a id="izm-109-2025-cl47-st1921"></a>43
+<a id="izm-109-2025-cl47-st1919"></a>45
 
-<a id="izm-109-2025-cl47-st1922"></a>1.3.
+<a id="izm-109-2025-cl47-st1920"></a>1.3.
 
-<a id="izm-109-2025-cl47-st1923"></a>Splavova, platformi
+<a id="izm-109-2025-cl47-st1921"></a>Splavova, platformi
 
-<a id="izm-109-2025-cl47-st1924"></a>po m²/godišnje
+<a id="izm-109-2025-cl47-st1922"></a>po m²/godišnje
 
-<a id="izm-109-2025-cl47-st1925"></a>2.551
+<a id="izm-109-2025-cl47-st1923"></a>2.656
 
-<a id="izm-109-2025-cl47-st1926"></a>2.
+<a id="izm-109-2025-cl47-st1924"></a>2.
 
-<a id="izm-109-2025-cl47-st1927"></a>Korišćenje zemljišta zaštićenog područja za sportske, turističke i kulturne manifestacije
+<a id="izm-109-2025-cl47-st1925"></a>Korišćenje zemljišta zaštićenog područja za sportske, turističke i kulturne manifestacije
 
-<a id="izm-109-2025-cl47-st1928"></a>2.1.
+<a id="izm-109-2025-cl47-st1926"></a>2.1.
 
-<a id="izm-109-2025-cl47-st1929"></a>Za spotske, turističke i kulturne manifestacije (sakupljanje bilja i plodova, kosidba, lov i ribolov, regate i druga takmičenja na vodi, kulturni događaj, praznik) – dnevna naknada
+<a id="izm-109-2025-cl47-st1927"></a>Za spotske, turističke i kulturne manifestacije (sakupljanje bilja i plodova, kosidba, lov i ribolov, regate i druga takmičenja na vodi, kulturni događaj, praznik) – dnevna naknada
 
-<a id="izm-109-2025-cl47-st1930"></a>dan
+<a id="izm-109-2025-cl47-st1928"></a>dan
 
-<a id="izm-109-2025-cl47-st1931"></a>30.373
+<a id="izm-109-2025-cl47-st1929"></a>31.618
 
-<a id="izm-109-2025-cl47-st1932"></a>2.2.
+<a id="izm-109-2025-cl47-st1930"></a>2.2.
 
-<a id="izm-109-2025-cl47-st1933"></a>Ugostitelji koji pružaju usluge ishrane i pića van ugostiteljskih objekata, na vašarima i drugim javnim manifestacijama (dnevna naknada)
+<a id="izm-109-2025-cl47-st1931"></a>Ugostitelji koji pružaju usluge ishrane i pića van ugostiteljskih objekata, na vašarima i drugim javnim manifestacijama (dnevna naknada)
 
-<a id="izm-109-2025-cl47-st1934"></a>m²
+<a id="izm-109-2025-cl47-st1932"></a>m²
 
-<a id="izm-109-2025-cl47-st1935"></a>401
+<a id="izm-109-2025-cl47-st1933"></a>417
 
-<a id="izm-109-2025-cl47-st1936"></a>2.3.
+<a id="izm-109-2025-cl47-st1934"></a>2.3.
 
-<a id="izm-109-2025-cl47-st1937"></a>Ugostitelji koji pružaju usluge ishrane i pića u privremenim i pokretnim ugostiteljskim objektima uključujući i površinu pripadajuće terase, odnosno bašte (dnevna naknada)
+<a id="izm-109-2025-cl47-st1935"></a>Ugostitelji koji pružaju usluge ishrane i pića u privremenim i pokretnim ugostiteljskim objektima uključujući i površinu pripadajuće terase, odnosno bašte (dnevna naknada)
 
-<a id="izm-109-2025-cl47-st1938"></a>m²
+<a id="izm-109-2025-cl47-st1936"></a>m²
 
-<a id="izm-109-2025-cl47-st1939"></a>1.220
+<a id="izm-109-2025-cl47-st1937"></a>1.270
 
-<a id="izm-109-2025-cl47-st1940"></a>2.4.
+<a id="izm-109-2025-cl47-st1938"></a>2.4.
 
-<a id="izm-109-2025-cl47-st1941"></a>Za auto-moto priredbe (reli, kvadovi, vožnja terenskim vozilima i dr.)
+<a id="izm-109-2025-cl47-st1939"></a>Za auto-moto priredbe (reli, kvadovi, vožnja terenskim vozilima i dr.)
 
-<a id="izm-109-2025-cl47-st1942"></a>dan
+<a id="izm-109-2025-cl47-st1940"></a>dan
 
-<a id="izm-109-2025-cl47-st1943"></a>54.669
+<a id="izm-109-2025-cl47-st1941"></a>56.910
 
-<a id="izm-109-2025-cl47-st1944"></a>Tabela 5. Korišćenje imena i znaka zaštićenog područja
+<a id="izm-109-2025-cl47-st1942"></a>Tabela 5. Korišćenje imena i znaka zaštićenog područja
 
-<a id="izm-109-2025-cl47-st1945"></a>Red. br.
+<a id="izm-109-2025-cl47-st1943"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1946"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1944"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1947"></a>Osnovica
+<a id="izm-109-2025-cl47-st1945"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1948"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1946"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1949"></a>1.
+<a id="izm-109-2025-cl47-st1947"></a>1.
 
-<a id="izm-109-2025-cl47-st1950"></a>Korišćenje imena i znaka zaštićenog dobra, u imenu pravnog lica, poslovnim aktima, oznaci proizvoda, reklami i drugo
+<a id="izm-109-2025-cl47-st1948"></a>Korišćenje imena i znaka zaštićenog dobra, u imenu pravnog lica, poslovnim aktima, oznaci proizvoda, reklami i drugo
 
-<a id="izm-109-2025-cl47-st1951"></a>Po ugovoru
+<a id="izm-109-2025-cl47-st1949"></a>Po ugovoru
 
-<a id="izm-109-2025-cl47-st1952"></a>2.
+<a id="izm-109-2025-cl47-st1950"></a>2.
 
-<a id="izm-109-2025-cl47-st1953"></a>Korišćenje imena i znaka zaštićenog dobra, u imenu pravnog lica, poslovnim aktima, oznaci proizvoda, reklami i drugo, ako ne postoji saglasnost
+<a id="izm-109-2025-cl47-st1951"></a>Korišćenje imena i znaka zaštićenog dobra, u imenu pravnog lica, poslovnim aktima, oznaci proizvoda, reklami i drugo, ako ne postoji saglasnost
 
-<a id="izm-109-2025-cl47-st1954"></a>godišnji prihod ostvaren korišćenjem imena i znaka zaštićenog područja
+<a id="izm-109-2025-cl47-st1952"></a>godišnji prihod ostvaren korišćenjem imena i znaka zaštićenog područja
 
-<a id="izm-109-2025-cl47-st1955"></a>1%
+<a id="izm-109-2025-cl47-st1953"></a>1%
 
-<a id="izm-109-2025-cl47-st1956"></a>Tabela 6. Poseta zaštićenom području, njegovim delovima i objektima
+<a id="izm-109-2025-cl47-st1954"></a>Tabela 6. Poseta zaštićenom području, njegovim delovima i objektima
 
-<a id="izm-109-2025-cl47-st1957"></a>Red. br.
+<a id="izm-109-2025-cl47-st1955"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1958"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1956"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1959"></a>Osnovica
+<a id="izm-109-2025-cl47-st1957"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1960"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1958"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1961"></a>1.
+<a id="izm-109-2025-cl47-st1959"></a>1.
 
-<a id="izm-109-2025-cl47-st1962"></a>Poseta zaštićenom području, njegovim delovima i objektima
+<a id="izm-109-2025-cl47-st1960"></a>Poseta zaštićenom području, njegovim delovima i objektima
 
-<a id="izm-109-2025-cl47-st1963"></a>1.1.
+<a id="izm-109-2025-cl47-st1961"></a>1.1.
 
-<a id="izm-109-2025-cl47-st1964"></a>za punoletnog posetioca
+<a id="izm-109-2025-cl47-st1962"></a>za punoletnog posetioca
 
-<a id="izm-109-2025-cl47-st1965"></a>dan
+<a id="izm-109-2025-cl47-st1963"></a>dan
 
-<a id="izm-109-2025-cl47-st1966"></a>122
+<a id="izm-109-2025-cl47-st1964"></a>127
 
-<a id="izm-109-2025-cl47-st1967"></a>1.2.
+<a id="izm-109-2025-cl47-st1965"></a>1.2.
 
-<a id="izm-109-2025-cl47-st1968"></a>uzrasta od 7 do 18 godina
+<a id="izm-109-2025-cl47-st1966"></a>uzrasta od 7 do 18 godina
 
-<a id="izm-109-2025-cl47-st1969"></a>dan
+<a id="izm-109-2025-cl47-st1967"></a>dan
 
-<a id="izm-109-2025-cl47-st1970"></a>60
+<a id="izm-109-2025-cl47-st1968"></a>62
 
-<a id="izm-109-2025-cl47-st1971"></a>2.
+<a id="izm-109-2025-cl47-st1969"></a>2.
 
-<a id="izm-109-2025-cl47-st1972"></a>Poseta zaštićenom području i njegovim delovima (posebno šumski predeli, klisure i kanjoni, prostori sa vodopadima, vidikovci, pećine i druge zone)
+<a id="izm-109-2025-cl47-st1970"></a>Poseta zaštićenom području i njegovim delovima (posebno šumski predeli, klisure i kanjoni, prostori sa vodopadima, vidikovci, pećine i druge zone)
 
-<a id="izm-109-2025-cl47-st1973"></a>2.1.
+<a id="izm-109-2025-cl47-st1971"></a>2.1.
 
-<a id="izm-109-2025-cl47-st1974"></a>za grupu do 10 posetilaca, po posetiocu
+<a id="izm-109-2025-cl47-st1972"></a>za grupu do 10 posetilaca, po posetiocu
 
-<a id="izm-109-2025-cl47-st1975"></a>dan
+<a id="izm-109-2025-cl47-st1973"></a>dan
 
-<a id="izm-109-2025-cl47-st1976"></a>303
+<a id="izm-109-2025-cl47-st1974"></a>315
 
-<a id="izm-109-2025-cl47-st1977"></a>2.2.
+<a id="izm-109-2025-cl47-st1975"></a>2.2.
 
-<a id="izm-109-2025-cl47-st1978"></a>za grupu preko 10 posetilaca, po posetiocu
+<a id="izm-109-2025-cl47-st1976"></a>za grupu preko 10 posetilaca, po posetiocu
 
-<a id="izm-109-2025-cl47-st1979"></a>dan
+<a id="izm-109-2025-cl47-st1977"></a>dan
 
-<a id="izm-109-2025-cl47-st1980"></a>182
+<a id="izm-109-2025-cl47-st1978"></a>189
 
-<a id="izm-109-2025-cl47-st1981"></a>**Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st1979"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st1982"></a>Tabela 7. Korišćenje prostora po osnovu zauzeća objektima koji svojim izgledom narušavaju svojstva zaštićenog područja
+<a id="izm-109-2025-cl47-st1980"></a>Tabela 7. Korišćenje prostora po osnovu zauzeća objektima koji svojim izgledom narušavaju svojstva zaštićenog područja
 
-<a id="izm-109-2025-cl47-st1983"></a>Red. br.
+<a id="izm-109-2025-cl47-st1981"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st1984"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1982"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1985"></a>Osnovica
+<a id="izm-109-2025-cl47-st1983"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st1986"></a>Visina u RSD
+<a id="izm-109-2025-cl47-st1984"></a>Visina u RSD
 
-<a id="izm-109-2025-cl47-st1987"></a>1.
+<a id="izm-109-2025-cl47-st1985"></a>1.
 
-<a id="izm-109-2025-cl47-st1988"></a>Korišćenje prostora po osnovu zauzeća objektima koji svojim izgledom narušavaju svojstva zaštićenog područja
+<a id="izm-109-2025-cl47-st1986"></a>Korišćenje prostora po osnovu zauzeća objektima koji svojim izgledom narušavaju svojstva zaštićenog područja
 
-<a id="izm-109-2025-cl47-st1989"></a>m²
+<a id="izm-109-2025-cl47-st1987"></a>m²
 
-<a id="izm-109-2025-cl47-st1990"></a>531
+<a id="izm-109-2025-cl47-st1988"></a>553
 
-<a id="izm-109-2025-cl47-st1991"></a>Prilog 6
+<a id="izm-109-2025-cl47-st1989"></a>Prilog 6
 
-<a id="izm-109-2025-cl47-st1992"></a>Tabela 1. Visina naknada za zagađivanje životne sredine
+<a id="izm-109-2025-cl47-st1990"></a>Tabela 1. Visina naknada za zagađivanje životne sredine
 
-<a id="izm-109-2025-cl47-st1993"></a>Redni
+<a id="izm-109-2025-cl47-st1991"></a>Redni
 
-<a id="izm-109-2025-cl47-st1994"></a>broj
+<a id="izm-109-2025-cl47-st1992"></a>broj
 
-<a id="izm-109-2025-cl47-st1995"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st1993"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st1996"></a>osnovica
+<a id="izm-109-2025-cl47-st1994"></a>osnovica
 
-<a id="izm-109-2025-cl47-st1997"></a>Visina naknade u RSD / t
+<a id="izm-109-2025-cl47-st1995"></a>Visina naknade u RSD / t
 
-<a id="izm-109-2025-cl47-st1998"></a>I
+<a id="izm-109-2025-cl47-st1996"></a>I
 
-<a id="izm-109-2025-cl47-st1999"></a>Emisije zagađujuće materije
+<a id="izm-109-2025-cl47-st1997"></a>Emisije zagađujuće materije
 
-<a id="izm-109-2025-cl47-st2000"></a>1.
+<a id="izm-109-2025-cl47-st1998"></a>1.
 
-<a id="izm-109-2025-cl47-st2001"></a>emisije SO2
+<a id="izm-109-2025-cl47-st1999"></a>emisije SO2
 
-<a id="izm-109-2025-cl47-st2002"></a>t
+<a id="izm-109-2025-cl47-st2000"></a>t
 
-<a id="izm-109-2025-cl47-st2003"></a>10.940,00
+<a id="izm-109-2025-cl47-st2001"></a>11.388,54
 
-<a id="izm-109-2025-cl47-st2004"></a>2.
+<a id="izm-109-2025-cl47-st2002"></a>2.
 
-<a id="izm-109-2025-cl47-st2005"></a>emisije NO2
+<a id="izm-109-2025-cl47-st2003"></a>emisije NO2
 
-<a id="izm-109-2025-cl47-st2006"></a>t
+<a id="izm-109-2025-cl47-st2004"></a>t
 
-<a id="izm-109-2025-cl47-st2007"></a>8.752,02
+<a id="izm-109-2025-cl47-st2005"></a>9.110,85
 
-<a id="izm-109-2025-cl47-st2008"></a>3.
+<a id="izm-109-2025-cl47-st2006"></a>3.
 
-<a id="izm-109-2025-cl47-st2009"></a>praškaste materije
+<a id="izm-109-2025-cl47-st2007"></a>praškaste materije
 
-<a id="izm-109-2025-cl47-st2010"></a>3.1.
+<a id="izm-109-2025-cl47-st2008"></a>3.1.
 
-<a id="izm-109-2025-cl47-st2011"></a>emisije praškastih materija
+<a id="izm-109-2025-cl47-st2009"></a>emisije praškastih materija
 
-<a id="izm-109-2025-cl47-st2012"></a>t
+<a id="izm-109-2025-cl47-st2010"></a>t
 
-<a id="izm-109-2025-cl47-st2013"></a>17.506,44
+<a id="izm-109-2025-cl47-st2011"></a>18.224,20
 
-<a id="izm-109-2025-cl47-st2014"></a>3.2.
+<a id="izm-109-2025-cl47-st2012"></a>3.2.
 
-<a id="izm-109-2025-cl47-st2015"></a>emisije praškastih materija iz asfaltnih baza
+<a id="izm-109-2025-cl47-st2013"></a>emisije praškastih materija iz asfaltnih baza
 
-<a id="izm-109-2025-cl47-st2016"></a>t
+<a id="izm-109-2025-cl47-st2014"></a>t
 
-<a id="izm-109-2025-cl47-st2017"></a>169.415,20
+<a id="izm-109-2025-cl47-st2015"></a>176.361,22
 
-<a id="izm-109-2025-cl47-st2018"></a>4.
+<a id="izm-109-2025-cl47-st2016"></a>4.
 
-<a id="izm-109-2025-cl47-st2019"></a>proizvedeni ili odloženi otpad
+<a id="izm-109-2025-cl47-st2017"></a>proizvedeni ili odloženi otpad
 
-<a id="izm-109-2025-cl47-st2020"></a>4.1.
+<a id="izm-109-2025-cl47-st2018"></a>4.1.
 
-<a id="izm-109-2025-cl47-st2021"></a>emisije proizvedenog ili odloženog opasnog industrijskog otpada
+<a id="izm-109-2025-cl47-st2019"></a>emisije proizvedenog ili odloženog opasnog industrijskog otpada
 
-<a id="izm-109-2025-cl47-st2022"></a>t
+<a id="izm-109-2025-cl47-st2020"></a>t
 
-<a id="izm-109-2025-cl47-st2023"></a>1.861,20
+<a id="izm-109-2025-cl47-st2021"></a>1.937,51
 
-<a id="izm-109-2025-cl47-st2024"></a>II
+<a id="izm-109-2025-cl47-st2022"></a>II
 
-<a id="izm-109-2025-cl47-st2025"></a>Uvezena supstanca koja oštećuje ozonski omotač
+<a id="izm-109-2025-cl47-st2023"></a>Uvezena supstanca koja oštećuje ozonski omotač
 
-<a id="izm-109-2025-cl47-st2026"></a>1.
+<a id="izm-109-2025-cl47-st2024"></a>1.
 
-<a id="izm-109-2025-cl47-st2027"></a>uvezena supstanca koja oštećuje ozonski omotač
+<a id="izm-109-2025-cl47-st2025"></a>uvezena supstanca koja oštećuje ozonski omotač
 
-<a id="izm-109-2025-cl47-st2028"></a>kg
+<a id="izm-109-2025-cl47-st2026"></a>kg
 
-<a id="izm-109-2025-cl47-st2029"></a>63,17
+<a id="izm-109-2025-cl47-st2027"></a>65,76
 
-<a id="izm-109-2025-cl47-st2030"></a>III
+<a id="izm-109-2025-cl47-st2028"></a>III
 
-<a id="izm-109-2025-cl47-st2031"></a>Plastične kese stavljene na tržište Republike Srbije
+<a id="izm-109-2025-cl47-st2029"></a>Plastične kese stavljene na tržište Republike Srbije
 
-<a id="izm-109-2025-cl47-st2032"></a>1.
+<a id="izm-109-2025-cl47-st2030"></a>1.
 
-<a id="izm-109-2025-cl47-st2033"></a>plastične kese stavljene na tržište Republike Srbije, osim kompostabilnih kesa po standardu SRPS EN 13432:2005
+<a id="izm-109-2025-cl47-st2031"></a>plastične kese stavljene na tržište Republike Srbije, osim kompostabilnih kesa po standardu SRPS EN 13432:2005
 
-<a id="izm-109-2025-cl47-st2034"></a>t
+<a id="izm-109-2025-cl47-st2032"></a>t
 
-<a id="izm-109-2025-cl47-st2035"></a>8.503,66
+<a id="izm-109-2025-cl47-st2033"></a>8.852,31
 
-<a id="izm-109-2025-cl47-st2036"></a>**Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st2034"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st2037"></a>Tabela 2. Visina naknade za zaštitu i unapređivanje životne sredine:
+<a id="izm-109-2025-cl47-st2035"></a>Tabela 2. Visina naknade za zaštitu i unapređivanje životne sredine:
 
-<a id="izm-109-2025-cl47-st2038"></a>Red.
+<a id="izm-109-2025-cl47-st2036"></a>Red.
 
-<a id="izm-109-2025-cl47-st2039"></a>br.
+<a id="izm-109-2025-cl47-st2037"></a>br.
 
-<a id="izm-109-2025-cl47-st2040"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st2038"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st2041"></a>Osnovica
+<a id="izm-109-2025-cl47-st2039"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st2042"></a>Maksimalan iznos naknade
+<a id="izm-109-2025-cl47-st2040"></a>Maksimalan iznos naknade
 
-<a id="izm-109-2025-cl47-st2043"></a>1.
+<a id="izm-109-2025-cl47-st2041"></a>1.
 
-<a id="izm-109-2025-cl47-st2044"></a>transport nafte i naftnih derivata, odnosno sirovina, proizvoda i poluproizvoda hemijskih i drugih opasnih materija iz industrije ili za industriju, odnosno transport sirovina, proizvoda i poluproizvoda hemijskih i drugih opasnih materija namenjenih daljoj prodaji iz skladišta
+<a id="izm-109-2025-cl47-st2042"></a>transport nafte i naftnih derivata, odnosno sirovina, proizvoda i poluproizvoda hemijskih i drugih opasnih materija iz industrije ili za industriju, odnosno transport sirovina, proizvoda i poluproizvoda hemijskih i drugih opasnih materija namenjenih daljoj prodaji iz skladišta
 
-<a id="izm-109-2025-cl47-st2045"></a>t
+<a id="izm-109-2025-cl47-st2043"></a>t
 
-<a id="izm-109-2025-cl47-st2046"></a>109,29 RSD
+<a id="izm-109-2025-cl47-st2044"></a>113,77 RSD
 
-<a id="izm-109-2025-cl47-st2047"></a>2.
+<a id="izm-109-2025-cl47-st2045"></a>2.
 
-<a id="izm-109-2025-cl47-st2048"></a>obavljanje određenih aktivnosti koje utiču na životnu sredinu
+<a id="izm-109-2025-cl47-st2046"></a>obavljanje određenih aktivnosti koje utiču na životnu sredinu
 
-<a id="izm-109-2025-cl47-st2049"></a>stepen negativnog uticaja na životnu sredinu koje nastaje obavljanjem aktivnosti od uticaja na životnu sredinu
+<a id="izm-109-2025-cl47-st2047"></a>stepen negativnog uticaja na životnu sredinu koje nastaje obavljanjem aktivnosti od uticaja na životnu sredinu
 
-<a id="izm-109-2025-cl47-st2050"></a>do 0,4% ukupnog prihoda u prethodnoj godini, odnosno do 0,4% paušalno utvrđenog prihoda rešenjem poreskog organa za prethodnu godinu
+<a id="izm-109-2025-cl47-st2048"></a>do 0,4% ukupnog prihoda u prethodnoj godini, odnosno do 0,4% paušalno utvrđenog prihoda rešenjem poreskog organa za prethodnu godinu
 
-<a id="izm-109-2025-cl47-st2051"></a>**Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st2049"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st2052"></a>Prilog 7
+<a id="izm-109-2025-cl47-st2050"></a>Prilog 7
 
-<a id="izm-109-2025-cl47-st2053"></a>Tabela 1. Visina naknade za gume
+<a id="izm-109-2025-cl47-st2051"></a>Tabela 1. Visina naknade za gume
 
-<a id="izm-109-2025-cl47-st2054"></a>Redni
+<a id="izm-109-2025-cl47-st2052"></a>Redni
 
-<a id="izm-109-2025-cl47-st2055"></a>broj
+<a id="izm-109-2025-cl47-st2053"></a>broj
 
-<a id="izm-109-2025-cl47-st2056"></a>Vrsta proizvoda
+<a id="izm-109-2025-cl47-st2054"></a>Vrsta proizvoda
 
-<a id="izm-109-2025-cl47-st2057"></a>Jedinica
+<a id="izm-109-2025-cl47-st2055"></a>Jedinica
 
-<a id="izm-109-2025-cl47-st2058"></a>mere
+<a id="izm-109-2025-cl47-st2056"></a>mere
 
-<a id="izm-109-2025-cl47-st2059"></a>Visina naknade
+<a id="izm-109-2025-cl47-st2057"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st2060"></a>(RSD/jed. mere)
+<a id="izm-109-2025-cl47-st2058"></a>(RSD/jed. mere)
 
-<a id="izm-109-2025-cl47-st2061"></a>1.
+<a id="izm-109-2025-cl47-st2059"></a>1.
 
-<a id="izm-109-2025-cl47-st2062"></a>uvezene, proizvedene ili protektirane gume za motorna vozila (automobila, autobusa, kamiona, motorcikala i dr.), poljoprivrednih i građevinskih mašina, prikolica, letelica, vučenih mašina, drugih mašina i uređaja i ostalih sličnih proizvoda od gume
+<a id="izm-109-2025-cl47-st2060"></a>uvezene, proizvedene ili protektirane gume za motorna vozila (automobila, autobusa, kamiona, motorcikala i dr.), poljoprivrednih i građevinskih mašina, prikolica, letelica, vučenih mašina, drugih mašina i uređaja i ostalih sličnih proizvoda od gume
 
-<a id="izm-109-2025-cl47-st2063"></a>kg
+<a id="izm-109-2025-cl47-st2061"></a>kg
 
-<a id="izm-109-2025-cl47-st2064"></a>24,81
+<a id="izm-109-2025-cl47-st2062"></a>25,83
 
-<a id="izm-109-2025-cl47-st2065"></a>2.
+<a id="izm-109-2025-cl47-st2063"></a>2.
 
-<a id="izm-109-2025-cl47-st2066"></a>gume koje su sastavni deo uvezenih ili proizvedenih autobusa, teretnih vozila, radnih mašina, radnih vozila i traktora, vazduhoplova i drugih letelica i kompleta točkova (guma i naplatak), i to za:
+<a id="izm-109-2025-cl47-st2064"></a>gume koje su sastavni deo uvezenih ili proizvedenih autobusa, teretnih vozila, radnih mašina, radnih vozila i traktora, vazduhoplova i drugih letelica i kompleta točkova (guma i naplatak), i to za:
 
-<a id="izm-109-2025-cl47-st2067"></a>(1) automobilske prikolice,
+<a id="izm-109-2025-cl47-st2065"></a>(1) automobilske prikolice,
 
-<a id="izm-109-2025-cl47-st2068"></a>(2) traktore,
+<a id="izm-109-2025-cl47-st2066"></a>(2) traktore,
 
-<a id="izm-109-2025-cl47-st2069"></a>(3) kamione, autobuse i viljuškare,
+<a id="izm-109-2025-cl47-st2067"></a>(3) kamione, autobuse i viljuškare,
 
-<a id="izm-109-2025-cl47-st2070"></a>(4) građevinske radne mašine,
+<a id="izm-109-2025-cl47-st2068"></a>(4) građevinske radne mašine,
 
-<a id="izm-109-2025-cl47-st2071"></a>(5) poljoprivredne mašine,
+<a id="izm-109-2025-cl47-st2069"></a>(5) poljoprivredne mašine,
 
-<a id="izm-109-2025-cl47-st2072"></a>(6) teretne prikolice i vučene mašine u iznosu od
+<a id="izm-109-2025-cl47-st2070"></a>(6) teretne prikolice i vučene mašine u iznosu od
 
-<a id="izm-109-2025-cl47-st2073"></a>(7) ostala vozila, transportne uređaje, letelice i drugo
+<a id="izm-109-2025-cl47-st2071"></a>(7) ostala vozila, transportne uređaje, letelice i drugo
 
-<a id="izm-109-2025-cl47-st2074"></a>kg
+<a id="izm-109-2025-cl47-st2072"></a>kg
 
-<a id="izm-109-2025-cl47-st2075"></a>24,81
+<a id="izm-109-2025-cl47-st2073"></a>25,83
 
-<a id="izm-109-2025-cl47-st2076"></a>Tabela 2. Visina naknade za baterije i akumulatore
+<a id="izm-109-2025-cl47-st2074"></a>Tabela 2. Visina naknade za baterije i akumulatore
 
-<a id="izm-109-2025-cl47-st2077"></a>Redni
+<a id="izm-109-2025-cl47-st2075"></a>Redni
 
-<a id="izm-109-2025-cl47-st2078"></a>broj
+<a id="izm-109-2025-cl47-st2076"></a>broj
 
-<a id="izm-109-2025-cl47-st2079"></a>Vrsta proizvoda
+<a id="izm-109-2025-cl47-st2077"></a>Vrsta proizvoda
 
-<a id="izm-109-2025-cl47-st2080"></a>Jedinica
+<a id="izm-109-2025-cl47-st2078"></a>Jedinica
 
-<a id="izm-109-2025-cl47-st2081"></a>mere
+<a id="izm-109-2025-cl47-st2079"></a>mere
 
-<a id="izm-109-2025-cl47-st2082"></a>Visina naknade
+<a id="izm-109-2025-cl47-st2080"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st2083"></a>(RSD/jed. mere)
+<a id="izm-109-2025-cl47-st2081"></a>(RSD/jed. mere)
 
-<a id="izm-109-2025-cl47-st2084"></a>1.
+<a id="izm-109-2025-cl47-st2082"></a>1.
 
-<a id="izm-109-2025-cl47-st2085"></a>starteri
+<a id="izm-109-2025-cl47-st2083"></a>starteri
 
-<a id="izm-109-2025-cl47-st2086"></a>kg
+<a id="izm-109-2025-cl47-st2084"></a>kg
 
-<a id="izm-109-2025-cl47-st2087"></a>21,88
+<a id="izm-109-2025-cl47-st2085"></a>22,78
 
-<a id="izm-109-2025-cl47-st2088"></a>2.
+<a id="izm-109-2025-cl47-st2086"></a>2.
 
-<a id="izm-109-2025-cl47-st2089"></a>prenosne baterije ili akumulatori
+<a id="izm-109-2025-cl47-st2087"></a>prenosne baterije ili akumulatori
 
-<a id="izm-109-2025-cl47-st2090"></a>kg
+<a id="izm-109-2025-cl47-st2088"></a>kg
 
-<a id="izm-109-2025-cl47-st2091"></a>218,68
+<a id="izm-109-2025-cl47-st2089"></a>227,65
 
-<a id="izm-109-2025-cl47-st2092"></a>3.
+<a id="izm-109-2025-cl47-st2090"></a>3.
 
-<a id="izm-109-2025-cl47-st2093"></a>industrijske baterije i akumulatori
+<a id="izm-109-2025-cl47-st2091"></a>industrijske baterije i akumulatori
 
-<a id="izm-109-2025-cl47-st2094"></a>kg
+<a id="izm-109-2025-cl47-st2092"></a>kg
 
-<a id="izm-109-2025-cl47-st2095"></a>21,88
+<a id="izm-109-2025-cl47-st2093"></a>22,78
 
-<a id="izm-109-2025-cl47-st2096"></a>Tabela 3. Visina naknade za ulja
+<a id="izm-109-2025-cl47-st2094"></a>Tabela 3. Visina naknade za ulja
 
-<a id="izm-109-2025-cl47-st2097"></a>Redni
+<a id="izm-109-2025-cl47-st2095"></a>Redni
 
-<a id="izm-109-2025-cl47-st2098"></a>broj
+<a id="izm-109-2025-cl47-st2096"></a>broj
 
-<a id="izm-109-2025-cl47-st2099"></a>Vrsta proizvoda
+<a id="izm-109-2025-cl47-st2097"></a>Vrsta proizvoda
 
-<a id="izm-109-2025-cl47-st2100"></a>Jedinica
+<a id="izm-109-2025-cl47-st2098"></a>Jedinica
 
-<a id="izm-109-2025-cl47-st2101"></a>mere
+<a id="izm-109-2025-cl47-st2099"></a>mere
 
-<a id="izm-109-2025-cl47-st2102"></a>Visina naknade
+<a id="izm-109-2025-cl47-st2100"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st2103"></a>(RSD/jed. mere)
+<a id="izm-109-2025-cl47-st2101"></a>(RSD/jed. mere)
 
-<a id="izm-109-2025-cl47-st2104"></a>1.
+<a id="izm-109-2025-cl47-st2102"></a>1.
 
-<a id="izm-109-2025-cl47-st2105"></a>motorna ulja, kompresorska ulja i turbinska ulja
+<a id="izm-109-2025-cl47-st2103"></a>motorna ulja, kompresorska ulja i turbinska ulja
 
-<a id="izm-109-2025-cl47-st2106"></a>kg
+<a id="izm-109-2025-cl47-st2104"></a>kg
 
-<a id="izm-109-2025-cl47-st2107"></a>2.
+<a id="izm-109-2025-cl47-st2105"></a>2.
 
-<a id="izm-109-2025-cl47-st2108"></a>tečnosti za hidraulične namene
+<a id="izm-109-2025-cl47-st2106"></a>tečnosti za hidraulične namene
 
-<a id="izm-109-2025-cl47-st2109"></a>kg
+<a id="izm-109-2025-cl47-st2107"></a>kg
 
-<a id="izm-109-2025-cl47-st2110"></a>14,581
+<a id="izm-109-2025-cl47-st2108"></a>15,181
 
-<a id="izm-109-2025-cl47-st2111"></a>3.
+<a id="izm-109-2025-cl47-st2109"></a>3.
 
-<a id="izm-109-2025-cl47-st2112"></a>ulja za menjače i reduktore
+<a id="izm-109-2025-cl47-st2110"></a>ulja za menjače i reduktore
 
-<a id="izm-109-2025-cl47-st2113"></a>kg
+<a id="izm-109-2025-cl47-st2111"></a>kg
 
-<a id="izm-109-2025-cl47-st2114"></a>14,581
+<a id="izm-109-2025-cl47-st2112"></a>15,181
 
-<a id="izm-109-2025-cl47-st2115"></a>4.
+<a id="izm-109-2025-cl47-st2113"></a>4.
 
-<a id="izm-109-2025-cl47-st2116"></a>sredstva za obradu metala i antikorozivna ulja
+<a id="izm-109-2025-cl47-st2114"></a>sredstva za obradu metala i antikorozivna ulja
 
-<a id="izm-109-2025-cl47-st2117"></a>kg
+<a id="izm-109-2025-cl47-st2115"></a>kg
 
-<a id="izm-109-2025-cl47-st2118"></a>14,581
+<a id="izm-109-2025-cl47-st2116"></a>15,181
 
-<a id="izm-109-2025-cl47-st2119"></a>5.
+<a id="izm-109-2025-cl47-st2117"></a>5.
 
-<a id="izm-109-2025-cl47-st2120"></a>elektroizolaciona ulja
+<a id="izm-109-2025-cl47-st2118"></a>elektroizolaciona ulja
 
-<a id="izm-109-2025-cl47-st2121"></a>kg
+<a id="izm-109-2025-cl47-st2119"></a>kg
 
-<a id="izm-109-2025-cl47-st2122"></a>14,581
+<a id="izm-109-2025-cl47-st2120"></a>15,181
 
-<a id="izm-109-2025-cl47-st2123"></a>6.
+<a id="izm-109-2025-cl47-st2121"></a>6.
 
-<a id="izm-109-2025-cl47-st2124"></a>ulja teška i ostala ulja
+<a id="izm-109-2025-cl47-st2122"></a>ulja teška i ostala ulja
 
-<a id="izm-109-2025-cl47-st2125"></a>kg
+<a id="izm-109-2025-cl47-st2123"></a>kg
 
-<a id="izm-109-2025-cl47-st2126"></a>14,581
+<a id="izm-109-2025-cl47-st2124"></a>15,181
 
-<a id="izm-109-2025-cl47-st2127"></a>7.
+<a id="izm-109-2025-cl47-st2125"></a>7.
 
-<a id="izm-109-2025-cl47-st2128"></a>ostali preparati koji se ne upotrebljavaju za obradu tekstilnih materijala, kože, krzna ili drugih materijala
+<a id="izm-109-2025-cl47-st2126"></a>ostali preparati koji se ne upotrebljavaju za obradu tekstilnih materijala, kože, krzna ili drugih materijala
 
-<a id="izm-109-2025-cl47-st2129"></a>kg
+<a id="izm-109-2025-cl47-st2127"></a>kg
 
-<a id="izm-109-2025-cl47-st2130"></a>14,581
+<a id="izm-109-2025-cl47-st2128"></a>15,181
 
-<a id="izm-109-2025-cl47-st2131"></a>8.
+<a id="izm-109-2025-cl47-st2129"></a>8.
 
-<a id="izm-109-2025-cl47-st2132"></a>ostali preparati koji sadrže 70 % ili više, po masi, ulja od nafte ili ulja dobijenih od bitumenoznih minerala, ali ne kao osnovni sastojak i koji se ne upotrebljavaju za obradu tekstilnih materijala, kože, krzna ili drugih materijala
+<a id="izm-109-2025-cl47-st2130"></a>ostali preparati koji sadrže 70 % ili više, po masi, ulja od nafte ili ulja dobijenih od bitumenoznih minerala, ali ne kao osnovni sastojak i koji se ne upotrebljavaju za obradu tekstilnih materijala, kože, krzna ili drugih materijala
 
-<a id="izm-109-2025-cl47-st2133"></a>kg
+<a id="izm-109-2025-cl47-st2131"></a>kg
 
-<a id="izm-109-2025-cl47-st2134"></a>14,581
+<a id="izm-109-2025-cl47-st2132"></a>15,181
 
-<a id="izm-109-2025-cl47-st2135"></a>9.
+<a id="izm-109-2025-cl47-st2133"></a>9.
 
-<a id="izm-109-2025-cl47-st2136"></a>tečnosti za hidraulične kočnice i ostale
+<a id="izm-109-2025-cl47-st2134"></a>tečnosti za hidraulične kočnice i ostale
 
-<a id="izm-109-2025-cl47-st2137"></a>pripremljene tečnosti za transmisiju, koje ne sadrže ili sadrže manje od 70% po masi ulja od nafte ili ulja dobijena od bitumenoznih materijala
+<a id="izm-109-2025-cl47-st2135"></a>pripremljene tečnosti za transmisiju, koje ne sadrže ili sadrže manje od 70% po masi ulja od nafte ili ulja dobijena od bitumenoznih materijala
 
-<a id="izm-109-2025-cl47-st2138"></a>kg
+<a id="izm-109-2025-cl47-st2136"></a>kg
 
-<a id="izm-109-2025-cl47-st2139"></a>14,581
+<a id="izm-109-2025-cl47-st2137"></a>15,181
 
-<a id="izm-109-2025-cl47-st2140"></a>* Da bi se količina u litrima izrazila u kilogramima potrebno je količinu u litrima pomnožiti sa 0.9.
+<a id="izm-109-2025-cl47-st2138"></a>* Da bi se količina u litrima izrazila u kilogramima potrebno je količinu u litrima pomnožiti sa 0.9.
 
-<a id="izm-109-2025-cl47-st2141"></a>1Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st2139"></a>1Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st2142"></a>Tabela 4. Visina naknade za upravljanje otpadnim električnim i elektronskim proizvodima
+<a id="izm-109-2025-cl47-st2140"></a>Tabela 4. Visina naknade za upravljanje otpadnim električnim i elektronskim proizvodima
 
-<a id="izm-109-2025-cl47-st2143"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2141"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2144"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2142"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2145"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2143"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2146"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2144"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2147"></a>RAZRED 1. Veliki kućni aparati
+<a id="izm-109-2025-cl47-st2145"></a>RAZRED 1. Veliki kućni aparati
 
-<a id="izm-109-2025-cl47-st2148"></a>Električni fenovi
+<a id="izm-109-2025-cl47-st2146"></a>Električni fenovi
 
-<a id="izm-109-2025-cl47-st2149"></a>Ventilatori, snage do 125 W, za civilne vazduhoplove
+<a id="izm-109-2025-cl47-st2147"></a>Ventilatori, snage do 125 W, za civilne vazduhoplove
 
-<a id="izm-109-2025-cl47-st2150"></a>kd
+<a id="izm-109-2025-cl47-st2148"></a>kd
 
-<a id="izm-109-2025-cl47-st2151"></a>73,01
+<a id="izm-109-2025-cl47-st2149"></a>76,00
 
-<a id="izm-109-2025-cl47-st2152"></a>Električni fenovi
+<a id="izm-109-2025-cl47-st2150"></a>Električni fenovi
 
-<a id="izm-109-2025-cl47-st2153"></a>Aksijalni ventilatori, ostali, Centrifugalni ventilatori, ostali, Ventilatori, centrifugalni, ostali, za civilne vazduhoplove
+<a id="izm-109-2025-cl47-st2151"></a>Aksijalni ventilatori, ostali, Centrifugalni ventilatori, ostali, Ventilatori, centrifugalni, ostali, za civilne vazduhoplove
 
-<a id="izm-109-2025-cl47-st2154"></a>kg
+<a id="izm-109-2025-cl47-st2152"></a>kg
 
-<a id="izm-109-2025-cl47-st2155"></a>43,87
+<a id="izm-109-2025-cl47-st2153"></a>45,67
 
-<a id="izm-109-2025-cl47-st2156"></a>Električni radijatori
+<a id="izm-109-2025-cl47-st2154"></a>Električni radijatori
 
-<a id="izm-109-2025-cl47-st2157"></a>Radijatori napunjeni tečnošću, Grejači konvekcioni, Aparati za grejanje prostora sa ventilatorom, Aparati električni za grejanje prostora, ostalo
+<a id="izm-109-2025-cl47-st2155"></a>Radijatori napunjeni tečnošću, Grejači konvekcioni, Aparati za grejanje prostora sa ventilatorom, Aparati električni za grejanje prostora, ostalo
 
-<a id="izm-109-2025-cl47-st2158"></a>kg
+<a id="izm-109-2025-cl47-st2156"></a>kg
 
-<a id="izm-109-2025-cl47-st2159"></a>43,87
+<a id="izm-109-2025-cl47-st2157"></a>45,67
 
-<a id="izm-109-2025-cl47-st2160"></a>Električni šporeti
+<a id="izm-109-2025-cl47-st2158"></a>Električni šporeti
 
-<a id="izm-109-2025-cl47-st2161"></a>Rešoi sa jednom ili više grejnih ploča, ostalo,
+<a id="izm-109-2025-cl47-st2159"></a>Rešoi sa jednom ili više grejnih ploča, ostalo,
 
-<a id="izm-109-2025-cl47-st2162"></a>kd
+<a id="izm-109-2025-cl47-st2160"></a>kd
 
-<a id="izm-109-2025-cl47-st2163"></a>116,87
+<a id="izm-109-2025-cl47-st2161"></a>121,66
 
-<a id="izm-109-2025-cl47-st2164"></a>Električni šporeti, ugradne rerne
+<a id="izm-109-2025-cl47-st2162"></a>Električni šporeti, ugradne rerne
 
-<a id="izm-109-2025-cl47-st2165"></a>Štednjaci, Mikrotalasne pećnice pećnice za ugradnju
+<a id="izm-109-2025-cl47-st2163"></a>Štednjaci, Mikrotalasne pećnice pećnice za ugradnju
 
-<a id="izm-109-2025-cl47-st2166"></a>kd
+<a id="izm-109-2025-cl47-st2164"></a>kd
 
-<a id="izm-109-2025-cl47-st2167"></a>1.168,23
+<a id="izm-109-2025-cl47-st2165"></a>1.216,13
 
-<a id="izm-109-2025-cl47-st2168"></a>Električni šporeti
+<a id="izm-109-2025-cl47-st2166"></a>Električni šporeti
 
-<a id="izm-109-2025-cl47-st2169"></a>Aparati za kuvanje i rešoi za ugradnju
+<a id="izm-109-2025-cl47-st2167"></a>Aparati za kuvanje i rešoi za ugradnju
 
-<a id="izm-109-2025-cl47-st2170"></a>kd
+<a id="izm-109-2025-cl47-st2168"></a>kd
 
-<a id="izm-109-2025-cl47-st2171"></a>365,07
+<a id="izm-109-2025-cl47-st2169"></a>380,04
 
-<a id="izm-109-2025-cl47-st2172"></a>Električni uređaji za grejanje
+<a id="izm-109-2025-cl47-st2170"></a>Električni uređaji za grejanje
 
-<a id="izm-109-2025-cl47-st2173"></a>Grejači vode, protočni
+<a id="izm-109-2025-cl47-st2171"></a>Grejači vode, protočni
 
-<a id="izm-109-2025-cl47-st2174"></a>kd
+<a id="izm-109-2025-cl47-st2172"></a>kd
 
-<a id="izm-109-2025-cl47-st2175"></a>73,01
+<a id="izm-109-2025-cl47-st2173"></a>76,00
 
-<a id="izm-109-2025-cl47-st2176"></a>Električni uređaji za grejanje
+<a id="izm-109-2025-cl47-st2174"></a>Električni uređaji za grejanje
 
-<a id="izm-109-2025-cl47-st2177"></a>Grejači vode, ostalo
+<a id="izm-109-2025-cl47-st2175"></a>Grejači vode, ostalo
 
-<a id="izm-109-2025-cl47-st2178"></a>kd
+<a id="izm-109-2025-cl47-st2176"></a>kd
 
-<a id="izm-109-2025-cl47-st2179"></a>292,05
+<a id="izm-109-2025-cl47-st2177"></a>304,02
 
-<a id="izm-109-2025-cl47-st2180"></a>Električni uređaji za grejanje
+<a id="izm-109-2025-cl47-st2178"></a>Električni uređaji za grejanje
 
-<a id="izm-109-2025-cl47-st2181"></a>Grejači vode, potapajući, Rashladni tornjevi i slična postrojenja za direktno hlađenje, Uređaji za vakum isparenje za nanošenje metala
+<a id="izm-109-2025-cl47-st2179"></a>Grejači vode, potapajući, Rashladni tornjevi i slična postrojenja za direktno hlađenje, Uređaji za vakum isparenje za nanošenje metala
 
-<a id="izm-109-2025-cl47-st2182"></a>kg
+<a id="izm-109-2025-cl47-st2180"></a>kg
 
-<a id="izm-109-2025-cl47-st2183"></a>43,87
+<a id="izm-109-2025-cl47-st2181"></a>45,67
 
-<a id="izm-109-2025-cl47-st2184"></a>Frižideri
+<a id="izm-109-2025-cl47-st2182"></a>Frižideri
 
-<a id="izm-109-2025-cl47-st2185"></a>Frižideri za domaćinstvo za ugradnju
+<a id="izm-109-2025-cl47-st2183"></a>Frižideri za domaćinstvo za ugradnju
 
-<a id="izm-109-2025-cl47-st2186"></a>kd
+<a id="izm-109-2025-cl47-st2184"></a>kd
 
-<a id="izm-109-2025-cl47-st2187"></a>876,17
+<a id="izm-109-2025-cl47-st2185"></a>912,09
 
-<a id="izm-109-2025-cl47-st2188"></a>Frižideri
+<a id="izm-109-2025-cl47-st2186"></a>Frižideri
 
-<a id="izm-109-2025-cl47-st2189"></a>Frižideri za domaćinstvo preko 250 l do 340 l
+<a id="izm-109-2025-cl47-st2187"></a>Frižideri za domaćinstvo preko 250 l do 340 l
 
-<a id="izm-109-2025-cl47-st2190"></a>kd
+<a id="izm-109-2025-cl47-st2188"></a>kd
 
-<a id="izm-109-2025-cl47-st2191"></a>1.752,34
+<a id="izm-109-2025-cl47-st2189"></a>1.824,19
 
-<a id="izm-109-2025-cl47-st2192"></a>Frižideri
+<a id="izm-109-2025-cl47-st2190"></a>Frižideri
 
-<a id="izm-109-2025-cl47-st2193"></a>Frižideri za domaćinstvo zapremine preko 340 l
+<a id="izm-109-2025-cl47-st2191"></a>Frižideri za domaćinstvo zapremine preko 340 l
 
-<a id="izm-109-2025-cl47-st2194"></a>kd
+<a id="izm-109-2025-cl47-st2192"></a>kd
 
-<a id="izm-109-2025-cl47-st2195"></a>2.044,40
+<a id="izm-109-2025-cl47-st2193"></a>2.128,22
 
-<a id="izm-109-2025-cl47-st2196"></a>Frižideri
+<a id="izm-109-2025-cl47-st2194"></a>Frižideri
 
-<a id="izm-109-2025-cl47-st2197"></a>Frižideri za domaćinstvo stoni, Frižideri za domaćinstvo, ostalo
+<a id="izm-109-2025-cl47-st2195"></a>Frižideri za domaćinstvo stoni, Frižideri za domaćinstvo, ostalo
 
-<a id="izm-109-2025-cl47-st2198"></a>kg
+<a id="izm-109-2025-cl47-st2196"></a>kg
 
-<a id="izm-109-2025-cl47-st2199"></a>43,87
+<a id="izm-109-2025-cl47-st2197"></a>45,67
 
-<a id="izm-109-2025-cl47-st2200"></a>Frižideri
+<a id="izm-109-2025-cl47-st2198"></a>Frižideri
 
-<a id="izm-109-2025-cl47-st2201"></a>Frižideri za domaćinstvo do 250 l
+<a id="izm-109-2025-cl47-st2199"></a>Frižideri za domaćinstvo do 250 l
 
-<a id="izm-109-2025-cl47-st2202"></a>kd
+<a id="izm-109-2025-cl47-st2200"></a>kd
 
-<a id="izm-109-2025-cl47-st2203"></a>876,17
+<a id="izm-109-2025-cl47-st2201"></a>912,09
 
-<a id="izm-109-2025-cl47-st2204"></a>Klima uređaji
+<a id="izm-109-2025-cl47-st2202"></a>Klima uređaji
 
-<a id="izm-109-2025-cl47-st2205"></a>Razdvojene jedinice („split-sistemi”)
+<a id="izm-109-2025-cl47-st2203"></a>Razdvojene jedinice („split-sistemi”)
 
-<a id="izm-109-2025-cl47-st2206"></a>kd
+<a id="izm-109-2025-cl47-st2204"></a>kd
 
-<a id="izm-109-2025-cl47-st2207"></a>1.460,41
+<a id="izm-109-2025-cl47-st2205"></a>1.520,29
 
-<a id="izm-109-2025-cl47-st2208"></a>Klima uređaji
+<a id="izm-109-2025-cl47-st2206"></a>Klima uređaji
 
-<a id="izm-109-2025-cl47-st2209"></a>Uređaji za klimatizaciju za motorna vozila, Reverzibilne toplotne pumpe sa ventilatorom na motorni pogon i elementima za menjanje temperature: za civilne vazduhoplove, Uređaji za klimatizaciju, ostalo, sa ugrađenom rashladnom jedinicom, ostalo, Uređaji za klimatizaciju, prozorski ili zidni, samostalni (kompaktni), Uređaji za klimatizaciju, ostalo, bez ugrađene rashladne jedinice, ostalo
+<a id="izm-109-2025-cl47-st2207"></a>Uređaji za klimatizaciju za motorna vozila, Reverzibilne toplotne pumpe sa ventilatorom na motorni pogon i elementima za menjanje temperature: za civilne vazduhoplove, Uređaji za klimatizaciju, ostalo, sa ugrađenom rashladnom jedinicom, ostalo, Uređaji za klimatizaciju, prozorski ili zidni, samostalni (kompaktni), Uređaji za klimatizaciju, ostalo, bez ugrađene rashladne jedinice, ostalo
 
-<a id="izm-109-2025-cl47-st2210"></a>kg
+<a id="izm-109-2025-cl47-st2208"></a>kg
 
-<a id="izm-109-2025-cl47-st2211"></a>43,87
+<a id="izm-109-2025-cl47-st2209"></a>45,67
 
-<a id="izm-109-2025-cl47-st2212"></a>Mašine za pranje posuđa
+<a id="izm-109-2025-cl47-st2210"></a>Mašine za pranje posuđa
 
-<a id="izm-109-2025-cl47-st2213"></a>Mašine za pranje posuđa za domaćinstvo
+<a id="izm-109-2025-cl47-st2211"></a>Mašine za pranje posuđa za domaćinstvo
 
-<a id="izm-109-2025-cl47-st2214"></a>kd
+<a id="izm-109-2025-cl47-st2212"></a>kd
 
-<a id="izm-109-2025-cl47-st2215"></a>1.460,41
+<a id="izm-109-2025-cl47-st2213"></a>1.520,29
 
-<a id="izm-109-2025-cl47-st2216"></a>Mašine za pranje veša
+<a id="izm-109-2025-cl47-st2214"></a>Mašine za pranje veša
 
-<a id="izm-109-2025-cl47-st2217"></a>Mašine za pranje rublja koje se pune odozgo, Mašine za pranje rublja koje se pune sa prednje strane, Mašine za pranje kapaciteta suvog rublja preko 6 kg, do 10 kg i ostalo
+<a id="izm-109-2025-cl47-st2215"></a>Mašine za pranje rublja koje se pune odozgo, Mašine za pranje rublja koje se pune sa prednje strane, Mašine za pranje kapaciteta suvog rublja preko 6 kg, do 10 kg i ostalo
 
-<a id="izm-109-2025-cl47-st2218"></a>kd
+<a id="izm-109-2025-cl47-st2216"></a>kd
 
-<a id="izm-109-2025-cl47-st2219"></a>1.460,41
+<a id="izm-109-2025-cl47-st2217"></a>1.520,29
 
-<a id="izm-109-2025-cl47-st2220"></a>Mašine za pranje veša
+<a id="izm-109-2025-cl47-st2218"></a>Mašine za pranje veša
 
-<a id="izm-109-2025-cl47-st2221"></a>Mašine za pranje rublja do 10 kg, sa centrifugom, ostalo
+<a id="izm-109-2025-cl47-st2219"></a>Mašine za pranje rublja do 10 kg, sa centrifugom, ostalo
 
-<a id="izm-109-2025-cl47-st2222"></a>kg
+<a id="izm-109-2025-cl47-st2220"></a>kg
 
-<a id="izm-109-2025-cl47-st2223"></a>43,87
+<a id="izm-109-2025-cl47-st2221"></a>45,67
 
-<a id="izm-109-2025-cl47-st2224"></a>Mašine za pranje veša
+<a id="izm-109-2025-cl47-st2222"></a>Mašine za pranje veša
 
-<a id="izm-109-2025-cl47-st2225"></a>Mašine za pranje rublja preko 10 kg kapaciteta
+<a id="izm-109-2025-cl47-st2223"></a>Mašine za pranje rublja preko 10 kg kapaciteta
 
-<a id="izm-109-2025-cl47-st2226"></a>kg
+<a id="izm-109-2025-cl47-st2224"></a>kg
 
-<a id="izm-109-2025-cl47-st2227"></a>43,87
+<a id="izm-109-2025-cl47-st2225"></a>45,67
 
-<a id="izm-109-2025-cl47-st2228"></a>Mašine za sušenje veša
+<a id="izm-109-2025-cl47-st2226"></a>Mašine za sušenje veša
 
-<a id="izm-109-2025-cl47-st2229"></a>Centrifuge, uključujući mašine za centrifugalno sušenje, ostalo
+<a id="izm-109-2025-cl47-st2227"></a>Centrifuge, uključujući mašine za centrifugalno sušenje, ostalo
 
-<a id="izm-109-2025-cl47-st2230"></a>kg
+<a id="izm-109-2025-cl47-st2228"></a>kg
 
-<a id="izm-109-2025-cl47-st2231"></a>43,87
+<a id="izm-109-2025-cl47-st2229"></a>45,67
 
-<a id="izm-109-2025-cl47-st2232"></a>Mašine za sušenje veša
+<a id="izm-109-2025-cl47-st2230"></a>Mašine za sušenje veša
 
-<a id="izm-109-2025-cl47-st2233"></a>Mašine za sušenje kapaciteta suvog rublja do 10 kg, Mašine za sušenje tkanina i prediva, ostalo
+<a id="izm-109-2025-cl47-st2231"></a>Mašine za sušenje kapaciteta suvog rublja do 10 kg, Mašine za sušenje tkanina i prediva, ostalo
 
-<a id="izm-109-2025-cl47-st2234"></a>kd
+<a id="izm-109-2025-cl47-st2232"></a>kd
 
-<a id="izm-109-2025-cl47-st2235"></a>1.163,23
+<a id="izm-109-2025-cl47-st2233"></a>1.216,13
 
-<a id="izm-109-2025-cl47-st2236"></a>Mikrotalasne peći
+<a id="izm-109-2025-cl47-st2234"></a>Mikrotalasne peći
 
-<a id="izm-109-2025-cl47-st2237"></a>Pećnice mikrotalasne
+<a id="izm-109-2025-cl47-st2235"></a>Pećnice mikrotalasne
 
-<a id="izm-109-2025-cl47-st2238"></a>kd
+<a id="izm-109-2025-cl47-st2236"></a>kd
 
-<a id="izm-109-2025-cl47-st2239"></a>438,10
+<a id="izm-109-2025-cl47-st2237"></a>456,06
 
-<a id="izm-109-2025-cl47-st2240"></a>Ostala oprema za klimatizaciju i ventilaciju
+<a id="izm-109-2025-cl47-st2238"></a>Ostala oprema za klimatizaciju i ventilaciju
 
-<a id="izm-109-2025-cl47-st2241"></a>Odstranjivači mirisa sa stranicom do 120 cm
+<a id="izm-109-2025-cl47-st2239"></a>Odstranjivači mirisa sa stranicom do 120 cm
 
-<a id="izm-109-2025-cl47-st2242"></a>kd
+<a id="izm-109-2025-cl47-st2240"></a>kd
 
-<a id="izm-109-2025-cl47-st2243"></a>292,05
+<a id="izm-109-2025-cl47-st2241"></a>304,02
 
-<a id="izm-109-2025-cl47-st2244"></a>Ostali uređaji za hlađenje, konzerviranje i odlaganje hrane
+<a id="izm-109-2025-cl47-st2242"></a>Ostali uređaji za hlađenje, konzerviranje i odlaganje hrane
 
-<a id="izm-109-2025-cl47-st2245"></a>Rashladne vitrine i pultovi za čuvanje zamrznute hrane, Uređaji za hlađenje ili zamrzavanje, ostalo, Sanduci, vitrine za duboko zamrzavanje, Ostali sanduci, vitrine i slični uređaji za hlađenje, Toplotne pumpe osim uređaja za klimatizaciju, Ostale toplotne pumpe osim uređaja za klimatizaciju
+<a id="izm-109-2025-cl47-st2243"></a>Rashladne vitrine i pultovi za čuvanje zamrznute hrane, Uređaji za hlađenje ili zamrzavanje, ostalo, Sanduci, vitrine za duboko zamrzavanje, Ostali sanduci, vitrine i slični uređaji za hlađenje, Toplotne pumpe osim uređaja za klimatizaciju, Ostale toplotne pumpe osim uređaja za klimatizaciju
 
-<a id="izm-109-2025-cl47-st2246"></a>kg
+<a id="izm-109-2025-cl47-st2244"></a>kg
 
-<a id="izm-109-2025-cl47-st2247"></a>43,87
+<a id="izm-109-2025-cl47-st2245"></a>45,67
 
-<a id="izm-109-2025-cl47-st2248"></a>Ostali uređaji za hlađenje, konzerviranje i odlaganje hrane
+<a id="izm-109-2025-cl47-st2246"></a>Ostali uređaji za hlađenje, konzerviranje i odlaganje hrane
 
-<a id="izm-109-2025-cl47-st2249"></a>Rashladne vitrine i pultovi ostali
+<a id="izm-109-2025-cl47-st2247"></a>Rashladne vitrine i pultovi ostali
 
-<a id="izm-109-2025-cl47-st2250"></a>kd
+<a id="izm-109-2025-cl47-st2248"></a>kd
 
-<a id="izm-109-2025-cl47-st2251"></a>2.190,43
+<a id="izm-109-2025-cl47-st2249"></a>2.280,24
 
-<a id="izm-109-2025-cl47-st2252"></a>Ostali veliki uređaji za kuvanje i ostalu pripremu hrane
+<a id="izm-109-2025-cl47-st2250"></a>Ostali veliki uređaji za kuvanje i ostalu pripremu hrane
 
-<a id="izm-109-2025-cl47-st2253"></a>Perkolatori i ostali aparati za pripremanje kafe i ostalih toplih pića, ostali
+<a id="izm-109-2025-cl47-st2251"></a>Perkolatori i ostali aparati za pripremanje kafe i ostalih toplih pića, ostali
 
-<a id="izm-109-2025-cl47-st2254"></a>kg
+<a id="izm-109-2025-cl47-st2252"></a>kg
 
-<a id="izm-109-2025-cl47-st2255"></a>43,87
+<a id="izm-109-2025-cl47-st2253"></a>45,67
 
-<a id="izm-109-2025-cl47-st2256"></a>Ostali veliki uređaji za kuvanje i ostalu pripremu hrane
+<a id="izm-109-2025-cl47-st2254"></a>Ostali veliki uređaji za kuvanje i ostalu pripremu hrane
 
-<a id="izm-109-2025-cl47-st2257"></a>Ostale mašine za pripremu toplih napitaka ili za kuvanje ili grejanje hrane za civilne vazduhoplove
+<a id="izm-109-2025-cl47-st2255"></a>Ostale mašine za pripremu toplih napitaka ili za kuvanje ili grejanje hrane za civilne vazduhoplove
 
-<a id="izm-109-2025-cl47-st2258"></a>kg
+<a id="izm-109-2025-cl47-st2256"></a>kg
 
-<a id="izm-109-2025-cl47-st2259"></a>43,87
+<a id="izm-109-2025-cl47-st2257"></a>45,67
 
-<a id="izm-109-2025-cl47-st2260"></a>TA peći
+<a id="izm-109-2025-cl47-st2258"></a>TA peći
 
-<a id="izm-109-2025-cl47-st2261"></a>Aparati električni za grejanje prostora, akumulacioni (TA peći)
+<a id="izm-109-2025-cl47-st2259"></a>Aparati električni za grejanje prostora, akumulacioni (TA peći)
 
-<a id="izm-109-2025-cl47-st2262"></a>kg
+<a id="izm-109-2025-cl47-st2260"></a>kg
 
-<a id="izm-109-2025-cl47-st2263"></a>14,58
+<a id="izm-109-2025-cl47-st2261"></a>15,18
 
-<a id="izm-109-2025-cl47-st2264"></a>Zamrzivači
+<a id="izm-109-2025-cl47-st2262"></a>Zamrzivači
 
-<a id="izm-109-2025-cl47-st2265"></a>Zamrzivači u obliku sanduka, zapremine do 400 l, ostali, Zamrzivači u obliku ormara, zapremine do 250 l, ostali
+<a id="izm-109-2025-cl47-st2263"></a>Zamrzivači u obliku sanduka, zapremine do 400 l, ostali, Zamrzivači u obliku ormara, zapremine do 250 l, ostali
 
-<a id="izm-109-2025-cl47-st2266"></a>kd
+<a id="izm-109-2025-cl47-st2264"></a>kd
 
-<a id="izm-109-2025-cl47-st2267"></a>1.460,28
+<a id="izm-109-2025-cl47-st2265"></a>1.520,15
 
-<a id="izm-109-2025-cl47-st2268"></a>Zamrzivači
+<a id="izm-109-2025-cl47-st2266"></a>Zamrzivači
 
-<a id="izm-109-2025-cl47-st2269"></a>Zamrzivači u obliku ormara, zapremine od 250 do 900 l, za civilne vazduhoplove, Zamrzivači u obliku sanduka, zapremine 400–800 l, ostali
+<a id="izm-109-2025-cl47-st2267"></a>Zamrzivači u obliku ormara, zapremine od 250 do 900 l, za civilne vazduhoplove, Zamrzivači u obliku sanduka, zapremine 400–800 l, ostali
 
-<a id="izm-109-2025-cl47-st2270"></a>kd
+<a id="izm-109-2025-cl47-st2268"></a>kd
 
-<a id="izm-109-2025-cl47-st2271"></a>1.752,34
+<a id="izm-109-2025-cl47-st2269"></a>1.824,19
 
-<a id="izm-109-2025-cl47-st2272"></a>Veliki rashladni uređaji
+<a id="izm-109-2025-cl47-st2270"></a>Veliki rashladni uređaji
 
-<a id="izm-109-2025-cl47-st2273"></a>Kombinacija frižidera i zamrzivača, sa posebnim vratima, ostali
+<a id="izm-109-2025-cl47-st2271"></a>Kombinacija frižidera i zamrzivača, sa posebnim vratima, ostali
 
-<a id="izm-109-2025-cl47-st2274"></a>kd
+<a id="izm-109-2025-cl47-st2272"></a>kd
 
-<a id="izm-109-2025-cl47-st2275"></a>1.752,34
+<a id="izm-109-2025-cl47-st2273"></a>1.824,19
 
-<a id="izm-109-2025-cl47-st2276"></a>Veliki rashladni uređaji
+<a id="izm-109-2025-cl47-st2274"></a>Veliki rashladni uređaji
 
-<a id="izm-109-2025-cl47-st2277"></a>Kombinacije frižidera i zamrzivača, zapremine preko
+<a id="izm-109-2025-cl47-st2275"></a>Kombinacije frižidera i zamrzivača, zapremine preko
 
-<a id="izm-109-2025-cl47-st2278"></a>340 l, ostali
+<a id="izm-109-2025-cl47-st2276"></a>340 l, ostali
 
-<a id="izm-109-2025-cl47-st2279"></a>kd
+<a id="izm-109-2025-cl47-st2277"></a>kd
 
-<a id="izm-109-2025-cl47-st2280"></a>2.044,40
+<a id="izm-109-2025-cl47-st2278"></a>2.128,22
 
-<a id="izm-109-2025-cl47-st2281"></a>Ostali veliki uređaji
+<a id="izm-109-2025-cl47-st2279"></a>Ostali veliki uređaji
 
-<a id="izm-109-2025-cl47-st2282"></a>Za grejanje soba, kreveta i nameštaja za sedenje
+<a id="izm-109-2025-cl47-st2280"></a>Za grejanje soba, kreveta i nameštaja za sedenje
 
-<a id="izm-109-2025-cl47-st2283"></a>kg
+<a id="izm-109-2025-cl47-st2281"></a>kg
 
-<a id="izm-109-2025-cl47-st2284"></a>43,87
+<a id="izm-109-2025-cl47-st2282"></a>45,67
 
-<a id="izm-109-2025-cl47-st2285"></a>Veliki kućni aparati
+<a id="izm-109-2025-cl47-st2283"></a>Veliki kućni aparati
 
-<a id="izm-109-2025-cl47-st2286"></a>Ostali
+<a id="izm-109-2025-cl47-st2284"></a>Ostali
 
-<a id="izm-109-2025-cl47-st2287"></a>kg
+<a id="izm-109-2025-cl47-st2285"></a>kg
 
-<a id="izm-109-2025-cl47-st2288"></a>43,87
+<a id="izm-109-2025-cl47-st2286"></a>45,67
 
-<a id="izm-109-2025-cl47-st2289"></a>RAZRED 2. Mali kućni aparati
+<a id="izm-109-2025-cl47-st2287"></a>RAZRED 2. Mali kućni aparati
 
-<a id="izm-109-2025-cl47-st2290"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2288"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2291"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2289"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2292"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2290"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2293"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2291"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2294"></a>Friteze
+<a id="izm-109-2025-cl47-st2292"></a>Friteze
 
-<a id="izm-109-2025-cl47-st2295"></a>Ostali elektrotermički uređaji: za prženje sa mnogo masnoće (friteze)
+<a id="izm-109-2025-cl47-st2293"></a>Ostali elektrotermički uređaji: za prženje sa mnogo masnoće (friteze)
 
-<a id="izm-109-2025-cl47-st2296"></a>kd
+<a id="izm-109-2025-cl47-st2294"></a>kd
 
-<a id="izm-109-2025-cl47-st2297"></a>219,04
+<a id="izm-109-2025-cl47-st2295"></a>228,02
 
-<a id="izm-109-2025-cl47-st2298"></a>Pegle i ostali uređaji za peglanje i održavanje odeće
+<a id="izm-109-2025-cl47-st2296"></a>Pegle i ostali uređaji za peglanje i održavanje odeće
 
-<a id="izm-109-2025-cl47-st2299"></a>Pegle električne, ostalo
+<a id="izm-109-2025-cl47-st2297"></a>Pegle električne, ostalo
 
-<a id="izm-109-2025-cl47-st2300"></a>kd
+<a id="izm-109-2025-cl47-st2298"></a>kd
 
-<a id="izm-109-2025-cl47-st2301"></a>116,87
+<a id="izm-109-2025-cl47-st2299"></a>121,66
 
-<a id="izm-109-2025-cl47-st2302"></a>Satovi, ručni satovi i uređaji za merenje, pokazivanje i zapisivanje vremena
+<a id="izm-109-2025-cl47-st2300"></a>Satovi, ručni satovi i uređaji za merenje, pokazivanje i zapisivanje vremena
 
-<a id="izm-109-2025-cl47-st2303"></a>Časovnici ručni, meh. pokazivač, električni – zlatni, Ostali časovnici ručni, električni, Časovnici, zidni, električni, Aparati za beleženje i registrovanje vremena, Aparati za kontrolu i merenje vremena, sa mehanizmom za časovnike ili sinhronim motorom, ostalo, Časovnici lični, električni, sa kut. od plem. metala, ostalo, Časovnici ručni, optički pokazivač, električni, ostalo, Budilnici električni, Merači kratkih vremenskih perioda
+<a id="izm-109-2025-cl47-st2301"></a>Časovnici ručni, meh. pokazivač, električni – zlatni, Ostali časovnici ručni, električni, Časovnici, zidni, električni, Aparati za beleženje i registrovanje vremena, Aparati za kontrolu i merenje vremena, sa mehanizmom za časovnike ili sinhronim motorom, ostalo, Časovnici lični, električni, sa kut. od plem. metala, ostalo, Časovnici ručni, optički pokazivač, električni, ostalo, Budilnici električni, Merači kratkih vremenskih perioda
 
-<a id="izm-109-2025-cl47-st2304"></a>kg
+<a id="izm-109-2025-cl47-st2302"></a>kg
 
-<a id="izm-109-2025-cl47-st2305"></a>87,59
+<a id="izm-109-2025-cl47-st2303"></a>91,18
 
-<a id="izm-109-2025-cl47-st2306"></a>Tosteri
+<a id="izm-109-2025-cl47-st2304"></a>Tosteri
 
-<a id="izm-109-2025-cl47-st2307"></a>Tosteri
+<a id="izm-109-2025-cl47-st2305"></a>Tosteri
 
-<a id="izm-109-2025-cl47-st2308"></a>kd
+<a id="izm-109-2025-cl47-st2306"></a>kd
 
-<a id="izm-109-2025-cl47-st2309"></a>116,87
+<a id="izm-109-2025-cl47-st2307"></a>121,66
 
-<a id="izm-109-2025-cl47-st2310"></a>Uređaji za šišanje, sušenje kose, pranje zuba, brijanje, masiranje i ostali uređaji za negu tela
+<a id="izm-109-2025-cl47-st2308"></a>Uređaji za šišanje, sušenje kose, pranje zuba, brijanje, masiranje i ostali uređaji za negu tela
 
-<a id="izm-109-2025-cl47-st2311"></a>Haube za sušenje kose, Ležajevi, lampe i oprema za sunčanje, ostalo, Aparati za brijanje, Aparati za šišanje, Aparati za depilaciju, Aparati za uređivanje kose, ostalo, Aparati za sušenje ruku, Oprema za sunčanje, sa fluoroscentnom cevi sa ultravioletnim A zracima, maksimalne dužine cevi do 100 cm, Oprema za sunčanje, sa fluoroscentnom cevi sa ultravioletnim A zracima, ostalo
+<a id="izm-109-2025-cl47-st2309"></a>Haube za sušenje kose, Ležajevi, lampe i oprema za sunčanje, ostalo, Aparati za brijanje, Aparati za šišanje, Aparati za depilaciju, Aparati za uređivanje kose, ostalo, Aparati za sušenje ruku, Oprema za sunčanje, sa fluoroscentnom cevi sa ultravioletnim A zracima, maksimalne dužine cevi do 100 cm, Oprema za sunčanje, sa fluoroscentnom cevi sa ultravioletnim A zracima, ostalo
 
-<a id="izm-109-2025-cl47-st2312"></a>kg
+<a id="izm-109-2025-cl47-st2310"></a>kg
 
-<a id="izm-109-2025-cl47-st2313"></a>87,59
+<a id="izm-109-2025-cl47-st2311"></a>91,18
 
-<a id="izm-109-2025-cl47-st2314"></a>Uređaji za šišanje, sušenje kose, pranje zuba, brijanje, masiranje i ostali uređaji za negu tela
+<a id="izm-109-2025-cl47-st2312"></a>Uređaji za šišanje, sušenje kose, pranje zuba, brijanje, masiranje i ostali uređaji za negu tela
 
-<a id="izm-109-2025-cl47-st2315"></a>Aparati za sušenje kose, ostalo
+<a id="izm-109-2025-cl47-st2313"></a>Aparati za sušenje kose, ostalo
 
-<a id="izm-109-2025-cl47-st2316"></a>kd
+<a id="izm-109-2025-cl47-st2314"></a>kd
 
-<a id="izm-109-2025-cl47-st2317"></a>72,89
+<a id="izm-109-2025-cl47-st2315"></a>75,88
 
-<a id="izm-109-2025-cl47-st2318"></a>Usisivači
+<a id="izm-109-2025-cl47-st2316"></a>Usisivači
 
-<a id="izm-109-2025-cl47-st2319"></a>Usisivači, snage ne preko 1.500 W i sa vrećom za prašinu ili drugim prihvatačem za prašinu kapaciteta ne preko 20 l, Usisivači, uključujući usisivače za suve i mokre materije
+<a id="izm-109-2025-cl47-st2317"></a>Usisivači, snage ne preko 1.500 W i sa vrećom za prašinu ili drugim prihvatačem za prašinu kapaciteta ne preko 20 l, Usisivači, uključujući usisivače za suve i mokre materije
 
-<a id="izm-109-2025-cl47-st2320"></a>kd
+<a id="izm-109-2025-cl47-st2318"></a>kd
 
-<a id="izm-109-2025-cl47-st2321"></a>365,07
+<a id="izm-109-2025-cl47-st2319"></a>380,04
 
-<a id="izm-109-2025-cl47-st2322"></a>Usisivači
+<a id="izm-109-2025-cl47-st2320"></a>Usisivači
 
-<a id="izm-109-2025-cl47-st2323"></a>Ostali usisivači
+<a id="izm-109-2025-cl47-st2321"></a>Ostali usisivači
 
-<a id="izm-109-2025-cl47-st2324"></a>kg
+<a id="izm-109-2025-cl47-st2322"></a>kg
 
-<a id="izm-109-2025-cl47-st2325"></a>87,59
+<a id="izm-109-2025-cl47-st2323"></a>91,18
 
-<a id="izm-109-2025-cl47-st2326"></a>Vage
+<a id="izm-109-2025-cl47-st2324"></a>Vage
 
-<a id="izm-109-2025-cl47-st2327"></a>Vage za za domaćinstvo
+<a id="izm-109-2025-cl47-st2325"></a>Vage za za domaćinstvo
 
-<a id="izm-109-2025-cl47-st2328"></a>kd
+<a id="izm-109-2025-cl47-st2326"></a>kd
 
-<a id="izm-109-2025-cl47-st2329"></a>146,04
+<a id="izm-109-2025-cl47-st2327"></a>152,03
 
-<a id="izm-109-2025-cl47-st2330"></a>Vage
+<a id="izm-109-2025-cl47-st2328"></a>Vage
 
-<a id="izm-109-2025-cl47-st2331"></a>Vage za merenje osoba, uključujući vage za bebe
+<a id="izm-109-2025-cl47-st2329"></a>Vage za merenje osoba, uključujući vage za bebe
 
-<a id="izm-109-2025-cl47-st2332"></a>kg
+<a id="izm-109-2025-cl47-st2330"></a>kg
 
-<a id="izm-109-2025-cl47-st2333"></a>87,59
+<a id="izm-109-2025-cl47-st2331"></a>91,18
 
-<a id="izm-109-2025-cl47-st2334"></a>Friteze
+<a id="izm-109-2025-cl47-st2332"></a>Friteze
 
-<a id="izm-109-2025-cl47-st2335"></a>Ostali elektrotermički uređaji: ostali
+<a id="izm-109-2025-cl47-st2333"></a>Ostali elektrotermički uređaji: ostali
 
-<a id="izm-109-2025-cl47-st2336"></a>kg
+<a id="izm-109-2025-cl47-st2334"></a>kg
 
-<a id="izm-109-2025-cl47-st2337"></a>87,59
+<a id="izm-109-2025-cl47-st2335"></a>91,18
 
-<a id="izm-109-2025-cl47-st2338"></a>Mlinovi, aparati za kafu, rezači i uređaji za otvaranje i zatvaranje posuda i ambalaže
+<a id="izm-109-2025-cl47-st2336"></a>Mlinovi, aparati za kafu, rezači i uređaji za otvaranje i zatvaranje posuda i ambalaže
 
-<a id="izm-109-2025-cl47-st2339"></a>Aparati za pripremanje kafe ili čaja, Aparati za domaćinstvo, elektromehanički, ostalo
+<a id="izm-109-2025-cl47-st2337"></a>Aparati za pripremanje kafe ili čaja, Aparati za domaćinstvo, elektromehanički, ostalo
 
-<a id="izm-109-2025-cl47-st2340"></a>kd
+<a id="izm-109-2025-cl47-st2338"></a>kd
 
-<a id="izm-109-2025-cl47-st2341"></a>116,87
+<a id="izm-109-2025-cl47-st2339"></a>121,66
 
-<a id="izm-109-2025-cl47-st2342"></a>Pegle i ostali uređaji za peglanje i održavanje odeće
+<a id="izm-109-2025-cl47-st2340"></a>Pegle i ostali uređaji za peglanje i održavanje odeće
 
-<a id="izm-109-2025-cl47-st2343"></a>Pegle na paru, električne
+<a id="izm-109-2025-cl47-st2341"></a>Pegle na paru, električne
 
-<a id="izm-109-2025-cl47-st2344"></a>kd
+<a id="izm-109-2025-cl47-st2342"></a>kd
 
-<a id="izm-109-2025-cl47-st2345"></a>116,87
+<a id="izm-109-2025-cl47-st2343"></a>121,66
 
-<a id="izm-109-2025-cl47-st2346"></a>Aparat za varenje folije
+<a id="izm-109-2025-cl47-st2344"></a>Aparat za varenje folije
 
-<a id="izm-109-2025-cl47-st2347"></a>Mašine za vruće prskanje metala i metalnih karbida
+<a id="izm-109-2025-cl47-st2345"></a>Mašine za vruće prskanje metala i metalnih karbida
 
-<a id="izm-109-2025-cl47-st2348"></a>kd
+<a id="izm-109-2025-cl47-st2346"></a>kd
 
-<a id="izm-109-2025-cl47-st2349"></a>116,87
+<a id="izm-109-2025-cl47-st2347"></a>121,66
 
-<a id="izm-109-2025-cl47-st2350"></a>Roštilj električni
+<a id="izm-109-2025-cl47-st2348"></a>Roštilj električni
 
-<a id="izm-109-2025-cl47-st2351"></a>Roštilji i ražnjevi
+<a id="izm-109-2025-cl47-st2349"></a>Roštilji i ražnjevi
 
-<a id="izm-109-2025-cl47-st2352"></a>kd
+<a id="izm-109-2025-cl47-st2350"></a>kd
 
-<a id="izm-109-2025-cl47-st2353"></a>219,04
+<a id="izm-109-2025-cl47-st2351"></a>228,02
 
-<a id="izm-109-2025-cl47-st2354"></a>Mali kućni aparati
+<a id="izm-109-2025-cl47-st2352"></a>Mali kućni aparati
 
-<a id="izm-109-2025-cl47-st2355"></a>Aparati za mlevenje i mešanje hrane, sokovnici
+<a id="izm-109-2025-cl47-st2353"></a>Aparati za mlevenje i mešanje hrane, sokovnici
 
-<a id="izm-109-2025-cl47-st2356"></a>kd
+<a id="izm-109-2025-cl47-st2354"></a>kd
 
-<a id="izm-109-2025-cl47-st2357"></a>116,87
+<a id="izm-109-2025-cl47-st2355"></a>121,66
 
-<a id="izm-109-2025-cl47-st2358"></a>Uređaji za čišćenje tepiha
+<a id="izm-109-2025-cl47-st2356"></a>Uređaji za čišćenje tepiha
 
-<a id="izm-109-2025-cl47-st2359"></a>Ostali uređaji za čišćenje tepiha
+<a id="izm-109-2025-cl47-st2357"></a>Ostali uređaji za čišćenje tepiha
 
-<a id="izm-109-2025-cl47-st2360"></a>kg
+<a id="izm-109-2025-cl47-st2358"></a>kg
 
-<a id="izm-109-2025-cl47-st2361"></a>87,59
+<a id="izm-109-2025-cl47-st2359"></a>91,18
 
-<a id="izm-109-2025-cl47-st2362"></a>Uređaji za čišćenje
+<a id="izm-109-2025-cl47-st2360"></a>Uređaji za čišćenje
 
-<a id="izm-109-2025-cl47-st2363"></a>Ostali uređaji za čišćenje
+<a id="izm-109-2025-cl47-st2361"></a>Ostali uređaji za čišćenje
 
-<a id="izm-109-2025-cl47-st2364"></a>kg
+<a id="izm-109-2025-cl47-st2362"></a>kg
 
-<a id="izm-109-2025-cl47-st2365"></a>87,59
+<a id="izm-109-2025-cl47-st2363"></a>91,18
 
-<a id="izm-109-2025-cl47-st2366"></a>Uređaji za šivenje, pletenje, tkanje i ostalu obaru tkanine
+<a id="izm-109-2025-cl47-st2364"></a>Uređaji za šivenje, pletenje, tkanje i ostalu obaru tkanine
 
-<a id="izm-109-2025-cl47-st2367"></a>Ostali uređaji za šivenje, pletenje, tkanje i ostalu obaru tkanine
+<a id="izm-109-2025-cl47-st2365"></a>Ostali uređaji za šivenje, pletenje, tkanje i ostalu obaru tkanine
 
-<a id="izm-109-2025-cl47-st2368"></a>kg
+<a id="izm-109-2025-cl47-st2366"></a>kg
 
-<a id="izm-109-2025-cl47-st2369"></a>87,59
+<a id="izm-109-2025-cl47-st2367"></a>91,18
 
-<a id="izm-109-2025-cl47-st2370"></a>Mali kućni aparati
+<a id="izm-109-2025-cl47-st2368"></a>Mali kućni aparati
 
-<a id="izm-109-2025-cl47-st2371"></a>Ostali mali kućni aparati
+<a id="izm-109-2025-cl47-st2369"></a>Ostali mali kućni aparati
 
-<a id="izm-109-2025-cl47-st2372"></a>kg
+<a id="izm-109-2025-cl47-st2370"></a>kg
 
-<a id="izm-109-2025-cl47-st2373"></a>87,59
+<a id="izm-109-2025-cl47-st2371"></a>91,18
 
-<a id="izm-109-2025-cl47-st2374"></a>RAZRED 3. Oprema informatičke tehnologije (IT) i telekomunikacija
+<a id="izm-109-2025-cl47-st2372"></a>RAZRED 3. Oprema informatičke tehnologije (IT) i telekomunikacija
 
-<a id="izm-109-2025-cl47-st2375"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2373"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2376"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2374"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2377"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2375"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2378"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2376"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2379"></a>Ostali proizvodi ili oprema za prikupljanje, odlaganje, obradu i predstavljanje podataka ili komuniciranje podacima elektronskim putem
+<a id="izm-109-2025-cl47-st2377"></a>Ostali proizvodi ili oprema za prikupljanje, odlaganje, obradu i predstavljanje podataka ili komuniciranje podacima elektronskim putem
 
-<a id="izm-109-2025-cl47-st2380"></a>Memorijske jedinice, ostale, Ostale jedinice za mašine za automatsku obradu podataka, Jedinice za napajanje za mašine za AOP, Punjači akumulatora, za civilne vazduhoplove, Električne mašine sa prevodilačkim ili rečničkim funkcijama
+<a id="izm-109-2025-cl47-st2378"></a>Memorijske jedinice, ostale, Ostale jedinice za mašine za automatsku obradu podataka, Jedinice za napajanje za mašine za AOP, Punjači akumulatora, za civilne vazduhoplove, Električne mašine sa prevodilačkim ili rečničkim funkcijama
 
-<a id="izm-109-2025-cl47-st2381"></a>KD
+<a id="izm-109-2025-cl47-st2379"></a>KD
 
-<a id="izm-109-2025-cl47-st2382"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2380"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2383"></a>Ostali proizvodi ili oprema za
+<a id="izm-109-2025-cl47-st2381"></a>Ostali proizvodi ili oprema za
 
-<a id="izm-109-2025-cl47-st2384"></a>Mašine za AOP i njihove jedinice, ostalo
+<a id="izm-109-2025-cl47-st2382"></a>Mašine za AOP i njihove jedinice, ostalo
 
-<a id="izm-109-2025-cl47-st2385"></a>KD
+<a id="izm-109-2025-cl47-st2383"></a>KD
 
-<a id="izm-109-2025-cl47-st2386"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2384"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2387"></a>Oprema za kopiranje
+<a id="izm-109-2025-cl47-st2385"></a>Oprema za kopiranje
 
-<a id="izm-109-2025-cl47-st2388"></a>Mašine za umnožavanje, kancelarijske
+<a id="izm-109-2025-cl47-st2386"></a>Mašine za umnožavanje, kancelarijske
 
-<a id="izm-109-2025-cl47-st2389"></a>KD
+<a id="izm-109-2025-cl47-st2387"></a>KD
 
-<a id="izm-109-2025-cl47-st2390"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2388"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2391"></a>Procesori, matične ploče i memorije za PC računare
+<a id="izm-109-2025-cl47-st2389"></a>Procesori, matične ploče i memorije za PC računare
 
-<a id="izm-109-2025-cl47-st2392"></a>Delovi i pribor
+<a id="izm-109-2025-cl47-st2390"></a>Delovi i pribor
 
-<a id="izm-109-2025-cl47-st2393"></a>KD
+<a id="izm-109-2025-cl47-st2391"></a>KD
 
-<a id="izm-109-2025-cl47-st2394"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2392"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2395"></a>Kućišta za računare
+<a id="izm-109-2025-cl47-st2393"></a>Kućišta za računare
 
-<a id="izm-109-2025-cl47-st2396"></a>Delovi mašina za AOP ostalo
+<a id="izm-109-2025-cl47-st2394"></a>Delovi mašina za AOP ostalo
 
-<a id="izm-109-2025-cl47-st2397"></a>KD
+<a id="izm-109-2025-cl47-st2395"></a>KD
 
-<a id="izm-109-2025-cl47-st2398"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2396"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2399"></a>Bežični telefoni, Mobilni telefoni Telefoni
+<a id="izm-109-2025-cl47-st2397"></a>Bežični telefoni, Mobilni telefoni Telefoni
 
-<a id="izm-109-2025-cl47-st2400"></a>Telefoni sa bezgajtanskim ručnim setom, Telefoni za mrežu stanica ili za druge bežične mreže, Telefonski aparati, uključujući telefone za mrežu stanica ili za druge bežične mreže, ostali, Ostali aparati za prenos ili prijem podataka, za komunikaciju, bazne stanice, za civilne vazduhoplove, Mašine za prijem, konverziju i prenos, podataka, Videofoni (videotelefoni)
+<a id="izm-109-2025-cl47-st2398"></a>Telefoni sa bezgajtanskim ručnim setom, Telefoni za mrežu stanica ili za druge bežične mreže, Telefonski aparati, uključujući telefone za mrežu stanica ili za druge bežične mreže, ostali, Ostali aparati za prenos ili prijem podataka, za komunikaciju, bazne stanice, za civilne vazduhoplove, Mašine za prijem, konverziju i prenos, podataka, Videofoni (videotelefoni)
 
-<a id="izm-109-2025-cl47-st2401"></a>KD
+<a id="izm-109-2025-cl47-st2399"></a>KD
 
-<a id="izm-109-2025-cl47-st2402"></a>1% od PDV-a
+<a id="izm-109-2025-cl47-st2400"></a>1% od PDV-a
 
-<a id="izm-109-2025-cl47-st2403"></a>Javni telefoni
+<a id="izm-109-2025-cl47-st2401"></a>Javni telefoni
 
-<a id="izm-109-2025-cl47-st2404"></a>Interfonski aparati , Nosivi prijemnici za pozivanje ili traženje osoba, Prijemni aparati za radio‐telefoniju ili radio‐telegrafiju, ostali, Ostali aparati za prenos slike, glasa ili drugih podataka, za bežične mreže
+<a id="izm-109-2025-cl47-st2402"></a>Interfonski aparati , Nosivi prijemnici za pozivanje ili traženje osoba, Prijemni aparati za radio‐telefoniju ili radio‐telegrafiju, ostali, Ostali aparati za prenos slike, glasa ili drugih podataka, za bežične mreže
 
-<a id="izm-109-2025-cl47-st2405"></a>KD
+<a id="izm-109-2025-cl47-st2403"></a>KD
 
-<a id="izm-109-2025-cl47-st2406"></a>1% od PDV-a
+<a id="izm-109-2025-cl47-st2404"></a>1% od PDV-a
 
-<a id="izm-109-2025-cl47-st2407"></a>Ostali proizvodi ili oprema za telekomunikacioni prenos zvuka, slika ili drugih podataka putem telekomunikacije
+<a id="izm-109-2025-cl47-st2405"></a>Ostali proizvodi ili oprema za telekomunikacioni prenos zvuka, slika ili drugih podataka putem telekomunikacije
 
-<a id="izm-109-2025-cl47-st2408"></a>Mikrofoni frekvencije od 300 Hz do 3,4 kHz, prečnika ne preko 10 mm i visine ne preko 3 mm, za upotrebu u telekomunikacijama, Mikrofoni i njihovi stativi, za civilne vazduhoplove, Zvučne kutije sa jednim zvučnikom za civilne vazduhoplove, Zvučnici frekvencije od 300 Hz do 3,4 kHz, prečnika ne preko 50 mm, za upotrebu u telekomunikacijama, Zvučnici i zvučne kutije sa zvučnicima, ostalo, za civilne vazduhoplove, Setovi ručni za žične telefone, Slušalice, uključujući kombinovane sa mikrofonom i kompleti koji se sastoje od mikrofona i jednog ili više zvučnika, za civilne vazduhoplove, Aparati za snimanje ili reprodukciju slike sa trakom širine do 1,3 cm i brzinom do 50 mm/s, Aparati za snimanje i reprodukciju slike, sa ili bez ugrađenog video tjunera (prijemnika), sa magnetnom trakom, ostali, Videorekorderi, ostalo, Predajnici za radio difuziju ili televiziju, Predajnici za radio difuziju ili televiziju, sa ugrađenim prijemnikom, ostali, Projektori, vrste koja se koristi uglavnom za sisteme za automatsku obradu podataka iz tarifnog broja 8471, Projektori koji rade pomoću ravnog displeja (npr. uređaj sa tečnim kristalima) sposobni da prikažu digitalnu informaciju generisanu mašinom za automatsku obradu podataka, Projektori, u boji, Video prijemnici, u obliku elektronskih sklopova za ugradnju u mašine za automatsku obradu podataka, Aparati sa uređajima na bazi mikroprocesora koji sadrže modem za ostvarenje pristupa internetu, koji imaju funkciju interaktivne razmene podataka i mogućnost prijema televizijskih signala („set‐top”),
+<a id="izm-109-2025-cl47-st2406"></a>Mikrofoni frekvencije od 300 Hz do 3,4 kHz, prečnika ne preko 10 mm i visine ne preko 3 mm, za upotrebu u telekomunikacijama, Mikrofoni i njihovi stativi, za civilne vazduhoplove, Zvučne kutije sa jednim zvučnikom za civilne vazduhoplove, Zvučnici frekvencije od 300 Hz do 3,4 kHz, prečnika ne preko 50 mm, za upotrebu u telekomunikacijama, Zvučnici i zvučne kutije sa zvučnicima, ostalo, za civilne vazduhoplove, Setovi ručni za žične telefone, Slušalice, uključujući kombinovane sa mikrofonom i kompleti koji se sastoje od mikrofona i jednog ili više zvučnika, za civilne vazduhoplove, Aparati za snimanje ili reprodukciju slike sa trakom širine do 1,3 cm i brzinom do 50 mm/s, Aparati za snimanje i reprodukciju slike, sa ili bez ugrađenog video tjunera (prijemnika), sa magnetnom trakom, ostali, Videorekorderi, ostalo, Predajnici za radio difuziju ili televiziju, Predajnici za radio difuziju ili televiziju, sa ugrađenim prijemnikom, ostali, Projektori, vrste koja se koristi uglavnom za sisteme za automatsku obradu podataka iz tarifnog broja 8471, Projektori koji rade pomoću ravnog displeja (npr. uređaj sa tečnim kristalima) sposobni da prikažu digitalnu informaciju generisanu mašinom za automatsku obradu podataka, Projektori, u boji, Video prijemnici, u obliku elektronskih sklopova za ugradnju u mašine za automatsku obradu podataka, Aparati sa uređajima na bazi mikroprocesora koji sadrže modem za ostvarenje pristupa internetu, koji imaju funkciju interaktivne razmene podataka i mogućnost prijema televizijskih signala („set‐top”),
 
-<a id="izm-109-2025-cl47-st2409"></a>KD
+<a id="izm-109-2025-cl47-st2407"></a>KD
 
-<a id="izm-109-2025-cl47-st2410"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2408"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2411"></a>Memorijske kartice i USB memorije
+<a id="izm-109-2025-cl47-st2409"></a>Memorijske kartice i USB memorije
 
-<a id="izm-109-2025-cl47-st2412"></a>Diskovi, trake, postojane poluprovodničke memorije nezavisne od električne energije, „pametne kartice” i druge podloge, nesnimljene
+<a id="izm-109-2025-cl47-st2410"></a>Diskovi, trake, postojane poluprovodničke memorije nezavisne od električne energije, „pametne kartice” i druge podloge, nesnimljene
 
-<a id="izm-109-2025-cl47-st2413"></a>KD
+<a id="izm-109-2025-cl47-st2411"></a>KD
 
-<a id="izm-109-2025-cl47-st2414"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2412"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2415"></a>Monitori
+<a id="izm-109-2025-cl47-st2413"></a>Monitori
 
-<a id="izm-109-2025-cl47-st2416"></a>Monitori sa katodnom cevi, vrste koja se koristi uglavnom za sisteme za automatsku obradu podataka iz tarifnog broja 8471, crno beli i ostali jednobojni (monohromatski), u boji, sa odnosom širina/visina ekrana, manjim od 1,5, u boji, ostali, sa parametrom skeniranja, Ostali monitori, vrste koja se koristi uglavnom za sisteme za automatsku obradu podataka iz tarifnog broja 8471, Ostali monitori, ostali, crno beli, ostali jednobojni (monohromatski) , ostali u boji
+<a id="izm-109-2025-cl47-st2414"></a>Monitori sa katodnom cevi, vrste koja se koristi uglavnom za sisteme za automatsku obradu podataka iz tarifnog broja 8471, crno beli i ostali jednobojni (monohromatski), u boji, sa odnosom širina/visina ekrana, manjim od 1,5, u boji, ostali, sa parametrom skeniranja, Ostali monitori, vrste koja se koristi uglavnom za sisteme za automatsku obradu podataka iz tarifnog broja 8471, Ostali monitori, ostali, crno beli, ostali jednobojni (monohromatski) , ostali u boji
 
-<a id="izm-109-2025-cl47-st2417"></a>KD
+<a id="izm-109-2025-cl47-st2415"></a>KD
 
-<a id="izm-109-2025-cl47-st2418"></a>10% od PDV-a
+<a id="izm-109-2025-cl47-st2416"></a>10% od PDV-a
 
-<a id="izm-109-2025-cl47-st2419"></a>Mini računari
+<a id="izm-109-2025-cl47-st2417"></a>Mini računari
 
-<a id="izm-109-2025-cl47-st2420"></a>Ostali
+<a id="izm-109-2025-cl47-st2418"></a>Ostali
 
-<a id="izm-109-2025-cl47-st2421"></a>KD
+<a id="izm-109-2025-cl47-st2419"></a>KD
 
-<a id="izm-109-2025-cl47-st2422"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2420"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2423"></a>Računari tipa NotePad
+<a id="izm-109-2025-cl47-st2421"></a>Računari tipa NotePad
 
-<a id="izm-109-2025-cl47-st2424"></a>Ostali
+<a id="izm-109-2025-cl47-st2422"></a>Ostali
 
-<a id="izm-109-2025-cl47-st2425"></a>KD
+<a id="izm-109-2025-cl47-st2423"></a>KD
 
-<a id="izm-109-2025-cl47-st2426"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2424"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2427"></a>Teleks uređaji
+<a id="izm-109-2025-cl47-st2425"></a>Teleks uređaji
 
-<a id="izm-109-2025-cl47-st2428"></a>Ostali
+<a id="izm-109-2025-cl47-st2426"></a>Ostali
 
-<a id="izm-109-2025-cl47-st2429"></a>KD
+<a id="izm-109-2025-cl47-st2427"></a>KD
 
-<a id="izm-109-2025-cl47-st2430"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2428"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2431"></a>Oprema informatičke tehnologije i telekomunikacija
+<a id="izm-109-2025-cl47-st2429"></a>Oprema informatičke tehnologije i telekomunikacija
 
-<a id="izm-109-2025-cl47-st2432"></a>Ostali
+<a id="izm-109-2025-cl47-st2430"></a>Ostali
 
-<a id="izm-109-2025-cl47-st2433"></a>KD
+<a id="izm-109-2025-cl47-st2431"></a>KD
 
-<a id="izm-109-2025-cl47-st2434"></a>5% od PDV-a
+<a id="izm-109-2025-cl47-st2432"></a>5% od PDV-a
 
-<a id="izm-109-2025-cl47-st2435"></a>RAZRED 4. Oprema široke potrošnje za razonodu
+<a id="izm-109-2025-cl47-st2433"></a>RAZRED 4. Oprema široke potrošnje za razonodu
 
-<a id="izm-109-2025-cl47-st2436"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2434"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2437"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2435"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2438"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2436"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2439"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2437"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2440"></a>Audio pojačala
+<a id="izm-109-2025-cl47-st2438"></a>Audio pojačala
 
-<a id="izm-109-2025-cl47-st2441"></a>Audio-frekventni električni pojačivači; Električni kompleti za pojačavanje zvuka; Pojačivači audio-frekventni za telefoniju i merenja; Pojačivači frekventni električni sa samo jednim kanalom; Ostali
+<a id="izm-109-2025-cl47-st2439"></a>Audio-frekventni električni pojačivači; Električni kompleti za pojačavanje zvuka; Pojačivači audio-frekventni za telefoniju i merenja; Pojačivači frekventni električni sa samo jednim kanalom; Ostali
 
-<a id="izm-109-2025-cl47-st2442"></a>kg
+<a id="izm-109-2025-cl47-st2440"></a>kg
 
-<a id="izm-109-2025-cl47-st2443"></a>43,87
+<a id="izm-109-2025-cl47-st2441"></a>45,67
 
-<a id="izm-109-2025-cl47-st2444"></a>Muzički instrumenti
+<a id="izm-109-2025-cl47-st2442"></a>Muzički instrumenti
 
-<a id="izm-109-2025-cl47-st2445"></a>Orgulje električne; Klaviri digitalni; Gitare električne; Ostali instrumenti muzički, električni; Sintisajzeri; Instrumenti klavijaturni, osim harmonika;
+<a id="izm-109-2025-cl47-st2443"></a>Orgulje električne; Klaviri digitalni; Gitare električne; Ostali instrumenti muzički, električni; Sintisajzeri; Instrumenti klavijaturni, osim harmonika;
 
-<a id="izm-109-2025-cl47-st2446"></a>kg
+<a id="izm-109-2025-cl47-st2444"></a>kg
 
-<a id="izm-109-2025-cl47-st2447"></a>43,87
+<a id="izm-109-2025-cl47-st2445"></a>45,67
 
-<a id="izm-109-2025-cl47-st2448"></a>Ostali proizvodi ili oprema za snimanje ili reprodukciju zvuka ili slika, uključujući signale ili druge tehnologije za distribuciju zvuka i slike, osim telekomunikacionih
+<a id="izm-109-2025-cl47-st2446"></a>Ostali proizvodi ili oprema za snimanje ili reprodukciju zvuka ili slika, uključujući signale ili druge tehnologije za distribuciju zvuka i slike, osim telekomunikacionih
 
-<a id="izm-109-2025-cl47-st2449"></a>Ostali aparati za reprodukciju zvuka, kasetni, sa analognim, digitalnim, laserskim očitavanjem; Aparati za reprodukciju zvuka, laserski, za motorna vozila, koji koriste disk prečnika ne preko 6,5 cm; Magnetofoni, kasetni, sa pojačivačem i ugrađenim zvučnicima; Ostali magnetofoni, sa uređajem za reprodukciju zvuka, ostali Aparati za reprodukciju ili snimanje zvuka; Ostali aparati za reprodukciju zvuka bez snimanja; Aparati za pripremanje štamparskih ploča i cilindara; Aparati konstruisani za snimanja pod vodom i drugo; Aparati za snimanje dokumenata na mikrofilmu, mikrofišu ili drugim mikrooblicima, za film u rolni širine 35 mm; Aparati fotografski; Projektori dijapozitiva; Čitači za mikrofilm, mikrofiš i drugi mikrooblik; Aparati koji se puštaju u rad pomoću novčića, žetona, ostali, sa laserskim sistemom očitavanja; Gramofoni; Diktafoni; Rekorderi, osim onih iz tarifnog podbroja 8519 20;
+<a id="izm-109-2025-cl47-st2447"></a>Ostali aparati za reprodukciju zvuka, kasetni, sa analognim, digitalnim, laserskim očitavanjem; Aparati za reprodukciju zvuka, laserski, za motorna vozila, koji koriste disk prečnika ne preko 6,5 cm; Magnetofoni, kasetni, sa pojačivačem i ugrađenim zvučnicima; Ostali magnetofoni, sa uređajem za reprodukciju zvuka, ostali Aparati za reprodukciju ili snimanje zvuka; Ostali aparati za reprodukciju zvuka bez snimanja; Aparati za pripremanje štamparskih ploča i cilindara; Aparati konstruisani za snimanja pod vodom i drugo; Aparati za snimanje dokumenata na mikrofilmu, mikrofišu ili drugim mikrooblicima, za film u rolni širine 35 mm; Aparati fotografski; Projektori dijapozitiva; Čitači za mikrofilm, mikrofiš i drugi mikrooblik; Aparati koji se puštaju u rad pomoću novčića, žetona, ostali, sa laserskim sistemom očitavanja; Gramofoni; Diktafoni; Rekorderi, osim onih iz tarifnog podbroja 8519 20;
 
-<a id="izm-109-2025-cl47-st2450"></a>Projektori nepokretnih slika
+<a id="izm-109-2025-cl47-st2448"></a>Projektori nepokretnih slika
 
-<a id="izm-109-2025-cl47-st2451"></a>kg
+<a id="izm-109-2025-cl47-st2449"></a>kg
 
-<a id="izm-109-2025-cl47-st2452"></a>43,87
+<a id="izm-109-2025-cl47-st2450"></a>45,67
 
-<a id="izm-109-2025-cl47-st2453"></a>Radio aparati
+<a id="izm-109-2025-cl47-st2451"></a>Radio aparati
 
-<a id="izm-109-2025-cl47-st2454"></a>Vokmeni – radio kasetofoni (analogni i digitalni); Radio kasetofoni, analogni i digitalni, na baterije; Radio prijemnici; Radio rekorderi sa CD-om za motorna vozila; Radio kasetofoni, analogni i digitalni, za vozila; Radio prijemnici, za vozila (difuzni i ostalo); Prijemnici za radio-difuziju, ostali, kasetnog tipa sa analognim i digitalnim sistemom očitavanja uključujući i prijemnike sa aparatom za snimanje ili reprodukciju zvuka; Radio budilnici; Prijemnici za radio-difuziju, kombinovani sa časovnikom
+<a id="izm-109-2025-cl47-st2452"></a>Vokmeni – radio kasetofoni (analogni i digitalni); Radio kasetofoni, analogni i digitalni, na baterije; Radio prijemnici; Radio rekorderi sa CD-om za motorna vozila; Radio kasetofoni, analogni i digitalni, za vozila; Radio prijemnici, za vozila (difuzni i ostalo); Prijemnici za radio-difuziju, ostali, kasetnog tipa sa analognim i digitalnim sistemom očitavanja uključujući i prijemnike sa aparatom za snimanje ili reprodukciju zvuka; Radio budilnici; Prijemnici za radio-difuziju, kombinovani sa časovnikom
 
-<a id="izm-109-2025-cl47-st2455"></a>kg
+<a id="izm-109-2025-cl47-st2453"></a>kg
 
-<a id="izm-109-2025-cl47-st2456"></a>43,87
+<a id="izm-109-2025-cl47-st2454"></a>45,67
 
-<a id="izm-109-2025-cl47-st2457"></a>Televizijski aparati
+<a id="izm-109-2025-cl47-st2455"></a>Televizijski aparati
 
-<a id="izm-109-2025-cl47-st2458"></a>Svi televizijski aparati
+<a id="izm-109-2025-cl47-st2456"></a>Svi televizijski aparati
 
-<a id="izm-109-2025-cl47-st2459"></a>kg
+<a id="izm-109-2025-cl47-st2457"></a>kg
 
-<a id="izm-109-2025-cl47-st2460"></a>43,87
+<a id="izm-109-2025-cl47-st2458"></a>45,67
 
-<a id="izm-109-2025-cl47-st2461"></a>Video kamere
+<a id="izm-109-2025-cl47-st2459"></a>Video kamere
 
-<a id="izm-109-2025-cl47-st2462"></a>Sve videokamere; TV kamere; Digitalne kamere
+<a id="izm-109-2025-cl47-st2460"></a>Sve videokamere; TV kamere; Digitalne kamere
 
-<a id="izm-109-2025-cl47-st2463"></a>kg
+<a id="izm-109-2025-cl47-st2461"></a>kg
 
-<a id="izm-109-2025-cl47-st2464"></a>43,87
+<a id="izm-109-2025-cl47-st2462"></a>45,67
 
-<a id="izm-109-2025-cl47-st2465"></a>Video rekorderi
+<a id="izm-109-2025-cl47-st2463"></a>Video rekorderi
 
-<a id="izm-109-2025-cl47-st2466"></a>Rekorderi, osim onih iz tarifnog podbroja 8519 20; Ostali aparati za reprodukciju zvuka bez snimanja;
+<a id="izm-109-2025-cl47-st2464"></a>Rekorderi, osim onih iz tarifnog podbroja 8519 20; Ostali aparati za reprodukciju zvuka bez snimanja;
 
-<a id="izm-109-2025-cl47-st2467"></a>kg
+<a id="izm-109-2025-cl47-st2465"></a>kg
 
-<a id="izm-109-2025-cl47-st2468"></a>43,87
+<a id="izm-109-2025-cl47-st2466"></a>45,67
 
-<a id="izm-109-2025-cl47-st2469"></a>HI – FI uređaji
+<a id="izm-109-2025-cl47-st2467"></a>HI – FI uređaji
 
-<a id="izm-109-2025-cl47-st2470"></a>HI-FI uređaji
+<a id="izm-109-2025-cl47-st2468"></a>HI-FI uređaji
 
-<a id="izm-109-2025-cl47-st2471"></a>kg
+<a id="izm-109-2025-cl47-st2469"></a>kg
 
-<a id="izm-109-2025-cl47-st2472"></a>43,87
+<a id="izm-109-2025-cl47-st2470"></a>45,67
 
-<a id="izm-109-2025-cl47-st2473"></a>Oprema široke potrošnje za razonodu ostala
+<a id="izm-109-2025-cl47-st2471"></a>Oprema široke potrošnje za razonodu ostala
 
-<a id="izm-109-2025-cl47-st2474"></a>Oprema široke potrošnje za razonodu, ostala
+<a id="izm-109-2025-cl47-st2472"></a>Oprema široke potrošnje za razonodu, ostala
 
-<a id="izm-109-2025-cl47-st2475"></a>kg
+<a id="izm-109-2025-cl47-st2473"></a>kg
 
-<a id="izm-109-2025-cl47-st2476"></a>43,87
+<a id="izm-109-2025-cl47-st2474"></a>45,67
 
-<a id="izm-109-2025-cl47-st2477"></a>RAZRED 5a Oprema za osvetljenje
+<a id="izm-109-2025-cl47-st2475"></a>RAZRED 5a Oprema za osvetljenje
 
-<a id="izm-109-2025-cl47-st2478"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2476"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2479"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2477"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2480"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2478"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2481"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2479"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2482"></a>Rasvetna oprema, oprema za širenje ili upravljanje svetla
+<a id="izm-109-2025-cl47-st2480"></a>Rasvetna oprema, oprema za širenje ili upravljanje svetla
 
-<a id="izm-109-2025-cl47-st2483"></a>Indukcioni kalemovi sa ili bez priključenog kondenzatora, za civilne vazduhoplove; Balasti za sijalice sa pražnjenjem, ostali, za civilne vazduhoplove; Električna svetleća tela, za zatvoreni prostor, od ostalih materijala, Reflektori; Cevi fluoroscentne od plastičnih masa; Lampe, električne, od plastičnih masa i ostalih materijala, ostalo.
+<a id="izm-109-2025-cl47-st2481"></a>Indukcioni kalemovi sa ili bez priključenog kondenzatora, za civilne vazduhoplove; Balasti za sijalice sa pražnjenjem, ostali, za civilne vazduhoplove; Električna svetleća tela, za zatvoreni prostor, od ostalih materijala, Reflektori; Cevi fluoroscentne od plastičnih masa; Lampe, električne, od plastičnih masa i ostalih materijala, ostalo.
 
-<a id="izm-109-2025-cl47-st2484"></a>kd
+<a id="izm-109-2025-cl47-st2482"></a>kd
 
-<a id="izm-109-2025-cl47-st2485"></a>6,07
+<a id="izm-109-2025-cl47-st2483"></a>6,32
 
-<a id="izm-109-2025-cl47-st2486"></a>Rasvetna tela za fluorescentne svetiljke, osim svetiljke za domaćinstvo
+<a id="izm-109-2025-cl47-st2484"></a>Rasvetna tela za fluorescentne svetiljke, osim svetiljke za domaćinstvo
 
-<a id="izm-109-2025-cl47-st2487"></a>Osvetljeni znaci, osvetljene pločice sa imenima i slično, od plastičnih masa i od ostalih materijala
+<a id="izm-109-2025-cl47-st2485"></a>Osvetljeni znaci, osvetljene pločice sa imenima i slično, od plastičnih masa i od ostalih materijala
 
-<a id="izm-109-2025-cl47-st2488"></a>kd
+<a id="izm-109-2025-cl47-st2486"></a>kd
 
-<a id="izm-109-2025-cl47-st2489"></a>6,07
+<a id="izm-109-2025-cl47-st2487"></a>6,32
 
-<a id="izm-109-2025-cl47-st2490"></a>RAZRED 5b Osvetljenja
+<a id="izm-109-2025-cl47-st2488"></a>RAZRED 5b Osvetljenja
 
-<a id="izm-109-2025-cl47-st2491"></a>Ostala rasvetna oprema ili oprema za širenje ili upravljanje svetla
+<a id="izm-109-2025-cl47-st2489"></a>Ostala rasvetna oprema ili oprema za širenje ili upravljanje svetla
 
-<a id="izm-109-2025-cl47-st2492"></a>Sijalice, volfram-halogene, za napon do i preko 100 V; Sijalice, do 200 W i preko 100 V, reflektorske
+<a id="izm-109-2025-cl47-st2490"></a>Sijalice, volfram-halogene, za napon do i preko 100 V; Sijalice, do 200 W i preko 100 V, reflektorske
 
-<a id="izm-109-2025-cl47-st2493"></a>kg
+<a id="izm-109-2025-cl47-st2491"></a>kg
 
-<a id="izm-109-2025-cl47-st2494"></a>29,16
+<a id="izm-109-2025-cl47-st2492"></a>30,36
 
-<a id="izm-109-2025-cl47-st2495"></a>Sijalice sa žarećom niti
+<a id="izm-109-2025-cl47-st2493"></a>Sijalice sa žarećom niti
 
-<a id="izm-109-2025-cl47-st2496"></a>Sijalice, do 200 W i preko 100 V, ostalo
+<a id="izm-109-2025-cl47-st2494"></a>Sijalice, do 200 W i preko 100 V, ostalo
 
-<a id="izm-109-2025-cl47-st2497"></a>kg
+<a id="izm-109-2025-cl47-st2495"></a>kg
 
-<a id="izm-109-2025-cl47-st2498"></a>102,17
+<a id="izm-109-2025-cl47-st2496"></a>106,36
 
-<a id="izm-109-2025-cl47-st2499"></a>Rasvetna tela za fluorescentne svetiljke, osim svetiljke za domaćinstvo
+<a id="izm-109-2025-cl47-st2497"></a>Rasvetna tela za fluorescentne svetiljke, osim svetiljke za domaćinstvo
 
-<a id="izm-109-2025-cl47-st2500"></a>Sijalice, sa vlaknima, za napon preko 100 V, ostalo
+<a id="izm-109-2025-cl47-st2498"></a>Sijalice, sa vlaknima, za napon preko 100 V, ostalo
 
-<a id="izm-109-2025-cl47-st2501"></a>kg
+<a id="izm-109-2025-cl47-st2499"></a>kg
 
-<a id="izm-109-2025-cl47-st2502"></a>29,16
+<a id="izm-109-2025-cl47-st2500"></a>30,36
 
-<a id="izm-109-2025-cl47-st2503"></a>Ravne fluorescentne svetiljke
+<a id="izm-109-2025-cl47-st2501"></a>Ravne fluorescentne svetiljke
 
-<a id="izm-109-2025-cl47-st2504"></a>Sijalice, fluorescentne, sa dva podnožja na krajevima; ostalo; Sijalice sa živinom parom; Sijalice, sa pražnjenjem, ostalo, osim ultraljubičastih; Sijalice lučne i ultraljubičaste;
+<a id="izm-109-2025-cl47-st2502"></a>Sijalice, fluorescentne, sa dva podnožja na krajevima; ostalo; Sijalice sa živinom parom; Sijalice, sa pražnjenjem, ostalo, osim ultraljubičastih; Sijalice lučne i ultraljubičaste;
 
-<a id="izm-109-2025-cl47-st2505"></a>kg
+<a id="izm-109-2025-cl47-st2503"></a>kg
 
-<a id="izm-109-2025-cl47-st2506"></a>29,16
+<a id="izm-109-2025-cl47-st2504"></a>30,36
 
-<a id="izm-109-2025-cl47-st2507"></a>Visokonaponske svetiljke uključujući svetiljke sa natrijumskim parama i svetiljke metalhalogenim parama
+<a id="izm-109-2025-cl47-st2505"></a>Visokonaponske svetiljke uključujući svetiljke sa natrijumskim parama i svetiljke metalhalogenim parama
 
-<a id="izm-109-2025-cl47-st2508"></a>Sijalice sa natrijumovom parom; Sijalice sa metalnim halogenidima;
+<a id="izm-109-2025-cl47-st2506"></a>Sijalice sa natrijumovom parom; Sijalice sa metalnim halogenidima;
 
-<a id="izm-109-2025-cl47-st2509"></a>kg
+<a id="izm-109-2025-cl47-st2507"></a>kg
 
-<a id="izm-109-2025-cl47-st2510"></a>29,16
+<a id="izm-109-2025-cl47-st2508"></a>30,36
 
-<a id="izm-109-2025-cl47-st2511"></a>Ostala rasvetna oprema ili oprema za širenje ili upravljanje svetla
+<a id="izm-109-2025-cl47-st2509"></a>Ostala rasvetna oprema ili oprema za širenje ili upravljanje svetla
 
-<a id="izm-109-2025-cl47-st2512"></a>Sijalice infracrvene
+<a id="izm-109-2025-cl47-st2510"></a>Sijalice infracrvene
 
-<a id="izm-109-2025-cl47-st2513"></a>kg
+<a id="izm-109-2025-cl47-st2511"></a>kg
 
-<a id="izm-109-2025-cl47-st2514"></a>29,16
+<a id="izm-109-2025-cl47-st2512"></a>30,36
 
-<a id="izm-109-2025-cl47-st2515"></a>Sijalice, ostale
+<a id="izm-109-2025-cl47-st2513"></a>Sijalice, ostale
 
-<a id="izm-109-2025-cl47-st2516"></a>Sijalice, ostale
+<a id="izm-109-2025-cl47-st2514"></a>Sijalice, ostale
 
-<a id="izm-109-2025-cl47-st2517"></a>kg
+<a id="izm-109-2025-cl47-st2515"></a>kg
 
-<a id="izm-109-2025-cl47-st2518"></a>29,16
+<a id="izm-109-2025-cl47-st2516"></a>30,36
 
-<a id="izm-109-2025-cl47-st2519"></a>RAZRED 6. Električni i elektronski alati (osim velikih nepokretnih industrijskih alata)
+<a id="izm-109-2025-cl47-st2517"></a>RAZRED 6. Električni i elektronski alati (osim velikih nepokretnih industrijskih alata)
 
-<a id="izm-109-2025-cl47-st2520"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2518"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2521"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2519"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2522"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2520"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2523"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2521"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2524"></a>Alati za zakivanje, spajanje ekserima, spajanje šrafovima
+<a id="izm-109-2025-cl47-st2522"></a>Alati za zakivanje, spajanje ekserima, spajanje šrafovima
 
-<a id="izm-109-2025-cl47-st2525"></a>Mašine knjigovezačke, za savijanje, za slaganje i skupljanje, za šivenje, prošivanje žicom, za uvezivanje bez šivenja; Datumari, žigovi i numeratori i slično, ručne slagaljke;
+<a id="izm-109-2025-cl47-st2523"></a>Mašine knjigovezačke, za savijanje, za slaganje i skupljanje, za šivenje, prošivanje žicom, za uvezivanje bez šivenja; Datumari, žigovi i numeratori i slično, ručne slagaljke;
 
-<a id="izm-109-2025-cl47-st2526"></a>kg
+<a id="izm-109-2025-cl47-st2524"></a>kg
 
-<a id="izm-109-2025-cl47-st2527"></a>73,01
+<a id="izm-109-2025-cl47-st2525"></a>76,00
 
-<a id="izm-109-2025-cl47-st2528"></a>Alati za košenje ili za druge baštenske poslove
+<a id="izm-109-2025-cl47-st2526"></a>Alati za košenje ili za druge baštenske poslove
 
-<a id="izm-109-2025-cl47-st2529"></a>Travokosačice, sa motorom i horizontalno rotirajućim reznim uređajem: električne
+<a id="izm-109-2025-cl47-st2527"></a>Travokosačice, sa motorom i horizontalno rotirajućim reznim uređajem: električne
 
-<a id="izm-109-2025-cl47-st2530"></a>kg
+<a id="izm-109-2025-cl47-st2528"></a>kg
 
-<a id="izm-109-2025-cl47-st2531"></a>73,01
+<a id="izm-109-2025-cl47-st2529"></a>76,00
 
-<a id="izm-109-2025-cl47-st2532"></a>Alati za zavarivanje, lemljenje i sličnu upotrebu
+<a id="izm-109-2025-cl47-st2530"></a>Alati za zavarivanje, lemljenje i sličnu upotrebu
 
-<a id="izm-109-2025-cl47-st2533"></a>Lemilice i pištolji za meko lemljenje; Mašine i aparati za tvrdo i meko lemljenje, ostalo; Mašine za elektrootporno zavarivanje metala, automat; Mašine i aparati za čeono zavarivanje metala; Mašine za elektrootporno zavariv. metala; Mašine za zavariv. metala elektrolukom, automatske;
+<a id="izm-109-2025-cl47-st2531"></a>Lemilice i pištolji za meko lemljenje; Mašine i aparati za tvrdo i meko lemljenje, ostalo; Mašine za elektrootporno zavarivanje metala, automat; Mašine i aparati za čeono zavarivanje metala; Mašine za elektrootporno zavariv. metala; Mašine za zavariv. metala elektrolukom, automatske;
 
-<a id="izm-109-2025-cl47-st2534"></a>kg
+<a id="izm-109-2025-cl47-st2532"></a>kg
 
-<a id="izm-109-2025-cl47-st2535"></a>73,01
+<a id="izm-109-2025-cl47-st2533"></a>76,00
 
-<a id="izm-109-2025-cl47-st2536"></a>Alati za zavarivanje, lemljenje i sličnu upotrebu
+<a id="izm-109-2025-cl47-st2534"></a>Alati za zavarivanje, lemljenje i sličnu upotrebu
 
-<a id="izm-109-2025-cl47-st2537"></a>Mašine za ručno zavarivanje metala, sa transformatorom i ostalo; Mašine i aparati za zavarivanje metala, ostalo; Mašine za vruće prskanje metala i metalnih karbida; Mašine i aparati za tretiranje metala; Mašine za elektrootporno zavarivanje plastike.
+<a id="izm-109-2025-cl47-st2535"></a>Mašine za ručno zavarivanje metala, sa transformatorom i ostalo; Mašine i aparati za zavarivanje metala, ostalo; Mašine za vruće prskanje metala i metalnih karbida; Mašine i aparati za tretiranje metala; Mašine za elektrootporno zavarivanje plastike.
 
-<a id="izm-109-2025-cl47-st2538"></a>kg
+<a id="izm-109-2025-cl47-st2536"></a>kg
 
-<a id="izm-109-2025-cl47-st2539"></a>73,01
+<a id="izm-109-2025-cl47-st2537"></a>76,00
 
-<a id="izm-109-2025-cl47-st2540"></a>Oprema za okretanje, mlevenje, brušenje, poliranje, struganje, rezanje, sečenje, bušenje, probijanje, previjanje, savijanje ili za sličnu obradu drveta, metala i drugih materijala
+<a id="izm-109-2025-cl47-st2538"></a>Oprema za okretanje, mlevenje, brušenje, poliranje, struganje, rezanje, sečenje, bušenje, probijanje, previjanje, savijanje ili za sličnu obradu drveta, metala i drugih materijala
 
-<a id="izm-109-2025-cl47-st2541"></a>Ručne alatke, pneumatske, hidraulične za brušenje brusilice sa brusnom; Ručne alatke, pneumatske, hidraulične sa ugrađenim elektromotorom ostalo; Ručne alatke vrsta koje se koriste za obradu tekstilnih materijala; Ručne alatke, pneumatske, hidraulične ostale testere; ugaone brusilice, rendisaljke, za podešavanje i ravno sečenje;
+<a id="izm-109-2025-cl47-st2539"></a>Ručne alatke, pneumatske, hidraulične za brušenje brusilice sa brusnom; Ručne alatke, pneumatske, hidraulične sa ugrađenim elektromotorom ostalo; Ručne alatke vrsta koje se koriste za obradu tekstilnih materijala; Ručne alatke, pneumatske, hidraulične ostale testere; ugaone brusilice, rendisaljke, za podešavanje i ravno sečenje;
 
-<a id="izm-109-2025-cl47-st2542"></a>kg
+<a id="izm-109-2025-cl47-st2540"></a>kg
 
-<a id="izm-109-2025-cl47-st2543"></a>73,01
+<a id="izm-109-2025-cl47-st2541"></a>76,00
 
-<a id="izm-109-2025-cl47-st2544"></a>Oprema za peskarenje, nanošenje, raspršivanje i ostalu obradu tečnim ili gasovitim materijama
+<a id="izm-109-2025-cl47-st2542"></a>Oprema za peskarenje, nanošenje, raspršivanje i ostalu obradu tečnim ili gasovitim materijama
 
-<a id="izm-109-2025-cl47-st2545"></a>Ostale centrifugalne pumpe: potapajuće jednostepene i višestepene; Cirkulacione pumpe za grejne sisteme; Radijalne protočne pumpe, preko 15 mm, jednostepene, sa više od jednog ulaznog lopatičnog kola, ostale; Centrifugalne pumpe, jednostepene, ostale centrifugalne pumpe, preko 15 mm, višestepene za civilne vazduhoplove; Radijalne protočne pumpe, jednostepene, u jednom bloku; Ostale pumpe, za civilne vazduhoplove; Elevatori tečnosti; Pištolji za prskanje i slični uređaji; Mašine za izbacivanje pare ili peska sa uređajem za zagrevanje; Mašine za izbacivanje pare ili peska preko 7,5 KW; Uređaji za navodnjavanje; Za poljoprivredu ili hortikulturu: prenosivi uređaji; Uređaji mehanički za izbacivanje mlaza, ostalo;
+<a id="izm-109-2025-cl47-st2543"></a>Ostale centrifugalne pumpe: potapajuće jednostepene i višestepene; Cirkulacione pumpe za grejne sisteme; Radijalne protočne pumpe, preko 15 mm, jednostepene, sa više od jednog ulaznog lopatičnog kola, ostale; Centrifugalne pumpe, jednostepene, ostale centrifugalne pumpe, preko 15 mm, višestepene za civilne vazduhoplove; Radijalne protočne pumpe, jednostepene, u jednom bloku; Ostale pumpe, za civilne vazduhoplove; Elevatori tečnosti; Pištolji za prskanje i slični uređaji; Mašine za izbacivanje pare ili peska sa uređajem za zagrevanje; Mašine za izbacivanje pare ili peska preko 7,5 KW; Uređaji za navodnjavanje; Za poljoprivredu ili hortikulturu: prenosivi uređaji; Uređaji mehanički za izbacivanje mlaza, ostalo;
 
-<a id="izm-109-2025-cl47-st2546"></a>kg
+<a id="izm-109-2025-cl47-st2544"></a>kg
 
-<a id="izm-109-2025-cl47-st2547"></a>73,01
+<a id="izm-109-2025-cl47-st2545"></a>76,00
 
-<a id="izm-109-2025-cl47-st2548"></a>Šivaće mašine
+<a id="izm-109-2025-cl47-st2546"></a>Šivaće mašine
 
-<a id="izm-109-2025-cl47-st2549"></a>Mašine za šivenje za domaćinstvo: ostale mašine i ostale glave za šivenje; Mašine za šivenje, automatske
+<a id="izm-109-2025-cl47-st2547"></a>Mašine za šivenje za domaćinstvo: ostale mašine i ostale glave za šivenje; Mašine za šivenje, automatske
 
-<a id="izm-109-2025-cl47-st2550"></a>kg
+<a id="izm-109-2025-cl47-st2548"></a>kg
 
-<a id="izm-109-2025-cl47-st2551"></a>73,01
+<a id="izm-109-2025-cl47-st2549"></a>76,00
 
-<a id="izm-109-2025-cl47-st2552"></a>Testere
+<a id="izm-109-2025-cl47-st2550"></a>Testere
 
-<a id="izm-109-2025-cl47-st2553"></a>Ručne alatke, pneumatske, hidraulične, lančane, cirkularne testere; Ostale testere.
+<a id="izm-109-2025-cl47-st2551"></a>Ručne alatke, pneumatske, hidraulične, lančane, cirkularne testere; Ostale testere.
 
-<a id="izm-109-2025-cl47-st2554"></a>kg
+<a id="izm-109-2025-cl47-st2552"></a>kg
 
-<a id="izm-109-2025-cl47-st2555"></a>73,01
+<a id="izm-109-2025-cl47-st2553"></a>76,00
 
-<a id="izm-109-2025-cl47-st2556"></a>Bušilice
+<a id="izm-109-2025-cl47-st2554"></a>Bušilice
 
-<a id="izm-109-2025-cl47-st2557"></a>Ručne alatke, pneumatske, hidraulične koje mogu da rade bez spoljnje; Ručne alatke, pneumatske, hidraulične elektropneumatske; Ostale bušilice;
+<a id="izm-109-2025-cl47-st2555"></a>Ručne alatke, pneumatske, hidraulične koje mogu da rade bez spoljnje; Ručne alatke, pneumatske, hidraulične elektropneumatske; Ostale bušilice;
 
-<a id="izm-109-2025-cl47-st2558"></a>kg
+<a id="izm-109-2025-cl47-st2556"></a>kg
 
-<a id="izm-109-2025-cl47-st2559"></a>73,01
+<a id="izm-109-2025-cl47-st2557"></a>76,00
 
-<a id="izm-109-2025-cl47-st2560"></a>Alati za skidanje zakivaka, eksera, šrafova ili slične namene
+<a id="izm-109-2025-cl47-st2558"></a>Alati za skidanje zakivaka, eksera, šrafova ili slične namene
 
-<a id="izm-109-2025-cl47-st2561"></a>Alati za skidanje zakivaka, eksera, šrafova ili slične namene
+<a id="izm-109-2025-cl47-st2559"></a>Alati za skidanje zakivaka, eksera, šrafova ili slične namene
 
-<a id="izm-109-2025-cl47-st2562"></a>kg
+<a id="izm-109-2025-cl47-st2560"></a>kg
 
-<a id="izm-109-2025-cl47-st2563"></a>73,01
+<a id="izm-109-2025-cl47-st2561"></a>76,00
 
-<a id="izm-109-2025-cl47-st2564"></a>Električni i elektronski alati
+<a id="izm-109-2025-cl47-st2562"></a>Električni i elektronski alati
 
-<a id="izm-109-2025-cl47-st2565"></a>Električni i elektronski alati, ostali
+<a id="izm-109-2025-cl47-st2563"></a>Električni i elektronski alati, ostali
 
-<a id="izm-109-2025-cl47-st2566"></a>kg
+<a id="izm-109-2025-cl47-st2564"></a>kg
 
-<a id="izm-109-2025-cl47-st2567"></a>73,01
+<a id="izm-109-2025-cl47-st2565"></a>76,00
 
-<a id="izm-109-2025-cl47-st2568"></a>RAZRED 7. Igračke, oprema za rekreaciju, razonodu i sport
+<a id="izm-109-2025-cl47-st2566"></a>RAZRED 7. Igračke, oprema za rekreaciju, razonodu i sport
 
-<a id="izm-109-2025-cl47-st2569"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2567"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2570"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2568"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2571"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2569"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2572"></a>Naknada
+<a id="izm-109-2025-cl47-st2570"></a>Naknada
 
-<a id="izm-109-2025-cl47-st2573"></a>Automati za igranje na metalni novac
+<a id="izm-109-2025-cl47-st2571"></a>Automati za igranje na metalni novac
 
-<a id="izm-109-2025-cl47-st2574"></a>Fliperi, Igre, koje se puštaju u rad žetonom, ostalo
+<a id="izm-109-2025-cl47-st2572"></a>Fliperi, Igre, koje se puštaju u rad žetonom, ostalo
 
-<a id="izm-109-2025-cl47-st2575"></a>kg
+<a id="izm-109-2025-cl47-st2573"></a>kg
 
-<a id="izm-109-2025-cl47-st2576"></a>43,87
+<a id="izm-109-2025-cl47-st2574"></a>45,67
 
-<a id="izm-109-2025-cl47-st2577"></a>Električni vozići, odnosno garniture trkaćih automobilčića
+<a id="izm-109-2025-cl47-st2575"></a>Električni vozići, odnosno garniture trkaćih automobilčića
 
-<a id="izm-109-2025-cl47-st2578"></a>Igračke, električni vozovi, uključujući koloseke, signale i drugi pribor za njih, kompleti za sastavljanje; Ostale igračke i modeli sa motorom, od plastičnih masa i od ostalih materijala
+<a id="izm-109-2025-cl47-st2576"></a>Igračke, električni vozovi, uključujući koloseke, signale i drugi pribor za njih, kompleti za sastavljanje; Ostale igračke i modeli sa motorom, od plastičnih masa i od ostalih materijala
 
-<a id="izm-109-2025-cl47-st2579"></a>kg
+<a id="izm-109-2025-cl47-st2577"></a>kg
 
-<a id="izm-109-2025-cl47-st2580"></a>43,87
+<a id="izm-109-2025-cl47-st2578"></a>45,67
 
-<a id="izm-109-2025-cl47-st2581"></a>Sportska oprema sa električnim ili elektronskim komponentama
+<a id="izm-109-2025-cl47-st2579"></a>Sportska oprema sa električnim ili elektronskim komponentama
 
-<a id="izm-109-2025-cl47-st2582"></a>Oprema za opšte fizičke vežbe aparati za vežbanje sa mehanizmom za pod; Oprema za opšte fizičke vežbe, ostali
+<a id="izm-109-2025-cl47-st2580"></a>Oprema za opšte fizičke vežbe aparati za vežbanje sa mehanizmom za pod; Oprema za opšte fizičke vežbe, ostali
 
-<a id="izm-109-2025-cl47-st2583"></a>kg
+<a id="izm-109-2025-cl47-st2581"></a>kg
 
-<a id="izm-109-2025-cl47-st2584"></a>43,87
+<a id="izm-109-2025-cl47-st2582"></a>45,67
 
-<a id="izm-109-2025-cl47-st2585"></a>Video igre
+<a id="izm-109-2025-cl47-st2583"></a>Video igre
 
-<a id="izm-109-2025-cl47-st2586"></a>Video igre elektronske za upotrebu sa tv prijemnikom; Setovi električnih trkačkih automobila za igre; Proizvodi za vašarske, stone i društvene igre, ostalo,
+<a id="izm-109-2025-cl47-st2584"></a>Video igre elektronske za upotrebu sa tv prijemnikom; Setovi električnih trkačkih automobila za igre; Proizvodi za vašarske, stone i društvene igre, ostalo,
 
-<a id="izm-109-2025-cl47-st2587"></a>kg
+<a id="izm-109-2025-cl47-st2585"></a>kg
 
-<a id="izm-109-2025-cl47-st2588"></a>43,87
+<a id="izm-109-2025-cl47-st2586"></a>45,67
 
-<a id="izm-109-2025-cl47-st2589"></a>Ručne konzole za video igre
+<a id="izm-109-2025-cl47-st2587"></a>Ručne konzole za video igre
 
-<a id="izm-109-2025-cl47-st2590"></a>Ručne konzole za video igre
+<a id="izm-109-2025-cl47-st2588"></a>Ručne konzole za video igre
 
-<a id="izm-109-2025-cl47-st2591"></a>kg
+<a id="izm-109-2025-cl47-st2589"></a>kg
 
-<a id="izm-109-2025-cl47-st2592"></a>43,87
+<a id="izm-109-2025-cl47-st2590"></a>45,67
 
-<a id="izm-109-2025-cl47-st2593"></a>Kompjuteri za biciklizam, ronjenje, trčanje, veslanje itd.
+<a id="izm-109-2025-cl47-st2591"></a>Kompjuteri za biciklizam, ronjenje, trčanje, veslanje itd.
 
-<a id="izm-109-2025-cl47-st2594"></a>Kompjuteri za biciklizam, ronjenje, trčanje, veslanje itd.
+<a id="izm-109-2025-cl47-st2592"></a>Kompjuteri za biciklizam, ronjenje, trčanje, veslanje itd.
 
-<a id="izm-109-2025-cl47-st2595"></a>kg
+<a id="izm-109-2025-cl47-st2593"></a>kg
 
-<a id="izm-109-2025-cl47-st2596"></a>43,87
+<a id="izm-109-2025-cl47-st2594"></a>45,57
 
-<a id="izm-109-2025-cl47-st2597"></a>Igračke, oprema za rekreaciju i sport
+<a id="izm-109-2025-cl47-st2595"></a>Igračke, oprema za rekreaciju i sport
 
-<a id="izm-109-2025-cl47-st2598"></a>Igračke, oprema za rekreaciju i sport, ostalo
+<a id="izm-109-2025-cl47-st2596"></a>Igračke, oprema za rekreaciju i sport, ostalo
 
-<a id="izm-109-2025-cl47-st2599"></a>kg
+<a id="izm-109-2025-cl47-st2597"></a>kg
 
-<a id="izm-109-2025-cl47-st2600"></a>43,87
+<a id="izm-109-2025-cl47-st2598"></a>45,67
 
-<a id="izm-109-2025-cl47-st2601"></a>RAZRED 8. Medicinski pomoćni uređaji (osim velikih nepokretnih terapijskih i dijagnostičkih uređaja, implantiranih proizvoda i proizvoda koji mogu prouzrokovati infekciju)
+<a id="izm-109-2025-cl47-st2599"></a>RAZRED 8. Medicinski pomoćni uređaji (osim velikih nepokretnih terapijskih i dijagnostičkih uređaja, implantiranih proizvoda i proizvoda koji mogu prouzrokovati infekciju)
 
-<a id="izm-109-2025-cl47-st2602"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2600"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2603"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2601"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2604"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2602"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2605"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2603"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2606"></a>Uređaji za dijalizu
+<a id="izm-109-2025-cl47-st2604"></a>Uređaji za dijalizu
 
-<a id="izm-109-2025-cl47-st2607"></a>Oprema za dijalizu
+<a id="izm-109-2025-cl47-st2605"></a>Oprema za dijalizu
 
-<a id="izm-109-2025-cl47-st2608"></a>kg
+<a id="izm-109-2025-cl47-st2606"></a>kg
 
-<a id="izm-109-2025-cl47-st2609"></a>73,01
+<a id="izm-109-2025-cl47-st2607"></a>76,00
 
-<a id="izm-109-2025-cl47-st2610"></a>Kardiološki uređaji
+<a id="izm-109-2025-cl47-st2608"></a>Kardiološki uređaji
 
-<a id="izm-109-2025-cl47-st2611"></a>Elektrokardiografi, Scintilografi, Elektrodijagnostički aparati ostali, Aparati sa ultraljubičastim ili infracrvenim zracima
+<a id="izm-109-2025-cl47-st2609"></a>Elektrokardiografi, Scintilografi, Elektrodijagnostički aparati ostali, Aparati sa ultraljubičastim ili infracrvenim zracima
 
-<a id="izm-109-2025-cl47-st2612"></a>kg
+<a id="izm-109-2025-cl47-st2610"></a>kg
 
-<a id="izm-109-2025-cl47-st2613"></a>73,01
+<a id="izm-109-2025-cl47-st2611"></a>76,00
 
-<a id="izm-109-2025-cl47-st2614"></a>Ostali uređaji za otkrivanje, sprečavanje, praćenje, obradu, ublažavanje bolesti, povreda ili nemoći
+<a id="izm-109-2025-cl47-st2612"></a>Ostali uređaji za otkrivanje, sprečavanje, praćenje, obradu, ublažavanje bolesti, povreda ili nemoći
 
-<a id="izm-109-2025-cl47-st2615"></a>Aparati za sterilizaciju, medicinski, hirurški i sl., Merači krvnog pritiska, Aparati za anesteziju, Aparati za masažu, električni, vibracioni, Aparati za mehanoterapiju, psihološka testiranja, Laboratorijske centrifuge, Endoskopi, Aparati transfuzioni i infuzioni, Instrumenti za ultrazvučno razbijanje kamena, Aparati za nervnu stimulaciju,
+<a id="izm-109-2025-cl47-st2613"></a>Aparati za sterilizaciju, medicinski, hirurški i sl., Merači krvnog pritiska, Aparati za anesteziju, Aparati za masažu, električni, vibracioni, Aparati za mehanoterapiju, psihološka testiranja, Laboratorijske centrifuge, Endoskopi, Aparati transfuzioni i infuzioni, Instrumenti za ultrazvučno razbijanje kamena, Aparati za nervnu stimulaciju,
 
-<a id="izm-109-2025-cl47-st2616"></a>kg
+<a id="izm-109-2025-cl47-st2614"></a>kg
 
-<a id="izm-109-2025-cl47-st2617"></a>73,01
+<a id="izm-109-2025-cl47-st2615"></a>76,00
 
-<a id="izm-109-2025-cl47-st2618"></a>Radioterapijska oprema
+<a id="izm-109-2025-cl47-st2616"></a>Radioterapijska oprema
 
-<a id="izm-109-2025-cl47-st2619"></a>Aparati sa alfa, beta, gama zračenjem, za medicinu i ostalu upotrebu, Cevi rendgenske, Ekrani rendgenski; mrežice i štitnici za zaštitu, Delovi, pribor aparata sa alfa, beta, gama-zrač., ostalo
+<a id="izm-109-2025-cl47-st2617"></a>Aparati sa alfa, beta, gama zračenjem, za medicinu i ostalu upotrebu, Cevi rendgenske, Ekrani rendgenski; mrežice i štitnici za zaštitu, Delovi, pribor aparata sa alfa, beta, gama-zrač., ostalo
 
-<a id="izm-109-2025-cl47-st2620"></a>kg
+<a id="izm-109-2025-cl47-st2618"></a>kg
 
-<a id="izm-109-2025-cl47-st2621"></a>73,01
+<a id="izm-109-2025-cl47-st2619"></a>76,00
 
-<a id="izm-109-2025-cl47-st2622"></a>Plućni ventilatori
+<a id="izm-109-2025-cl47-st2620"></a>Plućni ventilatori
 
-<a id="izm-109-2025-cl47-st2623"></a>Aparati za ozonoterapiju, veštačko disanje i slično
+<a id="izm-109-2025-cl47-st2621"></a>Aparati za ozonoterapiju, veštačko disanje i slično
 
-<a id="izm-109-2025-cl47-st2624"></a>kg
+<a id="izm-109-2025-cl47-st2622"></a>kg
 
-<a id="izm-109-2025-cl47-st2625"></a>73,01
+<a id="izm-109-2025-cl47-st2623"></a>76,00
 
-<a id="izm-109-2025-cl47-st2626"></a>Uređaji nuklearne medicine
+<a id="izm-109-2025-cl47-st2624"></a>Uređaji nuklearne medicine
 
-<a id="izm-109-2025-cl47-st2627"></a>Uređaji nuklearne medicine
+<a id="izm-109-2025-cl47-st2625"></a>Uređaji nuklearne medicine
 
-<a id="izm-109-2025-cl47-st2628"></a>kg
+<a id="izm-109-2025-cl47-st2626"></a>kg
 
-<a id="izm-109-2025-cl47-st2629"></a>73,01
+<a id="izm-109-2025-cl47-st2627"></a>76,00
 
-<a id="izm-109-2025-cl47-st2630"></a>Laboratorijska oprema za dijagnozu in vitro
+<a id="izm-109-2025-cl47-st2628"></a>Laboratorijska oprema za dijagnozu in vitro
 
-<a id="izm-109-2025-cl47-st2631"></a>Laboratorijska oprema za dijagnozu in vitro
+<a id="izm-109-2025-cl47-st2629"></a>Laboratorijska oprema za dijagnozu in vitro
 
-<a id="izm-109-2025-cl47-st2632"></a>kg
+<a id="izm-109-2025-cl47-st2630"></a>kg
 
-<a id="izm-109-2025-cl47-st2633"></a>73,01
+<a id="izm-109-2025-cl47-st2631"></a>76,00
 
-<a id="izm-109-2025-cl47-st2634"></a>Aparati za analizu
+<a id="izm-109-2025-cl47-st2632"></a>Aparati za analizu
 
-<a id="izm-109-2025-cl47-st2635"></a>Aparati za analizu, ostali
+<a id="izm-109-2025-cl47-st2633"></a>Aparati za analizu, ostali
 
-<a id="izm-109-2025-cl47-st2636"></a>kg
+<a id="izm-109-2025-cl47-st2634"></a>kg
 
-<a id="izm-109-2025-cl47-st2637"></a>73,01
+<a id="izm-109-2025-cl47-st2635"></a>76,00
 
-<a id="izm-109-2025-cl47-st2638"></a>Aparati za hlađenje
+<a id="izm-109-2025-cl47-st2636"></a>Aparati za hlađenje
 
-<a id="izm-109-2025-cl47-st2639"></a>Aparati za hlađenje
+<a id="izm-109-2025-cl47-st2637"></a>Aparati za hlađenje
 
-<a id="izm-109-2025-cl47-st2640"></a>kg
+<a id="izm-109-2025-cl47-st2638"></a>kg
 
-<a id="izm-109-2025-cl47-st2641"></a>73,01
+<a id="izm-109-2025-cl47-st2639"></a>76,00
 
-<a id="izm-109-2025-cl47-st2642"></a>Uređaji za ispitivanje oplodnje
+<a id="izm-109-2025-cl47-st2640"></a>Uređaji za ispitivanje oplodnje
 
-<a id="izm-109-2025-cl47-st2643"></a>Uređaji za ispitivanje oplodnje
+<a id="izm-109-2025-cl47-st2641"></a>Uređaji za ispitivanje oplodnje
 
-<a id="izm-109-2025-cl47-st2644"></a>kg
+<a id="izm-109-2025-cl47-st2642"></a>kg
 
-<a id="izm-109-2025-cl47-st2645"></a>73,01
+<a id="izm-109-2025-cl47-st2643"></a>76,00
 
-<a id="izm-109-2025-cl47-st2646"></a>Medicinski pomoćni uređaji
+<a id="izm-109-2025-cl47-st2644"></a>Medicinski pomoćni uređaji
 
-<a id="izm-109-2025-cl47-st2647"></a>Medicinski pomoćni uređaji, ostali
+<a id="izm-109-2025-cl47-st2645"></a>Medicinski pomoćni uređaji, ostali
 
-<a id="izm-109-2025-cl47-st2648"></a>kg
+<a id="izm-109-2025-cl47-st2646"></a>kg
 
-<a id="izm-109-2025-cl47-st2649"></a>73,01
+<a id="izm-109-2025-cl47-st2647"></a>76,00
 
-<a id="izm-109-2025-cl47-st2650"></a>RAZRED 9. Instrumenti za praćenje i nadzor
+<a id="izm-109-2025-cl47-st2648"></a>RAZRED 9. Instrumenti za praćenje i nadzor
 
-<a id="izm-109-2025-cl47-st2651"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2649"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2652"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2650"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2653"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2651"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2654"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2652"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2655"></a>Ostali instrumenti za praćenje i kontrolu koji se upotrebljavaju u industrijskim instalacijama (npr. na kontrolnim pločama)
+<a id="izm-109-2025-cl47-st2653"></a>Ostali instrumenti za praćenje i kontrolu koji se upotrebljavaju u industrijskim instalacijama (npr. na kontrolnim pločama)
 
-<a id="izm-109-2025-cl47-st2656"></a>Pokazne (indikatorske) table sa ugrađenim diodama za emitovanje svetlosti (LED), odnosno ugrađenim aktivnim matričnim LCD uređajem, za civilne vazduhoplove, ostali; Ostali električni aparati za zvučnu ili vizuelnu signalizaciju, uređaji sa ravnim displejima;
+<a id="izm-109-2025-cl47-st2654"></a>Pokazne (indikatorske) table sa ugrađenim diodama za emitovanje svetlosti (LED), odnosno ugrađenim aktivnim matričnim LCD uređajem, za civilne vazduhoplove, ostali; Ostali električni aparati za zvučnu ili vizuelnu signalizaciju, uređaji sa ravnim displejima;
 
-<a id="izm-109-2025-cl47-st2657"></a>kg
+<a id="izm-109-2025-cl47-st2655"></a>kg
 
-<a id="izm-109-2025-cl47-st2658"></a>146,04
+<a id="izm-109-2025-cl47-st2656"></a>152,03
 
-<a id="izm-109-2025-cl47-st2659"></a>Termostati
+<a id="izm-109-2025-cl47-st2657"></a>Termostati
 
-<a id="izm-109-2025-cl47-st2660"></a>Termostati, elektronski, ostali, sa električnim uređajem za puštanje u rad
+<a id="izm-109-2025-cl47-st2658"></a>Termostati, elektronski, ostali, sa električnim uređajem za puštanje u rad
 
-<a id="izm-109-2025-cl47-st2661"></a>kg
+<a id="izm-109-2025-cl47-st2659"></a>kg
 
-<a id="izm-109-2025-cl47-st2662"></a>146,04
+<a id="izm-109-2025-cl47-st2660"></a>152,03
 
-<a id="izm-109-2025-cl47-st2663"></a>Uređaji za merenje, vaganje ili baždarenje za domaćinstvo ili laboratorije
+<a id="izm-109-2025-cl47-st2661"></a>Uređaji za merenje, vaganje ili baždarenje za domaćinstvo ili laboratorije
 
-<a id="izm-109-2025-cl47-st2664"></a>Kontrolni merači i mašine za automatsku kontrolu, Vage, Termometri, pirometri, Elektronski instrumenti za merenje i kontrolu pritiska, za civilne vazduhoplove, Spektrometri, spektrofotometri, spektrografi, Ekspozimetri, Gasomeri, Merači tečnosti, Brojila električna, Multimetri, Instrumenti ili aparati za merenje jačine struje, napona otpora ili snage, bez uređaja za registrovanje, ostalo, Viskozimetri, porozimetri i dilatometri, Barometri, Hromatografi i instrumenti za elektroforezu, Instrumenti sa optičkim zračenjem, Aparati za merenje provodljivosti (PH, RH-metri i sl.), Voltmetri, Ostali
+<a id="izm-109-2025-cl47-st2662"></a>Kontrolni merači i mašine za automatsku kontrolu, Vage, Termometri, pirometri, Elektronski instrumenti za merenje i kontrolu pritiska, za civilne vazduhoplove, Spektrometri, spektrofotometri, spektrografi, Ekspozimetri, Gasomeri, Merači tečnosti, Brojila električna, Multimetri, Instrumenti ili aparati za merenje jačine struje, napona otpora ili snage, bez uređaja za registrovanje, ostalo, Viskozimetri, porozimetri i dilatometri, Barometri, Hromatografi i instrumenti za elektroforezu, Instrumenti sa optičkim zračenjem, Aparati za merenje provodljivosti (PH, RH-metri i sl.), Voltmetri, Ostali
 
-<a id="izm-109-2025-cl47-st2665"></a>kg
+<a id="izm-109-2025-cl47-st2663"></a>kg
 
-<a id="izm-109-2025-cl47-st2666"></a>146,04
+<a id="izm-109-2025-cl47-st2664"></a>152,03
 
-<a id="izm-109-2025-cl47-st2667"></a>Detektori dima
+<a id="izm-109-2025-cl47-st2665"></a>Detektori dima
 
-<a id="izm-109-2025-cl47-st2668"></a>Aparati za analizu gasa ili dima, elektronski i ostali
+<a id="izm-109-2025-cl47-st2666"></a>Aparati za analizu gasa ili dima, elektronski i ostali
 
-<a id="izm-109-2025-cl47-st2669"></a>kg
+<a id="izm-109-2025-cl47-st2667"></a>kg
 
-<a id="izm-109-2025-cl47-st2670"></a>146,04
+<a id="izm-109-2025-cl47-st2668"></a>152,03
 
-<a id="izm-109-2025-cl47-st2671"></a>Ostali instrumenti za praćenje i kontrolu koji se upotrebljavaju u industrijskim instalacijama (npr. na kontrolnim pločama)
+<a id="izm-109-2025-cl47-st2669"></a>Ostali instrumenti za praćenje i kontrolu koji se upotrebljavaju u industrijskim instalacijama (npr. na kontrolnim pločama)
 
-<a id="izm-109-2025-cl47-st2672"></a>Ostali električni aparati za zvučnu ili vizuelnu signalizaciju, ostali
+<a id="izm-109-2025-cl47-st2670"></a>Ostali električni aparati za zvučnu ili vizuelnu signalizaciju, ostali
 
-<a id="izm-109-2025-cl47-st2673"></a>kg
+<a id="izm-109-2025-cl47-st2671"></a>kg
 
-<a id="izm-109-2025-cl47-st2674"></a>146,04
+<a id="izm-109-2025-cl47-st2672"></a>152,03
 
-<a id="izm-109-2025-cl47-st2675"></a>Termostati
+<a id="izm-109-2025-cl47-st2673"></a>Termostati
 
-<a id="izm-109-2025-cl47-st2676"></a>Termostati, ostali
+<a id="izm-109-2025-cl47-st2674"></a>Termostati, ostali
 
-<a id="izm-109-2025-cl47-st2677"></a>kg
+<a id="izm-109-2025-cl47-st2675"></a>kg
 
-<a id="izm-109-2025-cl47-st2678"></a>146,04
+<a id="izm-109-2025-cl47-st2676"></a>152,03
 
-<a id="izm-109-2025-cl47-st2679"></a>Uređaji za merenje, vaganje ili baždarenje za domaćinstvo ili laboratorije
+<a id="izm-109-2025-cl47-st2677"></a>Uređaji za merenje, vaganje ili baždarenje za domaćinstvo ili laboratorije
 
-<a id="izm-109-2025-cl47-st2680"></a>Merači protoka tečnosti, elektronski, za civilne vazduhoplove
+<a id="izm-109-2025-cl47-st2678"></a>Merači protoka tečnosti, elektronski, za civilne vazduhoplove
 
-<a id="izm-109-2025-cl47-st2681"></a>kg
+<a id="izm-109-2025-cl47-st2679"></a>kg
 
-<a id="izm-109-2025-cl47-st2682"></a>146,04
+<a id="izm-109-2025-cl47-st2680"></a>152,03
 
-<a id="izm-109-2025-cl47-st2683"></a>Uređaji za merenje, vaganje ili baždarenje za domaćinstvo ili laboratorije
+<a id="izm-109-2025-cl47-st2681"></a>Uređaji za merenje, vaganje ili baždarenje za domaćinstvo ili laboratorije
 
-<a id="izm-109-2025-cl47-st2684"></a>Instrumenti za merenje protoka ili nivoa tečnosti, elektronski, za civilne vazduhoplove
+<a id="izm-109-2025-cl47-st2682"></a>Instrumenti za merenje protoka ili nivoa tečnosti, elektronski, za civilne vazduhoplove
 
-<a id="izm-109-2025-cl47-st2685"></a>kg
+<a id="izm-109-2025-cl47-st2683"></a>kg
 
-<a id="izm-109-2025-cl47-st2686"></a>146,04
+<a id="izm-109-2025-cl47-st2684"></a>152,03
 
-<a id="izm-109-2025-cl47-st2687"></a>Regulatori grejanja
+<a id="izm-109-2025-cl47-st2685"></a>Regulatori grejanja
 
-<a id="izm-109-2025-cl47-st2688"></a>Regulatori grejanja
+<a id="izm-109-2025-cl47-st2686"></a>Regulatori grejanja
 
-<a id="izm-109-2025-cl47-st2689"></a>kg
+<a id="izm-109-2025-cl47-st2687"></a>kg
 
-<a id="izm-109-2025-cl47-st2690"></a>146,04
+<a id="izm-109-2025-cl47-st2688"></a>152,03
 
-<a id="izm-109-2025-cl47-st2691"></a>Instrumenti za praćenje i nadzor
+<a id="izm-109-2025-cl47-st2689"></a>Instrumenti za praćenje i nadzor
 
-<a id="izm-109-2025-cl47-st2692"></a>Instrumenti za praćenje i nadzor, ostali
+<a id="izm-109-2025-cl47-st2690"></a>Instrumenti za praćenje i nadzor, ostali
 
-<a id="izm-109-2025-cl47-st2693"></a>kg
+<a id="izm-109-2025-cl47-st2691"></a>kg
 
-<a id="izm-109-2025-cl47-st2694"></a>146,04
+<a id="izm-109-2025-cl47-st2692"></a>152,03
 
-<a id="izm-109-2025-cl47-st2695"></a>RAZRED 10. Automati
+<a id="izm-109-2025-cl47-st2693"></a>RAZRED 10. Automati
 
-<a id="izm-109-2025-cl47-st2696"></a>Naziv proizvoda
+<a id="izm-109-2025-cl47-st2694"></a>Naziv proizvoda
 
-<a id="izm-109-2025-cl47-st2697"></a>Opis proizvoda
+<a id="izm-109-2025-cl47-st2695"></a>Opis proizvoda
 
-<a id="izm-109-2025-cl47-st2698"></a>Jed. mere
+<a id="izm-109-2025-cl47-st2696"></a>Jed. mere
 
-<a id="izm-109-2025-cl47-st2699"></a>Naknada u dinarima po jedinici mere
+<a id="izm-109-2025-cl47-st2697"></a>Naknada u dinarima po jedinici mere
 
-<a id="izm-109-2025-cl47-st2700"></a>Automati
+<a id="izm-109-2025-cl47-st2698"></a>Automati
 
-<a id="izm-109-2025-cl47-st2701"></a>Sve automatske mašine za prodaju napitaka, čvrstih proizvoda, grejanje ili hlađenje hrane, odnosno pića, Bankomati (za sortiranje, brojanje, pakovanje metal. novca, ostale kancelarijske mašine )
+<a id="izm-109-2025-cl47-st2699"></a>Sve automatske mašine za prodaju napitaka, čvrstih proizvoda, grejanje ili hlađenje hrane, odnosno pića, Bankomati (za sortiranje, brojanje, pakovanje metal. novca, ostale kancelarijske mašine )
 
-<a id="izm-109-2025-cl47-st2702"></a>kg
+<a id="izm-109-2025-cl47-st2700"></a>kg
 
-<a id="izm-109-2025-cl47-st2703"></a>146,04
+<a id="izm-109-2025-cl47-st2701"></a>152,03
 
-<a id="izm-109-2025-cl47-st2704"></a>Tabela 5. Visina naknade za vozila
+<a id="izm-109-2025-cl47-st2702"></a>Tabela 5. Visina naknade za vozila
 
-<a id="izm-109-2025-cl47-st2705"></a>Red. br.
+<a id="izm-109-2025-cl47-st2703"></a>Red. br.
 
-<a id="izm-109-2025-cl47-st2706"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st2704"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st2707"></a>Osnovica
+<a id="izm-109-2025-cl47-st2705"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st2708"></a>Visina naknade
+<a id="izm-109-2025-cl47-st2706"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st2709"></a>(dinara/jed. mere)
+<a id="izm-109-2025-cl47-st2707"></a>(dinara/jed. mere)
 
-<a id="izm-109-2025-cl47-st2710"></a>1.
+<a id="izm-109-2025-cl47-st2708"></a>1.
 
-<a id="izm-109-2025-cl47-st2711"></a>Proizvedena i uvezena vozila
+<a id="izm-109-2025-cl47-st2709"></a>Proizvedena i uvezena vozila
 
-<a id="izm-109-2025-cl47-st2712"></a>kg
+<a id="izm-109-2025-cl47-st2710"></a>kg
 
-<a id="izm-109-2025-cl47-st2713"></a>14,58
+<a id="izm-109-2025-cl47-st2711"></a>15,18
 
-<a id="izm-109-2025-cl47-st2714"></a>Tabela 7. Koeficijenti naknade za reciklažu po vrsti ambalaže
+<a id="izm-109-2025-cl47-st2712"></a>Tabela 7. Koeficijenti naknade za reciklažu po vrsti ambalaže
 
-<a id="izm-109-2025-cl47-st2715"></a>Koeficijent naknade
+<a id="izm-109-2025-cl47-st2713"></a>Koeficijent naknade
 
-<a id="izm-109-2025-cl47-st2716"></a>Jedinica mere
+<a id="izm-109-2025-cl47-st2714"></a>Jedinica mere
 
-<a id="izm-109-2025-cl47-st2717"></a>Iznos RSD
+<a id="izm-109-2025-cl47-st2715"></a>Iznos RSD
 
-<a id="izm-109-2025-cl47-st2718"></a>N
+<a id="izm-109-2025-cl47-st2716"></a>N
 
-<a id="izm-109-2025-cl47-st2719"></a>kg
+<a id="izm-109-2025-cl47-st2717"></a>kg
 
-<a id="izm-109-2025-cl47-st2720"></a>60
+<a id="izm-109-2025-cl47-st2718"></a>62
 
-<a id="izm-109-2025-cl47-st2721"></a>NR staklo
+<a id="izm-109-2025-cl47-st2719"></a>NR staklo
 
-<a id="izm-109-2025-cl47-st2722"></a>kg
+<a id="izm-109-2025-cl47-st2720"></a>kg
 
-<a id="izm-109-2025-cl47-st2723"></a>35
+<a id="izm-109-2025-cl47-st2721"></a>36
 
-<a id="izm-109-2025-cl47-st2724"></a>NR metal
+<a id="izm-109-2025-cl47-st2722"></a>NR metal
 
-<a id="izm-109-2025-cl47-st2725"></a>kg
+<a id="izm-109-2025-cl47-st2723"></a>kg
 
-<a id="izm-109-2025-cl47-st2726"></a>27
+<a id="izm-109-2025-cl47-st2724"></a>28
 
-<a id="izm-109-2025-cl47-st2727"></a>NR drvo
+<a id="izm-109-2025-cl47-st2725"></a>NR drvo
 
-<a id="izm-109-2025-cl47-st2728"></a>kg
+<a id="izm-109-2025-cl47-st2726"></a>kg
 
-<a id="izm-109-2025-cl47-st2729"></a>14
+<a id="izm-109-2025-cl47-st2727"></a>14
 
-<a id="izm-109-2025-cl47-st2730"></a>NRp plastika
+<a id="izm-109-2025-cl47-st2728"></a>NRp plastika
 
-<a id="izm-109-2025-cl47-st2731"></a>kg
+<a id="izm-109-2025-cl47-st2729"></a>kg
 
-<a id="izm-109-2025-cl47-st2732"></a>60
+<a id="izm-109-2025-cl47-st2730"></a>62
 
-<a id="izm-109-2025-cl47-st2733"></a>NRp polietilen
+<a id="izm-109-2025-cl47-st2731"></a>NRp polietilen
 
-<a id="izm-109-2025-cl47-st2734"></a>kg
+<a id="izm-109-2025-cl47-st2732"></a>kg
 
-<a id="izm-109-2025-cl47-st2735"></a>50
+<a id="izm-109-2025-cl47-st2733"></a>52
 
-<a id="izm-109-2025-cl47-st2736"></a>NRp PET
+<a id="izm-109-2025-cl47-st2734"></a>NRp PET
 
-<a id="izm-109-2025-cl47-st2737"></a>kg
+<a id="izm-109-2025-cl47-st2735"></a>kg
 
-<a id="izm-109-2025-cl47-st2738"></a>70
+<a id="izm-109-2025-cl47-st2736"></a>72
 
-<a id="izm-109-2025-cl47-st2739"></a>NRp ostale vrste plastike
+<a id="izm-109-2025-cl47-st2737"></a>NRp ostale vrste plastike
 
-<a id="izm-109-2025-cl47-st2740"></a>kg
+<a id="izm-109-2025-cl47-st2738"></a>kg
 
-<a id="izm-109-2025-cl47-st2741"></a>45
+<a id="izm-109-2025-cl47-st2739"></a>46
 
-<a id="izm-109-2025-cl47-st2742"></a>NRk papir
+<a id="izm-109-2025-cl47-st2740"></a>NRk papir
 
-<a id="izm-109-2025-cl47-st2743"></a>kg
+<a id="izm-109-2025-cl47-st2741"></a>kg
 
-<a id="izm-109-2025-cl47-st2744"></a>17
+<a id="izm-109-2025-cl47-st2742"></a>18
 
-<a id="izm-109-2025-cl47-st2745"></a>NRk višeslojna kartonska ambalaža za napitke
+<a id="izm-109-2025-cl47-st2743"></a>NRk višeslojna kartonska ambalaža za napitke
 
-<a id="izm-109-2025-cl47-st2746"></a>kg
+<a id="izm-109-2025-cl47-st2744"></a>kg
 
-<a id="izm-109-2025-cl47-st2747"></a>70
+<a id="izm-109-2025-cl47-st2745"></a>72
+
+<a id="izm-109-2025-cl47-st2746"></a>**Službeni glasnik RS, broj 120/2026
 
 - 8. VISINA NAKNADE ZA ZAGAĐENJE VODA
 
-<a id="izm-109-2025-cl47-st2748"></a>Tabela 8.1. – Visina naknade za neposredno zagađenje voda (cena ispuštene otpadne vode – zajednička za sve zagađujuće materije)
+<a id="izm-109-2025-cl47-st2747"></a>Tabela 8.1. – Visina naknade za neposredno zagađenje voda (cena ispuštene otpadne vode – zajednička za sve zagađujuće materije)
 
-<a id="izm-109-2025-cl47-st2749"></a>Redni broj
+<a id="izm-109-2025-cl47-st2748"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st2750"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st2749"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st2751"></a>Osnovica
+<a id="izm-109-2025-cl47-st2750"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st2752"></a>Visina naknade – RSD
+<a id="izm-109-2025-cl47-st2751"></a>Visina naknade – RSD
 
-<a id="izm-109-2025-cl47-st2753"></a>1.
+<a id="izm-109-2025-cl47-st2752"></a>1.
 
-<a id="izm-109-2025-cl47-st2754"></a>Ukupna količina ispuštene otpadne vode u kojima su količine zagađujućih materija usklađene sa propisanim graničnim vrednostima (P)
+<a id="izm-109-2025-cl47-st2753"></a>Ukupna količina ispuštene otpadne vode u kojima su količine zagađujućih materija usklađene sa propisanim graničnim vrednostima (P)
 
-<a id="izm-109-2025-cl47-st2755"></a>kg zagađenja
+<a id="izm-109-2025-cl47-st2754"></a>kg zagađenja
 
-<a id="izm-109-2025-cl47-st2756"></a>10
+<a id="izm-109-2025-cl47-st2755"></a>10
 
-<a id="izm-109-2025-cl47-st2757"></a>2.
+<a id="izm-109-2025-cl47-st2756"></a>2.
 
-<a id="izm-109-2025-cl47-st2758"></a>Ukupne količine ispuštene otpadne vode u kojima su količine zagađujućih materija iznad propisanih graničnih vrednosti emisija (V)
+<a id="izm-109-2025-cl47-st2757"></a>Ukupne količine ispuštene otpadne vode u kojima su količine zagađujućih materija iznad propisanih graničnih vrednosti emisija (V)
 
-<a id="izm-109-2025-cl47-st2759"></a>kg zagađenja
+<a id="izm-109-2025-cl47-st2758"></a>kg zagađenja
 
-<a id="izm-109-2025-cl47-st2760"></a>26
+<a id="izm-109-2025-cl47-st2759"></a>27
 
-<a id="izm-109-2025-cl47-st2761"></a>Napomena: Izuzetno, visina naknade za javna preduzeća osnovana od strane Republike Srbije, odnosno lokalne vlasti, pravna lica nad kojima Republika Srbija, odnosno lokalna vlast ima direktnu ili indirektnu kontrolu nad više od 50% kapitala ili više od 50% glasova u upravnom odboru koja obavljaju delatnosti PTT saobraćaja, energetike, puteva, iznosi:
+<a id="izm-109-2025-cl47-st2760"></a>Napomena: Izuzetno, visina naknade za javna preduzeća osnovana od strane Republike Srbije, odnosno lokalne vlasti, pravna lica nad kojima Republika Srbija, odnosno lokalna vlast ima direktnu ili indirektnu kontrolu nad više od 50% kapitala ili više od 50% glasova u upravnom odboru koja obavljaju delatnosti PTT saobraćaja, energetike, puteva, iznosi:
 
-<a id="izm-109-2025-cl47-st2762"></a>– za ispuštanje ukupne količine ispuštene otpadne vode u kojima su količine zagađujućih materija usklađene sa propisanim graničnim vrednostima (RSDp) 0,010 dinara
+<a id="izm-109-2025-cl47-st2761"></a>– za ispuštanje ukupne količine ispuštene otpadne vode u kojima su količine zagađujućih materija usklađene sa propisanim graničnim vrednostima (RSDp) 0,010 dinara
 
-<a id="izm-109-2025-cl47-st2763"></a>– za ispuštanje ukupne količine ispuštene otpadne vode u kojima su količine zagađujućih materija iznad propisanih graničnih vrednosti emisija (RSDv) 0,026 dinara.
+<a id="izm-109-2025-cl47-st2762"></a>– za ispuštanje ukupne količine ispuštene otpadne vode u kojima su količine zagađujućih materija iznad propisanih graničnih vrednosti emisija (RSDv) 0,026 dinara.
+
+<a id="izm-109-2025-cl47-st2763"></a>**Službeni glasnik RS, broj 120/2026
 
 <a id="izm-109-2025-cl47-st2764"></a>Tabela 8.2. – Visina naknade za posredno zagađenje voda
 
@@ -9017,7 +9021,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2813"></a>t
 
-<a id="izm-109-2025-cl47-st2814"></a>24,291
+<a id="izm-109-2025-cl47-st2814"></a>25,291
 
 <a id="izm-109-2025-cl47-st2815"></a>1.2.
 
@@ -9025,7 +9029,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2817"></a>t
 
-<a id="izm-109-2025-cl47-st2818"></a>24,291
+<a id="izm-109-2025-cl47-st2818"></a>25,291
 
 <a id="izm-109-2025-cl47-st2819"></a>1.3.
 
@@ -9033,7 +9037,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2821"></a>t
 
-<a id="izm-109-2025-cl47-st2822"></a>24,291
+<a id="izm-109-2025-cl47-st2822"></a>25,291
 
 <a id="izm-109-2025-cl47-st2823"></a>1.4.
 
@@ -9041,7 +9045,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2825"></a>t
 
-<a id="izm-109-2025-cl47-st2826"></a>12,151
+<a id="izm-109-2025-cl47-st2826"></a>12,651
 
 <a id="izm-109-2025-cl47-st2827"></a>1.5.
 
@@ -9049,7 +9053,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2829"></a>m³
 
-<a id="izm-109-2025-cl47-st2830"></a>9,721
+<a id="izm-109-2025-cl47-st2830"></a>10,121
 
 <a id="izm-109-2025-cl47-st2831"></a>1.6.
 
@@ -9057,7 +9061,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2833"></a>t
 
-<a id="izm-109-2025-cl47-st2834"></a>24,291
+<a id="izm-109-2025-cl47-st2834"></a>25,291
 
 <a id="izm-109-2025-cl47-st2835"></a>1.7.
 
@@ -9065,7 +9069,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2837"></a>t
 
-<a id="izm-109-2025-cl47-st2838"></a>24,291
+<a id="izm-109-2025-cl47-st2838"></a>25,291
 
 <a id="izm-109-2025-cl47-st2839"></a>1.8.
 
@@ -9073,7 +9077,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2841"></a>t
 
-<a id="izm-109-2025-cl47-st2842"></a>24,291
+<a id="izm-109-2025-cl47-st2842"></a>25,291
 
 <a id="izm-109-2025-cl47-st2843"></a>2.
 
@@ -9081,7 +9085,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2845"></a>t
 
-<a id="izm-109-2025-cl47-st2846"></a>29,161
+<a id="izm-109-2025-cl47-st2846"></a>30,361
 
 <a id="izm-109-2025-cl47-st2847"></a>2.1.
 
@@ -9089,7 +9093,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2849"></a>t
 
-<a id="izm-109-2025-cl47-st2850"></a>29,161
+<a id="izm-109-2025-cl47-st2850"></a>30,361
 
 <a id="izm-109-2025-cl47-st2851"></a>2.2.
 
@@ -9097,7 +9101,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2853"></a>t
 
-<a id="izm-109-2025-cl47-st2854"></a>29,161
+<a id="izm-109-2025-cl47-st2854"></a>30,361
 
 <a id="izm-109-2025-cl47-st2855"></a>2.3.
 
@@ -9105,7 +9109,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2857"></a>t
 
-<a id="izm-109-2025-cl47-st2858"></a>29,161
+<a id="izm-109-2025-cl47-st2858"></a>30,361
 
 <a id="izm-109-2025-cl47-st2859"></a>3.
 
@@ -9113,7 +9117,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2861"></a>TEU*
 
-<a id="izm-109-2025-cl47-st2862"></a>450,721
+<a id="izm-109-2025-cl47-st2862"></a>469,201
 
 <a id="izm-109-2025-cl47-st2863"></a>4.
 
@@ -9121,7 +9125,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2865"></a>vozilo
 
-<a id="izm-109-2025-cl47-st2866"></a>24,291
+<a id="izm-109-2025-cl47-st2866"></a>25,291
 
 <a id="izm-109-2025-cl47-st2867"></a>5.
 
@@ -9129,7 +9133,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2869"></a>t
 
-<a id="izm-109-2025-cl47-st2870"></a>32,791
+<a id="izm-109-2025-cl47-st2870"></a>34,131
 
 <a id="izm-109-2025-cl47-st2871"></a>6.
 
@@ -9137,7 +9141,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2873"></a>t
 
-<a id="izm-109-2025-cl47-st2874"></a>24,291
+<a id="izm-109-2025-cl47-st2874"></a>25,291
 
 <a id="izm-109-2025-cl47-st2875"></a>7.
 
@@ -9145,7 +9149,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2877"></a>t
 
-<a id="izm-109-2025-cl47-st2878"></a>24,291
+<a id="izm-109-2025-cl47-st2878"></a>25,291
 
 <a id="izm-109-2025-cl47-st2879"></a>putnički saobraćaj
 
@@ -9155,11 +9159,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2882"></a>putnik
 
-<a id="izm-109-2025-cl47-st2883"></a>145,781
+<a id="izm-109-2025-cl47-st2883"></a>151,761
 
 <a id="izm-109-2025-cl47-st2884"></a>* TEU (Twenty-foot Equivalent Unit) je jedinica za merenje broja transportnih kontejnera različitih veličina. Jedan TEU odgovara dimenzijama ISO kontejnera od 20 stopa.
 
-<a id="izm-109-2025-cl47-st2885"></a>1Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st2885"></a>1Službeni glasnik RS, broj 120/2026
 
 <a id="izm-109-2025-cl47-st2886"></a>Tabela 2. VISINA NAKNADE ZA UPOTREBU OBALE PREMA VRSTI ROBE, ZA ROBU DOMAĆEG POREKLA NAMENJENU IZVOZU
 
@@ -9183,7 +9187,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2896"></a>t
 
-<a id="izm-109-2025-cl47-st2897"></a>12,15
+<a id="izm-109-2025-cl47-st2897"></a>12,65
 
 <a id="izm-109-2025-cl47-st2898"></a>1.2.
 
@@ -9191,7 +9195,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2900"></a>t
 
-<a id="izm-109-2025-cl47-st2901"></a>20,65
+<a id="izm-109-2025-cl47-st2901"></a>21,50
 
 <a id="izm-109-2025-cl47-st2902"></a>1.3.
 
@@ -9199,7 +9203,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2904"></a>t
 
-<a id="izm-109-2025-cl47-st2905"></a>20,65
+<a id="izm-109-2025-cl47-st2905"></a>21,50
 
 <a id="izm-109-2025-cl47-st2906"></a>1.4.
 
@@ -9207,7 +9211,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2908"></a>t
 
-<a id="izm-109-2025-cl47-st2909"></a>10,93
+<a id="izm-109-2025-cl47-st2909"></a>11,38
 
 <a id="izm-109-2025-cl47-st2910"></a>1.5.
 
@@ -9215,7 +9219,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2912"></a>m³
 
-<a id="izm-109-2025-cl47-st2913"></a>8,5
+<a id="izm-109-2025-cl47-st2913"></a>8,85
 
 <a id="izm-109-2025-cl47-st2914"></a>1.6.
 
@@ -9223,7 +9227,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2916"></a>t
 
-<a id="izm-109-2025-cl47-st2917"></a>20,65
+<a id="izm-109-2025-cl47-st2917"></a>21,50
 
 <a id="izm-109-2025-cl47-st2918"></a>1.7.
 
@@ -9231,7 +9235,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2920"></a>t
 
-<a id="izm-109-2025-cl47-st2921"></a>20,65
+<a id="izm-109-2025-cl47-st2921"></a>21,50
 
 <a id="izm-109-2025-cl47-st2922"></a>1.8.
 
@@ -9239,7 +9243,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2924"></a>t
 
-<a id="izm-109-2025-cl47-st2925"></a>20,65
+<a id="izm-109-2025-cl47-st2925"></a>21,50
 
 <a id="izm-109-2025-cl47-st2926"></a>2.
 
@@ -9247,7 +9251,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2928"></a>t
 
-<a id="izm-109-2025-cl47-st2929"></a>26,73
+<a id="izm-109-2025-cl47-st2929"></a>27,83
 
 <a id="izm-109-2025-cl47-st2930"></a>2.1.
 
@@ -9255,7 +9259,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2932"></a>t
 
-<a id="izm-109-2025-cl47-st2933"></a>26,73
+<a id="izm-109-2025-cl47-st2933"></a>27,83
 
 <a id="izm-109-2025-cl47-st2934"></a>2.2.
 
@@ -9263,7 +9267,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2936"></a>t
 
-<a id="izm-109-2025-cl47-st2937"></a>26,73
+<a id="izm-109-2025-cl47-st2937"></a>27,83
 
 <a id="izm-109-2025-cl47-st2938"></a>2.3.
 
@@ -9271,7 +9275,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2940"></a>t
 
-<a id="izm-109-2025-cl47-st2941"></a>26,73
+<a id="izm-109-2025-cl47-st2941"></a>27,83
 
 <a id="izm-109-2025-cl47-st2942"></a>3.
 
@@ -9279,7 +9283,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2944"></a>TEU
 
-<a id="izm-109-2025-cl47-st2945"></a>405,77
+<a id="izm-109-2025-cl47-st2945"></a>422,41
 
 <a id="izm-109-2025-cl47-st2946"></a>4.
 
@@ -9287,7 +9291,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2948"></a>vozilo
 
-<a id="izm-109-2025-cl47-st2949"></a>21,88
+<a id="izm-109-2025-cl47-st2949"></a>22,78
 
 <a id="izm-109-2025-cl47-st2950"></a>5.
 
@@ -9295,7 +9299,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2952"></a>t
 
-<a id="izm-109-2025-cl47-st2953"></a>29,16
+<a id="izm-109-2025-cl47-st2953"></a>30,36
 
 <a id="izm-109-2025-cl47-st2954"></a>6.
 
@@ -9303,7 +9307,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2956"></a>t
 
-<a id="izm-109-2025-cl47-st2957"></a>20,65
+<a id="izm-109-2025-cl47-st2957"></a>21,50
 
 <a id="izm-109-2025-cl47-st2958"></a>7.
 
@@ -9311,7 +9315,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2960"></a>t
 
-<a id="izm-109-2025-cl47-st2961"></a>20,65
+<a id="izm-109-2025-cl47-st2961"></a>21,50
 
 <a id="izm-109-2025-cl47-st2962"></a>Tabela 3. VISINA NAKNADE ZA PRISTAJANJE PLOVILA
 
@@ -9331,11 +9335,11 @@ o naknadama za korišćenje javnih dobara
 
 - 1) nosivost za samohodne brodove (t), kao i vreme provedeno u luci na ukrcavanju i/ili iskrcavanju tereta – nedeljiva 24 sata
 
-<a id="izm-109-2025-cl47-st2970"></a>4,86
+<a id="izm-109-2025-cl47-st2970"></a>5,06
 
 - 2) snaga pogonskog/ih motora po kW za potiskivače i tegljače, kao i vreme provedeno u luci na ukrcavanju i/ili iskrcavanju tereta – nedeljiva 24 sata
 
-<a id="izm-109-2025-cl47-st2971"></a>4,86
+<a id="izm-109-2025-cl47-st2971"></a>5,06
 
 <a id="izm-109-2025-cl47-st2972"></a>2.
 
@@ -9343,7 +9347,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2974"></a>dužina broda preko svega u metrima (m), kao i vreme provedeno u luci ili pristaništu
 
-<a id="izm-109-2025-cl47-st2975"></a>2,44
+<a id="izm-109-2025-cl47-st2975"></a>2,54
 
 <a id="izm-109-2025-cl47-st2976"></a>Tabela 4. VISINA NAKNADE ZA LEŽARINU PLOVILA
 
@@ -9363,7 +9367,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2984"></a>metar (m) dužine broda preko svega i nedeljiva 24 sata
 
-<a id="izm-109-2025-cl47-st2985"></a>55,88
+<a id="izm-109-2025-cl47-st2985"></a>58,17
 
 <a id="izm-109-2025-cl47-st2986"></a>2.
 
@@ -9371,7 +9375,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st2988"></a>metar (m) dužine broda preko svega i nedeljiva 24 sata
 
-<a id="izm-109-2025-cl47-st2989"></a>35,23
+<a id="izm-109-2025-cl47-st2989"></a>36,67
 
 <a id="izm-109-2025-cl47-st2990"></a>Prilog 9
 
@@ -9421,133 +9425,133 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3013"></a>< 300
 
-<a id="izm-109-2025-cl47-st3014"></a>46,11
+<a id="izm-109-2025-cl47-st3014"></a>48
 
-<a id="izm-109-2025-cl47-st3015"></a>15,37
+<a id="izm-109-2025-cl47-st3015"></a>16
 
-<a id="izm-109-2025-cl47-st3016"></a>52,71
+<a id="izm-109-2025-cl47-st3016"></a>54,87
 
-<a id="izm-109-2025-cl47-st3017"></a>20,7
+<a id="izm-109-2025-cl47-st3017"></a>20,89
 
-<a id="izm-109-2025-cl47-st3018"></a>59,31
+<a id="izm-109-2025-cl47-st3018"></a>61,74
 
-<a id="izm-109-2025-cl47-st3019"></a>24,72
+<a id="izm-109-2025-cl47-st3019"></a>25,73
 
-<a id="izm-109-2025-cl47-st3020"></a>74,25
+<a id="izm-109-2025-cl47-st3020"></a>77,29
 
-<a id="izm-109-2025-cl47-st3021"></a>37,74
+<a id="izm-109-2025-cl47-st3021"></a>39,29
 
-<a id="izm-109-2025-cl47-st3022"></a>89,18
+<a id="izm-109-2025-cl47-st3022"></a>92,84
 
-<a id="izm-109-2025-cl47-st3023"></a>50,76
+<a id="izm-109-2025-cl47-st3023"></a>52,84
 
-<a id="izm-109-2025-cl47-st3024"></a>95,79
+<a id="izm-109-2025-cl47-st3024"></a>99,72
 
-<a id="izm-109-2025-cl47-st3025"></a>55,44
+<a id="izm-109-2025-cl47-st3025"></a>57,71
 
 <a id="izm-109-2025-cl47-st3026"></a>301–500
 
-<a id="izm-109-2025-cl47-st3027"></a>44,81
+<a id="izm-109-2025-cl47-st3027"></a>46,65
 
-<a id="izm-109-2025-cl47-st3028"></a>14,06
+<a id="izm-109-2025-cl47-st3028"></a>14,64
 
-<a id="izm-109-2025-cl47-st3029"></a>51,41
+<a id="izm-109-2025-cl47-st3029"></a>53,52
 
-<a id="izm-109-2025-cl47-st3030"></a>18,74
+<a id="izm-109-2025-cl47-st3030"></a>19,51
 
-<a id="izm-109-2025-cl47-st3031"></a>58,02
+<a id="izm-109-2025-cl47-st3031"></a>60,4
 
-<a id="izm-109-2025-cl47-st3032"></a>23,42
+<a id="izm-109-2025-cl47-st3032"></a>24,38
 
-<a id="izm-109-2025-cl47-st3033"></a>71,62
+<a id="izm-109-2025-cl47-st3033"></a>74,56
 
-<a id="izm-109-2025-cl47-st3034"></a>35,11
+<a id="izm-109-2025-cl47-st3034"></a>36,55
 
-<a id="izm-109-2025-cl47-st3035"></a>85,25
+<a id="izm-109-2025-cl47-st3035"></a>88,75
 
-<a id="izm-109-2025-cl47-st3036"></a>46,81
+<a id="izm-109-2025-cl47-st3036"></a>48,73
 
-<a id="izm-109-2025-cl47-st3037"></a>91,85
+<a id="izm-109-2025-cl47-st3037"></a>95,62
 
-<a id="izm-109-2025-cl47-st3038"></a>51,48
+<a id="izm-109-2025-cl47-st3038"></a>53,59
 
 <a id="izm-109-2025-cl47-st3039"></a>501–700
 
-<a id="izm-109-2025-cl47-st3040"></a>43,48
+<a id="izm-109-2025-cl47-st3040"></a>45,26
 
-<a id="izm-109-2025-cl47-st3041"></a>12,76
+<a id="izm-109-2025-cl47-st3041"></a>13,28
 
-<a id="izm-109-2025-cl47-st3042"></a>50,07
+<a id="izm-109-2025-cl47-st3042"></a>52,12
 
-<a id="izm-109-2025-cl47-st3043"></a>17,42
+<a id="izm-109-2025-cl47-st3043"></a>18,13
 
-<a id="izm-109-2025-cl47-st3044"></a>56,69
+<a id="izm-109-2025-cl47-st3044"></a>59,01
 
-<a id="izm-109-2025-cl47-st3045"></a>22,09
+<a id="izm-109-2025-cl47-st3045"></a>23
 
-<a id="izm-109-2025-cl47-st3046"></a>68,97
+<a id="izm-109-2025-cl47-st3046"></a>71,8
 
-<a id="izm-109-2025-cl47-st3047"></a>32,48
+<a id="izm-109-2025-cl47-st3047"></a>33,81
 
-<a id="izm-109-2025-cl47-st3048"></a>81,29
+<a id="izm-109-2025-cl47-st3048"></a>84,62
 
-<a id="izm-109-2025-cl47-st3049"></a>42,85
+<a id="izm-109-2025-cl47-st3049"></a>44,61
 
-<a id="izm-109-2025-cl47-st3050"></a>87,9
+<a id="izm-109-2025-cl47-st3050"></a>91,5
 
-<a id="izm-109-2025-cl47-st3051"></a>47,52
+<a id="izm-109-2025-cl47-st3051"></a>49,47
 
 <a id="izm-109-2025-cl47-st3052"></a>701–900
 
-<a id="izm-109-2025-cl47-st3053"></a>42,83
+<a id="izm-109-2025-cl47-st3053"></a>44,59
 
-<a id="izm-109-2025-cl47-st3054"></a>12,08
+<a id="izm-109-2025-cl47-st3054"></a>12,58
 
-<a id="izm-109-2025-cl47-st3055"></a>49,44
+<a id="izm-109-2025-cl47-st3055"></a>51,47
 
-<a id="izm-109-2025-cl47-st3056"></a>16,77
+<a id="izm-109-2025-cl47-st3056"></a>17,46
 
-<a id="izm-109-2025-cl47-st3057"></a>56,02
+<a id="izm-109-2025-cl47-st3057"></a>58,32
 
-<a id="izm-109-2025-cl47-st3058"></a>21,43
+<a id="izm-109-2025-cl47-st3058"></a>22,31
 
-<a id="izm-109-2025-cl47-st3059"></a>67,68
+<a id="izm-109-2025-cl47-st3059"></a>70,45
 
-<a id="izm-109-2025-cl47-st3060"></a>31,18
+<a id="izm-109-2025-cl47-st3060"></a>32,46
 
-<a id="izm-109-2025-cl47-st3061"></a>79,32
+<a id="izm-109-2025-cl47-st3061"></a>82,57
 
-<a id="izm-109-2025-cl47-st3062"></a>40,86
+<a id="izm-109-2025-cl47-st3062"></a>42,54
 
-<a id="izm-109-2025-cl47-st3063"></a>85,93
+<a id="izm-109-2025-cl47-st3063"></a>89,45
 
-<a id="izm-109-2025-cl47-st3064"></a>45,53
+<a id="izm-109-2025-cl47-st3064"></a>47,4
 
 <a id="izm-109-2025-cl47-st3065"></a>> 900
 
-<a id="izm-109-2025-cl47-st3066"></a>42,42
+<a id="izm-109-2025-cl47-st3066"></a>44,16
 
-<a id="izm-109-2025-cl47-st3067"></a>11,69
+<a id="izm-109-2025-cl47-st3067"></a>12,17
 
-<a id="izm-109-2025-cl47-st3068"></a>49,01
+<a id="izm-109-2025-cl47-st3068"></a>51,02
 
-<a id="izm-109-2025-cl47-st3069"></a>16,35
+<a id="izm-109-2025-cl47-st3069"></a>17,02
 
-<a id="izm-109-2025-cl47-st3070"></a>55,63
+<a id="izm-109-2025-cl47-st3070"></a>57,91
 
-<a id="izm-109-2025-cl47-st3071"></a>21,03
+<a id="izm-109-2025-cl47-st3071"></a>21,89
 
-<a id="izm-109-2025-cl47-st3072"></a>66,86
+<a id="izm-109-2025-cl47-st3072"></a>69,6
 
-<a id="izm-109-2025-cl47-st3073"></a>30,36
+<a id="izm-109-2025-cl47-st3073"></a>31,6
 
-<a id="izm-109-2025-cl47-st3074"></a>78,11
+<a id="izm-109-2025-cl47-st3074"></a>81,31
 
-<a id="izm-109-2025-cl47-st3075"></a>39,69
+<a id="izm-109-2025-cl47-st3075"></a>41,32
 
-<a id="izm-109-2025-cl47-st3076"></a>84,75
+<a id="izm-109-2025-cl47-st3076"></a>88,22
 
-<a id="izm-109-2025-cl47-st3077"></a>44,36
+<a id="izm-109-2025-cl47-st3077"></a>46,18
 
 <a id="izm-109-2025-cl47-st3078"></a>Tabela 2. Visina naknade za korišćenje državnog vodnog puta za plovidbu i prevođenje, prema snazi pogonskih motora tegljača i potiskivača i ostalih plovila koji imaju sopstveni pogon, nisu teretni brodovi i koriste se u privredne svrhe, uključujući i putnička vozila
 
@@ -9567,26 +9571,26 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3086"></a>> 100 km
 
-<a id="izm-109-2025-cl47-st3087"></a>15,541
+<a id="izm-109-2025-cl47-st3087"></a>16,181
 
-<a id="izm-109-2025-cl47-st3088"></a>16,951
+<a id="izm-109-2025-cl47-st3088"></a>17,641
 
-<a id="izm-109-2025-cl47-st3089"></a>18,401
+<a id="izm-109-2025-cl47-st3089"></a>19,151
 
-<a id="izm-109-2025-cl47-st3090"></a>33,211
+<a id="izm-109-2025-cl47-st3090"></a>34,571
 
-<a id="izm-109-2025-cl47-st3091"></a>48,021
+<a id="izm-109-2025-cl47-st3091"></a>49,991
 
-<a id="izm-109-2025-cl47-st3092"></a>49,451
+<a id="izm-109-2025-cl47-st3092"></a>51,481
 
-<a id="izm-109-2025-cl47-st3093"></a>* Visina naknade ne može iznositi manje od 1.245,14 dinara.
+<a id="izm-109-2025-cl47-st3093"></a>* Visina naknade ne može iznositi manje od 1.333,78 dinara.
 
 <a id="izm-109-2025-cl47-st3094"></a>Napomene:
 
 - 1. Naknada za korišćenje državnog vodnog puta za plovidbu za plovni objekat koji nema sopstveni pogon i nije teretni brod, a koristi se u privredne svrhe (elevatori, dizalice, bageri i slično), utvrđuje se u visini naknade za plovni objekat koji ga potiskuje ili tegli na osnovu snage pogonskih motora.
-- 2. Naknada za prevođenje kroz brodsku prevodnicu plovila koje se koristi u neprivredne svrhe utvrđuje se u visini od 1.281,25 dinara za svako prevođenje, bez obzira na broj tih plovila u komori prilikom prevođenja.
+- 2. Naknada za prevođenje kroz brodsku prevodnicu plovila koje se koristi u neprivredne svrhe utvrđuje se u visini od 1.333,78 dinara za svako prevođenje, bez obzira na broj tih plovila u komori prilikom prevođenja.
 
-<a id="izm-109-2025-cl47-st3095"></a>1Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st3095"></a>1Službeni glasnik RS, broj 120/2026
 
 <a id="izm-109-2025-cl47-st3096"></a>Tabela 3. Visina naknade za korišćenje zimovnika na državnom vodnom putu
 
@@ -9606,7 +9610,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3104"></a>nosivost u (t)
 
-<a id="izm-109-2025-cl47-st3105"></a>36,46
+<a id="izm-109-2025-cl47-st3105"></a>37,95
 
 <a id="izm-109-2025-cl47-st3106"></a>2.
 
@@ -9614,7 +9618,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3108"></a>nosivost u (t)
 
-<a id="izm-109-2025-cl47-st3109"></a>36,46
+<a id="izm-109-2025-cl47-st3109"></a>37,95
 
 <a id="izm-109-2025-cl47-st3110"></a>3.
 
@@ -9622,7 +9626,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3112"></a>snaga pogonskog/ih motora po kW
 
-<a id="izm-109-2025-cl47-st3113"></a>36,46
+<a id="izm-109-2025-cl47-st3113"></a>37,95
 
 <a id="izm-109-2025-cl47-st3114"></a>4.
 
@@ -9630,7 +9634,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3116"></a>snaga pogonskog/ih motora po kW
 
-<a id="izm-109-2025-cl47-st3117"></a>30,97
+<a id="izm-109-2025-cl47-st3117"></a>32,24
 
 <a id="izm-109-2025-cl47-st3118"></a>Prilog 10
 
@@ -9646,13 +9650,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3124"></a>do 20% (vučno voz. sa prikol. do 21,6 m; tegljač sa polup. do 19,8 m)
 
-<a id="izm-109-2025-cl47-st3125"></a>12,15
+<a id="izm-109-2025-cl47-st3125"></a>12,65
 
 <a id="izm-109-2025-cl47-st3126"></a>2)
 
 <a id="izm-109-2025-cl47-st3127"></a>preko 20%
 
-<a id="izm-109-2025-cl47-st3128"></a>24,29
+<a id="izm-109-2025-cl47-st3128"></a>25,29
 
 <a id="izm-109-2025-cl47-st3129"></a>2.
 
@@ -9662,19 +9666,19 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3132"></a>od 2.55 do 3,00 m
 
-<a id="izm-109-2025-cl47-st3133"></a>12,15
+<a id="izm-109-2025-cl47-st3133"></a>12,65
 
 <a id="izm-109-2025-cl47-st3134"></a>2)
 
 <a id="izm-109-2025-cl47-st3135"></a>od 3,01 do 4,00 m
 
-<a id="izm-109-2025-cl47-st3136"></a>24,29
+<a id="izm-109-2025-cl47-st3136"></a>25,29
 
 <a id="izm-109-2025-cl47-st3137"></a>3)
 
 <a id="izm-109-2025-cl47-st3138"></a>preko 4,00 m
 
-<a id="izm-109-2025-cl47-st3139"></a>48,60
+<a id="izm-109-2025-cl47-st3139"></a>50,59
 
 <a id="izm-109-2025-cl47-st3140"></a>3.
 
@@ -9684,13 +9688,13 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3143"></a>od 4,01 do 4,50 m
 
-<a id="izm-109-2025-cl47-st3144"></a>12,15
+<a id="izm-109-2025-cl47-st3144"></a>12,65
 
 <a id="izm-109-2025-cl47-st3145"></a>2)
 
 <a id="izm-109-2025-cl47-st3146"></a>preko 4,50 m
 
-<a id="izm-109-2025-cl47-st3147"></a>24,29
+<a id="izm-109-2025-cl47-st3147"></a>25,29
 
 <a id="izm-109-2025-cl47-st3148"></a>Tabela 2. – Visina naknade za prekoračenje najveće ukupne mase vozila i skupa vozila iznad 40 t odnosno iznad 44 t
 
@@ -9712,647 +9716,647 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3157"></a>1
 
-<a id="izm-109-2025-cl47-st3158"></a>6,57
+<a id="izm-109-2025-cl47-st3158"></a>6,84
 
 <a id="izm-109-2025-cl47-st3159"></a>41
 
-<a id="izm-109-2025-cl47-st3160"></a>794,14
+<a id="izm-109-2025-cl47-st3160"></a>826,70
 
 <a id="izm-109-2025-cl47-st3161"></a>81
 
-<a id="izm-109-2025-cl47-st3162"></a>3.011,38
+<a id="izm-109-2025-cl47-st3162"></a>3.134,85
 
 <a id="izm-109-2025-cl47-st3163"></a>121
 
-<a id="izm-109-2025-cl47-st3164"></a>6.713,09
+<a id="izm-109-2025-cl47-st3164"></a>6.988,33
 
 <a id="izm-109-2025-cl47-st3165"></a>2
 
-<a id="izm-109-2025-cl47-st3166"></a>7,65
+<a id="izm-109-2025-cl47-st3166"></a>7,96
 
 <a id="izm-109-2025-cl47-st3167"></a>42
 
-<a id="izm-109-2025-cl47-st3168"></a>831,68
+<a id="izm-109-2025-cl47-st3168"></a>865,78
 
 <a id="izm-109-2025-cl47-st3169"></a>82
 
-<a id="izm-109-2025-cl47-st3170"></a>3.086,17
+<a id="izm-109-2025-cl47-st3170"></a>3.212,70
 
 <a id="izm-109-2025-cl47-st3171"></a>122
 
-<a id="izm-109-2025-cl47-st3172"></a>6.824,21
+<a id="izm-109-2025-cl47-st3172"></a>7.104,00
 
 <a id="izm-109-2025-cl47-st3173"></a>3
 
-<a id="izm-109-2025-cl47-st3174"></a>9,85
+<a id="izm-109-2025-cl47-st3174"></a>10,25
 
 <a id="izm-109-2025-cl47-st3175"></a>43
 
-<a id="izm-109-2025-cl47-st3176"></a>871,26
+<a id="izm-109-2025-cl47-st3176"></a>906,98
 
 <a id="izm-109-2025-cl47-st3177"></a>83
 
-<a id="izm-109-2025-cl47-st3178"></a>3.162,04
+<a id="izm-109-2025-cl47-st3178"></a>3.291,68
 
 <a id="izm-109-2025-cl47-st3179"></a>123
 
-<a id="izm-109-2025-cl47-st3180"></a>6.937,49
+<a id="izm-109-2025-cl47-st3180"></a>7.221,93
 
 <a id="izm-109-2025-cl47-st3181"></a>4
 
-<a id="izm-109-2025-cl47-st3182"></a>13,12
+<a id="izm-109-2025-cl47-st3182"></a>13,66
 
 <a id="izm-109-2025-cl47-st3183"></a>44
 
-<a id="izm-109-2025-cl47-st3184"></a>910,87
+<a id="izm-109-2025-cl47-st3184"></a>948,22
 
 <a id="izm-109-2025-cl47-st3185"></a>84
 
-<a id="izm-109-2025-cl47-st3186"></a>3.239,00
+<a id="izm-109-2025-cl47-st3186"></a>3.371,80
 
 <a id="izm-109-2025-cl47-st3187"></a>124
 
-<a id="izm-109-2025-cl47-st3188"></a>7.049,68
+<a id="izm-109-2025-cl47-st3188"></a>7.338,72
 
 <a id="izm-109-2025-cl47-st3189"></a>5
 
-<a id="izm-109-2025-cl47-st3190"></a>17,49
+<a id="izm-109-2025-cl47-st3190"></a>18,21
 
 <a id="izm-109-2025-cl47-st3191"></a>45
 
-<a id="izm-109-2025-cl47-st3192"></a>951,52
+<a id="izm-109-2025-cl47-st3192"></a>990,53
 
 <a id="izm-109-2025-cl47-st3193"></a>85
 
-<a id="izm-109-2025-cl47-st3194"></a>3.315,93
+<a id="izm-109-2025-cl47-st3194"></a>3.451,88
 
 <a id="izm-109-2025-cl47-st3195"></a>125
 
-<a id="izm-109-2025-cl47-st3196"></a>7.164,03
+<a id="izm-109-2025-cl47-st3196"></a>7.457,76
 
 <a id="izm-109-2025-cl47-st3197"></a>6
 
-<a id="izm-109-2025-cl47-st3198"></a>22,96
+<a id="izm-109-2025-cl47-st3198"></a>23,90
 
 <a id="izm-109-2025-cl47-st3199"></a>46
 
-<a id="izm-109-2025-cl47-st3200"></a>993,21
+<a id="izm-109-2025-cl47-st3200"></a>1.033,93
 
 <a id="izm-109-2025-cl47-st3201"></a>86
 
-<a id="izm-109-2025-cl47-st3202"></a>3.393,94
+<a id="izm-109-2025-cl47-st3202"></a>3.533,09
 
 <a id="izm-109-2025-cl47-st3203"></a>126
 
-<a id="izm-109-2025-cl47-st3204"></a>7.279,44
+<a id="izm-109-2025-cl47-st3204"></a>7.577,90
 
 <a id="izm-109-2025-cl47-st3205"></a>7
 
-<a id="izm-109-2025-cl47-st3206"></a>28,42
+<a id="izm-109-2025-cl47-st3206"></a>29,59
 
 <a id="izm-109-2025-cl47-st3207"></a>47
 
-<a id="izm-109-2025-cl47-st3208"></a>1.034,91
+<a id="izm-109-2025-cl47-st3208"></a>1.077,34
 
 <a id="izm-109-2025-cl47-st3209"></a>87
 
-<a id="izm-109-2025-cl47-st3210"></a>3.473,02
+<a id="izm-109-2025-cl47-st3210"></a>3.615,41
 
 <a id="izm-109-2025-cl47-st3211"></a>127
 
-<a id="izm-109-2025-cl47-st3212"></a>7.394,87
+<a id="izm-109-2025-cl47-st3212"></a>7.698,06
 
 <a id="izm-109-2025-cl47-st3213"></a>8
 
-<a id="izm-109-2025-cl47-st3214"></a>36,09
+<a id="izm-109-2025-cl47-st3214"></a>37,57
 
 <a id="izm-109-2025-cl47-st3215"></a>48
 
-<a id="izm-109-2025-cl47-st3216"></a>1.078,67
+<a id="izm-109-2025-cl47-st3216"></a>1.122,90
 
 <a id="izm-109-2025-cl47-st3217"></a>88
 
-<a id="izm-109-2025-cl47-st3218"></a>3.553,17
+<a id="izm-109-2025-cl47-st3218"></a>3.698,85
 
 <a id="izm-109-2025-cl47-st3219"></a>128
 
-<a id="izm-109-2025-cl47-st3220"></a>7.512,41
+<a id="izm-109-2025-cl47-st3220"></a>7.820,42
 
 <a id="izm-109-2025-cl47-st3221"></a>9
 
-<a id="izm-109-2025-cl47-st3222"></a>43,73
+<a id="izm-109-2025-cl47-st3222"></a>45,52
 
 <a id="izm-109-2025-cl47-st3223"></a>49
 
-<a id="izm-109-2025-cl47-st3224"></a>1.122,44
+<a id="izm-109-2025-cl47-st3224"></a>1.168,46
 
 <a id="izm-109-2025-cl47-st3225"></a>89
 
-<a id="izm-109-2025-cl47-st3226"></a>3.634,39
+<a id="izm-109-2025-cl47-st3226"></a>3.783,40
 
 <a id="izm-109-2025-cl47-st3227"></a>129
 
-<a id="izm-109-2025-cl47-st3228"></a>7.629,94
+<a id="izm-109-2025-cl47-st3228"></a>7.942,77
 
 <a id="izm-109-2025-cl47-st3229"></a>10
 
-<a id="izm-109-2025-cl47-st3230"></a>52,49
+<a id="izm-109-2025-cl47-st3230"></a>54,64
 
 <a id="izm-109-2025-cl47-st3231"></a>50
 
-<a id="izm-109-2025-cl47-st3232"></a>1.168,29
+<a id="izm-109-2025-cl47-st3232"></a>1.216,19
 
 <a id="izm-109-2025-cl47-st3233"></a>90
 
-<a id="izm-109-2025-cl47-st3234"></a>3.716,67
+<a id="izm-109-2025-cl47-st3234"></a>3.869,05
 
 <a id="izm-109-2025-cl47-st3235"></a>130
 
-<a id="izm-109-2025-cl47-st3236"></a>7.748,57
+<a id="izm-109-2025-cl47-st3236"></a>8.066,26
 
 <a id="izm-109-2025-cl47-st3237"></a>11
 
-<a id="izm-109-2025-cl47-st3238"></a>62,32
+<a id="izm-109-2025-cl47-st3238"></a>64,88
 
 <a id="izm-109-2025-cl47-st3239"></a>51
 
-<a id="izm-109-2025-cl47-st3240"></a>1.215,18
+<a id="izm-109-2025-cl47-st3240"></a>1.265,00
 
 <a id="izm-109-2025-cl47-st3241"></a>91
 
-<a id="izm-109-2025-cl47-st3242"></a>3.800,02
+<a id="izm-109-2025-cl47-st3242"></a>3.955,82
 
 <a id="izm-109-2025-cl47-st3243"></a>131
 
-<a id="izm-109-2025-cl47-st3244"></a>7.868,26
+<a id="izm-109-2025-cl47-st3244"></a>8.190,86
 
 <a id="izm-109-2025-cl47-st3245"></a>12
 
-<a id="izm-109-2025-cl47-st3246"></a>73,25
+<a id="izm-109-2025-cl47-st3246"></a>76,25
 
 <a id="izm-109-2025-cl47-st3247"></a>52
 
-<a id="izm-109-2025-cl47-st3248"></a>1.261,05
+<a id="izm-109-2025-cl47-st3248"></a>1.312,75
 
 <a id="izm-109-2025-cl47-st3249"></a>92
 
-<a id="izm-109-2025-cl47-st3250"></a>3.883,37
+<a id="izm-109-2025-cl47-st3250"></a>4.042,59
 
 <a id="izm-109-2025-cl47-st3251"></a>132
 
-<a id="izm-109-2025-cl47-st3252"></a>7.987,94
+<a id="izm-109-2025-cl47-st3252"></a>8.315,45
 
 <a id="izm-109-2025-cl47-st3253"></a>13
 
-<a id="izm-109-2025-cl47-st3254"></a>85,28
+<a id="izm-109-2025-cl47-st3254"></a>88,78
 
 <a id="izm-109-2025-cl47-st3255"></a>53
 
-<a id="izm-109-2025-cl47-st3256"></a>1.308,98
+<a id="izm-109-2025-cl47-st3256"></a>1.362,65
 
 <a id="izm-109-2025-cl47-st3257"></a>93
 
-<a id="izm-109-2025-cl47-st3258"></a>3.968,85
+<a id="izm-109-2025-cl47-st3258"></a>4.131,57
 
 <a id="izm-109-2025-cl47-st3259"></a>133
 
-<a id="izm-109-2025-cl47-st3260"></a>8.109,77
+<a id="izm-109-2025-cl47-st3260"></a>8.442,27
 
 <a id="izm-109-2025-cl47-st3261"></a>14
 
-<a id="izm-109-2025-cl47-st3262"></a>98,39
+<a id="izm-109-2025-cl47-st3262"></a>102,42
 
 <a id="izm-109-2025-cl47-st3263"></a>54
 
-<a id="izm-109-2025-cl47-st3264"></a>1.356,93
+<a id="izm-109-2025-cl47-st3264"></a>1.412,56
 
 <a id="izm-109-2025-cl47-st3265"></a>94
 
-<a id="izm-109-2025-cl47-st3266"></a>4.054,34
+<a id="izm-109-2025-cl47-st3266"></a>4.220,57
 
 <a id="izm-109-2025-cl47-st3267"></a>134
 
-<a id="izm-109-2025-cl47-st3268"></a>8.232,66
+<a id="izm-109-2025-cl47-st3268"></a>8.570,20
 
 <a id="izm-109-2025-cl47-st3269"></a>15
 
-<a id="izm-109-2025-cl47-st3270"></a>111,53
+<a id="izm-109-2025-cl47-st3270"></a>116,10
 
 <a id="izm-109-2025-cl47-st3271"></a>55
 
-<a id="izm-109-2025-cl47-st3272"></a>1.406,94
+<a id="izm-109-2025-cl47-st3272"></a>1.464,62
 
 <a id="izm-109-2025-cl47-st3273"></a>95
 
-<a id="izm-109-2025-cl47-st3274"></a>4.140,90
+<a id="izm-109-2025-cl47-st3274"></a>4.310,68
 
 <a id="izm-109-2025-cl47-st3275"></a>135
 
-<a id="izm-109-2025-cl47-st3276"></a>8.355,56
+<a id="izm-109-2025-cl47-st3276"></a>8.698,14
 
 <a id="izm-109-2025-cl47-st3277"></a>16
 
-<a id="izm-109-2025-cl47-st3278"></a>125,74
+<a id="izm-109-2025-cl47-st3278"></a>130,90
 
 <a id="izm-109-2025-cl47-st3279"></a>56
 
-<a id="izm-109-2025-cl47-st3280"></a>1.456,97
+<a id="izm-109-2025-cl47-st3280"></a>1.516,71
 
 <a id="izm-109-2025-cl47-st3281"></a>96
 
-<a id="izm-109-2025-cl47-st3282"></a>4.228,54
+<a id="izm-109-2025-cl47-st3282"></a>4.401,91
 
 <a id="izm-109-2025-cl47-st3283"></a>136
 
-<a id="izm-109-2025-cl47-st3284"></a>8.479,51
+<a id="izm-109-2025-cl47-st3284"></a>8.827,17
 
 <a id="izm-109-2025-cl47-st3285"></a>17
 
-<a id="izm-109-2025-cl47-st3286"></a>141,06
+<a id="izm-109-2025-cl47-st3286"></a>146,84
 
 <a id="izm-109-2025-cl47-st3287"></a>57
 
-<a id="izm-109-2025-cl47-st3288"></a>1.509,08
+<a id="izm-109-2025-cl47-st3288"></a>1.570,95
 
 <a id="izm-109-2025-cl47-st3289"></a>97
 
-<a id="izm-109-2025-cl47-st3290"></a>4.316,16
+<a id="izm-109-2025-cl47-st3290"></a>4.493,12
 
 <a id="izm-109-2025-cl47-st3291"></a>137
 
-<a id="izm-109-2025-cl47-st3292"></a>8.604,55
+<a id="izm-109-2025-cl47-st3292"></a>8.957,34
 
 <a id="izm-109-2025-cl47-st3293"></a>18
 
-<a id="izm-109-2025-cl47-st3294"></a>157,46
+<a id="izm-109-2025-cl47-st3294"></a>163,92
 
 <a id="izm-109-2025-cl47-st3295"></a>58
 
-<a id="izm-109-2025-cl47-st3296"></a>1.561,19
+<a id="izm-109-2025-cl47-st3296"></a>1.625,20
 
 <a id="izm-109-2025-cl47-st3297"></a>98
 
-<a id="izm-109-2025-cl47-st3298"></a>4.405,93
+<a id="izm-109-2025-cl47-st3298"></a>4.586,57
 
 <a id="izm-109-2025-cl47-st3299"></a>138
 
-<a id="izm-109-2025-cl47-st3300"></a>8.730,63
+<a id="izm-109-2025-cl47-st3300"></a>9.088,59
 
 <a id="izm-109-2025-cl47-st3301"></a>19
 
-<a id="izm-109-2025-cl47-st3302"></a>174,94
+<a id="izm-109-2025-cl47-st3302"></a>182,11
 
 <a id="izm-109-2025-cl47-st3303"></a>59
 
-<a id="izm-109-2025-cl47-st3304"></a>1.614,36
+<a id="izm-109-2025-cl47-st3304"></a>1.680,55
 
 <a id="izm-109-2025-cl47-st3305"></a>99
 
-<a id="izm-109-2025-cl47-st3306"></a>4.495,70
+<a id="izm-109-2025-cl47-st3306"></a>4.680,02
 
 <a id="izm-109-2025-cl47-st3307"></a>139
 
-<a id="izm-109-2025-cl47-st3308"></a>8.857,80
+<a id="izm-109-2025-cl47-st3308"></a>9.220,97
 
 <a id="izm-109-2025-cl47-st3309"></a>20
 
-<a id="izm-109-2025-cl47-st3310"></a>193,53
+<a id="izm-109-2025-cl47-st3310"></a>201,46
 
 <a id="izm-109-2025-cl47-st3311"></a>60
 
-<a id="izm-109-2025-cl47-st3312"></a>1.668,54
+<a id="izm-109-2025-cl47-st3312"></a>1.736,95
 
 <a id="izm-109-2025-cl47-st3313"></a>100
 
-<a id="izm-109-2025-cl47-st3314"></a>4.587,58
+<a id="izm-109-2025-cl47-st3314"></a>4.775,67
 
 <a id="izm-109-2025-cl47-st3315"></a>140
 
-<a id="izm-109-2025-cl47-st3316"></a>8.984,97
+<a id="izm-109-2025-cl47-st3316"></a>9.353,35
 
 <a id="izm-109-2025-cl47-st3317"></a>21
 
-<a id="izm-109-2025-cl47-st3318"></a>213,22
+<a id="izm-109-2025-cl47-st3318"></a>221,96
 
 <a id="izm-109-2025-cl47-st3319"></a>61
 
-<a id="izm-109-2025-cl47-st3320"></a>1.722,73
+<a id="izm-109-2025-cl47-st3320"></a>1.793,36
 
 <a id="izm-109-2025-cl47-st3321"></a>101
 
-<a id="izm-109-2025-cl47-st3322"></a>4.679,50
+<a id="izm-109-2025-cl47-st3322"></a>4.871,36
 
 <a id="izm-109-2025-cl47-st3323"></a>141
 
-<a id="izm-109-2025-cl47-st3324"></a>9.114,27
+<a id="izm-109-2025-cl47-st3324"></a>9.487,96
 
 <a id="izm-109-2025-cl47-st3325"></a>22
 
-<a id="izm-109-2025-cl47-st3326"></a>232,90
+<a id="izm-109-2025-cl47-st3326"></a>242,45
 
 <a id="izm-109-2025-cl47-st3327"></a>62
 
-<a id="izm-109-2025-cl47-st3328"></a>1.779,01
+<a id="izm-109-2025-cl47-st3328"></a>1.851,95
 
 <a id="izm-109-2025-cl47-st3329"></a>102
 
-<a id="izm-109-2025-cl47-st3330"></a>4.772,46
+<a id="izm-109-2025-cl47-st3330"></a>4.968,13
 
 <a id="izm-109-2025-cl47-st3331"></a>142
 
-<a id="izm-109-2025-cl47-st3332"></a>9.243,57
+<a id="izm-109-2025-cl47-st3332"></a>9.622,56
 
 <a id="izm-109-2025-cl47-st3333"></a>23
 
-<a id="izm-109-2025-cl47-st3334"></a>253,68
+<a id="izm-109-2025-cl47-st3334"></a>264,08
 
 <a id="izm-109-2025-cl47-st3335"></a>63
 
-<a id="izm-109-2025-cl47-st3336"></a>1.836,33
+<a id="izm-109-2025-cl47-st3336"></a>1.911,62
 
 <a id="izm-109-2025-cl47-st3337"></a>103
 
-<a id="izm-109-2025-cl47-st3338"></a>4.866,50
+<a id="izm-109-2025-cl47-st3338"></a>5.066,03
 
 <a id="izm-109-2025-cl47-st3339"></a>143
 
-<a id="izm-109-2025-cl47-st3340"></a>9.373,94
+<a id="izm-109-2025-cl47-st3340"></a>9.758,27
 
 <a id="izm-109-2025-cl47-st3341"></a>24
 
-<a id="izm-109-2025-cl47-st3342"></a>275,57
+<a id="izm-109-2025-cl47-st3342"></a>286,84
 
 <a id="izm-109-2025-cl47-st3343"></a>64
 
-<a id="izm-109-2025-cl47-st3344"></a>1.893,67
+<a id="izm-109-2025-cl47-st3344"></a>1.971,31
 
 <a id="izm-109-2025-cl47-st3345"></a>104
 
-<a id="izm-109-2025-cl47-st3346"></a>4.961,61
+<a id="izm-109-2025-cl47-st3346"></a>5.165,04
 
 <a id="izm-109-2025-cl47-st3347"></a>144
 
-<a id="izm-109-2025-cl47-st3348"></a>9.505,39
+<a id="izm-109-2025-cl47-st3348"></a>9.895,11
 
 <a id="izm-109-2025-cl47-st3349"></a>25
 
-<a id="izm-109-2025-cl47-st3350"></a>299,59
+<a id="izm-109-2025-cl47-st3350"></a>311,87
 
 <a id="izm-109-2025-cl47-st3351"></a>65
 
-<a id="izm-109-2025-cl47-st3352"></a>1.952,02
+<a id="izm-109-2025-cl47-st3352"></a>2.032,05
 
 <a id="izm-109-2025-cl47-st3353"></a>105
 
-<a id="izm-109-2025-cl47-st3354"></a>5.056,71
+<a id="izm-109-2025-cl47-st3354"></a>5.264,04
 
 <a id="izm-109-2025-cl47-st3355"></a>145
 
-<a id="izm-109-2025-cl47-st3356"></a>9.637,90
+<a id="izm-109-2025-cl47-st3356"></a>10.033,05
 
 <a id="izm-109-2025-cl47-st3357"></a>26
 
-<a id="izm-109-2025-cl47-st3358"></a>322,55
+<a id="izm-109-2025-cl47-st3358"></a>335,77
 
 <a id="izm-109-2025-cl47-st3359"></a>66
 
-<a id="izm-109-2025-cl47-st3360"></a>2.011,43
+<a id="izm-109-2025-cl47-st3360"></a>2.093,90
 
 <a id="izm-109-2025-cl47-st3361"></a>106
 
-<a id="izm-109-2025-cl47-st3362"></a>5.153,96
+<a id="izm-109-2025-cl47-st3362"></a>5.365,27
 
 <a id="izm-109-2025-cl47-st3363"></a>146
 
-<a id="izm-109-2025-cl47-st3364"></a>9.771,47
+<a id="izm-109-2025-cl47-st3364"></a>10.172,10
 
 <a id="izm-109-2025-cl47-st3365"></a>27
 
-<a id="izm-109-2025-cl47-st3366"></a>347,69
+<a id="izm-109-2025-cl47-st3366"></a>361,95
 
 <a id="izm-109-2025-cl47-st3367"></a>67
 
-<a id="izm-109-2025-cl47-st3368"></a>2.071,86
+<a id="izm-109-2025-cl47-st3368"></a>2.156,81
 
 <a id="izm-109-2025-cl47-st3369"></a>107
 
-<a id="izm-109-2025-cl47-st3370"></a>5.251,20
+<a id="izm-109-2025-cl47-st3370"></a>5.466,50
 
 <a id="izm-109-2025-cl47-st3371"></a>147
 
-<a id="izm-109-2025-cl47-st3372"></a>9.902,91
+<a id="izm-109-2025-cl47-st3372"></a>10.308,93
 
 <a id="izm-109-2025-cl47-st3373"></a>28
 
-<a id="izm-109-2025-cl47-st3374"></a>373,95
+<a id="izm-109-2025-cl47-st3374"></a>389,28
 
 <a id="izm-109-2025-cl47-st3375"></a>68
 
-<a id="izm-109-2025-cl47-st3376"></a>2.133,35
+<a id="izm-109-2025-cl47-st3376"></a>2.220,82
 
 <a id="izm-109-2025-cl47-st3377"></a>108
 
-<a id="izm-109-2025-cl47-st3378"></a>5.349,52
+<a id="izm-109-2025-cl47-st3378"></a>5.568,85
 
 <a id="izm-109-2025-cl47-st3379"></a>148
 
-<a id="izm-109-2025-cl47-st3380"></a>10.040,77
+<a id="izm-109-2025-cl47-st3380"></a>10.452,44
 
 <a id="izm-109-2025-cl47-st3381"></a>29
 
-<a id="izm-109-2025-cl47-st3382"></a>400,19
+<a id="izm-109-2025-cl47-st3382"></a>416,60
 
 <a id="izm-109-2025-cl47-st3383"></a>69
 
-<a id="izm-109-2025-cl47-st3384"></a>2.194,84
+<a id="izm-109-2025-cl47-st3384"></a>2.284,83
 
 <a id="izm-109-2025-cl47-st3385"></a>109
 
-<a id="izm-109-2025-cl47-st3386"></a>5.448,90
+<a id="izm-109-2025-cl47-st3386"></a>5.672,30
 
 <a id="izm-109-2025-cl47-st3387"></a>149
 
-<a id="izm-109-2025-cl47-st3388"></a>10.176,48
+<a id="izm-109-2025-cl47-st3388"></a>10.593,72
 
 <a id="izm-109-2025-cl47-st3389"></a>30
 
-<a id="izm-109-2025-cl47-st3390"></a>427,53
+<a id="izm-109-2025-cl47-st3390"></a>445,06
 
 <a id="izm-109-2025-cl47-st3391"></a>70
 
-<a id="izm-109-2025-cl47-st3392"></a>2.258,43
+<a id="izm-109-2025-cl47-st3392"></a>2.351,03
 
 <a id="izm-109-2025-cl47-st3393"></a>110
 
-<a id="izm-109-2025-cl47-st3394"></a>5.549,35
+<a id="izm-109-2025-cl47-st3394"></a>5.776,87
 
 <a id="izm-109-2025-cl47-st3395"></a>150
 
-<a id="izm-109-2025-cl47-st3396"></a>10.314,33
+<a id="izm-109-2025-cl47-st3396"></a>10.737,22
 
 <a id="izm-109-2025-cl47-st3397"></a>31
 
-<a id="izm-109-2025-cl47-st3398"></a>455,94
+<a id="izm-109-2025-cl47-st3398"></a>474,63
 
 <a id="izm-109-2025-cl47-st3399"></a>71
 
-<a id="izm-109-2025-cl47-st3400"></a>2.322,00
+<a id="izm-109-2025-cl47-st3400"></a>2.417,20
 
 <a id="izm-109-2025-cl47-st3401"></a>111
 
-<a id="izm-109-2025-cl47-st3402"></a>5.650,87
+<a id="izm-109-2025-cl47-st3402"></a>5.882,56
 
 <a id="izm-109-2025-cl47-st3403"></a>151
 
-<a id="izm-109-2025-cl47-st3404"></a>10.452,17
+<a id="izm-109-2025-cl47-st3404"></a>10.880,71
 
 <a id="izm-109-2025-cl47-st3405"></a>32
 
-<a id="izm-109-2025-cl47-st3406"></a>486,56
+<a id="izm-109-2025-cl47-st3406"></a>506,51
 
 <a id="izm-109-2025-cl47-st3407"></a>72
 
-<a id="izm-109-2025-cl47-st3408"></a>2.386,60
+<a id="izm-109-2025-cl47-st3408"></a>2.484,45
 
 <a id="izm-109-2025-cl47-st3409"></a>112
 
-<a id="izm-109-2025-cl47-st3410"></a>5.752,39
+<a id="izm-109-2025-cl47-st3410"></a>5.988,24
 
 <a id="izm-109-2025-cl47-st3411"></a>152
 
-<a id="izm-109-2025-cl47-st3412"></a>10.590,03
+<a id="izm-109-2025-cl47-st3412"></a>11.024,22
 
 <a id="izm-109-2025-cl47-st3413"></a>33
 
-<a id="izm-109-2025-cl47-st3414"></a>516,08
+<a id="izm-109-2025-cl47-st3414"></a>537,24
 
 <a id="izm-109-2025-cl47-st3415"></a>73
 
-<a id="izm-109-2025-cl47-st3416"></a>2.452,27
+<a id="izm-109-2025-cl47-st3416"></a>2.552,81
 
 <a id="izm-109-2025-cl47-st3417"></a>113
 
-<a id="izm-109-2025-cl47-st3418"></a>5.856,04
+<a id="izm-109-2025-cl47-st3418"></a>6.096,14
 
 <a id="izm-109-2025-cl47-st3419"></a>153
 
-<a id="izm-109-2025-cl47-st3420"></a>10.730,03
+<a id="izm-109-2025-cl47-st3420"></a>11.169,96
 
 <a id="izm-109-2025-cl47-st3421"></a>34
 
-<a id="izm-109-2025-cl47-st3422"></a>547,80
+<a id="izm-109-2025-cl47-st3422"></a>570,26
 
 <a id="izm-109-2025-cl47-st3423"></a>74
 
-<a id="izm-109-2025-cl47-st3424"></a>2.518,96
+<a id="izm-109-2025-cl47-st3424"></a>2.622,24
 
 <a id="izm-109-2025-cl47-st3425"></a>114
 
-<a id="izm-109-2025-cl47-st3426"></a>5.959,70
+<a id="izm-109-2025-cl47-st3426"></a>6.204,05
 
 <a id="izm-109-2025-cl47-st3427"></a>154
 
-<a id="izm-109-2025-cl47-st3428"></a>10.871,08
+<a id="izm-109-2025-cl47-st3428"></a>11.316,79
 
 <a id="izm-109-2025-cl47-st3429"></a>35
 
-<a id="izm-109-2025-cl47-st3430"></a>580,59
+<a id="izm-109-2025-cl47-st3430"></a>604,39
 
 <a id="izm-109-2025-cl47-st3431"></a>75
 
-<a id="izm-109-2025-cl47-st3432"></a>2.586,71
+<a id="izm-109-2025-cl47-st3432"></a>2.692,77
 
 <a id="izm-109-2025-cl47-st3433"></a>115
 
-<a id="izm-109-2025-cl47-st3434"></a>6.064,42
+<a id="izm-109-2025-cl47-st3434"></a>6.313,06
 
 <a id="izm-109-2025-cl47-st3435"></a>155
 
-<a id="izm-109-2025-cl47-st3436"></a>11.012,14
+<a id="izm-109-2025-cl47-st3436"></a>11.463,64
 
 <a id="izm-109-2025-cl47-st3437"></a>36
 
-<a id="izm-109-2025-cl47-st3438"></a>613,40
+<a id="izm-109-2025-cl47-st3438"></a>638,55
 
 <a id="izm-109-2025-cl47-st3439"></a>76
 
-<a id="izm-109-2025-cl47-st3440"></a>2.654,46
+<a id="izm-109-2025-cl47-st3440"></a>2.763,29
 
 <a id="izm-109-2025-cl47-st3441"></a>116
 
-<a id="izm-109-2025-cl47-st3442"></a>6.170,21
+<a id="izm-109-2025-cl47-st3442"></a>6.423,19
 
 <a id="izm-109-2025-cl47-st3443"></a>156
 
-<a id="izm-109-2025-cl47-st3444"></a>11.155,33
+<a id="izm-109-2025-cl47-st3444"></a>11.612,70
 
 <a id="izm-109-2025-cl47-st3445"></a>37
 
-<a id="izm-109-2025-cl47-st3446"></a>648,38
+<a id="izm-109-2025-cl47-st3446"></a>674,96
 
 <a id="izm-109-2025-cl47-st3447"></a>77
 
-<a id="izm-109-2025-cl47-st3448"></a>2.724,27
+<a id="izm-109-2025-cl47-st3448"></a>2.835,97
 
 <a id="izm-109-2025-cl47-st3449"></a>117
 
-<a id="izm-109-2025-cl47-st3450"></a>6.227,09
+<a id="izm-109-2025-cl47-st3450"></a>6.534,45
 
 <a id="izm-109-2025-cl47-st3451"></a>157
 
-<a id="izm-109-2025-cl47-st3452"></a>11.298,53
+<a id="izm-109-2025-cl47-st3452"></a>11.761,77
 
 <a id="izm-109-2025-cl47-st3453"></a>38
 
-<a id="izm-109-2025-cl47-st3454"></a>683,38
+<a id="izm-109-2025-cl47-st3454"></a>711,40
 
 <a id="izm-109-2025-cl47-st3455"></a>78
 
-<a id="izm-109-2025-cl47-st3456"></a>2.794,11
+<a id="izm-109-2025-cl47-st3456"></a>2.908,67
 
 <a id="izm-109-2025-cl47-st3457"></a>118
 
-<a id="izm-109-2025-cl47-st3458"></a>6.385,03
+<a id="izm-109-2025-cl47-st3458"></a>6.646,82
 
 <a id="izm-109-2025-cl47-st3459"></a>158
 
-<a id="izm-109-2025-cl47-st3460"></a>11.442,80
+<a id="izm-109-2025-cl47-st3460"></a>11.911,65
 
 <a id="izm-109-2025-cl47-st3461"></a>39
 
-<a id="izm-109-2025-cl47-st3462"></a>719,46
+<a id="izm-109-2025-cl47-st3462"></a>748,96
 
 <a id="izm-109-2025-cl47-st3463"></a>79
 
-<a id="izm-109-2025-cl47-st3464"></a>2.864,96
+<a id="izm-109-2025-cl47-st3464"></a>2.982,42
 
 <a id="izm-109-2025-cl47-st3465"></a>119
 
-<a id="izm-109-2025-cl47-st3466"></a>6.492,95
+<a id="izm-109-2025-cl47-st3466"></a>6.759,16
 
 <a id="izm-109-2025-cl47-st3467"></a>159
 
-<a id="izm-109-2025-cl47-st3468"></a>11.588,12
+<a id="izm-109-2025-cl47-st3468"></a>12.063,23
 
 <a id="izm-109-2025-cl47-st3469"></a>40
 
-<a id="izm-109-2025-cl47-st3470"></a>756,63
+<a id="izm-109-2025-cl47-st3470"></a>787,65
 
 <a id="izm-109-2025-cl47-st3471"></a>80
 
-<a id="izm-109-2025-cl47-st3472"></a>2.937,64
+<a id="izm-109-2025-cl47-st3472"></a>3.058,08
 
 <a id="izm-109-2025-cl47-st3473"></a>120
 
-<a id="izm-109-2025-cl47-st3474"></a>6.603,01
+<a id="izm-109-2025-cl47-st3474"></a>6.873,73
 
 <a id="izm-109-2025-cl47-st3475"></a>160
 
-<a id="izm-109-2025-cl47-st3476"></a>11.754,82
+<a id="izm-109-2025-cl47-st3476"></a>12.236,77
 
 <a id="izm-109-2025-cl47-st3477"></a>Napomene:
 
-- 1. Za prekoračenja veća od 160,00 t obračunava se 11.754,82 din/km + 100 din/km za svaku sledeću tonu.
+- 1. Za prekoračenja veća od 160,00 t obračunava se 12.236,77 din/km + 100 din/km za svaku sledeću tonu.
 - 2. Za prekoračenje ukupne mase vozila ili skupa vozila, čije se vrednosti završavaju do ≤0,5 t, obračunavaju se za manju celu vrednost, a prekoračenja ukupne mase čije se vrednosti završavaju iznad 0,5 t, obračunavaju se za veću celu vrednost.
 
 <a id="izm-109-2025-cl47-st3478"></a>Tabela 3. Visina naknade za prekoračenje najvećeg dozvoljenog osovinskog opterećenja vozila ili skupa vozila za jednostruke osovine
@@ -10383,407 +10387,407 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3491"></a>0,1
 
-<a id="izm-109-2025-cl47-st3492"></a>14,45
+<a id="izm-109-2025-cl47-st3492"></a>15,04
 
 <a id="izm-109-2025-cl47-st3493"></a>2,6
 
-<a id="izm-109-2025-cl47-st3494"></a>114,56
+<a id="izm-109-2025-cl47-st3494"></a>119,26
 
 <a id="izm-109-2025-cl47-st3495"></a>5,1
 
-<a id="izm-109-2025-cl47-st3496"></a>380,67
+<a id="izm-109-2025-cl47-st3496"></a>396,28
 
 <a id="izm-109-2025-cl47-st3497"></a>7,6
 
-<a id="izm-109-2025-cl47-st3498"></a>817,26
+<a id="izm-109-2025-cl47-st3498"></a>850,77
 
 <a id="izm-109-2025-cl47-st3499"></a>0,2
 
-<a id="izm-109-2025-cl47-st3500"></a>16,24
+<a id="izm-109-2025-cl47-st3500"></a>16,91
 
 <a id="izm-109-2025-cl47-st3501"></a>2,7
 
-<a id="izm-109-2025-cl47-st3502"></a>121,77
+<a id="izm-109-2025-cl47-st3502"></a>126,76
 
 <a id="izm-109-2025-cl47-st3503"></a>5,2
 
-<a id="izm-109-2025-cl47-st3504"></a>395,11
+<a id="izm-109-2025-cl47-st3504"></a>411,31
 
 <a id="izm-109-2025-cl47-st3505"></a>7,7
 
-<a id="izm-109-2025-cl47-st3506"></a>838,91
+<a id="izm-109-2025-cl47-st3506"></a>873,31
 
 <a id="izm-109-2025-cl47-st3507"></a>0,3
 
-<a id="izm-109-2025-cl47-st3508"></a>17,14
+<a id="izm-109-2025-cl47-st3508"></a>17,84
 
 <a id="izm-109-2025-cl47-st3509"></a>2,8
 
-<a id="izm-109-2025-cl47-st3510"></a>129,00
+<a id="izm-109-2025-cl47-st3510"></a>134,29
 
 <a id="izm-109-2025-cl47-st3511"></a>5,3
 
-<a id="izm-109-2025-cl47-st3512"></a>409,53
+<a id="izm-109-2025-cl47-st3512"></a>426,32
 
 <a id="izm-109-2025-cl47-st3513"></a>7,8
 
-<a id="izm-109-2025-cl47-st3514"></a>859,65
+<a id="izm-109-2025-cl47-st3514"></a>894,9
 
 <a id="izm-109-2025-cl47-st3515"></a>0,4
 
-<a id="izm-109-2025-cl47-st3516"></a>19,85
+<a id="izm-109-2025-cl47-st3516"></a>20,66
 
 <a id="izm-109-2025-cl47-st3517"></a>2,9
 
-<a id="izm-109-2025-cl47-st3518"></a>137,11
+<a id="izm-109-2025-cl47-st3518"></a>142,73
 
 <a id="izm-109-2025-cl47-st3519"></a>5,4
 
-<a id="izm-109-2025-cl47-st3520"></a>423,97
+<a id="izm-109-2025-cl47-st3520"></a>441,35
 
 <a id="izm-109-2025-cl47-st3521"></a>7,9
 
-<a id="izm-109-2025-cl47-st3522"></a>881,3
+<a id="izm-109-2025-cl47-st3522"></a>917,43
 
 <a id="izm-109-2025-cl47-st3523"></a>0,5
 
-<a id="izm-109-2025-cl47-st3524"></a>21,65
+<a id="izm-109-2025-cl47-st3524"></a>22,54
 
 <a id="izm-109-2025-cl47-st3525"></a>3
 
-<a id="izm-109-2025-cl47-st3526"></a>145,23
+<a id="izm-109-2025-cl47-st3526"></a>151,18
 
 <a id="izm-109-2025-cl47-st3527"></a>5,5
 
-<a id="izm-109-2025-cl47-st3528"></a>439,30
+<a id="izm-109-2025-cl47-st3528"></a>457,31
 
 <a id="izm-109-2025-cl47-st3529"></a>8
 
-<a id="izm-109-2025-cl47-st3530"></a>902,95
+<a id="izm-109-2025-cl47-st3530"></a>939,97
 
 <a id="izm-109-2025-cl47-st3531"></a>0,6
 
-<a id="izm-109-2025-cl47-st3532"></a>23,45
+<a id="izm-109-2025-cl47-st3532"></a>24,41
 
 <a id="izm-109-2025-cl47-st3533"></a>3,1
 
-<a id="izm-109-2025-cl47-st3534"></a>154,26
+<a id="izm-109-2025-cl47-st3534"></a>160,58
 
 <a id="izm-109-2025-cl47-st3535"></a>5,6
 
-<a id="izm-109-2025-cl47-st3536"></a>454,63
+<a id="izm-109-2025-cl47-st3536"></a>473,27
 
 <a id="izm-109-2025-cl47-st3537"></a>8,1
 
-<a id="izm-109-2025-cl47-st3538"></a>925,5
+<a id="izm-109-2025-cl47-st3538"></a>963,45
 
 <a id="izm-109-2025-cl47-st3539"></a>0,7
 
-<a id="izm-109-2025-cl47-st3540"></a>25,26
+<a id="izm-109-2025-cl47-st3540"></a>26,30
 
 <a id="izm-109-2025-cl47-st3541"></a>3,2
 
-<a id="izm-109-2025-cl47-st3542"></a>162,38
+<a id="izm-109-2025-cl47-st3542"></a>169,04
 
 <a id="izm-109-2025-cl47-st3543"></a>5,7
 
-<a id="izm-109-2025-cl47-st3544"></a>469,965
+<a id="izm-109-2025-cl47-st3544"></a>489,234
 
 <a id="izm-109-2025-cl47-st3545"></a>8,2
 
-<a id="izm-109-2025-cl47-st3546"></a>947,15
+<a id="izm-109-2025-cl47-st3546"></a>985,98
 
 <a id="izm-109-2025-cl47-st3547"></a>0,8
 
-<a id="izm-109-2025-cl47-st3548"></a>27,07
+<a id="izm-109-2025-cl47-st3548"></a>28,18
 
 <a id="izm-109-2025-cl47-st3549"></a>3,3
 
-<a id="izm-109-2025-cl47-st3550"></a>171,39
+<a id="izm-109-2025-cl47-st3550"></a>178,42
 
 <a id="izm-109-2025-cl47-st3551"></a>5,8
 
-<a id="izm-109-2025-cl47-st3552"></a>486,21
+<a id="izm-109-2025-cl47-st3552"></a>506,14
 
 <a id="izm-109-2025-cl47-st3553"></a>8,3
 
-<a id="izm-109-2025-cl47-st3554"></a>969,7
+<a id="izm-109-2025-cl47-st3554"></a>1.009,46
 
 <a id="izm-109-2025-cl47-st3555"></a>0,9
 
-<a id="izm-109-2025-cl47-st3556"></a>29,78
+<a id="izm-109-2025-cl47-st3556"></a>31
 
 <a id="izm-109-2025-cl47-st3557"></a>3,4
 
-<a id="izm-109-2025-cl47-st3558"></a>181,30
+<a id="izm-109-2025-cl47-st3558"></a>188,73
 
 <a id="izm-109-2025-cl47-st3559"></a>5,9
 
-<a id="izm-109-2025-cl47-st3560"></a>502,439
+<a id="izm-109-2025-cl47-st3560"></a>523,039
 
 <a id="izm-109-2025-cl47-st3561"></a>8,4
 
-<a id="izm-109-2025-cl47-st3562"></a>993,14
+<a id="izm-109-2025-cl47-st3562"></a>1.033,86
 
 <a id="izm-109-2025-cl47-st3563"></a>1
 
-<a id="izm-109-2025-cl47-st3564"></a>32,48
+<a id="izm-109-2025-cl47-st3564"></a>33,81
 
 <a id="izm-109-2025-cl47-st3565"></a>3,5
 
-<a id="izm-109-2025-cl47-st3566"></a>190,34
+<a id="izm-109-2025-cl47-st3566"></a>198,14
 
 <a id="izm-109-2025-cl47-st3567"></a>6
 
-<a id="izm-109-2025-cl47-st3568"></a>518,68
+<a id="izm-109-2025-cl47-st3568"></a>539,95
 
 <a id="izm-109-2025-cl47-st3569"></a>8,5
 
-<a id="izm-109-2025-cl47-st3570"></a>1.016,61
+<a id="izm-109-2025-cl47-st3570"></a>1.058,29
 
 <a id="izm-109-2025-cl47-st3571"></a>1,1
 
-<a id="izm-109-2025-cl47-st3572"></a>35,19
+<a id="izm-109-2025-cl47-st3572"></a>36,63
 
 <a id="izm-109-2025-cl47-st3573"></a>3,6
 
-<a id="izm-109-2025-cl47-st3574"></a>200,26
+<a id="izm-109-2025-cl47-st3574"></a>208,47
 
 <a id="izm-109-2025-cl47-st3575"></a>6,1
 
-<a id="izm-109-2025-cl47-st3576"></a>534,912
+<a id="izm-109-2025-cl47-st3576"></a>556,843
 
 <a id="izm-109-2025-cl47-st3577"></a>8,6
 
-<a id="izm-109-2025-cl47-st3578"></a>1.039,15
+<a id="izm-109-2025-cl47-st3578"></a>1.081,76
 
 <a id="izm-109-2025-cl47-st3579"></a>1,2
 
-<a id="izm-109-2025-cl47-st3580"></a>38,79
+<a id="izm-109-2025-cl47-st3580"></a>40,38
 
 <a id="izm-109-2025-cl47-st3581"></a>3,7
 
-<a id="izm-109-2025-cl47-st3582"></a>210,17
+<a id="izm-109-2025-cl47-st3582"></a>218,79
 
 <a id="izm-109-2025-cl47-st3583"></a>6,2
 
-<a id="izm-109-2025-cl47-st3584"></a>552,05
+<a id="izm-109-2025-cl47-st3584"></a>574,68
 
 <a id="izm-109-2025-cl47-st3585"></a>8,7
 
-<a id="izm-109-2025-cl47-st3586"></a>1.063,51
+<a id="izm-109-2025-cl47-st3586"></a>1.107,11
 
 <a id="izm-109-2025-cl47-st3587"></a>1,3
 
-<a id="izm-109-2025-cl47-st3588"></a>42,39
+<a id="izm-109-2025-cl47-st3588"></a>44,13
 
 <a id="izm-109-2025-cl47-st3589"></a>3,8
 
-<a id="izm-109-2025-cl47-st3590"></a>221,01
+<a id="izm-109-2025-cl47-st3590"></a>230,07
 
 <a id="izm-109-2025-cl47-st3591"></a>6,3
 
-<a id="izm-109-2025-cl47-st3592"></a>569,21
+<a id="izm-109-2025-cl47-st3592"></a>592,55
 
 <a id="izm-109-2025-cl47-st3593"></a>8,8
 
-<a id="izm-109-2025-cl47-st3594"></a>1.086,97
+<a id="izm-109-2025-cl47-st3594"></a>1.131,54
 
 <a id="izm-109-2025-cl47-st3595"></a>1,4
 
-<a id="izm-109-2025-cl47-st3596"></a>46,91
+<a id="izm-109-2025-cl47-st3596"></a>48,83
 
 <a id="izm-109-2025-cl47-st3597"></a>3,9
 
-<a id="izm-109-2025-cl47-st3598"></a>231,82
+<a id="izm-109-2025-cl47-st3598"></a>241,32
 
 <a id="izm-109-2025-cl47-st3599"></a>6,4
 
-<a id="izm-109-2025-cl47-st3600"></a>586,34
+<a id="izm-109-2025-cl47-st3600"></a>610,38
 
 <a id="izm-109-2025-cl47-st3601"></a>8,9
 
-<a id="izm-109-2025-cl47-st3602"></a>1.111,33
+<a id="izm-109-2025-cl47-st3602"></a>1.156,89
 
 <a id="izm-109-2025-cl47-st3603"></a>1,5
 
-<a id="izm-109-2025-cl47-st3604"></a>50,52
+<a id="izm-109-2025-cl47-st3604"></a>52,59
 
 <a id="izm-109-2025-cl47-st3605"></a>4
 
-<a id="izm-109-2025-cl47-st3606"></a>240,84
+<a id="izm-109-2025-cl47-st3606"></a>250,71
 
 <a id="izm-109-2025-cl47-st3607"></a>6,5
 
-<a id="izm-109-2025-cl47-st3608"></a>604,36
+<a id="izm-109-2025-cl47-st3608"></a>629,14
 
 <a id="izm-109-2025-cl47-st3609"></a>9
 
-<a id="izm-109-2025-cl47-st3610"></a>1.135,69
+<a id="izm-109-2025-cl47-st3610"></a>1.182,25
 
 <a id="izm-109-2025-cl47-st3611"></a>1,6
 
-<a id="izm-109-2025-cl47-st3612"></a>55,02
+<a id="izm-109-2025-cl47-st3612"></a>57,28
 
 <a id="izm-109-2025-cl47-st3613"></a>4,1
 
-<a id="izm-109-2025-cl47-st3614"></a>253,47
+<a id="izm-109-2025-cl47-st3614"></a>263,86
 
 <a id="izm-109-2025-cl47-st3615"></a>6,6
 
-<a id="izm-109-2025-cl47-st3616"></a>622,41
+<a id="izm-109-2025-cl47-st3616"></a>647,93
 
 <a id="izm-109-2025-cl47-st3617"></a>9,1
 
-<a id="izm-109-2025-cl47-st3618"></a>1.160,95
+<a id="izm-109-2025-cl47-st3618"></a>1.208,55
 
 <a id="izm-109-2025-cl47-st3619"></a>1,7
 
-<a id="izm-109-2025-cl47-st3620"></a>59,53
+<a id="izm-109-2025-cl47-st3620"></a>61,97
 
 <a id="izm-109-2025-cl47-st3621"></a>4,2
 
-<a id="izm-109-2025-cl47-st3622"></a>265,2
+<a id="izm-109-2025-cl47-st3622"></a>276,07
 
 <a id="izm-109-2025-cl47-st3623"></a>6,7
 
-<a id="izm-109-2025-cl47-st3624"></a>640,46
+<a id="izm-109-2025-cl47-st3624"></a>666,72
 
 <a id="izm-109-2025-cl47-st3625"></a>9,2
 
-<a id="izm-109-2025-cl47-st3626"></a>1.186,19
+<a id="izm-109-2025-cl47-st3626"></a>1.234,82
 
 <a id="izm-109-2025-cl47-st3627"></a>1,8
 
-<a id="izm-109-2025-cl47-st3628"></a>64,94
+<a id="izm-109-2025-cl47-st3628"></a>67,6
 
 <a id="izm-109-2025-cl47-st3629"></a>4,3
 
-<a id="izm-109-2025-cl47-st3630"></a>276,93
+<a id="izm-109-2025-cl47-st3630"></a>288,28
 
 <a id="izm-109-2025-cl47-st3631"></a>6,8
 
-<a id="izm-109-2025-cl47-st3632"></a>659,40
+<a id="izm-109-2025-cl47-st3632"></a>686,44
 
 <a id="izm-109-2025-cl47-st3633"></a>9,3
 
-<a id="izm-109-2025-cl47-st3634"></a>1.211,45
+<a id="izm-109-2025-cl47-st3634"></a>1.261,12
 
 <a id="izm-109-2025-cl47-st3635"></a>1,9
 
-<a id="izm-109-2025-cl47-st3636"></a>70,36
+<a id="izm-109-2025-cl47-st3636"></a>73,24
 
 <a id="izm-109-2025-cl47-st3637"></a>4,4
 
-<a id="izm-109-2025-cl47-st3638"></a>288,67
+<a id="izm-109-2025-cl47-st3638"></a>300,51
 
 <a id="izm-109-2025-cl47-st3639"></a>6,9
 
-<a id="izm-109-2025-cl47-st3640"></a>678,34
+<a id="izm-109-2025-cl47-st3640"></a>706,15
 
 <a id="izm-109-2025-cl47-st3641"></a>9,4
 
-<a id="izm-109-2025-cl47-st3642"></a>1.236,71
+<a id="izm-109-2025-cl47-st3642"></a>1.287,42
 
 <a id="izm-109-2025-cl47-st3643"></a>2
 
-<a id="izm-109-2025-cl47-st3644"></a>75,77
+<a id="izm-109-2025-cl47-st3644"></a>78,88
 
 <a id="izm-109-2025-cl47-st3645"></a>4,5
 
-<a id="izm-109-2025-cl47-st3646"></a>300,07
+<a id="izm-109-2025-cl47-st3646"></a>312,37
 
 <a id="izm-109-2025-cl47-st3647"></a>7
 
-<a id="izm-109-2025-cl47-st3648"></a>697,27
+<a id="izm-109-2025-cl47-st3648"></a>725,86
 
 <a id="izm-109-2025-cl47-st3649"></a>9,5
 
-<a id="izm-109-2025-cl47-st3650"></a>1.262,88
+<a id="izm-109-2025-cl47-st3650"></a>1.314,66
 
 <a id="izm-109-2025-cl47-st3651"></a>2,1
 
-<a id="izm-109-2025-cl47-st3652"></a>81,20
+<a id="izm-109-2025-cl47-st3652"></a>84,53
 
 <a id="izm-109-2025-cl47-st3653"></a>4,6
 
-<a id="izm-109-2025-cl47-st3654"></a>313,92
+<a id="izm-109-2025-cl47-st3654"></a>326,79
 
 <a id="izm-109-2025-cl47-st3655"></a>7,1
 
-<a id="izm-109-2025-cl47-st3656"></a>716,25
+<a id="izm-109-2025-cl47-st3656"></a>745,62
 
 <a id="izm-109-2025-cl47-st3657"></a>9,6
 
-<a id="izm-109-2025-cl47-st3658"></a>1.289,02
+<a id="izm-109-2025-cl47-st3658"></a>1.341,87
 
 <a id="izm-109-2025-cl47-st3659"></a>2,2
 
-<a id="izm-109-2025-cl47-st3660"></a>87,5
+<a id="izm-109-2025-cl47-st3660"></a>91,09
 
 <a id="izm-109-2025-cl47-st3661"></a>4,7
 
-<a id="izm-109-2025-cl47-st3662"></a>326,55
+<a id="izm-109-2025-cl47-st3662"></a>339,94
 
 <a id="izm-109-2025-cl47-st3663"></a>7,2
 
-<a id="izm-109-2025-cl47-st3664"></a>736,06
+<a id="izm-109-2025-cl47-st3664"></a>766,24
 
 <a id="izm-109-2025-cl47-st3665"></a>9,7
 
-<a id="izm-109-2025-cl47-st3666"></a>1.315,20
+<a id="izm-109-2025-cl47-st3666"></a>1.369,12
 
 <a id="izm-109-2025-cl47-st3667"></a>2,3
 
-<a id="izm-109-2025-cl47-st3668"></a>93,8
+<a id="izm-109-2025-cl47-st3668"></a>97,65
 
 <a id="izm-109-2025-cl47-st3669"></a>4,8
 
-<a id="izm-109-2025-cl47-st3670"></a>340,07
+<a id="izm-109-2025-cl47-st3670"></a>354,01
 
 <a id="izm-109-2025-cl47-st3671"></a>7,3
 
-<a id="izm-109-2025-cl47-st3672"></a>755,91
+<a id="izm-109-2025-cl47-st3672"></a>786,9
 
 <a id="izm-109-2025-cl47-st3673"></a>9,8
 
-<a id="izm-109-2025-cl47-st3674"></a>1.342,26
+<a id="izm-109-2025-cl47-st3674"></a>1.397,29
 
 <a id="izm-109-2025-cl47-st3675"></a>2,4
 
-<a id="izm-109-2025-cl47-st3676"></a>100,12
+<a id="izm-109-2025-cl47-st3676"></a>104,22
 
 <a id="izm-109-2025-cl47-st3677"></a>4,9
 
-<a id="izm-109-2025-cl47-st3678"></a>353,60
+<a id="izm-109-2025-cl47-st3678"></a>368,1
 
 <a id="izm-109-2025-cl47-st3679"></a>7,4
 
-<a id="izm-109-2025-cl47-st3680"></a>776,65
+<a id="izm-109-2025-cl47-st3680"></a>808,49
 
 <a id="izm-109-2025-cl47-st3681"></a>9,9
 
-<a id="izm-109-2025-cl47-st3682"></a>1.369,32
+<a id="izm-109-2025-cl47-st3682"></a>1.425,46
 
 <a id="izm-109-2025-cl47-st3683"></a>2,5
 
-<a id="izm-109-2025-cl47-st3684"></a>107,36
+<a id="izm-109-2025-cl47-st3684"></a>111,76
 
 <a id="izm-109-2025-cl47-st3685"></a>5
 
-<a id="izm-109-2025-cl47-st3686"></a>367,13
+<a id="izm-109-2025-cl47-st3686"></a>382,18
 
 <a id="izm-109-2025-cl47-st3687"></a>7,5
 
-<a id="izm-109-2025-cl47-st3688"></a>796,52
+<a id="izm-109-2025-cl47-st3688"></a>829,18
 
 <a id="izm-109-2025-cl47-st3689"></a>10
 
-<a id="izm-109-2025-cl47-st3690"></a>1.396,37
+<a id="izm-109-2025-cl47-st3690"></a>1.453,62
 
 <a id="izm-109-2025-cl47-st3691"></a>Napomene:
 
-- 1. Za prekoračenja veća od 10,00 t obračunava se 1.396,37 din/km + 20 din/km za svaku sledeću 0,1 tonu.
+- 1. Za prekoračenja veća od 10,00 t obračunava se 1.453,62 din/km + 20 din/km za svaku sledeću 0,1 tonu.
 - 2. Naknada za prekoračenje propisanog osovinskog opterećenja vozila ili skupa vozila za jednostruke osovine, obračunava se prema formuli:
 
 <a id="izm-109-2025-cl47-st3692"></a>Pjo = Sjo – Djo
@@ -10820,403 +10824,403 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3707"></a>0,1
 
-<a id="izm-109-2025-cl47-st3708"></a>19,85
+<a id="izm-109-2025-cl47-st3708"></a>20,66
 
 <a id="izm-109-2025-cl47-st3709"></a>2,6
 
-<a id="izm-109-2025-cl47-st3710"></a>157,53
+<a id="izm-109-2025-cl47-st3710"></a>163,99
 
 <a id="izm-109-2025-cl47-st3711"></a>5,1
 
-<a id="izm-109-2025-cl47-st3712"></a>523,41
+<a id="izm-109-2025-cl47-st3712"></a>544,87
 
 <a id="izm-109-2025-cl47-st3713"></a>7,6
 
-<a id="izm-109-2025-cl47-st3714"></a>1.123,74
+<a id="izm-109-2025-cl47-st3714"></a>1.169,81
 
 <a id="izm-109-2025-cl47-st3715"></a>0,2
 
-<a id="izm-109-2025-cl47-st3716"></a>22,32
+<a id="izm-109-2025-cl47-st3716"></a>23,24
 
 <a id="izm-109-2025-cl47-st3717"></a>2,7
 
-<a id="izm-109-2025-cl47-st3718"></a>167,46
+<a id="izm-109-2025-cl47-st3718"></a>174,33
 
 <a id="izm-109-2025-cl47-st3719"></a>5,2
 
-<a id="izm-109-2025-cl47-st3720"></a>544,07
+<a id="izm-109-2025-cl47-st3720"></a>566,38
 
 <a id="izm-109-2025-cl47-st3721"></a>7,7
 
-<a id="izm-109-2025-cl47-st3722"></a>1.153,48
+<a id="izm-109-2025-cl47-st3722"></a>1.200,77
 
 <a id="izm-109-2025-cl47-st3723"></a>0,3
 
-<a id="izm-109-2025-cl47-st3724"></a>23,54
+<a id="izm-109-2025-cl47-st3724"></a>24,51
 
 <a id="izm-109-2025-cl47-st3725"></a>2,8
 
-<a id="izm-109-2025-cl47-st3726"></a>177,36
+<a id="izm-109-2025-cl47-st3726"></a>184,63
 
 <a id="izm-109-2025-cl47-st3727"></a>5,3
 
-<a id="izm-109-2025-cl47-st3728"></a>563,15
+<a id="izm-109-2025-cl47-st3728"></a>586,24
 
 <a id="izm-109-2025-cl47-st3729"></a>7,8
 
-<a id="izm-109-2025-cl47-st3730"></a>1.182,02
+<a id="izm-109-2025-cl47-st3730"></a>1.230,48
 
 <a id="izm-109-2025-cl47-st3731"></a>0,4
 
-<a id="izm-109-2025-cl47-st3732"></a>27,29
+<a id="izm-109-2025-cl47-st3732"></a>28,41
 
 <a id="izm-109-2025-cl47-st3733"></a>2,9
 
-<a id="izm-109-2025-cl47-st3734"></a>188,51
+<a id="izm-109-2025-cl47-st3734"></a>196,24
 
 <a id="izm-109-2025-cl47-st3735"></a>5,4
 
-<a id="izm-109-2025-cl47-st3736"></a>582,94
+<a id="izm-109-2025-cl47-st3736"></a>606,84
 
 <a id="izm-109-2025-cl47-st3737"></a>7,9
 
-<a id="izm-109-2025-cl47-st3738"></a>1.211,79
+<a id="izm-109-2025-cl47-st3738"></a>1.261,47
 
 <a id="izm-109-2025-cl47-st3739"></a>0,5
 
-<a id="izm-109-2025-cl47-st3740"></a>29,78
+<a id="izm-109-2025-cl47-st3740"></a>31,00
 
 <a id="izm-109-2025-cl47-st3741"></a>3
 
-<a id="izm-109-2025-cl47-st3742"></a>199,69
+<a id="izm-109-2025-cl47-st3742"></a>207,88
 
 <a id="izm-109-2025-cl47-st3743"></a>5,5
 
-<a id="izm-109-2025-cl47-st3744"></a>604,03
+<a id="izm-109-2025-cl47-st3744"></a>628,80
 
 <a id="izm-109-2025-cl47-st3745"></a>8
 
-<a id="izm-109-2025-cl47-st3746"></a>1.241,56
+<a id="izm-109-2025-cl47-st3746"></a>1.292,46
 
 <a id="izm-109-2025-cl47-st3747"></a>0,6
 
-<a id="izm-109-2025-cl47-st3748"></a>32,24
+<a id="izm-109-2025-cl47-st3748"></a>33,56
 
 <a id="izm-109-2025-cl47-st3749"></a>3,1
 
-<a id="izm-109-2025-cl47-st3750"></a>212,1
+<a id="izm-109-2025-cl47-st3750"></a>220,80
 
 <a id="izm-109-2025-cl47-st3751"></a>5,6
 
-<a id="izm-109-2025-cl47-st3752"></a>625,12
+<a id="izm-109-2025-cl47-st3752"></a>650,75
 
 <a id="izm-109-2025-cl47-st3753"></a>8,1
 
-<a id="izm-109-2025-cl47-st3754"></a>1.272,55
+<a id="izm-109-2025-cl47-st3754"></a>1.324,72
 
 <a id="izm-109-2025-cl47-st3755"></a>0,7
 
-<a id="izm-109-2025-cl47-st3756"></a>34,73
+<a id="izm-109-2025-cl47-st3756"></a>36,15
 
 <a id="izm-109-2025-cl47-st3757"></a>3,2
 
-<a id="izm-109-2025-cl47-st3758"></a>223,26
+<a id="izm-109-2025-cl47-st3758"></a>232,41
 
 <a id="izm-109-2025-cl47-st3759"></a>5,7
 
-<a id="izm-109-2025-cl47-st3760"></a>646,2
+<a id="izm-109-2025-cl47-st3760"></a>672,29
 
 <a id="izm-109-2025-cl47-st3761"></a>8,2
 
-<a id="izm-109-2025-cl47-st3762"></a>1.302,32
+<a id="izm-109-2025-cl47-st3762"></a>1.355,72
 
 <a id="izm-109-2025-cl47-st3763"></a>0,8
 
-<a id="izm-109-2025-cl47-st3764"></a>37,22
+<a id="izm-109-2025-cl47-st3764"></a>38,75
 
 <a id="izm-109-2025-cl47-st3765"></a>3,3
 
-<a id="izm-109-2025-cl47-st3766"></a>235,66
+<a id="izm-109-2025-cl47-st3766"></a>245,32
 
 <a id="izm-109-2025-cl47-st3767"></a>5,8
 
-<a id="izm-109-2025-cl47-st3768"></a>668,52
+<a id="izm-109-2025-cl47-st3768"></a>695,93
 
 <a id="izm-109-2025-cl47-st3769"></a>8,3
 
-<a id="izm-109-2025-cl47-st3770"></a>1.333,34
+<a id="izm-109-2025-cl47-st3770"></a>1.388,01
 
 <a id="izm-109-2025-cl47-st3771"></a>0,9
 
-<a id="izm-109-2025-cl47-st3772"></a>40,92
+<a id="izm-109-2025-cl47-st3772"></a>42,60
 
 <a id="izm-109-2025-cl47-st3773"></a>3,4
 
-<a id="izm-109-2025-cl47-st3774"></a>249,31
+<a id="izm-109-2025-cl47-st3774"></a>259,53
 
 <a id="izm-109-2025-cl47-st3775"></a>5,9
 
-<a id="izm-109-2025-cl47-st3776"></a>690,49
+<a id="izm-109-2025-cl47-st3776"></a>718,80
 
 <a id="izm-109-2025-cl47-st3777"></a>8,4
 
-<a id="izm-109-2025-cl47-st3778"></a>1.365,59
+<a id="izm-109-2025-cl47-st3778"></a>1.421,58
 
 <a id="izm-109-2025-cl47-st3779"></a>1
 
-<a id="izm-109-2025-cl47-st3780"></a>44,65
+<a id="izm-109-2025-cl47-st3780"></a>46,48
 
 <a id="izm-109-2025-cl47-st3781"></a>3,5
 
-<a id="izm-109-2025-cl47-st3782"></a>261,71
+<a id="izm-109-2025-cl47-st3782"></a>272,44
 
 <a id="izm-109-2025-cl47-st3783"></a>6
 
-<a id="izm-109-2025-cl47-st3784"></a>713,19
+<a id="izm-109-2025-cl47-st3784"></a>742,43
 
 <a id="izm-109-2025-cl47-st3785"></a>8,5
 
-<a id="izm-109-2025-cl47-st3786"></a>1.397,86
+<a id="izm-109-2025-cl47-st3786"></a>1.455,17
 
 <a id="izm-109-2025-cl47-st3787"></a>1,1
 
-<a id="izm-109-2025-cl47-st3788"></a>48,38
+<a id="izm-109-2025-cl47-st3788"></a>50,36
 
 <a id="izm-109-2025-cl47-st3789"></a>3,6
 
-<a id="izm-109-2025-cl47-st3790"></a>275,36
+<a id="izm-109-2025-cl47-st3790"></a>286,65
 
 <a id="izm-109-2025-cl47-st3791"></a>6,1
 
-<a id="izm-109-2025-cl47-st3792"></a>735,51
+<a id="izm-109-2025-cl47-st3792"></a>765,67
 
 <a id="izm-109-2025-cl47-st3793"></a>8,6
 
-<a id="izm-109-2025-cl47-st3794"></a>1.428,84
+<a id="izm-109-2025-cl47-st3794"></a>1.487,42
 
 <a id="izm-109-2025-cl47-st3795"></a>1,2
 
-<a id="izm-109-2025-cl47-st3796"></a>53,33
+<a id="izm-109-2025-cl47-st3796"></a>55,52
 
 <a id="izm-109-2025-cl47-st3797"></a>3,7
 
-<a id="izm-109-2025-cl47-st3798"></a>288,99
+<a id="izm-109-2025-cl47-st3798"></a>300,84
 
 <a id="izm-109-2025-cl47-st3799"></a>6,2
 
-<a id="izm-109-2025-cl47-st3800"></a>759,07
+<a id="izm-109-2025-cl47-st3800"></a>790,19
 
 <a id="izm-109-2025-cl47-st3801"></a>8,7
 
-<a id="izm-109-2025-cl47-st3802"></a>1.462,33
+<a id="izm-109-2025-cl47-st3802"></a>1.522,29
 
 <a id="izm-109-2025-cl47-st3803"></a>1,3
 
-<a id="izm-109-2025-cl47-st3804"></a>58,28
+<a id="izm-109-2025-cl47-st3804"></a>60,67
 
 <a id="izm-109-2025-cl47-st3805"></a>3,8
 
-<a id="izm-109-2025-cl47-st3806"></a>303,87
+<a id="izm-109-2025-cl47-st3806"></a>316,33
 
 <a id="izm-109-2025-cl47-st3807"></a>6,3
 
-<a id="izm-109-2025-cl47-st3808"></a>782,64
+<a id="izm-109-2025-cl47-st3808"></a>814,73
 
 <a id="izm-109-2025-cl47-st3809"></a>8,8
 
-<a id="izm-109-2025-cl47-st3810"></a>1.494,58
+<a id="izm-109-2025-cl47-st3810"></a>1.555,86
 
 <a id="izm-109-2025-cl47-st3811"></a>1,4
 
-<a id="izm-109-2025-cl47-st3812"></a>64,49
+<a id="izm-109-2025-cl47-st3812"></a>67,13
 
 <a id="izm-109-2025-cl47-st3813"></a>3,9
 
-<a id="izm-109-2025-cl47-st3814"></a>318,76
+<a id="izm-109-2025-cl47-st3814"></a>331,83
 
 <a id="izm-109-2025-cl47-st3815"></a>6,4
 
-<a id="izm-109-2025-cl47-st3816"></a>806,21
+<a id="izm-109-2025-cl47-st3816"></a>839,26
 
 <a id="izm-109-2025-cl47-st3817"></a>8,9
 
-<a id="izm-109-2025-cl47-st3818"></a>1.528,08
+<a id="izm-109-2025-cl47-st3818"></a>1.590,73
 
 <a id="izm-109-2025-cl47-st3819"></a>1,5
 
-<a id="izm-109-2025-cl47-st3820"></a>69,46
+<a id="izm-109-2025-cl47-st3820"></a>72,31
 
 <a id="izm-109-2025-cl47-st3821"></a>4
 
-<a id="izm-109-2025-cl47-st3822"></a>331,17
+<a id="izm-109-2025-cl47-st3822"></a>344,75
 
 <a id="izm-109-2025-cl47-st3823"></a>6,5
 
-<a id="izm-109-2025-cl47-st3824"></a>831,02
+<a id="izm-109-2025-cl47-st3824"></a>865,09
 
 <a id="izm-109-2025-cl47-st3825"></a>9
 
-<a id="izm-109-2025-cl47-st3826"></a>1.561,56
+<a id="izm-109-2025-cl47-st3826"></a>1.625,58
 
 <a id="izm-109-2025-cl47-st3827"></a>1,6
 
-<a id="izm-109-2025-cl47-st3828"></a>75,65
+<a id="izm-109-2025-cl47-st3828"></a>78,75
 
 <a id="izm-109-2025-cl47-st3829"></a>4,1
 
-<a id="izm-109-2025-cl47-st3830"></a>348,53
+<a id="izm-109-2025-cl47-st3830"></a>362,82
 
 <a id="izm-109-2025-cl47-st3831"></a>6,6
 
-<a id="izm-109-2025-cl47-st3832"></a>855,82
+<a id="izm-109-2025-cl47-st3832"></a>890,91
 
 <a id="izm-109-2025-cl47-st3833"></a>9,1
 
-<a id="izm-109-2025-cl47-st3834"></a>1.596,3
+<a id="izm-109-2025-cl47-st3834"></a>1.661,75
 
 <a id="izm-109-2025-cl47-st3835"></a>1,7
 
-<a id="izm-109-2025-cl47-st3836"></a>81,86
+<a id="izm-109-2025-cl47-st3836"></a>85,22
 
 <a id="izm-109-2025-cl47-st3837"></a>4,2
 
-<a id="izm-109-2025-cl47-st3838"></a>364,65
+<a id="izm-109-2025-cl47-st3838"></a>379,60
 
 <a id="izm-109-2025-cl47-st3839"></a>6,7
 
-<a id="izm-109-2025-cl47-st3840"></a>880,63
+<a id="izm-109-2025-cl47-st3840"></a>916,74
 
 <a id="izm-109-2025-cl47-st3841"></a>9,2
 
-<a id="izm-109-2025-cl47-st3842"></a>1.631,03
+<a id="izm-109-2025-cl47-st3842"></a>1.697,90
 
 <a id="izm-109-2025-cl47-st3843"></a>1,8
 
-<a id="izm-109-2025-cl47-st3844"></a>89,32
+<a id="izm-109-2025-cl47-st3844"></a>92,98
 
 <a id="izm-109-2025-cl47-st3845"></a>4,3
 
-<a id="izm-109-2025-cl47-st3846"></a>380,78
+<a id="izm-109-2025-cl47-st3846"></a>396,39
 
 <a id="izm-109-2025-cl47-st3847"></a>6,8
 
-<a id="izm-109-2025-cl47-st3848"></a>906,68
+<a id="izm-109-2025-cl47-st3848"></a>943,85
 
 <a id="izm-109-2025-cl47-st3849"></a>9,3
 
-<a id="izm-109-2025-cl47-st3850"></a>1.665,76
+<a id="izm-109-2025-cl47-st3850"></a>1.734,06
 
 <a id="izm-109-2025-cl47-st3851"></a>1,9
 
-<a id="izm-109-2025-cl47-st3852"></a>96,75
+<a id="izm-109-2025-cl47-st3852"></a>100,72
 
 <a id="izm-109-2025-cl47-st3853"></a>4,4
 
-<a id="izm-109-2025-cl47-st3854"></a>396,91
+<a id="izm-109-2025-cl47-st3854"></a>413,18
 
 <a id="izm-109-2025-cl47-st3855"></a>6,9
 
-<a id="izm-109-2025-cl47-st3856"></a>932,73
+<a id="izm-109-2025-cl47-st3856"></a>970,97
 
 <a id="izm-109-2025-cl47-st3857"></a>9,4
 
-<a id="izm-109-2025-cl47-st3858"></a>1.700,47
+<a id="izm-109-2025-cl47-st3858"></a>1.770,19
 
 <a id="izm-109-2025-cl47-st3859"></a>2
 
-<a id="izm-109-2025-cl47-st3860"></a>104,19
+<a id="izm-109-2025-cl47-st3860"></a>108,46
 
 <a id="izm-109-2025-cl47-st3861"></a>4,5
 
-<a id="izm-109-2025-cl47-st3862"></a>414,27
+<a id="izm-109-2025-cl47-st3862"></a>431,26
 
 <a id="izm-109-2025-cl47-st3863"></a>7
 
-<a id="izm-109-2025-cl47-st3864"></a>958,76
+<a id="izm-109-2025-cl47-st3864"></a>998,07
 
 <a id="izm-109-2025-cl47-st3865"></a>9,5
 
-<a id="izm-109-2025-cl47-st3866"></a>1.736,44
+<a id="izm-109-2025-cl47-st3866"></a>1.807,63
 
 <a id="izm-109-2025-cl47-st3867"></a>2,1
 
-<a id="izm-109-2025-cl47-st3868"></a>111,63
+<a id="izm-109-2025-cl47-st3868"></a>116,21
 
 <a id="izm-109-2025-cl47-st3869"></a>4,6
 
-<a id="izm-109-2025-cl47-st3870"></a>431,63
+<a id="izm-109-2025-cl47-st3870"></a>449,33
 
 <a id="izm-109-2025-cl47-st3871"></a>7,1
 
-<a id="izm-109-2025-cl47-st3872"></a>984,81
+<a id="izm-109-2025-cl47-st3872"></a>1.025,19
 
 <a id="izm-109-2025-cl47-st3873"></a>9,6
 
-<a id="izm-109-2025-cl47-st3874"></a>1.772,41
+<a id="izm-109-2025-cl47-st3874"></a>1.845,08
 
 <a id="izm-109-2025-cl47-st3875"></a>2,2
 
-<a id="izm-109-2025-cl47-st3876"></a>120,31
+<a id="izm-109-2025-cl47-st3876"></a>125,24
 
 <a id="izm-109-2025-cl47-st3877"></a>4,7
 
-<a id="izm-109-2025-cl47-st3878"></a>449,00
+<a id="izm-109-2025-cl47-st3878"></a>467,41
 
 <a id="izm-109-2025-cl47-st3879"></a>7,2
 
-<a id="izm-109-2025-cl47-st3880"></a>1.012,1
+<a id="izm-109-2025-cl47-st3880"></a>1.053,60
 
 <a id="izm-109-2025-cl47-st3881"></a>9,7
 
-<a id="izm-109-2025-cl47-st3882"></a>1.808,40
+<a id="izm-109-2025-cl47-st3882"></a>1.882,54
 
 <a id="izm-109-2025-cl47-st3883"></a>2,3
 
-<a id="izm-109-2025-cl47-st3884"></a>129,00
+<a id="izm-109-2025-cl47-st3884"></a>134,29
 
 <a id="izm-109-2025-cl47-st3885"></a>4,8
 
-<a id="izm-109-2025-cl47-st3886"></a>467,61
+<a id="izm-109-2025-cl47-st3886"></a>486,78
 
 <a id="izm-109-2025-cl47-st3887"></a>7,3
 
-<a id="izm-109-2025-cl47-st3888"></a>1.039,39
+<a id="izm-109-2025-cl47-st3888"></a>1.082,00
 
 <a id="izm-109-2025-cl47-st3889"></a>9,8
 
-<a id="izm-109-2025-cl47-st3890"></a>1.845,58
+<a id="izm-109-2025-cl47-st3890"></a>1.921,25
 
 <a id="izm-109-2025-cl47-st3891"></a>2,4
 
-<a id="izm-109-2025-cl47-st3892"></a>137,66
+<a id="izm-109-2025-cl47-st3892"></a>143,30
 
 <a id="izm-109-2025-cl47-st3893"></a>4,9
 
-<a id="izm-109-2025-cl47-st3894"></a>486,21
+<a id="izm-109-2025-cl47-st3894"></a>506,14
 
 <a id="izm-109-2025-cl47-st3895"></a>7,4
 
-<a id="izm-109-2025-cl47-st3896"></a>1.067,92
+<a id="izm-109-2025-cl47-st3896"></a>1.111,70
 
 <a id="izm-109-2025-cl47-st3897"></a>9,9
 
-<a id="izm-109-2025-cl47-st3898"></a>1.881,59
+<a id="izm-109-2025-cl47-st3898"></a>1.958,74
 
 <a id="izm-109-2025-cl47-st3899"></a>2,5
 
-<a id="izm-109-2025-cl47-st3900"></a>147,59
+<a id="izm-109-2025-cl47-st3900"></a>153,64
 
 <a id="izm-109-2025-cl47-st3901"></a>5
 
-<a id="izm-109-2025-cl47-st3902"></a>504,81
+<a id="izm-109-2025-cl47-st3902"></a>525,51
 
 <a id="izm-109-2025-cl47-st3903"></a>7,5
 
-<a id="izm-109-2025-cl47-st3904"></a>1.095,20
+<a id="izm-109-2025-cl47-st3904"></a>1.140,10
 
 <a id="izm-109-2025-cl47-st3905"></a>10
 
-<a id="izm-109-2025-cl47-st3906"></a>1.920,00
+<a id="izm-109-2025-cl47-st3906"></a>1.998,72
 
 <a id="izm-109-2025-cl47-st3907"></a>Tabela 5. Visina naknada za prekoračenje najvećeg dozvoljenog osovinskog opterećenja vozila ili skupa vozila za trostruke osovine
 
@@ -11246,403 +11250,403 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st3920"></a>0,1
 
-<a id="izm-109-2025-cl47-st3921"></a>23,91
+<a id="izm-109-2025-cl47-st3921"></a>24,89
 
 <a id="izm-109-2025-cl47-st3922"></a>2,6
 
-<a id="izm-109-2025-cl47-st3923"></a>189,83
+<a id="izm-109-2025-cl47-st3923"></a>197,61
 
 <a id="izm-109-2025-cl47-st3924"></a>5,1
 
-<a id="izm-109-2025-cl47-st3925"></a>630,77
+<a id="izm-109-2025-cl47-st3925"></a>656,63
 
 <a id="izm-109-2025-cl47-st3926"></a>7,6
 
-<a id="izm-109-2025-cl47-st3927"></a>1.354,21
+<a id="izm-109-2025-cl47-st3927"></a>1.409,73
 
 <a id="izm-109-2025-cl47-st3928"></a>0,2
 
-<a id="izm-109-2025-cl47-st3929"></a>26,9
+<a id="izm-109-2025-cl47-st3929"></a>28
 
 <a id="izm-109-2025-cl47-st3930"></a>2,7
 
-<a id="izm-109-2025-cl47-st3931"></a>203,97
+<a id="izm-109-2025-cl47-st3931"></a>212,33
 
 <a id="izm-109-2025-cl47-st3932"></a>5,2
 
-<a id="izm-109-2025-cl47-st3933"></a>654,70
+<a id="izm-109-2025-cl47-st3933"></a>681,54
 
 <a id="izm-109-2025-cl47-st3934"></a>7,7
 
-<a id="izm-109-2025-cl47-st3935"></a>1.390,06
+<a id="izm-109-2025-cl47-st3935"></a>1.447,05
 
 <a id="izm-109-2025-cl47-st3936"></a>0,3
 
-<a id="izm-109-2025-cl47-st3937"></a>28,38
+<a id="izm-109-2025-cl47-st3937"></a>29,54
 
 <a id="izm-109-2025-cl47-st3938"></a>2,8
 
-<a id="izm-109-2025-cl47-st3939"></a>213,74
+<a id="izm-109-2025-cl47-st3939"></a>222,50
 
 <a id="izm-109-2025-cl47-st3940"></a>5,3
 
-<a id="izm-109-2025-cl47-st3941"></a>678,59
+<a id="izm-109-2025-cl47-st3941"></a>706,41
 
 <a id="izm-109-2025-cl47-st3942"></a>7,8
 
-<a id="izm-109-2025-cl47-st3943"></a>1.424,43
+<a id="izm-109-2025-cl47-st3943"></a>1.482,83
 
 <a id="izm-109-2025-cl47-st3944"></a>0,4
 
-<a id="izm-109-2025-cl47-st3945"></a>32,92
+<a id="izm-109-2025-cl47-st3945"></a>34,27
 
 <a id="izm-109-2025-cl47-st3946"></a>2,9
 
-<a id="izm-109-2025-cl47-st3947"></a>227,18
+<a id="izm-109-2025-cl47-st3947"></a>236,49
 
 <a id="izm-109-2025-cl47-st3948"></a>5,4
 
-<a id="izm-109-2025-cl47-st3949"></a>702,49
+<a id="izm-109-2025-cl47-st3949"></a>731,29
 
 <a id="izm-109-2025-cl47-st3950"></a>7,9
 
-<a id="izm-109-2025-cl47-st3951"></a>1.460,31
+<a id="izm-109-2025-cl47-st3951"></a>1.520,18
 
 <a id="izm-109-2025-cl47-st3952"></a>0,5
 
-<a id="izm-109-2025-cl47-st3953"></a>36,26
+<a id="izm-109-2025-cl47-st3953"></a>37,75
 
 <a id="izm-109-2025-cl47-st3954"></a>3
 
-<a id="izm-109-2025-cl47-st3955"></a>240,64
+<a id="izm-109-2025-cl47-st3955"></a>250,51
 
 <a id="izm-109-2025-cl47-st3956"></a>5,5
 
-<a id="izm-109-2025-cl47-st3957"></a>727,91
+<a id="izm-109-2025-cl47-st3957"></a>757,75
 
 <a id="izm-109-2025-cl47-st3958"></a>8
 
-<a id="izm-109-2025-cl47-st3959"></a>1.496,19
+<a id="izm-109-2025-cl47-st3959"></a>1.557,53
 
 <a id="izm-109-2025-cl47-st3960"></a>0,6
 
-<a id="izm-109-2025-cl47-st3961"></a>38,84
+<a id="izm-109-2025-cl47-st3961"></a>40,43
 
 <a id="izm-109-2025-cl47-st3962"></a>3,1
 
-<a id="izm-109-2025-cl47-st3963"></a>255,57
+<a id="izm-109-2025-cl47-st3963"></a>266,05
 
 <a id="izm-109-2025-cl47-st3964"></a>5,6
 
-<a id="izm-109-2025-cl47-st3965"></a>753,32
+<a id="izm-109-2025-cl47-st3965"></a>784,21
 
 <a id="izm-109-2025-cl47-st3966"></a>8,1
 
-<a id="izm-109-2025-cl47-st3967"></a>1.533,56
+<a id="izm-109-2025-cl47-st3967"></a>1.596,44
 
 <a id="izm-109-2025-cl47-st3968"></a>0,7
 
-<a id="izm-109-2025-cl47-st3969"></a>42,3
+<a id="izm-109-2025-cl47-st3969"></a>44,03
 
 <a id="izm-109-2025-cl47-st3970"></a>3,2
 
-<a id="izm-109-2025-cl47-st3971"></a>269,05
+<a id="izm-109-2025-cl47-st3971"></a>280,08
 
 <a id="izm-109-2025-cl47-st3972"></a>5,7
 
-<a id="izm-109-2025-cl47-st3973"></a>778,72
+<a id="izm-109-2025-cl47-st3973"></a>810,65
 
 <a id="izm-109-2025-cl47-st3974"></a>8,2
 
-<a id="izm-109-2025-cl47-st3975"></a>1.569,43
+<a id="izm-109-2025-cl47-st3975"></a>1.633,78
 
 <a id="izm-109-2025-cl47-st3976"></a>0,8
 
-<a id="izm-109-2025-cl47-st3977"></a>44,84
+<a id="izm-109-2025-cl47-st3977"></a>46,68
 
 <a id="izm-109-2025-cl47-st3978"></a>3,3
 
-<a id="izm-109-2025-cl47-st3979"></a>296,07
+<a id="izm-109-2025-cl47-st3979"></a>308,21
 
 <a id="izm-109-2025-cl47-st3980"></a>5,8
 
-<a id="izm-109-2025-cl47-st3981"></a>805,7
+<a id="izm-109-2025-cl47-st3981"></a>838,73
 
 <a id="izm-109-2025-cl47-st3982"></a>8,3
 
-<a id="izm-109-2025-cl47-st3983"></a>1.606,8
+<a id="izm-109-2025-cl47-st3983"></a>1.672,68
 
 <a id="izm-109-2025-cl47-st3984"></a>0,9
 
-<a id="izm-109-2025-cl47-st3985"></a>49,33
+<a id="izm-109-2025-cl47-st3985"></a>51,35
 
 <a id="izm-109-2025-cl47-st3986"></a>3,4
 
-<a id="izm-109-2025-cl47-st3987"></a>300,43
+<a id="izm-109-2025-cl47-st3987"></a>312,75
 
 <a id="izm-109-2025-cl47-st3988"></a>5,9
 
-<a id="izm-109-2025-cl47-st3989"></a>832,53
+<a id="izm-109-2025-cl47-st3989"></a>866,66
 
 <a id="izm-109-2025-cl47-st3990"></a>8,4
 
-<a id="izm-109-2025-cl47-st3991"></a>1.645,66
+<a id="izm-109-2025-cl47-st3991"></a>1.713,13
 
 <a id="izm-109-2025-cl47-st3992"></a>1
 
-<a id="izm-109-2025-cl47-st3993"></a>53,82
+<a id="izm-109-2025-cl47-st3993"></a>56,03
 
 <a id="izm-109-2025-cl47-st3994"></a>3,5
 
-<a id="izm-109-2025-cl47-st3995"></a>315,37
+<a id="izm-109-2025-cl47-st3995"></a>328,30
 
 <a id="izm-109-2025-cl47-st3996"></a>6
 
-<a id="izm-109-2025-cl47-st3997"></a>859,45
+<a id="izm-109-2025-cl47-st3997"></a>894,69
 
 <a id="izm-109-2025-cl47-st3998"></a>8,5
 
-<a id="izm-109-2025-cl47-st3999"></a>1.684,55
+<a id="izm-109-2025-cl47-st3999"></a>1.753,62
 
 <a id="izm-109-2025-cl47-st4000"></a>1,1
 
-<a id="izm-109-2025-cl47-st4001"></a>58,28
+<a id="izm-109-2025-cl47-st4001"></a>60,67
 
 <a id="izm-109-2025-cl47-st4002"></a>3,6
 
-<a id="izm-109-2025-cl47-st4003"></a>331,84
+<a id="izm-109-2025-cl47-st4003"></a>345,45
 
 <a id="izm-109-2025-cl47-st4004"></a>6,1
 
-<a id="izm-109-2025-cl47-st4005"></a>886,35
+<a id="izm-109-2025-cl47-st4005"></a>922,69
 
 <a id="izm-109-2025-cl47-st4006"></a>8,6
 
-<a id="izm-109-2025-cl47-st4007"></a>1.721,89
+<a id="izm-109-2025-cl47-st4007"></a>1.792,49
 
 <a id="izm-109-2025-cl47-st4008"></a>1,2
 
-<a id="izm-109-2025-cl47-st4009"></a>64,27
+<a id="izm-109-2025-cl47-st4009"></a>66,91
 
 <a id="izm-109-2025-cl47-st4010"></a>3,7
 
-<a id="izm-109-2025-cl47-st4011"></a>348,25
+<a id="izm-109-2025-cl47-st4011"></a>362,53
 
 <a id="izm-109-2025-cl47-st4012"></a>6,2
 
-<a id="izm-109-2025-cl47-st4013"></a>914,76
+<a id="izm-109-2025-cl47-st4013"></a>952,27
 
 <a id="izm-109-2025-cl47-st4014"></a>8,7
 
-<a id="izm-109-2025-cl47-st4015"></a>1.762,26
+<a id="izm-109-2025-cl47-st4015"></a>1.834,51
 
 <a id="izm-109-2025-cl47-st4016"></a>1,3
 
-<a id="izm-109-2025-cl47-st4017"></a>70,25
+<a id="izm-109-2025-cl47-st4017"></a>73,13
 
 <a id="izm-109-2025-cl47-st4018"></a>3,8
 
-<a id="izm-109-2025-cl47-st4019"></a>366,18
+<a id="izm-109-2025-cl47-st4019"></a>381,19
 
 <a id="izm-109-2025-cl47-st4020"></a>6,3
 
-<a id="izm-109-2025-cl47-st4021"></a>943,15
+<a id="izm-109-2025-cl47-st4021"></a>981,82
 
 <a id="izm-109-2025-cl47-st4022"></a>8,8
 
-<a id="izm-109-2025-cl47-st4023"></a>1.801,1
+<a id="izm-109-2025-cl47-st4023"></a>1.874,95
 
 <a id="izm-109-2025-cl47-st4024"></a>1,4
 
-<a id="izm-109-2025-cl47-st4025"></a>77,72
+<a id="izm-109-2025-cl47-st4025"></a>80,91
 
 <a id="izm-109-2025-cl47-st4026"></a>3,9
 
-<a id="izm-109-2025-cl47-st4027"></a>384,13
+<a id="izm-109-2025-cl47-st4027"></a>399,88
 
 <a id="izm-109-2025-cl47-st4028"></a>6,4
 
-<a id="izm-109-2025-cl47-st4029"></a>971,57
+<a id="izm-109-2025-cl47-st4029"></a>1.011,40
 
 <a id="izm-109-2025-cl47-st4030"></a>8,9
 
-<a id="izm-109-2025-cl47-st4031"></a>1.841,47
+<a id="izm-109-2025-cl47-st4031"></a>1.916,97
 
 <a id="izm-109-2025-cl47-st4032"></a>1,5
 
-<a id="izm-109-2025-cl47-st4033"></a>83,69
+<a id="izm-109-2025-cl47-st4033"></a>87,12
 
 <a id="izm-109-2025-cl47-st4034"></a>4
 
-<a id="izm-109-2025-cl47-st4035"></a>399,09
+<a id="izm-109-2025-cl47-st4035"></a>415,45
 
 <a id="izm-109-2025-cl47-st4036"></a>6,5
 
-<a id="izm-109-2025-cl47-st4037"></a>1.001,45
+<a id="izm-109-2025-cl47-st4037"></a>1.042,51
 
 <a id="izm-109-2025-cl47-st4038"></a>9
 
-<a id="izm-109-2025-cl47-st4039"></a>1.881,82
+<a id="izm-109-2025-cl47-st4039"></a>1.958,97
 
 <a id="izm-109-2025-cl47-st4040"></a>1,6
 
-<a id="izm-109-2025-cl47-st4041"></a>91,17
+<a id="izm-109-2025-cl47-st4041"></a>94,91
 
 <a id="izm-109-2025-cl47-st4042"></a>4,1
 
-<a id="izm-109-2025-cl47-st4043"></a>420,02
+<a id="izm-109-2025-cl47-st4043"></a>437,24
 
 <a id="izm-109-2025-cl47-st4044"></a>6,6
 
-<a id="izm-109-2025-cl47-st4045"></a>1.031,33
+<a id="izm-109-2025-cl47-st4045"></a>1.073,61
 
 <a id="izm-109-2025-cl47-st4046"></a>9,1
 
-<a id="izm-109-2025-cl47-st4047"></a>1.923,67
+<a id="izm-109-2025-cl47-st4047"></a>2.002,54
 
 <a id="izm-109-2025-cl47-st4048"></a>1,7
 
-<a id="izm-109-2025-cl47-st4049"></a>98,65
+<a id="izm-109-2025-cl47-st4049"></a>102,69
 
 <a id="izm-109-2025-cl47-st4050"></a>4,2
 
-<a id="izm-109-2025-cl47-st4051"></a>439,46
+<a id="izm-109-2025-cl47-st4051"></a>457,48
 
 <a id="izm-109-2025-cl47-st4052"></a>6,7
 
-<a id="izm-109-2025-cl47-st4053"></a>1.061,25
+<a id="izm-109-2025-cl47-st4053"></a>1.104,76
 
 <a id="izm-109-2025-cl47-st4054"></a>9,2
 
-<a id="izm-109-2025-cl47-st4055"></a>1.965,52
+<a id="izm-109-2025-cl47-st4055"></a>2.046,11
 
 <a id="izm-109-2025-cl47-st4056"></a>1,8
 
-<a id="izm-109-2025-cl47-st4057"></a>107,54
+<a id="izm-109-2025-cl47-st4057"></a>111,95
 
 <a id="izm-109-2025-cl47-st4058"></a>4,3
 
-<a id="izm-109-2025-cl47-st4059"></a>458,87
+<a id="izm-109-2025-cl47-st4059"></a>477,68
 
 <a id="izm-109-2025-cl47-st4060"></a>6,8
 
-<a id="izm-109-2025-cl47-st4061"></a>1.092,62
+<a id="izm-109-2025-cl47-st4061"></a>1.137,42
 
 <a id="izm-109-2025-cl47-st4062"></a>9,3
 
-<a id="izm-109-2025-cl47-st4063"></a>2.007,38
+<a id="izm-109-2025-cl47-st4063"></a>2.089,68
 
 <a id="izm-109-2025-cl47-st4064"></a>1,9
 
-<a id="izm-109-2025-cl47-st4065"></a>116,58
+<a id="izm-109-2025-cl47-st4065"></a>121,36
 
 <a id="izm-109-2025-cl47-st4066"></a>4,4
 
-<a id="izm-109-2025-cl47-st4067"></a>478,31
+<a id="izm-109-2025-cl47-st4067"></a>497,92
 
 <a id="izm-109-2025-cl47-st4068"></a>6,9
 
-<a id="izm-109-2025-cl47-st4069"></a>1.124,01
+<a id="izm-109-2025-cl47-st4069"></a>1.170,09
 
 <a id="izm-109-2025-cl47-st4070"></a>9,4
 
-<a id="izm-109-2025-cl47-st4071"></a>2.049,23
+<a id="izm-109-2025-cl47-st4071"></a>2.133,25
 
 <a id="izm-109-2025-cl47-st4072"></a>2
 
-<a id="izm-109-2025-cl47-st4073"></a>125,56
+<a id="izm-109-2025-cl47-st4073"></a>130,71
 
 <a id="izm-109-2025-cl47-st4074"></a>4,5
 
-<a id="izm-109-2025-cl47-st4075"></a>499,23
+<a id="izm-109-2025-cl47-st4075"></a>519,70
 
 <a id="izm-109-2025-cl47-st4076"></a>7
 
-<a id="izm-109-2025-cl47-st4077"></a>1.155,4
+<a id="izm-109-2025-cl47-st4077"></a>1.202,77
 
 <a id="izm-109-2025-cl47-st4078"></a>9,5
 
-<a id="izm-109-2025-cl47-st4079"></a>2.092,56
+<a id="izm-109-2025-cl47-st4079"></a>2.178,35
 
 <a id="izm-109-2025-cl47-st4080"></a>2,1
 
-<a id="izm-109-2025-cl47-st4081"></a>134,52
+<a id="izm-109-2025-cl47-st4081"></a>140,04
 
 <a id="izm-109-2025-cl47-st4082"></a>4,6
 
-<a id="izm-109-2025-cl47-st4083"></a>520,14
+<a id="izm-109-2025-cl47-st4083"></a>541,47
 
 <a id="izm-109-2025-cl47-st4084"></a>7,1
 
-<a id="izm-109-2025-cl47-st4085"></a>1.186,79
+<a id="izm-109-2025-cl47-st4085"></a>1.235,45
 
 <a id="izm-109-2025-cl47-st4086"></a>9,6
 
-<a id="izm-109-2025-cl47-st4087"></a>2.135,91
+<a id="izm-109-2025-cl47-st4087"></a>2.223,48
 
 <a id="izm-109-2025-cl47-st4088"></a>2,2
 
-<a id="izm-109-2025-cl47-st4089"></a>144,99
+<a id="izm-109-2025-cl47-st4089"></a>150,93
 
 <a id="izm-109-2025-cl47-st4090"></a>4,7
 
-<a id="izm-109-2025-cl47-st4091"></a>541,1
+<a id="izm-109-2025-cl47-st4091"></a>563,29
 
 <a id="izm-109-2025-cl47-st4092"></a>7,2
 
-<a id="izm-109-2025-cl47-st4093"></a>1.219,67
+<a id="izm-109-2025-cl47-st4093"></a>1.269,68
 
 <a id="izm-109-2025-cl47-st4094"></a>9,7
 
-<a id="izm-109-2025-cl47-st4095"></a>2.179,25
+<a id="izm-109-2025-cl47-st4095"></a>2.268,60
 
 <a id="izm-109-2025-cl47-st4096"></a>2,3
 
-<a id="izm-109-2025-cl47-st4097"></a>155,45
+<a id="izm-109-2025-cl47-st4097"></a>161,82
 
 <a id="izm-109-2025-cl47-st4098"></a>4,8
 
-<a id="izm-109-2025-cl47-st4099"></a>563,49
+<a id="izm-109-2025-cl47-st4099"></a>586,59
 
 <a id="izm-109-2025-cl47-st4100"></a>7,3
 
-<a id="izm-109-2025-cl47-st4101"></a>1.252,54
+<a id="izm-109-2025-cl47-st4101"></a>1.303,89
 
 <a id="izm-109-2025-cl47-st4102"></a>9,8
 
-<a id="izm-109-2025-cl47-st4103"></a>2.224,11
+<a id="izm-109-2025-cl47-st4103"></a>2.315,30
 
 <a id="izm-109-2025-cl47-st4104"></a>2,4
 
-<a id="izm-109-2025-cl47-st4105"></a>165,91
+<a id="izm-109-2025-cl47-st4105"></a>172,71
 
 <a id="izm-109-2025-cl47-st4106"></a>4,9
 
-<a id="izm-109-2025-cl47-st4107"></a>585,91
+<a id="izm-109-2025-cl47-st4107"></a>609,93
 
 <a id="izm-109-2025-cl47-st4108"></a>7,4
 
-<a id="izm-109-2025-cl47-st4109"></a>1.286,92
+<a id="izm-109-2025-cl47-st4109"></a>1.339,68
 
 <a id="izm-109-2025-cl47-st4110"></a>9,9
 
-<a id="izm-109-2025-cl47-st4111"></a>2.268,97
+<a id="izm-109-2025-cl47-st4111"></a>2.362,00
 
 <a id="izm-109-2025-cl47-st4112"></a>2,5
 
-<a id="izm-109-2025-cl47-st4113"></a>177,86
+<a id="izm-109-2025-cl47-st4113"></a>185,15
 
 <a id="izm-109-2025-cl47-st4114"></a>5
 
-<a id="izm-109-2025-cl47-st4115"></a>608,36
+<a id="izm-109-2025-cl47-st4115"></a>633,30
 
 <a id="izm-109-2025-cl47-st4116"></a>7,5
 
-<a id="izm-109-2025-cl47-st4117"></a>1.319,82
+<a id="izm-109-2025-cl47-st4117"></a>1.373,93
 
 <a id="izm-109-2025-cl47-st4118"></a>10
 
-<a id="izm-109-2025-cl47-st4119"></a>2.313,79
+<a id="izm-109-2025-cl47-st4119"></a>2.408,66
 
 <a id="izm-109-2025-cl47-st4120"></a>Tabela 6. Visina naknade za prekoračenje najvećeg dozvoljenog osovinskog opterećenja vozila ili skupa vozila za četvorostruke osovine
 
@@ -11672,403 +11676,403 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4133"></a>0,1
 
-<a id="izm-109-2025-cl47-st4134"></a>27,31
+<a id="izm-109-2025-cl47-st4134"></a>28,43
 
 <a id="izm-109-2025-cl47-st4135"></a>2,6
 
-<a id="izm-109-2025-cl47-st4136"></a>216,75
+<a id="izm-109-2025-cl47-st4136"></a>225,64
 
 <a id="izm-109-2025-cl47-st4137"></a>5,1
 
-<a id="izm-109-2025-cl47-st4138"></a>720,23
+<a id="izm-109-2025-cl47-st4138"></a>749,76
 
 <a id="izm-109-2025-cl47-st4139"></a>7,6
 
-<a id="izm-109-2025-cl47-st4140"></a>1.546,27
+<a id="izm-109-2025-cl47-st4140"></a>1.609,67
 
 <a id="izm-109-2025-cl47-st4141"></a>0,2
 
-<a id="izm-109-2025-cl47-st4142"></a>30,7
+<a id="izm-109-2025-cl47-st4142"></a>31,96
 
 <a id="izm-109-2025-cl47-st4143"></a>2,7
 
-<a id="izm-109-2025-cl47-st4144"></a>230,41
+<a id="izm-109-2025-cl47-st4144"></a>239,86
 
 <a id="izm-109-2025-cl47-st4145"></a>5,2
 
-<a id="izm-109-2025-cl47-st4146"></a>747,54
+<a id="izm-109-2025-cl47-st4146"></a>778,19
 
 <a id="izm-109-2025-cl47-st4147"></a>7,7
 
-<a id="izm-109-2025-cl47-st4148"></a>1.587,21
+<a id="izm-109-2025-cl47-st4148"></a>1.652,29
 
 <a id="izm-109-2025-cl47-st4149"></a>0,3
 
-<a id="izm-109-2025-cl47-st4150"></a>32,43
+<a id="izm-109-2025-cl47-st4150"></a>33,76
 
 <a id="izm-109-2025-cl47-st4151"></a>2,8
 
-<a id="izm-109-2025-cl47-st4152"></a>244,06
+<a id="izm-109-2025-cl47-st4152"></a>254,07
 
 <a id="izm-109-2025-cl47-st4153"></a>5,3
 
-<a id="izm-109-2025-cl47-st4154"></a>774,86
+<a id="izm-109-2025-cl47-st4154"></a>806,63
 
 <a id="izm-109-2025-cl47-st4155"></a>7,8
 
-<a id="izm-109-2025-cl47-st4156"></a>1.626,46
+<a id="izm-109-2025-cl47-st4156"></a>1.693,14
 
 <a id="izm-109-2025-cl47-st4157"></a>0,4
 
-<a id="izm-109-2025-cl47-st4158"></a>36,8
+<a id="izm-109-2025-cl47-st4158"></a>38,31
 
 <a id="izm-109-2025-cl47-st4159"></a>2,9
 
-<a id="izm-109-2025-cl47-st4160"></a>259,41
+<a id="izm-109-2025-cl47-st4160"></a>270,05
 
 <a id="izm-109-2025-cl47-st4161"></a>5,4
 
-<a id="izm-109-2025-cl47-st4162"></a>802,14
+<a id="izm-109-2025-cl47-st4162"></a>835,03
 
 <a id="izm-109-2025-cl47-st4163"></a>7,9
 
-<a id="izm-109-2025-cl47-st4164"></a>1.667,4
+<a id="izm-109-2025-cl47-st4164"></a>1.735,76
 
 <a id="izm-109-2025-cl47-st4165"></a>0,5
 
-<a id="izm-109-2025-cl47-st4166"></a>40,95
+<a id="izm-109-2025-cl47-st4166"></a>42,63
 
 <a id="izm-109-2025-cl47-st4167"></a>3
 
-<a id="izm-109-2025-cl47-st4168"></a>274,76
+<a id="izm-109-2025-cl47-st4168"></a>286,03
 
 <a id="izm-109-2025-cl47-st4169"></a>5,5
 
-<a id="izm-109-2025-cl47-st4170"></a>831,16
+<a id="izm-109-2025-cl47-st4170"></a>865,24
 
 <a id="izm-109-2025-cl47-st4171"></a>8
 
-<a id="izm-109-2025-cl47-st4172"></a>1.708,37
+<a id="izm-109-2025-cl47-st4172"></a>1.778,41
 
 <a id="izm-109-2025-cl47-st4173"></a>0,6
 
-<a id="izm-109-2025-cl47-st4174"></a>44,38
+<a id="izm-109-2025-cl47-st4174"></a>46,20
 
 <a id="izm-109-2025-cl47-st4175"></a>3,1
 
-<a id="izm-109-2025-cl47-st4176"></a>291,84
+<a id="izm-109-2025-cl47-st4176"></a>303,81
 
 <a id="izm-109-2025-cl47-st4177"></a>5,6
 
-<a id="izm-109-2025-cl47-st4178"></a>860,15
+<a id="izm-109-2025-cl47-st4178"></a>895,42
 
 <a id="izm-109-2025-cl47-st4179"></a>8,1
 
-<a id="izm-109-2025-cl47-st4180"></a>1.751,05
+<a id="izm-109-2025-cl47-st4180"></a>1.822,84
 
 <a id="izm-109-2025-cl47-st4181"></a>0,7
 
-<a id="izm-109-2025-cl47-st4182"></a>47,77
+<a id="izm-109-2025-cl47-st4182"></a>49,73
 
 <a id="izm-109-2025-cl47-st4183"></a>3,2
 
-<a id="izm-109-2025-cl47-st4184"></a>307,2
+<a id="izm-109-2025-cl47-st4184"></a>319,8
 
 <a id="izm-109-2025-cl47-st4185"></a>5,7
 
-<a id="izm-109-2025-cl47-st4186"></a>889,18
+<a id="izm-109-2025-cl47-st4186"></a>925,64
 
 <a id="izm-109-2025-cl47-st4187"></a>8,2
 
-<a id="izm-109-2025-cl47-st4188"></a>1.792,03
+<a id="izm-109-2025-cl47-st4188"></a>1.865,50
 
 <a id="izm-109-2025-cl47-st4189"></a>0,8
 
-<a id="izm-109-2025-cl47-st4190"></a>51,21
+<a id="izm-109-2025-cl47-st4190"></a>53,31
 
 <a id="izm-109-2025-cl47-st4191"></a>3,3
 
-<a id="izm-109-2025-cl47-st4192"></a>324,27
+<a id="izm-109-2025-cl47-st4192"></a>337,57
 
 <a id="izm-109-2025-cl47-st4193"></a>5,8
 
-<a id="izm-109-2025-cl47-st4194"></a>919,90
+<a id="izm-109-2025-cl47-st4194"></a>957,62
 
 <a id="izm-109-2025-cl47-st4195"></a>8,3
 
-<a id="izm-109-2025-cl47-st4196"></a>1.834,66
+<a id="izm-109-2025-cl47-st4196"></a>1.909,88
 
 <a id="izm-109-2025-cl47-st4197"></a>0,9
 
-<a id="izm-109-2025-cl47-st4198"></a>56,31
+<a id="izm-109-2025-cl47-st4198"></a>58,62
 
 <a id="izm-109-2025-cl47-st4199"></a>3,4
 
-<a id="izm-109-2025-cl47-st4200"></a>343,03
+<a id="izm-109-2025-cl47-st4200"></a>357,09
 
 <a id="izm-109-2025-cl47-st4201"></a>5,9
 
-<a id="izm-109-2025-cl47-st4202"></a>950,61
+<a id="izm-109-2025-cl47-st4202"></a>989,59
 
 <a id="izm-109-2025-cl47-st4203"></a>8,4
 
-<a id="izm-109-2025-cl47-st4204"></a>1.879,05
+<a id="izm-109-2025-cl47-st4204"></a>1.956,09
 
 <a id="izm-109-2025-cl47-st4205"></a>1
 
-<a id="izm-109-2025-cl47-st4206"></a>61,44
+<a id="izm-109-2025-cl47-st4206"></a>63,96
 
 <a id="izm-109-2025-cl47-st4207"></a>3,5
 
-<a id="izm-109-2025-cl47-st4208"></a>359,74
+<a id="izm-109-2025-cl47-st4208"></a>374,49
 
 <a id="izm-109-2025-cl47-st4209"></a>6
 
-<a id="izm-109-2025-cl47-st4210"></a>981,36
+<a id="izm-109-2025-cl47-st4210"></a>1.021,60
 
 <a id="izm-109-2025-cl47-st4211"></a>8,5
 
-<a id="izm-109-2025-cl47-st4212"></a>1.923,42
+<a id="izm-109-2025-cl47-st4212"></a>2.002,28
 
 <a id="izm-109-2025-cl47-st4213"></a>1,1
 
-<a id="izm-109-2025-cl47-st4214"></a>66,58
+<a id="izm-109-2025-cl47-st4214"></a>69,31
 
 <a id="izm-109-2025-cl47-st4215"></a>3,6
 
-<a id="izm-109-2025-cl47-st4216"></a>381,34
+<a id="izm-109-2025-cl47-st4216"></a>396,97
 
 <a id="izm-109-2025-cl47-st4217"></a>6,1
 
-<a id="izm-109-2025-cl47-st4218"></a>1.012,05
+<a id="izm-109-2025-cl47-st4218"></a>1.053,54
 
 <a id="izm-109-2025-cl47-st4219"></a>8,6
 
-<a id="izm-109-2025-cl47-st4220"></a>1.966,08
+<a id="izm-109-2025-cl47-st4220"></a>2.046,69
 
 <a id="izm-109-2025-cl47-st4221"></a>1,2
 
-<a id="izm-109-2025-cl47-st4222"></a>73,36
+<a id="izm-109-2025-cl47-st4222"></a>76,37
 
 <a id="izm-109-2025-cl47-st4223"></a>3,7
 
-<a id="izm-109-2025-cl47-st4224"></a>397,65
+<a id="izm-109-2025-cl47-st4224"></a>413,95
 
 <a id="izm-109-2025-cl47-st4225"></a>6,2
 
-<a id="izm-109-2025-cl47-st4226"></a>1.044,48
+<a id="izm-109-2025-cl47-st4226"></a>1.087,30
 
 <a id="izm-109-2025-cl47-st4227"></a>8,7
 
-<a id="izm-109-2025-cl47-st4228"></a>2.012,17
+<a id="izm-109-2025-cl47-st4228"></a>2.094,67
 
 <a id="izm-109-2025-cl47-st4229"></a>1,3
 
-<a id="izm-109-2025-cl47-st4230"></a>80,21
+<a id="izm-109-2025-cl47-st4230"></a>83,50
 
 <a id="izm-109-2025-cl47-st4231"></a>3,8
 
-<a id="izm-109-2025-cl47-st4232"></a>418,12
+<a id="izm-109-2025-cl47-st4232"></a>435,26
 
 <a id="izm-109-2025-cl47-st4233"></a>6,3
 
-<a id="izm-109-2025-cl47-st4234"></a>1.076,90
+<a id="izm-109-2025-cl47-st4234"></a>1.121,05
 
 <a id="izm-109-2025-cl47-st4235"></a>8,8
 
-<a id="izm-109-2025-cl47-st4236"></a>2.063,82
+<a id="izm-109-2025-cl47-st4236"></a>2.148,44
 
 <a id="izm-109-2025-cl47-st4237"></a>1,4
 
-<a id="izm-109-2025-cl47-st4238"></a>88,75
+<a id="izm-109-2025-cl47-st4238"></a>92,39
 
 <a id="izm-109-2025-cl47-st4239"></a>3,9
 
-<a id="izm-109-2025-cl47-st4240"></a>438,6
+<a id="izm-109-2025-cl47-st4240"></a>456,58
 
 <a id="izm-109-2025-cl47-st4241"></a>6,4
 
-<a id="izm-109-2025-cl47-st4242"></a>1.109,31
+<a id="izm-109-2025-cl47-st4242"></a>1.154,79
 
 <a id="izm-109-2025-cl47-st4243"></a>8,9
 
-<a id="izm-109-2025-cl47-st4244"></a>2.102,63
+<a id="izm-109-2025-cl47-st4244"></a>2.188,84
 
 <a id="izm-109-2025-cl47-st4245"></a>1,5
 
-<a id="izm-109-2025-cl47-st4246"></a>95,57
+<a id="izm-109-2025-cl47-st4246"></a>99,49
 
 <a id="izm-109-2025-cl47-st4247"></a>4
 
-<a id="izm-109-2025-cl47-st4248"></a>455,69
+<a id="izm-109-2025-cl47-st4248"></a>474,37
 
 <a id="izm-109-2025-cl47-st4249"></a>6,5
 
-<a id="izm-109-2025-cl47-st4250"></a>1.143,48
+<a id="izm-109-2025-cl47-st4250"></a>1.190,36
 
 <a id="izm-109-2025-cl47-st4251"></a>9
 
-<a id="izm-109-2025-cl47-st4252"></a>2.148,72
+<a id="izm-109-2025-cl47-st4252"></a>2.236,82
 
 <a id="izm-109-2025-cl47-st4253"></a>1,6
 
-<a id="izm-109-2025-cl47-st4254"></a>104,1
+<a id="izm-109-2025-cl47-st4254"></a>108,37
 
 <a id="izm-109-2025-cl47-st4255"></a>4,1
 
-<a id="izm-109-2025-cl47-st4256"></a>479,59
+<a id="izm-109-2025-cl47-st4256"></a>499,25
 
 <a id="izm-109-2025-cl47-st4257"></a>6,6
 
-<a id="izm-109-2025-cl47-st4258"></a>1.177,62
+<a id="izm-109-2025-cl47-st4258"></a>1.225,90
 
 <a id="izm-109-2025-cl47-st4259"></a>9,1
 
-<a id="izm-109-2025-cl47-st4260"></a>2.196,49
+<a id="izm-109-2025-cl47-st4260"></a>2.286,55
 
 <a id="izm-109-2025-cl47-st4261"></a>1,7
 
-<a id="izm-109-2025-cl47-st4262"></a>112,63
+<a id="izm-109-2025-cl47-st4262"></a>117,25
 
 <a id="izm-109-2025-cl47-st4263"></a>4,2
 
-<a id="izm-109-2025-cl47-st4264"></a>501,78
+<a id="izm-109-2025-cl47-st4264"></a>522,35
 
 <a id="izm-109-2025-cl47-st4265"></a>6,7
 
-<a id="izm-109-2025-cl47-st4266"></a>1.211,74
+<a id="izm-109-2025-cl47-st4266"></a>1.261,42
 
 <a id="izm-109-2025-cl47-st4267"></a>9,2
 
-<a id="izm-109-2025-cl47-st4268"></a>2.244,21
+<a id="izm-109-2025-cl47-st4268"></a>2.336,22
 
 <a id="izm-109-2025-cl47-st4269"></a>1,8
 
-<a id="izm-109-2025-cl47-st4270"></a>123,19
+<a id="izm-109-2025-cl47-st4270"></a>128,24
 
 <a id="izm-109-2025-cl47-st4271"></a>4,3
 
-<a id="izm-109-2025-cl47-st4272"></a>523,95
+<a id="izm-109-2025-cl47-st4272"></a>545,43
 
 <a id="izm-109-2025-cl47-st4273"></a>6,8
 
-<a id="izm-109-2025-cl47-st4274"></a>1.247,59
+<a id="izm-109-2025-cl47-st4274"></a>1.298,74
 
 <a id="izm-109-2025-cl47-st4275"></a>9,3
 
-<a id="izm-109-2025-cl47-st4276"></a>2.292,07
+<a id="izm-109-2025-cl47-st4276"></a>2.386,04
 
 <a id="izm-109-2025-cl47-st4277"></a>1,9
 
-<a id="izm-109-2025-cl47-st4278"></a>133,12
+<a id="izm-109-2025-cl47-st4278"></a>138,58
 
 <a id="izm-109-2025-cl47-st4279"></a>4,4
 
-<a id="izm-109-2025-cl47-st4280"></a>546,14
+<a id="izm-109-2025-cl47-st4280"></a>568,53
 
 <a id="izm-109-2025-cl47-st4281"></a>6,9
 
-<a id="izm-109-2025-cl47-st4282"></a>1.283,41
+<a id="izm-109-2025-cl47-st4282"></a>1.336,03
 
 <a id="izm-109-2025-cl47-st4283"></a>9,4
 
-<a id="izm-109-2025-cl47-st4284"></a>2.339,84
+<a id="izm-109-2025-cl47-st4284"></a>2.435,77
 
 <a id="izm-109-2025-cl47-st4285"></a>2
 
-<a id="izm-109-2025-cl47-st4286"></a>143,37
+<a id="izm-109-2025-cl47-st4286"></a>149,25
 
 <a id="izm-109-2025-cl47-st4287"></a>4,5
 
-<a id="izm-109-2025-cl47-st4288"></a>634,09
+<a id="izm-109-2025-cl47-st4288"></a>660,09
 
 <a id="izm-109-2025-cl47-st4289"></a>7
 
-<a id="izm-109-2025-cl47-st4290"></a>1.319,25
+<a id="izm-109-2025-cl47-st4290"></a>1.373,34
 
 <a id="izm-109-2025-cl47-st4291"></a>9,5
 
-<a id="izm-109-2025-cl47-st4292"></a>2.389,35
+<a id="izm-109-2025-cl47-st4292"></a>2.487,31
 
 <a id="izm-109-2025-cl47-st4293"></a>2,1
 
-<a id="izm-109-2025-cl47-st4294"></a>153,59
+<a id="izm-109-2025-cl47-st4294"></a>159,89
 
 <a id="izm-109-2025-cl47-st4295"></a>4,6
 
-<a id="izm-109-2025-cl47-st4296"></a>593,92
+<a id="izm-109-2025-cl47-st4296"></a>618,27
 
 <a id="izm-109-2025-cl47-st4297"></a>7,1
 
-<a id="izm-109-2025-cl47-st4298"></a>1.355,09
+<a id="izm-109-2025-cl47-st4298"></a>1.410,65
 
 <a id="izm-109-2025-cl47-st4299"></a>9,6
 
-<a id="izm-109-2025-cl47-st4300"></a>2.438,85
+<a id="izm-109-2025-cl47-st4300"></a>2.538,84
 
 <a id="izm-109-2025-cl47-st4301"></a>2,2
 
-<a id="izm-109-2025-cl47-st4302"></a>165,54
+<a id="izm-109-2025-cl47-st4302"></a>172,33
 
 <a id="izm-109-2025-cl47-st4303"></a>4,7
 
-<a id="izm-109-2025-cl47-st4304"></a>617,83
+<a id="izm-109-2025-cl47-st4304"></a>643,16
 
 <a id="izm-109-2025-cl47-st4305"></a>7,2
 
-<a id="izm-109-2025-cl47-st4306"></a>1.392,64
+<a id="izm-109-2025-cl47-st4306"></a>1.449,74
 
 <a id="izm-109-2025-cl47-st4307"></a>9,7
 
-<a id="izm-109-2025-cl47-st4308"></a>2.488,32
+<a id="izm-109-2025-cl47-st4308"></a>2.590,34
 
 <a id="izm-109-2025-cl47-st4309"></a>2,3
 
-<a id="izm-109-2025-cl47-st4310"></a>177,49
+<a id="izm-109-2025-cl47-st4310"></a>184,77
 
 <a id="izm-109-2025-cl47-st4311"></a>4,8
 
-<a id="izm-109-2025-cl47-st4312"></a>643,41
+<a id="izm-109-2025-cl47-st4312"></a>669,79
 
 <a id="izm-109-2025-cl47-st4313"></a>7,3
 
-<a id="izm-109-2025-cl47-st4314"></a>1.430,20
+<a id="izm-109-2025-cl47-st4314"></a>1.488,84
 
 <a id="izm-109-2025-cl47-st4315"></a>9,8
 
-<a id="izm-109-2025-cl47-st4316"></a>2.539,53
+<a id="izm-109-2025-cl47-st4316"></a>2.643,65
 
 <a id="izm-109-2025-cl47-st4317"></a>2,4
 
-<a id="izm-109-2025-cl47-st4318"></a>189,48
+<a id="izm-109-2025-cl47-st4318"></a>197,77
 
 <a id="izm-109-2025-cl47-st4319"></a>4,9
 
-<a id="izm-109-2025-cl47-st4320"></a>668,90
+<a id="izm-109-2025-cl47-st4320"></a>696,32
 
 <a id="izm-109-2025-cl47-st4321"></a>7,4
 
-<a id="izm-109-2025-cl47-st4322"></a>1.469,45
+<a id="izm-109-2025-cl47-st4322"></a>1.529,70
 
 <a id="izm-109-2025-cl47-st4323"></a>9,9
 
-<a id="izm-109-2025-cl47-st4324"></a>2.590,75
+<a id="izm-109-2025-cl47-st4324"></a>2.696,97
 
 <a id="izm-109-2025-cl47-st4325"></a>2,5
 
-<a id="izm-109-2025-cl47-st4326"></a>203,1
+<a id="izm-109-2025-cl47-st4326"></a>211,43
 
 <a id="izm-109-2025-cl47-st4327"></a>5
 
-<a id="izm-109-2025-cl47-st4328"></a>694,62
+<a id="izm-109-2025-cl47-st4328"></a>723,10
 
 <a id="izm-109-2025-cl47-st4329"></a>7,5
 
-<a id="izm-109-2025-cl47-st4330"></a>1.506,99
+<a id="izm-109-2025-cl47-st4330"></a>1.568,78
 
 <a id="izm-109-2025-cl47-st4331"></a>10
 
-<a id="izm-109-2025-cl47-st4332"></a>2.641,96
+<a id="izm-109-2025-cl47-st4332"></a>2.750,28
 
 <a id="izm-109-2025-cl47-st4333"></a>Napomene:
 
@@ -12092,7 +12096,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4339"></a>Naknada za vozila ili priključna vozila za koja se izdaje vremenska dozvola
 
-<a id="izm-109-2025-cl47-st4340"></a>66.818
+<a id="izm-109-2025-cl47-st4340"></a>69.558
 
 <a id="izm-109-2025-cl47-st4341"></a>Tabela 8. Visina naknade za postavljanje reklamnih tabli, reklamnih panoa, uređaja za slikovno ili zvučno obaveštavanje ili oglašavanje
 
@@ -12104,7 +12108,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4345"></a>m²
 
-<a id="izm-109-2025-cl47-st4346"></a>6.074,40
+<a id="izm-109-2025-cl47-st4346"></a>6.323,45
 
 <a id="izm-109-2025-cl47-st4347"></a>Tabela 9. Visina minimalne naknade za postavljanje sredstava za oglašavanje pored odnosno na ulicama i opštinskim putevima, odnosno na drugom zemljištu koje koristi upravljač ulice ili opštinskog puta u skladu sa propisima
 
@@ -12114,7 +12118,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4350"></a>dnevno/m²
 
-<a id="izm-109-2025-cl47-st4351"></a>20,65
+<a id="izm-109-2025-cl47-st4351"></a>21,50
 
 <a id="izm-109-2025-cl47-st4352"></a>Tabela 10. Visina naknade za putarinu
 
@@ -12138,7 +12142,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4362"></a>km
 
-<a id="izm-109-2025-cl47-st4363"></a>5,4274
+<a id="izm-109-2025-cl47-st4363"></a>5,6065
 
 <a id="izm-109-2025-cl47-st4364"></a>-
 
@@ -12148,7 +12152,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4367"></a>km
 
-<a id="izm-109-2025-cl47-st4368"></a>2,7136
+<a id="izm-109-2025-cl47-st4368"></a>2,8031
 
 <a id="izm-109-2025-cl47-st4369"></a>-
 
@@ -12158,7 +12162,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4372"></a>km
 
-<a id="izm-109-2025-cl47-st4373"></a>8,141
+<a id="izm-109-2025-cl47-st4373"></a>8,4096
 
 <a id="izm-109-2025-cl47-st4374"></a>-
 
@@ -12168,7 +12172,7 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4377"></a>km
 
-<a id="izm-109-2025-cl47-st4378"></a>16,2821
+<a id="izm-109-2025-cl47-st4378"></a>16,8194
 
 <a id="izm-109-2025-cl47-st4379"></a>-
 
@@ -12178,11 +12182,11 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4382"></a>km
 
-<a id="izm-109-2025-cl47-st4383"></a>32,5644
+<a id="izm-109-2025-cl47-st4383"></a>33,6390
 
-<a id="izm-109-2025-cl47-st4384"></a>29,3079
+<a id="izm-109-2025-cl47-st4384"></a>30,2751
 
-<a id="izm-109-2025-cl47-st4385"></a>26,0515
+<a id="izm-109-2025-cl47-st4385"></a>26,9112
 
 <a id="izm-109-2025-cl47-st4386"></a>Tabela 11. Visina godišnje naknade za korišćenje delova putnog zemljišta i drugog zemljišta koje koristi upravljač državnog puta, pored državnih puteva I i II reda, a koje obveznik naknade koristi za pristup i izgradnju objekta, osim fizičkog lica koje zemljište koristi za sopstvene potrebe
 
@@ -12194,2160 +12198,2164 @@ o naknadama za korišćenje javnih dobara
 
 <a id="izm-109-2025-cl47-st4390"></a>I A reda
 
-<a id="izm-109-2025-cl47-st4391"></a>1.180,64
+<a id="izm-109-2025-cl47-st4391"></a>1.219,60
 
 <a id="izm-109-2025-cl47-st4392"></a>IM reda
 
-<a id="izm-109-2025-cl47-st4393"></a>1.019,75
+<a id="izm-109-2025-cl47-st4393"></a>1.053,40
 
 <a id="izm-109-2025-cl47-st4394"></a>I B reda
 
-<a id="izm-109-2025-cl47-st4395"></a>944,51
+<a id="izm-109-2025-cl47-st4395"></a>975,68
 
 <a id="izm-109-2025-cl47-st4396"></a>II A reda
 
-<a id="izm-109-2025-cl47-st4397"></a>708,38
+<a id="izm-109-2025-cl47-st4397"></a>731,76
 
 <a id="izm-109-2025-cl47-st4398"></a>II B reda
 
-<a id="izm-109-2025-cl47-st4399"></a>472,26
+<a id="izm-109-2025-cl47-st4399"></a>487,84
 
-<a id="izm-109-2025-cl47-st4400"></a>Tabela 11.1 Iznos najviše godišnje naknade za korišćenje delova putnog zemljišta i drugog zemljišta koje koristi upravljač državnog puta, pored državnih puteva I i II reda, a koje obveznik naknade koristi za pristup i izgradnju objekta, osim fizičkog lica koje zemljište koristi za sopstvene potrebe
+<a id="izm-109-2025-cl47-st4400"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st4401"></a>Državni put
+<a id="izm-109-2025-cl47-st4401"></a>Tabela 11.1 Iznos najviše godišnje naknade za korišćenje delova putnog zemljišta i drugog zemljišta koje koristi upravljač državnog puta, pored državnih puteva I i II reda, a koje obveznik naknade koristi za pristup i izgradnju objekta, osim fizičkog lica koje zemljište koristi za sopstvene potrebe
 
-<a id="izm-109-2025-cl47-st4402"></a>Visina najviše godišnje naknade u RSD
+<a id="izm-109-2025-cl47-st4402"></a>Državni put
 
-<a id="izm-109-2025-cl47-st4403"></a>I A reda
+<a id="izm-109-2025-cl47-st4403"></a>Visina najviše godišnje naknade u RSD
 
-<a id="izm-109-2025-cl47-st4404"></a>1.416.771,17
+<a id="izm-109-2025-cl47-st4404"></a>I A reda
 
-<a id="izm-109-2025-cl47-st4405"></a>IM reda
+<a id="izm-109-2025-cl47-st4405"></a>1.463.524,62
 
-<a id="izm-109-2025-cl47-st4406"></a>1.019.748,92
+<a id="izm-109-2025-cl47-st4406"></a>IM reda
 
-<a id="izm-109-2025-cl47-st4407"></a>I B reda
+<a id="izm-109-2025-cl47-st4407"></a>1.053.400,63
 
-<a id="izm-109-2025-cl47-st4408"></a>708.385,59
+<a id="izm-109-2025-cl47-st4408"></a>I B reda
 
-<a id="izm-109-2025-cl47-st4409"></a>II A reda
+<a id="izm-109-2025-cl47-st4409"></a>731.762,31
 
-<a id="izm-109-2025-cl47-st4410"></a>354.192,80
+<a id="izm-109-2025-cl47-st4410"></a>II A reda
 
-<a id="izm-109-2025-cl47-st4411"></a>II B reda
+<a id="izm-109-2025-cl47-st4411"></a>365.881,16
 
-<a id="izm-109-2025-cl47-st4412"></a>188.902,83
+<a id="izm-109-2025-cl47-st4412"></a>II B reda
 
-<a id="izm-109-2025-cl47-st4413"></a>Tabela 12. Najviši iznos naknade za korišćenje delova putnog zemljišta i drugog zemljišta koje koristi upravljač opštinskog puta i ulice
+<a id="izm-109-2025-cl47-st4413"></a>195.136,62
 
-<a id="izm-109-2025-cl47-st4414"></a>Površina korišćenog putnog zemljišta
+<a id="izm-109-2025-cl47-st4414"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st4415"></a>Najviši iznos naknade (dinara/m² korišćenog putnog zemljišta)
+<a id="izm-109-2025-cl47-st4415"></a>Tabela 12. Najviši iznos naknade za korišćenje delova putnog zemljišta i drugog zemljišta koje koristi upravljač opštinskog puta i ulice
 
-<a id="izm-109-2025-cl47-st4416"></a>Opštinski put
+<a id="izm-109-2025-cl47-st4416"></a>Površina korišćenog putnog zemljišta
 
-<a id="izm-109-2025-cl47-st4417"></a>Ulica kojom se kreće javni gradski prevoz
+<a id="izm-109-2025-cl47-st4417"></a>Najviši iznos naknade (dinara/m² korišćenog putnog zemljišta)
 
-<a id="izm-109-2025-cl47-st4418"></a>Ulica kojom se ne kreće javni gradski prevoz
+<a id="izm-109-2025-cl47-st4418"></a>Opštinski put
 
-<a id="izm-109-2025-cl47-st4419"></a>1
+<a id="izm-109-2025-cl47-st4419"></a>Ulica kojom se kreće javni gradski prevoz
 
-<a id="izm-109-2025-cl47-st4420"></a>do 50 m²
+<a id="izm-109-2025-cl47-st4420"></a>Ulica kojom se ne kreće javni gradski prevoz
 
-<a id="izm-109-2025-cl47-st4421"></a>1.214,88
+<a id="izm-109-2025-cl47-st4421"></a>1
 
-<a id="izm-109-2025-cl47-st4422"></a>1.214,88
+<a id="izm-109-2025-cl47-st4422"></a>do 50 m²
 
-<a id="izm-109-2025-cl47-st4423"></a>485,96
+<a id="izm-109-2025-cl47-st4423"></a>1.264,69
 
-<a id="izm-109-2025-cl47-st4424"></a>2
+<a id="izm-109-2025-cl47-st4424"></a>1.264,69
 
-<a id="izm-109-2025-cl47-st4425"></a>51–250 m²
+<a id="izm-109-2025-cl47-st4425"></a>505,88
 
-<a id="izm-109-2025-cl47-st4426"></a>728,92
+<a id="izm-109-2025-cl47-st4426"></a>2
 
-<a id="izm-109-2025-cl47-st4427"></a>728,92
+<a id="izm-109-2025-cl47-st4427"></a>51–250 m²
 
-<a id="izm-109-2025-cl47-st4428"></a>291,57
+<a id="izm-109-2025-cl47-st4428"></a>758,81
 
-<a id="izm-109-2025-cl47-st4429"></a>3
+<a id="izm-109-2025-cl47-st4429"></a>758,81
 
-<a id="izm-109-2025-cl47-st4430"></a>251–500 m²
+<a id="izm-109-2025-cl47-st4430"></a>303,52
 
-<a id="izm-109-2025-cl47-st4431"></a>364,46
+<a id="izm-109-2025-cl47-st4431"></a>3
 
-<a id="izm-109-2025-cl47-st4432"></a>364,46
+<a id="izm-109-2025-cl47-st4432"></a>251–500 m²
 
-<a id="izm-109-2025-cl47-st4433"></a>145,78
+<a id="izm-109-2025-cl47-st4433"></a>379,40
 
-<a id="izm-109-2025-cl47-st4434"></a>4
+<a id="izm-109-2025-cl47-st4434"></a>379,40
 
-<a id="izm-109-2025-cl47-st4435"></a>preko 500 m²
+<a id="izm-109-2025-cl47-st4435"></a>151,76
 
-<a id="izm-109-2025-cl47-st4436"></a>182,24
+<a id="izm-109-2025-cl47-st4436"></a>4
 
-<a id="izm-109-2025-cl47-st4437"></a>182,24
+<a id="izm-109-2025-cl47-st4437"></a>preko 500 m²
 
-<a id="izm-109-2025-cl47-st4438"></a>72,89
+<a id="izm-109-2025-cl47-st4438"></a>189,71
 
-<a id="izm-109-2025-cl47-st4439"></a>Tabela 13. Koeficijent za utvrđivanje naknade za upotrebu državnog puta za vozila registrovana u inostranstvu
+<a id="izm-109-2025-cl47-st4439"></a>189,71
 
-<a id="izm-109-2025-cl47-st4440"></a>Tip vozila
+<a id="izm-109-2025-cl47-st4440"></a>75,88
 
-<a id="izm-109-2025-cl47-st4441"></a>Osnovica
+<a id="izm-109-2025-cl47-st4441"></a>Tabela 13. Koeficijent za utvrđivanje naknade za upotrebu državnog puta za vozila registrovana u inostranstvu
 
-<a id="izm-109-2025-cl47-st4442"></a>Visina naknakde
+<a id="izm-109-2025-cl47-st4442"></a>Tip vozila
 
-<a id="izm-109-2025-cl47-st4443"></a>(EUR)
+<a id="izm-109-2025-cl47-st4443"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st4444"></a>Teretno vozilo
+<a id="izm-109-2025-cl47-st4444"></a>Visina naknakde
 
-<a id="izm-109-2025-cl47-st4445"></a>Bruto-tonski kilometar
+<a id="izm-109-2025-cl47-st4445"></a>(EUR)
 
-<a id="izm-109-2025-cl47-st4446"></a>0,0027
+<a id="izm-109-2025-cl47-st4446"></a>Teretno vozilo
 
-<a id="izm-109-2025-cl47-st4447"></a>Priključno vozilo
+<a id="izm-109-2025-cl47-st4447"></a>Bruto-tonski kilometar
 
-<a id="izm-109-2025-cl47-st4448"></a>Bruto-tonski kilometar
+<a id="izm-109-2025-cl47-st4448"></a>0,0027
 
-<a id="izm-109-2025-cl47-st4449"></a>0,0027
+<a id="izm-109-2025-cl47-st4449"></a>Priključno vozilo
 
-<a id="izm-109-2025-cl47-st4450"></a>Autobus sa najviše 23 mesta za sedenje
+<a id="izm-109-2025-cl47-st4450"></a>Bruto-tonski kilometar
 
-<a id="izm-109-2025-cl47-st4451"></a>Vozilo-kilometar
+<a id="izm-109-2025-cl47-st4451"></a>0,0027
 
-<a id="izm-109-2025-cl47-st4452"></a>0,0286
+<a id="izm-109-2025-cl47-st4452"></a>Autobus sa najviše 23 mesta za sedenje
 
-<a id="izm-109-2025-cl47-st4453"></a>Autobus sa više od 23 mesta za sedenje
+<a id="izm-109-2025-cl47-st4453"></a>Vozilo-kilometar
 
-<a id="izm-109-2025-cl47-st4454"></a>Vozilo-kilometar
+<a id="izm-109-2025-cl47-st4454"></a>0,0286
 
-<a id="izm-109-2025-cl47-st4455"></a>0,0366
+<a id="izm-109-2025-cl47-st4455"></a>Autobus sa više od 23 mesta za sedenje
 
-<a id="izm-109-2025-cl47-st4456"></a>Tabela 14. Visina naknade za postavljanje vodovoda, kanalizacije, električnih vodova, elektronske komunikacione mreže i sl. na državnom putu
+<a id="izm-109-2025-cl47-st4456"></a>Vozilo-kilometar
 
-<a id="izm-109-2025-cl47-st4457"></a>Instalacije
+<a id="izm-109-2025-cl47-st4457"></a>0,0366
 
-<a id="izm-109-2025-cl47-st4458"></a>cena u dinarima po metru postavljenih instalacija prečnika do 0,01 metara*
+<a id="izm-109-2025-cl47-st4458"></a>Tabela 14. Visina naknade za postavljanje vodovoda, kanalizacije, električnih vodova, elektronske komunikacione mreže i sl. na državnom putu
 
-<a id="izm-109-2025-cl47-st4459"></a>optički kablovi
+<a id="izm-109-2025-cl47-st4459"></a>Instalacije
 
-<a id="izm-109-2025-cl47-st4460"></a>60,74 din/m2
+<a id="izm-109-2025-cl47-st4460"></a>cena u dinarima po metru postavljenih instalacija prečnika do 0,01 metara*
 
-<a id="izm-109-2025-cl47-st4461"></a>elektro, gasne i toplovodne1
+<a id="izm-109-2025-cl47-st4461"></a>optički kablovi
 
-<a id="izm-109-2025-cl47-st4462"></a>36,46 din/m2
+<a id="izm-109-2025-cl47-st4462"></a>63,23 din/m2
 
-<a id="izm-109-2025-cl47-st4463"></a>vodovod i kanalizacija
+<a id="izm-109-2025-cl47-st4463"></a>elektro, gasne i toplovodne1
 
-<a id="izm-109-2025-cl47-st4464"></a>24,29 din/m2
+<a id="izm-109-2025-cl47-st4464"></a>37,95 din/m2
 
-<a id="izm-109-2025-cl47-st4465"></a>* Za postavljanje instalacija pored, ispod ili iznad (ukrštaj) državnog puta plaća se naknada zavisno od vrste instalacije, po metru postavljenih instalacija prečnika (ili širine) do 0,01 metar, za instalacije većeg prečnika naknada se linearno uvećava srazmerno povećanju prečnika (ili širine).
+<a id="izm-109-2025-cl47-st4465"></a>vodovod i kanalizacija
 
-<a id="izm-109-2025-cl47-st4466"></a>1Službeni glasnik RS, broj 192/2023
+<a id="izm-109-2025-cl47-st4466"></a>25,29 din/m2
 
-<a id="izm-109-2025-cl47-st4467"></a>2Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st4467"></a>* Za postavljanje instalacija pored, ispod ili iznad (ukrštaj) državnog puta plaća se naknada zavisno od vrste instalacije, po metru postavljenih instalacija prečnika (ili širine) do 0,01 metar, za instalacije većeg prečnika naknada se linearno uvećava srazmerno povećanju prečnika (ili širine).
 
-<a id="izm-109-2025-cl47-st4468"></a>Tabela 15. Najviši iznos naknade za postavljanje vodovoda, kanalizacije, električnih vodova, elektronske komunikacione mreže i sl. na opštinskom putu i ulici
+<a id="izm-109-2025-cl47-st4468"></a>1Službeni glasnik RS, broj 192/2023
 
-<a id="izm-109-2025-cl47-st4469"></a>Instalacije
+<a id="izm-109-2025-cl47-st4469"></a>2Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st4470"></a>Najviši iznos naknade u dinarima po metru postavljenih instalacija prečnika do 0,01 metar*
+<a id="izm-109-2025-cl47-st4470"></a>Tabela 15. Najviši iznos naknade za postavljanje vodovoda, kanalizacije, električnih vodova, elektronske komunikacione mreže i sl. na opštinskom putu i ulici
 
-<a id="izm-109-2025-cl47-st4471"></a>optički kablovi
+<a id="izm-109-2025-cl47-st4471"></a>Instalacije
 
-<a id="izm-109-2025-cl47-st4472"></a>60,74 din/m1
+<a id="izm-109-2025-cl47-st4472"></a>Najviši iznos naknade u dinarima po metru postavljenih instalacija prečnika do 0,01 metar*
 
-<a id="izm-109-2025-cl47-st4473"></a>elektro i gasne
+<a id="izm-109-2025-cl47-st4473"></a>optički kablovi
 
-<a id="izm-109-2025-cl47-st4474"></a>36,46 din/m1
+<a id="izm-109-2025-cl47-st4474"></a>63,23 din/m1
 
-<a id="izm-109-2025-cl47-st4475"></a>vodovod i kanalizacija
+<a id="izm-109-2025-cl47-st4475"></a>elektro i gasne
 
-<a id="izm-109-2025-cl47-st4476"></a>24,29 din/m1
+<a id="izm-109-2025-cl47-st4476"></a>37,95 din/m1
 
-<a id="izm-109-2025-cl47-st4477"></a>* Za postavljanje instalacija pored, ispod ili iznad (ukrštaj) opštinskog puta i ulice plaća se naknada zavisno od vrste instalacije, po metru postavljenih instalacija prečnika (ili širine) do 0,01 metar, za instalacije većeg prečnika naknada se linearno uvećava srazmerno povećanju prečnika (ili širine).
+<a id="izm-109-2025-cl47-st4477"></a>vodovod i kanalizacija
 
-<a id="izm-109-2025-cl47-st4478"></a>1Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st4478"></a>25,29 din/m1
 
-<a id="izm-109-2025-cl47-st4479"></a>Prilog 11
+<a id="izm-109-2025-cl47-st4479"></a>* Za postavljanje instalacija pored, ispod ili iznad (ukrštaj) opštinskog puta i ulice plaća se naknada zavisno od vrste instalacije, po metru postavljenih instalacija prečnika (ili širine) do 0,01 metar, za instalacije većeg prečnika naknada se linearno uvećava srazmerno povećanju prečnika (ili širine).
 
-<a id="izm-109-2025-cl47-st4480"></a>Tabela 1. Visina naknade za priključenje industrijskog koloseka na javnu železničku infrastrukturu
+<a id="izm-109-2025-cl47-st4480"></a>1Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st4481"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st4481"></a>Prilog 11
 
-<a id="izm-109-2025-cl47-st4482"></a>Visina naknade
+<a id="izm-109-2025-cl47-st4482"></a>Tabela 1. Visina naknade za priključenje industrijskog koloseka na javnu železničku infrastrukturu
 
-<a id="izm-109-2025-cl47-st4483"></a>(RSD)
+<a id="izm-109-2025-cl47-st4483"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st4484"></a>priključenje industrijskog koloseka na javnu železničku infrastrukturu
+<a id="izm-109-2025-cl47-st4484"></a>Visina naknade
 
-<a id="izm-109-2025-cl47-st4485"></a>29.157,15
+<a id="izm-109-2025-cl47-st4485"></a>(RSD)
 
-<a id="izm-109-2025-cl47-st4486"></a>Tabela 2. Visina naknade za korišćenje poslovnog i reklamnog prostora
+<a id="izm-109-2025-cl47-st4486"></a>priključenje industrijskog koloseka na javnu železničku infrastrukturu
 
-<a id="izm-109-2025-cl47-st4487"></a>Predmet naknade
+<a id="izm-109-2025-cl47-st4487"></a>30.352,59
 
-<a id="izm-109-2025-cl47-st4488"></a>Minimalna početna cena (RSD/m² mesečno)
+<a id="izm-109-2025-cl47-st4488"></a>Tabela 2. Visina naknade za korišćenje poslovnog i reklamnog prostora
 
-<a id="izm-109-2025-cl47-st4489"></a>Poslovni prostor
+<a id="izm-109-2025-cl47-st4489"></a>Predmet naknade
 
-<a id="izm-109-2025-cl47-st4490"></a>Kancelarijski prostor
+<a id="izm-109-2025-cl47-st4490"></a>Minimalna početna cena (RSD/m² mesečno)
 
-<a id="izm-109-2025-cl47-st4491"></a>Magacinski prostor i vage
+<a id="izm-109-2025-cl47-st4491"></a>Poslovni prostor
 
-<a id="izm-109-2025-cl47-st4492"></a>Nadstrešnice
+<a id="izm-109-2025-cl47-st4492"></a>Kancelarijski prostor
 
-<a id="izm-109-2025-cl47-st4493"></a>Zona I
+<a id="izm-109-2025-cl47-st4493"></a>Magacinski prostor i vage
 
-<a id="izm-109-2025-cl47-st4494"></a>Zona II
+<a id="izm-109-2025-cl47-st4494"></a>Nadstrešnice
 
-<a id="izm-109-2025-cl47-st4495"></a>Zona III
+<a id="izm-109-2025-cl47-st4495"></a>Zona I
 
-<a id="izm-109-2025-cl47-st4496"></a>Lokacija
+<a id="izm-109-2025-cl47-st4496"></a>Zona II
 
-<a id="izm-109-2025-cl47-st4497"></a>1.
+<a id="izm-109-2025-cl47-st4497"></a>Zona III
 
-<a id="izm-109-2025-cl47-st4498"></a>Beograd Centar i u gradu, Vukov spomenik i Novi Beograd
+<a id="izm-109-2025-cl47-st4498"></a>Lokacija
 
-<a id="izm-109-2025-cl47-st4499"></a>1.230,63
+<a id="izm-109-2025-cl47-st4499"></a>1.
 
-<a id="izm-109-2025-cl47-st4500"></a>507,11
+<a id="izm-109-2025-cl47-st4500"></a>Beograd Centar i u gradu, Vukov spomenik i Novi Beograd
 
-<a id="izm-109-2025-cl47-st4501"></a>306,01
+<a id="izm-109-2025-cl47-st4501"></a>1.281,09
 
-<a id="izm-109-2025-cl47-st4502"></a>2.
+<a id="izm-109-2025-cl47-st4502"></a>527,90
 
-<a id="izm-109-2025-cl47-st4503"></a>Novi Sad putnička i prostor u gradu
+<a id="izm-109-2025-cl47-st4503"></a>318,56
 
-<a id="izm-109-2025-cl47-st4504"></a>1.086,36
+<a id="izm-109-2025-cl47-st4504"></a>2.
 
-<a id="izm-109-2025-cl47-st4505"></a>289,62
+<a id="izm-109-2025-cl47-st4505"></a>Novi Sad putnička i prostor u gradu
 
-<a id="izm-109-2025-cl47-st4506"></a>174,87
+<a id="izm-109-2025-cl47-st4506"></a>1.130,9
 
-<a id="izm-109-2025-cl47-st4507"></a>3.
+<a id="izm-109-2025-cl47-st4507"></a>301,49
 
-<a id="izm-109-2025-cl47-st4508"></a>Beograd Dunav, Beograd Donji grad, Beograd Ranžirna, Karađorđev park, Pančevački most, Topčider, Rakovica, Zemun, Mokra Gora
+<a id="izm-109-2025-cl47-st4508"></a>182,04
 
-<a id="izm-109-2025-cl47-st4509"></a>724,6
+<a id="izm-109-2025-cl47-st4509"></a>3.
 
-<a id="izm-109-2025-cl47-st4510"></a>260,12
+<a id="izm-109-2025-cl47-st4510"></a>Beograd Dunav, Beograd Donji grad, Beograd Ranžirna, Karađorđev park, Pančevački most, Topčider, Rakovica, Zemun, Mokra Gora
 
-<a id="izm-109-2025-cl47-st4511"></a>156,28
+<a id="izm-109-2025-cl47-st4511"></a>754,31
 
-<a id="izm-109-2025-cl47-st4512"></a>4.
+<a id="izm-109-2025-cl47-st4512"></a>270,78
 
-<a id="izm-109-2025-cl47-st4513"></a>Novi Sad (ostali prostor) i Ruma (u gradu)
+<a id="izm-109-2025-cl47-st4513"></a>162,69
 
-<a id="izm-109-2025-cl47-st4514"></a>585,8
+<a id="izm-109-2025-cl47-st4514"></a>4.
 
-<a id="izm-109-2025-cl47-st4515"></a>221,86
+<a id="izm-109-2025-cl47-st4515"></a>Novi Sad (ostali prostor) i Ruma (u gradu)
 
-<a id="izm-109-2025-cl47-st4516"></a>133,34
+<a id="izm-109-2025-cl47-st4516"></a>609,82
 
-<a id="izm-109-2025-cl47-st4517"></a>5.
+<a id="izm-109-2025-cl47-st4517"></a>230,96
 
-<a id="izm-109-2025-cl47-st4518"></a>Niš (glavna stanica)
+<a id="izm-109-2025-cl47-st4518"></a>138,81
 
-<a id="izm-109-2025-cl47-st4519"></a>504,93
+<a id="izm-109-2025-cl47-st4519"></a>5.
 
-<a id="izm-109-2025-cl47-st4520"></a>205,47
+<a id="izm-109-2025-cl47-st4520"></a>Niš (glavna stanica)
 
-<a id="izm-109-2025-cl47-st4521"></a>109,29
+<a id="izm-109-2025-cl47-st4521"></a>525,63
 
-<a id="izm-109-2025-cl47-st4522"></a>6.
+<a id="izm-109-2025-cl47-st4522"></a>213,89
 
-<a id="izm-109-2025-cl47-st4523"></a>Niš (ostali prostor), Novi Sad ranžirna, Subotica (glavna stanica)
+<a id="izm-109-2025-cl47-st4523"></a>113,77
 
-<a id="izm-109-2025-cl47-st4524"></a>415,3
+<a id="izm-109-2025-cl47-st4524"></a>6.
 
-<a id="izm-109-2025-cl47-st4525"></a>163,94
+<a id="izm-109-2025-cl47-st4525"></a>Niš (ostali prostor), Novi Sad ranžirna, Subotica (glavna stanica)
 
-<a id="izm-109-2025-cl47-st4526"></a>104,93
+<a id="izm-109-2025-cl47-st4526"></a>432,33
 
-<a id="izm-109-2025-cl47-st4527"></a>7.
+<a id="izm-109-2025-cl47-st4527"></a>170,66
 
-<a id="izm-109-2025-cl47-st4528"></a>Kraljevo, Užice, Kruševac, Leskovac, Čačak, Pančevo, Valjevo, Bjeljina, Šabac, Kragujevac i Subotica (ostali prostor)
+<a id="izm-109-2025-cl47-st4528"></a>109,23
 
-<a id="izm-109-2025-cl47-st4529"></a>338,81
+<a id="izm-109-2025-cl47-st4529"></a>7.
 
-<a id="izm-109-2025-cl47-st4530"></a>98,36
+<a id="izm-109-2025-cl47-st4530"></a>Kraljevo, Užice, Kruševac, Leskovac, Čačak, Pančevo, Valjevo, Bjeljina, Šabac, Kragujevac i Subotica (ostali prostor)
 
-<a id="izm-109-2025-cl47-st4531"></a>65,58
+<a id="izm-109-2025-cl47-st4531"></a>352,7
 
-<a id="izm-109-2025-cl47-st4532"></a>8.
+<a id="izm-109-2025-cl47-st4532"></a>102,39
 
-<a id="izm-109-2025-cl47-st4533"></a>Zaječar, Vršac, Požarevac, Zrenjanin, Crveni Krst, Resnik, Mladenovac, Požega, Paraćin, Jagodina, Negotin, Batajnica, Užice teretna, Aranđelovac
+<a id="izm-109-2025-cl47-st4533"></a>68,27
 
-<a id="izm-109-2025-cl47-st4534"></a>327,87
+<a id="izm-109-2025-cl47-st4534"></a>8.
 
-<a id="izm-109-2025-cl47-st4535"></a>84,15
+<a id="izm-109-2025-cl47-st4535"></a>Zaječar, Vršac, Požarevac, Zrenjanin, Crveni Krst, Resnik, Mladenovac, Požega, Paraćin, Jagodina, Negotin, Batajnica, Užice teretna, Aranđelovac
 
-<a id="izm-109-2025-cl47-st4536"></a>60,11
+<a id="izm-109-2025-cl47-st4536"></a>341,31
 
-<a id="izm-109-2025-cl47-st4537"></a>9.
+<a id="izm-109-2025-cl47-st4537"></a>87,60
 
-<a id="izm-109-2025-cl47-st4538"></a>Smederevska Palanka, Lajkovac, Sombor, Kikinda, Horgoš, Sremska Mitrovica, Šid, Vranje, Zrenjanin teretna
+<a id="izm-109-2025-cl47-st4538"></a>62,57
 
-<a id="izm-109-2025-cl47-st4539"></a>306,01
+<a id="izm-109-2025-cl47-st4539"></a>9.
 
-<a id="izm-109-2025-cl47-st4540"></a>65,58
+<a id="izm-109-2025-cl47-st4540"></a>Smederevska Palanka, Lajkovac, Sombor, Kikinda, Horgoš, Sremska Mitrovica, Šid, Vranje, Zrenjanin teretna
 
-<a id="izm-109-2025-cl47-st4541"></a>52,46
+<a id="izm-109-2025-cl47-st4541"></a>318,56
 
-<a id="izm-109-2025-cl47-st4542"></a>10.
+<a id="izm-109-2025-cl47-st4542"></a>68,27
 
-<a id="izm-109-2025-cl47-st4543"></a>Bor, Velika Plana, Ćuprija, Smederevo, Raška, Prijepolje, Kučevo, Pirot, Mali Zvornik, Lazarevac, Loznica, Lapovo, Palić, Ristovac, Aleksinac, Zrenjanin fabrika, Svilajnac, Despotovac, Priboj, Boljevci, Vrnjačka banja, Surčin, Ostružnica, Ripanj
+<a id="izm-109-2025-cl47-st4543"></a>54,61
 
-<a id="izm-109-2025-cl47-st4544"></a>267,76
+<a id="izm-109-2025-cl47-st4544"></a>10.
 
-<a id="izm-109-2025-cl47-st4545"></a>60,11
+<a id="izm-109-2025-cl47-st4545"></a>Bor, Velika Plana, Ćuprija, Smederevo, Raška, Prijepolje, Kučevo, Pirot, Mali Zvornik, Lazarevac, Loznica, Lapovo, Palić, Ristovac, Aleksinac, Zrenjanin fabrika, Svilajnac, Despotovac, Priboj, Boljevci, Vrnjačka banja, Surčin, Ostružnica, Ripanj
 
-<a id="izm-109-2025-cl47-st4546"></a>44,81
+<a id="izm-109-2025-cl47-st4546"></a>278,74
 
-<a id="izm-109-2025-cl47-st4547"></a>11.
+<a id="izm-109-2025-cl47-st4547"></a>62,57
 
-<a id="izm-109-2025-cl47-st4548"></a>Senta, Bačka topola, Vreoci, Prokuplje, Stalać, Kuršumlija, Nova Pazova, Stara Pazova, Trstenik, Knjaževac, Dimitrovgrad, Petrovaradin, Stopanja, Kostolac, Grošnica, Kraljevo (ostale stanice), Zaječar (ostale stanice), Paraćin (ostale stanice), Vrbas i Ruma (ostalo)
+<a id="izm-109-2025-cl47-st4548"></a>46,65
 
-<a id="izm-109-2025-cl47-st4549"></a>196,72
+<a id="izm-109-2025-cl47-st4549"></a>11.
 
-<a id="izm-109-2025-cl47-st4550"></a>49,19
+<a id="izm-109-2025-cl47-st4550"></a>Senta, Bačka topola, Vreoci, Prokuplje, Stalać, Kuršumlija, Nova Pazova, Stara Pazova, Trstenik, Knjaževac, Dimitrovgrad, Petrovaradin, Stopanja, Kostolac, Grošnica, Kraljevo (ostale stanice), Zaječar (ostale stanice), Paraćin (ostale stanice), Vrbas i Ruma (ostalo)
 
-<a id="izm-109-2025-cl47-st4551"></a>39,34
+<a id="izm-109-2025-cl47-st4551"></a>204,79
 
-<a id="izm-109-2025-cl47-st4552"></a>12.
+<a id="izm-109-2025-cl47-st4552"></a>51,21
 
-<a id="izm-109-2025-cl47-st4553"></a>Majdanpek, Ušće, Inđija, Doljevac, Kosjerić, Sremski Karlovci, Preševo, Svrljig, Mala Krsna, Radinac, Banja Koviljača, Bečej, Bujanovac, Vladičin Han, Rimski Šančevi, Užice (ostale stanice), Bačka Palanka, Koševi
+<a id="izm-109-2025-cl47-st4553"></a>40,95
 
-<a id="izm-109-2025-cl47-st4554"></a>120,22
+<a id="izm-109-2025-cl47-st4554"></a>12.
 
-<a id="izm-109-2025-cl47-st4555"></a>38,26
+<a id="izm-109-2025-cl47-st4555"></a>Majdanpek, Ušće, Inđija, Doljevac, Kosjerić, Sremski Karlovci, Preševo, Svrljig, Mala Krsna, Radinac, Banja Koviljača, Bečej, Bujanovac, Vladičin Han, Rimski Šančevi, Užice (ostale stanice), Bačka Palanka, Koševi
 
-<a id="izm-109-2025-cl47-st4556"></a>30,60
+<a id="izm-109-2025-cl47-st4556"></a>125,15
 
-<a id="izm-109-2025-cl47-st4557"></a>13.
+<a id="izm-109-2025-cl47-st4557"></a>39,83
 
-<a id="izm-109-2025-cl47-st4558"></a>Ostale stanice
+<a id="izm-109-2025-cl47-st4558"></a>31,85
 
-<a id="izm-109-2025-cl47-st4559"></a>87,42
+<a id="izm-109-2025-cl47-st4559"></a>13.
 
-<a id="izm-109-2025-cl47-st4560"></a>32,79
+<a id="izm-109-2025-cl47-st4560"></a>Ostale stanice
 
-<a id="izm-109-2025-cl47-st4561"></a>22,95
+<a id="izm-109-2025-cl47-st4561"></a>91
 
-<a id="izm-109-2025-cl47-st4562"></a>14.
+<a id="izm-109-2025-cl47-st4562"></a>34,13
 
-<a id="izm-109-2025-cl47-st4563"></a>Tuneli i žitni magacini na svim lokacijama
+<a id="izm-109-2025-cl47-st4563"></a>23,89
 
-<a id="izm-109-2025-cl47-st4564"></a>–
+<a id="izm-109-2025-cl47-st4564"></a>14.
 
-<a id="izm-109-2025-cl47-st4565"></a>21,86
+<a id="izm-109-2025-cl47-st4565"></a>Tuneli i žitni magacini na svim lokacijama
 
 <a id="izm-109-2025-cl47-st4566"></a>–
 
-<a id="izm-109-2025-cl47-st4567"></a>15.
+<a id="izm-109-2025-cl47-st4567"></a>22,76
 
-<a id="izm-109-2025-cl47-st4568"></a>Podrumi, tavani, hodnici, sanitarni čvorovi, šupe i ostali pomoćni prostori
+<a id="izm-109-2025-cl47-st4568"></a>–
 
-<a id="izm-109-2025-cl47-st4569"></a>50% od početne cene iz kolone II
+<a id="izm-109-2025-cl47-st4569"></a>15.
 
-<a id="izm-109-2025-cl47-st4570"></a>16.
+<a id="izm-109-2025-cl47-st4570"></a>Podrumi, tavani, hodnici, sanitarni čvorovi, šupe i ostali pomoćni prostori
 
-<a id="izm-109-2025-cl47-st4571"></a>Garaže na svim lokacijama
+<a id="izm-109-2025-cl47-st4571"></a>50% od početne cene iz kolone II
 
-<a id="izm-109-2025-cl47-st4572"></a>153,01
+<a id="izm-109-2025-cl47-st4572"></a>16.
 
-<a id="izm-109-2025-cl47-st4573"></a>17.
+<a id="izm-109-2025-cl47-st4573"></a>Garaže na svim lokacijama
 
-<a id="izm-109-2025-cl47-st4574"></a>Garažna mesta i boks garaže na svim lokacijama
+<a id="izm-109-2025-cl47-st4574"></a>159,28
 
-<a id="izm-109-2025-cl47-st4575"></a>131,15
+<a id="izm-109-2025-cl47-st4575"></a>17.
 
-<a id="izm-109-2025-cl47-st4576"></a>18.
+<a id="izm-109-2025-cl47-st4576"></a>Garažna mesta i boks garaže na svim lokacijama
 
-<a id="izm-109-2025-cl47-st4577"></a>Javni stanični WC-i
+<a id="izm-109-2025-cl47-st4577"></a>136,53
 
-<a id="izm-109-2025-cl47-st4578"></a>20% od početne cene iz kolone I, sa obavezom održavanja i pravom naplate za pružanje usluga
+<a id="izm-109-2025-cl47-st4578"></a>18.
 
-<a id="izm-109-2025-cl47-st4579"></a>19.
+<a id="izm-109-2025-cl47-st4579"></a>Javni stanični WC-i
 
-<a id="izm-109-2025-cl47-st4580"></a>Prostor za aparate za samoposluživanje (bankomati, menjačnice, kafemati i sl.) uvećan za prostor za usluživanje i opsluživanje (najmanje 1 m2 po aparatu)
+<a id="izm-109-2025-cl47-st4580"></a>20% od početne cene iz kolone I, sa obavezom održavanja i pravom naplate za pružanje usluga
 
-<a id="izm-109-2025-cl47-st4581"></a>1.594,44
+<a id="izm-109-2025-cl47-st4581"></a>19.
 
-<a id="izm-109-2025-cl47-st4582"></a>Reklamni prostor
+<a id="izm-109-2025-cl47-st4582"></a>Prostor za aparate za samoposluživanje (bankomati, menjačnice, kafemati i sl.) uvećan za prostor za usluživanje i opsluživanje (najmanje 1 m2 po aparatu)
 
-<a id="izm-109-2025-cl47-st4583"></a>Početna cena (RSD/m² mesečno)
+<a id="izm-109-2025-cl47-st4583"></a>1.659,81
 
-<a id="izm-109-2025-cl47-st4584"></a>Lokacija
+<a id="izm-109-2025-cl47-st4584"></a>Reklamni prostor
 
-<a id="izm-109-2025-cl47-st4585"></a>Svetleća reklama „displej”
+<a id="izm-109-2025-cl47-st4585"></a>Početna cena (RSD/m² mesečno)
 
-<a id="izm-109-2025-cl47-st4586"></a>Plakata „bilbord”
+<a id="izm-109-2025-cl47-st4586"></a>Lokacija
 
-<a id="izm-109-2025-cl47-st4587"></a>1.
+<a id="izm-109-2025-cl47-st4587"></a>Svetleća reklama „displej”
 
-<a id="izm-109-2025-cl47-st4588"></a>Beograd Centar
+<a id="izm-109-2025-cl47-st4588"></a>Plakata „bilbord”
 
-<a id="izm-109-2025-cl47-st4589"></a>1.583,90
+<a id="izm-109-2025-cl47-st4589"></a>1.
 
-<a id="izm-109-2025-cl47-st4590"></a>1.303,85
+<a id="izm-109-2025-cl47-st4590"></a>Beograd Centar
 
-<a id="izm-109-2025-cl47-st4591"></a>2.
+<a id="izm-109-2025-cl47-st4591"></a>1.648,84
 
-<a id="izm-109-2025-cl47-st4592"></a>Beograd iznad ulice Vojvode Mišića
+<a id="izm-109-2025-cl47-st4592"></a>1.357,31
 
-<a id="izm-109-2025-cl47-st4593"></a>1.303,85
+<a id="izm-109-2025-cl47-st4593"></a>2.
 
-<a id="izm-109-2025-cl47-st4594"></a>1.012,03
+<a id="izm-109-2025-cl47-st4594"></a>Beograd iznad ulice Vojvode Mišića
 
-<a id="izm-109-2025-cl47-st4595"></a>3.
+<a id="izm-109-2025-cl47-st4595"></a>1.357,31
 
-<a id="izm-109-2025-cl47-st4596"></a>Beograd, prostor unutar Sajma i sl, Beograd ostale lokacije, Vukov Spomenik, Novi Sad u gradu i putnička stanica, lokacije uz magistralne drumske saobraćajnice u svim mestima
+<a id="izm-109-2025-cl47-st4596"></a>1.053,52
 
-<a id="izm-109-2025-cl47-st4597"></a>1.158,49
+<a id="izm-109-2025-cl47-st4597"></a>3.
 
-<a id="izm-109-2025-cl47-st4598"></a>869,96
+<a id="izm-109-2025-cl47-st4598"></a>Beograd, prostor unutar Sajma i sl, Beograd ostale lokacije, Vukov Spomenik, Novi Sad u gradu i putnička stanica, lokacije uz magistralne drumske saobraćajnice u svim mestima
 
-<a id="izm-109-2025-cl47-st4599"></a>4.
+<a id="izm-109-2025-cl47-st4599"></a>1.205,99
 
-<a id="izm-109-2025-cl47-st4600"></a>Niš, Subotica, Novi Sad, ostalo i lokacije uz regionalne drumske saobraćajnice u svim mestima
+<a id="izm-109-2025-cl47-st4600"></a>905,63
 
-<a id="izm-109-2025-cl47-st4601"></a>918,04
+<a id="izm-109-2025-cl47-st4601"></a>4.
 
-<a id="izm-109-2025-cl47-st4602"></a>579,24
+<a id="izm-109-2025-cl47-st4602"></a>Niš, Subotica, Novi Sad, ostalo i lokacije uz regionalne drumske saobraćajnice u svim mestima
 
-<a id="izm-109-2025-cl47-st4603"></a>5.
+<a id="izm-109-2025-cl47-st4603"></a>955,68
 
-<a id="izm-109-2025-cl47-st4604"></a>Kraljevo, Kragujevac, Užice, Valjevo, Kruševac, Sremska Mitrovica, Sombor, Zrenjanin, Čačak, Požarevac, Pančevo, Jagodina i lokacije uz lokalne drumske saobraćajnice u svim mestima
+<a id="izm-109-2025-cl47-st4604"></a>602,99
 
-<a id="izm-109-2025-cl47-st4605"></a>459,03
+<a id="izm-109-2025-cl47-st4605"></a>5.
 
-<a id="izm-109-2025-cl47-st4606"></a>338,81
+<a id="izm-109-2025-cl47-st4606"></a>Kraljevo, Kragujevac, Užice, Valjevo, Kruševac, Sremska Mitrovica, Sombor, Zrenjanin, Čačak, Požarevac, Pančevo, Jagodina i lokacije uz lokalne drumske saobraćajnice u svim mestima
 
-<a id="izm-109-2025-cl47-st4607"></a>6.
+<a id="izm-109-2025-cl47-st4607"></a>477,85
 
-<a id="izm-109-2025-cl47-st4608"></a>Ostale stanice i lokacije
+<a id="izm-109-2025-cl47-st4608"></a>352,70
 
-<a id="izm-109-2025-cl47-st4609"></a>382,52
+<a id="izm-109-2025-cl47-st4609"></a>6.
 
-<a id="izm-109-2025-cl47-st4610"></a>218,59
+<a id="izm-109-2025-cl47-st4610"></a>Ostale stanice i lokacije
 
-<a id="izm-109-2025-cl47-st4611"></a>**Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st4611"></a>398,20
 
-<a id="izm-109-2025-cl47-st4612"></a>Tabela 3. Visina naknade za privremeno korišćenje delova pružnog pojasa
+<a id="izm-109-2025-cl47-st4612"></a>227,55
 
-<a id="izm-109-2025-cl47-st4613"></a>Lokacija
+<a id="izm-109-2025-cl47-st4613"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st4614"></a>Visina naknade prema nameni (RSD/m² i dinara mesečno)
+<a id="izm-109-2025-cl47-st4614"></a>Tabela 3. Visina naknade za privremeno korišćenje delova pružnog pojasa
 
-<a id="izm-109-2025-cl47-st4615"></a>Za već izgrađene kancelarijske, ugostiteljske trgovinske i sve ostale objekte (uslužne delatnosti) (din/ m² mesečno)
+<a id="izm-109-2025-cl47-st4615"></a>Lokacija
 
-<a id="izm-109-2025-cl47-st4616"></a>Za već postavljene kioske i rashladne vitrine
+<a id="izm-109-2025-cl47-st4616"></a>Visina naknade prema nameni (RSD/m² i dinara mesečno)
 
-<a id="izm-109-2025-cl47-st4617"></a>(dinara mesečno)
+<a id="izm-109-2025-cl47-st4617"></a>Za već izgrađene kancelarijske, ugostiteljske trgovinske i sve ostale objekte (uslužne delatnosti) (din/ m² mesečno)
 
-<a id="izm-109-2025-cl47-st4618"></a>Za već izgrađene proizvodne objekte, kolske vage, pilane – strugare, kao i restoranske bašte (proizvodne delatnosti)
+<a id="izm-109-2025-cl47-st4618"></a>Za već postavljene kioske i rashladne vitrine
 
-<a id="izm-109-2025-cl47-st4619"></a>(din./m² mesečno)
+<a id="izm-109-2025-cl47-st4619"></a>(dinara mesečno)
 
-<a id="izm-109-2025-cl47-st4620"></a>Za već izgrađene magacinske objekte, nadstrešnice i garaže, kao i auto poligone, naplatne parkinge i sl.
+<a id="izm-109-2025-cl47-st4620"></a>Za već izgrađene proizvodne objekte, kolske vage, pilane – strugare, kao i restoranske bašte (proizvodne delatnosti)
 
-<a id="izm-109-2025-cl47-st4621"></a>Za stovarišta, otpade, sopstveni parking i sl.
+<a id="izm-109-2025-cl47-st4621"></a>(din./m² mesečno)
 
-<a id="izm-109-2025-cl47-st4622"></a>(din./m² mesečno)
+<a id="izm-109-2025-cl47-st4622"></a>Za već izgrađene magacinske objekte, nadstrešnice i garaže, kao i auto poligone, naplatne parkinge i sl.
 
-<a id="izm-109-2025-cl47-st4623"></a>Zona I
+<a id="izm-109-2025-cl47-st4623"></a>Za stovarišta, otpade, sopstveni parking i sl.
 
-<a id="izm-109-2025-cl47-st4624"></a>Zona II
+<a id="izm-109-2025-cl47-st4624"></a>(din./m² mesečno)
 
-<a id="izm-109-2025-cl47-st4625"></a>Zona III
+<a id="izm-109-2025-cl47-st4625"></a>Zona I
 
-<a id="izm-109-2025-cl47-st4626"></a>Zona IV
+<a id="izm-109-2025-cl47-st4626"></a>Zona II
 
-<a id="izm-109-2025-cl47-st4627"></a>Zona V
+<a id="izm-109-2025-cl47-st4627"></a>Zona III
 
-<a id="izm-109-2025-cl47-st4628"></a>1.
+<a id="izm-109-2025-cl47-st4628"></a>Zona IV
 
-<a id="izm-109-2025-cl47-st4629"></a>Beograd Centar, Vukov spomenik
+<a id="izm-109-2025-cl47-st4629"></a>Zona V
 
-<a id="izm-109-2025-cl47-st4630"></a>225,97
+<a id="izm-109-2025-cl47-st4630"></a>1.
 
-<a id="izm-109-2025-cl47-st4631"></a>9.712,98
+<a id="izm-109-2025-cl47-st4631"></a>Beograd Centar, Vukov spomenik
 
-<a id="izm-109-2025-cl47-st4632"></a>144,56
+<a id="izm-109-2025-cl47-st4632"></a>235,23
 
-<a id="izm-109-2025-cl47-st4633"></a>88,69
+<a id="izm-109-2025-cl47-st4633"></a>10.111,21
 
-<a id="izm-109-2025-cl47-st4634"></a>65,60
+<a id="izm-109-2025-cl47-st4634"></a>150,49
 
-<a id="izm-109-2025-cl47-st4635"></a>2.
+<a id="izm-109-2025-cl47-st4635"></a>92,33
 
-<a id="izm-109-2025-cl47-st4636"></a>Beograd (ostalo), Karađorđev park, Pančevački most, Beograd Dunav, Novi Beograd, Beograd Donji grad, Novi Sad, Niš, Crveni krst
+<a id="izm-109-2025-cl47-st4636"></a>68,29
 
-<a id="izm-109-2025-cl47-st4637"></a>177,37
+<a id="izm-109-2025-cl47-st4637"></a>2.
 
-<a id="izm-109-2025-cl47-st4638"></a>8.048,58
+<a id="izm-109-2025-cl47-st4638"></a>Beograd (ostalo), Karađorđev park, Pančevački most, Beograd Dunav, Novi Beograd, Beograd Donji grad, Novi Sad, Niš, Crveni krst
 
-<a id="izm-109-2025-cl47-st4639"></a>112,98
+<a id="izm-109-2025-cl47-st4639"></a>184,64
 
-<a id="izm-109-2025-cl47-st4640"></a>80,18
+<a id="izm-109-2025-cl47-st4640"></a>8.378,57
 
-<a id="izm-109-2025-cl47-st4641"></a>41,31
+<a id="izm-109-2025-cl47-st4641"></a>117,61
 
-<a id="izm-109-2025-cl47-st4642"></a>3.
+<a id="izm-109-2025-cl47-st4642"></a>83,47
 
-<a id="izm-109-2025-cl47-st4643"></a>Subotica, Novi Sad ranžirna, Mokra Gora, Kragujevac
+<a id="izm-109-2025-cl47-st4643"></a>43,00
 
-<a id="izm-109-2025-cl47-st4644"></a>109,34
+<a id="izm-109-2025-cl47-st4644"></a>3.
 
-<a id="izm-109-2025-cl47-st4645"></a>8.048,58
+<a id="izm-109-2025-cl47-st4645"></a>Subotica, Novi Sad ranžirna, Mokra Gora, Kragujevac
 
-<a id="izm-109-2025-cl47-st4646"></a>72,89
+<a id="izm-109-2025-cl47-st4646"></a>113,82
 
-<a id="izm-109-2025-cl47-st4647"></a>49,81
+<a id="izm-109-2025-cl47-st4647"></a>8.378,57
 
-<a id="izm-109-2025-cl47-st4648"></a>30,37
+<a id="izm-109-2025-cl47-st4648"></a>75,88
 
-<a id="izm-109-2025-cl47-st4649"></a>4.
+<a id="izm-109-2025-cl47-st4649"></a>51,85
 
-<a id="izm-109-2025-cl47-st4650"></a>Valjevo, Kruševac, Užice, Kraljevo, Čačak, Ćele Kula, Niška Banja, Bjeljina, Zaječar, Negotin, Zrenjanin, Beograd ranžirna, Pančevo, Rakovica, Leskovac, Šabac, Zemun, Mladenovac, Sremska Mitrovica, Šid, Topčider, Požarevac
+<a id="izm-109-2025-cl47-st4650"></a>31,62
 
-<a id="izm-109-2025-cl47-st4651"></a>104,47
+<a id="izm-109-2025-cl47-st4651"></a>4.
 
-<a id="izm-109-2025-cl47-st4652"></a>6.447,37
+<a id="izm-109-2025-cl47-st4652"></a>Valjevo, Kruševac, Užice, Kraljevo, Čačak, Ćele Kula, Niška Banja, Bjeljina, Zaječar, Negotin, Zrenjanin, Beograd ranžirna, Pančevo, Rakovica, Leskovac, Šabac, Zemun, Mladenovac, Sremska Mitrovica, Šid, Topčider, Požarevac
 
-<a id="izm-109-2025-cl47-st4653"></a>60,74
+<a id="izm-109-2025-cl47-st4653"></a>108,75
 
-<a id="izm-109-2025-cl47-st4654"></a>40,09
+<a id="izm-109-2025-cl47-st4654"></a>6.711,71
 
-<a id="izm-109-2025-cl47-st4655"></a>23,08
+<a id="izm-109-2025-cl47-st4655"></a>63,23
 
-<a id="izm-109-2025-cl47-st4656"></a>5.
+<a id="izm-109-2025-cl47-st4656"></a>41,73
 
-<a id="izm-109-2025-cl47-st4657"></a>Smederevo, Resnik, Krnjača, Obrenovac, Jagodina, Paraćin, Ćuprija, Požega, Lapovo, Sombor, Ruma, Pirot, Vranje, Vršac, Dimitrovgrad, Prijepolje, Aranđelovac, Ristovac, Raška, Kučevo, Mali Zvornik, Lajkovac, Lazarevac, Batajnica, Užice teretna,
+<a id="izm-109-2025-cl47-st4657"></a>24,03
 
-<a id="izm-109-2025-cl47-st4658"></a>91,12
+<a id="izm-109-2025-cl47-st4658"></a>5.
 
-<a id="izm-109-2025-cl47-st4659"></a>4.832,8
+<a id="izm-109-2025-cl47-st4659"></a>Smederevo, Resnik, Krnjača, Obrenovac, Jagodina, Paraćin, Ćuprija, Požega, Lapovo, Sombor, Ruma, Pirot, Vranje, Vršac, Dimitrovgrad, Prijepolje, Aranđelovac, Ristovac, Raška, Kučevo, Mali Zvornik, Lajkovac, Lazarevac, Batajnica, Užice teretna,
 
-<a id="izm-109-2025-cl47-st4660"></a>53,45
+<a id="izm-109-2025-cl47-st4660"></a>94,86
 
-<a id="izm-109-2025-cl47-st4661"></a>32,79
+<a id="izm-109-2025-cl47-st4661"></a>5.030,94
 
-<a id="izm-109-2025-cl47-st4662"></a>17,01
+<a id="izm-109-2025-cl47-st4662"></a>55,64
 
-<a id="izm-109-2025-cl47-st4663"></a>6.
+<a id="izm-109-2025-cl47-st4663"></a>34,13
 
-<a id="izm-109-2025-cl47-st4664"></a>Kikinda, Zrenjanin teretna, Vrnjačka Banja, Palić, Barič
+<a id="izm-109-2025-cl47-st4664"></a>17,71
 
-<a id="izm-109-2025-cl47-st4665"></a>85,04
+<a id="izm-109-2025-cl47-st4665"></a>6.
 
-<a id="izm-109-2025-cl47-st4666"></a>4.832,8
+<a id="izm-109-2025-cl47-st4666"></a>Kikinda, Zrenjanin teretna, Vrnjačka Banja, Palić, Barič
 
-<a id="izm-109-2025-cl47-st4667"></a>53,45
+<a id="izm-109-2025-cl47-st4667"></a>88,53
 
-<a id="izm-109-2025-cl47-st4668"></a>32,79
+<a id="izm-109-2025-cl47-st4668"></a>5.030,94
 
-<a id="izm-109-2025-cl47-st4669"></a>17,01
+<a id="izm-109-2025-cl47-st4669"></a>55,64
 
-<a id="izm-109-2025-cl47-st4670"></a>7.
+<a id="izm-109-2025-cl47-st4670"></a>34,13
 
-<a id="izm-109-2025-cl47-st4671"></a>Nova Pazova, Stara Pazova, Velika Plana, Palanka, Vranjska Banja, Priboj, Vreoci, Bor, Aleksinac, Prokuplje, Petrovaradin, Bačka Palanka, Trstenik, Jakovo, Ostružnica, Bečej, Ripanj, Knjaževac, Horgoš, Loznica, Inđija, Doljevac, Zrenjanin fabrika, Bukovik, Surčin, Mislođin, Boljevci, Sremski Karlovci
+<a id="izm-109-2025-cl47-st4671"></a>17,71
 
-<a id="izm-109-2025-cl47-st4672"></a>72,89
+<a id="izm-109-2025-cl47-st4672"></a>7.
 
-<a id="izm-109-2025-cl47-st4673"></a>4.514,5
+<a id="izm-109-2025-cl47-st4673"></a>Nova Pazova, Stara Pazova, Velika Plana, Palanka, Vranjska Banja, Priboj, Vreoci, Bor, Aleksinac, Prokuplje, Petrovaradin, Bačka Palanka, Trstenik, Jakovo, Ostružnica, Bečej, Ripanj, Knjaževac, Horgoš, Loznica, Inđija, Doljevac, Zrenjanin fabrika, Bukovik, Surčin, Mislođin, Boljevci, Sremski Karlovci
 
-<a id="izm-109-2025-cl47-st4674"></a>42,53
+<a id="izm-109-2025-cl47-st4674"></a>75,88
 
-<a id="izm-109-2025-cl47-st4675"></a>23,08
+<a id="izm-109-2025-cl47-st4675"></a>4.699,59
 
-<a id="izm-109-2025-cl47-st4676"></a>13,36
+<a id="izm-109-2025-cl47-st4676"></a>44,27
 
-<a id="izm-109-2025-cl47-st4677"></a>8.
+<a id="izm-109-2025-cl47-st4677"></a>24,03
 
-<a id="izm-109-2025-cl47-st4678"></a>Stalać, Vrbas, Senta, Bačka Topola, Despotovac, Svilajnac, Grošnica, Iverak, Odžaci, Kosjerić, Mala Krsna, Stopanja, Koševi, Majdanpek, Markovac, Mokrin, Čoka, Kula, Apatin, Ovča, Padinska Skela, Svrljig, Titel, Grljan, Beočin, Radinac, Kuršumlija, Preševo, Umka, Žitorađa, Vladičin Han, Kostolac, Rimski Šančevi, Ralja, Baroševac, Zemun polje, Zabrežje, Sremska kamenica
+<a id="izm-109-2025-cl47-st4678"></a>13,91
 
-<a id="izm-109-2025-cl47-st4679"></a>60,74
+<a id="izm-109-2025-cl47-st4679"></a>8.
 
-<a id="izm-109-2025-cl47-st4680"></a>3.548,67
+<a id="izm-109-2025-cl47-st4680"></a>Stalać, Vrbas, Senta, Bačka Topola, Despotovac, Svilajnac, Grošnica, Iverak, Odžaci, Kosjerić, Mala Krsna, Stopanja, Koševi, Majdanpek, Markovac, Mokrin, Čoka, Kula, Apatin, Ovča, Padinska Skela, Svrljig, Titel, Grljan, Beočin, Radinac, Kuršumlija, Preševo, Umka, Žitorađa, Vladičin Han, Kostolac, Rimski Šančevi, Ralja, Baroševac, Zemun polje, Zabrežje, Sremska kamenica
 
-<a id="izm-109-2025-cl47-st4681"></a>34,02
+<a id="izm-109-2025-cl47-st4681"></a>63,23
 
-<a id="izm-109-2025-cl47-st4682"></a>20,65
+<a id="izm-109-2025-cl47-st4682"></a>3.694,17
 
-<a id="izm-109-2025-cl47-st4683"></a>12,15
+<a id="izm-109-2025-cl47-st4683"></a>35,41
 
-<a id="izm-109-2025-cl47-st4684"></a>9.
+<a id="izm-109-2025-cl47-st4684"></a>21,50
 
-<a id="izm-109-2025-cl47-st4685"></a>Ostale stanice
+<a id="izm-109-2025-cl47-st4685"></a>12,65
 
-<a id="izm-109-2025-cl47-st4686"></a>49,81
+<a id="izm-109-2025-cl47-st4686"></a>9.
 
-<a id="izm-109-2025-cl47-st4687"></a>2.415,19
+<a id="izm-109-2025-cl47-st4687"></a>Ostale stanice
 
-<a id="izm-109-2025-cl47-st4688"></a>27,94
+<a id="izm-109-2025-cl47-st4688"></a>51,85
 
-<a id="izm-109-2025-cl47-st4689"></a>18,21
+<a id="izm-109-2025-cl47-st4689"></a>2.514,21
 
-<a id="izm-109-2025-cl47-st4690"></a>9,72
+<a id="izm-109-2025-cl47-st4690"></a>29,09
 
-<a id="izm-109-2025-cl47-st4691"></a>10.
+<a id="izm-109-2025-cl47-st4691"></a>18,96
 
-<a id="izm-109-2025-cl47-st4692"></a>Početna cena ziratnog zemljišta i travnatih površina
+<a id="izm-109-2025-cl47-st4692"></a>10,12
 
-<a id="izm-109-2025-cl47-st4693"></a>-
+<a id="izm-109-2025-cl47-st4693"></a>10.
 
-<a id="izm-109-2025-cl47-st4694"></a>-
+<a id="izm-109-2025-cl47-st4694"></a>Početna cena ziratnog zemljišta i travnatih površina
 
 <a id="izm-109-2025-cl47-st4695"></a>-
 
 <a id="izm-109-2025-cl47-st4696"></a>-
 
-<a id="izm-109-2025-cl47-st4697"></a>2,67
+<a id="izm-109-2025-cl47-st4697"></a>-
 
-<a id="izm-109-2025-cl47-st4698"></a>Napomena: 1) Za zemljište na kome je bar jedan objekat namene naznačene u koloni I tabele, mesečna naknada za privremeno korišćenje ne može biti niža od iznosa iz kolone II;
+<a id="izm-109-2025-cl47-st4698"></a>-
+
+<a id="izm-109-2025-cl47-st4699"></a>2,78
+
+<a id="izm-109-2025-cl47-st4700"></a>Napomena: 1) Za zemljište na kome je bar jedan objekat namene naznačene u koloni I tabele, mesečna naknada za privremeno korišćenje ne može biti niža od iznosa iz kolone II;
 
 - 2) Za zemljište na kome nema nijednog objekta namene iz kolone I mesečna naknada ne može biti manja od 50% cene iz kolone II.
 
-<a id="izm-109-2025-cl47-st4699"></a>**Službeni glasnik RS, broj 118/2025
+<a id="izm-109-2025-cl47-st4701"></a>**Službeni glasnik RS, broj 120/2026
 
-<a id="izm-109-2025-cl47-st4700"></a>VISINA NAKNADE ZA KONSTITUISANJE PRAVA SLUŽBENOSTI PROLAZA
+<a id="izm-109-2025-cl47-st4702"></a>VISINA NAKNADE ZA KONSTITUISANJE PRAVA SLUŽBENOSTI PROLAZA
 
-<a id="izm-109-2025-cl47-st4701"></a>Tabela 4.1. Visina naknade za konstituisanje prava službenosti prolaza za linijski infrastrukturni objekat kao i industrijske železnice i industrijskog koloseka
+<a id="izm-109-2025-cl47-st4703"></a>Tabela 4.1. Visina naknade za konstituisanje prava službenosti prolaza za linijski infrastrukturni objekat kao i industrijske železnice i industrijskog koloseka
 
-<a id="izm-109-2025-cl47-st4702"></a>Prečnik voda
+<a id="izm-109-2025-cl47-st4704"></a>Prečnik voda
 
-<a id="izm-109-2025-cl47-st4703"></a>Jedinična cena po m' kroz trup pruge za ugao od 90o (din/ m' mesečno)
+<a id="izm-109-2025-cl47-st4705"></a>Jedinična cena po m' kroz trup pruge za ugao od 90o (din/ m' mesečno)
 
-<a id="izm-109-2025-cl47-st4704"></a>Jedinična cena po m' u infrastrukturnom pojasu paralelno sa prugom (din/ m' mesečno)
+<a id="izm-109-2025-cl47-st4706"></a>Jedinična cena po m' u infrastrukturnom pojasu paralelno sa prugom (din/ m' mesečno)
 
-<a id="izm-109-2025-cl47-st4705"></a>Jedinična cena po m' u infrastrukturnom pojasu iznad pruge (din/ m' mesečno)
+<a id="izm-109-2025-cl47-st4707"></a>Jedinična cena po m' u infrastrukturnom pojasu iznad pruge (din/ m' mesečno)
 
-<a id="izm-109-2025-cl47-st4706"></a>1
+<a id="izm-109-2025-cl47-st4708"></a>1
 
-<a id="izm-109-2025-cl47-st4707"></a>2
+<a id="izm-109-2025-cl47-st4709"></a>2
 
-<a id="izm-109-2025-cl47-st4708"></a>3
+<a id="izm-109-2025-cl47-st4710"></a>3
 
-<a id="izm-109-2025-cl47-st4709"></a>4
+<a id="izm-109-2025-cl47-st4711"></a>4
 
-<a id="izm-109-2025-cl47-st4710"></a>do Ø 50 mm
+<a id="izm-109-2025-cl47-st4712"></a>do Ø 50 mm
 
-<a id="izm-109-2025-cl47-st4711"></a>43.05
+<a id="izm-109-2025-cl47-st4713"></a>44.82
 
-<a id="izm-109-2025-cl47-st4712"></a>1,75
+<a id="izm-109-2025-cl47-st4714"></a>1,82
 
-<a id="izm-109-2025-cl47-st4713"></a>1,75
+<a id="izm-109-2025-cl47-st4715"></a>1,82
 
-<a id="izm-109-2025-cl47-st4714"></a>od Ø 51–100 mm
+<a id="izm-109-2025-cl47-st4716"></a>od Ø 51–100 mm
 
-<a id="izm-109-2025-cl47-st4715"></a>63,39
+<a id="izm-109-2025-cl47-st4717"></a>65,99
 
-<a id="izm-109-2025-cl47-st4716"></a>4,92
+<a id="izm-109-2025-cl47-st4718"></a>5,12
 
-<a id="izm-109-2025-cl47-st4717"></a>4,92
+<a id="izm-109-2025-cl47-st4719"></a>5,12
 
-<a id="izm-109-2025-cl47-st4718"></a>od Ø 101–150 mm
+<a id="izm-109-2025-cl47-st4720"></a>od Ø 101–150 mm
 
-<a id="izm-109-2025-cl47-st4719"></a>106,56
+<a id="izm-109-2025-cl47-st4721"></a>110,93
 
-<a id="izm-109-2025-cl47-st4720"></a>13,65
+<a id="izm-109-2025-cl47-st4722"></a>14,21
 
-<a id="izm-109-2025-cl47-st4721"></a>13,65
+<a id="izm-109-2025-cl47-st4723"></a>14,21
 
-<a id="izm-109-2025-cl47-st4722"></a>od Ø 151–200 mm
+<a id="izm-109-2025-cl47-st4724"></a>od Ø 151–200 mm
 
-<a id="izm-109-2025-cl47-st4723"></a>148,63
+<a id="izm-109-2025-cl47-st4725"></a>154,72
 
-<a id="izm-109-2025-cl47-st4724"></a>25,14
+<a id="izm-109-2025-cl47-st4726"></a>26,17
 
-<a id="izm-109-2025-cl47-st4725"></a>25,14
+<a id="izm-109-2025-cl47-st4727"></a>26,17
 
-<a id="izm-109-2025-cl47-st4726"></a>od Ø 201–250 mm
+<a id="izm-109-2025-cl47-st4728"></a>od Ø 201–250 mm
 
-<a id="izm-109-2025-cl47-st4727"></a>191,81
+<a id="izm-109-2025-cl47-st4729"></a>199,67
 
-<a id="izm-109-2025-cl47-st4728"></a>43,18
+<a id="izm-109-2025-cl47-st4730"></a>44,95
 
-<a id="izm-109-2025-cl47-st4729"></a>43,18
+<a id="izm-109-2025-cl47-st4731"></a>44,95
 
-<a id="izm-109-2025-cl47-st4730"></a>od Ø 251–300 mm
+<a id="izm-109-2025-cl47-st4732"></a>od Ø 251–300 mm
 
-<a id="izm-109-2025-cl47-st4731"></a>233,88
+<a id="izm-109-2025-cl47-st4733"></a>243,47
 
-<a id="izm-109-2025-cl47-st4732"></a>70,87
+<a id="izm-109-2025-cl47-st4734"></a>73,78
 
-<a id="izm-109-2025-cl47-st4733"></a>70,87
+<a id="izm-109-2025-cl47-st4735"></a>73,78
 
-<a id="izm-109-2025-cl47-st4734"></a>od Ø 301–350 mm
+<a id="izm-109-2025-cl47-st4736"></a>od Ø 301–350 mm
 
-<a id="izm-109-2025-cl47-st4735"></a>276,50
+<a id="izm-109-2025-cl47-st4737"></a>287,84
 
-<a id="izm-109-2025-cl47-st4736"></a>89,62
+<a id="izm-109-2025-cl47-st4738"></a>93,29
 
-<a id="izm-109-2025-cl47-st4737"></a>89,62
+<a id="izm-109-2025-cl47-st4739"></a>93,29
 
-<a id="izm-109-2025-cl47-st4738"></a>od Ø 351–400 mm
+<a id="izm-109-2025-cl47-st4740"></a>od Ø 351–400 mm
 
-<a id="izm-109-2025-cl47-st4739"></a>318,03
+<a id="izm-109-2025-cl47-st4741"></a>331,07
 
-<a id="izm-109-2025-cl47-st4740"></a>119,13
+<a id="izm-109-2025-cl47-st4742"></a>124,01
 
-<a id="izm-109-2025-cl47-st4741"></a>119,13
+<a id="izm-109-2025-cl47-st4743"></a>124,01
 
-<a id="izm-109-2025-cl47-st4742"></a>≥ Ø 400 mm
+<a id="izm-109-2025-cl47-st4744"></a>≥ Ø 400 mm
 
-<a id="izm-109-2025-cl47-st4743"></a>510,39
+<a id="izm-109-2025-cl47-st4745"></a>531,32
 
-<a id="izm-109-2025-cl47-st4744"></a>306,01
+<a id="izm-109-2025-cl47-st4746"></a>318,56
 
-<a id="izm-109-2025-cl47-st4745"></a>306,01
+<a id="izm-109-2025-cl47-st4747"></a>318,56
 
-<a id="izm-109-2025-cl47-st4746"></a>Tabela 4.2. Visina naknade za konstituisanje prava službenosti prolaza za prateće objekte i montažne uređaje
+<a id="izm-109-2025-cl47-st4748"></a>Tabela 4.2. Visina naknade za konstituisanje prava službenosti prolaza za prateće objekte i montažne uređaje
 
-<a id="izm-109-2025-cl47-st4747"></a>Površina pratećeg objekta, odnosno montažnog uređaja
+<a id="izm-109-2025-cl47-st4749"></a>Površina pratećeg objekta, odnosno montažnog uređaja
 
-<a id="izm-109-2025-cl47-st4748"></a>Visina naknade u din/ m2 mesečno
+<a id="izm-109-2025-cl47-st4750"></a>Visina naknade u din/ m2 mesečno
 
-<a id="izm-109-2025-cl47-st4749"></a>≤ 10 m²
+<a id="izm-109-2025-cl47-st4751"></a>≤ 10 m²
 
-<a id="izm-109-2025-cl47-st4750"></a>6.791,89
+<a id="izm-109-2025-cl47-st4752"></a>7.070,36
 
-<a id="izm-109-2025-cl47-st4751"></a>˃ 10 m²
+<a id="izm-109-2025-cl47-st4753"></a>˃ 10 m²
 
-<a id="izm-109-2025-cl47-st4752"></a>679,24
+<a id="izm-109-2025-cl47-st4754"></a>7074,09
 
-<a id="izm-109-2025-cl47-st4753"></a>Tabela 4.3. Visina naknade za ustanovljavanje službenosti prolaza za izgradnju i rekonstrukciju ulica, puta, pristupnog puta, mosta, nadvožnjaka, industrijskog koloseka na zemljištu i nad zemljištem koje koristi upravljač javne železničke infrastrukture
+<a id="izm-109-2025-cl47-st4755"></a>Tabela 4.3. Visina naknade za ustanovljavanje službenosti prolaza za izgradnju i rekonstrukciju ulica, puta, pristupnog puta, mosta, nadvožnjaka, industrijskog koloseka na zemljištu i nad zemljištem koje koristi upravljač javne železničke infrastrukture
 
-<a id="izm-109-2025-cl47-st4754"></a>RB
+<a id="izm-109-2025-cl47-st4756"></a>RB
 
-<a id="izm-109-2025-cl47-st4755"></a>L o k a c i j a
+<a id="izm-109-2025-cl47-st4757"></a>L o k a c i j a
 
-<a id="izm-109-2025-cl47-st4756"></a>u RSD
+<a id="izm-109-2025-cl47-st4758"></a>u RSD
 
-<a id="izm-109-2025-cl47-st4757"></a>po m2 mesečno
+<a id="izm-109-2025-cl47-st4759"></a>po m2 mesečno
 
-<a id="izm-109-2025-cl47-st4758"></a>1.
+<a id="izm-109-2025-cl47-st4760"></a>1.
 
-<a id="izm-109-2025-cl47-st4759"></a>Beograd centar, Vukov spomenik
+<a id="izm-109-2025-cl47-st4761"></a>Beograd centar, Vukov spomenik
 
-<a id="izm-109-2025-cl47-st4760"></a>20,39
+<a id="izm-109-2025-cl47-st4762"></a>21,23
 
-<a id="izm-109-2025-cl47-st4761"></a>2.
+<a id="izm-109-2025-cl47-st4763"></a>2.
 
-<a id="izm-109-2025-cl47-st4762"></a>Beograd (ostalo), Karađorđev park, Pančevački most, Beograd Dunav, Novi Beograd, Beograd Donji grad, Novi Sad, Niš, Crveni krst
+<a id="izm-109-2025-cl47-st4764"></a>Beograd (ostalo), Karađorđev park, Pančevački most, Beograd Dunav, Novi Beograd, Beograd Donji grad, Novi Sad, Niš, Crveni krst
 
-<a id="izm-109-2025-cl47-st4763"></a>13,12
+<a id="izm-109-2025-cl47-st4765"></a>13,66
 
-<a id="izm-109-2025-cl47-st4764"></a>3.
+<a id="izm-109-2025-cl47-st4766"></a>3.
 
-<a id="izm-109-2025-cl47-st4765"></a>Subotica, Novi Sad ranžirna, Mokra Gora
+<a id="izm-109-2025-cl47-st4767"></a>Subotica, Novi Sad ranžirna, Mokra Gora
 
-<a id="izm-109-2025-cl47-st4766"></a>9,29
+<a id="izm-109-2025-cl47-st4768"></a>9,67
 
-<a id="izm-109-2025-cl47-st4767"></a>4.
+<a id="izm-109-2025-cl47-st4769"></a>4.
 
-<a id="izm-109-2025-cl47-st4768"></a>Valjevo, Kruševac, Užice, Kraljevo, Čačak, Ćele Kula, Niška Banja, Bjeljina, Zaječar, Negotin, Zrenjanin, Beograd ranžirna, Pančevo, Rakovica, Leskovac, Šabac, Zemun, Mladenovac, Sremska Mitrovica, Šid, Topčider, Kragujevac, Požarevac
+<a id="izm-109-2025-cl47-st4770"></a>Valjevo, Kruševac, Užice, Kraljevo, Čačak, Ćele Kula, Niška Banja, Bjeljina, Zaječar, Negotin, Zrenjanin, Beograd ranžirna, Pančevo, Rakovica, Leskovac, Šabac, Zemun, Mladenovac, Sremska Mitrovica, Šid, Topčider, Kragujevac, Požarevac
 
-<a id="izm-109-2025-cl47-st4769"></a>7,65
+<a id="izm-109-2025-cl47-st4771"></a>7,96
 
-<a id="izm-109-2025-cl47-st4770"></a>5.
+<a id="izm-109-2025-cl47-st4772"></a>5.
 
-<a id="izm-109-2025-cl47-st4771"></a>Smederevo, Resnik, Krnjača, Obrenovac, Jagodina, Paraćin, Ćuprija, Barič, Požega, Lapovo, Sombor, Ruma, Pirot, Vranje, Vršac, Dimitrovgrad, Prijepolje, Aranđelovac, Ristovac, Raška, Kučevo, Zvornik, Lajkovac, Lazarevac, Batajnica, Užice teretna, Kikinda, Zrenjanin teretna, Vrnjačka Banja, Palić
+<a id="izm-109-2025-cl47-st4773"></a>Smederevo, Resnik, Krnjača, Obrenovac, Jagodina, Paraćin, Ćuprija, Barič, Požega, Lapovo, Sombor, Ruma, Pirot, Vranje, Vršac, Dimitrovgrad, Prijepolje, Aranđelovac, Ristovac, Raška, Kučevo, Zvornik, Lajkovac, Lazarevac, Batajnica, Užice teretna, Kikinda, Zrenjanin teretna, Vrnjačka Banja, Palić
 
-<a id="izm-109-2025-cl47-st4772"></a>4,37
+<a id="izm-109-2025-cl47-st4774"></a>4,55
 
-<a id="izm-109-2025-cl47-st4773"></a>6.
+<a id="izm-109-2025-cl47-st4775"></a>6.
 
-<a id="izm-109-2025-cl47-st4774"></a>Nova Pazova, Stara Pazova, Velika Plana, Palanka, Vranjska Banja, Priboj, Vreoci, Bor, Aleksinac, Prokuplje, Petrovaradin, Bačka Palanka, Trstenik, Bečej, Ripanj, Knjaževac, Horgoš, Loznica, Inđija, Doljevac, Zrenjanin fabrika, Bukovik, Surčin, Mislođin, Boljevci, Jakovo, Ostružnica
+<a id="izm-109-2025-cl47-st4776"></a>Nova Pazova, Stara Pazova, Velika Plana, Palanka, Vranjska Banja, Priboj, Vreoci, Bor, Aleksinac, Prokuplje, Petrovaradin, Bačka Palanka, Trstenik, Bečej, Ripanj, Knjaževac, Horgoš, Loznica, Inđija, Doljevac, Zrenjanin fabrika, Bukovik, Surčin, Mislođin, Boljevci, Jakovo, Ostružnica
 
-<a id="izm-109-2025-cl47-st4775"></a>3,83
+<a id="izm-109-2025-cl47-st4777"></a>3,99
 
-<a id="izm-109-2025-cl47-st4776"></a>7.
+<a id="izm-109-2025-cl47-st4778"></a>7.
 
-<a id="izm-109-2025-cl47-st4777"></a>Stalać, Vrbas, Senta, Bačka Topola, Despotovac, Svilajnac, Grošnica, Iverak, Odžaci, Kosjerić, Mala Krsna, Stopanja, Koševi, Majdanpek, Markovac, Mokrin, Čoka, Kula, Apatin, Ovča, Padinska Skela, Svrljig, Titel, Grljan, Beočin, Radinac, Kuršumlija, Sremski Karlovci, Preševo, Žitorađa, Vladičin Han, Kostolac, Rimski Šančevi, Umka, Ralja, Baroševac
+<a id="izm-109-2025-cl47-st4779"></a>Stalać, Vrbas, Senta, Bačka Topola, Despotovac, Svilajnac, Grošnica, Iverak, Odžaci, Kosjerić, Mala Krsna, Stopanja, Koševi, Majdanpek, Markovac, Mokrin, Čoka, Kula, Apatin, Ovča, Padinska Skela, Svrljig, Titel, Grljan, Beočin, Radinac, Kuršumlija, Sremski Karlovci, Preševo, Žitorađa, Vladičin Han, Kostolac, Rimski Šančevi, Umka, Ralja, Baroševac
 
-<a id="izm-109-2025-cl47-st4778"></a>3,83
+<a id="izm-109-2025-cl47-st4780"></a>3,99
 
-<a id="izm-109-2025-cl47-st4779"></a>8.
+<a id="izm-109-2025-cl47-st4781"></a>8.
 
-<a id="izm-109-2025-cl47-st4780"></a>Ostale stanice
+<a id="izm-109-2025-cl47-st4782"></a>Ostale stanice
 
-<a id="izm-109-2025-cl47-st4781"></a>3,27
+<a id="izm-109-2025-cl47-st4783"></a>3,40
 
-<a id="izm-109-2025-cl47-st4782"></a>Tabela 5.1. Naknada za postavljanje telekomunikacione opreme na zemljištu i objektima koje koristi upravljač javne železničke infrastrukture
+<a id="izm-109-2025-cl47-st4784"></a>Tabela 5.1. Naknada za postavljanje telekomunikacione opreme na zemljištu i objektima koje koristi upravljač javne železničke infrastrukture
 
-<a id="izm-109-2025-cl47-st4783"></a>Redni broj
+<a id="izm-109-2025-cl47-st4785"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st4784"></a>Oprema i uređaji
+<a id="izm-109-2025-cl47-st4786"></a>Oprema i uređaji
 
-<a id="izm-109-2025-cl47-st4785"></a>U RSD/mesečno
+<a id="izm-109-2025-cl47-st4787"></a>U RSD/mesečno
 
-<a id="izm-109-2025-cl47-st4786"></a>1.
+<a id="izm-109-2025-cl47-st4788"></a>1.
 
-<a id="izm-109-2025-cl47-st4787"></a>makro-kabinet za baznu stanicu >20U
+<a id="izm-109-2025-cl47-st4789"></a>makro-kabinet za baznu stanicu >20U
 
-<a id="izm-109-2025-cl47-st4788"></a>35.005,59
+<a id="izm-109-2025-cl47-st4790"></a>36.440,82
 
-<a id="izm-109-2025-cl47-st4789"></a>2.
+<a id="izm-109-2025-cl47-st4791"></a>2.
 
-<a id="izm-109-2025-cl47-st4790"></a>dodatni kabinet za baznu stanicu
+<a id="izm-109-2025-cl47-st4792"></a>dodatni kabinet za baznu stanicu
 
-<a id="izm-109-2025-cl47-st4791"></a>18.709,16
+<a id="izm-109-2025-cl47-st4793"></a>19.476,24
 
-<a id="izm-109-2025-cl47-st4792"></a>3.
+<a id="izm-109-2025-cl47-st4794"></a>3.
 
-<a id="izm-109-2025-cl47-st4793"></a>mini kabinet 3-12U*
+<a id="izm-109-2025-cl47-st4795"></a>mini kabinet 3-12U*
 
-<a id="izm-109-2025-cl47-st4794"></a>9.354,59
+<a id="izm-109-2025-cl47-st4796"></a>9.738,13
 
-<a id="izm-109-2025-cl47-st4795"></a>4.
+<a id="izm-109-2025-cl47-st4797"></a>4.
 
-<a id="izm-109-2025-cl47-st4796"></a>mikro kabinet 1-3U
+<a id="izm-109-2025-cl47-st4798"></a>mikro kabinet 1-3U
 
-<a id="izm-109-2025-cl47-st4797"></a>4.677,29
+<a id="izm-109-2025-cl47-st4799"></a>4.869,06
 
-<a id="izm-109-2025-cl47-st4798"></a>5.
+<a id="izm-109-2025-cl47-st4800"></a>5.
 
-<a id="izm-109-2025-cl47-st4799"></a>antena za mini link po cm
+<a id="izm-109-2025-cl47-st4801"></a>antena za mini link po cm
 
-<a id="izm-109-2025-cl47-st4800"></a>160,60
+<a id="izm-109-2025-cl47-st4802"></a>167,18
 
-<a id="izm-109-2025-cl47-st4801"></a>6.
+<a id="izm-109-2025-cl47-st4803"></a>6.
 
-<a id="izm-109-2025-cl47-st4802"></a>antena za baznu stanicu – panel
+<a id="izm-109-2025-cl47-st4804"></a>antena za baznu stanicu – panel
 
-<a id="izm-109-2025-cl47-st4803"></a>10.089,58
+<a id="izm-109-2025-cl47-st4805"></a>10.503,25
 
-<a id="izm-109-2025-cl47-st4804"></a>7.
+<a id="izm-109-2025-cl47-st4806"></a>7.
 
-<a id="izm-109-2025-cl47-st4805"></a>antena za rad u nelicenciranim opsezima po cm
+<a id="izm-109-2025-cl47-st4807"></a>antena za rad u nelicenciranim opsezima po cm
 
-<a id="izm-109-2025-cl47-st4806"></a>82,37
+<a id="izm-109-2025-cl47-st4808"></a>85,75
 
-<a id="izm-109-2025-cl47-st4807"></a>8.
+<a id="izm-109-2025-cl47-st4809"></a>8.
 
-<a id="izm-109-2025-cl47-st4808"></a>antena za baznu stanicu – ostale
+<a id="izm-109-2025-cl47-st4810"></a>antena za baznu stanicu – ostale
 
-<a id="izm-109-2025-cl47-st4809"></a>5.238,71
+<a id="izm-109-2025-cl47-st4811"></a>5.453,50
 
-<a id="izm-109-2025-cl47-st4810"></a>9.
+<a id="izm-109-2025-cl47-st4812"></a>9.
 
-<a id="izm-109-2025-cl47-st4811"></a>baterije za mobilnu stanicu
+<a id="izm-109-2025-cl47-st4813"></a>baterije za mobilnu stanicu
 
-<a id="izm-109-2025-cl47-st4812"></a>18.709,16
+<a id="izm-109-2025-cl47-st4814"></a>19.476,24
 
-<a id="izm-109-2025-cl47-st4813"></a>10.
+<a id="izm-109-2025-cl47-st4815"></a>10.
 
-<a id="izm-109-2025-cl47-st4814"></a>telekomunikacioni uređaj (1U)
+<a id="izm-109-2025-cl47-st4816"></a>telekomunikacioni uređaj (1U)
 
-<a id="izm-109-2025-cl47-st4815"></a>4.677,29
+<a id="izm-109-2025-cl47-st4817"></a>4.869,06
 
-<a id="izm-109-2025-cl47-st4816"></a>Tabela 5.2. Naknada za smeštaj kontejnera / opreme na zemljištu
+<a id="izm-109-2025-cl47-st4818"></a>Tabela 5.2. Naknada za smeštaj kontejnera / opreme na zemljištu
 
-<a id="izm-109-2025-cl47-st4817"></a>Redni
+<a id="izm-109-2025-cl47-st4819"></a>Redni
 
-<a id="izm-109-2025-cl47-st4818"></a>broj
+<a id="izm-109-2025-cl47-st4820"></a>broj
 
-<a id="izm-109-2025-cl47-st4819"></a>NAZIV OBJEKTA
+<a id="izm-109-2025-cl47-st4821"></a>NAZIV OBJEKTA
 
-<a id="izm-109-2025-cl47-st4820"></a>Jedinica mere
+<a id="izm-109-2025-cl47-st4822"></a>Jedinica mere
 
-<a id="izm-109-2025-cl47-st4821"></a>U RSD/mesečno
+<a id="izm-109-2025-cl47-st4823"></a>U RSD/mesečno
 
-<a id="izm-109-2025-cl47-st4822"></a>1.
+<a id="izm-109-2025-cl47-st4824"></a>1.
 
-<a id="izm-109-2025-cl47-st4823"></a>kontejnera
+<a id="izm-109-2025-cl47-st4825"></a>kontejnera
 
-<a id="izm-109-2025-cl47-st4824"></a>m²
+<a id="izm-109-2025-cl47-st4826"></a>m²
 
-<a id="izm-109-2025-cl47-st4825"></a>5.044,67
+<a id="izm-109-2025-cl47-st4827"></a>5.251,50
 
-<a id="izm-109-2025-cl47-st4826"></a>2.
+<a id="izm-109-2025-cl47-st4828"></a>2.
 
-<a id="izm-109-2025-cl47-st4827"></a>stuba
+<a id="izm-109-2025-cl47-st4829"></a>stuba
 
-<a id="izm-109-2025-cl47-st4828"></a>m
+<a id="izm-109-2025-cl47-st4830"></a>m
 
-<a id="izm-109-2025-cl47-st4829"></a>2.162,49
+<a id="izm-109-2025-cl47-st4831"></a>2.251,15
 
-<a id="izm-109-2025-cl47-st4830"></a>Tabela 5.3. Korektivni faktor lokacije
+<a id="izm-109-2025-cl47-st4832"></a>Tabela 5.3. Korektivni faktor lokacije
 
-<a id="izm-109-2025-cl47-st4831"></a>Redni broj
+<a id="izm-109-2025-cl47-st4833"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st4832"></a>Lokacija
+<a id="izm-109-2025-cl47-st4834"></a>Lokacija
 
-<a id="izm-109-2025-cl47-st4833"></a>Korektivni faktor
+<a id="izm-109-2025-cl47-st4835"></a>Korektivni faktor
 
-<a id="izm-109-2025-cl47-st4834"></a>1.
+<a id="izm-109-2025-cl47-st4836"></a>1.
 
-<a id="izm-109-2025-cl47-st4835"></a>Vukov spomenik, Beograd (ostalo), Karađorđev park, Pančevački most, Beograd Dunav, Novi Beograd, Beograd centar, Beograd Donji grad, Novi Sad, Niš, Crveni krst
+<a id="izm-109-2025-cl47-st4837"></a>Vukov spomenik, Beograd (ostalo), Karađorđev park, Pančevački most, Beograd Dunav, Novi Beograd, Beograd centar, Beograd Donji grad, Novi Sad, Niš, Crveni krst
 
-<a id="izm-109-2025-cl47-st4836"></a>1,70
+<a id="izm-109-2025-cl47-st4838"></a>1,70
 
-<a id="izm-109-2025-cl47-st4837"></a>2.
+<a id="izm-109-2025-cl47-st4839"></a>2.
 
-<a id="izm-109-2025-cl47-st4838"></a>Subotica, Novi Sad ranžirna, Mokra Gora
+<a id="izm-109-2025-cl47-st4840"></a>Subotica, Novi Sad ranžirna, Mokra Gora
 
-<a id="izm-109-2025-cl47-st4839"></a>1,50
+<a id="izm-109-2025-cl47-st4841"></a>1,50
 
-<a id="izm-109-2025-cl47-st4840"></a>3.
+<a id="izm-109-2025-cl47-st4842"></a>3.
 
-<a id="izm-109-2025-cl47-st4841"></a>Valjevo, Kruševac, Užice, Kraljevo, Čačak, Ćele Kula, Niška Banja, Bjeljina, Zaječar, Negotin, Zrenjanin, Beograd ranžirna, Pančevo, Rakovica, Leskovac, Šabac, Zemun , Mladenovac, Sremska Mitrovica, Šid, Topčider, Kragujevac, Požarevac
+<a id="izm-109-2025-cl47-st4843"></a>Valjevo, Kruševac, Užice, Kraljevo, Čačak, Ćele Kula, Niška Banja, Bjeljina, Zaječar, Negotin, Zrenjanin, Beograd ranžirna, Pančevo, Rakovica, Leskovac, Šabac, Zemun , Mladenovac, Sremska Mitrovica, Šid, Topčider, Kragujevac, Požarevac
 
-<a id="izm-109-2025-cl47-st4842"></a>1,40
+<a id="izm-109-2025-cl47-st4844"></a>1,40
 
-<a id="izm-109-2025-cl47-st4843"></a>4.
+<a id="izm-109-2025-cl47-st4845"></a>4.
 
-<a id="izm-109-2025-cl47-st4844"></a>Smederevo, Resnik, Krnjača, Obrenovac, Jagodina, Paraćin, Ćuprija, Barič, Požega, Lapovo , Sombor, Ruma, Pirot, Vranje, Vršac, Dimitrovgrad, Prijepolje, Aranđelovac, Ristovac, Raška, Kučevo, Mali Zvornik, Lajkovac, Lazarevac, Batajnica, Užice teretna, Kikinda, Zrenjanin teretna, Vrnjačka Banja, Palić
+<a id="izm-109-2025-cl47-st4846"></a>Smederevo, Resnik, Krnjača, Obrenovac, Jagodina, Paraćin, Ćuprija, Barič, Požega, Lapovo , Sombor, Ruma, Pirot, Vranje, Vršac, Dimitrovgrad, Prijepolje, Aranđelovac, Ristovac, Raška, Kučevo, Mali Zvornik, Lajkovac, Lazarevac, Batajnica, Užice teretna, Kikinda, Zrenjanin teretna, Vrnjačka Banja, Palić
 
-<a id="izm-109-2025-cl47-st4845"></a>1,30
+<a id="izm-109-2025-cl47-st4847"></a>1,30
 
-<a id="izm-109-2025-cl47-st4846"></a>5.
+<a id="izm-109-2025-cl47-st4848"></a>5.
 
-<a id="izm-109-2025-cl47-st4847"></a>Nova Pazova, Stara Pazova, Velika Plana, Palanka, Vranjska Banja, Priboj, Vreoci, Bor, Aleksinac, Prokuplje, Petrovaradin, Bačka Palanka, Trstenik, Bečej, Ripanj, Knjaževac, Horgoš, Loznica, Inđija, Doljevac, Zrenjanin fabrika, Bukovik, Surčin, Mislođin, Boljevci, Jakovo, Ostružnica
+<a id="izm-109-2025-cl47-st4849"></a>Nova Pazova, Stara Pazova, Velika Plana, Palanka, Vranjska Banja, Priboj, Vreoci, Bor, Aleksinac, Prokuplje, Petrovaradin, Bačka Palanka, Trstenik, Bečej, Ripanj, Knjaževac, Horgoš, Loznica, Inđija, Doljevac, Zrenjanin fabrika, Bukovik, Surčin, Mislođin, Boljevci, Jakovo, Ostružnica
 
-<a id="izm-109-2025-cl47-st4848"></a>1,20
+<a id="izm-109-2025-cl47-st4850"></a>1,20
 
-<a id="izm-109-2025-cl47-st4849"></a>6.
+<a id="izm-109-2025-cl47-st4851"></a>6.
 
-<a id="izm-109-2025-cl47-st4850"></a>Stalać, Vrbas, Senta, Bačka Topola, Despotovac, Svilajnac, Grošnica, Iverak, Odžaci, Kosjerić, Mala Krsna, Stopanja, Koševi, Majdanpek, Markovac, Mokrin, Čoka, Kula, Apatin, Ovča, Padinska Skela, Svrljig, Titel, Grljan, Beočin, Radinac, Kuršumlija, Sremski Karlovci, Preševo, Žitorađa, Vladičin Han, Kostolac, Rimski Šančevi, Umka, Ralja, Baroševac
+<a id="izm-109-2025-cl47-st4852"></a>Stalać, Vrbas, Senta, Bačka Topola, Despotovac, Svilajnac, Grošnica, Iverak, Odžaci, Kosjerić, Mala Krsna, Stopanja, Koševi, Majdanpek, Markovac, Mokrin, Čoka, Kula, Apatin, Ovča, Padinska Skela, Svrljig, Titel, Grljan, Beočin, Radinac, Kuršumlija, Sremski Karlovci, Preševo, Žitorađa, Vladičin Han, Kostolac, Rimski Šančevi, Umka, Ralja, Baroševac
 
-<a id="izm-109-2025-cl47-st4851"></a>1,10
+<a id="izm-109-2025-cl47-st4853"></a>1,10
 
-<a id="izm-109-2025-cl47-st4852"></a>7.
+<a id="izm-109-2025-cl47-st4854"></a>7.
 
-<a id="izm-109-2025-cl47-st4853"></a>Ostale stanice
+<a id="izm-109-2025-cl47-st4855"></a>Ostale stanice
 
-<a id="izm-109-2025-cl47-st4854"></a>1,00
+<a id="izm-109-2025-cl47-st4856"></a>1,00
 
-<a id="izm-109-2025-cl47-st4855"></a>Tabela 5.4. Korektivni faktor mesta montaže
+<a id="izm-109-2025-cl47-st4857"></a>Tabela 5.4. Korektivni faktor mesta montaže
 
-<a id="izm-109-2025-cl47-st4856"></a>Red. broj
+<a id="izm-109-2025-cl47-st4858"></a>Red. broj
 
-<a id="izm-109-2025-cl47-st4857"></a>Mesto montaže
+<a id="izm-109-2025-cl47-st4859"></a>Mesto montaže
 
-<a id="izm-109-2025-cl47-st4858"></a>1.
+<a id="izm-109-2025-cl47-st4860"></a>1.
 
-<a id="izm-109-2025-cl47-st4859"></a>Montaža u objektu
+<a id="izm-109-2025-cl47-st4861"></a>Montaža u objektu
 
-<a id="izm-109-2025-cl47-st4860"></a>1,00
+<a id="izm-109-2025-cl47-st4862"></a>1,00
 
-<a id="izm-109-2025-cl47-st4861"></a>2.
+<a id="izm-109-2025-cl47-st4863"></a>2.
 
-<a id="izm-109-2025-cl47-st4862"></a>Montaža na krovu
+<a id="izm-109-2025-cl47-st4864"></a>Montaža na krovu
 
-<a id="izm-109-2025-cl47-st4863"></a>0,80
+<a id="izm-109-2025-cl47-st4865"></a>0,80
 
-<a id="izm-109-2025-cl47-st4864"></a>3.
+<a id="izm-109-2025-cl47-st4866"></a>3.
 
-<a id="izm-109-2025-cl47-st4865"></a>Montaža van objekta
+<a id="izm-109-2025-cl47-st4867"></a>Montaža van objekta
 
-<a id="izm-109-2025-cl47-st4866"></a>0,70
+<a id="izm-109-2025-cl47-st4868"></a>0,70
 
-<a id="izm-109-2025-cl47-st4867"></a>Prilog 12
+<a id="izm-109-2025-cl47-st4869"></a>Prilog 12
 
-<a id="izm-109-2025-cl47-st4868"></a>Visina naknade za korišćenje javne površine
+<a id="izm-109-2025-cl47-st4870"></a>Visina naknade za korišćenje javne površine
 
-<a id="izm-109-2025-cl47-st4869"></a>Redni broj
+<a id="izm-109-2025-cl47-st4871"></a>Redni broj
 
-<a id="izm-109-2025-cl47-st4870"></a>Vrsta naknade
+<a id="izm-109-2025-cl47-st4872"></a>Vrsta naknade
 
-<a id="izm-109-2025-cl47-st4871"></a>Osnovica
+<a id="izm-109-2025-cl47-st4873"></a>Osnovica
 
-<a id="izm-109-2025-cl47-st4872"></a>Najviši iznos naknade – dnevno
+<a id="izm-109-2025-cl47-st4874"></a>Najviši iznos naknade – dnevno
 
-<a id="izm-109-2025-cl47-st4873"></a>(dinara)
+<a id="izm-109-2025-cl47-st4875"></a>(dinara)
 
-<a id="izm-109-2025-cl47-st4874"></a>1.
+<a id="izm-109-2025-cl47-st4876"></a>1.
 
-<a id="izm-109-2025-cl47-st4875"></a>Naknada za korišćenje prostora na javnoj površini u poslovne i druge svrhe, osim radi prodaje štampe, knjiga i drugih publikacija, proizvoda starih i umetničkih zanata i domaće radinosti
+<a id="izm-109-2025-cl47-st4877"></a>Naknada za korišćenje prostora na javnoj površini u poslovne i druge svrhe, osim radi prodaje štampe, knjiga i drugih publikacija, proizvoda starih i umetničkih zanata i domaće radinosti
 
-<a id="izm-109-2025-cl47-st4876"></a>m²
+<a id="izm-109-2025-cl47-st4878"></a>m²
 
-<a id="izm-109-2025-cl47-st4877"></a>148,22
+<a id="izm-109-2025-cl47-st4879"></a>154,30
 
-<a id="izm-109-2025-cl47-st4878"></a>2.
+<a id="izm-109-2025-cl47-st4880"></a>2.
 
-<a id="izm-109-2025-cl47-st4879"></a>Naknada za korišćenje javne površine za oglašavanje za sopstvene potrebe i za potrebe drugih lica, kao i za korišćenje površine i objekta za oglašavanje za sopstvene potrebe i za potrebe drugih lica, za koje dozvolu izdaje nadležni organ jedinice lokalne samouprave
+<a id="izm-109-2025-cl47-st4881"></a>Naknada za korišćenje javne površine za oglašavanje za sopstvene potrebe i za potrebe drugih lica, kao i za korišćenje površine i objekta za oglašavanje za sopstvene potrebe i za potrebe drugih lica, za koje dozvolu izdaje nadležni organ jedinice lokalne samouprave
 
-<a id="izm-109-2025-cl47-st4880"></a>m²
+<a id="izm-109-2025-cl47-st4882"></a>m²
 
-<a id="izm-109-2025-cl47-st4881"></a>121,49
+<a id="izm-109-2025-cl47-st4883"></a>126,47
 
-<a id="izm-109-2025-cl47-st4882"></a>3.
+<a id="izm-109-2025-cl47-st4884"></a>3.
 
-<a id="izm-109-2025-cl47-st4883"></a>Naknada za korišćenje javne površine po osnovu zauzeća građevinskim materijalom i za izvođenje građevinskih radova i izgradnju
+<a id="izm-109-2025-cl47-st4885"></a>Naknada za korišćenje javne površine po osnovu zauzeća građevinskim materijalom i za izvođenje građevinskih radova i izgradnju
 
-<a id="izm-109-2025-cl47-st4884"></a>m²
+<a id="izm-109-2025-cl47-st4886"></a>m²
 
-<a id="izm-109-2025-cl47-st4885"></a>218,68
+<a id="izm-109-2025-cl47-st4887"></a>227,65
 
-<a id="izm-109-2025-cl47-st4886"></a>Prilog 13
+<a id="izm-109-2025-cl47-st4888"></a>Prilog 13
 
-<a id="izm-109-2025-cl47-st4887"></a>VISINA NAKNADE ZA KORIŠĆENJE PRIRODNOG LEKOVITOG FAKTORA
+<a id="izm-109-2025-cl47-st4889"></a>VISINA NAKNADE ZA KORIŠĆENJE PRIRODNOG LEKOVITOG FAKTORA
 
-<a id="izm-109-2025-cl47-st4888"></a>Redni
+<a id="izm-109-2025-cl47-st4890"></a>Redni
 
-<a id="izm-109-2025-cl47-st4889"></a>broj
+<a id="izm-109-2025-cl47-st4891"></a>broj
 
-<a id="izm-109-2025-cl47-st4890"></a>Vrsta lekovitog faktora
+<a id="izm-109-2025-cl47-st4892"></a>Vrsta lekovitog faktora
 
-<a id="izm-109-2025-cl47-st4891"></a>Jedinica mere
+<a id="izm-109-2025-cl47-st4893"></a>Jedinica mere
 
-<a id="izm-109-2025-cl47-st4892"></a>Najviši iznos naknade
+<a id="izm-109-2025-cl47-st4894"></a>Najviši iznos naknade
 
-<a id="izm-109-2025-cl47-st4893"></a>(dinara)
+<a id="izm-109-2025-cl47-st4895"></a>(dinara)
 
-<a id="izm-109-2025-cl47-st4894"></a>1.
+<a id="izm-109-2025-cl47-st4896"></a>1.
 
-<a id="izm-109-2025-cl47-st4895"></a>termalna i mineralna voda
+<a id="izm-109-2025-cl47-st4897"></a>termalna i mineralna voda
 
-<a id="izm-109-2025-cl47-st4896"></a>m³
+<a id="izm-109-2025-cl47-st4898"></a>m³
 
-<a id="izm-109-2025-cl47-st4897"></a>106
+<a id="izm-109-2025-cl47-st4899"></a>110
 
-<a id="izm-109-2025-cl47-st4898"></a>Prilog broj 14
+<a id="izm-109-2025-cl47-st4900"></a>Prilog broj 14
 
-<a id="izm-109-2025-cl47-st4899"></a>VISINA NAKNADE ZA KORIŠĆENJE TURISTIČKOG PROSTORA
+<a id="izm-109-2025-cl47-st4901"></a>VISINA NAKNADE ZA KORIŠĆENJE TURISTIČKOG PROSTORA
 
-<a id="izm-109-2025-cl47-st4900"></a>Tabela 1. Visina naknade za korišćenje turističkog prostora za postavljanje objekata za zabavu, sport, rekraciju, postavljanje reklama
+<a id="izm-109-2025-cl47-st4902"></a>Tabela 1. Visina naknade za korišćenje turističkog prostora za postavljanje objekata za zabavu, sport, rekraciju, postavljanje reklama
 
-<a id="izm-109-2025-cl47-st4901"></a>RED. BR.
+<a id="izm-109-2025-cl47-st4903"></a>RED. BR.
 
-<a id="izm-109-2025-cl47-st4902"></a>PREDMET NAKNADE
+<a id="izm-109-2025-cl47-st4904"></a>PREDMET NAKNADE
 
-<a id="izm-109-2025-cl47-st4903"></a>PERIOD
+<a id="izm-109-2025-cl47-st4905"></a>PERIOD
 
-<a id="izm-109-2025-cl47-st4904"></a>OSNOVICA
+<a id="izm-109-2025-cl47-st4906"></a>OSNOVICA
 
-<a id="izm-109-2025-cl47-st4905"></a>NAKNADA U DINARIMA
+<a id="izm-109-2025-cl47-st4907"></a>NAKNADA U DINARIMA
 
-<a id="izm-109-2025-cl47-st4906"></a>1.
+<a id="izm-109-2025-cl47-st4908"></a>1.
 
-<a id="izm-109-2025-cl47-st4907"></a>objekti za zabavu i održavanje drugih predstava (cirkuske predstave, luna parkovi, sportsko-rekreativne aktivnosti i dr.)
+<a id="izm-109-2025-cl47-st4909"></a>objekti za zabavu i održavanje drugih predstava (cirkuske predstave, luna parkovi, sportsko-rekreativne aktivnosti i dr.)
 
-<a id="izm-109-2025-cl47-st4908"></a>Dnevno
+<a id="izm-109-2025-cl47-st4910"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4909"></a>Po m²
+<a id="izm-109-2025-cl47-st4911"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4910"></a>8 – 363
+<a id="izm-109-2025-cl47-st4912"></a>8 – 378
 
-<a id="izm-109-2025-cl47-st4911"></a>2.
+<a id="izm-109-2025-cl47-st4913"></a>2.
 
-<a id="izm-109-2025-cl47-st4912"></a>Postavljanje bine za koncert, manifestaciju i dr.
+<a id="izm-109-2025-cl47-st4914"></a>Postavljanje bine za koncert, manifestaciju i dr.
 
-<a id="izm-109-2025-cl47-st4913"></a>Dnevno
+<a id="izm-109-2025-cl47-st4915"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4914"></a>Po bini
+<a id="izm-109-2025-cl47-st4916"></a>Po bini
 
-<a id="izm-109-2025-cl47-st4915"></a>6.074 – 24.299
+<a id="izm-109-2025-cl47-st4917"></a>6.323 – 25.295
 
-<a id="izm-109-2025-cl47-st4916"></a>3.
+<a id="izm-109-2025-cl47-st4918"></a>3.
 
-<a id="izm-109-2025-cl47-st4917"></a>Postavljanje rikše, bicikla (za iznajmljivanje) i dr.
+<a id="izm-109-2025-cl47-st4919"></a>Postavljanje rikše, bicikla (za iznajmljivanje) i dr.
 
-<a id="izm-109-2025-cl47-st4918"></a>Mesečno
+<a id="izm-109-2025-cl47-st4920"></a>Mesečno
 
-<a id="izm-109-2025-cl47-st4919"></a>Po komadu
+<a id="izm-109-2025-cl47-st4921"></a>Po komadu
 
-<a id="izm-109-2025-cl47-st4920"></a>363 – 4.860
+<a id="izm-109-2025-cl47-st4922"></a>378 – 5.059
 
-<a id="izm-109-2025-cl47-st4921"></a>4.
+<a id="izm-109-2025-cl47-st4923"></a>4.
 
-<a id="izm-109-2025-cl47-st4922"></a>Postavljanje table, panoa, bilborda, reklamnih štandova i sl. za vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st4924"></a>Postavljanje table, panoa, bilborda, reklamnih štandova i sl. za vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st4923"></a>Dnevno
+<a id="izm-109-2025-cl47-st4925"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4924"></a>Po komadu
+<a id="izm-109-2025-cl47-st4926"></a>Po komadu
 
-<a id="izm-109-2025-cl47-st4925"></a>1.215 – 9.719
+<a id="izm-109-2025-cl47-st4927"></a>1.265 – 10.117
 
-<a id="izm-109-2025-cl47-st4926"></a>5.
+<a id="izm-109-2025-cl47-st4928"></a>5.
 
-<a id="izm-109-2025-cl47-st4927"></a>Postavljanje table, panoa, bilborda ili druge reklamne oznake
+<a id="izm-109-2025-cl47-st4929"></a>Postavljanje table, panoa, bilborda ili druge reklamne oznake
 
-<a id="izm-109-2025-cl47-st4928"></a>Godišnje
+<a id="izm-109-2025-cl47-st4930"></a>Godišnje
 
-<a id="izm-109-2025-cl47-st4929"></a>Po m²
+<a id="izm-109-2025-cl47-st4931"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4930"></a>18.224 – 42.521
+<a id="izm-109-2025-cl47-st4932"></a>18.971 – 44.264
 
-<a id="izm-109-2025-cl47-st4931"></a>Tabela 2. Visina naknade za postavljanje privremenih objekata za obavljanje delatnosti (ugostiteljstvo, trgovinu, turizam)
+<a id="izm-109-2025-cl47-st4933"></a>Tabela 2. Visina naknade za postavljanje privremenih objekata za obavljanje delatnosti (ugostiteljstvo, trgovinu, turizam)
 
-<a id="izm-109-2025-cl47-st4932"></a>RED. BR.
+<a id="izm-109-2025-cl47-st4934"></a>RED. BR.
 
-<a id="izm-109-2025-cl47-st4933"></a>PREDMET NAKNADE
+<a id="izm-109-2025-cl47-st4935"></a>PREDMET NAKNADE
 
-<a id="izm-109-2025-cl47-st4934"></a>PERIOD
+<a id="izm-109-2025-cl47-st4936"></a>PERIOD
 
-<a id="izm-109-2025-cl47-st4935"></a>OSNOVICA
+<a id="izm-109-2025-cl47-st4937"></a>OSNOVICA
 
-<a id="izm-109-2025-cl47-st4936"></a>NAKNADA U DINARIMA
+<a id="izm-109-2025-cl47-st4938"></a>NAKNADA U DINARIMA
 
-<a id="izm-109-2025-cl47-st4937"></a>1.
+<a id="izm-109-2025-cl47-st4939"></a>1.
 
-<a id="izm-109-2025-cl47-st4938"></a>Postavljnje privremenih objekata za obavljanje delatnosti
+<a id="izm-109-2025-cl47-st4940"></a>Postavljnje privremenih objekata za obavljanje delatnosti
 
-<a id="izm-109-2025-cl47-st4939"></a>1.1.
+<a id="izm-109-2025-cl47-st4941"></a>1.1.
 
-<a id="izm-109-2025-cl47-st4940"></a>objekat za prodaju zanatskih predmeta i suvenira
+<a id="izm-109-2025-cl47-st4942"></a>objekat za prodaju zanatskih predmeta i suvenira
 
-<a id="izm-109-2025-cl47-st4941"></a>Dnevno
+<a id="izm-109-2025-cl47-st4943"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4942"></a>Po m²
+<a id="izm-109-2025-cl47-st4944"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4943"></a>303 – 1.215
+<a id="izm-109-2025-cl47-st4945"></a>315 – 1.265
 
-<a id="izm-109-2025-cl47-st4944"></a>1.2.
+<a id="izm-109-2025-cl47-st4946"></a>1.2.
 
-<a id="izm-109-2025-cl47-st4945"></a>objekti za prodaju lokalnih prehrambenih proizvoda, pića i napitaka
+<a id="izm-109-2025-cl47-st4947"></a>objekti za prodaju lokalnih prehrambenih proizvoda, pića i napitaka
 
-<a id="izm-109-2025-cl47-st4946"></a>Dnevno
+<a id="izm-109-2025-cl47-st4948"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4947"></a>Po m²
+<a id="izm-109-2025-cl47-st4949"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4948"></a>363 – 1.215
+<a id="izm-109-2025-cl47-st4950"></a>378 – 1.265
 
-<a id="izm-109-2025-cl47-st4949"></a>1.3.
+<a id="izm-109-2025-cl47-st4951"></a>1.3.
 
-<a id="izm-109-2025-cl47-st4950"></a>objekati za ugostiteljsku ponudu
+<a id="izm-109-2025-cl47-st4952"></a>objekati za ugostiteljsku ponudu
 
-<a id="izm-109-2025-cl47-st4951"></a>Dnevno
+<a id="izm-109-2025-cl47-st4953"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4952"></a>Po m²
+<a id="izm-109-2025-cl47-st4954"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4953"></a>1.215 – 3.646
+<a id="izm-109-2025-cl47-st4955"></a>1.265 – 3.765
 
-<a id="izm-109-2025-cl47-st4954"></a>1.4.
+<a id="izm-109-2025-cl47-st4956"></a>1.4.
 
-<a id="izm-109-2025-cl47-st4955"></a>objekti za prodaju/ponudu ostalih proizvoda
+<a id="izm-109-2025-cl47-st4957"></a>objekti za prodaju/ponudu ostalih proizvoda
 
-<a id="izm-109-2025-cl47-st4956"></a>Dnevno
+<a id="izm-109-2025-cl47-st4958"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4957"></a>Po m²
+<a id="izm-109-2025-cl47-st4959"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4958"></a>1.215 – 4.860
+<a id="izm-109-2025-cl47-st4960"></a>1.265 – 5.059
 
-<a id="izm-109-2025-cl47-st4959"></a>1.5.
+<a id="izm-109-2025-cl47-st4961"></a>1.5.
 
-<a id="izm-109-2025-cl47-st4960"></a>Postavljanje šatora
+<a id="izm-109-2025-cl47-st4962"></a>Postavljanje šatora
 
-<a id="izm-109-2025-cl47-st4961"></a>Dnevno
+<a id="izm-109-2025-cl47-st4963"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4962"></a>Po m²
+<a id="izm-109-2025-cl47-st4964"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4963"></a>19 – 244
+<a id="izm-109-2025-cl47-st4965"></a>20 – 254
 
-<a id="izm-109-2025-cl47-st4964"></a>1.6.
+<a id="izm-109-2025-cl47-st4966"></a>1.6.
 
-<a id="izm-109-2025-cl47-st4965"></a>Postavljanje štanda i dr. za sajmove i izložbe i prezentacija proizvoda
+<a id="izm-109-2025-cl47-st4967"></a>Postavljanje štanda i dr. za sajmove i izložbe i prezentacija proizvoda
 
-<a id="izm-109-2025-cl47-st4966"></a>Dnevno
+<a id="izm-109-2025-cl47-st4968"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4967"></a>Po štandu
+<a id="izm-109-2025-cl47-st4969"></a>Po štandu
 
-<a id="izm-109-2025-cl47-st4968"></a>1.215 – 6.074
+<a id="izm-109-2025-cl47-st4970"></a>1.265 – 6.323
 
-<a id="izm-109-2025-cl47-st4969"></a>1.7.
+<a id="izm-109-2025-cl47-st4971"></a>1.7.
 
-<a id="izm-109-2025-cl47-st4970"></a>Postavljanje uređaja (šank, frižider, zamrzivač, drugi aparat i sl.
+<a id="izm-109-2025-cl47-st4972"></a>Postavljanje uređaja (šank, frižider, zamrzivač, drugi aparat i sl.
 
-<a id="izm-109-2025-cl47-st4971"></a>Dnevno
+<a id="izm-109-2025-cl47-st4973"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st4972"></a>Po uređaju
+<a id="izm-109-2025-cl47-st4974"></a>Po uređaju
 
-<a id="izm-109-2025-cl47-st4973"></a>607 – 3.646
+<a id="izm-109-2025-cl47-st4975"></a>632 – 3.795
 
-<a id="izm-109-2025-cl47-st4974"></a>1.8.
+<a id="izm-109-2025-cl47-st4976"></a>1.8.
 
-<a id="izm-109-2025-cl47-st4975"></a>Postavljanje uređaja i opreme za obavljanje delatnosti (tezge, autići,sportske sprave i rekviziti, stalci za držanje robe, oglasni panoi, zamrzivači, aparati za pečenje kokica, prodaju sladoleda i slični aparati)
+<a id="izm-109-2025-cl47-st4977"></a>Postavljanje uređaja i opreme za obavljanje delatnosti (tezge, autići,sportske sprave i rekviziti, stalci za držanje robe, oglasni panoi, zamrzivači, aparati za pečenje kokica, prodaju sladoleda i slični aparati)
 
-<a id="izm-109-2025-cl47-st4976"></a>Mesečno
+<a id="izm-109-2025-cl47-st4978"></a>Mesečno
 
-<a id="izm-109-2025-cl47-st4977"></a>Po uređaju/opremi
+<a id="izm-109-2025-cl47-st4979"></a>Po uređaju/opremi
 
-<a id="izm-109-2025-cl47-st4978"></a>2.429 – 7.289
+<a id="izm-109-2025-cl47-st4980"></a>2.529 – 7.588
 
-<a id="izm-109-2025-cl47-st4979"></a>1.9.
+<a id="izm-109-2025-cl47-st4981"></a>1.9.
 
-<a id="izm-109-2025-cl47-st4980"></a>Postavljanje stolova i stolica
+<a id="izm-109-2025-cl47-st4982"></a>Postavljanje stolova i stolica
 
-<a id="izm-109-2025-cl47-st4981"></a>Mesečno
+<a id="izm-109-2025-cl47-st4983"></a>Mesečno
 
-<a id="izm-109-2025-cl47-st4982"></a>Po m²
+<a id="izm-109-2025-cl47-st4984"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4983"></a>244 – 486
+<a id="izm-109-2025-cl47-st4985"></a>254 – 506
 
-<a id="izm-109-2025-cl47-st4984"></a>1.10.
+<a id="izm-109-2025-cl47-st4986"></a>1.10.
 
-<a id="izm-109-2025-cl47-st4985"></a>Postavljanje stajališta za taksi, rent a car, limo service i sl.
+<a id="izm-109-2025-cl47-st4987"></a>Postavljanje stajališta za taksi, rent a car, limo service i sl.
 
-<a id="izm-109-2025-cl47-st4986"></a>Godišnje
+<a id="izm-109-2025-cl47-st4988"></a>Godišnje
 
-<a id="izm-109-2025-cl47-st4987"></a>Po vozilu
+<a id="izm-109-2025-cl47-st4989"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st4988"></a>6.074 – 12.149
+<a id="izm-109-2025-cl47-st4990"></a>6.323 – 12.647
 
-<a id="izm-109-2025-cl47-st4989"></a>2.
+<a id="izm-109-2025-cl47-st4991"></a>2.
 
-<a id="izm-109-2025-cl47-st4990"></a>Postavljanje privremenih objekata za obavljanje delatnosti za vreme trajanja manifestacija
+<a id="izm-109-2025-cl47-st4992"></a>Postavljanje privremenih objekata za obavljanje delatnosti za vreme trajanja manifestacija
 
-<a id="izm-109-2025-cl47-st4991"></a>2.1.
+<a id="izm-109-2025-cl47-st4993"></a>2.1.
 
-<a id="izm-109-2025-cl47-st4992"></a>Postavljanje šatora
+<a id="izm-109-2025-cl47-st4994"></a>Postavljanje šatora
 
-<a id="izm-109-2025-cl47-st4993"></a>vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st4995"></a>vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st4994"></a>Po m²
+<a id="izm-109-2025-cl47-st4996"></a>Po m²
 
-<a id="izm-109-2025-cl47-st4995"></a>244 – 2.429
+<a id="izm-109-2025-cl47-st4997"></a>254 – 2.529
 
-<a id="izm-109-2025-cl47-st4996"></a>2.2.
+<a id="izm-109-2025-cl47-st4998"></a>2.2.
 
-<a id="izm-109-2025-cl47-st4997"></a>Objekat za prodaju zanatskih predmeta i suvenira
+<a id="izm-109-2025-cl47-st4999"></a>Objekat za prodaju zanatskih predmeta i suvenira
 
-<a id="izm-109-2025-cl47-st4998"></a>vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st5000"></a>vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st4999"></a>Po m²
+<a id="izm-109-2025-cl47-st5001"></a>Po m²
 
-<a id="izm-109-2025-cl47-st5000"></a>607 – 3.646
+<a id="izm-109-2025-cl47-st5002"></a>632 – 3.795
 
-<a id="izm-109-2025-cl47-st5001"></a>2.3.
+<a id="izm-109-2025-cl47-st5003"></a>2.3.
 
-<a id="izm-109-2025-cl47-st5002"></a>Objekat za prodaju lokalnih prehrambenih proizvoda, pića i napitaka i dr.
+<a id="izm-109-2025-cl47-st5004"></a>Objekat za prodaju lokalnih prehrambenih proizvoda, pića i napitaka i dr.
 
-<a id="izm-109-2025-cl47-st5003"></a>vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st5005"></a>vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st5004"></a>Po m²
+<a id="izm-109-2025-cl47-st5006"></a>Po m²
 
-<a id="izm-109-2025-cl47-st5005"></a>2.429 – 15.793
+<a id="izm-109-2025-cl47-st5007"></a>2.529 – 16.441
 
-<a id="izm-109-2025-cl47-st5006"></a>2.4.
+<a id="izm-109-2025-cl47-st5008"></a>2.4.
 
-<a id="izm-109-2025-cl47-st5007"></a>Objekat za ugostiteljsku ponudu
+<a id="izm-109-2025-cl47-st5009"></a>Objekat za ugostiteljsku ponudu
 
-<a id="izm-109-2025-cl47-st5008"></a>vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st5010"></a>vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st5009"></a>Po m²
+<a id="izm-109-2025-cl47-st5011"></a>Po m²
 
-<a id="izm-109-2025-cl47-st5010"></a>2.429– 18.224
+<a id="izm-109-2025-cl47-st5012"></a>2.529– 18.917
 
-<a id="izm-109-2025-cl47-st5011"></a>2.5.
+<a id="izm-109-2025-cl47-st5013"></a>2.5.
 
-<a id="izm-109-2025-cl47-st5012"></a>objekti za prodaju/ponudu ostalih proizvoda
+<a id="izm-109-2025-cl47-st5014"></a>objekti za prodaju/ponudu ostalih proizvoda
 
-<a id="izm-109-2025-cl47-st5013"></a>vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st5015"></a>vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st5014"></a>Po m²
+<a id="izm-109-2025-cl47-st5016"></a>Po m²
 
-<a id="izm-109-2025-cl47-st5015"></a>1.215 – 18.224
+<a id="izm-109-2025-cl47-st5017"></a>1.265 – 18.971
 
-<a id="izm-109-2025-cl47-st5016"></a>3.
+<a id="izm-109-2025-cl47-st5018"></a>3.
 
-<a id="izm-109-2025-cl47-st5017"></a>Organizovanje događaja
+<a id="izm-109-2025-cl47-st5019"></a>Organizovanje događaja
 
-<a id="izm-109-2025-cl47-st5018"></a>3.1.
+<a id="izm-109-2025-cl47-st5020"></a>3.1.
 
-<a id="izm-109-2025-cl47-st5019"></a>Održavanje koncerta i sl. događaja
+<a id="izm-109-2025-cl47-st5021"></a>Održavanje koncerta i sl. događaja
 
-<a id="izm-109-2025-cl47-st5020"></a>Dnevno
+<a id="izm-109-2025-cl47-st5022"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5021"></a>Po m²
+<a id="izm-109-2025-cl47-st5023"></a>Po m²
 
-<a id="izm-109-2025-cl47-st5022"></a>11 – 97
+<a id="izm-109-2025-cl47-st5024"></a>11 – 101
 
-<a id="izm-109-2025-cl47-st5023"></a>3.2.
+<a id="izm-109-2025-cl47-st5025"></a>3.2.
 
-<a id="izm-109-2025-cl47-st5024"></a>Organizacije venčanja ili krštenja sa posetom posebnim znamenitostima (izdvojena glavna atrakcija)
+<a id="izm-109-2025-cl47-st5026"></a>Organizacije venčanja ili krštenja sa posetom posebnim znamenitostima (izdvojena glavna atrakcija)
 
-<a id="izm-109-2025-cl47-st5025"></a>Dnevno
+<a id="izm-109-2025-cl47-st5027"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5026"></a>Po događaju
+<a id="izm-109-2025-cl47-st5028"></a>Po događaju
 
-<a id="izm-109-2025-cl47-st5027"></a>12.149 – 60.744
+<a id="izm-109-2025-cl47-st5029"></a>12.647 – 63.235
 
-<a id="izm-109-2025-cl47-st5028"></a>4.
+<a id="izm-109-2025-cl47-st5030"></a>4.
 
-<a id="izm-109-2025-cl47-st5029"></a>Postavljanje manjih montažnih objekata
+<a id="izm-109-2025-cl47-st5031"></a>Postavljanje manjih montažnih objekata
 
-<a id="izm-109-2025-cl47-st5030"></a>4.1.
+<a id="izm-109-2025-cl47-st5032"></a>4.1.
 
-<a id="izm-109-2025-cl47-st5031"></a>Montažni objekat–kiosk
+<a id="izm-109-2025-cl47-st5033"></a>Montažni objekat–kiosk
 
-<a id="izm-109-2025-cl47-st5032"></a>Mesečno
+<a id="izm-109-2025-cl47-st5034"></a>Mesečno
 
-<a id="izm-109-2025-cl47-st5033"></a>Po kiosku
+<a id="izm-109-2025-cl47-st5035"></a>Po kiosku
 
-<a id="izm-109-2025-cl47-st5034"></a>6.074 – 18.224
+<a id="izm-109-2025-cl47-st5036"></a>6.323 – 18.971
 
-<a id="izm-109-2025-cl47-st5035"></a>4.2.
+<a id="izm-109-2025-cl47-st5037"></a>4.2.
 
-<a id="izm-109-2025-cl47-st5036"></a>Uređaj uz kiosk
+<a id="izm-109-2025-cl47-st5038"></a>Uređaj uz kiosk
 
-<a id="izm-109-2025-cl47-st5037"></a>Mesečno
+<a id="izm-109-2025-cl47-st5039"></a>Mesečno
 
-<a id="izm-109-2025-cl47-st5038"></a>Po uređaju
+<a id="izm-109-2025-cl47-st5040"></a>Po uređaju
 
-<a id="izm-109-2025-cl47-st5039"></a>607 – 2.429
+<a id="izm-109-2025-cl47-st5041"></a>632 – 2.529
 
-<a id="izm-109-2025-cl47-st5040"></a>5.
+<a id="izm-109-2025-cl47-st5042"></a>5.
 
-<a id="izm-109-2025-cl47-st5041"></a>Korišćenje prostora u ostale svrhe
+<a id="izm-109-2025-cl47-st5043"></a>Korišćenje prostora u ostale svrhe
 
-<a id="izm-109-2025-cl47-st5042"></a>5.1.
+<a id="izm-109-2025-cl47-st5044"></a>5.1.
 
-<a id="izm-109-2025-cl47-st5043"></a>Korišćenje prostora u komercijalne svrhe
+<a id="izm-109-2025-cl47-st5045"></a>Korišćenje prostora u komercijalne svrhe
 
-<a id="izm-109-2025-cl47-st5044"></a>Dnevno
+<a id="izm-109-2025-cl47-st5046"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5045"></a>Po m²/
+<a id="izm-109-2025-cl47-st5047"></a>Po m²/
 
-<a id="izm-109-2025-cl47-st5046"></a>24 – 244
+<a id="izm-109-2025-cl47-st5048"></a>25 – 254
 
-<a id="izm-109-2025-cl47-st5047"></a>5.2.
+<a id="izm-109-2025-cl47-st5049"></a>5.2.
 
-<a id="izm-109-2025-cl47-st5048"></a>Korišćenje prostora u nekomercijalne svrhe
+<a id="izm-109-2025-cl47-st5050"></a>Korišćenje prostora u nekomercijalne svrhe
 
-<a id="izm-109-2025-cl47-st5049"></a>Dnevno
+<a id="izm-109-2025-cl47-st5051"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5050"></a>Po m²/
+<a id="izm-109-2025-cl47-st5052"></a>Po m²/
 
-<a id="izm-109-2025-cl47-st5051"></a>11 – 182
+<a id="izm-109-2025-cl47-st5053"></a>11 – 189
 
-<a id="izm-109-2025-cl47-st5052"></a>6.
+<a id="izm-109-2025-cl47-st5054"></a>6.
 
-<a id="izm-109-2025-cl47-st5053"></a>Snimanja (fotografisanje, audio i video snimanje)
+<a id="izm-109-2025-cl47-st5055"></a>Snimanja (fotografisanje, audio i video snimanje)
 
-<a id="izm-109-2025-cl47-st5054"></a>6.1.
+<a id="izm-109-2025-cl47-st5056"></a>6.1.
 
-<a id="izm-109-2025-cl47-st5055"></a>Igrani film ili reklamni film
+<a id="izm-109-2025-cl47-st5057"></a>Igrani film ili reklamni film
 
-<a id="izm-109-2025-cl47-st5056"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5058"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5057"></a>Po filmu
+<a id="izm-109-2025-cl47-st5059"></a>Po filmu
 
-<a id="izm-109-2025-cl47-st5058"></a>60.744 – 121.488
+<a id="izm-109-2025-cl47-st5060"></a>63.235 – 126.469
 
-<a id="izm-109-2025-cl47-st5059"></a>6.2.
+<a id="izm-109-2025-cl47-st5061"></a>6.2.
 
-<a id="izm-109-2025-cl47-st5060"></a>Dokumentarni film
+<a id="izm-109-2025-cl47-st5062"></a>Dokumentarni film
 
-<a id="izm-109-2025-cl47-st5061"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5063"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5062"></a>Po filmu
+<a id="izm-109-2025-cl47-st5064"></a>Po filmu
 
-<a id="izm-109-2025-cl47-st5063"></a>8.504 – 36.446
+<a id="izm-109-2025-cl47-st5065"></a>8.853 – 37.940
 
-<a id="izm-109-2025-cl47-st5064"></a>6.3.
+<a id="izm-109-2025-cl47-st5066"></a>6.3.
 
-<a id="izm-109-2025-cl47-st5065"></a>Profesionalno fotografisanje
+<a id="izm-109-2025-cl47-st5067"></a>Profesionalno fotografisanje
 
-<a id="izm-109-2025-cl47-st5066"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5068"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5067"></a>Po aparatu/kameri
+<a id="izm-109-2025-cl47-st5069"></a>Po aparatu/kameri
 
-<a id="izm-109-2025-cl47-st5068"></a>3.646 – 7.289
+<a id="izm-109-2025-cl47-st5070"></a>3.795 – 7.588
 
-<a id="izm-109-2025-cl47-st5069"></a>Tabela 3. Visnina naknade za ulazak u turistički prostor
+<a id="izm-109-2025-cl47-st5071"></a>Tabela 3. Visnina naknade za ulazak u turistički prostor
 
-<a id="izm-109-2025-cl47-st5070"></a>PREDMET NAKNADE
+<a id="izm-109-2025-cl47-st5072"></a>PREDMET NAKNADE
 
-<a id="izm-109-2025-cl47-st5071"></a>PERIOD
+<a id="izm-109-2025-cl47-st5073"></a>PERIOD
 
-<a id="izm-109-2025-cl47-st5072"></a>OSNOVICA
+<a id="izm-109-2025-cl47-st5074"></a>OSNOVICA
 
-<a id="izm-109-2025-cl47-st5073"></a>NAKNADA U DINARIMA
+<a id="izm-109-2025-cl47-st5075"></a>NAKNADA U DINARIMA
 
-<a id="izm-109-2025-cl47-st5074"></a>1.
+<a id="izm-109-2025-cl47-st5076"></a>1.
 
-<a id="izm-109-2025-cl47-st5075"></a>Ulazak i boravak posetilaca bez posete posebnim znamenitostima (izdvojeno od glavne i dodatnih atrakcija za koje se posebno izdaju ulaznice)
+<a id="izm-109-2025-cl47-st5077"></a>Ulazak i boravak posetilaca bez posete posebnim znamenitostima (izdvojeno od glavne i dodatnih atrakcija za koje se posebno izdaju ulaznice)
 
-<a id="izm-109-2025-cl47-st5076"></a>1.1.
+<a id="izm-109-2025-cl47-st5078"></a>1.1.
 
-<a id="izm-109-2025-cl47-st5077"></a>Punoletni posetilac
+<a id="izm-109-2025-cl47-st5079"></a>Punoletni posetilac
 
-<a id="izm-109-2025-cl47-st5078"></a>Dnevno
+<a id="izm-109-2025-cl47-st5080"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5079"></a>po osobi
+<a id="izm-109-2025-cl47-st5081"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5080"></a>122 – 244
+<a id="izm-109-2025-cl47-st5082"></a>127 – 254
 
-<a id="izm-109-2025-cl47-st5081"></a>2.
+<a id="izm-109-2025-cl47-st5083"></a>2.
 
-<a id="izm-109-2025-cl47-st5082"></a>Ulazak i boravak posetilaca sa posetom posebnim znamenitostima (izdvojena glavna atrakcija)
+<a id="izm-109-2025-cl47-st5084"></a>Ulazak i boravak posetilaca sa posetom posebnim znamenitostima (izdvojena glavna atrakcija)
 
-<a id="izm-109-2025-cl47-st5083"></a>2.1.
+<a id="izm-109-2025-cl47-st5085"></a>2.1.
 
-<a id="izm-109-2025-cl47-st5084"></a>Punoletni posetilac
+<a id="izm-109-2025-cl47-st5086"></a>Punoletni posetilac
 
-<a id="izm-109-2025-cl47-st5085"></a>Dnevno
+<a id="izm-109-2025-cl47-st5087"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5086"></a>po osobi
+<a id="izm-109-2025-cl47-st5088"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5087"></a>607 – 850
+<a id="izm-109-2025-cl47-st5089"></a>632 – 885
 
-<a id="izm-109-2025-cl47-st5088"></a>2.2.
+<a id="izm-109-2025-cl47-st5090"></a>2.2.
 
-<a id="izm-109-2025-cl47-st5089"></a>Grupa preko 10 posetilaca
+<a id="izm-109-2025-cl47-st5091"></a>Grupa preko 10 posetilaca
 
-<a id="izm-109-2025-cl47-st5090"></a>Dnevno
+<a id="izm-109-2025-cl47-st5092"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5091"></a>po osobi
+<a id="izm-109-2025-cl47-st5093"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5092"></a>486 – 730
+<a id="izm-109-2025-cl47-st5094"></a>506 – 760
 
-<a id="izm-109-2025-cl47-st5093"></a>2.3.
+<a id="izm-109-2025-cl47-st5095"></a>2.3.
 
-<a id="izm-109-2025-cl47-st5094"></a>Dete 7–18 godina
+<a id="izm-109-2025-cl47-st5096"></a>Dete 7–18 godina
 
-<a id="izm-109-2025-cl47-st5095"></a>Dnevno
+<a id="izm-109-2025-cl47-st5097"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5096"></a>po osobi
+<a id="izm-109-2025-cl47-st5098"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5097"></a>60 – 146
+<a id="izm-109-2025-cl47-st5099"></a>62 – 152
 
-<a id="izm-109-2025-cl47-st5098"></a>2.4.
+<a id="izm-109-2025-cl47-st5100"></a>2.4.
 
-<a id="izm-109-2025-cl47-st5099"></a>Ekskurzije, studenti
+<a id="izm-109-2025-cl47-st5101"></a>Ekskurzije, studenti
 
-<a id="izm-109-2025-cl47-st5100"></a>Dnevno
+<a id="izm-109-2025-cl47-st5102"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5101"></a>po osobi
+<a id="izm-109-2025-cl47-st5103"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5102"></a>182 – 244
+<a id="izm-109-2025-cl47-st5104"></a>189 – 254
 
-<a id="izm-109-2025-cl47-st5103"></a>3.
+<a id="izm-109-2025-cl47-st5105"></a>3.
 
-<a id="izm-109-2025-cl47-st5104"></a>Ulazak i boravak posetilaca sa posetom posebnim znamenitostima (izdvojena glavna atrakcija) i aktivnim učešćem za koje je potrebno obezbediti posebno obučene pratioce
+<a id="izm-109-2025-cl47-st5106"></a>Ulazak i boravak posetilaca sa posetom posebnim znamenitostima (izdvojena glavna atrakcija) i aktivnim učešćem za koje je potrebno obezbediti posebno obučene pratioce
 
-<a id="izm-109-2025-cl47-st5105"></a>3.1
+<a id="izm-109-2025-cl47-st5107"></a>3.1
 
-<a id="izm-109-2025-cl47-st5106"></a>punoletni posetilac
+<a id="izm-109-2025-cl47-st5108"></a>punoletni posetilac
 
-<a id="izm-109-2025-cl47-st5107"></a>Dnevno
+<a id="izm-109-2025-cl47-st5109"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5108"></a>po osobi
+<a id="izm-109-2025-cl47-st5110"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5109"></a>875 – 1.594
+<a id="izm-109-2025-cl47-st5111"></a>911 – 1.659
 
-<a id="izm-109-2025-cl47-st5110"></a>3.2
+<a id="izm-109-2025-cl47-st5112"></a>3.2
 
-<a id="izm-109-2025-cl47-st5111"></a>grupa od 5 do 10 posetilaca
+<a id="izm-109-2025-cl47-st5113"></a>grupa od 5 do 10 posetilaca
 
-<a id="izm-109-2025-cl47-st5112"></a>Dnevno
+<a id="izm-109-2025-cl47-st5114"></a>Dnevno
 
-<a id="izm-109-2025-cl47-st5113"></a>po osobi
+<a id="izm-109-2025-cl47-st5115"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5114"></a>668 – 850
+<a id="izm-109-2025-cl47-st5116"></a>695 – 885
 
-<a id="izm-109-2025-cl47-st5115"></a>4.
+<a id="izm-109-2025-cl47-st5117"></a>4.
 
-<a id="izm-109-2025-cl47-st5116"></a>Ulazak i boravak posetilaca sa posetom posebnim znamenitostima, kao učesnik organizovanog događaja (venčanja, krštenja, koncerta i sl.)
+<a id="izm-109-2025-cl47-st5118"></a>Ulazak i boravak posetilaca sa posetom posebnim znamenitostima, kao učesnik organizovanog događaja (venčanja, krštenja, koncerta i sl.)
 
-<a id="izm-109-2025-cl47-st5117"></a>4.1
+<a id="izm-109-2025-cl47-st5119"></a>4.1
 
-<a id="izm-109-2025-cl47-st5118"></a>Punoletno lice
+<a id="izm-109-2025-cl47-st5120"></a>Punoletno lice
 
-<a id="izm-109-2025-cl47-st5119"></a>dnevno po događaju
+<a id="izm-109-2025-cl47-st5121"></a>dnevno po događaju
 
-<a id="izm-109-2025-cl47-st5120"></a>po osobi
+<a id="izm-109-2025-cl47-st5122"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5121"></a>244 – 363
+<a id="izm-109-2025-cl47-st5123"></a>254 – 378
 
-<a id="izm-109-2025-cl47-st5122"></a>4.2.
+<a id="izm-109-2025-cl47-st5124"></a>4.2.
 
-<a id="izm-109-2025-cl47-st5123"></a>Dete od 12 do 18
+<a id="izm-109-2025-cl47-st5125"></a>Dete od 12 do 18
 
-<a id="izm-109-2025-cl47-st5124"></a>dnevno po događaju
+<a id="izm-109-2025-cl47-st5126"></a>dnevno po događaju
 
-<a id="izm-109-2025-cl47-st5125"></a>po osobi
+<a id="izm-109-2025-cl47-st5127"></a>po osobi
 
-<a id="izm-109-2025-cl47-st5126"></a>36 – 122
+<a id="izm-109-2025-cl47-st5128"></a>37 – 127
 
-<a id="izm-109-2025-cl47-st5127"></a>5.
+<a id="izm-109-2025-cl47-st5129"></a>5.
 
-<a id="izm-109-2025-cl47-st5128"></a>Ulazak motornih vozila i bicikala
+<a id="izm-109-2025-cl47-st5130"></a>Ulazak motornih vozila i bicikala
 
-<a id="izm-109-2025-cl47-st5129"></a>5.1.
+<a id="izm-109-2025-cl47-st5131"></a>5.1.
 
-<a id="izm-109-2025-cl47-st5130"></a>Biciklo
+<a id="izm-109-2025-cl47-st5132"></a>Biciklo
 
-<a id="izm-109-2025-cl47-st5131"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5133"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5132"></a>Po biciklu
+<a id="izm-109-2025-cl47-st5134"></a>Po biciklu
 
-<a id="izm-109-2025-cl47-st5133"></a>0 – 36
+<a id="izm-109-2025-cl47-st5135"></a>0 – 37
 
-<a id="izm-109-2025-cl47-st5134"></a>5.2.
+<a id="izm-109-2025-cl47-st5136"></a>5.2.
 
-<a id="izm-109-2025-cl47-st5135"></a>Motorno vozilo A kategorije
+<a id="izm-109-2025-cl47-st5137"></a>Motorno vozilo A kategorije
 
-<a id="izm-109-2025-cl47-st5136"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5138"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5137"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5139"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5138"></a>60 – 122
+<a id="izm-109-2025-cl47-st5140"></a>62 – 127
 
-<a id="izm-109-2025-cl47-st5139"></a>5.3.
+<a id="izm-109-2025-cl47-st5141"></a>5.3.
 
-<a id="izm-109-2025-cl47-st5140"></a>Motornovozilo B kategorije
+<a id="izm-109-2025-cl47-st5142"></a>Motornovozilo B kategorije
 
-<a id="izm-109-2025-cl47-st5141"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5143"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5142"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5144"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5143"></a>84 – 244
+<a id="izm-109-2025-cl47-st5145"></a>87 – 254
 
-<a id="izm-109-2025-cl47-st5144"></a>5.4.
+<a id="izm-109-2025-cl47-st5146"></a>5.4.
 
-<a id="izm-109-2025-cl47-st5145"></a>Kombi vozilo
+<a id="izm-109-2025-cl47-st5147"></a>Kombi vozilo
 
-<a id="izm-109-2025-cl47-st5146"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5148"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5147"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5149"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5148"></a>303 – 486
+<a id="izm-109-2025-cl47-st5150"></a>315 – 506
 
-<a id="izm-109-2025-cl47-st5149"></a>5.5.
+<a id="izm-109-2025-cl47-st5151"></a>5.5.
 
-<a id="izm-109-2025-cl47-st5150"></a>Autobus
+<a id="izm-109-2025-cl47-st5152"></a>Autobus
 
-<a id="izm-109-2025-cl47-st5151"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5153"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5152"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5154"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5153"></a>363 – 972
+<a id="izm-109-2025-cl47-st5155"></a>378 – 1.012
 
-<a id="izm-109-2025-cl47-st5154"></a>6.
+<a id="izm-109-2025-cl47-st5156"></a>6.
 
-<a id="izm-109-2025-cl47-st5155"></a>Ulazak motornih vozila i bicikala za vreme trajanja manifestacije
+<a id="izm-109-2025-cl47-st5157"></a>Ulazak motornih vozila i bicikala za vreme trajanja manifestacije
 
-<a id="izm-109-2025-cl47-st5156"></a>6.1.
+<a id="izm-109-2025-cl47-st5158"></a>6.1.
 
-<a id="izm-109-2025-cl47-st5157"></a>Biciklo
+<a id="izm-109-2025-cl47-st5159"></a>Biciklo
 
-<a id="izm-109-2025-cl47-st5158"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5160"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5159"></a>Po biciklu
+<a id="izm-109-2025-cl47-st5161"></a>Po biciklu
 
-<a id="izm-109-2025-cl47-st5160"></a>0 – 61
+<a id="izm-109-2025-cl47-st5162"></a>0 – 64
 
-<a id="izm-109-2025-cl47-st5161"></a>6.2.
+<a id="izm-109-2025-cl47-st5163"></a>6.2.
 
-<a id="izm-109-2025-cl47-st5162"></a>Motorno vozilo A kategorije
+<a id="izm-109-2025-cl47-st5164"></a>Motorno vozilo A kategorije
 
-<a id="izm-109-2025-cl47-st5163"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5165"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5164"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5166"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5165"></a>97 – 182
+<a id="izm-109-2025-cl47-st5167"></a>101 – 189
 
-<a id="izm-109-2025-cl47-st5166"></a>6.3.
+<a id="izm-109-2025-cl47-st5168"></a>6.3.
 
-<a id="izm-109-2025-cl47-st5167"></a>Motornovozilo B kategorije
+<a id="izm-109-2025-cl47-st5169"></a>Motornovozilo B kategorije
 
-<a id="izm-109-2025-cl47-st5168"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5170"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5169"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5171"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5170"></a>182 – 303
+<a id="izm-109-2025-cl47-st5172"></a>189 – 315
 
-<a id="izm-109-2025-cl47-st5171"></a>6.4.
+<a id="izm-109-2025-cl47-st5173"></a>6.4.
 
-<a id="izm-109-2025-cl47-st5172"></a>Kombi vozilo
+<a id="izm-109-2025-cl47-st5174"></a>Kombi vozilo
 
-<a id="izm-109-2025-cl47-st5173"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5175"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5174"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5176"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5175"></a>363 – 607
+<a id="izm-109-2025-cl47-st5177"></a>378 – 632
 
-<a id="izm-109-2025-cl47-st5176"></a>6.5.
+<a id="izm-109-2025-cl47-st5178"></a>6.5.
 
-<a id="izm-109-2025-cl47-st5177"></a>Autobus
+<a id="izm-109-2025-cl47-st5179"></a>Autobus
 
-<a id="izm-109-2025-cl47-st5178"></a>Po danu/24 časa
+<a id="izm-109-2025-cl47-st5180"></a>Po danu/24 časa
 
-<a id="izm-109-2025-cl47-st5179"></a>Po vozilu
+<a id="izm-109-2025-cl47-st5181"></a>Po vozilu
 
-<a id="izm-109-2025-cl47-st5180"></a>486 – 1.093
+<a id="izm-109-2025-cl47-st5182"></a>506 – 1.138
 
-<a id="izm-109-2025-cl47-st5181"></a>Prilog 15
+<a id="izm-109-2025-cl47-st5183"></a>Prilog 15
 
-<a id="izm-109-2025-cl47-st5182"></a>Način utvrđivanja naknade za korišćenje numeracije
+<a id="izm-109-2025-cl47-st5184"></a>Način utvrđivanja naknade za korišćenje numeracije
 
 - 1) Godišnja naknada za korišćenje dodeljenih brojeva krajnjim korisnicima u javnoj fiksnoj komunikacionoj mreži obračunava se:
 
-<a id="izm-109-2025-cl47-st5183"></a>N = 7,2 x Dk
+<a id="izm-109-2025-cl47-st5185"></a>N = 7,2 x Dk
 
-<a id="izm-109-2025-cl47-st5184"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5186"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5185"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima;
+<a id="izm-109-2025-cl47-st5187"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima;
 
 - 2) Godišnja naknada za brojeve u javnoj fiksnoj komunikacionoj mreži koji podležu posebnim tehničkim uslovima od značaja za njenu upotrebu obračunava se:
 
-<a id="izm-109-2025-cl47-st5186"></a>N = 3,6 x (Do – Dk)
+<a id="izm-109-2025-cl47-st5188"></a>N = 3,6 x (Do – Dk)
 
-<a id="izm-109-2025-cl47-st5187"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5189"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5188"></a>Do – broj dodeljenih brojeva operatoru;
+<a id="izm-109-2025-cl47-st5190"></a>Do – broj dodeljenih brojeva operatoru;
 
-<a id="izm-109-2025-cl47-st5189"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima.
+<a id="izm-109-2025-cl47-st5191"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima.
 
 - 3) Godišnja naknada za korišćenje dodeljenih brojeva u javnoj mobilnoj komunikacionoj mreži obračunava se:
 
-<a id="izm-109-2025-cl47-st5190"></a>N = 10,8 x Dk
+<a id="izm-109-2025-cl47-st5192"></a>N = 10,8 x Dk
 
-<a id="izm-109-2025-cl47-st5191"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5193"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5192"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima.
+<a id="izm-109-2025-cl47-st5194"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima.
 
 - 4) Godišnja naknada za korišćenje dodeljenih brojeva za ostale negeografske usluge čiji nacionalni odredišni kôd počinje cifrom „9”, obračunava se:
 
-<a id="izm-109-2025-cl47-st5193"></a>N = (Do – Dk) x B + 10.800 x Dk
+<a id="izm-109-2025-cl47-st5195"></a>N = (Do – Dk) x B + 10.800 x Dk
 
-<a id="izm-109-2025-cl47-st5194"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5196"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5195"></a>B – koeficijent veličine bloka (10, 100, 1.000, 10.000), i za blok od:
+<a id="izm-109-2025-cl47-st5197"></a>B – koeficijent veličine bloka (10, 100, 1.000, 10.000), i za blok od:
 
-<a id="izm-109-2025-cl47-st5196"></a>10 brojeva iznosi 2.400 po neiskorišćenom broju,
+<a id="izm-109-2025-cl47-st5198"></a>10 brojeva iznosi 2.400 po neiskorišćenom broju,
 
-<a id="izm-109-2025-cl47-st5197"></a>100 brojeva iznosi 1.800 po neiskorišćenom broju,
+<a id="izm-109-2025-cl47-st5199"></a>100 brojeva iznosi 1.800 po neiskorišćenom broju,
 
-<a id="izm-109-2025-cl47-st5198"></a>1.000 brojeva iznosi 1.200 po neiskorišćenom broju,
+<a id="izm-109-2025-cl47-st5200"></a>1.000 brojeva iznosi 1.200 po neiskorišćenom broju,
 
-<a id="izm-109-2025-cl47-st5199"></a>10.000 brojeva iznosi 600 po neiskorišćenom broju;
+<a id="izm-109-2025-cl47-st5201"></a>10.000 brojeva iznosi 600 po neiskorišćenom broju;
 
-<a id="izm-109-2025-cl47-st5200"></a>Do – broj dodeljenih brojeva operatoru;
+<a id="izm-109-2025-cl47-st5202"></a>Do – broj dodeljenih brojeva operatoru;
 
-<a id="izm-109-2025-cl47-st5201"></a>Dk – broj dodeljenih brojeva korisnicima.
+<a id="izm-109-2025-cl47-st5203"></a>Dk – broj dodeljenih brojeva korisnicima.
 
 - 5) Godišnja naknada za korišćenje dodeljenih brojeva za ostale negeografske usluge čiji nacionalni odredišni kôd počinje ciframa „72”, „76” i „78”, obračunava se:
 
-<a id="izm-109-2025-cl47-st5202"></a>N = 7,2 x Dk
+<a id="izm-109-2025-cl47-st5204"></a>N = 7,2 x Dk
 
-<a id="izm-109-2025-cl47-st5203"></a>N – iznos godišnje naknade u dinarima
+<a id="izm-109-2025-cl47-st5205"></a>N – iznos godišnje naknade u dinarima
 
-<a id="izm-109-2025-cl47-st5204"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima
+<a id="izm-109-2025-cl47-st5206"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima
 
 - 6) Godišnja naknada za brojeve za ostale negeografske usluge čiji nacionalni odredišni kôd počinje ciframa „72”, „76” i „78”, obračunava se:
 
-<a id="izm-109-2025-cl47-st5205"></a>N = 3,6 x (Do – Dk)
+<a id="izm-109-2025-cl47-st5207"></a>N = 3,6 x (Do – Dk)
 
-<a id="izm-109-2025-cl47-st5206"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5208"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5207"></a>Do – broj dodeljenih brojeva operatoru;
+<a id="izm-109-2025-cl47-st5209"></a>Do – broj dodeljenih brojeva operatoru;
 
-<a id="izm-109-2025-cl47-st5208"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima.
+<a id="izm-109-2025-cl47-st5210"></a>Dk – broj dodeljenih brojeva krajnjim korisnicima.
 
 - 7) Godišnja naknada za korišćenje dodeljenih brojeva za ostale negeografske usluge čiji nacionalni odredišni kôd počinje ciframa „70” i „8” obračunava se:
 
-<a id="izm-109-2025-cl47-st5209"></a>N = (Do – Dk) x B + 1.080 x Dk
+<a id="izm-109-2025-cl47-st5211"></a>N = (Do – Dk) x B + 1.080 x Dk
 
-<a id="izm-109-2025-cl47-st5210"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5212"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5211"></a>B – koeficijent veličine bloka (10, 100, 1.000, 10.000), gde za blok od:
+<a id="izm-109-2025-cl47-st5213"></a>B – koeficijent veličine bloka (10, 100, 1.000, 10.000), gde za blok od:
 
-<a id="izm-109-2025-cl47-st5212"></a>10 brojeva iznosi 240 po neiskorišćenom broju,
+<a id="izm-109-2025-cl47-st5214"></a>10 brojeva iznosi 240 po neiskorišćenom broju,
 
-<a id="izm-109-2025-cl47-st5213"></a>100 brojeva iznosi 180 po neiskorišćenom broju,
+<a id="izm-109-2025-cl47-st5215"></a>100 brojeva iznosi 180 po neiskorišćenom broju,
 
-<a id="izm-109-2025-cl47-st5214"></a>1.000 brojeva iznosi 120 po neiskorišćenom broju,
+<a id="izm-109-2025-cl47-st5216"></a>1.000 brojeva iznosi 120 po neiskorišćenom broju,
 
-<a id="izm-109-2025-cl47-st5215"></a>10.000 brojeva iznosi 60 po neiskorišćenom broju;
+<a id="izm-109-2025-cl47-st5217"></a>10.000 brojeva iznosi 60 po neiskorišćenom broju;
 
-<a id="izm-109-2025-cl47-st5216"></a>Do – broj dodeljenih brojeva operatoru;
+<a id="izm-109-2025-cl47-st5218"></a>Do – broj dodeljenih brojeva operatoru;
 
-<a id="izm-109-2025-cl47-st5217"></a>Dk – broj dodeljenih brojeva korisnicima
+<a id="izm-109-2025-cl47-st5219"></a>Dk – broj dodeljenih brojeva korisnicima
 
 - 8) Godišnja naknada za korišćenje pojedinačno dodeljenih kratkih kôdova za usluge od javnog interesa obračunava se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5218"></a>N = Kk x Do
+<a id="izm-109-2025-cl47-st5220"></a>N = Kk x Do
 
-<a id="izm-109-2025-cl47-st5219"></a>N – iznos godišnje naknade u dinarima;
+<a id="izm-109-2025-cl47-st5221"></a>N – iznos godišnje naknade u dinarima;
 
-<a id="izm-109-2025-cl47-st5220"></a>Kk – koeficijent koji za:
+<a id="izm-109-2025-cl47-st5222"></a>Kk – koeficijent koji za:
 
-<a id="izm-109-2025-cl47-st5221"></a>– trocifreni kôd iznosi 225.000;
+<a id="izm-109-2025-cl47-st5223"></a>– trocifreni kôd iznosi 225.000;
 
-<a id="izm-109-2025-cl47-st5222"></a>– četvorocifreni kôd iznosi 45.000;
+<a id="izm-109-2025-cl47-st5224"></a>– četvorocifreni kôd iznosi 45.000;
 
-<a id="izm-109-2025-cl47-st5223"></a>– petocifreni kôd iznosi 22.500;
+<a id="izm-109-2025-cl47-st5225"></a>– petocifreni kôd iznosi 22.500;
 
-<a id="izm-109-2025-cl47-st5224"></a>Do – broj dodeljenih brojeva operatoru.
+<a id="izm-109-2025-cl47-st5226"></a>Do – broj dodeljenih brojeva operatoru.
 
 - 9) Godišnja naknada za korišćenje pojedinačno dodeljenih petocifrenih kratkih kôdova za pozivanje komercijalnih usluga iznosi 45.000,00 dinara;
 - 10) Godišnja naknada za korišćenje pojedinačno dodeljenih četvorocifrenih kratkih kôdova za pozivanje komercijalnih usluga iznosi 225.000,00 dinara;
 - 11) Godišnja naknada za korišćenje pojedinačno dodeljenih kôdova–adresa utvrđuje se u sledećem iznosu za:
 
-<a id="izm-109-2025-cl47-st5225"></a>– kôd međunarodne signalizacione tačke (ISPC)
-
-<a id="izm-109-2025-cl47-st5226"></a>270.000,00 dinara;
-
-<a id="izm-109-2025-cl47-st5227"></a>– kôd mobilne mreže (MNC)
+<a id="izm-109-2025-cl47-st5227"></a>– kôd međunarodne signalizacione tačke (ISPC)
 
 <a id="izm-109-2025-cl47-st5228"></a>270.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5229"></a>– prva dva dodeljena dvocifrena nacionalna odredišna koda mobilne mreže
+<a id="izm-109-2025-cl47-st5229"></a>– kôd mobilne mreže (MNC)
 
-<a id="izm-109-2025-cl47-st5230"></a>540.000,00 dinara;
+<a id="izm-109-2025-cl47-st5230"></a>270.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5231"></a>– dvocifreni nacionalni odredišni kôd mobilne mreže nakon prva dva dodeljena dvocifrena nacionalna odredišna koda mobilne mreže
+<a id="izm-109-2025-cl47-st5231"></a>– prva dva dodeljena dvocifrena nacionalna odredišna koda mobilne mreže
 
-<a id="izm-109-2025-cl47-st5232"></a>5.400.000,00 dinara;
+<a id="izm-109-2025-cl47-st5232"></a>540.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5233"></a>– trocifreni nacionalni odredišni kôd za virtuelne mobilne operatore
+<a id="izm-109-2025-cl47-st5233"></a>– dvocifreni nacionalni odredišni kôd mobilne mreže nakon prva dva dodeljena dvocifrena nacionalna odredišna koda mobilne mreže
 
-<a id="izm-109-2025-cl47-st5234"></a>270.000,00 dinara
+<a id="izm-109-2025-cl47-st5234"></a>5.400.000,00 dinara;
+
+<a id="izm-109-2025-cl47-st5235"></a>– trocifreni nacionalni odredišni kôd za virtuelne mobilne operatore
+
+<a id="izm-109-2025-cl47-st5236"></a>270.000,00 dinara
 
 - 12) Godišnja naknada za korišćenje pojedinačno dodeljenih kratkih SMS kodova za usluge sa dodatom vrednošću utvrđuje se u sledećem iznosu:
 
-<a id="izm-109-2025-cl47-st5235"></a>– četvorocifreni kôd
+<a id="izm-109-2025-cl47-st5237"></a>– četvorocifreni kôd
 
-<a id="izm-109-2025-cl47-st5236"></a>24.000,00 dinara;
+<a id="izm-109-2025-cl47-st5238"></a>24.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5237"></a>– petocifreni kôd
+<a id="izm-109-2025-cl47-st5239"></a>– petocifreni kôd
 
-<a id="izm-109-2025-cl47-st5238"></a>12.000,00 dinara;
+<a id="izm-109-2025-cl47-st5240"></a>12.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5239"></a>– šestocifreni kôd
+<a id="izm-109-2025-cl47-st5241"></a>– šestocifreni kôd
 
-<a id="izm-109-2025-cl47-st5240"></a>6.000,00 dinara;
+<a id="izm-109-2025-cl47-st5242"></a>6.000,00 dinara;
 
 - 13) Godišnja naknada za korišćenje pojedinačno dodeljenih kratkih SMS kodova za usluge sa dodatom vrednošću za komunalne usluge utvrđuje se u sledećem iznosu:
 
-<a id="izm-109-2025-cl47-st5241"></a>– četvorocifreni kôd
+<a id="izm-109-2025-cl47-st5243"></a>– četvorocifreni kôd
 
-<a id="izm-109-2025-cl47-st5242"></a>12.000,00 dinara;
+<a id="izm-109-2025-cl47-st5244"></a>12.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5243"></a>– petocifreni kôd
+<a id="izm-109-2025-cl47-st5245"></a>– petocifreni kôd
 
-<a id="izm-109-2025-cl47-st5244"></a>6.000,00 dinara;
+<a id="izm-109-2025-cl47-st5246"></a>6.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5245"></a>– šestocifreni kôd
+<a id="izm-109-2025-cl47-st5247"></a>– šestocifreni kôd
 
-<a id="izm-109-2025-cl47-st5246"></a>3.000,00 dinara.
+<a id="izm-109-2025-cl47-st5248"></a>3.000,00 dinara.
 
-<a id="izm-109-2025-cl47-st5247"></a>Prilog 16
+<a id="izm-109-2025-cl47-st5249"></a>Prilog 16
 
-<a id="izm-109-2025-cl47-st5248"></a>Način utvrđivanja naknade za korišćenje radio-frekvencija
+<a id="izm-109-2025-cl47-st5250"></a>Način utvrđivanja naknade za korišćenje radio-frekvencija
 
 - 1. Naknada za korišćenje radio-frekvencije u radiodifuznoj službi
 
-<a id="izm-109-2025-cl47-st5249"></a>Godišnja naknada za korišćenje radio-frekvencije u radio-difuznoj službi utvrđuje se na osnovu datih kriterijuma, a prema navedenim formulama:
+<a id="izm-109-2025-cl47-st5251"></a>Godišnja naknada za korišćenje radio-frekvencije u radio-difuznoj službi utvrđuje se na osnovu datih kriterijuma, a prema navedenim formulama:
 
-<a id="izm-109-2025-cl47-st5250"></a>1.1. Analogna radiodifuzna služba
+<a id="izm-109-2025-cl47-st5252"></a>1.1. Analogna radiodifuzna služba
 
-<a id="izm-109-2025-cl47-st5251"></a>N = O x A x V x G x D
+<a id="izm-109-2025-cl47-st5253"></a>N = O x A x V x G x D
 
-<a id="izm-109-2025-cl47-st5252"></a>gde je:
+<a id="izm-109-2025-cl47-st5254"></a>gde je:
 
-<a id="izm-109-2025-cl47-st5253"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5255"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5254"></a>O – osnovica za izračunavanje naknade je 15,00 dinara;
+<a id="izm-109-2025-cl47-st5256"></a>O – osnovica za izračunavanje naknade je 15,00 dinara;
 
-<a id="izm-109-2025-cl47-st5255"></a>A – broj stanovnika u zoni opsluživanja;
+<a id="izm-109-2025-cl47-st5257"></a>A – broj stanovnika u zoni opsluživanja;
 
-<a id="izm-109-2025-cl47-st5256"></a>V – vrsta - signala: za audio signal – koeficijent 0,01;
+<a id="izm-109-2025-cl47-st5258"></a>V – vrsta - signala: za audio signal – koeficijent 0,01;
 
-<a id="izm-109-2025-cl47-st5257"></a>G - način korišćenja radio-frekvencije:
+<a id="izm-109-2025-cl47-st5259"></a>G - način korišćenja radio-frekvencije:
 
-<a id="izm-109-2025-cl47-st5258"></a>a) ako se radio-frekvencija koristi u radio-mreži – koeficijent 1,5, u suprotnom koeficijent 1;
+<a id="izm-109-2025-cl47-st5260"></a>a) ako se radio-frekvencija koristi u radio-mreži – koeficijent 1,5, u suprotnom koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5259"></a>b) za zajedničko korišćenje jedne radio-frekvencije - koeficijent 1,5 pomnožen procentom (%) vremena korišćenja radio-frekvencije;
+<a id="izm-109-2025-cl47-st5261"></a>b) za zajedničko korišćenje jedne radio-frekvencije - koeficijent 1,5 pomnožen procentom (%) vremena korišćenja radio-frekvencije;
 
-<a id="izm-109-2025-cl47-st5260"></a>D – broj programa:
+<a id="izm-109-2025-cl47-st5262"></a>D – broj programa:
 
-<a id="izm-109-2025-cl47-st5261"></a>a) za jedan program, koeficijent 1;
+<a id="izm-109-2025-cl47-st5263"></a>a) za jedan program, koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5262"></a>b) za drugu i svaku sledeću radio-frekvenciju na kojima se emituju različiti programi – koeficijent 1,5.
+<a id="izm-109-2025-cl47-st5264"></a>b) za drugu i svaku sledeću radio-frekvenciju na kojima se emituju različiti programi – koeficijent 1,5.
 
-<a id="izm-109-2025-cl47-st5263"></a>1.2. Digitalna radio-difuzna služba
+<a id="izm-109-2025-cl47-st5265"></a>1.2. Digitalna radio-difuzna služba
 
-<a id="izm-109-2025-cl47-st5264"></a>1.2.1. Digitalna televizija (DVB-T2)
+<a id="izm-109-2025-cl47-st5266"></a>1.2.1. Digitalna televizija (DVB-T2)
 
-<a id="izm-109-2025-cl47-st5265"></a>N = O x A x V
+<a id="izm-109-2025-cl47-st5267"></a>N = O x A x V
 
-<a id="izm-109-2025-cl47-st5266"></a>gde je
+<a id="izm-109-2025-cl47-st5268"></a>gde je
 
-<a id="izm-109-2025-cl47-st5267"></a>N – visina godišnje naknade za korišćenje radio-frekvencija;
+<a id="izm-109-2025-cl47-st5269"></a>N – visina godišnje naknade za korišćenje radio-frekvencija;
 
-<a id="izm-109-2025-cl47-st5268"></a>O – osnovica, O = 18,00 dinara;
+<a id="izm-109-2025-cl47-st5270"></a>O – osnovica, O = 18,00 dinara;
 
-<a id="izm-109-2025-cl47-st5269"></a>A – broj stanovnika u relevantnoj oblasti izračunat na osnovu ostvarenog procenta pokrivenosti stanovništva digitalnim televizijskim signalom (Republika Srbija, ili jedna ili više zona raspodele);
+<a id="izm-109-2025-cl47-st5271"></a>A – broj stanovnika u relevantnoj oblasti izračunat na osnovu ostvarenog procenta pokrivenosti stanovništva digitalnim televizijskim signalom (Republika Srbija, ili jedna ili više zona raspodele);
 
-<a id="izm-109-2025-cl47-st5270"></a>V – koeficijent signala, V = 0,1.
+<a id="izm-109-2025-cl47-st5272"></a>V – koeficijent signala, V = 0,1.
 
-<a id="izm-109-2025-cl47-st5271"></a>1.2.2. Digitalni radio (T-DAB)
+<a id="izm-109-2025-cl47-st5273"></a>1.2.2. Digitalni radio (T-DAB)
 
-<a id="izm-109-2025-cl47-st5272"></a>N = O x A x S
+<a id="izm-109-2025-cl47-st5274"></a>N = O x A x S
 
-<a id="izm-109-2025-cl47-st5273"></a>gde je
+<a id="izm-109-2025-cl47-st5275"></a>gde je
 
-<a id="izm-109-2025-cl47-st5274"></a>N – visina godišnje naknade za korišćenje radio-frekvencija;
+<a id="izm-109-2025-cl47-st5276"></a>N – visina godišnje naknade za korišćenje radio-frekvencija;
 
-<a id="izm-109-2025-cl47-st5275"></a>O – osnovica, O = 18,00 dinara;
+<a id="izm-109-2025-cl47-st5277"></a>O – osnovica, O = 18,00 dinara;
 
-<a id="izm-109-2025-cl47-st5276"></a>A – broj stanovnika u relevantnoj oblasti izračunat na osnovu ostvarenog procenta pokrivenosti stanovništva digitalnim radijskim signalom (Republika Srbija, ili jedna ili više zona raspodele);
+<a id="izm-109-2025-cl47-st5278"></a>A – broj stanovnika u relevantnoj oblasti izračunat na osnovu ostvarenog procenta pokrivenosti stanovništva digitalnim radijskim signalom (Republika Srbija, ili jedna ili više zona raspodele);
 
-<a id="izm-109-2025-cl47-st5277"></a>S – koeficijent signala, S = 0,1.
+<a id="izm-109-2025-cl47-st5279"></a>S – koeficijent signala, S = 0,1.
 
 - 2. Naknada za korišćenje radio-frekvencija u mobilnoj i fiksnoj službi
 
-<a id="izm-109-2025-cl47-st5278"></a>2.1. Godišnja naknada za korišćenje jedne radio-frekvencije za radio-stanicu u radio-mreži sa simpleksnim, semidupleksnim i dupleksnim načinom rada, utvrđuje se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5280"></a>2.1. Godišnja naknada za korišćenje jedne radio-frekvencije za radio-stanicu u radio-mreži sa simpleksnim, semidupleksnim i dupleksnim načinom rada, utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5279"></a>N = O x Kd x Ks x Kt
+<a id="izm-109-2025-cl47-st5281"></a>N = O x Kd x Ks x Kt
 
-<a id="izm-109-2025-cl47-st5280"></a>Gde je:
+<a id="izm-109-2025-cl47-st5282"></a>Gde je:
 
-<a id="izm-109-2025-cl47-st5281"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5283"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5282"></a>O – osnovica za izračunavanje naknade 18.000,00 dinara;
+<a id="izm-109-2025-cl47-st5284"></a>O – osnovica za izračunavanje naknade 18.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5283"></a>Kd – način rada (simpleks ili semidupleks i dupleks):
+<a id="izm-109-2025-cl47-st5285"></a>Kd – način rada (simpleks ili semidupleks i dupleks):
 
-<a id="izm-109-2025-cl47-st5284"></a>a) za simpleksni način rada – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5286"></a>a) za simpleksni način rada – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5285"></a>b) za semidupleksni i dupleksni način rada – koeficijent 1;
+<a id="izm-109-2025-cl47-st5287"></a>b) za semidupleksni i dupleksni način rada – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5286"></a>Ks – broj radio-stanica u radio-mreži:
+<a id="izm-109-2025-cl47-st5288"></a>Ks – broj radio-stanica u radio-mreži:
 
-<a id="izm-109-2025-cl47-st5287"></a>a) do 100 – koeficijent 1;
+<a id="izm-109-2025-cl47-st5289"></a>a) do 100 – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5288"></a>b) do 200 – koeficijent 2;
+<a id="izm-109-2025-cl47-st5290"></a>b) do 200 – koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5289"></a>v) do 400 – koeficijent 3;
+<a id="izm-109-2025-cl47-st5291"></a>v) do 400 – koeficijent 3;
 
-<a id="izm-109-2025-cl47-st5290"></a>g) preko 400 – koeficijent 5;
+<a id="izm-109-2025-cl47-st5292"></a>g) preko 400 – koeficijent 5;
 
-<a id="izm-109-2025-cl47-st5291"></a>Kt – širina kanala:
+<a id="izm-109-2025-cl47-st5293"></a>Kt – širina kanala:
 
-<a id="izm-109-2025-cl47-st5292"></a>a) za širinu kanala 200 KHz – koeficijent 8;
+<a id="izm-109-2025-cl47-st5294"></a>a) za širinu kanala 200 KHz – koeficijent 8;
 
-<a id="izm-109-2025-cl47-st5293"></a>b) za širinu kanala 25 KHz – koeficijent 1;
+<a id="izm-109-2025-cl47-st5295"></a>b) za širinu kanala 25 KHz – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5294"></a>v) za širinu kanala 12,5 KHz – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5296"></a>v) za širinu kanala 12,5 KHz – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5295"></a>g) za širinu kanala 6,25 KHz – koeficijent 0,25.
+<a id="izm-109-2025-cl47-st5297"></a>g) za širinu kanala 6,25 KHz – koeficijent 0,25.
 
-<a id="izm-109-2025-cl47-st5296"></a>Ukoliko se jedna radio-frekvencija u radio-mreži koristi sa različitim širinama kanala, koeficijent širine kanala određuje se prema najvećoj korišćenoj širini kanala.
+<a id="izm-109-2025-cl47-st5298"></a>Ukoliko se jedna radio-frekvencija u radio-mreži koristi sa različitim širinama kanala, koeficijent širine kanala određuje se prema najvećoj korišćenoj širini kanala.
 
-<a id="izm-109-2025-cl47-st5297"></a>2.2. Godišnja naknada za korišćenje jednog para radio-frekvencija na deonici radio-relejne veze, za dupleksni način rada, odnosno jedne frekvencije za simpleksni način rada, za jednu polarizaciju, utvrđuje se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5299"></a>2.2. Godišnja naknada za korišćenje jednog para radio-frekvencija na deonici radio-relejne veze, za dupleksni način rada, odnosno jedne frekvencije za simpleksni način rada, za jednu polarizaciju, utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5298"></a>N = 2 x O x Kc x Kf x Kd
+<a id="izm-109-2025-cl47-st5300"></a>N = 2 x O x Kc x Kf x Kd
 
-<a id="izm-109-2025-cl47-st5299"></a>gde je:
+<a id="izm-109-2025-cl47-st5301"></a>gde je:
 
-<a id="izm-109-2025-cl47-st5300"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5302"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5301"></a>O – osnovica za izračunavanje naknade 21.000,00 dinara;
+<a id="izm-109-2025-cl47-st5303"></a>O – osnovica za izračunavanje naknade 21.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5302"></a>Kc – namena radio-mreže u kojoj se koristi radio-relejna veza, određena odgovarajućom širinom kanala (B), i to:
+<a id="izm-109-2025-cl47-st5304"></a>Kc – namena radio-mreže u kojoj se koristi radio-relejna veza, određena odgovarajućom širinom kanala (B), i to:
 
-<a id="izm-109-2025-cl47-st5303"></a>a) B ≤ 180 KHz – koeficijent 0,1;
+<a id="izm-109-2025-cl47-st5305"></a>a) B ≤ 180 KHz – koeficijent 0,1;
 
-<a id="izm-109-2025-cl47-st5304"></a>b) 180 KHz < B ≤ 700 KHz – koeficijent 0,2;
+<a id="izm-109-2025-cl47-st5306"></a>b) 180 KHz < B ≤ 700 KHz – koeficijent 0,2;
 
-<a id="izm-109-2025-cl47-st5305"></a>v) 700 KHz < B ≤1,75 MHz – koeficijent 0,3;
+<a id="izm-109-2025-cl47-st5307"></a>v) 700 KHz < B ≤1,75 MHz – koeficijent 0,3;
 
-<a id="izm-109-2025-cl47-st5306"></a>g) 1,75 MHz < B ≤ 3,5 MHz – koeficijent 0,4;
+<a id="izm-109-2025-cl47-st5308"></a>g) 1,75 MHz < B ≤ 3,5 MHz – koeficijent 0,4;
 
-<a id="izm-109-2025-cl47-st5307"></a>d) 3,5 MHz < B ≤ 7 MHz – koeficijent 1;
+<a id="izm-109-2025-cl47-st5309"></a>d) 3,5 MHz < B ≤ 7 MHz – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5308"></a>đ) 7 MHz < B ≤ 14 MHz – koeficijent 2;
+<a id="izm-109-2025-cl47-st5310"></a>đ) 7 MHz < B ≤ 14 MHz – koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5309"></a>e) 14 MHz < B ≤ 28 MHz – koeficijent 3;
+<a id="izm-109-2025-cl47-st5311"></a>e) 14 MHz < B ≤ 28 MHz – koeficijent 3;
 
-<a id="izm-109-2025-cl47-st5310"></a>ž) 28 MHz < B ≤ 40 MHz – koeficijent 4;
+<a id="izm-109-2025-cl47-st5312"></a>ž) 28 MHz < B ≤ 40 MHz – koeficijent 4;
 
-<a id="izm-109-2025-cl47-st5311"></a>z) 40 MHz < B ≤56 MHz – koeficijent 5;
+<a id="izm-109-2025-cl47-st5313"></a>z) 40 MHz < B ≤56 MHz – koeficijent 5;
 
-<a id="izm-109-2025-cl47-st5312"></a>i) 56 MHz < B ≤80 MHz – koeficijent 5,5;
+<a id="izm-109-2025-cl47-st5314"></a>i) 56 MHz < B ≤80 MHz – koeficijent 5,5;
 
-<a id="izm-109-2025-cl47-st5313"></a>j) 80 MHz < B ≤112 MHz – koeficijent 6;
+<a id="izm-109-2025-cl47-st5315"></a>j) 80 MHz < B ≤112 MHz – koeficijent 6;
 
-<a id="izm-109-2025-cl47-st5314"></a>k) 112 MHz < B – koeficijent 6,5;
+<a id="izm-109-2025-cl47-st5316"></a>k) 112 MHz < B – koeficijent 6,5;
 
-<a id="izm-109-2025-cl47-st5315"></a>Kf – namena radio-mreže u kojoj se koristi radio-relejna veza, određena frekvencijskim opsegom i to:
+<a id="izm-109-2025-cl47-st5317"></a>Kf – namena radio-mreže u kojoj se koristi radio-relejna veza, određena frekvencijskim opsegom i to:
 
-<a id="izm-109-2025-cl47-st5316"></a>a) f ≤ 10 GHz – koeficijent 1;
+<a id="izm-109-2025-cl47-st5318"></a>a) f ≤ 10 GHz – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5317"></a>b) 10 GHz < f ≤ 20 GHz – koeficijent 0,8;
+<a id="izm-109-2025-cl47-st5319"></a>b) 10 GHz < f ≤ 20 GHz – koeficijent 0,8;
 
-<a id="izm-109-2025-cl47-st5318"></a>v ) 20 GHz < f ≤ 30 GHz – koeficijent 0,6;
+<a id="izm-109-2025-cl47-st5320"></a>v ) 20 GHz < f ≤ 30 GHz – koeficijent 0,6;
 
-<a id="izm-109-2025-cl47-st5319"></a>g) f >30 GHz – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5321"></a>g) f >30 GHz – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5320"></a>gde je f radio-frekvencija izražena u GHz;
+<a id="izm-109-2025-cl47-st5322"></a>gde je f radio-frekvencija izražena u GHz;
 
-<a id="izm-109-2025-cl47-st5321"></a>Kd – način rada (dupleks ili simpleks):
+<a id="izm-109-2025-cl47-st5323"></a>Kd – način rada (dupleks ili simpleks):
 
-<a id="izm-109-2025-cl47-st5322"></a>a) za dupleksni rad – koeficijent 1;
+<a id="izm-109-2025-cl47-st5324"></a>a) za dupleksni rad – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5323"></a>b) za simpleksni rad – koeficijent 0,5.
+<a id="izm-109-2025-cl47-st5325"></a>b) za simpleksni rad – koeficijent 0,5.
 
-<a id="izm-109-2025-cl47-st5324"></a>Ukoliko se na istoj deonici koriste dva ili više susednih kanala u istom radio-frekvencijskom opsegu uz korišćenje horizontalne i vertikalne polarizacije za svaki pojedinačni kanal, visina naknade za prvu polarizaciju utvrđuje se prema stavu 1. ove podtačke, a visina naknade za drugu polarizaciju iznosi 20% naknade utvrđene stavom 1. ove podtačke.
+<a id="izm-109-2025-cl47-st5326"></a>Ukoliko se na istoj deonici koriste dva ili više susednih kanala u istom radio-frekvencijskom opsegu uz korišćenje horizontalne i vertikalne polarizacije za svaki pojedinačni kanal, visina naknade za prvu polarizaciju utvrđuje se prema stavu 1. ove podtačke, a visina naknade za drugu polarizaciju iznosi 20% naknade utvrđene stavom 1. ove podtačke.
 
-<a id="izm-109-2025-cl47-st5325"></a>2.3. Naknada za korišćenje radio-frekvencija za radio stanicu u javnoj komunikacionoj mreži
+<a id="izm-109-2025-cl47-st5327"></a>2.3. Naknada za korišćenje radio-frekvencija za radio stanicu u javnoj komunikacionoj mreži
 
-<a id="izm-109-2025-cl47-st5326"></a>2.3.1. Godišnja naknada za korišćenje radio-frekvencija u širokopojasnoj javnoj komunikacionoj mreži za baznu stanicu u radio-mreži sa dupleksnim načinom rada, utvrđuje se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5328"></a>2.3.1. Godišnja naknada za korišćenje radio-frekvencija u širokopojasnoj javnoj komunikacionoj mreži za baznu stanicu u radio-mreži sa dupleksnim načinom rada, utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5327"></a>N = O x Kc x Kp
+<a id="izm-109-2025-cl47-st5329"></a>N = O x Kc x Kp
 
-<a id="izm-109-2025-cl47-st5328"></a>gde je:
+<a id="izm-109-2025-cl47-st5330"></a>gde je:
 
-<a id="izm-109-2025-cl47-st5329"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5331"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5330"></a>O – osnovica za izračunavanje naknade – 90.000,00 dinara;
+<a id="izm-109-2025-cl47-st5332"></a>O – osnovica za izračunavanje naknade – 90.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5331"></a>Kc – namena radio-mreže u kojoj se radio stanica racionalno koristi određena odgovarajućom širinom kanala, i to:
+<a id="izm-109-2025-cl47-st5333"></a>Kc – namena radio-mreže u kojoj se radio stanica racionalno koristi određena odgovarajućom širinom kanala, i to:
 
-<a id="izm-109-2025-cl47-st5332"></a>a) za kanal širine 200 kHz – koeficijent 1;
+<a id="izm-109-2025-cl47-st5334"></a>a) za kanal širine 200 kHz – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5333"></a>b) za kanal širine 1,25 MHz – koeficijent 7;
+<a id="izm-109-2025-cl47-st5335"></a>b) za kanal širine 1,25 MHz – koeficijent 7;
 
-<a id="izm-109-2025-cl47-st5334"></a>Kp – broj pretplatnika (korisnika) u zoni opsluživanja (tržišna konkurencija):
+<a id="izm-109-2025-cl47-st5336"></a>Kp – broj pretplatnika (korisnika) u zoni opsluživanja (tržišna konkurencija):
 
-<a id="izm-109-2025-cl47-st5335"></a>a) p ≤ 500 pretplatnika – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5337"></a>a) p ≤ 500 pretplatnika – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5336"></a>b) 500< p ≤ 1.000 pretplatnika – koeficijent 1;
+<a id="izm-109-2025-cl47-st5338"></a>b) 500< p ≤ 1.000 pretplatnika – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5337"></a>v) 1.000 < p ≤ 5.000 pretplatnika – koeficijent 1,5;
+<a id="izm-109-2025-cl47-st5339"></a>v) 1.000 < p ≤ 5.000 pretplatnika – koeficijent 1,5;
 
-<a id="izm-109-2025-cl47-st5338"></a>g) 5.000 < p ≤ 10.000 pretplatnika – koeficijent 2;
+<a id="izm-109-2025-cl47-st5340"></a>g) 5.000 < p ≤ 10.000 pretplatnika – koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5339"></a>d) p > 10.000 pretplatnika – koeficijent 2,5.
+<a id="izm-109-2025-cl47-st5341"></a>d) p > 10.000 pretplatnika – koeficijent 2,5.
 
-<a id="izm-109-2025-cl47-st5340"></a>2.3.2. Godišnja naknada za korišćenje radio-frekvencija u javnoj mobilnoj komunikacionoj mreži sa dupleksnim načinom rada (Frequency Division Duplex – FDD ili Time Division Duplex – TDD), utvrđuje se po frekvencijskim opsezima prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5342"></a>2.3.2. Godišnja naknada za korišćenje radio-frekvencija u javnoj mobilnoj komunikacionoj mreži sa dupleksnim načinom rada (Frequency Division Duplex – FDD ili Time Division Duplex – TDD), utvrđuje se po frekvencijskim opsezima prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5341"></a>N = ∑Ni, i =1 do 7;
+<a id="izm-109-2025-cl47-st5343"></a>N = ∑Ni, i =1 do 7;
 
-<a id="izm-109-2025-cl47-st5342"></a>N – ukupna visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5344"></a>N – ukupna visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5343"></a>i = 1 za frekvencijski opseg 700 MHz;
+<a id="izm-109-2025-cl47-st5345"></a>i = 1 za frekvencijski opseg 700 MHz;
 
-<a id="izm-109-2025-cl47-st5344"></a>i = 2 za frekvencijski opseg 800 MHz;
+<a id="izm-109-2025-cl47-st5346"></a>i = 2 za frekvencijski opseg 800 MHz;
 
-<a id="izm-109-2025-cl47-st5345"></a>i = 3 za frekvencijski opseg 900 MHz;
+<a id="izm-109-2025-cl47-st5347"></a>i = 3 za frekvencijski opseg 900 MHz;
 
-<a id="izm-109-2025-cl47-st5346"></a>i = 4 za frekvencijski opseg 1800 MHz;
+<a id="izm-109-2025-cl47-st5348"></a>i = 4 za frekvencijski opseg 1800 MHz;
 
-<a id="izm-109-2025-cl47-st5347"></a>i = 5 za frekvencijski opseg 2100 MNz;
+<a id="izm-109-2025-cl47-st5349"></a>i = 5 za frekvencijski opseg 2100 MNz;
 
-<a id="izm-109-2025-cl47-st5348"></a>i = 6 za frekvencijski opseg 2600 MNz;
+<a id="izm-109-2025-cl47-st5350"></a>i = 6 za frekvencijski opseg 2600 MNz;
 
-<a id="izm-109-2025-cl47-st5349"></a>i = 7 za frekvencijski opseg 3600 MNz.
+<a id="izm-109-2025-cl47-st5351"></a>i = 7 za frekvencijski opseg 3600 MNz.
 
-<a id="izm-109-2025-cl47-st5350"></a>Gde je Ni – visina godišnje naknade po frekvencijskom opsegu:
+<a id="izm-109-2025-cl47-st5352"></a>Gde je Ni – visina godišnje naknade po frekvencijskom opsegu:
 
-<a id="izm-109-2025-cl47-st5351"></a>Ni = O x Koi x Kki x Kt x Kd
+<a id="izm-109-2025-cl47-st5353"></a>Ni = O x Koi x Kki x Kt x Kd
 
-<a id="izm-109-2025-cl47-st5352"></a>O – osnovica za izračunavanje naknade – 85.500,00 dinara;
+<a id="izm-109-2025-cl47-st5354"></a>O – osnovica za izračunavanje naknade – 85.500,00 dinara;
 
-<a id="izm-109-2025-cl47-st5353"></a>Koi – koeficijent određen frekvencijskim opsegom radio-mreže:
+<a id="izm-109-2025-cl47-st5355"></a>Koi – koeficijent određen frekvencijskim opsegom radio-mreže:
 
-<a id="izm-109-2025-cl47-st5354"></a>i = 1, koeficijent 2;
+<a id="izm-109-2025-cl47-st5356"></a>i = 1, koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5355"></a>i = 2, koeficijent 2;
+<a id="izm-109-2025-cl47-st5357"></a>i = 2, koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5356"></a>i = 3, koeficijent 2;
+<a id="izm-109-2025-cl47-st5358"></a>i = 3, koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5357"></a>i = 4, koeficijent 1;
+<a id="izm-109-2025-cl47-st5359"></a>i = 4, koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5358"></a>i = 5, koeficijent 1;
+<a id="izm-109-2025-cl47-st5360"></a>i = 5, koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5359"></a>i = 6, koeficijent 1;
+<a id="izm-109-2025-cl47-st5361"></a>i = 6, koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5360"></a>i = 7, koeficijent 0,4.
+<a id="izm-109-2025-cl47-st5362"></a>i = 7, koeficijent 0,4.
 
-<a id="izm-109-2025-cl47-st5361"></a>Kki – koeficijent koji označava broj osnovnih kanala širine 200 KHz u dodeljenom frekvencijskom opsegu i (i = 1,7), a koji se izračunava po formuli:
+<a id="izm-109-2025-cl47-st5363"></a>Kki – koeficijent koji označava broj osnovnih kanala širine 200 KHz u dodeljenom frekvencijskom opsegu i (i = 1,7), a koji se izračunava po formuli:
 
-<a id="izm-109-2025-cl47-st5362"></a>Kki = B/200, gde je B dodeljeni frekvencijski opseg u KHz (Downlink-DL za FDD);
+<a id="izm-109-2025-cl47-st5364"></a>Kki = B/200, gde je B dodeljeni frekvencijski opseg u KHz (Downlink-DL za FDD);
 
-<a id="izm-109-2025-cl47-st5363"></a>Kt – koeficijent određen tržišnom konkurencijom – zavisi od ukupnog broja pretplatnika (p) u svim dodeljenim frekvencijskim opsezima na 700 MHz, 800 MHz, 900 MHz, 1800 MHz, 2100 MHz, 2600 MHz i 3600 MHz po sledećem principu:
+<a id="izm-109-2025-cl47-st5365"></a>Kt – koeficijent određen tržišnom konkurencijom – zavisi od ukupnog broja pretplatnika (p) u svim dodeljenim frekvencijskim opsezima na 700 MHz, 800 MHz, 900 MHz, 1800 MHz, 2100 MHz, 2600 MHz i 3600 MHz po sledećem principu:
 
-<a id="izm-109-2025-cl47-st5364"></a>a) p ≤ 500.000 pretplatnika – koeficijent 0,25;
+<a id="izm-109-2025-cl47-st5366"></a>a) p ≤ 500.000 pretplatnika – koeficijent 0,25;
 
-<a id="izm-109-2025-cl47-st5365"></a>b) p ≤ 1.000.000 pretplatnika – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5367"></a>b) p ≤ 1.000.000 pretplatnika – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5366"></a>v) 1.000.000 < p ≤ 1.500.000 pretplatnika – koeficijent 1;
+<a id="izm-109-2025-cl47-st5368"></a>v) 1.000.000 < p ≤ 1.500.000 pretplatnika – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5367"></a>g) 1.500.000 < p ≤ 2.000.000 pretplatnika – koeficijent 1,5;
+<a id="izm-109-2025-cl47-st5369"></a>g) 1.500.000 < p ≤ 2.000.000 pretplatnika – koeficijent 1,5;
 
-<a id="izm-109-2025-cl47-st5368"></a>d) 2.000.000< p ≤ 2.500.000 pretplatnika – koeficijent 1,75.
+<a id="izm-109-2025-cl47-st5370"></a>d) 2.000.000< p ≤ 2.500.000 pretplatnika – koeficijent 1,75.
 
-<a id="izm-109-2025-cl47-st5369"></a>đ) 2.500.000 < p ≤ 3.000.000 pretplatnika – koeficijent 2;
+<a id="izm-109-2025-cl47-st5371"></a>đ) 2.500.000 < p ≤ 3.000.000 pretplatnika – koeficijent 2;
 
-<a id="izm-109-2025-cl47-st5370"></a>e) p > 3.000.000 pretplatnika – koeficijent 2,5.
+<a id="izm-109-2025-cl47-st5372"></a>e) p > 3.000.000 pretplatnika – koeficijent 2,5.
 
-<a id="izm-109-2025-cl47-st5371"></a>Kd – koeficijent određen načinom rada u dodeljenom frekvencijskom opsegu (FDD ili TDD):
+<a id="izm-109-2025-cl47-st5373"></a>Kd – koeficijent određen načinom rada u dodeljenom frekvencijskom opsegu (FDD ili TDD):
 
-<a id="izm-109-2025-cl47-st5372"></a>a) za FDD način rada – koeficijent 1;
+<a id="izm-109-2025-cl47-st5374"></a>a) za FDD način rada – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5373"></a>b) za TDD način rada – koeficijent 0,5.
+<a id="izm-109-2025-cl47-st5375"></a>b) za TDD način rada – koeficijent 0,5.
 
-<a id="izm-109-2025-cl47-st5374"></a>2.3.3. Godišnja naknada za korišćenje radio-frekvencije u javnoj komunikacionoj mreži sa fiksnim bežičnim pristupom (uključuje multimedijalne bežične sisteme), ukoliko se pravo korišćenja radio-frekvencije stiče izdavanjem pojedinačne dozvole za korišćenje radio-frekvencija po zahtevu, utvrđuje se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5376"></a>2.3.3. Godišnja naknada za korišćenje radio-frekvencije u javnoj komunikacionoj mreži sa fiksnim bežičnim pristupom (uključuje multimedijalne bežične sisteme), ukoliko se pravo korišćenja radio-frekvencije stiče izdavanjem pojedinačne dozvole za korišćenje radio-frekvencija po zahtevu, utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5375"></a>N = O x Ks x Kf x B x Kd
+<a id="izm-109-2025-cl47-st5377"></a>N = O x Ks x Kf x B x Kd
 
-<a id="izm-109-2025-cl47-st5376"></a>Gde je:
+<a id="izm-109-2025-cl47-st5378"></a>Gde je:
 
-<a id="izm-109-2025-cl47-st5377"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5379"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5378"></a>O – osnovica za izračunavanje naknade 30.000,00 dinara;
+<a id="izm-109-2025-cl47-st5380"></a>O – osnovica za izračunavanje naknade 30.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5379"></a>Ks – koeficijent broja baznih stanica (BBS) u mreži:
+<a id="izm-109-2025-cl47-st5381"></a>Ks – koeficijent broja baznih stanica (BBS) u mreži:
 
-<a id="izm-109-2025-cl47-st5380"></a>a) za BBS ≤ 10- koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5382"></a>a) za BBS ≤ 10- koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5381"></a>b) za 10 < BBS ≤ 50 – koeficijent 1;
+<a id="izm-109-2025-cl47-st5383"></a>b) za 10 < BBS ≤ 50 – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5382"></a>v) za 50 < BBS ≤ 100 – koeficijent 1,5;
+<a id="izm-109-2025-cl47-st5384"></a>v) za 50 < BBS ≤ 100 – koeficijent 1,5;
 
-<a id="izm-109-2025-cl47-st5383"></a>g) za 100 < BBS ≤ 200 – koeficijent 2,5;
+<a id="izm-109-2025-cl47-st5385"></a>g) za 100 < BBS ≤ 200 – koeficijent 2,5;
 
-<a id="izm-109-2025-cl47-st5384"></a>d) za BBS > 200 – koeficijent 3.
+<a id="izm-109-2025-cl47-st5386"></a>d) za BBS > 200 – koeficijent 3.
 
-<a id="izm-109-2025-cl47-st5385"></a>Kf – koeficijent frekvencijskog opsega (gde je f oznaka za radio-frekvenciju):
+<a id="izm-109-2025-cl47-st5387"></a>Kf – koeficijent frekvencijskog opsega (gde je f oznaka za radio-frekvenciju):
 
-<a id="izm-109-2025-cl47-st5386"></a>a) za f ≤ 1 GHz – koeficijent 1;
+<a id="izm-109-2025-cl47-st5388"></a>a) za f ≤ 1 GHz – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5387"></a>b) za 1 GHz < f ≤ 3 GHz – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5389"></a>b) za 1 GHz < f ≤ 3 GHz – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5388"></a>v) za 3 GHz < f ≤ 11 GHz – koeficijent 0,4;
+<a id="izm-109-2025-cl47-st5390"></a>v) za 3 GHz < f ≤ 11 GHz – koeficijent 0,4;
 
-<a id="izm-109-2025-cl47-st5389"></a>g) 11 GHz < f ≤ 30 GHz – koeficijent 0,2;
+<a id="izm-109-2025-cl47-st5391"></a>g) 11 GHz < f ≤ 30 GHz – koeficijent 0,2;
 
-<a id="izm-109-2025-cl47-st5390"></a>d) za f ˃ 30 GHz – koeficijent 0,1.
+<a id="izm-109-2025-cl47-st5392"></a>d) za f ˃ 30 GHz – koeficijent 0,1.
 
-<a id="izm-109-2025-cl47-st5391"></a>B – širina neuparenog frekvencijskog bloka izraženog u MNz, i
+<a id="izm-109-2025-cl47-st5393"></a>B – širina neuparenog frekvencijskog bloka izraženog u MNz, i
 
-<a id="izm-109-2025-cl47-st5392"></a>Kd – koeficijent načina rada radio-mreže:
+<a id="izm-109-2025-cl47-st5394"></a>Kd – koeficijent načina rada radio-mreže:
 
-<a id="izm-109-2025-cl47-st5393"></a>a) za FDD način rada – koeficijent 1;
+<a id="izm-109-2025-cl47-st5395"></a>a) za FDD način rada – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5394"></a>b) za TDD način rada – koeficijent 0,5.
+<a id="izm-109-2025-cl47-st5396"></a>b) za TDD način rada – koeficijent 0,5.
 
-<a id="izm-109-2025-cl47-st5395"></a>2.3.4. Godišnja naknada za korišćenje radio-frekvencije u javnoj komunikacionoj mreži sa fiksnim bežičnim pristupom, kada se pravo korišćenja radio-frekvencije stiče izdavanjem pojedinačne dozvole za korišćenje radio-frekvencija na osnovu javnog nadmetanja utvrđuje se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5397"></a>2.3.4. Godišnja naknada za korišćenje radio-frekvencije u javnoj komunikacionoj mreži sa fiksnim bežičnim pristupom, kada se pravo korišćenja radio-frekvencije stiče izdavanjem pojedinačne dozvole za korišćenje radio-frekvencija na osnovu javnog nadmetanja utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5396"></a>N = O x Kt x Kf x B x Kd
+<a id="izm-109-2025-cl47-st5398"></a>N = O x Kt x Kf x B x Kd
 
-<a id="izm-109-2025-cl47-st5397"></a>Gde je:
+<a id="izm-109-2025-cl47-st5399"></a>Gde je:
 
-<a id="izm-109-2025-cl47-st5398"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5400"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5399"></a>O – osnovica za izračunavanje naknade 30.000,00 dinara;
+<a id="izm-109-2025-cl47-st5401"></a>O – osnovica za izračunavanje naknade 30.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5400"></a>Kt – koeficijent broja stanovnika (BS) u zoni pokrivanja:
+<a id="izm-109-2025-cl47-st5402"></a>Kt – koeficijent broja stanovnika (BS) u zoni pokrivanja:
 
-<a id="izm-109-2025-cl47-st5401"></a>a) za BS ≤ 10.000 – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5403"></a>a) za BS ≤ 10.000 – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5402"></a>b) za 10.000 < BS ≤ 100.000 – koeficijent 1 ;
+<a id="izm-109-2025-cl47-st5404"></a>b) za 10.000 < BS ≤ 100.000 – koeficijent 1 ;
 
-<a id="izm-109-2025-cl47-st5403"></a>v) za 100.000 < BS ≤ 500.000 – koeficijent 1,5;
+<a id="izm-109-2025-cl47-st5405"></a>v) za 100.000 < BS ≤ 500.000 – koeficijent 1,5;
 
-<a id="izm-109-2025-cl47-st5404"></a>g) za 500.000 < BS ≤ 1.000.000 – koeficijent 2,5;
+<a id="izm-109-2025-cl47-st5406"></a>g) za 500.000 < BS ≤ 1.000.000 – koeficijent 2,5;
 
-<a id="izm-109-2025-cl47-st5405"></a>d) za BS > 1.000.000 – koeficijent 3.
+<a id="izm-109-2025-cl47-st5407"></a>d) za BS > 1.000.000 – koeficijent 3.
 
-<a id="izm-109-2025-cl47-st5406"></a>Kf – koeficijent frekvencijskog opsega (gde je f oznaka za radio-frekvenciju):
+<a id="izm-109-2025-cl47-st5408"></a>Kf – koeficijent frekvencijskog opsega (gde je f oznaka za radio-frekvenciju):
 
-<a id="izm-109-2025-cl47-st5407"></a>a) za f ≤ 1 GHz – koeficijent 1;
+<a id="izm-109-2025-cl47-st5409"></a>a) za f ≤ 1 GHz – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5408"></a>b) za 1 GHz < f ≤ 3 GHz – koeficijent 0,5;
+<a id="izm-109-2025-cl47-st5410"></a>b) za 1 GHz < f ≤ 3 GHz – koeficijent 0,5;
 
-<a id="izm-109-2025-cl47-st5409"></a>v) za 3 GHz < f ≤ 11 GHz – koeficijent 0,4;
+<a id="izm-109-2025-cl47-st5411"></a>v) za 3 GHz < f ≤ 11 GHz – koeficijent 0,4;
 
-<a id="izm-109-2025-cl47-st5410"></a>g) 11 GHz < f ≤ 30 GHz – koeficijent 0,2;
+<a id="izm-109-2025-cl47-st5412"></a>g) 11 GHz < f ≤ 30 GHz – koeficijent 0,2;
 
-<a id="izm-109-2025-cl47-st5411"></a>d) za f ˃ 30 GHz – koeficijent 0,1.
+<a id="izm-109-2025-cl47-st5413"></a>d) za f ˃ 30 GHz – koeficijent 0,1.
 
-<a id="izm-109-2025-cl47-st5412"></a>B – širina neuparenog frekvencijskog bloka izraženog u MNz, i
+<a id="izm-109-2025-cl47-st5414"></a>B – širina neuparenog frekvencijskog bloka izraženog u MNz, i
 
-<a id="izm-109-2025-cl47-st5413"></a>Kd – koeficijent načina rada radio-mreže:
+<a id="izm-109-2025-cl47-st5415"></a>Kd – koeficijent načina rada radio-mreže:
 
-<a id="izm-109-2025-cl47-st5414"></a>a) za FDD način rada – koeficijent 1;
+<a id="izm-109-2025-cl47-st5416"></a>a) za FDD način rada – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5415"></a>b) za TDD način rada – koeficijent 0,5.
+<a id="izm-109-2025-cl47-st5417"></a>b) za TDD način rada – koeficijent 0,5.
 
-<a id="izm-109-2025-cl47-st5416"></a>**Službeni glasnik RS, broj 109/2025
+<a id="izm-109-2025-cl47-st5418"></a>**Službeni glasnik RS, broj 109/2025
 
 - 3. Naknada za korišćenje radio-frekvencije za satelitsku radio stanicu
 
-<a id="izm-109-2025-cl47-st5417"></a>Godišnja naknada za korišćenje radio-frekvencije za satelitsku radio stanicu, utvrđuje se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5419"></a>Godišnja naknada za korišćenje radio-frekvencije za satelitsku radio stanicu, utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5418"></a>N = O x K k
+<a id="izm-109-2025-cl47-st5420"></a>N = O x K k
 
-<a id="izm-109-2025-cl47-st5419"></a>gde je:
+<a id="izm-109-2025-cl47-st5421"></a>gde je:
 
-<a id="izm-109-2025-cl47-st5420"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5422"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5421"></a>O – osnovica za izračunavanje naknade – 90.000,00 dinara;
+<a id="izm-109-2025-cl47-st5423"></a>O – osnovica za izračunavanje naknade – 90.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5422"></a>K k – vrsta radio stanice:
+<a id="izm-109-2025-cl47-st5424"></a>K k – vrsta radio stanice:
 
-<a id="izm-109-2025-cl47-st5423"></a>a) zemaljska stanica – koeficijent 1;
+<a id="izm-109-2025-cl47-st5425"></a>a) zemaljska stanica – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5424"></a>b) zemaljska prenosiva radio-stanica (SNG i druge) – koeficijent 0,3;
+<a id="izm-109-2025-cl47-st5426"></a>b) zemaljska prenosiva radio-stanica (SNG i druge) – koeficijent 0,3;
 
-<a id="izm-109-2025-cl47-st5425"></a>v) terminali u satelitskoj službi – koeficijent 0,1.
+<a id="izm-109-2025-cl47-st5427"></a>v) terminali u satelitskoj službi – koeficijent 0,1.
 
-<a id="izm-109-2025-cl47-st5426"></a>3a Naknada za korišćenje radio-frekvencije za radio-stanicu u mobilnoj satelitskoj službi CGC (Complementary Ground Component).
+<a id="izm-109-2025-cl47-st5428"></a>3a Naknada za korišćenje radio-frekvencije za radio-stanicu u mobilnoj satelitskoj službi CGC (Complementary Ground Component).
 
-<a id="izm-109-2025-cl47-st5427"></a>Godišnja naknada za korišćenje radio-frekvencija za radio-stanicu u mobilnoj satelitskoj službi CGC (Complementary Ground Component) izračunava se prema sledećoj formuli:
+<a id="izm-109-2025-cl47-st5429"></a>Godišnja naknada za korišćenje radio-frekvencija za radio-stanicu u mobilnoj satelitskoj službi CGC (Complementary Ground Component) izračunava se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5428"></a>N = O x Kf
+<a id="izm-109-2025-cl47-st5430"></a>N = O x Kf
 
-<a id="izm-109-2025-cl47-st5429"></a>gde je:
+<a id="izm-109-2025-cl47-st5431"></a>gde je:
 
-<a id="izm-109-2025-cl47-st5430"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5432"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5431"></a>O – osnovica za izračunavanje naknade – 85.500,00 dinara;
+<a id="izm-109-2025-cl47-st5433"></a>O – osnovica za izračunavanje naknade – 85.500,00 dinara;
 
-<a id="izm-109-2025-cl47-st5432"></a>Kf – broj osnovnih kanala širine 1 MNz u dodeljenom frekvencijskom opsegu (Downlink – DL).
+<a id="izm-109-2025-cl47-st5434"></a>Kf – broj osnovnih kanala širine 1 MNz u dodeljenom frekvencijskom opsegu (Downlink – DL).
 
 - 4. Naknada za korišćenje radio-frekvencije za druge radio stanice
 
-<a id="izm-109-2025-cl47-st5433"></a>4.1. Godišnja naknada za korišćenje radio-frekvencija za radio stanicu na vazduhoplovu, brodu, drugim plovilima i lokomotivi iznosi:
+<a id="izm-109-2025-cl47-st5435"></a>4.1. Godišnja naknada za korišćenje radio-frekvencija za radio stanicu na vazduhoplovu, brodu, drugim plovilima i lokomotivi iznosi:
 
-<a id="izm-109-2025-cl47-st5434"></a>4.1.1. za radio stanice na vazduhoplovu, brodu, drugim plovilima koje rade samo u VHF opsegu – 1.800,00 dinara;
+<a id="izm-109-2025-cl47-st5436"></a>4.1.1. za radio stanice na vazduhoplovu, brodu, drugim plovilima koje rade samo u VHF opsegu – 1.800,00 dinara;
 
-<a id="izm-109-2025-cl47-st5435"></a>4.1.2. za radio stanice na vazduhoplovu, brodu, drugim plovilima koje rade u opsezima: SHF, UHF, VHF, HF, MF – 9.000,00 dinara;
+<a id="izm-109-2025-cl47-st5437"></a>4.1.2. za radio stanice na vazduhoplovu, brodu, drugim plovilima koje rade u opsezima: SHF, UHF, VHF, HF, MF – 9.000,00 dinara;
 
-<a id="izm-109-2025-cl47-st5436"></a>4.1.3. za radio stanicu na lokomotivi – 3.600,00 dinara.
+<a id="izm-109-2025-cl47-st5438"></a>4.1.3. za radio stanicu na lokomotivi – 3.600,00 dinara.
 
-<a id="izm-109-2025-cl47-st5437"></a>4.2. Godišnja naknada za korišćenje radio-frekvencije za radio stanicu na kopnu koja je namenjena za: sigurnost vazdušne plovidbe, sigurnost plovidbe na unutrašnjim plovnim putevima, radio navigaciju, radio determinaciju, radio lokaciju, meteorološka i hidrološka osmatranja i istraživanja i naučne i druge svrhe, po radio stanici, iznosi 18.000,00 dinara.
+<a id="izm-109-2025-cl47-st5439"></a>4.2. Godišnja naknada za korišćenje radio-frekvencije za radio stanicu na kopnu koja je namenjena za: sigurnost vazdušne plovidbe, sigurnost plovidbe na unutrašnjim plovnim putevima, radio navigaciju, radio determinaciju, radio lokaciju, meteorološka i hidrološka osmatranja i istraživanja i naučne i druge svrhe, po radio stanici, iznosi 18.000,00 dinara.
 
-<a id="izm-109-2025-cl47-st5438"></a>Godišnja naknada za korišćenje radio-frekvencije za radio stanicu iz prethodnog stava koja koristi radio-frekvencije u okviru dodeljenog frekvencijskog opsega, po radio stanici iznosi 27.000,00 dinara.
+<a id="izm-109-2025-cl47-st5440"></a>Godišnja naknada za korišćenje radio-frekvencije za radio stanicu iz prethodnog stava koja koristi radio-frekvencije u okviru dodeljenog frekvencijskog opsega, po radio stanici iznosi 27.000,00 dinara.
 
-<a id="izm-109-2025-cl47-st5439"></a>Godišnja naknada za korišćenje radio-frekvencije za radio stanicu koja je namenjena za obeležavanje plovnih puteva, po radio stanici, iznosi 1.800,00 dinara.
+<a id="izm-109-2025-cl47-st5441"></a>Godišnja naknada za korišćenje radio-frekvencije za radio stanicu koja je namenjena za obeležavanje plovnih puteva, po radio stanici, iznosi 1.800,00 dinara.
 
-<a id="izm-109-2025-cl47-st5440"></a>4.3. Godišnja naknada za korišćenje jedne radio-frekvencije za radio-stanicu za terestričke audio i video PMSE aplikacije (uključujući SAP/SAB I ENG/OB) kao i servisne radio veze, iznosi 42.000,00 dinara.
+<a id="izm-109-2025-cl47-st5442"></a>4.3. Godišnja naknada za korišćenje jedne radio-frekvencije za radio-stanicu za terestričke audio i video PMSE aplikacije (uključujući SAP/SAB I ENG/OB) kao i servisne radio veze, iznosi 42.000,00 dinara.
 
 - 5. Visina naknade za privremeno korišćenje radio-frekvencija utvrđuje se prema sledećoj formuli:
 
-<a id="izm-109-2025-cl47-st5441"></a>NPR = N x KPR
+<a id="izm-109-2025-cl47-st5443"></a>NPR = N x KPR
 
-<a id="izm-109-2025-cl47-st5442"></a>gde je:
+<a id="izm-109-2025-cl47-st5444"></a>gde je:
 
-<a id="izm-109-2025-cl47-st5443"></a>N – visina godišnje naknade;
+<a id="izm-109-2025-cl47-st5445"></a>N – visina godišnje naknade;
 
-<a id="izm-109-2025-cl47-st5444"></a>KPR – koeficijent privremenog korišćenja radio-frekvencija koji je određen rokom važenja dozvole u danima (pr), i to:
+<a id="izm-109-2025-cl47-st5446"></a>KPR – koeficijent privremenog korišćenja radio-frekvencija koji je određen rokom važenja dozvole u danima (pr), i to:
 
-<a id="izm-109-2025-cl47-st5445"></a>a) za 1 ≤ pr ≤ 60 – koeficijent 0,2;
+<a id="izm-109-2025-cl47-st5447"></a>a) za 1 ≤ pr ≤ 60 – koeficijent 0,2;
 
-<a id="izm-109-2025-cl47-st5446"></a>b) za 61 ≤ pr ≤ 121 – koeficijent 0,4;
+<a id="izm-109-2025-cl47-st5448"></a>b) za 61 ≤ pr ≤ 121 – koeficijent 0,4;
 
-<a id="izm-109-2025-cl47-st5447"></a>v) za 122 ≤ pr ≤ 182- koeficijent 0,6;
+<a id="izm-109-2025-cl47-st5449"></a>v) za 122 ≤ pr ≤ 182- koeficijent 0,6;
 
-<a id="izm-109-2025-cl47-st5448"></a>g) za 183 ≤pr ≤ 243 – koeficijent 0,8;
+<a id="izm-109-2025-cl47-st5450"></a>g) za 183 ≤pr ≤ 243 – koeficijent 0,8;
 
-<a id="izm-109-2025-cl47-st5449"></a>d) za 244 ≤ pr ≤ 304 – koeficijent 1;
+<a id="izm-109-2025-cl47-st5451"></a>d) za 244 ≤ pr ≤ 304 – koeficijent 1;
 
-<a id="izm-109-2025-cl47-st5450"></a>đ) za 305 ≤ pr ≤ ne duži od godinu dana – koeficijent 1,2.
+<a id="izm-109-2025-cl47-st5452"></a>đ) za 305 ≤ pr ≤ ne duži od godinu dana – koeficijent 1,2.
 
 - 6. Godišnja naknada za korišćenje radio-frekvencija, odnosno radiofrekvencijskog spektra, na osnovu izdate pojedinačne dozvole obračunava se na godišnjem nivou u periodu važenja te pojedinačne dozvole.

@@ -15,7 +15,8 @@ Osveži korpus novim brojevima „Službenog glasnika RS“ i otvori PR. Uputstv
 4. Pročitaj `registar/pracenje/<datum>.md`. Za svaki akt sa neobično mnogo izmenjenih članova uporedi
    `git diff` njegovog `izvorni.txt`: greška parsera nije izmena propisa. „Nestali iz registra“ proveri pojedinačno.
 5. Provere: `python3 alati/proveri_korpus.py`, `python3 alati/kvalitet_korpusa.py --proveri` (nove nalaze
-   pogledaj; `--azuriraj` tek kad su stvarno svojstvo izvora), `python3 alati/proveri_reference.py`. Zastarela
+   pogledaj; `--azuriraj` tek kad su stvarno svojstvo izvora), `python3 alati/proveri_reference.py`,
+   `python3 alati/potpunost.py izmeri --kes <keš praćenja>` sa `--samo <id>` za svaki izmenjen akt iz izveštaja. Zastarela
    Lean referenca znači da je formalizovana odredba izmenjena: uskladi formalizaciju, ne samo heš.
 6. Kolizije: uradi sve iz `.claude/commands/oceni-kolizije.md`.
 7. Otvori PR „[claude] Sl. glasnik RS <od>–<do>“ sa izveštajem iz koraka 4 u opisu.

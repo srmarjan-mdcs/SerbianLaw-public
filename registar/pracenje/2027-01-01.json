@@ -1,0 +1,98 @@
+{
+ "datum": "2027-01-01",
+ "od_broja": "134/2026",
+ "do_broja": "134/2026",
+ "zbir": {
+  "ispravljen-tekst": 1,
+  "uskladjeni-iznosi": 3
+ },
+ "dogadjaji": [
+  {
+   "guid": "bddbeb66-c846-4e73-847e-0e0d11714972",
+   "naziv": "Zakon o akcizama",
+   "vrsta": "zakon",
+   "verzija": "80/2026",
+   "vazi_od": "2026-09-14",
+   "id": "zakon-o-akcizama",
+   "dir": "propisi/zakoni/javni-prihodi/zakon-o-akcizama",
+   "ranija_verzija": "80/2026",
+   "clanovi": {
+    "izmenjen": [],
+    "brisan": [],
+    "dodat": []
+   },
+   "problemi": [
+    "glasnik_razlika"
+   ],
+   "ishod": "ispravljen-tekst"
+  },
+  {
+   "guid": "8301fae0-6c3f-46d0-94c7-03d64234dca1",
+   "naziv": "Zakon o naknadama za korišćenje javnih dobara",
+   "vrsta": "zakon",
+   "verzija": "35/2026",
+   "vazi_od": "2027-01-01",
+   "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+   "dir": "propisi/zakoni/javni-prihodi/zakon-o-naknadama-za-koriscenje-javnih-dobara",
+   "ranija_verzija": "35/2026",
+   "clanovi": {
+    "izmenjen": [
+     "zakon-o-naknadama-za-koriscenje-javnih-dobara/izm-109-2025/cl-47"
+    ],
+    "brisan": [],
+    "dodat": []
+   },
+   "problemi": [],
+   "ishod": "uskladjeni-iznosi",
+   "broj": "120/2026"
+  },
+  {
+   "guid": "16e7ec07-f06f-4ca0-9b13-5bb0084bce77",
+   "naziv": "Zakon o porezima na upotrebu, držanje i nošenje dobara",
+   "vrsta": "zakon",
+   "verzija": "92/2023",
+   "vazi_od": "2027-01-01",
+   "id": "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara",
+   "dir": "propisi/zakoni/javni-prihodi/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara",
+   "ranija_verzija": "92/2023",
+   "clanovi": {
+    "izmenjen": [
+     "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/cl-4",
+     "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/cl-15",
+     "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/cl-19",
+     "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/cl-24"
+    ],
+    "brisan": [],
+    "dodat": []
+   },
+   "problemi": [
+    "rupe_u_numeraciji"
+   ],
+   "ishod": "uskladjeni-iznosi",
+   "broj": "134/2026"
+  },
+  {
+   "guid": "a508349c-94de-4e51-93a6-85c0b155688a",
+   "naziv": "Zakon o porezu na dohodak građana",
+   "vrsta": "zakon",
+   "verzija": "80/2026",
+   "vazi_od": "2027-01-01",
+   "id": "zakon-o-porezu-na-dohodak-gradjana",
+   "dir": "propisi/zakoni/javni-prihodi/zakon-o-porezu-na-dohodak-gradjana",
+   "ranija_verzija": "80/2026",
+   "clanovi": {
+    "izmenjen": [
+     "zakon-o-porezu-na-dohodak-gradjana/cl-15v"
+    ],
+    "brisan": [],
+    "dodat": []
+   },
+   "problemi": [
+    "rupe_u_numeraciji",
+    "glasnik_razlika"
+   ],
+   "ishod": "uskladjeni-iznosi",
+   "broj": "129/2026"
+  }
+ ]
+}

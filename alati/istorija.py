@@ -75,6 +75,23 @@ def dopuni(ist: dict | None, stari: dict, novi: dict, vremenska_linija: list[dic
     return ist
 
 
+def uskladi_iznose(ist: dict | None, stari: dict, novi: dict, broj: str, stari_od: str | None, novi_od: str | None) -> dict:
+    """Istorija kad su usklađeni iznosi (broj glasnika `broj`) promenili tekst, a verzija akta je ostala ista: PIS
+    takav broj ne dodaje među izmene akta. Raniji tekst dobija oznaku „92/2023, iznosi pre 134/2026“."""
+    v = novi["verzija"]
+    if stari["verzija"] != v:
+        raise ValueError(f"verzija je promenjena ({stari['verzija']} → {v}): to je nova verzija, a ne usklađivanje")
+    oznaka = f"{v}, iznosi pre {broj}"
+    if ist:
+        ist = json.loads(json.dumps(ist))
+        stari_od = ist["verzije"][-1]["vazi_od"]
+        for x in ist["verzije"] + ist["clanovi"]:
+            for k in ("verzija", "zamenila"):
+                if x.get(k) == v:
+                    x[k] = oznaka
+    return dopuni(ist, {**stari, "verzija": oznaka}, novi, [{"verzija": oznaka, "vazi_od": stari_od}, {"verzija": v, "vazi_od": novi_od}])
+
+
 def ucitaj(dst: Path) -> dict | None:
     p = dst / IME
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None

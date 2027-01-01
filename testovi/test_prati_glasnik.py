@@ -66,6 +66,44 @@ class Popis(unittest.TestCase):
         self.assertEqual(r["uklonjeni"], [])
 
 
+ZAGLAVLJE = ("Закон о нечему\nНАПОМЕНА ИЗДАВАЧА: Усклађени износи објављени су у „Службеном гласнику РС”, бр. 3 од 22. јануара 2010,"
+             " 115/2025 и {}примењују се од 1. јануара.\nЧлан 1.\nТекст.")
+
+
+class UskladjeniIznosi(unittest.TestCase):
+    def test_prepoznaje_propis(self):
+        self.assertTrue(pg.iznosi_se_uskladjuju(ZAGLAVLJE.format("")))
+        self.assertFalse(pg.iznosi_se_uskladjuju("Закон\nЧлан 1.\nИзноси се плаћају у динарима."))
+        self.assertFalse(pg.iznosi_se_uskladjuju("Одлука\nНа основу члана 2. Одлуке о усклађеним износима, објављене у „Гласнику”"))
+
+    def test_broj_uskladjivanja(self):
+        stari = ZAGLAVLJE.format("")
+        self.assertEqual(pg.broj_uskladjivanja(stari, ZAGLAVLJE.format("120/2026, 134/2026 ")), "134/2026")
+        self.assertEqual(pg.broj_uskladjivanja(stari, ZAGLAVLJE.format("7 од 31. децембра 2026, ")), "7/2026")
+        self.assertIsNone(pg.broj_uskladjivanja(stari, stari.replace("Текст", "Друго")))
+
+    def test_ista_verzija_dobija_istoriju(self):
+        stari, novi = akt("92/2023", {"1": ["100 динара"], "2": ["исто"]}), akt("92/2023", {"1": ["105 динара"], "2": ["исто"]})
+        ist = istorija.uskladi_iznose(None, stari, novi, "134/2026", "2026-01-01", "2027-01-01")
+        self.assertEqual([(v["verzija"], v["vazi_od"], v["vazi_do"]) for v in ist["verzije"]],
+                         [("92/2023, iznosi pre 134/2026", "2026-01-01", "2027-01-01"), ("92/2023", "2027-01-01", None)])
+        self.assertEqual([(c["id"], c["verzija"], c["zamenila"]) for c in ist["clanovi"]],
+                         [("z/cl-1", "92/2023, iznosi pre 134/2026", "92/2023")])
+        self.assertEqual(istorija.proveri(ist, novi), [])
+        # sledeće godine: ranija oznaka ostaje, a dosadašnji tekst dobija svoju
+        treci = akt("92/2023", {"1": ["110 динара"], "2": ["исто"]})
+        ist = istorija.uskladi_iznose(ist, novi, treci, "130/2027", "2026-01-01", "2028-01-01")
+        self.assertEqual([(v["verzija"], v["vazi_od"]) for v in ist["verzije"]],
+                         [("92/2023, iznosi pre 134/2026", "2026-01-01"), ("92/2023, iznosi pre 130/2027", "2027-01-01"), ("92/2023", "2028-01-01")])
+        self.assertEqual([(c["verzija"], c["zamenila"]) for c in ist["clanovi"]],
+                         [("92/2023, iznosi pre 134/2026", "92/2023, iznosi pre 130/2027"), ("92/2023, iznosi pre 130/2027", "92/2023")])
+        self.assertEqual(istorija.proveri(ist, treci), [])
+
+    def test_nova_verzija_nije_uskladjivanje(self):
+        with self.assertRaises(ValueError):
+            istorija.uskladi_iznose(None, akt("1/2020", {"1": ["a"]}), akt("2/2021", {"1": ["b"]}), "2/2021", None, None)
+
+
 class NovPodzakonskiAkt(unittest.TestCase):
     def test_ulazi_u_korpus_i_bez_osnova_u_zakonu(self):
         detalj = {"id": "pravilnik-o-necemu", "naziv_lat": "Pravilnik o nečemu", "vrsta": "Pravilnik", "eli": None,
