@@ -36,6 +36,12 @@ prečišćen tekst odmah po objavi). `istorija.json` pored njega čuva verzije a
 `alati/istorija.py`. Datumi su iz istorije verzija u PIS-u (`GetLawActTimeline`). Iz toga indeks puni tabelu
 `verzije`, a sajt („Tekst na dan“, „Uporedi verzije“) i API (`odredba`, `vazi`, `istorija`, `razlika`) je čitaju.
 
+`registar/izmene-clanova.json` beleži koji je broj Glasnika menjao svaki član menjanih zakona, iz napomena koje PIS
+stavlja ispod izmenjenih članova („*Službeni glasnik RS, broj 75/2014“). Iz toga se zna od kog dana važi današnji
+tekst člana i kad raniji tekst nemamo: član Zakona o radu koji izmena iz 2025. nije dirala ima poznat tekst i na dan u
+2020. godini. Pravila i oprez (izmene bez oznake, nejasne oznake) su u `alati/izmene_clanova.py`; praćenje glasnika
+registar dopunjava samo, a pun upis je `python3 alati/izmene_clanova.py <keš>/pis/tekstovi`.
+
 Ograničenja:
 
 - Tekst ranijih verzija PIS ne daje bez pretplate, pa istorija počinje od stanja korpusa sa brojem 120/2026.

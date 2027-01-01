@@ -108,6 +108,21 @@ describe("verzija odredbe na dan", () => {
     expect(odredbaNaDan(o, sve, vazeci, "2027-01-05")).toMatchObject({ poznato: true, tekst: "novo", ranija: null });
     expect(odredbaNaDan(o, sve, vazeci, "2026-12-01")).toMatchObject({ poznato: true, tekst: "staro\nstaro" });
   });
+  it("član koji poslednja izmena nije dirala ima poznat tekst i pre nje", () => {
+    const red = { odredba_id: "z/cl-1/st-1", verzija: "109/2025", vazi_od: "2014-07-29", vazi_od_tacno: 0, vazi_do: null, tekst_hash: "", tekst: null };
+    const sve = new Map([["z/cl-1/st-1", [red]]]);
+    const naDan = (datum: string, akt: string | null) =>
+      odredbaNaDan({ id: "z/cl-1", nivo: "clan" }, sve, new Map([["z/cl-1/st-1", "tekst"]]), datum, akt);
+    expect(naDan("2020-01-01", "2026-01-01")).toMatchObject({ poznato: true, tekst: "tekst", vazi_od: "2014-07-29" });
+    expect(naDan("2010-01-01", "2026-01-01")).toMatchObject({ poznato: false, tekst: null, vazi_od: "2014-07-29" });
+    expect(naDan("2020-01-01", null)).toMatchObject({ poznato: true });
+    // na dan posle poslednje izmene i kad je datum isti kao za akt važi pravilo po aktu
+    expect(naDan("2026-06-01", "2026-01-01")).toBeNull();
+    expect(naDan("2010-01-01", "2014-07-29")).toBeNull();
+    // član menjan posle poslednje izmene akta (usklađeni iznosi): između te dve izmene tekst nije poznat
+    expect(naDan("2013-01-01", "2012-01-01")).toMatchObject({ poznato: false, tekst: null, vazi_od: "2014-07-29" });
+    expect(naDan("2015-01-01", "2012-01-01")).toBeNull();
+  });
 });
 
 describe("razlika po rečima", () => {
