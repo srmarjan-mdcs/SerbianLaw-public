@@ -816,6 +816,38 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   };
 }
 
+/** Više pravnih pitanja iz jednog slučaja u jednom pozivu. Stav koji je već dat uz ranije pitanje ne ponavlja se. */
+export async function pretraziVise(env: KorpusEnv, ulaz: Omit<PretragaUlaz, "upit"> & { upiti: string[] }) {
+  const { upiti, ...ostalo } = ulaz;
+  const jedinstveni = [...new Set(upiti.map((u) => u.trim()).filter((u) => u.length >= 2))].slice(0, 6); // `upiti` (5) i eventualno `upit`
+  if (!jedinstveni.length) throw new GreskaUpita("neispravan_unos", "Lista `upiti` je prazna.");
+  const r = await Promise.all(jedinstveni.map((upit) => pretrazi(env, { ...ostalo, upit })));
+  return spojiPretrage(r);
+}
+
+type Pretraga = Awaited<ReturnType<typeof pretrazi>>;
+
+export function spojiPretrage(r: Pretraga[]) {
+  const dato = new Map<string, string>(); // id stava → pitanje uz koje je dat ceo tekst
+  const pitanja = r.map((p) => ({
+    upit: p.upit,
+    rezultati: p.rezultati.map((x) => {
+      const ranije = dato.get(x.citat.id);
+      if (ranije !== undefined) return { id: x.citat.id, vec_navedeno_uz: ranije };
+      if ("tekst" in x) dato.set(x.citat.id, p.upit);
+      return x;
+    }),
+  }));
+  return {
+    pitanja,
+    rezim: r[0].rezim,
+    semantika: r[0].semantika,
+    vazenje_akata: Object.assign({}, ...r.map((p) => p.vazenje_akata ?? {})) as NonNullable<Pretraga["vazenje_akata"]>,
+    napomene: [...new Set(r.flatMap((p) => p.napomene))],
+    napomena: NAPOMENA,
+  };
+}
+
 export async function procitajOdredbu(env: KorpusEnv, adresa: AdresaOdredbe & { datum?: string }) {
   const db = env.KORPUS;
   const datum = proveriDatum(adresa.datum);

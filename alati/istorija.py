@@ -12,7 +12,8 @@ prethodni tekst **izmenjenih i brisanih** članova ide u `istorija.json` (neprom
                  {"id": "…/cl-5a", "promena": "dodat", "zamenila": "129/2026", "vazi_od": "2026-12-26"}]}
 
 `vazi_od` je dan od kog PIS primenjuje verziju, `vazi_do` prvi dan kada više ne važi (poluotvoren
-interval). Verzija sa `"preuzeta": false` je postojala između dva praćenja, a njen tekst nemamo
+interval). Kad početak verzije nije poznat, član može imati `tekst_od`: dan od kog taj tekst najkasnije važi
+(usklađeni iznosi, `uskladi_iznose`). Verzija sa `"preuzeta": false` je postojala između dva praćenja, a njen tekst nemamo
 (PIS ne daje tekst ranijih verzija bez pretplate): za to vreme tekst izmenjenih članova nije poznat.
 """
 from __future__ import annotations
@@ -77,9 +78,11 @@ def dopuni(ist: dict | None, stari: dict, novi: dict, vremenska_linija: list[dic
     return ist
 
 
-def uskladi_iznose(ist: dict | None, stari: dict, novi: dict, broj: str, stari_od: str | None, novi_od: str | None) -> dict:
+def uskladi_iznose(ist: dict | None, stari: dict, novi: dict, broj: str, stari_od: str | None, novi_od: str | None,
+                   tekst_od: dict[str, str] | None = None) -> dict:
     """Istorija kad su usklađeni iznosi (broj glasnika `broj`) promenili tekst, a verzija akta je ostala ista: PIS
-    takav broj ne dodaje među izmene akta. Raniji tekst dobija oznaku „92/2023, iznosi pre 134/2026“."""
+    takav broj ne dodaje među izmene akta. Raniji tekst dobija oznaku „92/2023, iznosi pre 134/2026“.
+    `tekst_od`: id člana → dan od kog njegov raniji tekst najkasnije važi, kad početak verzije nije poznat."""
     v = novi["verzija"]
     if stari["verzija"] != v:
         raise ValueError(f"verzija je promenjena ({stari['verzija']} → {v}): to je nova verzija, a ne usklađivanje")
@@ -91,7 +94,11 @@ def uskladi_iznose(ist: dict | None, stari: dict, novi: dict, broj: str, stari_o
             for k in ("verzija", "zamenila"):
                 if x.get(k) == v:
                     x[k] = oznaka
-    return dopuni(ist, {**stari, "verzija": oznaka}, novi, [{"verzija": oznaka, "vazi_od": stari_od}, {"verzija": v, "vazi_od": novi_od}])
+    ist = dopuni(ist, {**stari, "verzija": oznaka}, novi, [{"verzija": oznaka, "vazi_od": stari_od}, {"verzija": v, "vazi_od": novi_od}])
+    for c in ist["clanovi"]:
+        if c.get("verzija") == oznaka and c["vazi_od"] is None and (od := (tekst_od or {}).get(c["id"])):
+            c["tekst_od"] = od
+    return ist
 
 
 def ucitaj(dst: Path) -> dict | None:
@@ -132,6 +139,8 @@ def proveri(ist: dict, clanovi: dict) -> list[str]:
             g.append(f"{c['id']}: pogrešan id člana ili verzija {c.get('verzija')}")
         elif (c["vazi_od"], c["vazi_do"]) != (poznate[c["verzija"]]["vazi_od"], poznate[c["verzija"]]["vazi_do"]):
             g.append(f"{c['id']}: interval se ne slaže sa verzijom {c['verzija']}")
+        if c.get("tekst_od") and (c["vazi_od"] or (c["vazi_do"] and c["tekst_od"] >= c["vazi_do"])):
+            g.append(f"{c['id']}: tekst_od {c['tekst_od']} uz interval {c['vazi_od']}–{c['vazi_do']}")
     return g
 
 
@@ -171,7 +180,7 @@ def verzije_odredaba(ist: dict, novi: dict) -> tuple[dict[str, list[dict]], dict
         if c["promena"] == "dodat":
             continue
         p = pocetak(c["id"], redni[c["verzija"]])
-        red = {"verzija": c["verzija"], "vazi_od": p["vazi_od"], "vazi_do": c["vazi_do"], "tacno": p["tacno"]}
+        red = {"verzija": c["verzija"], "vazi_od": p["vazi_od"] or c.get("tekst_od"), "vazi_do": c["vazi_do"], "tacno": p["tacno"]}
         ostaje, prestaje = delovi(zamena(k)), v[redni[c["zamenila"]]]["vazi_od"]
         for s in c["clan"]["stavovi"]:
             ranije.setdefault(s["id"], []).append(

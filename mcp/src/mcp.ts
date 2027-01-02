@@ -7,11 +7,13 @@ import * as U from "./upiti";
 import { sazmi } from "./sazmi";
 import { jeProlaznaGreska } from "./d1";
 
-const UPUTSTVO = `SerbianLaw: propisi Republike Srbije (pilot: Ustav i izborni zakoni) sa citatima do člana/stava/tačke.
+const UPUTSTVO = `SerbianLaw: važeći propisi Republike Srbije iz svih oblasti (Ustav, zakoni, podzakonski akti, potvrđeni ugovori) sa citatima do člana/stava/tačke.
 Odgovor zasnuj na vraćenim odredbama i navedi citat (oznaka i glasnik). Server ne tumači propise.
-Obično je dovoljan jedan poziv: pretrazi vraća ceo tekst najboljih stavova, tačku koja odgovara upitu i važenje akata. Za iscrpno nabrajanje koristi rezim="tekst", ceo_tekst=0, limit=50. Za čitanje više članova odjednom prosledi procitaj_odredbu({ ids: [...] }).
+Opis životne situacije ne šalji doslovno: razloži ga na pravna pitanja jezikom propisa i pošalji ih jednim pozivom, npr. „šef mi ne plaća prekovremeni“ → pretrazi({ upiti: ["najduže trajanje prekovremenog rada nedeljno", "uvećana zarada za prekovremeni rad"] }). Posebno pitaj za rok, izuzetak i kaznu kad su bitni.
+Pre zaključka pročitaj ceo član na koji se oslanjaš (procitaj_odredbu): izuzeci i rokovi su često u susednim stavovima. Proveri da li je nađeni propis opšti ili važi samo za posebnu grupu (državni organi, policija, jedna delatnost, jedan poslodavac).
+Za jednostavno pitanje je obično dovoljan jedan poziv: pretrazi vraća ceo tekst najboljih stavova, tačku koja odgovara upitu i važenje akata. Za iscrpno nabrajanje koristi rezim="tekst", ceo_tekst=0, limit=50. Za čitanje više članova odjednom prosledi procitaj_odredbu({ ids: [...] }).
 ID odredbe: <akt>/cl-<član>/st-<stav>/t-<tačka> (npr. zinp/cl-60/st-2); član zakona o izmenama: zinp/izm-47-2026/cl-17; akt bez članova: <akt>/tac-3/st-1 (tačka), <akt>/odl-II (odeljak), <akt>/tekst.
-Akti: ustav-rs, zinp (izbor narodnih poslanika), zli (lokalni izbori), zipr (izbor predsednika Republike), zjbs (jedinstveni birački spisak).
+Kratki ID-jevi: ustav-rs, zinp (izbor narodnih poslanika), zli (lokalni izbori), zipr (izbor predsednika Republike), zjbs (jedinstveni birački spisak); ostali akti imaju ID po nazivu, npr. zakon-o-radu, porodicni-zakon.
 Datumi GGGG-MM-DD. Polje stanje kaže dokle je baza ažurna; pomeni ga kad odgovaraš o važećem pravu.
 ${U.NAPOMENA}`;
 
@@ -80,18 +82,24 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       title: "Pretraga propisa",
       description:
         "Pretraga stavova po značenju (podrazumevano), po tekstu (rezim=tekst, za tačne izraze, brojeve i iscrpno nabrajanje uz ceo_tekst=0, limit=50) ili hibrid. " +
-        "Za prva 3 rezultata vraća ceo tekst stava, za ostale isečak; uz stav sa tačkama i tačku koja odgovara upitu; uz to važenje svakog akta na datum.",
+        "Za prva 3 rezultata vraća ceo tekst stava, za ostale isečak; uz stav sa tačkama i tačku koja odgovara upitu; uz to važenje svakog akta na datum. " +
+        "Za slučaj sa više pravnih pitanja prosledi `upiti` (do 5) umesto `upit`.",
       inputSchema: z.object({
-        upit: z.string().min(2).max(500).describe("Pitanje ili ključne reči"),
+        upit: z.string().min(2).max(500).optional().describe("Jedno pravno pitanje ili ključne reči, jezikom propisa"),
+        upiti: z.array(z.string().min(2).max(500)).min(1).max(5).optional().describe("Više pravnih pitanja iz istog slučaja, svako za sebe"),
         akt: z.string().optional().describe("Samo jedan akt"),
         rezim: z.enum(["hibrid", "tekst", "semanticki"]).optional(),
-        limit: z.coerce.number().int().min(1).max(50).optional().describe("podrazumevano 8 (do 50 za iscrpnu pretragu)"),
+        limit: z.coerce.number().int().min(1).max(50).optional().describe("podrazumevano 8, uz `upiti` 5 po pitanju (do 50 za iscrpnu pretragu)"),
         ceo_tekst: z.coerce.number().int().min(0).max(10).optional().describe("Za koliko prvih rezultata ceo tekst (podrazumevano 3)"),
         datum,
       }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.pretrazi(env, { limit: 8, ceo_tekst: 3, ...a, vazenje: true }), undefined, "pretrazi"),
+    async ({ upit, upiti, ...a }) => bezbedno(async () => {
+      if (upiti?.length) return U.pretraziVise(env, { limit: 5, ceo_tekst: 3, ...a, upiti: upit ? [upit, ...upiti] : upiti, vazenje: true });
+      if (!upit) throw new U.GreskaUpita("neispravan_unos", "Prosledite `upit` ili `upiti`.");
+      return U.pretrazi(env, { limit: 8, ceo_tekst: 3, ...a, upit, vazenje: true });
+    }, undefined, "pretrazi"),
   );
 
   server.registerTool(

@@ -171,6 +171,22 @@ svi zakoni ~18 h jednokratno, posle toga samo izmenjeni stavovi); vektor upita
 ~45 ms. `--fp16` je na GTX 1650 sporiji (4,8 stavova/s, isti rezultati) jer
 kartica nema tensor jezgra; ima smisla samo na novijim GPU-ovima.
 
+### Stvarne životne situacije (1. 1. 2027)
+
+`test/slucajevi.json` ima 24 situacije opisane svakodnevnim jezikom (rad, potrošači, porodica, nasleđe, dugovi,
+stan, uprava, saobraćaj, krivica), sa svim odredbama koje tačan odgovor mora da sadrži (41), i tumačenjem sa
+doslovnim citatima. Odredbe je birao Claude iz korpusa, a odgovore nije pregledao pravnik. Merenje nad produkcijom
+(`skripte/oceni_slucajeve.py`):
+
+| Kako asistent pita | Sve potrebno iz prvog poziva | Potrebnih odredbi |
+|---|---|---|
+| doslovno pitanje građanina (`upit`, 8 rezultata) | 4 od 24 | 13 od 41 |
+| razloženo na pravna pitanja (`upiti`, po 5 rezultata) | 17 od 24 | 34 od 41 |
+
+Razložena pitanja je pisao isti autor koji je birao odredbe, pa je drugi red gornja procena. Promašaji su uglavnom
+susedni stavovi nađenog člana (rok, izuzetak) i kazne u dugim spiskovima prekršaja, pa uputstvo servera traži i da se
+pre zaključka pročita ceo član. Citate proverava `testovi/test_slucajevi.py`: kad se citirana odredba izmeni, test pada.
+
 ## Deploy (tek posle review-a i merge-a)
 
 Jednokratno, sa laptopa gde je `wrangler login` (ili sa tokenom):

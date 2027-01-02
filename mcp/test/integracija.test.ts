@@ -127,6 +127,13 @@ d("MCP", () => {
     expect(r.rezultati.length).toBeGreaterThan(0);
     expect(r.rezultati.every((x: any) => x.citat.akt === "zinp")).toBe(true);
   });
+  it("pretrazi: više pravnih pitanja u jednom pozivu, a bez ijednog je jasna greška", async () => {
+    const r = await alat("pretrazi", { upiti: ["rok za raspisivanje izbora", "izjave birača"], akt: "zinp", rezim: "tekst" });
+    expect(r.pitanja.map((p: any) => p.upit)).toEqual(["rok za raspisivanje izbora", "izjave birača"]);
+    for (const p of r.pitanja) expect(p.rezultati.length).toBeGreaterThan(0);
+    expect(r.vazenje_akata.zinp).toBeDefined();
+    expect((await alat("pretrazi", {})).greska).toBe("neispravan_unos");
+  });
   it("procitaj_odredbu po nazivu akta", async () => {
     const r = await alat("procitaj_odredbu", { akt: "Zakon o izboru narodnih poslanika", clan: "60", stav: 2 });
     expect(r.tekst).toContain("45");
