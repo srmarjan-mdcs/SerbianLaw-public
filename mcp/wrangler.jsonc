@@ -72,7 +72,8 @@
       ],
       "r2_buckets": [{ "binding": "VEKTORI_R2", "bucket_name": "serbianlaw-vektori" }],
       "ratelimits": [
-        { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 60, "period": 60 } },
+        // više nego u produkciji (60): ceo skup integracionih testova šalje preko 60 zahteva u istom minutu
+        { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 600, "period": 60 } },
         { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } },
         { "name": "RL_SAJT", "namespace_id": "71003", "simple": { "limit": 30, "period": 60 } }
       ],
